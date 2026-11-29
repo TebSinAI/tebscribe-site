@@ -14,7 +14,7 @@
 <meta property="og:description" content="Ambient AI medical scribe for ER doctors (tebIQ), free medical dictation, discharge instructions app, IMG roadmap and free calculators. Built by an ER doctor." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://tebscribe.com/" />
-<meta property="og:site_name" content="tebScribe" />
+<meta property="og:site_name" content="TebScribe" />
 
 <!-- Unified entity graph. @id "https://tebscribe.com/#org" is the ONE canonical
      identifier for the company; every other TebScribe site must reference this exact
@@ -32,13 +32,7 @@
       "alternateName": "TebScribe",
       "url": "https://tebscribe.com",
       "description": "TebScribe LLC is a New York limited liability company founded by a practicing emergency medicine physician. It builds tebIQ (an AI clinical scribe), tebChart (a private health-records app for patients), and tebDictate (free QR-paired dictation).",
-      "founder": {
-        "@type": "Person",
-        "name": "Mohammad Chelehmalzadeh",
-        "honorificSuffix": "MD",
-        "jobTitle": "Founder & CEO",
-        "description": "Practicing emergency medicine physician"
-      },
+      "founder": { "@id": "https://tebscribe.com/#founder" },
       "email": "mchelehmal@tebscribe.com",
       "sameAs": [
         "https://tebscribe.com",
@@ -50,6 +44,16 @@
         "https://apps.apple.com/us/app/id6756632709",
         "https://play.google.com/store/apps/details?id=com.tebscribe.tebiq"
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://tebscribe.com/#founder",
+      "name": "Mohammad Chelehmalzadeh",
+      "honorificSuffix": "MD",
+      "jobTitle": "Founder & CEO, emergency physician",
+      "description": "Practicing emergency medicine physician",
+      "worksFor": { "@id": "https://tebscribe.com/#org" },
+      "url": "https://tebscribe.com/"
     },
     {
       "@type": "WebSite",
@@ -72,6 +76,7 @@
     {
       "@type": "SoftwareApplication",
       "@id": "https://tebiq.com/#app",
+      "creator": { "@id": "https://tebscribe.com/#founder" },
       "name": "tebIQ",
       "applicationCategory": "MedicalApplication",
       "operatingSystem": "Web browser, iOS 15.6 or later, watchOS 9.0 or later",
@@ -85,6 +90,7 @@
     {
       "@type": "SoftwareApplication",
       "@id": "https://tebchart.com/#app",
+      "creator": { "@id": "https://tebscribe.com/#founder" },
       "name": "tebChart",
       "applicationCategory": "HealthApplication",
       "operatingSystem": "iOS",
@@ -97,6 +103,7 @@
     {
       "@type": "SoftwareApplication",
       "@id": "https://tebdictate.com/#app",
+      "creator": { "@id": "https://tebscribe.com/#founder" },
       "name": "tebDictate",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "iOS, Web browser",
@@ -111,6 +118,7 @@
     {
       "@type": "SoftwareApplication",
       "@id": "https://tebscribe.com/bellody/#app",
+      "creator": { "@id": "https://tebscribe.com/#founder" },
       "name": "Bellody",
       "applicationCategory": "LifestyleApplication",
       "operatingSystem": "iOS",

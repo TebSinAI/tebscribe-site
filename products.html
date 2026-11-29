@@ -14,7 +14,7 @@
 <!-- Open Graph -->
 <meta property="og:title" content="TebScribe Products: AI Scribe, Dictation &amp; Discharge Apps" />
 <meta property="og:description" content="tebIQ AI medical scribe, tebDictate free medical dictation app and tebChart discharge instructions app, built by a practicing ER doctor in New York." />
-<meta property="og:site_name" content="tebScribe" />
+<meta property="og:site_name" content="TebScribe" />
 <meta name="twitter:title" content="TebScribe Products: AI Scribe, Dictation &amp; Discharge Apps" />
 <meta name="twitter:description" content="tebIQ AI medical scribe, tebDictate free medical dictation app and tebChart discharge instructions app, built by a practicing ER doctor in New York." />
 <meta property="og:type" content="website" />
@@ -376,13 +376,7 @@ footer nav a:hover{color:var(--fg)}
       "alternateName": "TebScribe",
       "url": "https://tebscribe.com",
       "description": "TebScribe LLC is a New York limited liability company founded by a practicing emergency medicine physician. It builds tebIQ (an AI clinical scribe), tebChart (a private health-records app for patients), and tebDictate (free QR-paired dictation).",
-      "founder": {
-        "@type": "Person",
-        "name": "Mohammad Chelehmalzadeh",
-        "honorificSuffix": "MD",
-        "jobTitle": "Founder & CEO",
-        "description": "Practicing emergency medicine physician"
-      },
+      "founder": { "@id": "https://tebscribe.com/#founder" },
       "email": "mchelehmal@tebscribe.com",
       "sameAs": [
         "https://tebscribe.com",
@@ -394,6 +388,16 @@ footer nav a:hover{color:var(--fg)}
         "https://apps.apple.com/us/app/id6756632709",
         "https://play.google.com/store/apps/details?id=com.tebscribe.tebiq"
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://tebscribe.com/#founder",
+      "name": "Mohammad Chelehmalzadeh",
+      "honorificSuffix": "MD",
+      "jobTitle": "Founder & CEO, emergency physician",
+      "description": "Practicing emergency medicine physician",
+      "worksFor": { "@id": "https://tebscribe.com/#org" },
+      "url": "https://tebscribe.com/"
     },
     {
       "@type": "WebSite",
@@ -412,7 +416,7 @@ footer nav a:hover{color:var(--fg)}
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://tebiq.com/#app",
+      "@id": "https://tebiq.com/#app", "creator": { "@id": "https://tebscribe.com/#founder" },
       "name": "tebIQ",
       "applicationCategory": "MedicalApplication",
       "operatingSystem": "Web browser, iOS 15.6 or later, watchOS 9.0 or later",
@@ -425,7 +429,7 @@ footer nav a:hover{color:var(--fg)}
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://tebchart.com/#app",
+      "@id": "https://tebchart.com/#app", "creator": { "@id": "https://tebscribe.com/#founder" },
       "name": "tebChart",
       "applicationCategory": "HealthApplication",
       "operatingSystem": "iOS",
@@ -437,7 +441,7 @@ footer nav a:hover{color:var(--fg)}
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://tebdictate.com/#app",
+      "@id": "https://tebdictate.com/#app", "creator": { "@id": "https://tebscribe.com/#founder" },
       "name": "tebDictate",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "iOS, Web browser",
