@@ -1,6 +1,7 @@
 /* IMG roadmap page behaviour: language switcher, 3D globe hero, part cards, section stepper
    with scroll-spy, search, newsletter form. No libraries, no network calls except the existing
-   newsletter POST. Query string is never read except ?lang= and never rewritten (utm_* stay intact).
+   newsletter POST. Query string is never rewritten (utm_* stay intact); the inline script at the
+   top of index.html reads utm_* into window.tbUtm, used here for tebiq.com links and the form.
    Translations: /IMG/img-i18n.js (AI-drafted, native review owed). */
 (function () {
   "use strict";
@@ -176,14 +177,42 @@
   $$("[data-focus-search]").forEach(function (b) { b.addEventListener("click", function (e) { e.preventDefault(); focusSearch(); }); });
   $(".st-sbtn").addEventListener("click", focusSearch);
 
-  /* ---------- newsletter form (payload unchanged: {email, source:'img'}) ---------- */
+  /* ---------- campaign tags (window.tbUtm, set at the top of index.html) ----------
+     A visitor who arrived with their own utm_source (an ad, a post) keeps it on links to
+     tebiq.com instead of being re-tagged as tebscribe. No arrival tags: links stay as written. */
+  var UTM = window.tbUtm || {};
+  if (UTM.utm_source) {
+    $$('a[href*="//tebiq.com"]').forEach(function (a) {
+      try {
+        var u = new URL(a.href);
+        if (u.hostname !== "tebiq.com" && u.hostname !== "www.tebiq.com") return;
+        if (!u.searchParams.get("utm_source")) return;   // only links this page tags (not the consent banner's privacy link)
+        u.searchParams.set("utm_source", UTM.utm_source);
+        u.searchParams.set("utm_medium", UTM.utm_medium || "social");
+        u.searchParams.set("utm_campaign", UTM.utm_campaign || "img");
+        u.searchParams.set("utm_content", "tebscribe_img");
+        a.href = u.toString();
+      } catch (e) {}
+    });
+  }
+
+  /* ---------- newsletter form (payload: {email, source:'img', utm}) ---------- */
   if (SIGNUP_LIVE) {
     $("#signup").hidden = false;
     $("#subform").addEventListener("submit", function (e) {
       e.preventDefault();
       var m = $("#submsg"); m.textContent = t("m_send");
-      fetch("https://tebiq.com/api/pulse/subscribe", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: $("#subemail").value, source: "img" }) })
-        .then(function (r) { m.textContent = r.ok ? t("m_ok") : (r.status === 429 ? t("m_429") : t("m_bad")); })
+      fetch("https://tebiq.com/api/pulse/subscribe", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: $("#subemail").value, source: "img", utm: window.tbUtm || {} }) })
+        .then(function (r) {
+          m.textContent = r.ok ? t("m_ok") : (r.status === 429 ? t("m_429") : t("m_bad"));
+          // A new signup (201) is a lead for GA4. Nothing leaves the page unless analytics consent was given (tb-consent.js).
+          if (r.status === 201 && typeof window.gtag === "function") {
+            var x = window.tbUtm || {};
+            window.gtag("event", "generate_lead", { form: "img_roadmap",
+              campaign_source: String(x.utm_source || "").slice(0, 40),
+              campaign_name: String(x.utm_campaign || "").slice(0, 40) });
+          }
+        })
         .catch(function () { m.textContent = t("m_fail"); });
     });
   }
