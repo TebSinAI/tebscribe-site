@@ -24,10 +24,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>tebIQ Academy Early Access for IMGs: Limited Spots | TebScribe</title>
-<meta name="description" content="A limited number of early-access spots in tebIQ Academy for international medical graduates, first come, first served. Then a waitlist, in order." />
+<meta name="description" content="Sign up for early access to tebIQ Academy for international medical graduates. Spots are limited. Invitations go out in the order people sign up." />
 <link rel="canonical" href="https://tebscribe.com/IMG/spots/" />
 <meta property="og:title" content="tebIQ Academy Early Access for IMGs: Limited Spots" />
-<meta property="og:description" content="A limited number of early-access spots for IMGs, first come, first served. Built by a practicing U.S. emergency physician." />
+<meta property="og:description" content="Sign up for early access. Spots are limited and invitations go out first come, first served. Built by a practicing U.S. emergency physician." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://tebscribe.com/IMG/spots/" />
 <meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
@@ -50,11 +50,6 @@ main{max-width:680px;margin:0 auto;padding:calc(var(--tbn-h) + 36px) 16px 56px}
 h1{font-size:clamp(1.9rem,5.6vw,2.7rem);line-height:1.15;letter-spacing:-.01em;margin:16px 0 12px;text-wrap:balance}
 .lede{color:var(--fg2);font-size:1.08rem;margin:0 0 26px}
 .card{background:var(--panel);border:1px solid var(--hair);border-radius:20px;padding:24px;box-shadow:var(--shadow)}
-.count{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 10px}
-.count strong{font-size:2.2rem;line-height:1;font-variant-numeric:tabular-nums}
-.count span{color:var(--fg2)}
-.bar{height:10px;border-radius:999px;background:rgba(127,140,170,.22);overflow:hidden;margin:0 0 20px}
-.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#0A6FE0,#4B49D6);border-radius:999px;transition:width .6s ease}
 label{display:block;margin:14px 0 0;font-weight:600;font-size:.95rem}
 label small{color:var(--fg2);font-weight:400}
 input,select{display:block;width:100%;margin-top:6px;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--hair);background:transparent;color:var(--fg);font-size:16px;font-family:inherit}
@@ -78,14 +73,9 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
 <main>
  <span class="eyebrow" id="eyebrow">Limited spots · first come, first served</span>
  <h1>Early access to tebIQ Academy for IMGs</h1>
- <p class="lede">Practice taking a history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. Built by a practicing U.S. emergency physician. The first people to sign up get a reserved early-access spot. After that, you join the waitlist in order.</p>
+ <p class="lede">Practice taking a history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. Built by a practicing U.S. emergency physician. Sign up now to be invited. Spots are limited, and invitations go out in the order people signed up.</p>
 
  <div class="card" id="card">
-  <div id="state" aria-live="polite">
-   <p class="count"><strong id="left">…</strong> <span id="leftlbl">checking spots</span></p>
-   <div class="bar" aria-hidden="true"><i id="fill"></i></div>
-  </div>
-
   <form id="spotform" novalidate>
    <label>Email <input type="email" id="email" required autocomplete="email" placeholder="you@email.com" /></label>
    <label>Name <small>(optional)</small> <input id="name" autocomplete="name" maxlength="120" /></label>
@@ -102,9 +92,9 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
     </select>
    </label>
    <div class="hp" aria-hidden="true"><label>Website <input id="website" tabindex="-1" autocomplete="off" /></label></div>
-   <button type="submit" id="go" disabled>Claim my spot</button>
+   <button type="submit" id="go" disabled>Sign up for early access</button>
    <p class="msg" id="msg" role="status"></p>
-   <p class="fine">We use your email only to tell you about your spot and tebIQ Academy. To be removed, email <a href="mailto:support@tebscribe.com?subject=Remove%20me%20from%20IMG%20spots">support@tebscribe.com</a>. tebIQ Academy is an education product in development, not medical advice.</p>
+   <p class="fine">We use your email only to invite you and tell you about tebIQ Academy. To be removed, email <a href="mailto:support@tebscribe.com?subject=Remove%20me%20from%20IMG%20spots">support@tebscribe.com</a>. tebIQ Academy is an education product in development, not medical advice.</p>
   </form>
  </div>
 
@@ -122,41 +112,22 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
   var API = "https://tebiq.com/api/public/img-spots";
   var $ = function (id) { return document.getElementById(id); };
   var form = $("spotform"), go = $("go"), msg = $("msg");
-  var spots = null;
-
+  
+  // The server's count and capacity are not shown: the page only needs open or closed.
   function show(s) {
-    spots = s;
-    var pct = s.capacity ? Math.round(100 * s.claimed / s.capacity) : 100;
-    $("fill").style.width = pct + "%";
     if (!s.open) {
-      $("left").textContent = s.capacity || "";
-      $("leftlbl").textContent = s.capacity ? "spots, opening soon" : "Spots open soon";
       go.disabled = true; go.textContent = "Opening soon";
       msg.innerHTML = 'Not open yet. Get the <a href="/IMG/#signup">roadmap emails</a> to hear when it opens.';
       return;
     }
-    go.disabled = false;
-    if (s.remaining > 0) {
-      $("left").textContent = s.remaining;
-      $("leftlbl").textContent = "of " + s.capacity + " spots left";
-      go.textContent = "Claim my spot";
-      $("eyebrow").textContent = "Limited spots · first come, first served";
-    } else {
-      $("left").textContent = "0";
-      $("leftlbl").textContent = "of " + s.capacity + " spots left. Join the waitlist in order.";
-      go.textContent = "Join the waitlist";
-      $("eyebrow").textContent = "All spots taken · waitlist open";
-    }
+    go.disabled = false; go.textContent = "Sign up for early access";
   }
 
   function load() {
     fetch(API, { headers: { "Accept": "application/json" } })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(show)
-      .catch(function () {
-        $("left").textContent = ""; $("leftlbl").textContent = "Couldn't load the spot count.";
-        go.disabled = false; go.textContent = "Claim my spot";
-      });
+      .catch(function () { go.disabled = false; });
   }
 
   form.addEventListener("submit", function (e) {
@@ -172,14 +143,12 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
       })
       .then(function (x) {
         var r = x.r, d = x.d;
-        if (r.status === 409) { show({ open: false, capacity: (spots && spots.capacity) || 0, claimed: 0, remaining: 0 }); return; }
+        if (r.status === 409) { show({ open: false }); return; }
         if (r.status === 429) { throw new Error("Too many tries from this connection. Please wait a minute."); }
         if (!r.ok) { throw new Error((d && d.detail) || "Something went wrong. Please try again."); }
-        var spot = d.status === "spot";
-        $("card").innerHTML = '<div class="done ' + (spot ? "ok" : "") + '">' +
-          (spot ? "You're in." : "You're on the waitlist.") +
-          "<strong>" + (spot ? "Spot #" + d.number + " of " + d.capacity : "#" + d.number + " in line") + "</strong>" +
-          '<span>' + (spot ? "We'll email you when your early access is ready." : "If a spot opens, it goes to the next person in line. We'll email you.") +
+        $("card").innerHTML = '<div class="done ok">You\'re on the list.' +
+          "<strong>We'll email you when it's your turn</strong>" +
+          "<span>Spots are limited. Invitations go out in the order people signed up." +
           (r.status === 200 ? " (You'd already signed up with this email.)" : "") + "</span></div>";
         // A new signup is a lead for GA4; gtag exists only if the visitor accepted analytics cookies.
         if (r.status === 201 && typeof window.gtag === "function") {
