@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" class="tbe" data-tb-nav-pad-off>
+<head>
+<script>
+/* Campaign tags from the landing URL, kept for this tab only (sessionStorage "tb_utm"),
+   same as /IMG/. Values cut to 64 chars. */
+(function () {
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], u = {}, found = false;
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = (q.get(k) || "").trim().slice(0, 64); if (v) { u[k] = v; found = true; } });
+  } catch (e) {}
+  try {
+    if (found) sessionStorage.setItem("tb_utm", JSON.stringify(u));
+    else {
+      var saved = JSON.parse(sessionStorage.getItem("tb_utm") || "{}") || {};
+      KEYS.forEach(function (k) { if (typeof saved[k] === "string" && saved[k]) u[k] = saved[k].slice(0, 64); });
+    }
+  } catch (e) {}
+  window.tbUtm = u;
+})();
+</script>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>USMLE Step 2 CK Practice Questions for IMGs, Free | TebScribe</title>
+<meta name="description" content="Free USMLE Step 2 CK practice questions with explanations for international medical graduates. Exam-length timed blocks, no account. Not affiliated with USMLE." />
+<link rel="canonical" href="https://tebscribe.com/IMG/practice/step-2-ck/" />
+<meta property="og:title" content="USMLE Step 2 CK Practice Questions for IMGs, Free | TebScribe" />
+<meta property="og:description" content="Original Step 2 CK practice questions with explanations, exam-length blocks and an exam simulation. Free, no account, progress stays in your browser. Not affiliated with the USMLE program." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tebscribe.com/IMG/practice/step-2-ck/" />
+<meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#06070C" />
+<meta name="color-scheme" content="dark light" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"USMLE Step 2 CK practice questions for IMGs","url":"https://tebscribe.com/IMG/practice/step-2-ck/","description":"Free USMLE Step 2 CK practice questions with explanations for international medical graduates. Exam-length timed blocks, no account. Not affiliated with USMLE.","inLanguage":"en","isAccessibleForFree":true,"about":{"@type":"Thing","name":"United States Medical Licensing Examination (USMLE) Step 2 CK"},"audience":{"@type":"EducationalAudience","educationalRole":"student"},"isPartOf":{"@type":"WebApplication","name":"TebScribe USMLE Practice","url":"https://tebscribe.com/IMG/practice/"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"IMG roadmap","item":"https://tebscribe.com/IMG/"},{"@type":"ListItem","position":2,"name":"USMLE practice","item":"https://tebscribe.com/IMG/practice/"},{"@type":"ListItem","position":3,"name":"Step 2 CK","item":"https://tebscribe.com/IMG/practice/step-2-ck/"}]},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"}}</script>
+<script src="/tb-nav.js?v=1"></script>
+<script defer src="/tb-consent.js" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-beacon.js" data-property="tebscribe"></script>
+<link rel="stylesheet" href="../practice.css?v=4" />
+<link rel="stylesheet" href="../exam-page.css?v=4" />
+<script src="../js/exam-page.js?v=4"></script>
+</head>
+<body>
+<a class="tbq-skip" href="#main">Skip to the content</a>
+
+<main id="main" class="tbq-intro tbe" tabindex="-1" data-step="step2ck" data-label="Step 2 CK">
+  <p class="tbq-crumb"><a href="/IMG/">&larr; IMG roadmap</a> &nbsp;/&nbsp; <a href="/IMG/practice/?step=step2ck">USMLE practice</a></p>
+  <h1>USMLE Step 2 CK practice questions for IMGs</h1>
+  <p class="tbq-lede">Free practice questions for USMLE Step 2 CK, with an explanation for every answer. They run in your browser with no account. Made for international medical graduates.</p>
+
+  <div class="tbe-actions">
+   <a class="tbq-btn tbq-btn--primary" href="/IMG/practice/#/start/step2ck">Start 10 practice questions</a>
+   <a class="tbq-btn tbq-btn--secondary" href="/IMG/practice/#/build?step=step2ck">Build a test</a>
+   <a class="tbq-btn tbq-btn--secondary" href="/IMG/practice/#/build?step=step2ck&amp;mode=exam">Exam simulation</a>
+  </div>
+  <p class="tbq-small tbq-muted">These open the practice app on Step 2 CK. The first test is untimed and shows the explanation after each answer. <span data-tbe-count>The app shows how many Step 2 CK questions it has today.</span></p>
+  <noscript><p class="tbq-banner tbq-banner--warning">The practice app needs JavaScript to run tests and save your progress. This page and the <a href="/IMG/">IMG roadmap</a> work without it.</p></noscript>
+
+  <h2>What Step 2 CK is</h2>
+  <p>Step 2 CK (Clinical Knowledge) tests how you use medical knowledge to care for patients: the most likely diagnosis, the next step in management, and prevention. You answer single-best-answer questions on a computer, at a test center, in one day.</p>
+  <p>Step 2 CK gives a numerical score, and that score matters a lot in residency selection. Step 1 is only pass or fail, so Step 2 CK is the Step that gives residency programs a number to compare. It is also one of the examinations needed for ECFMG Certification. The <a href="/IMG/#part-2-s4">IMG roadmap</a> shows where it sits on the road to residency.</p>
+
+  <h2>The exam day</h2>
+  <p>This is the layout the exam simulation in this tool uses:</p>
+  <dl class="tbe-facts">
+   <div><dt>Blocks</dt><dd>16<small>in one day</small></dd></div>
+   <div><dt>Questions per block</dt><dd>Up to 20</dd></div>
+   <div><dt>Time per block</dt><dd>30 minutes<small>about 90 seconds per question</small></dd></div>
+   <div><dt>Break time</dt><dd>55 minutes<small>for the whole day</small></dd></div>
+  </dl>
+  <p class="tbq-banner tbq-banner--warning">These numbers follow USMLE announcements about the 2026 change to 30-minute blocks. We could not check them first-hand. Confirm the current format at <a href="https://www.usmle.org/" rel="noopener">usmle.org</a> before your exam.</p>
+
+  <h2>What the Step 2 CK practice set contains</h2>
+  <p>Clinical vignettes with one best answer. Every question explains why the answer is right, why each other choice is wrong, and what to review next. The set covers:</p>
+  <ul>
+   <li>internal medicine;</li>
+   <li>surgery, emergency medicine and neurology;</li>
+   <li>pediatrics, obstetrics and gynecology, and psychiatry;</li>
+   <li>ethics, biostatistics and prevention. These carry the label &ldquo;IMG focus&rdquo;, because they depend on U.S. practice and law and are the areas international graduates most often report as weak.</li>
+  </ul>
+  <h3>Block 1, written by a physician</h3>
+  <p>&ldquo;Block 1&rdquo; is a set of vignettes written by a practicing U.S. emergency physician (<span data-tbe-file="step2ck-block1.json">the app shows how many questions</span>). You can take it as one block, in its original order: choose &ldquo;Step 2 CK: Block 1&rdquo; under &ldquo;Question set&rdquo; when you build a test, or use the Block 1 quick start on the app's home screen. Like every question here, these stay marked as drafts until their review is finished.</p>
+  <div class="tbe-sets" data-tbe-sets><p>The app lists the question sets and shows how many questions each one has.</p></div>
+
+  <h2>How to use it</h2>
+  <ol>
+   <li><strong>Start with 10 questions.</strong> The first test has no clock. After each answer you see the explanation.</li>
+   <li><strong>Read every explanation.</strong> Also for the questions you got right. Mark how sure you were, so the app can show where you are certain but wrong.</li>
+   <li><strong>Then build timed blocks.</strong> Twenty questions in 30 minutes is one block at exam length. Because this examination is scored, practise at exam pace well before your date, and come back for the reviews that are due.</li>
+  </ol>
+
+  <h2>What to know before you rely on it</h2>
+  <ul>
+   <li><strong>Free, with no account.</strong> There is nothing to sign up for and no paid tier.</li>
+   <li><strong>Your progress is saved in this browser only.</strong> It stays on this device. Clearing the browser data removes it, so export a backup file from Settings from time to time.</li>
+   <li><strong>The questions are drafts until a physician has reviewed them.</strong> Each question shows its status. If something looks wrong, check it against a current reference.</li>
+   <li><strong>No score and no pass prediction.</strong> The tool shows how often you were right, as a range. It does not estimate a USMLE score or your chance of passing.</li>
+   <li><strong>Not official.</strong> This tool is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. The questions are original. None is copied or recalled from a real examination.</li>
+   <li><strong>For study only.</strong> It is not medical advice.</li>
+  </ul>
+
+  <h2>The other exams, and the rest of the road</h2>
+  <nav class="tbq-exams" aria-label="Exam pages"><a href="../step-1/">Step 1</a> <a href="../step-2-ck/" aria-current="page">Step 2 CK</a> <a href="../step-3/">Step 3</a></nav>
+  <p><a href="/IMG/practice/?step=step2ck">Open the practice app</a> for your tests, your performance and your study plan. The <a href="/IMG/">IMG roadmap</a> covers the rest: ECFMG Certification, U.S. clinical experience, the Match and visas.</p>
+</main>
+
+<footer class="tbq-foot"><p>TebScribe USMLE Practice is for study only and is not medical advice. Not affiliated with or endorsed by the USMLE program, NBME or FSMB. <a href="/IMG/">IMG roadmap</a> · <a href="/IMG/practice/">USMLE practice</a> · <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+</body>
+</html>

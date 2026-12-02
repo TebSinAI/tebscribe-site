@@ -11,3 +11,8 @@
 *.bak
 *.pem
 *.key
+
+# Review service (Cloudflare Worker): local installs and secrets never go in the repo
+node_modules/
+.dev.vars
+.wrangler/

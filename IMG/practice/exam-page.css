@@ -1,0 +1,15 @@
+/* exam-page.css — the three static exam pages (step-1/, step-2-ck/, step-3/). Loads after practice.css and only
+ * adds what those pages need. No app chrome here: no tab bar, so nothing is reserved at the bottom. */
+html.tbe{--tbq-bottom:0px}
+.tbe-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.tbe-actions .tbq-btn{flex:1 1 14rem}
+.tbe-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.75rem;margin:0}
+.tbe-facts>div{background:var(--tbq-panel);border:1px solid var(--tbq-line);border-radius:var(--tbq-radius);padding:.8rem .9rem}
+.tbe-facts dt{font-size:var(--tbq-fs-sm);color:var(--tbq-fg2)}
+.tbe-facts dd{margin:0;font-size:var(--tbq-fs-lg);font-weight:700;line-height:1.3}
+.tbe-facts dd small{display:block;font-size:var(--tbq-fs-sm);font-weight:400;color:var(--tbq-fg2)}
+.tbe h3{font-size:var(--tbq-fs-md);line-height:1.35;font-weight:700;margin-block-start:1.25rem}
+.tbe ol{padding-inline-start:1.4em}
+.tbe .tbq-banner{display:block}
+.tbe-sets{font-size:var(--tbq-fs-sm);color:var(--tbq-fg2)}
+@media print{.tbe-actions,.tbq-exams{display:none!important}}

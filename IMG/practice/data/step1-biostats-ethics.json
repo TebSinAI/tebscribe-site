@@ -1,0 +1,1678 @@
+[
+  {
+    "id": "s1-be-001",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Predictive values from a 2x2 table",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "diagnostic-tests",
+      "two-by-two-table",
+      "predictive-values"
+    ],
+    "stem": "Investigators evaluate a new rapid antigen test for influenza in 1,000 adults who come to an urgent care clinic with fever and cough during the winter. Every participant has both the rapid test and a polymerase chain reaction (PCR) assay, which is used as the reference standard. The results are shown in the table.",
+    "table": {
+      "caption": "Rapid antigen test compared with PCR (reference standard)",
+      "headers": [
+        "Rapid test result",
+        "PCR positive",
+        "PCR negative",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Positive",
+          "160",
+          "80",
+          "240"
+        ],
+        [
+          "Negative",
+          "40",
+          "720",
+          "760"
+        ],
+        [
+          "Total",
+          "200",
+          "800",
+          "1,000"
+        ]
+      ]
+    },
+    "lead": "In this population, which of the following is the probability that a patient with a positive rapid test truly has influenza?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "67%"
+      },
+      {
+        "id": "B",
+        "text": "80%"
+      },
+      {
+        "id": "C",
+        "text": "88%"
+      },
+      {
+        "id": "D",
+        "text": "90%"
+      },
+      {
+        "id": "E",
+        "text": "95%"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the ability to read a 2x2 table and tell positive predictive value apart from sensitivity, specificity, accuracy and negative predictive value.",
+      "correct": "The question asks: given a positive test, how likely is disease? That is the positive predictive value (PPV). Step 1: find the row that matches the condition you are given. 'Given a positive test' means you work only in the Positive row, which has 240 people. Step 2: find the people in that row who have the disease: 160 true positives. Step 3: divide. PPV = true positives / all positives = 160 / (160 + 80) = 160 / 240 = 0.667, or 67%. The method that prevents mistakes: predictive values are read across a row (the denominator is everyone with that test result); sensitivity and specificity are read down a column (the denominator is everyone with that true disease status).",
+      "distractors": {
+        "B": "80% is the sensitivity: of the 200 people who truly have influenza (PCR-positive column), 160 test positive, 160/200 = 80%. It would be the answer if the question asked how often the test detects disease when disease is present.",
+        "C": "88% is the overall accuracy: all correct results divided by everyone tested, (160 + 720) / 1,000 = 88%. It would be the answer if asked what proportion of all results were correct.",
+        "D": "90% is the specificity: of the 800 people without influenza (PCR-negative column), 720 test negative, 720/800 = 90%. It would be the answer if asked how often the test is negative in people without disease.",
+        "E": "95% is the negative predictive value: of the 760 people with a negative test (Negative row), 720 truly do not have influenza, 720/760 = 94.7%. It would be the answer if asked how far a negative result can be trusted."
+      },
+      "pearl": "Predictive values go across the row and change with prevalence; sensitivity and specificity go down the column and do not.",
+      "imgNote": "On the exam the table may be drawn with disease status in the rows instead of the columns. Do not memorize cell letters (a, b, c, d); label each cell TP, FP, FN or TN yourself before calculating.",
+      "highYield": [
+        "PPV = TP / (TP + FP): the chance that a person with a positive test truly has the disease (160 / 240 = 67% here).",
+        "Predictive values are read across a row: the denominator is everyone with that test result.",
+        "Sensitivity = TP / (TP + FN) and specificity = TN / (TN + FP) are read down a column: the denominator is everyone with that true disease status.",
+        "NPV = TN / (TN + FN); accuracy = (TP + TN) / everyone tested.",
+        "Higher prevalence raises PPV and lowers NPV; sensitivity and specificity stay the same."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "You can only look along your own row",
+        "meaning": "Picture yourself holding your test result: predictive values start from the test result (a row). Sensitivity and specificity start from the true disease status (a column)."
+      }
+    },
+    "glossary": [
+      {
+        "term": "urgent care clinic",
+        "plain": "A walk-in clinic for problems that need same-day attention but are not emergencies; common in the U.S. health system."
+      }
+    ],
+    "refs": [
+      "Review: diagnostic test evaluation, sensitivity, specificity, positive and negative predictive value"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-002",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Likelihood ratio and post-test probability",
+    "difficulty": 3,
+    "tags": [
+      "img-focus",
+      "diagnostic-tests",
+      "likelihood-ratio",
+      "bayes"
+    ],
+    "stem": "A 58-year-old man comes to the office because of 2 months of chest discomfort that sometimes occurs when he climbs stairs. After the history and examination, the physician estimates that his probability of obstructive coronary artery disease is 20%. The physician orders a noninvasive imaging test that has a sensitivity of 90% and a specificity of 80% for obstructive coronary artery disease. The test result is positive.",
+    "lead": "Which of the following is closest to the probability that this patient has obstructive coronary artery disease?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3%"
+      },
+      {
+        "id": "B",
+        "text": "20%"
+      },
+      {
+        "id": "C",
+        "text": "53%"
+      },
+      {
+        "id": "D",
+        "text": "80%"
+      },
+      {
+        "id": "E",
+        "text": "90%"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests conversion of a pretest probability into a post-test probability using the positive likelihood ratio (or, equivalently, a hypothetical 2x2 table).",
+      "correct": "Method 1 (likelihood ratio). Step 1: positive likelihood ratio (LR+) = sensitivity / (1 - specificity) = 0.90 / 0.20 = 4.5. Step 2: convert pretest probability to odds: odds = p / (1 - p) = 0.20 / 0.80 = 0.25. Step 3: post-test odds = pretest odds x LR+ = 0.25 x 4.5 = 1.125. Step 4: convert back to probability: odds / (1 + odds) = 1.125 / 2.125 = 0.53, or 53%.\n\nMethod 2 (check with a made-up population of 1,000 similar patients). 20% have disease = 200; 90% of them test positive = 180 true positives. 800 do not have disease; 20% of them test positive = 160 false positives. Probability of disease given a positive test = 180 / (180 + 160) = 180 / 340 = 53%. Both methods agree. If you forget the odds formula, the 1,000-patient table always works.",
+      "distractors": {
+        "A": "3% is the probability of disease after a NEGATIVE result: LR- = (1 - sensitivity) / specificity = 0.10 / 0.80 = 0.125; post-test odds = 0.25 x 0.125 = 0.031; probability = 0.031 / 1.031 = 3%. It would be correct if the test had been negative.",
+        "B": "20% is the pretest probability. It would stay unchanged only if the test carried no information (a likelihood ratio of 1).",
+        "D": "80% is the specificity, a property of the test in people without disease. It is not the probability of disease in this patient.",
+        "E": "90% is the sensitivity. It is also the result of the common error of multiplying the pretest probability directly by the likelihood ratio (0.20 x 4.5 = 0.90). Likelihood ratios multiply odds, not probabilities."
+      },
+      "pearl": "LR+ = sensitivity / (1 - specificity); LR- = (1 - sensitivity) / specificity. Likelihood ratios multiply odds, so convert probability to odds first and back again at the end.",
+      "highYield": [
+        "Post-test odds = pretest odds x likelihood ratio; then convert back: probability = odds / (1 + odds).",
+        "Odds = p / (1 - p): a pretest probability of 20% is odds of 0.25.",
+        "Here LR+ = 0.90 / (1 - 0.80) = 4.5, so post-test odds = 0.25 x 4.5 = 1.125, which is a probability of 53%.",
+        "Trap: multiplying a probability by the LR (0.20 x 4.5 = 0.90) is wrong; likelihood ratios act on odds only.",
+        "Check without formulas: a table of 1,000 patients gives 180 true positives and 160 false positives, 180 / 340 = 53%."
+      ]
+    },
+    "refs": [
+      "Review: likelihood ratios, pretest and post-test probability, odds versus probability"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-003",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Odds ratio in a case-control study",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "odds-ratio",
+      "case-control",
+      "measures-of-association"
+    ],
+    "stem": "Investigators study the association between occupational exposure to aromatic amine dyes and bladder cancer. From a regional cancer registry they identify 100 patients with newly diagnosed bladder cancer. They also select 100 people of similar age and sex from the same region who do not have bladder cancer. All participants are interviewed about their work history. Sixty of the patients with bladder cancer and 30 of the people without bladder cancer report past occupational exposure to the dyes.",
+    "lead": "Which of the following is the most appropriate estimate of the strength of the association between dye exposure and bladder cancer in this study?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0.29"
+      },
+      {
+        "id": "B",
+        "text": "0.50"
+      },
+      {
+        "id": "C",
+        "text": "1.8"
+      },
+      {
+        "id": "D",
+        "text": "2.0"
+      },
+      {
+        "id": "E",
+        "text": "3.5"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests recognition of a case-control design and calculation of the odds ratio, the measure of association that design yields.",
+      "correct": "Step 1: identify the design. Participants were chosen by outcome (cancer or no cancer) and then asked about past exposure. That is a case-control study. Because the investigators fixed the numbers of cases and controls (100 each), the study cannot give the risk of cancer in exposed or unexposed people, so a relative risk cannot be calculated. The correct measure is the odds ratio (OR).\n\nStep 2: build the table. Cases: 60 exposed, 40 unexposed. Controls: 30 exposed, 70 unexposed.\n\nStep 3: OR = odds of exposure in cases / odds of exposure in controls = (60/40) / (30/70) = 1.5 / 0.43 = 3.5. The cross-product shortcut gives the same result: (60 x 70) / (40 x 30) = 4,200 / 1,200 = 3.5. People with bladder cancer had 3.5 times the odds of past dye exposure.",
+      "distractors": {
+        "A": "0.29 is the inverse of the correct odds ratio (1,200 / 4,200), obtained by multiplying the wrong diagonal. It would be correct only if the exposure were being described as protective with the table reversed.",
+        "B": "0.50 is 30/60, the number of exposed controls divided by the number of exposed cases. This compares raw counts and is not a measure of association.",
+        "C": "1.8 comes from treating the table like a cohort study: (60/90) / (40/110) = 0.67 / 0.36 = 1.8. A relative risk requires following exposed and unexposed groups forward to measure incidence. Here the 1:1 ratio of cases to controls was set by the investigators, so these 'risks' are meaningless.",
+        "D": "2.0 is the ratio of exposure proportions (60% of cases exposed / 30% of controls exposed). It is a ratio of proportions, not of odds, and is not the measure reported for a case-control study."
+      },
+      "pearl": "Case-control study: start with disease, look back for exposure, report an odds ratio = ad/bc. The odds ratio approximates the relative risk only when the disease is rare.",
+      "highYield": [
+        "Groups chosen by outcome (cases and controls), then asked about past exposure = case-control study -> odds ratio.",
+        "OR = ad / bc, with a = exposed cases, b = exposed controls, c = unexposed cases, d = unexposed controls: (60 x 70) / (30 x 40) = 3.5.",
+        "A relative risk cannot be calculated in a case-control study: the investigators fixed the number of cases, so incidence is unknown.",
+        "When the disease is rare, the odds ratio is a good estimate of the relative risk.",
+        "Multiplying the wrong diagonal gives the inverse (0.29); an OR below 1 would suggest a protective exposure."
+      ]
+    },
+    "refs": [
+      "Review: case-control studies, odds ratio versus relative risk, rare disease assumption"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-004",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Absolute risk reduction and number needed to treat",
+    "difficulty": 1,
+    "tags": [
+      "img-focus",
+      "number-needed-to-treat",
+      "risk-reduction",
+      "clinical-trials"
+    ],
+    "stem": "A randomized, double-blind trial compares a new lipid-lowering drug with placebo in 2,000 adults aged 50 to 70 years who have elevated LDL cholesterol and no history of cardiovascular disease. One thousand participants are assigned to each group and all are followed for 5 years. During follow-up, a first myocardial infarction occurs in 80 participants in the drug group and in 120 participants in the placebo group.",
+    "lead": "Based on these results, how many patients must be treated with the drug for 5 years to prevent one myocardial infarction?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "25"
+      },
+      {
+        "id": "E",
+        "text": "33"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests calculation of absolute risk reduction and number needed to treat from trial event counts, and the distinction from relative risk reduction.",
+      "correct": "Step 1: event rate in each group. Placebo (control event rate) = 120 / 1,000 = 0.12 (12%). Drug (experimental event rate) = 80 / 1,000 = 0.08 (8%). Step 2: absolute risk reduction (ARR) = control rate - treatment rate = 0.12 - 0.08 = 0.04 (4 percentage points). Step 3: number needed to treat (NNT) = 1 / ARR = 1 / 0.04 = 25. The ARR must be entered as a decimal (0.04), not as a percentage (4). Check: treating 1,000 people prevented 120 - 80 = 40 infarctions; 1,000 / 40 = 25 people treated for each infarction prevented.",
+      "distractors": {
+        "A": "4 is the absolute risk reduction expressed in percentage points (12% - 8%). The NNT is its reciprocal after converting to a decimal: 1 / 0.04.",
+        "B": "8 is the event rate in the drug group expressed as a percentage (80 / 1,000). It describes risk on treatment, not the benefit of treatment.",
+        "C": "12 is the event rate in the placebo group expressed as a percentage (120 / 1,000), the baseline risk.",
+        "E": "33 is the relative risk reduction in percent: ARR / control rate = 0.04 / 0.12 = 33% (equivalently 1 - relative risk, where relative risk = 0.08 / 0.12 = 0.67). It would be correct if the question asked by what proportion the drug lowers baseline risk."
+      },
+      "pearl": "NNT = 1 / ARR. Relative risk reduction sounds larger than absolute risk reduction (33% versus 4% here), which is why drug advertisements usually quote the relative figure.",
+      "highYield": [
+        "NNT = 1 / ARR, with ARR written as a decimal: 1 / 0.04 = 25.",
+        "ARR = control event rate - treatment event rate = 12% - 8% = 4 percentage points.",
+        "RRR = ARR / control event rate = 0.04 / 0.12 = 33%; also RRR = 1 - RR.",
+        "NNH = 1 / absolute risk increase; it is calculated the same way for harms.",
+        "Always give the NNT with its time frame: 25 patients treated for 5 years to prevent one MI."
+      ]
+    },
+    "glossary": [
+      {
+        "term": "LDL cholesterol",
+        "plain": "Low-density lipoprotein cholesterol, reported in mg/dL in the U.S. (divide by 38.7 for mmol/L)."
+      }
+    ],
+    "refs": [
+      "Review: absolute risk reduction, relative risk reduction, number needed to treat and number needed to harm"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-005",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Incidence versus prevalence",
+    "difficulty": 1,
+    "tags": [
+      "img-focus",
+      "incidence",
+      "prevalence",
+      "epidemiology"
+    ],
+    "stem": "A new oral tyrosine kinase inhibitor is introduced for chronic myeloid leukemia. The drug does not cure the disease and does not prevent it, but patients who take it daily live, on average, 15 years longer than patients did with the older treatment. The number of people who are newly diagnosed with chronic myeloid leukemia each year stays the same, and the size of the population is stable.",
+    "lead": "Ten years after the drug is introduced, which of the following changes in the incidence and prevalence of chronic myeloid leukemia is most likely?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Incidence unchanged; prevalence increased"
+      },
+      {
+        "id": "B",
+        "text": "Incidence unchanged; prevalence decreased"
+      },
+      {
+        "id": "C",
+        "text": "Incidence increased; prevalence increased"
+      },
+      {
+        "id": "D",
+        "text": "Incidence decreased; prevalence decreased"
+      },
+      {
+        "id": "E",
+        "text": "Incidence decreased; prevalence unchanged"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the relationship between incidence, prevalence and disease duration when a treatment prolongs survival without curing disease.",
+      "correct": "Step 1: define the terms. Incidence = new cases in a time period / people at risk. Prevalence = all existing cases at one point in time / total population. Step 2: connect them. In a steady state, prevalence is approximately incidence x average duration of disease. Step 3: apply the stem. The drug neither prevents nor cures the disease, and the number of new diagnoses per year is the same, so incidence is unchanged. Patients now live much longer with the disease, so duration increases. Cases enter the pool of existing cases at the same rate but leave it (by death) more slowly, so the pool grows: prevalence increases.",
+      "distractors": {
+        "B": "Prevalence would decrease with unchanged incidence if the disease became shorter: for example, a curative treatment (patients leave the pool by recovery) or a more rapidly fatal course.",
+        "C": "Both would increase if more new cases were occurring or being detected, for example after a new exposure or a new screening program. The stem states that new diagnoses are stable.",
+        "D": "Both would decrease after effective primary prevention, such as a vaccine or removal of a risk factor, which lowers new cases and eventually the number of existing cases.",
+        "E": "Incidence does not fall, because the drug does not prevent disease. Unchanged prevalence with falling incidence would require a matching increase in duration, which is not what is described."
+      },
+      "pearl": "Prevalence = incidence x duration. Treatments that prolong life without curing raise prevalence; cures and rapidly fatal diseases lower it; only prevention lowers incidence.",
+      "highYield": [
+        "Prevalence = incidence x average duration of disease (in a steady state).",
+        "A treatment that prolongs life without curing: incidence unchanged, prevalence increased.",
+        "A cure, or a disease that kills faster, shortens duration: prevalence falls while incidence is unchanged.",
+        "Only prevention (vaccine, removing a risk factor) lowers incidence.",
+        "Incidence = new cases in a period / people at risk; prevalence = all existing cases at one time / total population."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "classic",
+        "text": "The prevalence bathtub",
+        "meaning": "Picture a bathtub: the tap is incidence (new cases), the water in the tub is prevalence (existing cases), and the drain is cure or death.",
+        "note": "A slower drain (longer survival) fills the tub even when the tap is unchanged."
+      }
+    },
+    "refs": [
+      "Review: incidence, prevalence, and the effect of survival, cure and prevention on each"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-006",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Identifying study design: retrospective cohort",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "study-design",
+      "cohort-study",
+      "relative-risk"
+    ],
+    "stem": "In 2024, investigators want to know whether long-term exposure to an industrial solvent causes chronic kidney disease. They obtain the 1995 employment records of a large factory and use job assignments to classify 400 workers as exposed to the solvent and 800 workers as unexposed. None had kidney disease in 1995. The investigators then review the medical records of all 1,200 workers from 1995 through 2023. Chronic kidney disease developed in 40 of the exposed workers and in 40 of the unexposed workers.",
+    "lead": "Which of the following best describes this study design?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Case-control study"
+      },
+      {
+        "id": "B",
+        "text": "Cross-sectional study"
+      },
+      {
+        "id": "C",
+        "text": "Prospective cohort study"
+      },
+      {
+        "id": "D",
+        "text": "Randomized controlled trial"
+      },
+      {
+        "id": "E",
+        "text": "Retrospective cohort study"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests recognition of a retrospective (historical) cohort study and the measure of association it yields.",
+      "correct": "Ask two questions. First, how were participants grouped? By exposure (solvent or no solvent), with everyone free of disease at the start. Grouping by exposure and following for the outcome defines a cohort study. Second, when did the events happen relative to the start of the research? The exposure and the outcomes had already occurred when the investigators began in 2024; they reconstructed the cohort from existing records. That makes it retrospective.\n\nBecause a cohort study measures incidence in each group, it yields a relative risk: risk in exposed = 40 / 400 = 10%; risk in unexposed = 40 / 800 = 5%; relative risk = 10% / 5% = 2.0. Note that the equal number of cases (40 and 40) does not mean equal risk; the denominators differ.",
+      "distractors": {
+        "A": "A case-control study starts with people who have the disease and people who do not, then looks back for exposure, and yields an odds ratio. Both it and this study look into the past, but here the groups were defined by exposure, not by disease.",
+        "B": "A cross-sectional study measures exposure and disease at the same single point in time (a snapshot) and yields prevalence. It cannot show that exposure came before disease.",
+        "C": "A prospective cohort also groups by exposure, but the investigators enroll participants now and follow them into the future for outcomes that have not yet happened. It would be correct if the study had been started in 1995.",
+        "D": "In a randomized controlled trial the investigators assign the exposure at random. Here the exposure came from job assignment and was only observed, so the study is observational."
+      },
+      "pearl": "Grouped by exposure = cohort (relative risk). Grouped by outcome = case-control (odds ratio). One snapshot = cross-sectional (prevalence). Investigator assigns exposure = trial.",
+      "highYield": [
+        "Grouped by exposure, all free of disease at the start, then followed for the outcome = cohort study -> relative risk.",
+        "Retrospective cohort: exposure and outcome had already happened when the research began; the cohort is rebuilt from records.",
+        "Prospective cohort: participants are enrolled now and followed forward for outcomes that have not happened yet.",
+        "Case-control also looks into the past, but it starts from disease status and gives an odds ratio.",
+        "Equal case counts do not mean equal risk: RR = (40 / 400) / (40 / 800) = 10% / 5% = 2.0."
+      ]
+    },
+    "refs": [
+      "Review: observational study designs and the measure each yields (relative risk, odds ratio, prevalence)"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-007",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Lead-time bias in screening",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "bias",
+      "screening",
+      "lead-time-bias"
+    ],
+    "stem": "A health system reports that a new imaging test for pancreatic cancer improves outcomes. Among patients whose cancer was found by screening, the average survival after diagnosis was 30 months. Among patients whose cancer was diagnosed after symptoms developed, the average survival after diagnosis was 12 months. Screen-detected and symptom-detected tumors had the same histologic grade and growth rate. The average age at death from pancreatic cancer was 68 years in both groups, and the pancreatic cancer death rate in the population did not change after screening began.",
+    "lead": "Which of the following best explains the longer survival in the screened group?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Confounding"
+      },
+      {
+        "id": "B",
+        "text": "Lead-time bias"
+      },
+      {
+        "id": "C",
+        "text": "Length-time bias"
+      },
+      {
+        "id": "D",
+        "text": "Recall bias"
+      },
+      {
+        "id": "E",
+        "text": "Selection bias"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests recognition of lead-time bias: earlier diagnosis lengthens measured survival without changing when the patient dies.",
+      "correct": "Survival time is measured from diagnosis to death. Screening moved the starting point (diagnosis) earlier by about 18 months, but the end point did not move: patients died at the same average age (68 years) and the population death rate was unchanged. Method: when a screening test appears to lengthen survival, check whether a measure that does not depend on the date of diagnosis has improved, such as the disease-specific mortality rate or age at death. If it has not, the extra 'survival' is only the lead time during which the patient knew about the disease. The stem also states that tumor grade and growth rate were the same in both groups, which removes length-time bias as the explanation.",
+      "distractors": {
+        "A": "Confounding means a third factor related to both screening and survival explains the difference, for example if screened patients were younger and healthier. That would be expected to change age at death, which is identical here.",
+        "C": "Length-time bias occurs because periodic screening preferentially finds slow-growing tumors, which stay in the detectable symptom-free phase longer and have a better prognosis anyway. It would be the answer if screen-detected tumors were lower grade or slower growing; the stem says they were not.",
+        "D": "Recall bias is inaccurate memory of past exposures that differs between people with and without disease, typically in case-control studies using interviews. No exposure is being recalled here.",
+        "E": "Selection bias arises when the people studied differ systematically from the target population, for example when health-conscious volunteers choose screening. It does not explain a longer survival with an identical age at death."
+      },
+      "pearl": "A screening test is shown to work by a fall in disease-specific mortality, not by longer survival from diagnosis. Lead-time bias: earlier start of the clock. Length-time bias: slower tumors caught.",
+      "highYield": [
+        "Lead-time bias: screening moves the date of diagnosis earlier, so survival from diagnosis looks longer even when death comes at the same time.",
+        "To test a screening program, look at disease-specific mortality or age at death, not survival from diagnosis.",
+        "Length-time bias: periodic screening preferentially finds slow-growing tumors that have a better prognosis anyway.",
+        "Same tumor grade and growth rate in both groups rules out length-time bias; same age at death points to lead-time bias.",
+        "A randomized trial that compares disease-specific mortality avoids both biases."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Earlier stopwatch, same finish line",
+        "meaning": "Screening starts the survival stopwatch earlier (diagnosis), but the finish line (death) does not move, so measured survival looks longer without any real benefit."
+      }
+    },
+    "refs": [
+      "Review: biases in screening studies (lead-time, length-time, volunteer bias) and how mortality rates avoid them"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-008",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Effect modification versus confounding",
+    "difficulty": 3,
+    "tags": [
+      "img-focus",
+      "bias",
+      "effect-modification",
+      "confounding",
+      "stratified-analysis"
+    ],
+    "stem": "A cohort study follows 60,000 women aged 18 to 40 years to examine the association between use of an estrogen-containing oral contraceptive and venous thromboembolism. Overall, users have 2.5 times the risk of nonusers. The investigators then repeat the analysis separately in women with and without the factor V Leiden mutation. Among carriers of the mutation, the relative risk for users compared with nonusers is 7.0. Among noncarriers, it is 1.6. Carriers of the mutation were equally common among users and nonusers, and the results are statistically significant in each group.",
+    "lead": "Which of the following best describes the role of the factor V Leiden mutation in this study?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Confounding"
+      },
+      {
+        "id": "B",
+        "text": "Effect modification"
+      },
+      {
+        "id": "C",
+        "text": "Observer bias"
+      },
+      {
+        "id": "D",
+        "text": "Recall bias"
+      },
+      {
+        "id": "E",
+        "text": "Selection bias"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests use of stratified analysis to distinguish effect modification (interaction) from confounding.",
+      "correct": "Method: stratify by the third variable and compare the stratum-specific results with each other and with the overall (crude) result. If the strata give clearly different measures of association from each other, the third variable changes the size of the exposure's effect: effect modification. Here the relative risk is 7.0 in carriers and 1.6 in noncarriers (illustrative numbers for this teaching scenario, not published estimates), so the contraceptive raises clot risk far more in women with the mutation. If instead the strata had given similar results to each other but different from the crude value (for example crude 2.5, both strata 1.0), the third variable would be a confounder. A confounder must also be associated with the exposure; the stem states that carriers were equally common among users and nonusers, so the mutation cannot be confounding the association. Effect modification is a real biologic finding to be reported, not an error to be removed.",
+      "distractors": {
+        "A": "A confounder is associated with both exposure and outcome and distorts the crude association; after stratification the stratum-specific relative risks are similar to each other and differ from the crude value. Here the strata differ sharply and the mutation is not associated with contraceptive use.",
+        "C": "Observer bias occurs when the person measuring the outcome knows the exposure status and is influenced by it. It is prevented by blinding and has nothing to do with different results across strata.",
+        "D": "Recall bias is differential accuracy of remembered exposure between people with and without disease, mainly in case-control studies. This is a cohort study and the mutation is determined by a laboratory test.",
+        "E": "Selection bias results from non-random enrollment or loss to follow-up that makes the study groups unrepresentative. It would not produce a consistent difference in relative risk between genetic subgroups."
+      },
+      "pearl": "After stratifying: strata differ from each other = effect modification (report each separately). Strata agree with each other but not with the crude value = confounding (report the adjusted value).",
+      "highYield": [
+        "After stratifying: stratum results clearly different from each other = effect modification (interaction); report each stratum.",
+        "Stratum results similar to each other but different from the crude result = confounding; report the adjusted estimate.",
+        "A confounder must be associated with both the exposure and the outcome; if it is not linked to the exposure, it cannot confound.",
+        "Effect modification is a real biologic finding to report, not a bias to remove.",
+        "Confounding is controlled by randomization in the design, or by stratification, matching or multivariable adjustment."
+      ]
+    },
+    "refs": [
+      "Review: confounding, effect modification (interaction) and stratified analysis"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-009",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Type II error and statistical power",
+    "difficulty": 1,
+    "tags": [
+      "img-focus",
+      "hypothesis-testing",
+      "power",
+      "type-ii-error"
+    ],
+    "stem": "Investigators design a randomized trial comparing a new antihypertensive drug with placebo. The null hypothesis is that there is no difference in mean systolic blood pressure between the groups after 12 weeks. They calculate the sample size so that the trial has a significance level (alpha) of 0.05 and a power of 80% to detect a true difference of 10 mm Hg. Assume that the drug truly lowers systolic blood pressure by 10 mm Hg more than placebo.",
+    "lead": "Which of the following is the probability that this trial will fail to show a statistically significant difference between the groups?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "5%"
+      },
+      {
+        "id": "B",
+        "text": "20%"
+      },
+      {
+        "id": "C",
+        "text": "80%"
+      },
+      {
+        "id": "D",
+        "text": "95%"
+      },
+      {
+        "id": "E",
+        "text": "It cannot be determined without the sample size"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the definitions of type I error (alpha), type II error (beta) and power, and the relationship power = 1 - beta.",
+      "correct": "Step 1: decide which situation you are in. The stem says a true difference exists, so the null hypothesis is false. Step 2: list what can happen when the null is false. Either the trial correctly detects the difference (the probability of this is the power) or it misses it (a type II error, probability beta). These two must add to 100%. Step 3: calculate. Power = 1 - beta, so beta = 1 - 0.80 = 0.20. There is a 20% chance that the trial will fail to reject the null hypothesis even though the drug works: a false-negative study.",
+      "distractors": {
+        "A": "5% is alpha, the probability of a type I error: concluding that a difference exists when in truth there is none. It applies only when the null hypothesis is true, which is not the situation described.",
+        "C": "80% is the power: the probability that the trial WILL detect the true difference. The question asks for the probability that it will not.",
+        "D": "95% is 1 - alpha, the probability of correctly finding no difference when no difference exists. It again applies only when the null hypothesis is true.",
+        "E": "The sample size was already used to set the power at 80%. Once power is stated, beta follows directly. Sample size would be needed only if the power had not been given."
+      },
+      "pearl": "Type I error (alpha): seeing an effect that is not there. Type II error (beta): missing an effect that is there. Power = 1 - beta, and rises with larger sample size, larger effect size and less variability.",
+      "highYield": [
+        "Power = 1 - beta: with 80% power, there is a 20% chance (beta) of missing a true effect.",
+        "Type II error (beta) = false negative: failing to reject a null hypothesis that is false.",
+        "Type I error (alpha) = false positive: rejecting a null hypothesis that is true; usually set at 0.05.",
+        "Alpha and 1 - alpha apply only when the null is true; beta and power apply only when the null is false.",
+        "To raise power: enroll more patients, look for a larger effect, or reduce variability in the measurements."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "classic",
+        "text": "The boy who cried wolf",
+        "meaning": "First the villagers believed in a wolf that was not there (type I error, false positive). Later they ignored a wolf that was real (type II error, false negative)."
+      }
+    },
+    "refs": [
+      "Review: null hypothesis, alpha, beta, power and the determinants of sample size"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-010",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Hazard ratio, survival curves and confidence intervals",
+    "difficulty": 3,
+    "tags": [
+      "img-focus",
+      "survival-analysis",
+      "hazard-ratio",
+      "confidence-interval",
+      "p-value"
+    ],
+    "stem": "A randomized trial assigns 1,200 patients with heart failure and reduced ejection fraction to a new drug or placebo in addition to standard therapy. Median follow-up is 3 years. Kaplan-Meier survival curves for the two groups separate within the first 6 months and remain apart for the rest of the trial, with the curve for the drug group above the curve for the placebo group. For death from any cause, the hazard ratio for drug compared with placebo is 0.70 (95% confidence interval, 0.55 to 0.89). For stroke, the hazard ratio is 0.85 (95% confidence interval, 0.65 to 1.11).",
+    "lead": "Which of the following conclusions is best supported by these results?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The drug prevented death in 30% of the patients who received it"
+      },
+      {
+        "id": "B",
+        "text": "The drug significantly reduced both the rate of death and the rate of stroke"
+      },
+      {
+        "id": "C",
+        "text": "Median survival was 30% longer in the drug group than in the placebo group"
+      },
+      {
+        "id": "D",
+        "text": "The drug significantly reduced the rate of death but not the rate of stroke"
+      },
+      {
+        "id": "E",
+        "text": "The p-value for the difference in death from any cause is greater than 0.05"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests interpretation of a hazard ratio from a survival analysis and the use of the 95% confidence interval to judge statistical significance.",
+      "correct": "Step 1: what a hazard ratio means. In a survival analysis the hazard is the rate at which the event occurs, at any moment, among patients who have not yet had it. A hazard ratio of 0.70 means that throughout follow-up, patients on the drug died at 70% of the rate of patients on placebo: a 30% relative reduction in the rate of death. A hazard ratio of 1.0 means no difference.\n\nStep 2: use the confidence interval. For any ratio (hazard ratio, relative risk, odds ratio) the 'no effect' value is 1. If the 95% confidence interval excludes 1, the result is statistically significant at alpha = 0.05 (p less than 0.05). If it includes 1, it is not. Death: 0.55 to 0.89 lies entirely below 1, so it is significant. Stroke: 0.65 to 1.11 crosses 1, so it is not significant, even though the point estimate (0.85) favors the drug.",
+      "distractors": {
+        "A": "This confuses a relative reduction in the rate of death with an absolute reduction in the proportion of patients who die. The absolute reduction depends on the baseline death rate, which is not given; if 20% of placebo patients died, the absolute reduction would be only about 6 percentage points.",
+        "B": "This would be correct if both confidence intervals excluded 1. The interval for stroke (0.65 to 1.11) includes 1, so a true hazard ratio of 1 (no effect) is compatible with the data.",
+        "C": "A hazard ratio compares event rates over the whole follow-up; it is not a ratio of survival times. Median survival is read from the Kaplan-Meier curve at the point where 50% of patients remain alive, and was not reported.",
+        "E": "Because the 95% confidence interval for death (0.55 to 0.89) excludes 1, the p-value must be less than 0.05. A p-value above 0.05 would go with an interval that includes 1, as for stroke."
+      },
+      "pearl": "For ratios the null value is 1; for differences (such as a difference in means) the null value is 0. A 95% confidence interval that excludes the null value means p is less than 0.05.",
+      "imgNote": "Exam items and U.S. journal abstracts often give only the confidence interval and expect you to infer significance. Also expect a Kaplan-Meier (survival curve) figure: the vertical distance between curves at a time point is the absolute difference in survival at that time, and the median survival is where a curve crosses 50%.",
+      "highYield": [
+        "Hazard ratio 0.70 = the event rate is 30% lower in the treated group throughout follow-up; it is a relative, not an absolute, reduction.",
+        "For a ratio, a 95% CI that excludes 1 means p < 0.05; a CI that includes 1 means p > 0.05.",
+        "A point estimate that favors the drug (HR 0.85) is not significant if its CI crosses 1 (0.65 to 1.11).",
+        "The absolute risk reduction needs the baseline event rate; a hazard ratio alone cannot give it.",
+        "Median survival is read from the Kaplan-Meier curve where 50% remain event-free; it is not the same as the hazard ratio."
+      ]
+    },
+    "refs": [
+      "Review: survival analysis, hazard ratio, reading Kaplan-Meier curves, confidence intervals and p-values"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-011",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Choosing a statistical test",
+    "difficulty": 1,
+    "tags": [
+      "img-focus",
+      "statistical-tests",
+      "anova"
+    ],
+    "stem": "Investigators randomly assign 240 adults with hypercholesterolemia to one of three diets: low-fat, low-carbohydrate, or Mediterranean. Each group has 80 participants. After 6 months, serum LDL cholesterol concentration is measured in every participant and recorded in mg/dL. The values are approximately normally distributed in each group. The investigators want to know whether the mean LDL cholesterol concentration at 6 months differs among the three diet groups.",
+    "lead": "Which of the following statistical tests is most appropriate for this comparison?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Analysis of variance"
+      },
+      {
+        "id": "B",
+        "text": "Chi-square test"
+      },
+      {
+        "id": "C",
+        "text": "Paired t-test"
+      },
+      {
+        "id": "D",
+        "text": "Pearson correlation coefficient"
+      },
+      {
+        "id": "E",
+        "text": "Two-sample t-test"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests selection of a statistical test from the type of outcome variable and the number of groups being compared.",
+      "correct": "Method: answer two questions. (1) What kind of variable is the outcome? LDL cholesterol in mg/dL is a continuous (numerical) variable summarized by a mean. (2) How many groups are compared, and are they independent? Three independent groups. Comparing the means of three or more independent groups calls for analysis of variance (ANOVA). ANOVA tests whether at least one group mean differs from the others in a single test. Running three separate t-tests (A versus B, A versus C, B versus C) is wrong because each test carries a 5% chance of a type I error and the chances accumulate.",
+      "distractors": {
+        "B": "The chi-square test compares proportions of a categorical outcome between groups. It would be correct if the outcome were 'LDL at goal: yes or no' in each diet group.",
+        "C": "The paired t-test compares two means from the same participants measured twice (or from matched pairs). It would be correct for comparing each participant's LDL before and after one diet.",
+        "D": "The Pearson correlation coefficient measures the strength of the linear relationship between two continuous variables. It would be correct for relating LDL concentration to daily grams of saturated fat.",
+        "E": "The two-sample (independent) t-test compares the means of exactly two independent groups. It would be correct if only two diets were studied."
+      },
+      "pearl": "Means of 2 groups: t-test (paired if the same people). Means of 3 or more groups: ANOVA. Proportions (categorical data): chi-square. Two continuous variables: correlation.",
+      "highYield": [
+        "Continuous outcome, means of 3 or more independent groups -> ANOVA.",
+        "Means of 2 independent groups -> two-sample t-test; same people measured twice or matched pairs -> paired t-test.",
+        "Categorical outcome (proportions, yes or no) -> chi-square test.",
+        "Linear relationship between two continuous variables -> Pearson correlation coefficient (r from -1 to +1).",
+        "Running many t-tests instead of one ANOVA raises the overall chance of a type I error."
+      ]
+    },
+    "glossary": [
+      {
+        "term": "LDL cholesterol",
+        "plain": "Low-density lipoprotein cholesterol, reported in mg/dL in the U.S. (divide by 38.7 for mmol/L)."
+      }
+    ],
+    "refs": [
+      "Review: choosing among t-test, ANOVA, chi-square and correlation by variable type and number of groups"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-012",
+    "step": "step1",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Normal distribution and standard deviations",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "normal-distribution",
+      "standard-deviation"
+    ],
+    "stem": "A public health department measures fasting serum total cholesterol in a random sample of 10,000 adults in a large city. The values follow a normal (Gaussian) distribution with a mean of 200 mg/dL (5.2 mmol/L) and a standard deviation of 20 mg/dL. The department wants to estimate how many adults have a total cholesterol concentration between 180 mg/dL and 240 mg/dL.",
+    "lead": "Which of the following is closest to the percentage of adults in the sample whose total cholesterol concentration falls within this range?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "47.5%"
+      },
+      {
+        "id": "B",
+        "text": "68%"
+      },
+      {
+        "id": "C",
+        "text": "81.5%"
+      },
+      {
+        "id": "D",
+        "text": "95%"
+      },
+      {
+        "id": "E",
+        "text": "97.5%"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests application of the 68-95-99.7 rule of the normal distribution to a range that is not symmetric around the mean.",
+      "correct": "Step 1: convert each limit to standard deviations (SD) from the mean. 180 = 200 - 20 = 1 SD below the mean. 240 = 200 + 40 = 2 SD above the mean. Step 2: recall the rule: about 68% of values lie within 1 SD of the mean, 95% within 2 SD, and 99.7% within 3 SD. Step 3: use symmetry and split each figure in half. From 1 SD below the mean to the mean: 68 / 2 = 34%. From the mean to 2 SD above: 95 / 2 = 47.5%. Step 4: add the two pieces: 34% + 47.5% = 81.5%, or about 8,150 of the 10,000 adults. Drawing the bell curve and shading the range prevents errors.",
+      "distractors": {
+        "A": "47.5% is only the upper piece, from the mean (200) to 2 SD above it (240). It leaves out the 34% of people between 180 and 200.",
+        "B": "68% is the proportion within 1 SD on both sides of the mean (180 to 220). It would be correct if the upper limit were 220 mg/dL.",
+        "D": "95% is the proportion within 2 SD on both sides of the mean (160 to 240). It would be correct if the lower limit were 160 mg/dL.",
+        "E": "97.5% is the proportion of all values below 240 mg/dL (50% below the mean plus 47.5%). It would be correct if there were no lower limit."
+      },
+      "pearl": "68-95-99.7: within 1, 2 and 3 SD of the mean. By symmetry, 16% lie above +1 SD and 2.5% lie above +2 SD.",
+      "highYield": [
+        "Normal distribution: about 68% of values lie within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD.",
+        "Convert each limit to SDs from the mean first: 180 = 1 SD below, 240 = 2 SD above.",
+        "Use symmetry for an uneven range: mean to 1 SD = 34%, mean to 2 SD = 47.5%; add the pieces (81.5%).",
+        "In a normal distribution, mean = median = mode.",
+        "Draw the bell curve and shade the range before you calculate."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "classic",
+        "text": "68-95-99.7",
+        "meaning": "The percentages of values that lie within 1, 2 and 3 standard deviations of the mean in a normal distribution.",
+        "note": "Halve each figure for one side of the mean: 34%, 47.5%, 49.85%."
+      }
+    },
+    "refs": [
+      "Review: normal distribution, standard deviation, the 68-95-99.7 rule"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-013",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Decision-making capacity and refusal of treatment",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "capacity",
+      "informed-consent",
+      "autonomy"
+    ],
+    "stem": "A 78-year-old man with mild Alzheimer disease is found to have a nonobstructing adenocarcinoma of the sigmoid colon with no evidence of metastasis. The surgeon recommends resection. The patient declines. He says, \"I know it is cancer, and I know the operation might cure it. Without it, the cancer will spread and I will probably die of it. My wife died after an operation, and I want to spend the time I have at home.\" He gives the same answer at two visits one week apart. His daughter says, \"He has dementia. I will sign the consent form for him.\"",
+    "lead": "Which of the following is the most appropriate action by the physician?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Ask the hospital ethics committee to make the decision"
+      },
+      {
+        "id": "B",
+        "text": "Obtain consent for the operation from the daughter"
+      },
+      {
+        "id": "C",
+        "text": "Petition a court to appoint a legal guardian"
+      },
+      {
+        "id": "D",
+        "text": "Respect the patient's refusal of the operation"
+      },
+      {
+        "id": "E",
+        "text": "Require a psychiatric evaluation before accepting his decision"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests assessment of decision-making capacity and the rule that a patient with capacity may refuse even life-saving treatment.",
+      "correct": "Method: check the four elements of decision-making capacity against the stem. (1) Understanding: he states the diagnosis and that surgery might cure it. (2) Appreciation: he applies the consequences to himself ('I will probably die of it'). (3) Reasoning: he gives a reason that fits his own values (his wife's death, wanting time at home). (4) Expressing a consistent choice: the same answer at two visits. All four are present, so he has capacity for this decision. A diagnosis of dementia does not by itself remove capacity; capacity is specific to the decision and is assessed by the treating physician. An adult with capacity may refuse any treatment, even when the physician and the family disagree. The physician should respect the refusal, keep the offer open, and continue to care for him.",
+      "distractors": {
+        "A": "An ethics committee advises when there is real uncertainty or conflict about what is ethically permissible. It does not make decisions for a patient who has capacity. Consultation would be reasonable if capacity were unclear or surrogates disagreed about an incapacitated patient.",
+        "B": "A surrogate decides only when the patient lacks capacity. It would be correct if he could not understand his situation or express a consistent choice.",
+        "C": "Guardianship is a court process for people who have been found legally incompetent and have no appropriate surrogate. It is not used to override a capable patient's choice.",
+        "E": "The treating physician can and should assess capacity. Psychiatric consultation helps when capacity is uncertain or a psychiatric illness may be distorting the decision; here the four elements are clearly met, and demanding more evaluation only because he disagrees with the recommendation is not appropriate."
+      },
+      "pearl": "Capacity = understand, appreciate, reason, express a choice. It is decision-specific and assessed by the clinician; competence is a legal status decided by a court. Disagreeing with the physician is not evidence of incapacity.",
+      "imgNote": "In many countries the family, especially adult children, makes major decisions for an older parent and the physician follows the family. In the U.S. the decision belongs to the patient if he has capacity; the family has no legal authority to consent for him or to override him, and the exam answer follows the patient.",
+      "highYield": [
+        "An adult with decision-making capacity may refuse any treatment, even life-saving treatment, and even if family disagrees.",
+        "Capacity has four parts: understands the facts, appreciates the consequences for self, reasons with own values, expresses a stable choice.",
+        "Dementia or another diagnosis does not by itself remove capacity; capacity is judged for each specific decision.",
+        "Capacity is a clinical judgment by the treating physician; competence is a legal status decided by a court.",
+        "Family members decide as surrogates only when the patient lacks capacity."
+      ]
+    },
+    "refs": [
+      "Review: elements of decision-making capacity, informed consent and informed refusal"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-014",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Minors and confidential care for STIs",
+    "difficulty": 1,
+    "tags": [
+      "img-focus",
+      "minors",
+      "confidentiality",
+      "consent"
+    ],
+    "stem": "A 16-year-old girl comes to the clinic alone because of 5 days of vaginal discharge and burning with urination. She lives with her parents and attends high school. She has been sexually active with one male partner of the same age, and she says the relationship is consensual. A nucleic acid amplification test of a vaginal swab is positive for Chlamydia trachomatis. A urine pregnancy test is negative. She says, \"Please do not tell my parents about this. They do not know I am having sex.\"",
+    "lead": "Which of the following is the most appropriate action by the physician?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Contact a parent to obtain consent before prescribing treatment"
+      },
+      {
+        "id": "B",
+        "text": "Postpone treatment until she returns with a parent or guardian"
+      },
+      {
+        "id": "C",
+        "text": "Treat the infection and keep the visit confidential"
+      },
+      {
+        "id": "D",
+        "text": "Treat the infection, then inform her parents because she is a minor"
+      },
+      {
+        "id": "E",
+        "text": "Treat the infection only if she is legally emancipated"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the exception to parental consent that lets a minor consent to diagnosis and treatment of sexually transmitted infections.",
+      "correct": "The general rule in the U.S. is that a parent or guardian consents to medical care for a patient under 18. Step 1: ask whether one of the recognized exceptions applies. Every U.S. state allows a minor to consent to testing and treatment for sexually transmitted infections without a parent. The purpose is public health: adolescents who fear disclosure do not seek care, and untreated chlamydia can cause pelvic inflammatory disease and infertility and continues to spread. Step 2: because she can consent on her own, the physician should treat her and keep the visit confidential. The physician should also counsel her about partner treatment and safer sex, and can encourage (but not force) her to talk with a trusted adult. Details vary by state: some set a minimum age (often 12 or 14), some permit, but do not require, a physician to inform a parent, and rules for other services differ. The exam answer does not vary: treat her and keep her confidence.",
+      "distractors": {
+        "A": "Parental consent is the default for most non-emergency care of minors, such as elective surgery. It is not required for treatment of a sexually transmitted infection, and calling a parent would breach her confidentiality.",
+        "B": "Delaying treatment risks ascending infection and further transmission and is not required by law. Waiting for a parent would be appropriate for routine care that does not fall under an exception.",
+        "D": "Being a minor is not a reason to disclose when the minor can legally consent to the care. Breaking confidentiality would be justified by a serious risk of harm, such as suspected abuse or exploitation, which is not described here.",
+        "E": "Emancipation (for example by marriage, military service, or a court order; the criteria vary by state) generally lets a minor consent to medical care as an adult would. It is not needed here, because the exception for sexually transmitted infections applies to minors who are not emancipated."
+      },
+      "pearl": "Minors may consent on their own to care for sexually transmitted infections in every U.S. state; many states extend this to contraception, prenatal care, and substance use or mental health care. Emergencies never wait for parental consent.",
+      "imgNote": "In many countries a physician would be expected to inform the parents of an unmarried 16-year-old, and might be criticized for not doing so. On the USMLE the opposite is expected: treat and keep it confidential. Separately, chlamydia is a reportable disease; reporting the case to the public health department is required and is not a breach of confidentiality toward the parents.",
+      "highYield": [
+        "Every U.S. state lets a minor consent on her own to STI testing and treatment; treat and keep the visit confidential.",
+        "Details vary by state: some set a minimum age, and some allow, but do not require, the physician to inform a parent.",
+        "Parental consent remains the default for most non-emergency care of minors, such as elective surgery.",
+        "Emancipated minors (for example married, in the military or by court order; criteria vary by state) consent as adults.",
+        "A minor's confidentiality may be broken for serious risk of harm, such as suspected abuse."
+      ]
+    },
+    "refs": [
+      "Review: consent and confidentiality for minors, emancipated minor, exceptions to parental consent"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-015",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Health care agent versus next of kin",
+    "difficulty": 3,
+    "tags": [
+      "img-focus",
+      "surrogate-decision-making",
+      "advance-directives",
+      "end-of-life"
+    ],
+    "stem": "A 64-year-old man is in the intensive care unit 6 days after a large intracerebral hemorrhage. He is comatose and ventilator-dependent, and the neurology team expects severe permanent disability if he survives. Two years ago he signed a durable power of attorney for health care that names his sister as his agent; a copy is in the medical record. His sister says he told her many times that he would never want to be kept alive by machines if he could not recognize his family, and she asks that he receive comfort care only. His wife of 30 years insists that full treatment continue.",
+    "lead": "Which of the following is the most appropriate course of action?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Continue full treatment because the wife is the legal next of kin"
+      },
+      {
+        "id": "B",
+        "text": "Continue full treatment until the wife and the sister agree"
+      },
+      {
+        "id": "C",
+        "text": "Obtain a court order before any change in treatment"
+      },
+      {
+        "id": "D",
+        "text": "Refer the decision to the hospital ethics committee"
+      },
+      {
+        "id": "E",
+        "text": "Follow the decision of the sister as the designated agent"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the order of authority for decisions in an incapacitated patient: the patient's own directive and appointed agent come before default next of kin.",
+      "correct": "Method: work down the hierarchy. (1) Does the patient have capacity? No, he is comatose. (2) Did he leave his own instructions or appoint someone? Yes: a durable power of attorney for health care naming his sister. A person the patient chose while he had capacity has priority over any relative who would otherwise be the default surrogate, including a spouse. (3) Is the agent deciding properly? An agent must use substituted judgment: decide what the patient would have wanted, not what the agent wants. The sister reports his repeated, specific statements about life support, which is exactly that standard. The team should follow her decision and transition to comfort care, while explaining the legal position to the wife with compassion and offering support such as a family meeting, palliative care and chaplaincy.",
+      "distractors": {
+        "A": "The spouse is usually first among default surrogates, but the default list applies only when the patient has not appointed an agent. This would be correct if no power of attorney or other directive existed.",
+        "B": "Agreement within the family is desirable but not required, and continuing unwanted treatment while waiting for it violates the patient's known wishes. Seeking consensus is the approach when several surrogates of equal rank (for example adult children) disagree and no agent was named.",
+        "C": "Courts are a last resort, used when there is no valid surrogate, or when there is evidence that the agent is acting in bad faith or against the patient's known wishes. Neither applies here.",
+        "D": "An ethics committee can help mediate the conflict and support the family, but it advises; it does not make the decision when a valid agent is available and acting on the patient's wishes."
+      },
+      "pearl": "Order of authority: the patient with capacity, then the patient's own advance directive or appointed agent, then default surrogates (typically spouse, adult children, parents, adult siblings; the exact order varies by state). Surrogates use substituted judgment first and best interests only if the patient's wishes are unknown.",
+      "imgNote": "In many health systems the spouse or eldest son decides as a matter of custom and written directives are rare. In the U.S. a signed health care power of attorney is legally binding and outranks family custom, even a long marriage. The exact default order of relatives differs between states, but the priority of the patient's own appointed agent does not.",
+      "highYield": [
+        "A health care agent named in a durable power of attorney outranks every default surrogate, including the spouse.",
+        "The default surrogate list applies only when no agent was appointed; its order is set by state law and varies.",
+        "Substituted judgment: the agent decides as the patient would have decided, not as the agent would prefer.",
+        "Family agreement is desirable but not required when a valid agent is acting on the patient's known wishes.",
+        "Ethics committees advise and mediate; courts are a last resort (no valid surrogate, or an agent acting in bad faith)."
+      ]
+    },
+    "glossary": [
+      {
+        "term": "durable power of attorney for health care",
+        "plain": "A legal document in which a person names someone (the agent or proxy) to make medical decisions if he or she loses the ability to decide."
+      },
+      {
+        "term": "comfort care",
+        "plain": "Treatment aimed only at relieving symptoms and distress, without attempts to prolong life."
+      }
+    ],
+    "refs": [
+      "Review: advance directives, living will, health care proxy, surrogate hierarchy, substituted judgment"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-016",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Limits of confidentiality: duty to protect",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "confidentiality",
+      "duty-to-warn",
+      "psychiatry"
+    ],
+    "stem": "A 34-year-old man comes to a psychiatrist for a scheduled outpatient visit. He was dismissed from his job 2 weeks ago. He is calm and oriented and has no hallucinations or delusions. He says that his former supervisor ruined his life, gives her full name, and states, \"I bought a handgun yesterday. On Friday I am going to wait in the parking lot and shoot her when she leaves work.\" He says he is telling the psychiatrist only because their conversations are private, and he refuses to discuss the plan further.",
+    "lead": "In addition to assessing the need for hospitalization, which of the following is the most appropriate action by the psychiatrist?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Notify the former supervisor and law enforcement of the threat"
+      },
+      {
+        "id": "B",
+        "text": "Keep the statement confidential and see him again before Friday"
+      },
+      {
+        "id": "C",
+        "text": "Disclose the threat only if the patient gives written permission"
+      },
+      {
+        "id": "D",
+        "text": "Take no action until the hospital attorney approves disclosure"
+      },
+      {
+        "id": "E",
+        "text": "Increase the frequency of psychotherapy and document the threat"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the exception to confidentiality when a patient poses a serious, credible threat of violence to an identifiable person.",
+      "correct": "Confidentiality is a strong duty but not an absolute one. Method: ask three questions about the threat. Is it serious (death or grave bodily harm)? Yes. Is the victim identifiable? Yes, he names her. Is it credible and imminent? Yes: he has a weapon, a place and a date. When all three are met, the physician's duty to protect the third party outweighs confidentiality. The psychiatrist should take reasonable steps to protect her, which include warning the intended victim and notifying the police, and should consider hospitalizing the patient, voluntarily or involuntarily. Only the information needed to protect her is disclosed. This principle comes from the Tarasoff decision in California. State laws vary: some require protective action, some only permit disclosure, and they differ on whether it goes to the intended victim, to law enforcement, or both. Protective disclosure in this situation is consistent with professional ethics codes and is the expected exam answer.",
+      "distractors": {
+        "B": "Keeping the statement private is the right response to most disclosures in psychotherapy, including angry feelings without a plan or an identifiable victim. Here a specific, imminent plan to kill a named person makes silence indefensible.",
+        "C": "Permission is required for most disclosures, but not when disclosure is needed to prevent serious harm to another person. Asking is reasonable; being bound by his refusal is not.",
+        "D": "Seeking legal advice is sensible when time allows and the situation is unclear, but protective action for an imminent threat must not wait for approval. The duty belongs to the physician.",
+        "E": "More frequent therapy and careful documentation are useful additions but do nothing to protect the intended victim before Friday."
+      },
+      "pearl": "Confidentiality may be broken to prevent serious harm to an identifiable person, and for legally required reports: suspected child abuse, certain infectious diseases, and, in most states, elder abuse and gunshot wounds.",
+      "imgNote": "In some countries medical confidentiality is treated as nearly absolute, and in others the physician would simply inform the patient's family. The U.S. approach is specific: protect the potential victim directly and involve law enforcement, disclosing only what is necessary.",
+      "highYield": [
+        "Duty to protect: a serious threat of violence against an identifiable person, with a credible plan, overrides confidentiality.",
+        "Reasonable steps: warn the intended victim, notify police and consider hospitalization; disclose only what is needed.",
+        "The rule comes from the Tarasoff case (California); state laws vary: some require protective action, others only permit disclosure.",
+        "Angry feelings without a plan or an identifiable victim stay confidential.",
+        "Protective action for an imminent threat does not wait for the patient's permission or a lawyer's approval."
+      ]
+    },
+    "refs": [
+      "Review: exceptions to confidentiality, duty to warn and protect, reportable conditions"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-017",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Disclosure of a medical error without harm",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "medical-error",
+      "disclosure",
+      "patient-safety"
+    ],
+    "stem": "A 59-year-old woman is hospitalized after an uncomplicated total knee replacement. On the second postoperative day, the resident physician discovers that two orders for prophylactic enoxaparin were active at the same time, and the patient received two doses 30 minutes apart that morning. She has no bleeding, her wound is dry, and her vital signs and hemoglobin concentration are unchanged. The next dose has been held and the duplicate order canceled. The patient is not aware that anything unusual happened and is expected to go home tomorrow.",
+    "lead": "Which of the following is the most appropriate action by the resident?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Document the event in the record and tell her only if bleeding develops"
+      },
+      {
+        "id": "B",
+        "text": "Explain the situation to her family and let them decide whether to tell her"
+      },
+      {
+        "id": "C",
+        "text": "Tell her what happened, apologize, and explain the monitoring plan"
+      },
+      {
+        "id": "D",
+        "text": "Report the event to risk management and let that office contact her"
+      },
+      {
+        "id": "E",
+        "text": "Take no further action because the error caused no harm"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the duty to disclose a medical error to the patient promptly and honestly, even when no harm has occurred.",
+      "correct": "An error reached the patient: she received twice the intended dose of an anticoagulant. Method for any error that reaches a patient: (1) make the patient safe (dose held, monitoring arranged); (2) tell the patient plainly what happened, in non-technical language and without blaming others; (3) apologize; (4) explain what it means for her and what will be done, here observation for bleeding; (5) say what will be done to prevent a recurrence; and (6) report the event through the hospital's safety reporting system. Disclosure respects her right to information about her own care, lets her watch for symptoms, and preserves trust. The duty does not depend on whether harm occurred. A resident should involve the attending physician, but the answer to 'what should be done' remains honest disclosure.",
+      "distractors": {
+        "A": "Documentation is required, but waiting for a complication before telling her withholds information she is entitled to and that she needs in order to recognize bleeding early.",
+        "B": "The patient is an adult with capacity; information about her care is given to her, not to her family in her place. Family would be informed first only if she lacked capacity or had asked that they receive information for her.",
+        "D": "Reporting internally is appropriate and risk management can advise, but the treating team should have the conversation with the patient. Disclosure is not handed off to an administrative office.",
+        "E": "This describes concealment. It might seem defensible for a near miss that never reached the patient, where disclosure to the patient is not required, but this error did reach her."
+      },
+      "pearl": "Errors that reach the patient are disclosed by the treating team, promptly and with an apology, whether or not harm occurred. Near misses are reported to the safety system so the process can be fixed.",
+      "imgNote": "In many training environments errors are handled quietly within the team, and admitting one to a patient is seen as inviting punishment or loss of face. U.S. practice and the exam expect open disclosure and apology; many U.S. states have laws that prevent an apology from being used as an admission of liability.",
+      "highYield": [
+        "Any error that reaches the patient is disclosed to the patient promptly, even when it caused no harm.",
+        "Disclosure steps: make the patient safe, explain plainly what happened, apologize, describe monitoring and prevention, report internally.",
+        "The treating team has the disclosure conversation; risk management can advise but does not replace it.",
+        "A near miss that never reached the patient goes to the safety reporting system; disclosure to the patient is not required.",
+        "A capable adult is told about her own care directly, not through her family."
+      ]
+    },
+    "glossary": [
+      {
+        "term": "resident physician",
+        "plain": "A doctor in specialty training after medical school, working under the supervision of an attending (fully licensed senior) physician."
+      }
+    ],
+    "refs": [
+      "Review: disclosure of medical errors, near miss versus adverse event, incident reporting"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-018",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Responding to emotion after bad news",
+    "difficulty": 1,
+    "tags": [
+      "img-focus",
+      "breaking-bad-news",
+      "empathy",
+      "communication"
+    ],
+    "stem": "A 52-year-old woman returns to the office to discuss the result of a core needle biopsy of a breast mass. She has come alone. The physician sits down with her in a private room, asks what she has understood so far, and then tells her that the biopsy shows invasive breast cancer. She looks at the floor, begins to cry quietly, and says nothing for several seconds.",
+    "lead": "Which of the following is the most appropriate response by the physician at this time?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "\"Try not to worry. Most women with this type of cancer do very well these days.\""
+      },
+      {
+        "id": "B",
+        "text": "\"I can see this is very hard to hear. Take the time you need.\""
+      },
+      {
+        "id": "C",
+        "text": "\"Shall I call your husband so that I can explain it to him?\""
+      },
+      {
+        "id": "D",
+        "text": "\"Let me explain the surgery and chemotherapy options we have.\""
+      },
+      {
+        "id": "E",
+        "text": "\"I understand exactly how you are feeling right now.\""
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the empathic response to a patient's emotion after bad news, before any further information is given.",
+      "correct": "A widely taught sequence for delivering bad news is: set up the conversation (private, seated), find out what the patient perceives, ask how much she wants to know, give the news plainly, respond to emotion, then summarize and plan. The physician has completed the first steps and the patient is now at the emotion step: she is crying and silent. The rule is that emotion comes before information. Name or acknowledge what you see, allow silence, and stay present. Choice B does this and adds nothing else. A person who has just heard the word 'cancer' takes in very little further detail; treatment planning follows once she signals that she is ready, often by asking a question.",
+      "distractors": {
+        "A": "This is premature reassurance. It dismisses her reaction ('try not to worry') and makes a promise about prognosis before staging is known. Honest, specific prognostic information is appropriate later, when the facts are available and she asks.",
+        "C": "This moves the conversation away from the patient and implies someone else should receive the information. Asking 'Is there someone you would like to have with you?' later in the visit would be supportive.",
+        "D": "The content is correct but the timing is wrong. Discussing treatment is the final step, after her emotion has been acknowledged.",
+        "E": "The physician cannot know exactly how she feels, and the statement shifts attention to the physician. Acknowledging what is observed ('I can see this is hard') is empathic without claiming her experience."
+      },
+      "pearl": "After bad news, respond to the emotion first: acknowledge it, tolerate silence, and wait. Information and plans come only after the patient is ready.",
+      "imgNote": "In many medical cultures the physician stays authoritative, reassures firmly, and moves quickly to the plan; silence may feel like poor care. In U.S. exam items the best response is usually the one that acknowledges the patient's feeling and invites her to continue, not the one that gives the most medical information.",
+      "highYield": [
+        "After giving bad news, respond to the patient's emotion before giving any more information.",
+        "Name or acknowledge what you see ('I can see this is hard'), allow silence and stay present.",
+        "Avoid premature reassurance and 'I know exactly how you feel'; both shift away from the patient's experience.",
+        "Treatment planning comes last, when the patient shows she is ready, often by asking a question."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "SPIKES",
+        "meaning": [
+          "Setting: private, seated, no interruptions",
+          "Perception: ask what the patient already understands",
+          "Invitation: ask how much she wants to know",
+          "Knowledge: give the news plainly",
+          "Emotions: respond with empathy",
+          "Strategy and summary: plan the next steps"
+        ],
+        "note": "This patient is at E: respond to emotion before moving to S."
+      }
+    },
+    "refs": [
+      "Review: delivering bad news (stepwise protocol), empathic statements, use of silence"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-019",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Nonjudgmental approach to nonadherence",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "communication",
+      "adherence",
+      "open-ended-questions"
+    ],
+    "stem": "A 47-year-old man comes to the office for follow-up of hypertension. Lisinopril was prescribed 6 months ago. His blood pressure today is 162/98 mm Hg, about the same as before treatment. The pharmacy record shows that the prescription was filled once and has not been refilled in the past 4 months. When the physician asks how things are going, the patient looks away and says, \"Fine, I guess.\"",
+    "lead": "Which of the following is the most appropriate statement by the physician?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "\"Why have you not been taking the medication that I prescribed for you?\""
+      },
+      {
+        "id": "B",
+        "text": "\"If you keep missing your pills, you are going to end up having a stroke.\""
+      },
+      {
+        "id": "C",
+        "text": "\"This dose is clearly not working, so I am going to increase it.\""
+      },
+      {
+        "id": "D",
+        "text": "\"Do you take your blood pressure pill every single day?\""
+      },
+      {
+        "id": "E",
+        "text": "\"Many people find it hard to take pills daily. How has it been for you?\""
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the open-ended, normalizing, nonjudgmental approach to a patient who is not taking a prescribed medication.",
+      "correct": "The pharmacy record shows the patient has not been taking lisinopril, and his body language suggests discomfort. The goal is to learn the reason (cost, side effects such as cough, beliefs about the illness, a complicated schedule, forgetting) so that it can be fixed. Method for choosing the 'best response': prefer the option that (1) is open-ended, so that it cannot be answered with yes or no; (2) does not blame; and (3) makes it safe to tell the truth. Choice E normalizes the difficulty ('many people find it hard'), which lowers shame, and then asks an open question about his own experience. Once the barrier is known, physician and patient can agree on a solution together.",
+      "distractors": {
+        "A": "A question beginning with 'why' sounds like an accusation and invites a defensive answer. 'The medication I prescribed' centers the physician's authority instead of the patient's experience.",
+        "B": "A threat uses fear to force compliance. Explaining risks is appropriate, but after the physician understands the barrier and in a way that informs, not frightens.",
+        "C": "This assumes the drug has failed when the record shows it was not taken. Increasing the dose would be reasonable only if blood pressure stayed high despite confirmed adherence.",
+        "D": "This is a closed (yes or no) question with a pressuring tone ('every single day'). It invites the socially expected answer 'yes' and gives no information about barriers."
+      },
+      "pearl": "For nonadherence: normalize, then ask an open question. Avoid 'why' questions, threats, and closed questions that invite the answer the patient thinks you want.",
+      "imgNote": "In hierarchical medical cultures a physician may be expected to correct or lecture a patient who has not followed instructions. U.S. practice treats nonadherence as a problem to be solved with the patient (shared decision making), and exam answers that scold, threaten or simply give orders are almost always wrong.",
+      "highYield": [
+        "Nonadherence: normalize the difficulty, then ask an open-ended question about the patient's own experience.",
+        "Avoid 'why' questions (they sound like accusations), threats and closed yes or no questions.",
+        "Confirm whether the drug is being taken before increasing the dose or calling it a treatment failure.",
+        "Common barriers to look for: cost, side effects (such as ACE inhibitor cough), beliefs about the illness, complex schedules, forgetting."
+      ]
+    },
+    "refs": [
+      "Review: patient-centered interviewing, open-ended questions, motivational approach to adherence"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-020",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Professional interpreter instead of family",
+    "difficulty": 1,
+    "tags": [
+      "img-focus",
+      "interpreters",
+      "communication",
+      "language-access"
+    ],
+    "stem": "A 61-year-old woman is brought to the office by her 15-year-old granddaughter because of 3 weeks of vaginal bleeding. The patient's last menstrual period was 9 years ago. She speaks only Vietnamese; the physician speaks only English. The granddaughter speaks both languages and says, \"I always translate for her at the pharmacy. I can do it today too.\" The clinic has access to a telephone and video interpreter service, which takes about 10 minutes to connect.",
+    "lead": "Which of the following is the most appropriate way for the physician to proceed?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Accept the granddaughter's offer to interpret"
+      },
+      {
+        "id": "B",
+        "text": "Ask a bilingual receptionist to interpret"
+      },
+      {
+        "id": "C",
+        "text": "Conduct the visit with gestures and a translation app"
+      },
+      {
+        "id": "D",
+        "text": "Conduct the visit with the interpreter service"
+      },
+      {
+        "id": "E",
+        "text": "Reschedule for a day when an adult relative can attend"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the standard that a trained medical interpreter, not a family member or untrained staff member, is used for patients with limited English proficiency.",
+      "correct": "This visit requires a sexual and gynecologic history, a pelvic examination, and discussion of possible endometrial cancer. Reasons a trained medical interpreter is the standard: (1) accuracy, because untrained interpreters omit, add and change medical content; (2) confidentiality and candor, because a patient may withhold sexual history, symptoms or abuse in front of a relative; (3) protection of the relative, because a 15-year-old should not have to translate her grandmother's intimate history or carry news of a possible cancer; and (4) valid informed consent. A professional service is available within minutes, so there is no reason to use anything else. The physician speaks directly to the patient in short sentences and looks at her, not at the interpreter.",
+      "distractors": {
+        "A": "Family members, and children in particular, should not interpret in clinical encounters. A relative may be used briefly in a true emergency while a professional interpreter is being reached, or for non-clinical matters such as directions.",
+        "B": "Speaking two languages is not the same as being trained in medical interpretation, and using front-desk staff also raises privacy concerns. A staff member who is formally qualified as a medical interpreter would be acceptable.",
+        "C": "Gestures and consumer translation apps are unreliable for history taking and for consent. They are a last resort when no interpreter can be reached at all.",
+        "E": "Rescheduling delays evaluation of postmenopausal bleeding and still relies on a relative. An adult family member is not an acceptable substitute for a professional interpreter either."
+      },
+      "pearl": "Use a trained medical interpreter (in person, telephone or video) for every patient with limited English proficiency. Speak to the patient, not the interpreter. Do not use children or other relatives.",
+      "imgNote": "In many countries a relative interpreting is normal and even expected. In the U.S., federal civil rights law requires health care organizations that receive federal funding to take reasonable steps to give patients with limited English proficiency meaningful access, including interpreter services at no cost to the patient, and on the exam the family-member option is wrong whenever a professional interpreter is obtainable.",
+      "highYield": [
+        "Use a trained medical interpreter (in person, telephone or video) for every patient with limited English proficiency.",
+        "Do not use family members, especially children, or untrained bilingual staff to interpret clinical care.",
+        "A relative may help briefly only in a true emergency while a professional interpreter is being reached.",
+        "Speak directly to the patient in short sentences and look at her, not at the interpreter.",
+        "Gestures and consumer translation apps are a last resort when no interpreter can be reached."
+      ]
+    },
+    "refs": [
+      "Review: care of patients with limited English proficiency, working with medical interpreters"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-021",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Family request to withhold a diagnosis",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "cultural-competence",
+      "disclosure",
+      "autonomy"
+    ],
+    "stem": "A 70-year-old man who immigrated to the United States 2 years ago undergoes upper endoscopy for weight loss and early satiety. Biopsy shows gastric adenocarcinoma. He is alert and has decision-making capacity. Before the visit at which the results will be discussed, his son stops the physician in the hallway and says, \"In our culture, a father is never told he has cancer. It would destroy his hope. Tell me everything, and I will decide with my brothers what should be done.\" A professional interpreter is present for the visit.",
+    "lead": "Which of the following is the most appropriate action by the physician?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Ask the patient how much he wants to know and whom to involve"
+      },
+      {
+        "id": "B",
+        "text": "Tell the patient the diagnosis at once, despite the son's request"
+      },
+      {
+        "id": "C",
+        "text": "Agree to the son's request and plan treatment with the sons"
+      },
+      {
+        "id": "D",
+        "text": "Tell the son that withholding a diagnosis is against the law"
+      },
+      {
+        "id": "E",
+        "text": "Ask the hospital ethics committee to decide what he is told"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests how to handle a family's request for nondisclosure: the patient, not the family, decides how much information he receives and who decides for him.",
+      "correct": "Two principles appear to conflict: the patient's right to information about his own illness, and respect for a family's cultural values. Method: do not choose between the patient and the family; ask the patient. The physician first explores the son's concern respectfully, then speaks with the patient (through the interpreter, ideally with some time alone) and asks questions such as: 'Some people want to know every detail about their health; others prefer that the doctor speak with their family. What would you prefer?' If he wants to know, he is told, gently. If he clearly chooses not to be told and asks that his sons receive the information and decide, that is itself an exercise of autonomy and is honored. Either way the choice is his, and the physician never lies to him.",
+      "distractors": {
+        "B": "Announcing the diagnosis without first asking what he wants ignores his preferences as much as secrecy does, and damages the relationship with the family. Direct disclosure is right after he has said he wants the information.",
+        "C": "The family cannot waive the patient's right to information on his behalf. Planning treatment with the sons would be appropriate only after the patient himself has delegated the information and decisions to them, or if he lacked capacity.",
+        "D": "This is confrontational, treats the son as an adversary, and does nothing to find out what the patient wants. The son's request comes from concern and deserves a respectful hearing.",
+        "E": "An ethics consultation can help if the conflict cannot be resolved, but the first step is simply to ask the patient. A committee does not decide what a capable patient may know."
+      },
+      "pearl": "When a family asks you not to tell the patient, ask the patient how much he wants to know and whom he wants involved. A capable patient may choose to delegate; only the patient can make that choice.",
+      "imgNote": "In many parts of the world, telling the family first and shielding the patient from a cancer diagnosis is considered kind and proper practice. The U.S. standard starts from the patient's autonomy: information belongs to the patient, and the family is involved to the extent the patient wishes. Exam answers that either obey the family automatically or brush the family aside are both wrong; the correct answer asks the patient.",
+      "highYield": [
+        "Family asks you not to tell the patient: explore their concern, then ask the patient how much he wants to know and whom to involve.",
+        "A capable patient may choose to hand information and decisions to his family; the family cannot make that choice for him.",
+        "Never lie to the patient, and do not force information on him either.",
+        "Ethics consultation is for conflicts that remain after the patient has been asked.",
+        "Use a professional interpreter and, ideally, some time alone with the patient."
+      ]
+    },
+    "refs": [
+      "Review: truth telling, cultural requests for nondisclosure, patient autonomy and the right not to know"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-022",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Gifts from patients and professional boundaries",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "professional-boundaries",
+      "gifts",
+      "professionalism"
+    ],
+    "stem": "A 66-year-old man has been treated by the same primary care physician for 8 years for type 2 diabetes mellitus and hypertension, both now well controlled. At the end of a routine visit he says, \"You saved my life, doctor. I own a house at the beach. I want you and your family to use it for a week this summer, free of charge. I will be offended if you say no.\" A week's rental of a similar house costs several thousand dollars. The patient has an appointment in 3 months.",
+    "lead": "Which of the following is the most appropriate response by the physician?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Accept the offer, because refusing would damage the relationship"
+      },
+      {
+        "id": "B",
+        "text": "Accept the offer and waive the patient's fees for the year"
+      },
+      {
+        "id": "C",
+        "text": "Thank him warmly and decline the offer"
+      },
+      {
+        "id": "D",
+        "text": "Decline the offer and transfer his care to a colleague"
+      },
+      {
+        "id": "E",
+        "text": "Accept the offer on condition that he expects no special treatment"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests professional boundaries regarding gifts from patients: small tokens may be accepted, gifts of substantial value should be declined graciously.",
+      "correct": "Method: weigh the gift on two points, its value and its likely effect on the relationship. A token of small value given in gratitude (a card, baked goods, garden vegetables) can be accepted, and refusing it may hurt the patient. A gift of substantial value, here worth several thousand dollars and involving the physician's family, should be declined, because it can create a sense of obligation, influence clinical judgment or the appearance of it, lead the patient to expect preferential treatment, and blur the line between a professional and a personal relationship. The physician should acknowledge the gratitude sincerely and decline without making the patient feel rebuffed, for example: 'I am truly touched. Seeing you this healthy is the best thanks I could have, but I am not able to accept a gift like this.' Care continues unchanged.",
+      "distractors": {
+        "A": "Fear of offending does not justify accepting a large gift; a warm explanation protects the relationship. Accepting would be appropriate for an inexpensive token of thanks.",
+        "B": "Exchanging gifts for waived fees turns care into a personal financial arrangement, which deepens the boundary problem, and routinely waiving charges can itself violate insurance rules.",
+        "D": "An offered gift is not a reason to end a good therapeutic relationship. Transfer of care is considered when boundaries cannot be maintained, for example when a patient persistently seeks a romantic relationship.",
+        "E": "A stated condition does not remove the sense of obligation or the appearance of influence. The value of the gift is the problem, not the patient's stated intentions."
+      },
+      "pearl": "Small tokens of gratitude: accept graciously. Gifts of substantial value, cash, or anything tied to expected favors: decline politely. Romantic or sexual relationships with current patients are never acceptable.",
+      "imgNote": "In many countries generous gifts or hospitality to one's physician are a normal expression of respect, and refusing is rude. U.S. professional guidance (American Medical Association Code of Medical Ethics) asks physicians to decline gifts that are disproportionate or that could influence care, while remaining sensitive to the patient's feelings and culture.",
+      "highYield": [
+        "Small tokens of thanks (a card, food from the garden) can be accepted graciously.",
+        "Decline gifts of high value, cash or gifts tied to expected favors, with warm thanks, and continue care unchanged.",
+        "Large gifts risk a sense of obligation, influence on judgment (or its appearance) and expectation of special treatment.",
+        "An offered gift is not a reason to transfer the patient's care.",
+        "Trading gifts for waived fees makes the boundary problem worse and can break insurance rules."
+      ]
+    },
+    "glossary": [
+      {
+        "term": "primary care physician",
+        "plain": "The patient's regular general doctor (family physician or general internist) who provides ongoing care and coordinates referrals; often abbreviated PCP."
+      }
+    ],
+    "refs": [
+      "Review: professional boundaries, gifts from patients, conflicts of interest"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-023",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "The impaired colleague",
+    "difficulty": 2,
+    "tags": [
+      "img-focus",
+      "impaired-physician",
+      "professionalism",
+      "patient-safety"
+    ],
+    "stem": "At 7:15 AM a second-year surgical resident meets the attending surgeon in the preoperative area. The surgeon is scheduled to begin an elective laparoscopic cholecystectomy in 30 minutes. The resident notices that the surgeon's breath smells of alcohol, his speech is slightly slurred, and he drops his pen twice while signing the consent form. Another resident mentions that the surgeon has seemed \"off\" on several recent mornings. The patient has not yet been taken to the operating room. The surgeon tells the resident to get ready to scrub.",
+    "lead": "Which of the following is the most appropriate action by the resident?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Assist with the operation and speak to the surgeon privately afterward"
+      },
+      {
+        "id": "B",
+        "text": "Say nothing, because no patient has been harmed"
+      },
+      {
+        "id": "C",
+        "text": "Offer to perform most of the operation while the surgeon supervises"
+      },
+      {
+        "id": "D",
+        "text": "Suggest that the surgeon drink coffee and delay the case by an hour"
+      },
+      {
+        "id": "E",
+        "text": "Notify the chief of surgery now, before the operation begins"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the obligation to protect patients from an impaired colleague by reporting promptly through the appropriate chain of authority.",
+      "correct": "The findings (odor of alcohol, slurred speech, clumsiness) indicate probable impairment, and a patient is about to be operated on. Method: order the duties. First, protect the patient who is at immediate risk: the surgeon must not operate, and a resident has no authority to stop an attending, so the person who does have that authority (the chief of surgery, department chair, or the supervisor on duty) must be told now. Second, see that the impaired physician is evaluated and helped: hospitals and state physician health programs provide confidential assessment and treatment. Reporting is an ethical duty of every physician, in many states a legal one, and it is owed even by a junior to a senior. The resident needs reasonable suspicion, not proof.",
+      "distractors": {
+        "A": "A private conversation alone might be a reasonable first step for a colleague who seems stressed or tired with no immediate patient risk. It is inadequate when a physician appears intoxicated just before operating; waiting until after the case exposes the patient to harm.",
+        "B": "The duty is to prevent harm, not to wait for it. Silence makes the resident a participant in the risk to this patient and to later ones.",
+        "C": "This conceals the problem, leaves an impaired surgeon responsible for the operation, and has a trainee operating without competent supervision.",
+        "D": "Coffee and an hour's delay do not reverse alcohol intoxication, and the suggestion avoids the necessary report. The pattern on previous mornings shows this is not a single incident."
+      },
+      "pearl": "Suspected impairment of a colleague: protect patients first, then report to the supervisor or the body with authority to act (department chief, hospital, physician health program, or state medical board). Never cover for an impaired physician.",
+      "imgNote": "In strongly hierarchical systems a trainee who reports a senior surgeon may be seen as disloyal, and the expected behavior is silence or quiet help. In the U.S. the duty to patients overrides rank; reporting in good faith is expected and, in most states, protected by law, and physician health programs aim at treatment and safe return to practice, not only punishment.",
+      "highYield": [
+        "A colleague who appears impaired must not treat patients: report now, before the case, to someone with authority to act.",
+        "A resident reports to the chief of surgery, department chair or supervisor on duty; the duty applies even toward a senior.",
+        "Reasonable suspicion is enough; proof of intoxication is not required.",
+        "Physician health programs offer confidential assessment and treatment, so reporting also helps the colleague.",
+        "Reporting impairment is an ethical duty of every physician and a legal duty in many states."
+      ]
+    },
+    "glossary": [
+      {
+        "term": "attending surgeon",
+        "plain": "The fully trained, licensed senior surgeon who is legally responsible for the patient and supervises residents."
+      },
+      {
+        "term": "scrub",
+        "plain": "To wash hands and arms and put on sterile gown and gloves in order to take part in an operation."
+      }
+    ],
+    "refs": [
+      "Review: impaired physician, duty to report, physician health programs"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-024",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Parental refusal of life-saving transfusion",
+    "difficulty": 1,
+    "tags": [
+      "img-focus",
+      "refusal-of-treatment",
+      "minors",
+      "jehovahs-witness"
+    ],
+    "stem": "A 7-year-old boy is brought to the emergency department 20 minutes after he was struck by a car while riding his bicycle. His pulse is 152/min and blood pressure is 68/40 mm Hg. He is pale and drowsy, and his abdomen is distended. Bedside ultrasonography shows free intraperitoneal fluid. His blood pressure does not improve after rapid infusion of crystalloid, and the trauma surgeon states that he will die without immediate blood transfusion and laparotomy. His parents, who are Jehovah's Witnesses, are at the bedside and refuse transfusion for him on religious grounds.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Honor the parents' refusal and operate without blood products"
+      },
+      {
+        "id": "B",
+        "text": "Transfuse blood now and proceed to laparotomy"
+      },
+      {
+        "id": "C",
+        "text": "Obtain a court order, then transfuse blood"
+      },
+      {
+        "id": "D",
+        "text": "Ask the child for his decision and follow it"
+      },
+      {
+        "id": "E",
+        "text": "Request an urgent ethics committee meeting"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the limit of parental authority: parents may not refuse life-saving emergency treatment for a child, whereas a capable adult may refuse it for himself or herself.",
+      "correct": "Method: ask who is refusing, and for whom. An adult with capacity may refuse a transfusion for himself, even if he will die; that is his autonomy. Parents decide for a child only within the child's best interests, and they may not refuse treatment that is necessary to prevent death or serious harm. A 7-year-old cannot have made his own informed religious choice. Next ask how much time there is. This boy is in hemorrhagic shock that has not responded to fluids and will die within minutes to hours. In an emergency, the physician gives the life-saving treatment immediately, without waiting for a court. The team should explain the decision to the parents with respect, acknowledge their beliefs, and document the emergency. U.S. courts have consistently supported this approach, and it is the expected exam answer.",
+      "distractors": {
+        "A": "Honoring a refusal of blood is correct when the patient is an adult with capacity who refuses for himself, even in a life-threatening situation. It is not correct when parents refuse life-saving treatment for a young child.",
+        "C": "Seeking a court order is the right step when the child's condition is serious but not immediately life-threatening, for example a planned operation or chemotherapy in which transfusion is likely to be needed. In hemorrhagic shock there is no time, and delay would be fatal.",
+        "D": "A 7-year-old lacks the maturity to make this decision, and he is drowsy from shock. The views of an older adolescent would carry more weight, though a court would usually still be involved for a refusal of life-saving care.",
+        "E": "An ethics consultation takes time the child does not have and is not required when the standard is clear. It can be helpful afterward to support the family and the staff."
+      },
+      "pearl": "Capable adult refuses life-saving blood for self: respect it. Parents refuse it for a child: treat immediately in an emergency; seek a court order if there is time.",
+      "imgNote": "The distinction that matters on the exam is between the adult's right to refuse for himself and the limits on what parents may refuse for a child. In systems where the head of the family decides for all its members, this limit on parental authority may be unfamiliar. Note also that the same vignette with a capable adult patient has the opposite answer.",
+      "highYield": [
+        "Parents cannot refuse life-saving emergency treatment for their child: transfuse immediately.",
+        "A capable adult may refuse blood for himself, even if he will die.",
+        "If the child's condition is serious but not immediately life-threatening, seek a court order.",
+        "A young child cannot make an informed refusal; an older adolescent's views carry more weight, but courts are usually involved.",
+        "Explain the decision respectfully to the parents, acknowledge their beliefs and document the emergency."
+      ]
+    },
+    "glossary": [
+      {
+        "term": "emergency department",
+        "plain": "The hospital's emergency room; often abbreviated ED."
+      }
+    ],
+    "refs": [
+      "Review: refusal of treatment, parental authority and its limits, emergency exception to consent"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1-be-025",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Root cause analysis and forcing functions",
+    "difficulty": 3,
+    "tags": [
+      "img-focus",
+      "root-cause-analysis",
+      "systems-errors",
+      "medication-safety",
+      "quality-improvement"
+    ],
+    "stem": "A 72-year-old woman hospitalized for pneumonia has a cardiac arrest shortly after a nurse flushes her intravenous catheter. She is resuscitated and recovers. Investigation shows that the nurse, who was caring for seven patients near the end of a 12-hour night shift, drew up concentrated potassium chloride instead of saline. On that ward, vials of concentrated potassium chloride and of saline are similar in size and label color and are stored in adjacent bins of the same medication drawer. A root cause analysis is performed. Two similar events that were caught before reaching a patient were reported on other wards in the past year.",
+    "lead": "Which of the following interventions is most likely to prevent this type of error in the future?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "A mandatory education session on medication safety for all nurses"
+      },
+      {
+        "id": "B",
+        "text": "Bright warning labels on the potassium chloride storage bins"
+      },
+      {
+        "id": "C",
+        "text": "Disciplinary action and retraining for the nurse involved"
+      },
+      {
+        "id": "D",
+        "text": "Removal of concentrated potassium chloride vials from ward stock"
+      },
+      {
+        "id": "E",
+        "text": "A policy that a second nurse double-check every flush"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the systems approach to medical error and the ranking of error-prevention strategies, with forcing functions as the most effective.",
+      "correct": "A root cause analysis asks why the system allowed the error, not who is to blame. Here the latent (system) conditions are look-alike vials, adjacent storage, a high patient load and fatigue; the same hazard had already produced two near misses elsewhere, so the problem is not one careless person. Method: rank proposed fixes by how much they depend on human memory and vigilance. Strongest are forcing functions and physical constraints that make the error impossible; next come automation and computerized checks (for example barcode scanning); then standardization, checklists and double checks; weakest are policies, warning signs, and education, which all rely on tired people remembering. Removing concentrated potassium chloride from ward stock, so that only pharmacy-prepared diluted solutions reach the bedside, is a forcing function: the wrong vial cannot be picked up because it is not there.",
+      "distractors": {
+        "A": "Education raises awareness but its effect fades and it does nothing about the look-alike vials. It is useful as a supplement, for instance when introducing a new device, not as the main defense.",
+        "B": "Warning labels are easily overlooked under time pressure and fatigue and lose their effect as staff get used to them. They are a reasonable interim measure when a hazard cannot be removed.",
+        "C": "Punishing the individual leaves the hazard in place for the next nurse and discourages reporting of errors and near misses. Discipline is appropriate for reckless behavior or deliberate violation of safety rules, which is not described.",
+        "E": "Independent double checks help for selected high-risk drugs, but they depend on two busy people, add workload, and are often skipped or done as a formality. They are weaker than removing the hazard."
+      },
+      "pearl": "Most errors come from system design, not bad individuals. The more a fix relies on memory and vigilance, the weaker it is: forcing functions beat automation, which beats checklists and double checks, which beat policies and education.",
+      "imgNote": "In many hospitals an error is followed by finding and punishing the person responsible. U.S. patient-safety teaching uses a non-punitive ('just culture') approach: human error is expected, staff are encouraged to report it, and the system is redesigned. On the exam, answers that blame, punish or simply retrain an individual are usually wrong unless the conduct was reckless.",
+      "highYield": [
+        "Root cause analysis asks why the system allowed the error, not who is to blame.",
+        "The strongest fix makes the error impossible (forcing function): no concentrated potassium chloride on the ward.",
+        "Strength of fixes: forcing functions, then automation (barcode scanning), then checklists and double checks, then policies, warnings and education.",
+        "Discipline is for reckless behavior or deliberate rule violation, not for a slip in an error-prone system.",
+        "Earlier near misses with the same hazard show a system problem; near misses should always be reported."
+      ]
+    },
+    "glossary": [
+      {
+        "term": "root cause analysis",
+        "plain": "A structured review after a serious adverse event that traces the chain of system factors that allowed it, in order to redesign the process."
+      }
+    ],
+    "refs": [
+      "Review: root cause analysis, active versus latent errors, hierarchy of effectiveness of safety interventions, high-alert medications"
+    ],
+    "status": "draft-ai"
+  }
+]

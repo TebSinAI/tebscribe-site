@@ -1,0 +1,102 @@
+/* learn.css — high-yield points and memory aids in explanations (tbx-hy, tbx-mn), results and Performance by subject
+ * and by system with drill-down (tbl-*), and the High-yield review (tbl-hy). Loads after practice.css, exam.css and
+ * views.css; uses their tokens only. */
+
+/* ---------- explanation: what this question tests (inside "Why X is correct") ---------- */
+.tbx-exp__right .tbx-exp__goal{padding:0;border:0;background:none;color:var(--tbq-fg2);font-size:var(--tbq-fs-sm);margin-block-end:.5rem}
+
+/* ---------- high-yield points ---------- */
+.tbx-hy{padding:.75rem .9rem;border-radius:12px;border:1px solid var(--tbq-accent);background:var(--tbq-accent-tint)}
+.tbx-hy .tbx-exp__h{color:var(--tbq-accent)}
+.tbx-hy__list{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.tbx-exp .tbx-hy__list li+li{margin-block-start:0}
+.tbx-hy__list li{display:flex;align-items:flex-start;gap:.5rem;line-height:1.5}
+.tbx-hy__list svg{flex:none;margin-block-start:.2em;color:var(--tbq-accent)}
+
+/* ---------- memory aid ---------- */
+.tbx-mn{padding:.75rem .9rem;border-radius:12px;border:1px dashed var(--tbq-line2);background:var(--tbq-panel2)}
+.tbx-mn__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.3rem .6rem;margin-block-end:.3rem}
+.tbx-mn__head .tbx-exp__h{margin:0}
+.tbx-mn__text{font-size:var(--tbq-fs-xl);font-weight:800;letter-spacing:.04em;line-height:1.25;overflow-wrap:anywhere;margin:0 0 .4rem}
+.tbx-mn__letters{list-style:none;margin:0;padding:0;display:grid;gap:.2rem}
+.tbx-exp .tbx-mn__letters li+li{margin-block-start:0}
+.tbx-mn__letters li{display:flex;align-items:baseline;gap:.6rem;line-height:1.45}
+.tbx-mn__letter{flex:none;min-width:1.6rem;font-size:var(--tbq-fs-lg);font-weight:800;color:var(--tbq-accent);text-align:center}
+.tbx-mn__meaning{margin:0}
+.tbx-exp .tbx-mn__note,.tbx-mn__note{margin-block-start:.45rem;font-size:var(--tbq-fs-sm);color:var(--tbq-fg2)}
+@media (max-width:479px){
+  .tbx-exp{gap:.85rem;padding:.8rem}
+  .tbx-hy,.tbx-mn{padding:.6rem .7rem}
+  .tbx-mn__text{font-size:var(--tbq-fs-lg)}
+}
+
+/* ---------- area tables (results) ---------- */
+.tbl-areas{align-items:start}
+.tbl-area{width:100%}
+.tbl-area tbody tr{position:relative}
+.tbl-area tbody tr:hover{background:var(--tbq-panel2)}
+.tbl-area tbody tr:focus-within{outline:3px solid var(--tbq-focus);outline-offset:-3px}
+.tbl-area th[scope=row]{min-width:0;overflow-wrap:anywhere}
+.tbl-area__link{display:inline-flex;align-items:center;gap:.25rem;min-height:44px;color:var(--tbq-accent);font-weight:650;text-decoration:none}
+.tbl-area__link::after{content:"";position:absolute;inset:0}
+.tbl-area__link:focus-visible{outline:none}
+.tbl-area__link svg{flex:none}
+.tbl-area__name{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.tbl-few{display:block;font-size:var(--tbq-fs-xs);font-weight:500;color:var(--tbq-fg2)}
+.tbl-area td{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl-area__pct{min-width:6.5rem}
+.tbl-area__pct>span:last-child{display:inline-block;min-width:2.8rem;text-align:end}
+.tbl-area th,.tbl-area td{vertical-align:middle}
+.tbl-bar{display:inline-block;width:3.2rem;height:.5rem;margin-inline-end:.35rem;vertical-align:middle;border-radius:99px;background:var(--tbq-line);overflow:hidden}
+.tbl-bar__fill{display:block;height:100%;background:var(--tbq-accent-bg);border-radius:inherit}
+.tbl-areahead .tbl-bar,header>.tbl-bar{width:min(16rem,100%);height:.6rem}
+@media (max-width:420px){
+  .tbl-area th,.tbl-area td{padding-inline:.45rem}
+  .tbl-bar{width:2rem}
+  .tbl-area__pct{min-width:0}
+}
+
+/* ---------- drill-down lists ---------- */
+.tbl-areahead{font-size:var(--tbq-fs-lg);margin:0}
+.tbl-actions .tbq-btn{flex:0 1 auto}
+.tbl-qlist{list-style:none;margin:0;padding:0;border:1px solid var(--tbq-line);border-radius:var(--tbq-radius);background:var(--tbq-panel);overflow:hidden}
+.tbl-qlist li+li{border-block-start:1px solid var(--tbq-line)}
+.tbl-qrow{display:flex;align-items:center;gap:.6rem;min-height:56px;padding:.55rem .8rem;color:var(--tbq-fg);text-decoration:none}
+.tbl-qrow:hover{background:var(--tbq-panel2)}
+.tbl-qrow:focus-visible{outline-offset:-3px}
+.tbl-qrow__t{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}
+.tbl-qrow__topic{font-weight:650;overflow-wrap:anywhere}
+.tbl-qrow .tbq-chip{flex:none}
+.tbl-qrow>svg{flex:none;color:var(--tbq-fg2)}
+@media (max-width:420px){.tbl-qrow{flex-wrap:wrap}.tbl-qrow__t{flex-basis:calc(100% - 2rem)}}
+.tbl-details summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;color:var(--tbq-accent);font-weight:650}
+.tbl-details[open] summary{margin-block-end:.4rem}
+
+/* ---------- Performance tables (views.js) ---------- */
+.tbqv-arealink{display:inline-flex;align-items:center;min-height:44px;font-weight:650;color:var(--tbq-accent)}
+.tbqv-few{font-size:var(--tbq-fs-xs);color:var(--tbq-fg2);font-weight:600}
+.tbqv-hylink{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem}
+.tbqv-hylink .tbq-h3{margin:0}
+
+/* ---------- High-yield review ---------- */
+.tbl-hy__controls{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem}
+.tbl-hy__group>h2{padding-block-end:.3rem;border-block-end:2px solid var(--tbq-line)}
+.tbl-hy__item .tbq-h3{margin:0}
+.tbl-hy__item .tbq-h3 a{color:var(--tbq-accent)}
+.tbl-hy__item .tbx-exp__part p{margin:0}
+.tbl-hy__item .tbx-exp__h{font-size:var(--tbq-fs-sm);font-weight:750;color:var(--tbq-fg2);margin-block:0 .3rem}
+.tbl-hy__item .tbx-hy .tbx-exp__h{color:var(--tbq-accent)}
+.tbl-hy__item .tbx-exp__pearl{padding:.6rem .8rem;border-radius:12px;border-inline-start:4px solid var(--tbq-warn);background:var(--tbq-warn-bg)}
+
+@media print{
+  .tbl-noprint,.tbl-actions{display:none!important}
+  .tbl-hy__item{break-inside:avoid;border:1px solid #999!important}
+  .tbl-hy__group>h2{break-after:avoid}
+  .tbx-hy,.tbx-mn{background:#fff!important;border-color:#777!important}
+  .tbx-hy .tbx-exp__h,.tbx-hy__list svg,.tbx-mn__letter,.tbl-hy__item .tbq-h3 a{color:#000!important}
+  .tbl-area__link::after{display:none}
+}
+
+/* long button labels ("Back to Performance: Nervous system & behavioral health") wrap instead of overflowing at 320px */
+.tbq-page .tbq-row>.tbq-btn{max-width:100%;white-space:normal;text-align:center}
+.tbx-revnav__pos{flex:1 1 0;min-width:0}
