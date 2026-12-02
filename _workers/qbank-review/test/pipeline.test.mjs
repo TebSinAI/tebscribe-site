@@ -7,6 +7,7 @@ const Q = "s2-med-001";
 const original = () => loadFile("step2ck-medicine.json").find((q) => q.id === Q);
 
 async function submit(env, qid = Q, extra) {
+  env.clock.advance(1);
   const r = await env.call("POST", "/v1/reports", { body: report(qid, extra) });
   assert.equal(r.status, 202, JSON.stringify(r.data));
   return r.data;
@@ -194,17 +195,21 @@ test("a report waiting behind another on the same question is not started", asyn
   const b = await submit(env);
   await env.drain();
   assert.equal((await status(env, a)).status, "queued");
-  { const ra = await env.service.store.getReport(a.id), rb = await env.service.store.getReport(b.id); console.log("DBG", ra.status, ra.history.map(h=>h.action+":"+(h.note||"")).join("|"), "B:", rb.status, rb.history.map(h=>h.action+":"+(h.note||"")).join("|")); }
   assert.equal(await env.service.processReport(b.id), "behind");
 });
 
 test("the question stays aside while another report on it is open", async () => {
   const env = setup();
-  env.claude.script("judge", judgeSound(), judgeUncertain());
-  await submit(env);
-  await submit(env);
+  let release;
+  const gate = new Promise((r) => { release = r; });
+  env.claude.script("judge", () => gate.then(() => judgeSound()), judgeUncertain());
+  const a = await submit(env); // its review waits at the gate
+  const b = await submit(env); // arrives while A is still open
+  release();
   await env.drain();
-  assert.deepEqual((await env.call("GET", "/v1/pool")).data.setAside, [Q]);
+  assert.equal((await status(env, a)).outcome, "upheld");
+  assert.equal((await status(env, b)).status, "needs-owner");
+  assert.deepEqual((await env.call("GET", "/v1/pool")).data.setAside, [Q], "B still holds the question aside");
 });
 
 test("daily review cap: extra reports wait queued until the next day", async () => {

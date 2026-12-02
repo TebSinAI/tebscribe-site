@@ -798,7 +798,7 @@
       /* tables */
       var missedN = S.counts(f || {}).incorrect;
       body.appendChild(h("section.tbq-stack", null, h("h2.tbq-h2", null, "By subject and by system"),
-        small("First attempts only. Correct = right on the first try, out of the questions you answered. \"few\" = fewer than " + MIN_N + " answered, too few to judge; the accuracy range appears from " + MIN_N + ". Select an area to see the questions you missed. Select a column heading to sort."),
+        small("First attempts only. \"few\" = fewer than " + MIN_N + " answered, too few to judge. Select an area to see the questions you missed."),
         areaTable("By subject", st.byDiscipline, "disciplines", one ? step : null), areaTable("By system", st.bySystem, "systems", one ? step : null),
         T.learn ? h("div.tbq-card.tbq-card--flat.tbqv-hylink", null, h("div.tbq-stack--sm", null, h("h3.tbq-h3", null, "High-yield review"),
           p(missedN ? "The high-yield points and memory aids from the " + plural(missedN, "question") + " you got wrong on your most recent try, in one printable page." : "When you miss a question, its high-yield points and memory aids collect here, in one printable page.", "tbq-small")),
