@@ -66,6 +66,9 @@ button[disabled]{opacity:.6;cursor:default}
 ul.what{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:12px}
 ul.what li{padding:14px 16px;border:1px solid var(--hair);border-radius:14px}
 ul.what b{display:block}
+.wait{margin:22px 0 0;padding:16px 18px;border:1px solid var(--hair);border-radius:14px;background:var(--panel)}
+.wait b{display:block}
+.wait a{font-weight:650}
 footer{max-width:680px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-size:.9rem}
 </style>
 </head>
@@ -103,8 +106,10 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
   <li><b>Graded notes</b>Write your note and get feedback against the templates U.S. physicians use.</li>
   <li><b>Teaching mode</b>See why the workup makes sense and what an attending will ask.</li>
  </ul>
+
+ <p class="wait"><b>While you wait, practice for free</b>Original USMLE practice questions with explanations for Step 1, Step 2 CK and Step 3. No account needed. <a href="/IMG/practice/">Open the free USMLE practice questions</a></p>
 </main>
-<footer><p>Free guide first: <a href="/IMG/">the 10-part IMG roadmap</a>. More on <a href="https://tebiq.com/img?utm_source=tebscribe&amp;utm_medium=spots&amp;utm_campaign=img&amp;utm_content=tebiq">tebIQ Academy</a>. <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+<footer><p>Free guide first: <a href="/IMG/">the 10-part IMG roadmap</a>, and <a href="/IMG/practice/">free USMLE practice questions</a>. More on <a href="https://tebiq.com/img?utm_source=tebscribe&amp;utm_medium=spots&amp;utm_campaign=img&amp;utm_content=tebiq">tebIQ Academy</a>. <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
 
 <script>
 (function () {
@@ -149,7 +154,8 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
         $("card").innerHTML = '<div class="done ok">You\'re on the list.' +
           "<strong>We'll email you when it's your turn</strong>" +
           "<span>Spots are limited. Invitations go out in the order people signed up." +
-          (r.status === 200 ? " (You'd already signed up with this email.)" : "") + "</span></div>";
+          (r.status === 200 ? " (You'd already signed up with this email.)" : "") + "</span>" +
+          '<p>While you wait: <a href="/IMG/practice/">free USMLE practice questions</a>.</p></div>';
         // A new signup is a lead for GA4; gtag exists only if the visitor accepted analytics cookies.
         if (r.status === 201 && typeof window.gtag === "function") {
           var t = window.tbUtm || {};
