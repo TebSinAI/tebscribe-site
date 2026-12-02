@@ -18,6 +18,9 @@ Static site on GitHub Pages (repo root = site root). The landing-train orchestra
 checks `manifest.json` lists exactly the files on disk, and runs the data-layer tests (`tests/qbank-store.test.mjs`).
 After changing any file under `IMG/practice/`, bump the `?v=` query in `IMG/practice/index.html` and the shell cache name
 in `IMG/practice/sw.js` so returning visitors get the new files.
+The exam pages (`IMG/practice/step-1/`, `step-2-ck/`, `step-3/`) load `practice.css`, `exam-page.css` and `js/exam-page.js` with the same
+`?v=`: bump it there too. Their block counts and times are static text that `tests/qbank-store.test.mjs` compares with
+`data/manifest.json` (`exam`), so change both together.
 
 After adding, renaming or editing a page, regenerate the sitemap (lastmod = git commit date, or today for uncommitted files) and commit it:
 

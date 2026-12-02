@@ -203,7 +203,7 @@
       function () { startTest(ctx, { step: step, mode: "timed", count: n10, label: stepLabel + " micro-block" }); });
     var a = h("a.tbq-card.tbq-card--flat.tbq-card--link.tbqv-tile", { href: buildHref({ step: step, mode: "exam" }) },
       h("span.tbqv-tile__title", null, "Exam simulation"),
-      h("span.tbqv-tile__sub", null, ex ? (ex.days.length ? listWords(ex.days.map(function (d) { return d.short; })).replace(/ and /, " or ") + ". " : "") + "Blocks of up to " + ex.blockSize + " questions, " + mins(ex.blockSeconds) + " each, with break time. You choose how many blocks." + (ex.excludes ? " " + ex.excludes : "") : "Blocks with breaks. You choose how many."));
+      h("span.tbqv-tile__sub", null, ex ? (ex.days.length ? listWords(ex.days.map(function (d) { return d.short; })).replace(/ and /, " or ") + ". " : "") + "Blocks of up to " + ex.blockSize + " questions, " + mins(ex.blockSeconds) + " each, with break time. You choose how many blocks." + (ex.excludes ? " The CCS cases are not included here." : "") : "Blocks with breaks. You choose how many."));
     if (ex) box.appendChild(a);
     tile("IMG focus", "Ethics, communication, patient safety and biostatistics. " + plural(nImg, "question") + " with explanations as you go (" + img.unused + " of " + img.total + " unused).", nImg,
       "No IMG focus questions for " + stepLabel + " yet.", function () { startTest(ctx, { step: step, mode: "tutor", tags: ["img-focus"], count: nImg, label: "IMG focus" }); });

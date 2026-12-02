@@ -1252,7 +1252,7 @@ test("shipped data: manifest exam config and blueprint, labs table, real bank en
     assert.equal(s3.ok, true, JSON.stringify(s3));
     assert.equal(s3.session.qids.length, Math.min(20, have3));
     assert.equal(s3.session.exam.day.id, d.id);
-    assert.equal(s3.session.exam.breakTotalMs, Math.round(2700000 / d.blocks));
+    assert.equal(s3.session.exam.breakTotalMs, Math.round(3300000 / d.blocks));
     assert.ok(s3.session.qids.every((id) => store.getQuestion(id).step === "step3"));
     store.deleteSession(s3.session.id);
   }

@@ -267,6 +267,7 @@
     function part(title, body, cls) { if (!body) return; box.appendChild(el("div.tbx-exp__part" + (cls ? "." + cls : ""), null, el("h3.tbx-exp__h", null, title), typeof body === "string" ? ui.text(body) : body)); }
     function choiceText(id) { var c = q.choices.filter(function (x) { return x.id === id; })[0]; return c ? c.text : ""; }
     box.appendChild(el("div.tbq-row", null, statusChip(q),
+      q.step ? el("span.tbq-chip", null, lab("step", q.step)) : null,
       q.topic ? el("span.tbq-chip", null, q.topic) : null,
       el("span.tbq-chip", null, lab("system", q.system)), el("span.tbq-chip", null, lab("discipline", q.discipline))));
     part("Educational objective", ex.summary, "tbx-exp__goal");
@@ -1051,7 +1052,7 @@
     page.appendChild(warn.el);
     page.appendChild(el("div.tbq-stack.tbq-stack--sm", null,
       el("h1.tbq-h1", null, "Results"),
-      el("p.tbq-muted", null, (ses.label || lab("mode", res.mode)) + (res.finishedAt ? " · " + new Date(res.finishedAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : ""))));
+      el("p.tbq-muted", null, (ses.label || lab("mode", res.mode)) + (ses.step && String(ses.label || "").indexOf(lab("step", ses.step)) < 0 ? " · " + lab("step", ses.step) : "") + (res.finishedAt ? " · " + new Date(res.finishedAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : ""))));
 
     // score
     var score = el("section.tbq-card.tbx-score", { "aria-label": "Score" },
