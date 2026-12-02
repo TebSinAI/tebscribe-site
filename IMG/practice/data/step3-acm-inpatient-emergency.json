@@ -47,7 +47,14 @@
         "E": "An echocardiogram will be obtained during the admission to measure ejection fraction, but it does not treat ongoing ischemia and must not delay the catheterization laboratory."
       },
       "pearl": "NSTEMI plus refractory pain, shock, acute heart failure or ventricular arrhythmia: angiography within 2 hours, not 24.",
-      "imgNote": "The 2-hour and 24-hour time frames come from the ACC/AHA guidelines for acute coronary syndromes; the European Society of Cardiology guidelines use similar categories."
+      "imgNote": "The 2-hour and 24-hour time frames come from the ACC/AHA guidelines for acute coronary syndromes; the European Society of Cardiology guidelines use similar categories.",
+      "highYield": [
+        "NSTE-ACS with angina that persists despite maximal medical therapy -> immediate angiography, within about 2 hours.",
+        "Very-high-risk features for immediate angiography: refractory angina, shock or instability, acute heart failure, new mitral regurgitation, sustained VT or VF.",
+        "NSTEMI with elevated troponin whose pain has settled -> early invasive strategy, angiography within about 24 hours.",
+        "Fibrinolysis is only for STEMI when primary PCI cannot be done in time; in NSTE-ACS it adds bleeding without benefit.",
+        "Stress testing is contraindicated during ongoing rest pain; it is for low-risk, troponin-negative, symptom-free patients."
+      ]
     },
     "glossary": [
       {
@@ -107,7 +114,14 @@
         "D": "Blind manual compression treats active bleeding or an expanding hematoma immediately after sheath removal. It will not reliably close an established pseudoaneurysm and does not establish the diagnosis.",
         "E": "An undiagnosed pseudoaneurysm of this size can expand, rupture, compress the femoral nerve or vein, or embolize. A simple stable hematoma without a bruit or pulsatility could be observed."
       },
-      "pearl": "Groin mass after catheterization: pulsatile with a systolic bruit is pseudoaneurysm, continuous bruit is arteriovenous fistula, back pain with hypotension is retroperitoneal bleed."
+      "pearl": "Groin mass after catheterization: pulsatile with a systolic bruit is pseudoaneurysm, continuous bruit is arteriovenous fistula, back pain with hypotension is retroperitoneal bleed.",
+      "highYield": [
+        "Pulsatile groin mass with a systolic bruit after femoral access -> pseudoaneurysm; confirm with duplex ultrasound.",
+        "Continuous bruit with arterialized venous flow -> arteriovenous fistula; no flow on duplex -> simple hematoma.",
+        "Back or flank pain, hypotension and falling hemoglobin after a high femoral puncture -> retroperitoneal hematoma; get noncontrast CT.",
+        "Large or symptomatic pseudoaneurysm -> ultrasound-guided thrombin injection; small ones often thrombose and can be followed with ultrasound.",
+        "Never incise a pulsatile mass over an artery: risk of uncontrolled bleeding."
+      ]
     },
     "refs": [
       "Review: vascular access complications of cardiac catheterization (hematoma, pseudoaneurysm, arteriovenous fistula, retroperitoneal hemorrhage)"
@@ -161,7 +175,21 @@
         "C": "Saline would be considered for true hypovolemia with hypotension and a rising creatinine after over-diuresis. He has clear signs of volume overload, and his creatinine is unchanged.",
         "E": "Ultrafiltration is reserved for congestion refractory to an escalated, combined diuretic regimen. A dose that merely matches his home dose has not yet been a real trial of diuretics."
       },
-      "pearl": "No response to a loop diuretic means the dose is below the threshold: give more per dose (then add a thiazide), not the same dose more often."
+      "pearl": "No response to a loop diuretic means the dose is below the threshold: give more per dose (then add a thiazide), not the same dose more often.",
+      "highYield": [
+        "Congested but warm, normotensive heart failure patient not diuresing -> increase the IV loop diuretic dose.",
+        "Loop diuretics have a threshold: give a bigger single dose, not the same dose more often.",
+        "Usual IV furosemide daily dose in decompensation: about 1 to 2.5 times the home oral dose.",
+        "Still congested on high-dose IV loop diuretic -> add a thiazide-type diuretic such as metolazone; ultrafiltration only if that fails.",
+        "Inotropes such as dobutamine are for low output: hypotension, cool extremities, worsening kidney function from poor perfusion."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "classic",
+        "text": "Warm or cold, wet or dry",
+        "meaning": "Bedside profiles in acute heart failure: warm or cold describes perfusion, wet or dry describes congestion. Warm and wet (this patient) needs more diuretic; cold and wet needs perfusion support (such as an inotrope) as well as diuresis.",
+        "note": "Oral diuretics are restarted only once the patient is dry (euvolemic)."
+      }
     },
     "refs": [
       "Review: stepped diuretic therapy and the warm/cold, wet/dry profiles in acute decompensated heart failure"
@@ -215,7 +243,14 @@
         "D": "Reassurance and discharge fit a young, healthy patient with a typical vasovagal episode (trigger, prodrome of warmth and nausea, upright posture) and a normal ECG.",
         "E": "Head CT has very low yield in syncope without head injury or focal neurologic findings; transient global loss of consciousness with immediate recovery is almost never caused by a structural brain lesion."
       },
-      "pearl": "Syncope with known heart disease, on exertion, while supine or seated, or with no warning: treat as cardiac and admit."
+      "pearl": "Syncope with known heart disease, on exertion, while supine or seated, or with no warning: treat as cardiac and admit.",
+      "highYield": [
+        "Syncope with structural heart disease or reduced ejection fraction -> admit with continuous monitoring, even with a normal ECG and troponin.",
+        "High-risk syncope features: no warning, while seated or supine, during exertion, known heart disease.",
+        "Old MI scar with low ejection fraction is the substrate for ventricular tachycardia; consider EP study or an ICD.",
+        "Vasovagal pattern: a trigger, warmth and nausea beforehand, upright posture; a low-risk patient can go home.",
+        "Tilt-table testing is for recurrent suspected reflex syncope without heart disease; head CT has very low yield without head injury or focal signs."
+      ]
     },
     "refs": [
       "Review: high-risk features in syncope and indications for admission"
@@ -270,7 +305,14 @@
         "D": "Temporary transvenous pacing is for bradycardia with ongoing hemodynamic compromise that does not respond to atropine or chronotropic infusions. She is stable with a pulse of 54/min."
       },
       "pearl": "Before any pacemaker, ask: drugs, potassium, thyroid, ischemia, sleep apnea. Fix the reversible cause, then reassess.",
-      "imgNote": "Combining a beta blocker with verapamil or diltiazem is a classic prescribing error in older adults. In the U.S., medication lists are often built by several clinicians in different systems; reconciling them at every visit is expected of the treating physician."
+      "imgNote": "Combining a beta blocker with verapamil or diltiazem is a classic prescribing error in older adults. In the U.S., medication lists are often built by several clinicians in different systems; reconciling them at every visit is expected of the treating physician.",
+      "highYield": [
+        "Symptomatic bradycardia from a reversible cause (most often AV nodal blocking drugs) -> stop the drug and observe on telemetry.",
+        "Beta blocker plus a nondihydropyridine calcium channel blocker (diltiazem, verapamil) has additive effects on the sinus and AV nodes.",
+        "Extended-release drugs can cause bradycardia to return for a day or more, so monitored observation is needed rather than discharge.",
+        "Temporary transvenous pacing: bradycardia with ongoing hemodynamic compromise despite atropine or chronotropic infusions.",
+        "Permanent pacemaker: symptomatic sinus node dysfunction or high-grade AV block without a reversible cause."
+      ]
     },
     "refs": [
       "Review: reversible causes of bradycardia and indications for permanent pacing"
@@ -325,7 +367,14 @@
         "E": "Catheter-directed or systemic thrombolysis is considered for high-risk embolism with hypotension, or for intermediate-risk patients who deteriorate on anticoagulation."
       },
       "pearl": "After diagnosing a pulmonary embolism, ask three questions: blood pressure, right ventricle, troponin. All normal with a low risk score and a safe home means the patient can go home on a direct oral anticoagulant.",
-      "imgNote": "Outpatient care depends on the patient actually obtaining the drug. In the U.S. that means confirming insurance coverage or dispensing a starter pack before discharge, which is why the stem mentions prescription coverage."
+      "imgNote": "Outpatient care depends on the patient actually obtaining the drug. In the U.S. that means confirming insurance coverage or dispensing a starter pack before discharge, which is why the stem mentions prescription coverage.",
+      "highYield": [
+        "Stable PE with sPESI 0, normal RV and troponin, low bleeding risk and a safe home -> outpatient treatment with a DOAC.",
+        "sPESI points: age over 80, cancer, chronic heart or lung disease, pulse 110/min or more, systolic BP below 100, saturation below 90%.",
+        "Apixaban and rivaroxaban need no parenteral lead-in; dabigatran and edoxaban need several days of heparin first.",
+        "RV dilation or elevated troponin -> intermediate risk, admit; hypotension -> high risk, consider thrombolysis.",
+        "IVC filter only for acute proximal VTE with an absolute contraindication to anticoagulation, such as active major bleeding."
+      ]
     },
     "glossary": [
       {
@@ -385,7 +434,26 @@
         "C": "Raising positive end-expiratory pressure recruits collapsed alveoli in conditions such as acute respiratory distress syndrome, where the plateau pressure is high. It will not overcome an obstructed airway.",
         "D": "Diuresis treats pulmonary edema, which stiffens the lungs and raises plateau pressure along with peak pressure, typically with diffuse crackles."
       },
-      "pearl": "Peak up, plateau unchanged: airway (suction, check the tube, bronchodilator). Peak and plateau both up: lung or pleura (pneumothorax, edema, mainstem intubation, ARDS)."
+      "pearl": "Peak up, plateau unchanged: airway (suction, check the tube, bronchodilator). Peak and plateau both up: lung or pleura (pneumothorax, edema, mainstem intubation, ARDS).",
+      "highYield": [
+        "Volume ventilation: peak pressure up with plateau unchanged -> airway resistance problem (secretions, kinked or bitten tube, bronchospasm).",
+        "Peak and plateau both up -> compliance problem: pneumothorax, pulmonary edema, mainstem intubation, ARDS.",
+        "Peak pressure reflects resistance plus compliance; plateau pressure (inspiratory hold, no flow) reflects compliance only.",
+        "High peak pressure with secretions -> pass a suction catheter; if it will not pass, the tube is blocked and must be cleared or replaced.",
+        "Tension pneumothorax: both pressures up, one-sided absent breath sounds, tracheal deviation, hypotension."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "DOPE",
+        "meaning": [
+          "Displacement of the tube",
+          "Obstruction of the tube (secretions, kink, biting)",
+          "Pneumothorax",
+          "Equipment failure"
+        ],
+        "note": "Use for any sudden deterioration in an intubated patient; this case is O."
+      }
     },
     "refs": [
       "Review: peak versus plateau pressure and the approach to acute deterioration of a ventilated patient"
@@ -440,7 +508,14 @@
         "E": "Blood gas analysis is for severe or deteriorating asthma, where a normal or rising PaCO2 warns of fatigue. A chest radiograph is for suspected pneumonia or pneumothorax. Neither is needed with a clear clinical recovery."
       },
       "pearl": "Asthma discharge checklist: peak flow 70% or better and holding, oral steroid course, inhaled corticosteroid, technique checked, action plan, follow-up within a week.",
-      "imgNote": "Albuterol is the U.S. name for salbutamol. U.S. guidance uses peak expiratory flow as a percentage of the patient's personal best or predicted value; many patients do not know their personal best, in which case the predicted value is used."
+      "imgNote": "Albuterol is the U.S. name for salbutamol. U.S. guidance uses peak expiratory flow as a percentage of the patient's personal best or predicted value; many patients do not know their personal best, in which case the predicted value is used.",
+      "highYield": [
+        "Asthma exacerbation discharge: minimal symptoms and peak flow about 70% or more, sustained 60 minutes after the last bronchodilator.",
+        "Discharge with oral prednisone for about 5 to 7 days; no taper is needed.",
+        "Also start or step up an inhaled corticosteroid controller, check technique, give a written action plan and arrange follow-up within about a week.",
+        "Incomplete response (peak flow about 40% to 69% with symptoms), hypoxemia or prior intubation -> admit.",
+        "Blood gas only for severe or worsening asthma: a normal or rising PaCO2 warns of fatigue and impending respiratory failure."
+      ]
     },
     "refs": [
       "Review: emergency department management of asthma exacerbations, response categories and discharge planning"
@@ -495,7 +570,14 @@
         "E": "Trimethoprim-sulfamethoxazole treats Pneumocystis pneumonia and some MRSA skin infections. It is not reliable empiric therapy for hospital-acquired pneumonia and does not cover Pseudomonas."
       },
       "pearl": "Hospital-acquired pneumonia: always cover Pseudomonas and S. aureus; add vancomycin or linezolid if local MRSA prevalence exceeds 20% or intravenous antibiotics were given in the past 90 days. De-escalate with cultures.",
-      "imgNote": "U.S. guidelines dropped the category 'healthcare-associated pneumonia' in 2016. Nursing home residence or dialysis no longer triggers broad-spectrum therapy by itself; what counts is where the pneumonia began and the individual risk factors for resistant organisms."
+      "imgNote": "U.S. guidelines dropped the category 'healthcare-associated pneumonia' in 2016. Nursing home residence or dialysis no longer triggers broad-spectrum therapy by itself; what counts is where the pneumonia began and the individual risk factors for resistant organisms.",
+      "highYield": [
+        "Pneumonia starting 48 hours or more after admission = hospital-acquired: cover Pseudomonas, other gram-negative rods and S. aureus.",
+        "Add vancomycin or linezolid if unit MRSA rate is over 20% or unknown, IV antibiotics in the past 90 days, or high risk of death.",
+        "Add a second antipseudomonal drug of a different class for IV antibiotics in the past 90 days or high risk of death (septic shock, ventilation).",
+        "Ceftriaxone plus azithromycin is for community-acquired pneumonia; ceftriaxone does not cover Pseudomonas.",
+        "Narrow therapy when cultures return; a 7-day course is usual."
+      ]
     },
     "refs": [
       "Review: hospital-acquired and ventilator-associated pneumonia, risk factors for multidrug-resistant organisms and empiric regimens"
@@ -549,7 +631,20 @@
         "D": "Tube feeding (nasogastric or nasojejunal) is for patients who cannot eat, typically those with severe pancreatitis, persistent pain, ileus or vomiting after several days. It is preferred over parenteral nutrition in that group.",
         "E": "Parenteral nutrition is a last resort when enteral feeding is impossible or not tolerated; it carries higher rates of infection and other complications."
       },
-      "pearl": "Mild pancreatitis: feed when hungry, not when the lipase is normal. Enteral beats parenteral whenever the gut works."
+      "pearl": "Mild pancreatitis: feed when hungry, not when the lipase is normal. Enteral beats parenteral whenever the gut works.",
+      "highYield": [
+        "Mild acute pancreatitis -> start oral feeding as soon as pain and nausea allow, usually within 24 hours.",
+        "Do not wait for lipase to normalize; enzyme levels lag behind clinical recovery.",
+        "A low-fat solid diet is as safe as starting with clear liquids.",
+        "Patient cannot eat (severe pancreatitis) -> enteral tube feeding (nasogastric or nasojejunal), preferred over parenteral nutrition.",
+        "Mild gallstone pancreatitis -> cholecystectomy during the same admission."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "classic",
+        "text": "If the gut works, use it",
+        "meaning": "Feed by mouth when possible, by enteral tube when the patient cannot eat, and use parenteral nutrition only when the gut cannot be used."
+      }
     },
     "refs": [
       "Review: supportive care of acute pancreatitis (fluids, nutrition, timing of cholecystectomy)"
@@ -603,7 +698,20 @@
         "C": "A beta blocker is half of the regimen. Waiting a year for the next endoscopy leaves the remaining varices untreated during the period of highest rebleeding risk.",
         "E": "A shunt is used when bleeding cannot be controlled or recurs despite beta blocker and banding, or pre-emptively within 72 hours in selected high-risk patients (advanced Child-Pugh class). It increases hepatic encephalopathy and is not routine after a controlled first bleed."
       },
-      "pearl": "Primary prevention of variceal bleeding: beta blocker or banding. Secondary prevention: beta blocker and banding."
+      "pearl": "Primary prevention of variceal bleeding: beta blocker or banding. Secondary prevention: beta blocker and banding.",
+      "highYield": [
+        "After a variceal bleed is controlled -> nonselective beta blocker plus repeat band ligation every few weeks until the varices are gone.",
+        "Never bled: beta blocker or banding. Has bled: beta blocker and banding together.",
+        "Acute variceal bleed: IV octreotide for 2 to 5 days, prophylactic antibiotic (ceftriaxone) and endoscopic band ligation.",
+        "TIPS: bleeding uncontrolled or recurrent despite beta blocker and banding, or early in selected high-risk patients; it increases encephalopathy.",
+        "Nitrates alone do not reduce rebleeding or mortality. Also treat alcohol use disorder and refer for transplant evaluation."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "One before, two after",
+        "meaning": "Before any bleed, one treatment (a nonselective beta blocker or banding). After a bleed, two treatments together (beta blocker plus banding)."
+      }
     },
     "refs": [
       "Review: management of portal hypertension, primary and secondary prophylaxis of variceal hemorrhage"
@@ -658,7 +766,14 @@
         "E": "A tagged red cell scan can detect slow intermittent bleeding but localizes poorly and offers no therapy; like angiography it requires active bleeding at the time of the study."
       },
       "pearl": "Hematochezia: stable and settling means prepared colonoscopy; unstable and ongoing means resuscitate, consider an upper source, and get CT angiography.",
-      "imgNote": "In the U.S. average-risk adults are advised to begin colorectal cancer screening at age 45 (USPSTF, 2021). A 72-year-old who has never been screened is common in practice and makes colonoscopy doubly useful here."
+      "imgNote": "In the U.S. average-risk adults are advised to begin colorectal cancer screening at age 45 (USPSTF, 2021). A 72-year-old who has never been screened is common in practice and makes colonoscopy doubly useful here.",
+      "highYield": [
+        "Stable patient whose hematochezia has slowed or stopped -> colonoscopy after full bowel preparation during the admission.",
+        "Ongoing hematochezia with instability -> resuscitate, consider an upper source, CT angiography, then catheter embolization.",
+        "Clues to a brisk upper GI source: hematemesis, instability, high BUN-to-creatinine ratio -> upper endoscopy first.",
+        "Painless hematochezia in older adults: usually diverticular bleeding or angiodysplasia; colorectal cancer must be excluded.",
+        "CT angiography and tagged red cell scans need active bleeding; capsule endoscopy is for a small-bowel source after negative upper and lower endoscopy."
+      ]
     },
     "refs": [
       "Review: evaluation of acute lower gastrointestinal bleeding by hemodynamic status"
@@ -712,7 +827,14 @@
         "C": "Erythromycin, a motilin agonist, accelerates gastric emptying but has not been shown to shorten postoperative ileus.",
         "D": "Neostigmine is given for acute colonic pseudo-obstruction with massive colonic dilation after mechanical obstruction is excluded. It causes bradycardia and forceful contraction, which is undesirable with a fresh anastomosis."
       },
-      "pearl": "Postoperative ileus: gas everywhere including the rectum, quiet abdomen, no fever. Fix potassium and magnesium, cut opioids, get the patient walking."
+      "pearl": "Postoperative ileus: gas everywhere including the rectum, quiet abdomen, no fever. Fix potassium and magnesium, cut opioids, get the patient walking.",
+      "highYield": [
+        "Postoperative ileus: distension, no flatus, quiet abdomen, gas throughout small bowel, colon and rectum with no transition point.",
+        "Treat by correcting low potassium and magnesium, cutting opioids, walking and fluids; NG tube only for repeated vomiting or marked distension.",
+        "The colon is the last to recover motility, around day 3 to 5 after open surgery.",
+        "Fever, tachycardia, leukocytosis or focal or rebound tenderness -> suspect anastomotic leak or strangulation, not simple ileus.",
+        "Neostigmine and colonoscopic decompression are for Ogilvie syndrome (marked colonic dilation), not routine ileus."
+      ]
     },
     "glossary": [
       {
@@ -773,7 +895,27 @@
         "E": "Dialysis is indicated for refractory hyperkalemia, severe acidosis, volume overload unresponsive to diuretics, or uremic complications. None is present, and the cause is reversible."
       },
       "pearl": "Oliguria on the ward: scan the bladder before ordering fluids or furosemide. Drugs that cause retention: opioids, anticholinergics, first-generation antihistamines.",
-      "imgNote": "Diphenhydramine is sold over the counter in the U.S. as a sleep aid and is frequently ordered in hospital for insomnia. It appears on the American Geriatrics Society Beers Criteria list of drugs to avoid in older adults because of confusion and urinary retention."
+      "imgNote": "Diphenhydramine is sold over the counter in the U.S. as a sleep aid and is frequently ordered in hospital for insomnia. It appears on the American Geriatrics Society Beers Criteria list of drugs to avoid in older adults because of confusion and urinary retention.",
+      "highYield": [
+        "New AKI with low urine output in hospital -> rule out obstruction first with a bedside bladder scan.",
+        "Acute urinary retention -> urethral catheter; kidney function usually recovers quickly once the obstruction is relieved.",
+        "Retention risk: older man with prostate enlargement plus opioids, anticholinergics (such as diphenhydramine) or spinal anesthesia.",
+        "After decompression: stop anticholinergics, start an alpha-1 blocker such as tamsulosin before a voiding trial, and watch for postobstructive diuresis.",
+        "Fluids are for prerenal oliguria with volume depletion; furosemide does not treat obstruction."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "AEIOU",
+        "meaning": [
+          "Acidosis, severe and refractory",
+          "Electrolytes: refractory hyperkalemia",
+          "Ingestion of a dialyzable toxin (such as lithium, methanol, ethylene glycol)",
+          "Overload of volume not responding to diuretics",
+          "Uremia with complications (pericarditis, encephalopathy, bleeding)"
+        ],
+        "note": "Indications for urgent dialysis; none applies here, because the cause is reversible."
+      }
     },
     "glossary": [
       {
@@ -862,7 +1004,21 @@
         "D": "A potassium-sparing diuretic helps in hypokalemia from hyperaldosteronism or loop and thiazide diuretics. It does not address magnesium depletion and acts too slowly for an inpatient with ECG changes.",
         "E": "Potassium phosphate is chosen when hypophosphatemia coexists, as in refeeding or treated diabetic ketoacidosis. Changing the salt does not overcome magnesium-dependent potassium wasting."
       },
-      "pearl": "Potassium will not stay up until magnesium is repleted. Check magnesium in every patient with hypokalemia that is severe, refractory or accompanied by hypocalcemia."
+      "pearl": "Potassium will not stay up until magnesium is repleted. Check magnesium in every patient with hypokalemia that is severe, refractory or accompanied by hypocalcemia.",
+      "highYield": [
+        "Hypokalemia that does not correct with adequate potassium replacement -> check and replace magnesium.",
+        "Low intracellular magnesium removes the block on ROMK channels in the distal nephron, so potassium leaks into the urine.",
+        "Magnesium depletion is common in alcohol use disorder (poor intake and kidney wasting).",
+        "Low magnesium also causes hypocalcemia that does not correct until magnesium is replaced.",
+        "Hypokalemia ECG: flat T waves and U waves; low magnesium adds a risk of torsades de pointes.",
+        "Hypokalemia with hypertension or unexplained metabolic alkalosis -> check renin and aldosterone."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Magnesium is the cork",
+        "meaning": "Picture magnesium as the cork in the kidney's potassium leak. With no cork, potassium given by vein or mouth drains out in the urine almost as fast as it goes in. Put the cork back (magnesium) and potassium stays."
+      }
     },
     "refs": [
       "Review: causes of refractory hypokalemia; magnesium depletion in alcohol use disorder"
@@ -949,7 +1105,14 @@
         "D": "Oral calcium is still calcium loading for a transient redistribution problem. It is useful as a phosphate binder and supplement in chronic kidney disease.",
         "E": "Dialysis in rhabdomyolysis is for established kidney failure with refractory hyperkalemia, acidosis or volume overload. His creatinine is normal and urine output is brisk."
       },
-      "pearl": "Rhabdomyolysis: hypocalcemia early, hypercalcemia late. Treat the low calcium only if there are symptoms, QT prolongation or dangerous hyperkalemia."
+      "pearl": "Rhabdomyolysis: hypocalcemia early, hypercalcemia late. Treat the low calcium only if there are symptoms, QT prolongation or dangerous hyperkalemia.",
+      "highYield": [
+        "Early hypocalcemia in rhabdomyolysis -> do not treat unless symptomatic, QT is prolonged, or there is severe hyperkalemia.",
+        "Calcium deposits in injured muscle early and returns to the blood during recovery, so giving calcium risks rebound hypercalcemia.",
+        "Treat rhabdomyolysis with IV fluids for a high urine output (around 200 to 300 mL/h) until CK has clearly fallen.",
+        "Monitor potassium, calcium, phosphate and creatinine; hyperkalemia is the most dangerous early complication.",
+        "Dialysis is for established kidney failure with refractory hyperkalemia, acidosis or volume overload."
+      ]
     },
     "refs": [
       "Review: electrolyte disturbances in rhabdomyolysis and goals of fluid therapy"
@@ -1004,7 +1167,14 @@
         "D": "An intravenous insulin infusion is the standard for critically ill patients, diabetic ketoacidosis and hyperosmolar hyperglycemic state. A stable patient eating on a general ward is managed with subcutaneous insulin."
       },
       "pearl": "Inpatient who is eating: basal + mealtime + correction insulin. Sliding scale as the whole regimen chases the glucose and never catches it.",
-      "imgNote": "U.S. laboratories report glucose in mg/dL; divide by 18 to get mmol/L. 'Sliding scale' is everyday U.S. ward language for correction-dose insulin given according to the measured glucose."
+      "imgNote": "U.S. laboratories report glucose in mg/dL; divide by 18 to get mmol/L. 'Sliding scale' is everyday U.S. ward language for correction-dose insulin given according to the measured glucose.",
+      "highYield": [
+        "Noncritically ill inpatient who is eating, with persistent hyperglycemia -> scheduled basal plus mealtime plus correction insulin.",
+        "Sliding-scale insulin alone only reacts after glucose is high: it gives no basal or meal coverage.",
+        "Usual inpatient aim: most glucose values at or below 180 mg/dL while avoiding hypoglycemia.",
+        "Sulfonylureas cause hypoglycemia when hospital meals are delayed or missed; oral agents are usually resumed near discharge.",
+        "IV insulin infusion is for critically ill patients, diabetic ketoacidosis and hyperosmolar hyperglycemic state."
+      ]
     },
     "glossary": [
       {
@@ -1065,7 +1235,20 @@
         "E": "Axis recovery after long-term therapy takes months, not a week; a rapid taper would risk both adrenal insufficiency and a flare of polymyositis, and delays cancer surgery."
       },
       "pearl": "Prednisone 20 mg or more daily for 3 weeks or longer, or a cushingoid appearance: assume adrenal suppression and cover major surgery with hydrocortisone.",
-      "imgNote": "Cosyntropin is the U.S. name for synthetic ACTH (tetracosactide; the 'short Synacthen test' elsewhere). Hydrocortisone dosing schedules differ between institutions; examiners test the principle (cover the stress, then return quickly to baseline), not a specific milligram schedule."
+      "imgNote": "Cosyntropin is the U.S. name for synthetic ACTH (tetracosactide; the 'short Synacthen test' elsewhere). Hydrocortisone dosing schedules differ between institutions; examiners test the principle (cover the stress, then return quickly to baseline), not a specific milligram schedule.",
+      "highYield": [
+        "Prednisone 20 mg daily or more for 3 weeks or longer, or a cushingoid appearance -> assume HPA axis suppression.",
+        "Major surgery in a suppressed patient: usual morning dose plus IV hydrocortisone at induction, stress doses for 24 to 48 hours, then back to maintenance.",
+        "Prednisone 5 mg daily or less, or a minor procedure under local anesthesia -> continue the usual dose without stress dosing.",
+        "Cosyntropin test only when suppression is uncertain (intermediate doses, recently stopped); do not delay surgery for it.",
+        "Abrupt steroid withdrawal risks adrenal crisis with hypotension that does not respond to fluids; axis recovery takes months."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "20 for 3",
+        "meaning": "Prednisone 20 mg a day or more for 3 weeks or more: assume the adrenal axis is suppressed and give stress-dose hydrocortisone for major surgery."
+      }
     },
     "refs": [
       "Review: hypothalamic-pituitary-adrenal axis suppression by exogenous glucocorticoids and perioperative stress dosing"
@@ -1120,7 +1303,30 @@
         "E": "Physical restraints increase agitation, injury, pressure injury and the duration of delirium. They are used only when there is imminent risk of serious harm and nothing else works, with frequent reassessment."
       },
       "pearl": "For delirium, subtract before you add: remove the offending drug, the catheter and the restraint before reaching for a sedative.",
-      "imgNote": "Many U.S. hospitals run structured delirium-prevention programs for older inpatients. First-generation antihistamines and benzodiazepines for sleep are flagged by the American Geriatrics Society Beers Criteria as drugs to avoid in older adults."
+      "imgNote": "Many U.S. hospitals run structured delirium-prevention programs for older inpatients. First-generation antihistamines and benzodiazepines for sleep are flagged by the American Geriatrics Society Beers Criteria as drugs to avoid in older adults.",
+      "highYield": [
+        "Delirium: acute, fluctuating inattention, often worse at night -> find and remove precipitants first.",
+        "Common precipitants: anticholinergics such as diphenhydramine, benzodiazepines, urinary catheters, restraints, pain, infection, hypoxia, poor sleep.",
+        "Nonpharmacologic care: reorientation, glasses and hearing aids, family presence, daytime mobilization, quiet dark nights.",
+        "Benzodiazepines worsen delirium in older adults; they are the treatment only for alcohol or sedative withdrawal.",
+        "Low-dose haloperidol, briefly, only for dangerous agitation; head CT only with focal signs, head injury, anticoagulation or no other cause."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "DELIRIUM",
+        "meaning": [
+          "Drugs (anticholinergics, sedatives, opioids)",
+          "Electrolyte and metabolic disturbances",
+          "Lack of drugs (alcohol or sedative withdrawal)",
+          "Infection",
+          "Reduced sensory input (no glasses or hearing aids)",
+          "Intracranial problems (stroke, bleeding)",
+          "Urinary retention and fecal impaction",
+          "Myocardial and pulmonary problems (MI, hypoxia)"
+        ],
+        "note": "Causes to search for. Here the culprit is D (diphenhydramine), and the urinary catheter is a tether to remove."
+      }
     },
     "refs": [
       "Review: precipitants, prevention and management of delirium in hospitalized older adults"
@@ -1167,14 +1373,27 @@
     "answer": "D",
     "explanation": {
       "summary": "A nondisabling stroke or TIA with 70% to 99% stenosis of the ipsilateral internal carotid artery is an indication for carotid revascularization, ideally within 2 weeks of the event, because the risk of recurrent stroke is highest early.",
-      "correct": "His left hemispheric cortical infarct (right-hand weakness and aphasia) lies in the territory of the left internal carotid artery, which is 80% stenosed; no cardiac source was found. This is symptomatic high-grade carotid stenosis. Randomized trials (NASCET and others) showed a large reduction in recurrent stroke with endarterectomy for symptomatic stenosis of 70% to 99%. The benefit depends on timing: the risk of another stroke is concentrated in the first days to weeks, and pooled analyzes show that most of the benefit is lost if surgery is delayed for months. The AHA/ASA secondary stroke prevention guideline (2021) recommends revascularization within 2 weeks of the index event when the stroke is minor or nondisabling and the patient is otherwise fit for surgery.",
+      "correct": "His left hemispheric cortical infarct (right-hand weakness and aphasia) lies in the territory of the left internal carotid artery, which is 80% stenosed; no cardiac source was found. This is symptomatic high-grade carotid stenosis. Randomized trials (NASCET and others) showed a large reduction in recurrent stroke with endarterectomy for symptomatic stenosis of 70% to 99%. The benefit depends on timing: the risk of another stroke is concentrated in the first days to weeks, and pooled analyses show that most of the benefit is lost if surgery is delayed for months. The AHA/ASA secondary stroke prevention guideline (2021) recommends revascularization within 2 weeks of the index event when the stroke is minor or nondisabling and the patient is otherwise fit for surgery.",
       "distractors": {
         "A": "Anticoagulation is for cardioembolic stroke, chiefly atrial fibrillation. Monitoring and echocardiography were normal, and anticoagulants are not superior to antiplatelet therapy for large-artery atherosclerosis.",
         "B": "The right carotid stenosis is 40% and asymptomatic; revascularization gives no benefit at that degree of narrowing, and simultaneous bilateral surgery adds risk.",
         "C": "Waiting months was once advised for fear of hemorrhagic transformation, and a delay is still appropriate after a large disabling infarct. After a small stroke the delay simply exposes him to the period of highest recurrence risk.",
         "E": "Surveillance imaging with medical therapy suits asymptomatic moderate stenosis. A symptomatic 80% lesion should be treated, not watched."
       },
-      "pearl": "Symptomatic carotid stenosis 70% to 99% after a minor stroke or TIA: operate within 2 weeks. Stenosis under 50%: medical therapy."
+      "pearl": "Symptomatic carotid stenosis 70% to 99% after a minor stroke or TIA: operate within 2 weeks. Stenosis under 50%: medical therapy.",
+      "highYield": [
+        "Nondisabling stroke or TIA with 70% to 99% stenosis of the same-side internal carotid -> endarterectomy within 2 weeks.",
+        "Recurrent stroke risk is highest in the first days to weeks; delaying surgery for months loses most of the benefit.",
+        "Delay is still appropriate after a large, disabling infarct.",
+        "Symptomatic stenosis under 50% -> medical therapy only; asymptomatic moderate stenosis -> medical therapy and surveillance.",
+        "Anticoagulation is for cardioembolic stroke (atrial fibrillation), not for large-artery atherosclerosis."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "70 and 2",
+        "meaning": "Symptomatic carotid stenosis of 70% or more after a minor stroke or TIA: operate within 2 weeks."
+      }
     },
     "glossary": [
       {
@@ -1235,7 +1454,20 @@
         "E": "Naltrexone is a long-acting oral antagonist used for relapse prevention after detoxification. It is not a treatment for acute overdose and would precipitate prolonged withdrawal in a dependent patient."
       },
       "pearl": "The opioid outlasts the antidote. Methadone, extended-release opioids and re-sedation after naloxone all mean infusion and admission.",
-      "imgNote": "In the U.S., naloxone nasal spray is available without a prescription and is routinely given to patients and families at discharge after an overdose. Methadone for opioid use disorder is dispensed only through federally regulated opioid treatment programs, so tablets found at home are often prescribed for pain."
+      "imgNote": "In the U.S., naloxone nasal spray is available without a prescription and is routinely given to patients and families at discharge after an overdose. Methadone for opioid use disorder is dispensed only through federally regulated opioid treatment programs, so tablets found at home are often prescribed for pain.",
+      "highYield": [
+        "Naloxone lasts about 30 to 90 minutes; methadone and extended-release opioids act for many hours, so re-sedation is expected.",
+        "Re-sedation after naloxone, or a methadone ingestion -> admit to a monitored unit on a naloxone infusion.",
+        "Titrate naloxone to adequate breathing, not full alertness, to avoid severe withdrawal.",
+        "Methadone prolongs the QT interval -> cardiac monitoring.",
+        "Short observation then discharge only for short-acting opioids such as heroin; every discharge gets take-home naloxone and an offer of OUD treatment."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A short umbrella in a long storm",
+        "meaning": "Picture naloxone as an umbrella that closes after about an hour, while methadone is rain that falls for a day or more. When the umbrella closes, the patient gets wet again, so the umbrella must be held open continuously (an infusion)."
+      }
     },
     "refs": [
       "Review: opioid toxidrome, naloxone pharmacology and observation periods by opioid type"
@@ -1290,7 +1522,21 @@
         "E": "Ordering 2 units by habit doubles the exposure to transfusion risks (volume overload, reactions, alloimmunization). Multiple units are for active hemorrhage."
       },
       "pearl": "Stable, not bleeding, no symptoms: transfuse below 7 g/dL (about 8 g/dL with cardiovascular disease or orthopedic surgery), one unit at a time.",
-      "imgNote": "U.S. reports give hemoglobin in g/dL; multiply by 10 for g/L. One unit of packed red cells raises hemoglobin by about 1 g/dL in an average adult who is not bleeding."
+      "imgNote": "U.S. reports give hemoglobin in g/dL; multiply by 10 for g/L. One unit of packed red cells raises hemoglobin by about 1 g/dL in an average adult who is not bleeding.",
+      "highYield": [
+        "Stable hospitalized adults without bleeding -> transfuse when hemoglobin is below 7 g/dL.",
+        "Use a threshold of about 8 g/dL with pre-existing cardiovascular disease or orthopedic surgery.",
+        "Transfuse for symptoms of anemia (chest pain, dyspnea, orthostatic hypotension) even above the threshold.",
+        "Transfuse one unit at a time and reassess; multiple units are for active hemorrhage.",
+        "Anemia of acute illness comes from inflammation, dilution and blood draws; limit phlebotomy. Epoetin and IV iron have no role."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "7 for most, 8 for heart or hip",
+        "meaning": "Transfuse stable inpatients below 7 g/dL, or below about 8 g/dL with cardiovascular disease or orthopedic surgery such as hip repair.",
+        "note": "Symptoms or active bleeding override the number."
+      }
     },
     "refs": [
       "Review: red cell transfusion thresholds and causes of hospital-acquired anemia"
@@ -1344,7 +1590,14 @@
         "C": "Cefazolin is the right drug for a methicillin-susceptible isolate, but leaving the catheter in place while waiting for cultures risks ongoing seeding of heart valves, bone and joints.",
         "D": "Guidewire exchange places the new catheter through the same contaminated tract and is not acceptable when bacteremia is documented. It is used for a malfunctioning catheter without infection."
       },
-      "pearl": "S. aureus or Candida in the blood plus a central line: the line comes out, cultures are repeated until negative, and the heart is imaged."
+      "pearl": "S. aureus or Candida in the blood plus a central line: the line comes out, cultures are repeated until negative, and the heart is imaged.",
+      "highYield": [
+        "S. aureus bacteremia with a central line -> remove the catheter, even if the insertion site looks normal.",
+        "Also remove the catheter for Candida, Pseudomonas, sepsis, suppurative thrombophlebitis or endocarditis.",
+        "S. aureus bacteremia workup: repeat blood cultures every 24 to 48 hours until negative, echocardiography, search for metastatic infection.",
+        "Treat at least 14 days IV, counted from the first negative culture, longer if complicated; cefazolin for methicillin-susceptible strains.",
+        "Never call S. aureus in a blood culture a contaminant; guidewire exchange and antibiotic lock therapy are not acceptable for it."
+      ]
     },
     "refs": [
       "Review: catheter-related bloodstream infection, organisms that mandate removal, and the work-up of S. aureus bacteremia"
@@ -1398,7 +1651,14 @@
         "D": "A vena cava filter is considered for a patient with an acute proximal deep venous thrombosis or pulmonary embolism who cannot be anticoagulated. It is not used as primary prevention.",
         "E": "Enoxaparin is the usual choice for immobile medical and ischemic stroke patients without a bleeding contraindication, and can be started here once hemorrhage stability is documented."
       },
-      "pearl": "Cannot anticoagulate because of bleeding: use pneumatic compression now and revisit pharmacologic prophylaxis daily. Compression stockings are not a substitute."
+      "pearl": "Cannot anticoagulate because of bleeding: use pneumatic compression now and revisit pharmacologic prophylaxis daily. Compression stockings are not a substitute.",
+      "highYield": [
+        "Immobile patient with acute intracerebral hemorrhage -> intermittent pneumatic compression from the day of admission.",
+        "Add low-dose heparin or LMWH after about 24 to 48 hours, once repeat imaging shows the hematoma is stable.",
+        "Graduated compression stockings do not prevent DVT in stroke patients and cause skin breakdown.",
+        "Hematoma expansion is most likely in the first 24 hours.",
+        "An IVC filter is not primary prevention; it is for acute proximal DVT or PE when anticoagulation is contraindicated."
+      ]
     },
     "glossary": [
       {
@@ -1459,7 +1719,14 @@
         "E": "Tryptase can support the diagnosis when it is uncertain and is most useful if drawn within a few hours of onset; a normal value does not exclude anaphylaxis and does not determine discharge."
       },
       "pearl": "No one leaves the emergency department after anaphylaxis without epinephrine in hand, a plan for using it, and an allergy referral.",
-      "imgNote": "Epinephrine is the U.S. name for adrenaline. A yellow jacket is a common North American stinging wasp (Vespula species). Autoinjectors are sold in the U.S. in packs of two."
+      "imgNote": "Epinephrine is the U.S. name for adrenaline. A yellow jacket is a common North American stinging wasp (Vespula species). Autoinjectors are sold in the U.S. in packs of two.",
+      "highYield": [
+        "After anaphylaxis -> discharge with two epinephrine autoinjectors, teaching on use, an action plan and an allergist referral.",
+        "Insect-sting anaphylaxis -> venom testing and venom immunotherapy greatly reduce the risk of future systemic reactions.",
+        "IM epinephrine is the first-line treatment; antihistamines and steroids do not treat airway obstruction or shock.",
+        "Observe about 1 hour after a mild reaction that resolves quickly and longer (often 4 to 6 hours or more) after a severe one.",
+        "Admit if more than one epinephrine dose was needed, the reaction was protracted, asthma is poorly controlled, or the patient lives alone or far from care."
+      ]
     },
     "glossary": [
       {
