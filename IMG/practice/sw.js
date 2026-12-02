@@ -2,9 +2,14 @@
  *
  * - Install: fetch index.html, read the script/stylesheet URLs it references and precache them
  *   (so the list never drifts from the page). Files that 404 are skipped, not fatal.
+ *   The exam pages that index.html links to (step-1/, step-2-ck/, step-3/: any in-scope link to a
+ *   sub-folder) are precached the same way, with the scripts and stylesheets they reference.
  * - Shell files and data/*.json: stale-while-revalidate (answer from cache at once, refresh in
  *   the background). First request for something not cached goes to the network.
- * - Navigations: network first (4 s limit), falling back to the cached index.html.
+ * - Navigations: network first (4 s limit), then the cached copy OF THAT PAGE. The app (this
+ *   folder's index.html) falls back to the cached index.html; an exam page falls back to its own
+ *   cached copy and to nothing else, so it is never answered with the app shell. A page that is
+ *   not cached fails the normal way when offline.
  * - Only same-origin GET requests are touched, and only for paths inside this directory plus
  *   the three site scripts the page loads. Everything else goes straight to the network.
  *
@@ -12,7 +17,7 @@
  * "Update available". Bump DATA only if the question-file format changes incompatibly.
  */
 "use strict";
-var SHELL = "tbq-shell-v2";
+var SHELL = "tbq-shell-v3";
 var DATA = "tbq-data-v1";
 var SCOPE = new URL("./", self.location.href);
 var INDEX = SCOPE.href;
@@ -22,6 +27,16 @@ function inScope(u) { return u.origin === SCOPE.origin && u.pathname.indexOf(SCO
 function allowed(u) { return u.origin === SCOPE.origin && (inScope(u) || SITE[u.pathname] === 1); }
 function isData(u) { return inScope(u) && /\/data\/[^/]+\.json$/.test(u.pathname); }
 function good(r) { return r && r.ok && r.type === "basic"; }
+function isApp(u) { return u.pathname === SCOPE.pathname || u.pathname === SCOPE.pathname + "index.html"; }
+// A static page in a sub-folder of this directory ("step-3/" or "step-3/index.html"), i.e. an exam page.
+function isSubPage(u) { return inScope(u) && !isApp(u) && /^(?:[a-z0-9-]+\/)+(?:index\.html)?$/.test(u.pathname.slice(SCOPE.pathname.length)); }
+function pageKey(u) { return u.origin + u.pathname.replace(/index\.html$/, ""); }
+function assetUrls(html, base, into) {
+  var m, re = /<(?:script|link)\b[^>]*?\b(?:src|href)=["']([^"']+\.(?:js|css)(?:\?[^"']*)?)["']/gi;
+  while ((m = re.exec(html))) {
+    try { var u = new URL(m[1], base); if (allowed(u)) into[u.href] = 1; } catch (err) {}
+  }
+}
 
 function put(cacheName, key, res) {
   if (!good(res)) return Promise.resolve();
@@ -33,14 +48,23 @@ self.addEventListener("install", function (e) {
     fetch(INDEX, { cache: "reload" }).then(function (res) {
       if (!good(res)) throw new Error("index " + res.status);
       return res.clone().text().then(function (html) {
-        var urls = {}, m, re = /<(?:script|link)\b[^>]*?\b(?:src|href)=["']([^"']+\.(?:js|css)(?:\?[^"']*)?)["']/gi;
-        while ((m = re.exec(html))) {
-          try { var u = new URL(m[1], INDEX); if (allowed(u)) urls[u.href] = 1; } catch (err) {}
+        var urls = {}, pages = {}, m, link = /<a\b[^>]*?\bhref=["']([^"'#?]+)["']/gi;
+        assetUrls(html, INDEX, urls);
+        while ((m = link.exec(html))) {
+          try { var u = new URL(m[1], INDEX); if (isSubPage(u)) pages[pageKey(u)] = 1; } catch (err) {}
         }
         return caches.open(SHELL).then(function (c) {
-          return Promise.all([c.put(INDEX, res)].concat(Object.keys(urls).map(function (href) {
-            return fetch(href, { cache: "reload" }).then(function (r) { if (good(r)) return c.put(href, r); }).catch(function () {});
-          })));
+          // exam pages first: their own scripts and stylesheets join the list
+          return Promise.all(Object.keys(pages).slice(0, 12).map(function (href) {
+            return fetch(href, { cache: "reload" }).then(function (r) {
+              if (!good(r)) return;
+              return r.clone().text().then(function (t) { assetUrls(t, href, urls); return c.put(href, r); });
+            }).catch(function () {});
+          })).then(function () {
+            return Promise.all([c.put(INDEX, res)].concat(Object.keys(urls).map(function (href) {
+              return fetch(href, { cache: "reload" }).then(function (r) { if (good(r)) return c.put(href, r); }).catch(function () {});
+            })));
+          });
         });
       });
     })
@@ -98,14 +122,15 @@ function staleWhileRevalidate(event, cacheName, url) {
   });
 }
 
-function navigate(event) {
+// Network first; after 4 s or on failure, the cached copy stored under `key` (never another page).
+function navigate(event, key) {
   var timer;
   var net = fetch(event.request).then(function (res) {
-    if (good(res)) event.waitUntil(put(SHELL, INDEX, res.clone()));
+    if (good(res) && !res.redirected) event.waitUntil(put(SHELL, key, res.clone()));
     return res;
   });
   var slow = new Promise(function (resolve) { timer = setTimeout(resolve, 4000); });
-  var cached = function () { return caches.match(INDEX, { cacheName: SHELL }); };
+  var cached = function () { return caches.match(key, { cacheName: SHELL }); };
   return Promise.race([net.catch(function () { return null; }), slow]).then(function (res) {
     clearTimeout(timer);
     if (res) return res;
@@ -120,7 +145,8 @@ self.addEventListener("fetch", function (event) {
   try { url = new URL(req.url); } catch (e) { return; }
   if (!allowed(url)) return;
   if (req.mode === "navigate") {
-    if (url.pathname === SCOPE.pathname || url.pathname === SCOPE.pathname + "index.html") event.respondWith(navigate(event));
+    if (isApp(url)) event.respondWith(navigate(event, INDEX));
+    else if (isSubPage(url)) event.respondWith(navigate(event, pageKey(url)));
     return;
   }
   if (url.pathname === SCOPE.pathname + "sw.js") return;
