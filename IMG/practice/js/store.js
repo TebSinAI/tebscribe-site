@@ -79,6 +79,11 @@
  *     (Step 3) pass dayId to get that day's layout in the top-level blocks / blockSize / ... fields (an unknown
  *     id gives the first day). `excludes` is a plain sentence about what the simulation leaves out (Step 3:
  *     the CCS case simulations); show it wherever the simulation is offered.
+ * modeLabel(mode, timed) -> short name of a kind of test: "Tutor", "Tutor, timed", "Timed", "Untimed, answers at the
+ *     end", "Exam simulation". createSession uses it for the default label.
+ * listQuestions(filter, { pool = "all", sort }) -> [qid] matching the filter and pool (pools as in createSession), in bank
+ *     order; sort:"recent" = most recently answered first. E.g. ({ systems: ["cardio"] }, { pool: "incorrect" }) = the
+ *     cardiovascular questions whose most recent attempt was wrong.
  * label(kind, id) -> human label; kind is "step"|"system"|"discipline"|"difficulty"|"confidence"|"errorCause"|
  *     "mode"|"pool". Unknown ids come back unchanged.
  * counts(filter) -> { total, used, unused, correct, incorrect, flagged, due }   (zeros before the bank loads)
@@ -103,9 +108,14 @@
  *     opts: filter fields (step, systems, disciplines, tags, difficulty) plus
  *       pool   "all" (default) | "unused" | "incorrect" | "flagged" | "due" | "correct"
  *       count  number of questions (default 20; exam: blocks * blockSize; fileId: the whole file)
- *       mode   "tutor" (default; untimed, explanation after each submitQuestion)
- *              "timed" (one countdown = count * secondsPerQuestion * timeMultiplier; explanations at the end)
- *              "exam"  (simulation in blocks; see below)
+ *       mode   WHEN EXPLANATIONS SHOW:
+ *              "tutor" (default; explanation after each submitQuestion)
+ *              "timed" (explanations at the end; the name is historical, the clock is the separate `timer` choice)
+ *              "exam"  (simulation in blocks; see below; always timed)
+ *       timer  true | false: one countdown for the test = count * secondsPerQuestion * timeMultiplier. Independent
+ *              of mode: a tutor test can be timed and an end-of-test test can run without a clock (the UI then shows
+ *              time used). Default: false for "tutor", true for "timed". Ignored for "exam" (always timed).
+ *              Time per question (items[qid].elapsedMs) is recorded either way.
  *       order  "random" (default) | "bank";   interleave (default true): avoid runs of one system
  *       fileId take questions from one file, in bank order unless order:"random" is given explicitly
  *       qids   [question ids]: take exactly these questions (e.g. "retake the ones I missed"). Ids not in the
@@ -127,7 +137,7 @@
  *     navigated; nextBlock() locks the block for good.
  *
  * Session object (getSession, activeSession, createSession().session):
- *   { id, label, mode, step|null, status: "active"|"paused"|"finished", createdAt, finishedAt|null, seed,
+ *   { id, label, mode, timed: boolean (a clock runs; see opts.timer), step|null, status: "active"|"paused"|"finished", createdAt, finishedAt|null, seed,
  *     opts: {the normalised options}, qids: [question ids in order], position: index of the current question,
  *     key: { qid: correct choice id }   (scoring key: never reveal before the answer is locked),
  *     items: { qid: { selected: "A"|null, first: first choice picked|null, changes: n, elapsedMs: n,
@@ -135,7 +145,8 @@
  *                     submitted: bool, correct: bool (only once submitted or finished), firstTime: bool } },
  *              (a question never touched has no entry; treat missing as unanswered)
  *     timer: { limitMs|null, remainingMs|null, elapsedMs, multiplier, savedAt },
- *              tutor: limitMs/remainingMs null. exam: limit/remaining are for the CURRENT block.
+ *              untimed (timed:false): limitMs/remainingMs null. exam: limit/remaining are for the CURRENT block.
+ *              Sessions saved before `timed` existed are read with timed = (mode is "timed" or "exam").
  *     exam: null | { blockSize, blockSeconds, blockIndex, onBreak: bool, breakTotalMs, breakRemainingMs,
  *                    blocks: [{ start, end (exclusive), limitMs, status: "pending"|"active"|"done" }] },
  *     pauses: n, result: null | results summary (see finishSession; without items) }
@@ -143,7 +154,7 @@
  *   are kept (when not empty) so review can show the learner's own marks, and so they are part of backups.
  *
  * getSession(id) -> session | null
- * listSessions() -> newest first [{ id, label, mode, step, status, createdAt, finishedAt, count, answered,
+ * listSessions() -> newest first [{ id, label, mode, timed, step, status, createdAt, finishedAt, count, answered,
  *     correct|null, accuracy|null }]   (correct / accuracy only once finished)
  * activeSession() -> the most recently created unfinished session, or null
  * recordAnswer(sid, qid, patch) -> { ok, item }
@@ -174,7 +185,7 @@
  *     Scores the session, writes every not-yet-recorded answer to history, updates the review schedule and
  *     today's activity, stores the session compact. Unanswered questions count as incorrect in the session
  *     score but are NOT written to history (they stay "unused"). Calling it twice is harmless.
- *     results: { sessionId, mode, total, answered, omitted, correct, incorrect, accuracy (of total),
+ *     results: { sessionId, mode, timed, total, answered, omitted, correct, incorrect, accuracy (of total),
  *       accuracyAnswered, interval, firstAttempt: {n, correct, accuracy}, repeat: {n, correct, accuracy},
  *       totalMs, meanSeconds, confidentWrong, changes: {wrongToRight, rightToWrong, wrongToWrong},
  *       bySystem: [{id, label, n, correct, accuracy}], byDiscipline: [same], blocks: [{index, total, answered,
@@ -187,7 +198,7 @@
  * 4. PER-QUESTION HISTORY
  * ============================================================================================================
  * getHistory(qid) -> null | { attempts: [last 8, oldest first: { at, selected, correct, ms, confidence,
- *     sessionId, mode, change: null|"wrong-to-right"|"right-to-wrong"|"wrong-to-wrong" }], n: attempts ever,
+ *     sessionId, mode, timed: a clock was running, change: null|"wrong-to-right"|"right-to-wrong"|"wrong-to-wrong" }], n: attempts ever,
  *     firstAttemptCorrect: boolean (set once, never changed by later attempts), first: { at, correct, ms,
  *     confidence, mode, change }, repeatN, repeatCorrect (attempts after the first), flag, note,
  *     cause: error cause|null, sr: { stage, intervalDays, due: "YYYY-MM-DD", last: ms } }
@@ -240,7 +251,8 @@
  *     A description of practice so far. It is NOT a score prediction: there is deliberately no three-digit
  *     score and no pass probability anywhere in this module, because we have no calibration data.
  *     minNeeded comes from manifest.readiness.minQuestions (default 100). timedShare = share of first attempts
- *     made in timed or exam mode.
+ *     made with a clock running (any timed test or exam simulation; before the timer was its own choice: timed or
+ *     exam mode).
  *
  * activity() -> { "YYYY-MM-DD": answers recorded that local day }      a copy; cheap (no bank, no history scan).
  *     Only days with at least one answer are present. Use it for calendars / heat maps.
@@ -292,6 +304,19 @@
  * validateQuestion(q) -> [problem strings] (empty = valid)
  * customSets() -> [{ id, name, count, addedAt, fileId }]
  * removeCustomSet(id) -> { ok }
+ *
+ * ============================================================================================================
+ * 10. POOL HOOKS (used by js/report.js: question corrections and questions set aside after a learner report)
+ * ============================================================================================================
+ * setPool({ overrides: { qid: corrected question }, exclude: [qids] }) -> { ok, changed }
+ *     overrides replace built-in questions by id (never imported ones), keeping the original's file and position;
+ *     a question no longer listed gets its original back. Applied now if the bank is loaded and to every later
+ *     loadBank. exclude: ids left out of every NEW test (createSession); past sessions and reviews still show them.
+ *     Emits "bank" when something changed. Sending only one of the two fields keeps the other as it was.
+ * pool() -> { overrides: [qids in force], exclude: [qids] }       questionFile(qid) -> file name | "custom:<id>" | null
+ * registerBackup(name, { exportData() -> JSON, importData(data, { merge }) })   another module's data rides along in
+ *     exportAll().data.ext[name] and is handed back by importAll. resetAll / a replacing import clear every tbq.v1.*
+ *     key, including that module's; it should reload on the "reset" / "import" events.
  *
  * ============================================================================================================
  * STORAGE KEYS (all JSON, all prefixed tbq.v1.)
@@ -521,6 +546,32 @@
         if (!isStr(ex.correct, 150)) e.push("explanation.correct too short (min 150 chars)");
         if (!isStr(ex.pearl, 20)) e.push("explanation.pearl missing");
         if (ex.imgNote !== undefined && !isStr(ex.imgNote, 20)) e.push("explanation.imgNote too short");
+        if (ex.highYield !== undefined) {
+          const hy = ex.highYield;
+          if (!Array.isArray(hy) || hy.length < 3 || hy.length > 6) e.push("explanation.highYield must be an array of 3-6 points");
+          else {
+            hy.forEach((x, i) => { if (!isStr(x, 15) || x.length > 240) e.push("explanation.highYield[" + i + "] must be 15-240 characters"); });
+            if (new Set(hy.map((x) => String(x).trim().toLowerCase())).size !== hy.length) e.push("explanation.highYield has duplicate points");
+          }
+        }
+        if (ex.mnemonic !== undefined) {
+          const mn = ex.mnemonic;
+          if (!mn || typeof mn !== "object") e.push("explanation.mnemonic must be an object");
+          else {
+            if (!["acronym", "phrase", "image"].includes(mn.type)) e.push("explanation.mnemonic.type must be acronym, phrase or image");
+            if (!["classic", "original"].includes(mn.source)) e.push("explanation.mnemonic.source must be classic or original");
+            if (!isStr(mn.text, 2) || mn.text.length > 90) e.push("explanation.mnemonic.text must be 2-90 characters");
+            if (mn.type === "acronym") {
+              if (!Array.isArray(mn.meaning) || mn.meaning.length < 2 || mn.meaning.some((m) => !isStr(m, 2) || m.length > 120)) e.push("an acronym mnemonic needs meaning[] with one entry per letter");
+              else if (isStr(mn.text)) {
+                const letters = mn.text.toUpperCase().replace(/[^A-Z0-9]/g, "");
+                const initials = mn.meaning.map((m) => (m.match(/[A-Za-z0-9]/) || [""])[0].toUpperCase()).join("");
+                if (letters !== initials) e.push('mnemonic "' + mn.text + '" does not match the first letters of its meaning entries (' + initials + ")");
+              }
+            } else if (!isStr(mn.meaning, 15) || mn.meaning.length > 400) e.push("a " + mn.type + " mnemonic needs meaning as a 15-400 character explanation");
+            if (mn.note !== undefined && (!isStr(mn.note, 5) || mn.note.length > 200)) e.push("explanation.mnemonic.note must be 5-200 characters");
+          }
+        }
         const d = isObj(ex.distractors) ? ex.distractors : {};
         for (const c of ch) if (c && c.id !== q.answer && !isStr(get(d, c.id), 25)) e.push("explanation.distractors." + c.id + " missing or too short");
         for (const k of Object.keys(d)) if (!ch.some((c) => c && c.id === k) || k === q.answer) e.push("explanation.distractors." + k + " is not a wrong choice");
@@ -652,13 +703,14 @@
       const attempts = (Array.isArray(e.attempts) ? e.attempts : []).filter((a) => isObj(a) && isNum(a.at) && typeof a.correct === "boolean").map((a) => ({
         at: a.at, selected: typeof a.selected === "string" ? a.selected.slice(0, 2) : null, correct: a.correct, ms: isNum(a.ms) && a.ms >= 0 ? Math.round(a.ms) : 0,
         confidence: [1, 2, 3].includes(a.confidence) ? a.confidence : null, sessionId: typeof a.sessionId === "string" ? a.sessionId.slice(0, 40) : null,
-        mode: MODES.includes(a.mode) ? a.mode : "tutor", change: ["wrong-to-right", "right-to-wrong", "wrong-to-wrong"].includes(a.change) ? a.change : null
+        mode: MODES.includes(a.mode) ? a.mode : "tutor", change: ["wrong-to-right", "right-to-wrong", "wrong-to-wrong"].includes(a.change) ? a.change : null,
+        timed: typeof a.timed === "boolean" ? a.timed : a.mode === "timed" || a.mode === "exam"
       })).sort((a, b) => a.at - b.at).slice(-MAX_ATTEMPTS);
       const out = { attempts: attempts, n: Math.max(isNum(e.n) ? Math.floor(e.n) : 0, attempts.length) };
       if (out.n > 0) {
         const f = isObj(e.first) && isNum(e.first.at) && typeof e.first.correct === "boolean" ? e.first : attempts[0];
         if (!f) { out.n = 0; } else {
-          out.first = { at: f.at, correct: f.correct, ms: isNum(f.ms) ? f.ms : 0, confidence: [1, 2, 3].includes(f.confidence) ? f.confidence : null, mode: MODES.includes(f.mode) ? f.mode : "tutor", change: f.change || null };
+          out.first = { at: f.at, correct: f.correct, ms: isNum(f.ms) ? f.ms : 0, confidence: [1, 2, 3].includes(f.confidence) ? f.confidence : null, mode: MODES.includes(f.mode) ? f.mode : "tutor", change: f.change || null, timed: typeof f.timed === "boolean" ? f.timed : f.mode === "timed" || f.mode === "exam" };
           out.firstAttemptCorrect = out.first.correct;
           out.repeatN = clamp(isNum(e.repeatN) ? Math.floor(e.repeatN) : out.n - 1, 0, 1e6);
           out.repeatCorrect = clamp(isNum(e.repeatCorrect) ? Math.floor(e.repeatCorrect) : 0, 0, out.repeatN);
@@ -729,6 +781,9 @@
       if (!["active", "paused", "finished"].includes(s.status)) s.status = "active";
       if (!isNum(s.position)) s.position = 0;
       if (s.mode === "exam" && !(isObj(s.exam) && Array.isArray(s.exam.blocks) && s.exam.blocks.length)) s.exam = null;
+      // Sessions saved before the timer became its own choice: tutor ran without a clock, timed and exam with one.
+      if (typeof s.timed !== "boolean") s.timed = s.mode === "exam" || s.mode === "timed" || s.timer.limitMs != null;
+      if (s.mode === "exam") s.timed = true;
       return s;
     }
     function loadSession(id) {
@@ -740,7 +795,7 @@
       return (S.sessions[id] = hydrate(s));
     }
     function summary(s) {
-      const o = { id: s.id, label: s.label, mode: s.mode, step: s.step || null, status: s.status, createdAt: s.createdAt, finishedAt: s.finishedAt || null, count: s.qids.length };
+      const o = { id: s.id, label: s.label, mode: s.mode, timed: !!s.timed, step: s.step || null, status: s.status, createdAt: s.createdAt, finishedAt: s.finishedAt || null, count: s.qids.length };
       if (s.status === "finished" && s.result) { o.answered = s.result.answered; o.correct = s.result.correct; o.firstN = s.result.firstAttempt.n; o.firstCorrect = s.result.firstAttempt.correct; }
       return o;
     }
@@ -801,8 +856,47 @@
     function addToBank(b, q, file) {
       if (!usable(q)) { b.errors.push({ file: file, message: "skipped a malformed question" + (q && typeof q.id === "string" ? " (" + q.id.slice(0, 41) + ")" : "") }); return false; }
       if (b.byId[q.id]) { b.errors.push({ file: file, message: "duplicate id " + q.id + " skipped" }); return false; }
+      if (poolOverrides[q.id] && String(file).indexOf("custom:") !== 0) { poolOriginals[q.id] = q; q = poolOverrides[q.id]; }
       b.byId[q.id] = q; b.questions.push(q); fileOf[q.id] = file;
       return true;
+    }
+    // ---------- pool hooks (see 10.) ----------
+    let poolOverrides = Object.create(null), poolOriginals = Object.create(null), poolExclude = new Set();
+    function setPool(p) {
+      p = isObj(p) ? p : {};
+      let changed = false;
+      if (Array.isArray(p.exclude)) {
+        const next = new Set(p.exclude.filter((x) => typeof x === "string"));
+        if (next.size !== poolExclude.size || [...next].some((x) => !poolExclude.has(x))) changed = true;
+        poolExclude = next;
+      }
+      if (isObj(p.overrides)) {
+        const next = Object.create(null);
+        for (const id of Object.keys(p.overrides)) { const q = p.overrides[id]; if (usable(q) && q.id === id) next[id] = q; }
+        poolOverrides = next;
+        if (bankState) {
+          bankState.questions.forEach((q, i) => {
+            if (String(fileOf[q.id]).indexOf("custom:") === 0) return;
+            const want = next[q.id] || poolOriginals[q.id] || q;
+            if (want === q) return;
+            if (!poolOriginals[q.id]) poolOriginals[q.id] = q;
+            if (!next[q.id]) delete poolOriginals[q.id];
+            bankState.questions[i] = want; bankState.byId[q.id] = want; changed = true;
+          });
+        }
+      }
+      if (changed) emit("bank");
+      return { ok: true, changed: changed };
+    }
+    const backupParts = Object.create(null);
+    function extExport() {
+      const out = {};
+      for (const k of Object.keys(backupParts)) { try { const v = backupParts[k].exportData(); if (v !== undefined) out[k] = clone(v); } catch (e) { /* skip that part */ } }
+      return out;
+    }
+    function extImport(ext, merge) {
+      if (!isObj(ext)) return;
+      for (const k of Object.keys(backupParts)) { if (own(ext, k)) { try { backupParts[k].importData(ext[k], { merge: merge }); } catch (e) { /* skip that part */ } } }
     }
     function addCustomToBank(b) {
       for (const set of custom().sets) for (const q of set.questions) addToBank(b, q, "custom:" + set.id);
@@ -847,6 +941,12 @@
       if (v) return v;
       if (kind === "step") { const m = stepMeta(id); if (m && isStr(m.label)) return m.label.trim().slice(0, 40); }
       return id;
+    }
+    // Short name of a kind of test for labels and lists: when explanations show (mode) plus whether a clock runs.
+    function modeLabel(mode, timed) {
+      if (mode === "exam") return label("mode", "exam");
+      if (mode === "timed") return timed === false ? "Untimed, answers at the end" : "Timed";
+      return timed === true ? "Tutor, timed" : "Tutor";
     }
     function taxonomy() {
       const qs = bankState ? bankState.questions : [];
@@ -945,6 +1045,18 @@
       }
       return out;
     }
+    // Question ids matching a filter and a pool, in bank order; sort:"recent" puts the most recently answered first.
+    function listQuestions(filter, opt) {
+      if (!bankState) return [];
+      opt = isObj(opt) ? opt : {};
+      const f = normFilter(filter), day = dayKey(now()), pool = POOLS.includes(opt.pool) ? opt.pool : "all";
+      const out = bankState.questions.filter((q) => matches(q, f) && inPool(q.id, pool, day));
+      if (opt.sort === "recent") {
+        const at = (q) => { const l = lastAttempt(entry(q.id)); return l ? l.at : 0; };
+        out.sort((a, b) => at(b) - at(a));
+      }
+      return out.map((q) => q.id);
+    }
     function questionStatus(id) {
       const e = entry(id), day = dayKey(now());
       return {
@@ -970,13 +1082,13 @@
       const dup = a.sessionId && e.attempts.find((x) => x.sessionId === a.sessionId);
       if (dup) return { firstTime: e.n === 1 && e.first && e.first.at === dup.at, duplicate: true };
       const firstTime = !e.n;
-      const rec = { at: a.at, selected: a.selected, correct: !!a.correct, ms: Math.max(0, Math.round(a.ms || 0)), confidence: [1, 2, 3].includes(a.confidence) ? a.confidence : null, sessionId: a.sessionId || null, mode: a.mode, change: a.change || null };
+      const rec = { at: a.at, selected: a.selected, correct: !!a.correct, ms: Math.max(0, Math.round(a.ms || 0)), confidence: [1, 2, 3].includes(a.confidence) ? a.confidence : null, sessionId: a.sessionId || null, mode: a.mode, change: a.change || null, timed: !!a.timed };
       e.attempts.push(rec);
       if (e.attempts.length > MAX_ATTEMPTS) e.attempts.splice(0, e.attempts.length - MAX_ATTEMPTS);
       e.n++;
       if (firstTime) {
         e.firstAttemptCorrect = rec.correct;
-        e.first = { at: rec.at, correct: rec.correct, ms: rec.ms, confidence: rec.confidence, mode: rec.mode, change: rec.change };
+        e.first = { at: rec.at, correct: rec.correct, ms: rec.ms, confidence: rec.confidence, mode: rec.mode, change: rec.change, timed: rec.timed };
         e.repeatN = 0; e.repeatCorrect = 0;
       } else { e.repeatN = (e.repeatN || 0) + 1; if (rec.correct) e.repeatCorrect = (e.repeatCorrect || 0) + 1; }
       e.sr = schedule(e.sr, rec.correct, rec.confidence, rec.at);
@@ -1050,6 +1162,9 @@
       opts = isObj(opts) ? opts : {};
       const f = normFilter(opts), set = settings(), day = dayKey(now());
       const mode = MODES.includes(opts.mode) ? opts.mode : "tutor";
+      // The clock is its own choice: explanations after each question (tutor) or at the end (timed), with or without
+      // a timer. Default: tutor untimed, timed with a clock. An exam simulation is always timed.
+      const timed = mode === "exam" ? true : typeof opts.timer === "boolean" ? opts.timer : mode === "timed";
       const pool = POOLS.includes(opts.pool) ? opts.pool : "all";
       // Explicit ids: unknown and repeated ids are dropped, the given order is kept unless order:"random" is asked.
       let explicit = null;
@@ -1063,7 +1178,7 @@
         }
       }
       const order = opts.order === "bank" || opts.order === "random" ? opts.order : f.fileId || explicit ? "bank" : "random";
-      const cands = explicit ? explicit.filter((q) => matches(q, f) && inPool(q.id, pool, day)) : bankState.questions.filter((q) => matches(q, f) && inPool(q.id, pool, day));
+      const cands = (explicit ? explicit.filter((q) => matches(q, f) && inPool(q.id, pool, day)) : bankState.questions.filter((q) => matches(q, f) && inPool(q.id, pool, day))).filter((q) => !poolExclude.has(q.id));
       if (!cands.length) return fail("no-questions");
       let step = f.step, ex = null;
       if (mode === "exam") {
@@ -1112,14 +1227,14 @@
       }
       const t = now(), mult = set.timeMultiplier, n = chosen.length;
       const s = {
-        id: newId(), v: 1, label: isStr(opts.label) ? opts.label.trim().slice(0, 80) : label("mode", mode) + " · " + n + (n === 1 ? " question" : " questions"),
-        mode: mode, step: step || null, status: "active", createdAt: t, finishedAt: null, seed: seed,
-        opts: { step: f.step, systems: f.systems, disciplines: f.disciplines, tags: f.tags, difficulty: f.difficulty, fileId: f.fileId, pool: pool, count: requested, mode: mode, order: order, explicit: !!explicit, day: xday ? xday.id : null },
+        id: newId(), v: 1, label: isStr(opts.label) ? opts.label.trim().slice(0, 80) : modeLabel(mode, timed) + " · " + n + (n === 1 ? " question" : " questions"),
+        mode: mode, timed: timed, step: step || null, status: "active", createdAt: t, finishedAt: null, seed: seed,
+        opts: { step: f.step, systems: f.systems, disciplines: f.disciplines, tags: f.tags, difficulty: f.difficulty, fileId: f.fileId, pool: pool, count: requested, mode: mode, timer: timed, order: order, explicit: !!explicit, day: xday ? xday.id : null },
         qids: chosen.map((q) => q.id), position: 0, key: Object.create(null), items: Object.create(null),
         timer: { limitMs: null, remainingMs: null, elapsedMs: 0, multiplier: mult, savedAt: t }, exam: null, pauses: 0, result: null
       };
       for (const q of chosen) s.key[q.id] = q.answer;
-      if (mode === "timed") s.timer.limitMs = s.timer.remainingMs = Math.round(n * set.secondsPerQuestion * mult * 1000);
+      if (timed && mode !== "exam") s.timer.limitMs = s.timer.remainingMs = Math.round(n * set.secondsPerQuestion * mult * 1000);
       if (mode === "exam") {
         const blocks = [];
         for (let start = 0; start < n; start += ex.blockSize) {
@@ -1140,7 +1255,7 @@
     function getSession(id) { const s = loadSession(id); return s ? clone(s) : null; }
     function listSessions() {
       return index().list.slice().sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0)).map((e) => {
-        const o = { id: e.id, label: e.label, mode: e.mode, step: e.step || null, status: e.status, createdAt: e.createdAt, finishedAt: e.finishedAt || null, count: e.count, answered: 0, correct: null, accuracy: null };
+        const o = { id: e.id, label: e.label, mode: e.mode, timed: typeof e.timed === "boolean" ? e.timed : e.mode !== "tutor", step: e.step || null, status: e.status, createdAt: e.createdAt, finishedAt: e.finishedAt || null, count: e.count, answered: 0, correct: null, accuracy: null };
         if (e.status === "finished") { o.answered = e.answered || 0; o.correct = e.correct || 0; o.accuracy = ratio(o.correct, e.count); }
         else { const s = loadSession(e.id); if (s) o.answered = s.qids.reduce((n, q) => n + (s.items[q] && s.items[q].selected != null ? 1 : 0), 0); }
         return o;
@@ -1188,7 +1303,7 @@
       const answer = s.key[qid];
       it.correct = it.selected === answer;
       it.submitted = true;
-      const rec = recordAttempt(qid, { at: now(), selected: it.selected, correct: it.correct, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, change: classifyChange(it, answer) });
+      const rec = recordAttempt(qid, { at: now(), selected: it.selected, correct: it.correct, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, timed: !!s.timed, change: classifyChange(it, answer) });
       it.recorded = true; it.firstTime = rec.firstTime;
       const r1 = saveHist(), r2 = saveSession(s), r3 = saveActivity();
       emit("history");
@@ -1264,6 +1379,7 @@
     }
     function buildResults(s) {
       const res = clone(s.result);
+      if (typeof res.timed !== "boolean") res.timed = !!s.timed;
       res.items = s.qids.map((qid, i) => {
         const it = s.items[qid] || {};
         return { qid: qid, index: i, selected: it.selected === undefined ? null : it.selected, answer: s.key[qid], correct: !!it.correct, ms: it.elapsedMs || 0, confidence: it.confidence || null, flag: !!it.flag, firstTime: !!it.firstTime, changes: it.changes || 0 };
@@ -1275,7 +1391,7 @@
       if (!s) return fail("not-found");
       if (s.status === "finished" && s.result) return { ok: true, already: true, results: buildResults(s) };
       const at = now(), items = Object.create(null), sys = Object.create(null), disc = Object.create(null);
-      const res = { sessionId: s.id, mode: s.mode, total: s.qids.length, answered: 0, omitted: 0, correct: 0, incorrect: 0, accuracy: null, accuracyAnswered: null, interval: null,
+      const res = { sessionId: s.id, mode: s.mode, timed: !!s.timed, total: s.qids.length, answered: 0, omitted: 0, correct: 0, incorrect: 0, accuracy: null, accuracyAnswered: null, interval: null,
         firstAttempt: { n: 0, correct: 0, accuracy: null }, repeat: { n: 0, correct: 0, accuracy: null }, totalMs: 0, meanSeconds: null, confidentWrong: 0,
         changes: { wrongToRight: 0, rightToWrong: 0, wrongToWrong: 0 }, bySystem: [], byDiscipline: [], finishedAt: at };
       const bump = (map, id, ok) => { const a = map[id] || (map[id] = { n: 0, correct: 0 }); a.n++; if (ok) a.correct++; };
@@ -1299,7 +1415,7 @@
         }
         const change = classifyChange(it, s.key[qid]);
         let firstTime = !!it.firstTime;
-        if (!it.recorded) firstTime = recordAttempt(qid, { at: at, selected: it.selected, correct: ok, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, change: change }).firstTime;
+        if (!it.recorded) firstTime = recordAttempt(qid, { at: at, selected: it.selected, correct: ok, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, timed: !!s.timed, change: change }).firstTime;
         res.answered++; if (ok) res.correct++;
         const bucket = firstTime ? res.firstAttempt : res.repeat;
         bucket.n++; if (ok) bucket.correct++;
@@ -1467,7 +1583,7 @@
         if (bankState && !qq) continue;
         if (step && (!qq || qq.step !== step)) continue;
         n++; if (e.first.correct) correct++;
-        if (e.first.mode === "timed" || e.first.mode === "exam") timed++;
+        if (typeof e.first.timed === "boolean" ? e.first.timed : e.first.mode === "timed" || e.first.mode === "exam") timed++;
         if (qq) { const a = bySys[qq.system] || (bySys[qq.system] = { n: 0, correct: 0 }); a.n++; if (e.first.correct) a.correct++; }
       }
       const bp = step && m && isObj(m.blueprint) ? get(m.blueprint, step) : null;
@@ -1540,7 +1656,7 @@
     function allSessions() { const out = []; for (const e of index().list) { const s = loadSession(e.id); if (s) out.push(s); } return out; }
     function exportAll() {
       try {
-        return clone({ format: "tbq-backup", version: 1, schema: SCHEMA, exportedAt: now(), data: { settings: settings(), history: hist().q, sessions: allSessions(), plan: plan(), activity: activity(), custom: custom().sets } });
+        return clone({ format: "tbq-backup", version: 1, schema: SCHEMA, exportedAt: now(), data: { settings: settings(), history: hist().q, sessions: allSessions(), plan: plan(), activity: activity(), custom: custom().sets, ext: extExport() } });
       } catch (e) { return { format: "tbq-backup", version: 1, schema: SCHEMA, exportedAt: now(), data: { settings: getSettings(), history: {}, sessions: [], plan: null, activity: {}, custom: [] } }; }
     }
     function mergeEntry(a, b) {
@@ -1613,6 +1729,7 @@
       for (const set of inSets) { if (c.sets.some((x) => x.id === set.id)) continue; c.sets.push(set); nSets++; }
       if (nSets) results.push(write(K.custom, c, false));
       if (bankState) rebuildCustomInBank();
+      extImport(d.ext, merge);
       emit("import");
       return done({ imported: { questions: Object.keys(inHist).length, sessions: nSessions, customSets: nSets } }, ...results);
     }
@@ -1723,6 +1840,7 @@
       reload: () => { S = {}; },
       // bank
       loadBank: loadBank, bank: () => bankState, getQuestion: getQuestion, files: orElse(files, () => []), taxonomy: taxonomy, label: label,
+      modeLabel: modeLabel, listQuestions: orElse(listQuestions, () => []),
       examConfig: orElse(examConfig, null),
       counts: orElse(counts, () => ({ total: 0, used: 0, unused: 0, correct: 0, incorrect: 0, flagged: 0, due: 0 })),
       questionStatus: orElse(questionStatus, () => ({ status: "unused", flagged: false, due: false, dueDay: null, attempts: 0, firstAttemptCorrect: null, note: "", errorCause: null })),
@@ -1745,7 +1863,11 @@
       // backup / reset
       exportAll: exportAll, importAll: safe(importAll), resetAll: safe(resetAll), resetHistory: safe(resetHistory),
       // custom sets
-      importQuestions: safe(importQuestions), validateQuestion: (q) => validateQuestion(q, stepIds()), customSets: orElse(customSets, () => []), removeCustomSet: safe(removeCustomSet)
+      importQuestions: safe(importQuestions), validateQuestion: (q) => validateQuestion(q, stepIds()), customSets: orElse(customSets, () => []), removeCustomSet: safe(removeCustomSet),
+      // pool hooks (js/report.js)
+      setPool: safe(setPool), pool: () => ({ overrides: Object.keys(poolOverrides), exclude: [...poolExclude] }),
+      questionFile: (id) => (typeof id === "string" && fileOf[id]) || null,
+      registerBackup: (name, part) => { if (typeof name === "string" && part && typeof part.exportData === "function" && typeof part.importData === "function") backupParts[name] = part; }
     };
   }
 

@@ -1271,6 +1271,146 @@ test("shipped data: manifest exam config and blueprint, labs table, real bank en
   assert.equal(f.ok, true); assert.equal(f.session.qids.length, bank.questions.filter((q) => f.session.qids.includes(q.id)).length);
 });
 
+// ---------- timer as its own choice; listQuestions; high-yield and memory-aid validation ----------
+test("timer is independent of when explanations show: tutor + timer, end-of-test without a timer", async () => {
+  const ctx = await fresh();
+  const { store, clock: c } = ctx;
+  store.setSettings({ secondsPerQuestion: 60, timeMultiplier: 1.25 });
+  // tutor with a clock
+  const t = store.createSession({ step: "step1", count: 4, mode: "tutor", timer: true });
+  assert.equal(t.ok, true);
+  assert.equal(t.session.timed, true); assert.equal(t.session.opts.timer, true);
+  assert.equal(t.session.timer.limitMs, 4 * 60 * 1.25 * 1000);
+  assert.equal(t.session.label, "Tutor, timed · 4 questions");
+  const q0 = store.getQuestion(t.session.qids[0]);
+  assert.equal(store.recordAnswer(t.session.id, q0.id, { selected: q0.answer, elapsedMs: 41000 }).ok, true);
+  assert.equal(store.submitQuestion(t.session.id, q0.id).correct, true, "a timed tutor test still shows the answer after each question");
+  assert.equal(store.tick(t.session.id, { remainingMs: 200000, elapsedMs: 41000 }).ok, true);
+  // end-of-test without a clock
+  const u = store.createSession({ step: "step1", count: 3, mode: "timed", timer: false });
+  assert.equal(u.session.timed, false); assert.equal(u.session.timer.limitMs, null); assert.equal(u.session.timer.remainingMs, null);
+  assert.equal(u.session.label, "Untimed, answers at the end · 3 questions");
+  assert.equal(store.submitQuestion(u.session.id, u.session.qids[0]).error, "not-tutor", "answers stay hidden until the end");
+  const u0 = store.getQuestion(u.session.qids[0]);
+  assert.equal(store.recordAnswer(u.session.id, u0.id, { selected: wrongChoice(u0), elapsedMs: 77000 }).ok, true);
+  assert.equal(store.tick(u.session.id, { remainingMs: 5, elapsedMs: 80000 }).ok, true);
+  // both survive a reload
+  const again = await reopen(ctx);
+  const t2 = again.store.getSession(t.session.id), u2 = again.store.getSession(u.session.id);
+  assert.equal(t2.timed, true); assert.equal(t2.timer.remainingMs, 200000); assert.equal(t2.items[q0.id].submitted, true);
+  assert.equal(u2.timed, false); assert.equal(u2.timer.limitMs, null); assert.equal(u2.timer.remainingMs, null, "no countdown is invented for an untimed test");
+  assert.equal(u2.timer.elapsedMs, 80000); assert.equal(u2.items[u0.id].selected, wrongChoice(u0));
+  const ls = again.store.listSessions();
+  assert.equal(ls.find((x) => x.id === t.session.id).timed, true); assert.equal(ls.find((x) => x.id === u.session.id).timed, false);
+  // time per question is recorded for analytics, and whether a clock ran is kept on each attempt
+  c.addMs(1000);
+  const fu = again.store.finishSession(u.session.id), ft = again.store.finishSession(t.session.id);
+  assert.equal(fu.results.timed, false); assert.equal(ft.results.timed, true);
+  assert.equal(fu.results.items[0].ms, 77000);
+  const hu = again.store.getHistory(u0.id), ht = again.store.getHistory(q0.id);
+  assert.equal(hu.attempts[0].ms, 77000); assert.equal(hu.attempts[0].timed, false); assert.equal(hu.first.timed, false);
+  assert.equal(ht.attempts[0].ms, 41000); assert.equal(ht.attempts[0].timed, true); assert.equal(ht.attempts[0].mode, "tutor");
+  assert.equal(again.store.getResults(t.session.id).timed, true);
+  // readiness counts "under a clock" by the timer, not by the mode
+  const r = again.store.readiness("step1");
+  assert.equal(r.n, 2); assert.equal(r.timedShare, 0.5);
+  // the exam simulation is always timed
+  const ex = again.store.createSession({ step: "step1", mode: "exam", blocks: 1, timer: false });
+  assert.equal(ex.session.timed, true); assert.ok(ex.session.timer.limitMs > 0);
+  // defaults: tutor untimed, timed with a clock
+  assert.equal(again.store.createSession({ count: 2 }).session.timed, false);
+  assert.equal(again.store.createSession({ count: 2, mode: "timed" }).session.timed, true);
+  assert.equal(again.store.createSession({ count: 2, mode: "tutor", timer: "yes" }).session.timed, false, "a non-boolean timer falls back to the default");
+  assert.equal(again.store.modeLabel("exam", false), "Exam simulation");
+  assert.equal(again.store.modeLabel("timed"), "Timed"); assert.equal(again.store.modeLabel("tutor"), "Tutor");
+});
+test("sessions, history and backups from before the timer choice stay readable", async () => {
+  const ctx = await fresh();
+  const { store, storage } = ctx;
+  const a = store.createSession({ count: 3, mode: "timed" }).session, b = store.createSession({ count: 2, mode: "tutor" }).session;
+  const done = run(store, { count: 2, mode: "timed" }, () => true);
+  // strip the new fields, as an older build would have saved them
+  for (const id of [a.id, b.id, done.session.id]) {
+    const raw = JSON.parse(storage.map.get("tbq.v1.session." + id)); delete raw.timed; delete raw.opts.timer; if (raw.result) delete raw.result.timed;
+    storage.map.set("tbq.v1.session." + id, JSON.stringify(raw)); storage.map.delete("tbq.v1.session." + id + ".bak");
+  }
+  const idx = JSON.parse(storage.map.get("tbq.v1.sessions")); idx.list.forEach((e) => { delete e.timed; }); storage.map.set("tbq.v1.sessions", JSON.stringify(idx));
+  const h = JSON.parse(storage.map.get("tbq.v1.history"));
+  for (const id of Object.keys(h.q)) { h.q[id].attempts.forEach((x) => { delete x.timed; }); delete h.q[id].first.timed; }
+  storage.map.set("tbq.v1.history", JSON.stringify(h));
+  const old = await reopen(ctx);
+  assert.equal(old.store.getSession(a.id).timed, true); assert.equal(old.store.getSession(b.id).timed, false);
+  assert.equal(old.store.getResults(done.session.id).timed, true);
+  const ls = old.store.listSessions();
+  assert.equal(ls.find((x) => x.id === a.id).timed, true); assert.equal(ls.find((x) => x.id === b.id).timed, false);
+  const qid = done.session.qids[0];
+  assert.equal(old.store.getHistory(qid).attempts[0].timed, true, "an old timed-mode attempt counts as timed");
+  assert.equal(old.store.readiness("step1").timedShare != null || old.store.readiness("step2ck").timedShare != null, true);
+  // an old resumable tutor session still resumes and submits
+  const q = old.store.getQuestion(b.qids[0]);
+  assert.equal(old.store.recordAnswer(b.id, q.id, { selected: q.answer }).ok, true);
+  assert.equal(old.store.submitQuestion(b.id, q.id).ok, true);
+  // a backup made by the older build imports and keeps working
+  const bak = old.store.exportAll();
+  for (const s of bak.data.sessions) { delete s.timed; if (s.opts) delete s.opts.timer; }
+  const other = await fresh();
+  assert.equal(other.store.importAll(bak).ok, true);
+  assert.equal(other.store.getSession(a.id).timed, true); assert.equal(other.store.getSession(b.id).timed, false);
+  assert.equal(other.store.getHistory(qid).first.timed, true);
+});
+test("listQuestions: filter + pool, most recent first", async () => {
+  const { store, clock: c } = await fresh();
+  assert.deepEqual(store.listQuestions({ systems: ["gi"] }), fixtureBank().filter((q) => q.system === "gi").map((q) => q.id));
+  assert.deepEqual(store.listQuestions({ systems: ["gi"] }, { pool: "incorrect" }), []);
+  const one = run(store, { systems: ["cardio"], count: 4, order: "bank", mode: "timed" }, (q, i) => i % 2 === 1);   // 2nd and 4th right
+  c.addMs(60000);
+  const two = run(store, { qids: [one.session.qids[1]], mode: "timed" }, () => false);                             // 2nd now wrong
+  const missed = store.listQuestions({ systems: ["cardio"] }, { pool: "incorrect", sort: "recent" });
+  assert.deepEqual(missed.slice().sort(), [one.session.qids[0], one.session.qids[1], one.session.qids[2]].sort());
+  assert.equal(missed[0], two.session.qids[0], "the most recently answered comes first");
+  assert.deepEqual(store.listQuestions({ systems: ["cardio"] }, { pool: "correct" }), [one.session.qids[3]]);
+  assert.deepEqual(store.listQuestions({ disciplines: ["medicine"], step: "step1" }), []);
+  // "Try these again" = a new test from exactly those ids, with the learner's mode and timer
+  const again = store.createSession({ qids: missed, mode: "timed", timer: false, label: "Cardiovascular · try again" });
+  assert.deepEqual(again.session.qids, missed); assert.equal(again.session.timed, false); assert.equal(again.session.mode, "timed");
+});
+function officialProblems(list) {
+  const script = `import { validateQuestion } from ${JSON.stringify(pathToFileURL(join(HERE, "check-qbank.mjs")).href)};
+    let s = ""; for await (const c of process.stdin) s += c;
+    console.log(JSON.stringify(JSON.parse(s).map((q) => { const m = []; validateQuestion(q, "t", (x) => m.push(x)); return m; })));`;
+  const r = spawnSync(process.execPath, ["--input-type=module", "-e", script], { input: JSON.stringify(list), encoding: "utf8", maxBuffer: 1 << 28 });
+  assert.equal(r.status, 0, r.stderr);
+  return JSON.parse(r.stdout);
+}
+test("high-yield points and memory aids: the store validator agrees with tests/check-qbank.mjs", async () => {
+  const base = makeQ(980, "step1", "cardio");
+  const hy = ["Wide pulse pressure with a diastolic murmur points to aortic regurgitation.", "Bounding pulses and head bobbing are classic signs of it.", "Afterload reduction helps; the definitive fix is valve replacement."];
+  const ex = (extra) => ({ ...base, explanation: { ...base.explanation, ...extra } });
+  const acr = { type: "acronym", source: "classic", text: "MUDPILES", meaning: ["Methanol", "Uremia", "Diabetic ketoacidosis", "Propylene glycol", "Iron or isoniazid", "Lactic acidosis", "Ethylene glycol", "Salicylates"] };
+  const img = { type: "image", source: "original", text: "A leaky bucket", meaning: "Blood falls back into the ventricle in diastole, like water from a leaking bucket.", note: "Pair it with the wide pulse pressure." };
+  const variants = [
+    ex({ highYield: hy }), ex({ highYield: hy, mnemonic: acr }), ex({ highYield: hy, mnemonic: img }), ex({ mnemonic: { ...img, type: "phrase" } }),
+    ex({ highYield: hy.slice(0, 2) }), ex({ highYield: hy.concat(hy.slice(0, 1)) }), ex({ highYield: [hy[0], hy[1], "too short"] }), ex({ highYield: "one string" }),
+    ex({ highYield: [hy[0], hy[1], "x".repeat(241)] }), ex({ highYield: hy.concat(["a".repeat(20), "b".repeat(20), "c".repeat(20), "d".repeat(20)]) }),
+    ex({ mnemonic: "MUDPILES" }), ex({ mnemonic: { ...acr, type: "rhyme" } }), ex({ mnemonic: { ...acr, source: "web" } }), ex({ mnemonic: { ...acr, text: "M" } }),
+    ex({ mnemonic: { ...acr, text: "MUDPILEZ" } }), ex({ mnemonic: { ...acr, meaning: "Methanol and friends" } }), ex({ mnemonic: { ...acr, meaning: ["Methanol"] } }),
+    ex({ mnemonic: { ...img, meaning: "short" } }), ex({ mnemonic: { ...img, meaning: ["Blood falls back into the ventricle"] } }), ex({ mnemonic: { ...img, note: "x" } }),
+    ex({ mnemonic: { ...acr, text: "M-U-D P.I.L.E.S" } }), ex({ mnemonic: { ...acr, text: "x".repeat(91) } }), ex({ mnemonic: { ...acr, meaning: acr.meaning.map((m, i) => (i ? m : "M")) } })
+  ];
+  const official = officialProblems(variants);
+  variants.forEach((q, i) => assert.equal(TBQ.validateQuestion(q).length, official[i].length, `variant ${i}: ours ${JSON.stringify(TBQ.validateQuestion(q))} vs official ${JSON.stringify(official[i])}`));
+  const valid = new Set([0, 1, 2, 3, 20]);
+  official.forEach((m, i) => assert.equal(m.length === 0, valid.has(i), `variant ${i}: ${JSON.stringify(m)}`));
+  // and a custom set carrying them imports, keeps them, and one bad memory aid rejects the set
+  const { store } = await fresh();
+  const good = { ...variants[1], id: "my-hy-001" }, bad = { ...variants[14], id: "my-hy-002" };
+  const r = store.importQuestions([good]);
+  assert.equal(r.ok, true, JSON.stringify(r));
+  assert.deepEqual(store.getQuestion("my-hy-001").explanation.mnemonic.meaning, acr.meaning);
+  const no = store.importQuestions([{ ...bad }]);
+  assert.equal(no.ok, false); assert.match(no.errors.join(" "), /first letters/);
+});
+
 // ---------- runner ----------
 export default async function runAll() {
   let failed = 0;
