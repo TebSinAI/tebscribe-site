@@ -76,7 +76,20 @@
         "E": "95% is the negative predictive value: of the 760 people with a negative test (Negative row), 720 truly do not have influenza, 720/760 = 94.7%. It would be the answer if asked how far a negative result can be trusted."
       },
       "pearl": "Predictive values go across the row and change with prevalence; sensitivity and specificity go down the column and do not.",
-      "imgNote": "On the exam the table may be drawn with disease status in the rows instead of the columns. Do not memorize cell letters (a, b, c, d); label each cell TP, FP, FN or TN yourself before calculating."
+      "imgNote": "On the exam the table may be drawn with disease status in the rows instead of the columns. Do not memorize cell letters (a, b, c, d); label each cell TP, FP, FN or TN yourself before calculating.",
+      "highYield": [
+        "PPV = TP / (TP + FP): the chance that a person with a positive test truly has the disease (160 / 240 = 67% here).",
+        "Predictive values are read across a row: the denominator is everyone with that test result.",
+        "Sensitivity = TP / (TP + FN) and specificity = TN / (TN + FP) are read down a column: the denominator is everyone with that true disease status.",
+        "NPV = TN / (TN + FN); accuracy = (TP + TN) / everyone tested.",
+        "Higher prevalence raises PPV and lowers NPV; sensitivity and specificity stay the same."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "You can only look along your own row",
+        "meaning": "Picture yourself holding your test result: predictive values start from the test result (a row). Sensitivity and specificity start from the true disease status (a column)."
+      }
     },
     "glossary": [
       {
@@ -136,7 +149,14 @@
         "D": "80% is the specificity, a property of the test in people without disease. It is not the probability of disease in this patient.",
         "E": "90% is the sensitivity. It is also the result of the common error of multiplying the pretest probability directly by the likelihood ratio (0.20 x 4.5 = 0.90). Likelihood ratios multiply odds, not probabilities."
       },
-      "pearl": "LR+ = sensitivity / (1 - specificity); LR- = (1 - sensitivity) / specificity. Likelihood ratios multiply odds, so convert probability to odds first and back again at the end."
+      "pearl": "LR+ = sensitivity / (1 - specificity); LR- = (1 - sensitivity) / specificity. Likelihood ratios multiply odds, so convert probability to odds first and back again at the end.",
+      "highYield": [
+        "Post-test odds = pretest odds x likelihood ratio; then convert back: probability = odds / (1 + odds).",
+        "Odds = p / (1 - p): a pretest probability of 20% is odds of 0.25.",
+        "Here LR+ = 0.90 / (1 - 0.80) = 4.5, so post-test odds = 0.25 x 4.5 = 1.125, which is a probability of 53%.",
+        "Trap: multiplying a probability by the LR (0.20 x 4.5 = 0.90) is wrong; likelihood ratios act on odds only.",
+        "Check without formulas: a table of 1,000 patients gives 180 true positives and 160 false positives, 180 / 340 = 53%."
+      ]
     },
     "refs": [
       "Review: likelihood ratios, pretest and post-test probability, odds versus probability"
@@ -190,7 +210,14 @@
         "C": "1.8 comes from treating the table like a cohort study: (60/90) / (40/110) = 0.67 / 0.36 = 1.8. A relative risk requires following exposed and unexposed groups forward to measure incidence. Here the 1:1 ratio of cases to controls was set by the investigators, so these 'risks' are meaningless.",
         "D": "2.0 is the ratio of exposure proportions (60% of cases exposed / 30% of controls exposed). It is a ratio of proportions, not of odds, and is not the measure reported for a case-control study."
       },
-      "pearl": "Case-control study: start with disease, look back for exposure, report an odds ratio = ad/bc. The odds ratio approximates the relative risk only when the disease is rare."
+      "pearl": "Case-control study: start with disease, look back for exposure, report an odds ratio = ad/bc. The odds ratio approximates the relative risk only when the disease is rare.",
+      "highYield": [
+        "Groups chosen by outcome (cases and controls), then asked about past exposure = case-control study -> odds ratio.",
+        "OR = ad / bc, with a = exposed cases, b = exposed controls, c = unexposed cases, d = unexposed controls: (60 x 70) / (30 x 40) = 3.5.",
+        "A relative risk cannot be calculated in a case-control study: the investigators fixed the number of cases, so incidence is unknown.",
+        "When the disease is rare, the odds ratio is a good estimate of the relative risk.",
+        "Multiplying the wrong diagonal gives the inverse (0.29); an OR below 1 would suggest a protective exposure."
+      ]
     },
     "refs": [
       "Review: case-control studies, odds ratio versus relative risk, rare disease assumption"
@@ -244,7 +271,14 @@
         "C": "12 is the event rate in the placebo group expressed as a percentage (120 / 1,000), the baseline risk.",
         "E": "33 is the relative risk reduction in percent: ARR / control rate = 0.04 / 0.12 = 33% (equivalently 1 - relative risk, where relative risk = 0.08 / 0.12 = 0.67). It would be correct if the question asked by what proportion the drug lowers baseline risk."
       },
-      "pearl": "NNT = 1 / ARR. Relative risk reduction sounds larger than absolute risk reduction (33% versus 4% here), which is why drug advertisements usually quote the relative figure."
+      "pearl": "NNT = 1 / ARR. Relative risk reduction sounds larger than absolute risk reduction (33% versus 4% here), which is why drug advertisements usually quote the relative figure.",
+      "highYield": [
+        "NNT = 1 / ARR, with ARR written as a decimal: 1 / 0.04 = 25.",
+        "ARR = control event rate - treatment event rate = 12% - 8% = 4 percentage points.",
+        "RRR = ARR / control event rate = 0.04 / 0.12 = 33%; also RRR = 1 - RR.",
+        "NNH = 1 / absolute risk increase; it is calculated the same way for harms.",
+        "Always give the NNT with its time frame: 25 patients treated for 5 years to prevent one MI."
+      ]
     },
     "glossary": [
       {
@@ -304,7 +338,21 @@
         "D": "Both would decrease after effective primary prevention, such as a vaccine or removal of a risk factor, which lowers new cases and eventually the number of existing cases.",
         "E": "Incidence does not fall, because the drug does not prevent disease. Unchanged prevalence with falling incidence would require a matching increase in duration, which is not what is described."
       },
-      "pearl": "Prevalence = incidence x duration. Treatments that prolong life without curing raise prevalence; cures and rapidly fatal diseases lower it; only prevention lowers incidence."
+      "pearl": "Prevalence = incidence x duration. Treatments that prolong life without curing raise prevalence; cures and rapidly fatal diseases lower it; only prevention lowers incidence.",
+      "highYield": [
+        "Prevalence = incidence x average duration of disease (in a steady state).",
+        "A treatment that prolongs life without curing: incidence unchanged, prevalence increased.",
+        "A cure, or a disease that kills faster, shortens duration: prevalence falls while incidence is unchanged.",
+        "Only prevention (vaccine, removing a risk factor) lowers incidence.",
+        "Incidence = new cases in a period / people at risk; prevalence = all existing cases at one time / total population."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "classic",
+        "text": "The prevalence bathtub",
+        "meaning": "Picture a bathtub: the tap is incidence (new cases), the water in the tub is prevalence (existing cases), and the drain is cure or death.",
+        "note": "A slower drain (longer survival) fills the tub even when the tap is unchanged."
+      }
     },
     "refs": [
       "Review: incidence, prevalence, and the effect of survival, cure and prevention on each"
@@ -358,7 +406,14 @@
         "C": "A prospective cohort also groups by exposure, but the investigators enroll participants now and follow them into the future for outcomes that have not yet happened. It would be correct if the study had been started in 1995.",
         "D": "In a randomized controlled trial the investigators assign the exposure at random. Here the exposure came from job assignment and was only observed, so the study is observational."
       },
-      "pearl": "Grouped by exposure = cohort (relative risk). Grouped by outcome = case-control (odds ratio). One snapshot = cross-sectional (prevalence). Investigator assigns exposure = trial."
+      "pearl": "Grouped by exposure = cohort (relative risk). Grouped by outcome = case-control (odds ratio). One snapshot = cross-sectional (prevalence). Investigator assigns exposure = trial.",
+      "highYield": [
+        "Grouped by exposure, all free of disease at the start, then followed for the outcome = cohort study -> relative risk.",
+        "Retrospective cohort: exposure and outcome had already happened when the research began; the cohort is rebuilt from records.",
+        "Prospective cohort: participants are enrolled now and followed forward for outcomes that have not happened yet.",
+        "Case-control also looks into the past, but it starts from disease status and gives an odds ratio.",
+        "Equal case counts do not mean equal risk: RR = (40 / 400) / (40 / 800) = 10% / 5% = 2.0."
+      ]
     },
     "refs": [
       "Review: observational study designs and the measure each yields (relative risk, odds ratio, prevalence)"
@@ -412,7 +467,20 @@
         "D": "Recall bias is inaccurate memory of past exposures that differs between people with and without disease, typically in case-control studies using interviews. No exposure is being recalled here.",
         "E": "Selection bias arises when the people studied differ systematically from the target population, for example when health-conscious volunteers choose screening. It does not explain a longer survival with an identical age at death."
       },
-      "pearl": "A screening test is shown to work by a fall in disease-specific mortality, not by longer survival from diagnosis. Lead-time bias: earlier start of the clock. Length-time bias: slower tumors caught."
+      "pearl": "A screening test is shown to work by a fall in disease-specific mortality, not by longer survival from diagnosis. Lead-time bias: earlier start of the clock. Length-time bias: slower tumors caught.",
+      "highYield": [
+        "Lead-time bias: screening moves the date of diagnosis earlier, so survival from diagnosis looks longer even when death comes at the same time.",
+        "To test a screening program, look at disease-specific mortality or age at death, not survival from diagnosis.",
+        "Length-time bias: periodic screening preferentially finds slow-growing tumors that have a better prognosis anyway.",
+        "Same tumor grade and growth rate in both groups rules out length-time bias; same age at death points to lead-time bias.",
+        "A randomized trial that compares disease-specific mortality avoids both biases."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Earlier stopwatch, same finish line",
+        "meaning": "Screening starts the survival stopwatch earlier (diagnosis), but the finish line (death) does not move, so measured survival looks longer without any real benefit."
+      }
     },
     "refs": [
       "Review: biases in screening studies (lead-time, length-time, volunteer bias) and how mortality rates avoid them"
@@ -467,7 +535,14 @@
         "D": "Recall bias is differential accuracy of remembered exposure between people with and without disease, mainly in case-control studies. This is a cohort study and the mutation is determined by a laboratory test.",
         "E": "Selection bias results from non-random enrollment or loss to follow-up that makes the study groups unrepresentative. It would not produce a consistent difference in relative risk between genetic subgroups."
       },
-      "pearl": "After stratifying: strata differ from each other = effect modification (report each separately). Strata agree with each other but not with the crude value = confounding (report the adjusted value)."
+      "pearl": "After stratifying: strata differ from each other = effect modification (report each separately). Strata agree with each other but not with the crude value = confounding (report the adjusted value).",
+      "highYield": [
+        "After stratifying: stratum results clearly different from each other = effect modification (interaction); report each stratum.",
+        "Stratum results similar to each other but different from the crude result = confounding; report the adjusted estimate.",
+        "A confounder must be associated with both the exposure and the outcome; if it is not linked to the exposure, it cannot confound.",
+        "Effect modification is a real biologic finding to report, not a bias to remove.",
+        "Confounding is controlled by randomization in the design, or by stratification, matching or multivariable adjustment."
+      ]
     },
     "refs": [
       "Review: confounding, effect modification (interaction) and stratified analysis"
@@ -521,7 +596,20 @@
         "D": "95% is 1 - alpha, the probability of correctly finding no difference when no difference exists. It again applies only when the null hypothesis is true.",
         "E": "The sample size was already used to set the power at 80%. Once power is stated, beta follows directly. Sample size would be needed only if the power had not been given."
       },
-      "pearl": "Type I error (alpha): seeing an effect that is not there. Type II error (beta): missing an effect that is there. Power = 1 - beta, and rises with larger sample size, larger effect size and less variability."
+      "pearl": "Type I error (alpha): seeing an effect that is not there. Type II error (beta): missing an effect that is there. Power = 1 - beta, and rises with larger sample size, larger effect size and less variability.",
+      "highYield": [
+        "Power = 1 - beta: with 80% power, there is a 20% chance (beta) of missing a true effect.",
+        "Type II error (beta) = false negative: failing to reject a null hypothesis that is false.",
+        "Type I error (alpha) = false positive: rejecting a null hypothesis that is true; usually set at 0.05.",
+        "Alpha and 1 - alpha apply only when the null is true; beta and power apply only when the null is false.",
+        "To raise power: enroll more patients, look for a larger effect, or reduce variability in the measurements."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "classic",
+        "text": "The boy who cried wolf",
+        "meaning": "First the villagers believed in a wolf that was not there (type I error, false positive). Later they ignored a wolf that was real (type II error, false negative)."
+      }
     },
     "refs": [
       "Review: null hypothesis, alpha, beta, power and the determinants of sample size"
@@ -577,7 +665,14 @@
         "E": "Because the 95% confidence interval for death (0.55 to 0.89) excludes 1, the p-value must be less than 0.05. A p-value above 0.05 would go with an interval that includes 1, as for stroke."
       },
       "pearl": "For ratios the null value is 1; for differences (such as a difference in means) the null value is 0. A 95% confidence interval that excludes the null value means p is less than 0.05.",
-      "imgNote": "Exam items and U.S. journal abstracts often give only the confidence interval and expect you to infer significance. Also expect a Kaplan-Meier (survival curve) figure: the vertical distance between curves at a time point is the absolute difference in survival at that time, and the median survival is where a curve crosses 50%."
+      "imgNote": "Exam items and U.S. journal abstracts often give only the confidence interval and expect you to infer significance. Also expect a Kaplan-Meier (survival curve) figure: the vertical distance between curves at a time point is the absolute difference in survival at that time, and the median survival is where a curve crosses 50%.",
+      "highYield": [
+        "Hazard ratio 0.70 = the event rate is 30% lower in the treated group throughout follow-up; it is a relative, not an absolute, reduction.",
+        "For a ratio, a 95% CI that excludes 1 means p < 0.05; a CI that includes 1 means p > 0.05.",
+        "A point estimate that favors the drug (HR 0.85) is not significant if its CI crosses 1 (0.65 to 1.11).",
+        "The absolute risk reduction needs the baseline event rate; a hazard ratio alone cannot give it.",
+        "Median survival is read from the Kaplan-Meier curve where 50% remain event-free; it is not the same as the hazard ratio."
+      ]
     },
     "refs": [
       "Review: survival analysis, hazard ratio, reading Kaplan-Meier curves, confidence intervals and p-values"
@@ -630,7 +725,14 @@
         "D": "The Pearson correlation coefficient measures the strength of the linear relationship between two continuous variables. It would be correct for relating LDL concentration to daily grams of saturated fat.",
         "E": "The two-sample (independent) t-test compares the means of exactly two independent groups. It would be correct if only two diets were studied."
       },
-      "pearl": "Means of 2 groups: t-test (paired if the same people). Means of 3 or more groups: ANOVA. Proportions (categorical data): chi-square. Two continuous variables: correlation."
+      "pearl": "Means of 2 groups: t-test (paired if the same people). Means of 3 or more groups: ANOVA. Proportions (categorical data): chi-square. Two continuous variables: correlation.",
+      "highYield": [
+        "Continuous outcome, means of 3 or more independent groups -> ANOVA.",
+        "Means of 2 independent groups -> two-sample t-test; same people measured twice or matched pairs -> paired t-test.",
+        "Categorical outcome (proportions, yes or no) -> chi-square test.",
+        "Linear relationship between two continuous variables -> Pearson correlation coefficient (r from -1 to +1).",
+        "Running many t-tests instead of one ANOVA raises the overall chance of a type I error."
+      ]
     },
     "glossary": [
       {
@@ -689,7 +791,21 @@
         "D": "95% is the proportion within 2 SD on both sides of the mean (160 to 240). It would be correct if the lower limit were 160 mg/dL.",
         "E": "97.5% is the proportion of all values below 240 mg/dL (50% below the mean plus 47.5%). It would be correct if there were no lower limit."
       },
-      "pearl": "68-95-99.7: within 1, 2 and 3 SD of the mean. By symmetry, 16% lie above +1 SD and 2.5% lie above +2 SD."
+      "pearl": "68-95-99.7: within 1, 2 and 3 SD of the mean. By symmetry, 16% lie above +1 SD and 2.5% lie above +2 SD.",
+      "highYield": [
+        "Normal distribution: about 68% of values lie within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD.",
+        "Convert each limit to SDs from the mean first: 180 = 1 SD below, 240 = 2 SD above.",
+        "Use symmetry for an uneven range: mean to 1 SD = 34%, mean to 2 SD = 47.5%; add the pieces (81.5%).",
+        "In a normal distribution, mean = median = mode.",
+        "Draw the bell curve and shade the range before you calculate."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "classic",
+        "text": "68-95-99.7",
+        "meaning": "The percentages of values that lie within 1, 2 and 3 standard deviations of the mean in a normal distribution.",
+        "note": "Halve each figure for one side of the mean: 34%, 47.5%, 49.85%."
+      }
     },
     "refs": [
       "Review: normal distribution, standard deviation, the 68-95-99.7 rule"
@@ -744,7 +860,14 @@
         "E": "The treating physician can and should assess capacity. Psychiatric consultation helps when capacity is uncertain or a psychiatric illness may be distorting the decision; here the four elements are clearly met, and demanding more evaluation only because he disagrees with the recommendation is not appropriate."
       },
       "pearl": "Capacity = understand, appreciate, reason, express a choice. It is decision-specific and assessed by the clinician; competence is a legal status decided by a court. Disagreeing with the physician is not evidence of incapacity.",
-      "imgNote": "In many countries the family, especially adult children, makes major decisions for an older parent and the physician follows the family. In the U.S. the decision belongs to the patient if he has capacity; the family has no legal authority to consent for him or to override him, and the exam answer follows the patient."
+      "imgNote": "In many countries the family, especially adult children, makes major decisions for an older parent and the physician follows the family. In the U.S. the decision belongs to the patient if he has capacity; the family has no legal authority to consent for him or to override him, and the exam answer follows the patient.",
+      "highYield": [
+        "An adult with decision-making capacity may refuse any treatment, even life-saving treatment, and even if family disagrees.",
+        "Capacity has four parts: understands the facts, appreciates the consequences for self, reasons with own values, expresses a stable choice.",
+        "Dementia or another diagnosis does not by itself remove capacity; capacity is judged for each specific decision.",
+        "Capacity is a clinical judgment by the treating physician; competence is a legal status decided by a court.",
+        "Family members decide as surrogates only when the patient lacks capacity."
+      ]
     },
     "refs": [
       "Review: elements of decision-making capacity, informed consent and informed refusal"
@@ -799,7 +922,14 @@
         "E": "Emancipation (for example by marriage, military service, or a court order; the criteria vary by state) generally lets a minor consent to medical care as an adult would. It is not needed here, because the exception for sexually transmitted infections applies to minors who are not emancipated."
       },
       "pearl": "Minors may consent on their own to care for sexually transmitted infections in every U.S. state; many states extend this to contraception, prenatal care, and substance use or mental health care. Emergencies never wait for parental consent.",
-      "imgNote": "In many countries a physician would be expected to inform the parents of an unmarried 16-year-old, and might be criticized for not doing so. On the USMLE the opposite is expected: treat and keep it confidential. Separately, chlamydia is a reportable disease; reporting the case to the public health department is required and is not a breach of confidentiality toward the parents."
+      "imgNote": "In many countries a physician would be expected to inform the parents of an unmarried 16-year-old, and might be criticized for not doing so. On the USMLE the opposite is expected: treat and keep it confidential. Separately, chlamydia is a reportable disease; reporting the case to the public health department is required and is not a breach of confidentiality toward the parents.",
+      "highYield": [
+        "Every U.S. state lets a minor consent on her own to STI testing and treatment; treat and keep the visit confidential.",
+        "Details vary by state: some set a minimum age, and some allow, but do not require, the physician to inform a parent.",
+        "Parental consent remains the default for most non-emergency care of minors, such as elective surgery.",
+        "Emancipated minors (for example married, in the military or by court order; criteria vary by state) consent as adults.",
+        "A minor's confidentiality may be broken for serious risk of harm, such as suspected abuse."
+      ]
     },
     "refs": [
       "Review: consent and confidentiality for minors, emancipated minor, exceptions to parental consent"
@@ -854,7 +984,14 @@
         "D": "An ethics committee can help mediate the conflict and support the family, but it advises; it does not make the decision when a valid agent is available and acting on the patient's wishes."
       },
       "pearl": "Order of authority: the patient with capacity, then the patient's own advance directive or appointed agent, then default surrogates (typically spouse, adult children, parents, adult siblings; the exact order varies by state). Surrogates use substituted judgment first and best interests only if the patient's wishes are unknown.",
-      "imgNote": "In many health systems the spouse or eldest son decides as a matter of custom and written directives are rare. In the U.S. a signed health care power of attorney is legally binding and outranks family custom, even a long marriage. The exact default order of relatives differs between states, but the priority of the patient's own appointed agent does not."
+      "imgNote": "In many health systems the spouse or eldest son decides as a matter of custom and written directives are rare. In the U.S. a signed health care power of attorney is legally binding and outranks family custom, even a long marriage. The exact default order of relatives differs between states, but the priority of the patient's own appointed agent does not.",
+      "highYield": [
+        "A health care agent named in a durable power of attorney outranks every default surrogate, including the spouse.",
+        "The default surrogate list applies only when no agent was appointed; its order is set by state law and varies.",
+        "Substituted judgment: the agent decides as the patient would have decided, not as the agent would prefer.",
+        "Family agreement is desirable but not required when a valid agent is acting on the patient's known wishes.",
+        "Ethics committees advise and mediate; courts are a last resort (no valid surrogate, or an agent acting in bad faith)."
+      ]
     },
     "glossary": [
       {
@@ -919,7 +1056,14 @@
         "E": "More frequent therapy and careful documentation are useful additions but do nothing to protect the intended victim before Friday."
       },
       "pearl": "Confidentiality may be broken to prevent serious harm to an identifiable person, and for legally required reports: suspected child abuse, certain infectious diseases, and, in most states, elder abuse and gunshot wounds.",
-      "imgNote": "In some countries medical confidentiality is treated as nearly absolute, and in others the physician would simply inform the patient's family. The U.S. approach is specific: protect the potential victim directly and involve law enforcement, disclosing only what is necessary."
+      "imgNote": "In some countries medical confidentiality is treated as nearly absolute, and in others the physician would simply inform the patient's family. The U.S. approach is specific: protect the potential victim directly and involve law enforcement, disclosing only what is necessary.",
+      "highYield": [
+        "Duty to protect: a serious threat of violence against an identifiable person, with a credible plan, overrides confidentiality.",
+        "Reasonable steps: warn the intended victim, notify police and consider hospitalization; disclose only what is needed.",
+        "The rule comes from the Tarasoff case (California); state laws vary: some require protective action, others only permit disclosure.",
+        "Angry feelings without a plan or an identifiable victim stay confidential.",
+        "Protective action for an imminent threat does not wait for the patient's permission or a lawyer's approval."
+      ]
     },
     "refs": [
       "Review: exceptions to confidentiality, duty to warn and protect, reportable conditions"
@@ -974,7 +1118,14 @@
         "E": "This describes concealment. It might seem defensible for a near miss that never reached the patient, where disclosure to the patient is not required, but this error did reach her."
       },
       "pearl": "Errors that reach the patient are disclosed by the treating team, promptly and with an apology, whether or not harm occurred. Near misses are reported to the safety system so the process can be fixed.",
-      "imgNote": "In many training environments errors are handled quietly within the team, and admitting one to a patient is seen as inviting punishment or loss of face. U.S. practice and the exam expect open disclosure and apology; many U.S. states have laws that prevent an apology from being used as an admission of liability."
+      "imgNote": "In many training environments errors are handled quietly within the team, and admitting one to a patient is seen as inviting punishment or loss of face. U.S. practice and the exam expect open disclosure and apology; many U.S. states have laws that prevent an apology from being used as an admission of liability.",
+      "highYield": [
+        "Any error that reaches the patient is disclosed to the patient promptly, even when it caused no harm.",
+        "Disclosure steps: make the patient safe, explain plainly what happened, apologize, describe monitoring and prevention, report internally.",
+        "The treating team has the disclosure conversation; risk management can advise but does not replace it.",
+        "A near miss that never reached the patient goes to the safety reporting system; disclosure to the patient is not required.",
+        "A capable adult is told about her own care directly, not through her family."
+      ]
     },
     "glossary": [
       {
@@ -1035,7 +1186,27 @@
         "E": "The physician cannot know exactly how she feels, and the statement shifts attention to the physician. Acknowledging what is observed ('I can see this is hard') is empathic without claiming her experience."
       },
       "pearl": "After bad news, respond to the emotion first: acknowledge it, tolerate silence, and wait. Information and plans come only after the patient is ready.",
-      "imgNote": "In many medical cultures the physician stays authoritative, reassures firmly, and moves quickly to the plan; silence may feel like poor care. In U.S. exam items the best response is usually the one that acknowledges the patient's feeling and invites her to continue, not the one that gives the most medical information."
+      "imgNote": "In many medical cultures the physician stays authoritative, reassures firmly, and moves quickly to the plan; silence may feel like poor care. In U.S. exam items the best response is usually the one that acknowledges the patient's feeling and invites her to continue, not the one that gives the most medical information.",
+      "highYield": [
+        "After giving bad news, respond to the patient's emotion before giving any more information.",
+        "Name or acknowledge what you see ('I can see this is hard'), allow silence and stay present.",
+        "Avoid premature reassurance and 'I know exactly how you feel'; both shift away from the patient's experience.",
+        "Treatment planning comes last, when the patient shows she is ready, often by asking a question."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "SPIKES",
+        "meaning": [
+          "Setting: private, seated, no interruptions",
+          "Perception: ask what the patient already understands",
+          "Invitation: ask how much she wants to know",
+          "Knowledge: give the news plainly",
+          "Emotions: respond with empathy",
+          "Strategy and summary: plan the next steps"
+        ],
+        "note": "This patient is at E: respond to emotion before moving to S."
+      }
     },
     "refs": [
       "Review: delivering bad news (stepwise protocol), empathic statements, use of silence"
@@ -1090,7 +1261,13 @@
         "D": "This is a closed (yes or no) question with a pressuring tone ('every single day'). It invites the socially expected answer 'yes' and gives no information about barriers."
       },
       "pearl": "For nonadherence: normalize, then ask an open question. Avoid 'why' questions, threats, and closed questions that invite the answer the patient thinks you want.",
-      "imgNote": "In hierarchical medical cultures a physician may be expected to correct or lecture a patient who has not followed instructions. U.S. practice treats nonadherence as a problem to be solved with the patient (shared decision making), and exam answers that scold, threaten or simply give orders are almost always wrong."
+      "imgNote": "In hierarchical medical cultures a physician may be expected to correct or lecture a patient who has not followed instructions. U.S. practice treats nonadherence as a problem to be solved with the patient (shared decision making), and exam answers that scold, threaten or simply give orders are almost always wrong.",
+      "highYield": [
+        "Nonadherence: normalize the difficulty, then ask an open-ended question about the patient's own experience.",
+        "Avoid 'why' questions (they sound like accusations), threats and closed yes or no questions.",
+        "Confirm whether the drug is being taken before increasing the dose or calling it a treatment failure.",
+        "Common barriers to look for: cost, side effects (such as ACE inhibitor cough), beliefs about the illness, complex schedules, forgetting."
+      ]
     },
     "refs": [
       "Review: patient-centered interviewing, open-ended questions, motivational approach to adherence"
@@ -1145,7 +1322,14 @@
         "E": "Rescheduling delays evaluation of postmenopausal bleeding and still relies on a relative. An adult family member is not an acceptable substitute for a professional interpreter either."
       },
       "pearl": "Use a trained medical interpreter (in person, telephone or video) for every patient with limited English proficiency. Speak to the patient, not the interpreter. Do not use children or other relatives.",
-      "imgNote": "In many countries a relative interpreting is normal and even expected. In the U.S., federal civil rights law requires health care organizations that receive federal funding to take reasonable steps to give patients with limited English proficiency meaningful access, including interpreter services at no cost to the patient, and on the exam the family-member option is wrong whenever a professional interpreter is obtainable."
+      "imgNote": "In many countries a relative interpreting is normal and even expected. In the U.S., federal civil rights law requires health care organizations that receive federal funding to take reasonable steps to give patients with limited English proficiency meaningful access, including interpreter services at no cost to the patient, and on the exam the family-member option is wrong whenever a professional interpreter is obtainable.",
+      "highYield": [
+        "Use a trained medical interpreter (in person, telephone or video) for every patient with limited English proficiency.",
+        "Do not use family members, especially children, or untrained bilingual staff to interpret clinical care.",
+        "A relative may help briefly only in a true emergency while a professional interpreter is being reached.",
+        "Speak directly to the patient in short sentences and look at her, not at the interpreter.",
+        "Gestures and consumer translation apps are a last resort when no interpreter can be reached."
+      ]
     },
     "refs": [
       "Review: care of patients with limited English proficiency, working with medical interpreters"
@@ -1200,7 +1384,14 @@
         "E": "An ethics consultation can help if the conflict cannot be resolved, but the first step is simply to ask the patient. A committee does not decide what a capable patient may know."
       },
       "pearl": "When a family asks you not to tell the patient, ask the patient how much he wants to know and whom he wants involved. A capable patient may choose to delegate; only the patient can make that choice.",
-      "imgNote": "In many parts of the world, telling the family first and shielding the patient from a cancer diagnosis is considered kind and proper practice. The U.S. standard starts from the patient's autonomy: information belongs to the patient, and the family is involved to the extent the patient wishes. Exam answers that either obey the family automatically or brush the family aside are both wrong; the correct answer asks the patient."
+      "imgNote": "In many parts of the world, telling the family first and shielding the patient from a cancer diagnosis is considered kind and proper practice. The U.S. standard starts from the patient's autonomy: information belongs to the patient, and the family is involved to the extent the patient wishes. Exam answers that either obey the family automatically or brush the family aside are both wrong; the correct answer asks the patient.",
+      "highYield": [
+        "Family asks you not to tell the patient: explore their concern, then ask the patient how much he wants to know and whom to involve.",
+        "A capable patient may choose to hand information and decisions to his family; the family cannot make that choice for him.",
+        "Never lie to the patient, and do not force information on him either.",
+        "Ethics consultation is for conflicts that remain after the patient has been asked.",
+        "Use a professional interpreter and, ideally, some time alone with the patient."
+      ]
     },
     "refs": [
       "Review: truth telling, cultural requests for nondisclosure, patient autonomy and the right not to know"
@@ -1255,7 +1446,14 @@
         "E": "A stated condition does not remove the sense of obligation or the appearance of influence. The value of the gift is the problem, not the patient's stated intentions."
       },
       "pearl": "Small tokens of gratitude: accept graciously. Gifts of substantial value, cash, or anything tied to expected favors: decline politely. Romantic or sexual relationships with current patients are never acceptable.",
-      "imgNote": "In many countries generous gifts or hospitality to one's physician are a normal expression of respect, and refusing is rude. U.S. professional guidance (American Medical Association Code of Medical Ethics) asks physicians to decline gifts that are disproportionate or that could influence care, while remaining sensitive to the patient's feelings and culture."
+      "imgNote": "In many countries generous gifts or hospitality to one's physician are a normal expression of respect, and refusing is rude. U.S. professional guidance (American Medical Association Code of Medical Ethics) asks physicians to decline gifts that are disproportionate or that could influence care, while remaining sensitive to the patient's feelings and culture.",
+      "highYield": [
+        "Small tokens of thanks (a card, food from the garden) can be accepted graciously.",
+        "Decline gifts of high value, cash or gifts tied to expected favors, with warm thanks, and continue care unchanged.",
+        "Large gifts risk a sense of obligation, influence on judgment (or its appearance) and expectation of special treatment.",
+        "An offered gift is not a reason to transfer the patient's care.",
+        "Trading gifts for waived fees makes the boundary problem worse and can break insurance rules."
+      ]
     },
     "glossary": [
       {
@@ -1316,7 +1514,14 @@
         "D": "Coffee and an hour's delay do not reverse alcohol intoxication, and the suggestion avoids the necessary report. The pattern on previous mornings shows this is not a single incident."
       },
       "pearl": "Suspected impairment of a colleague: protect patients first, then report to the supervisor or the body with authority to act (department chief, hospital, physician health program, or state medical board). Never cover for an impaired physician.",
-      "imgNote": "In strongly hierarchical systems a trainee who reports a senior surgeon may be seen as disloyal, and the expected behavior is silence or quiet help. In the U.S. the duty to patients overrides rank; reporting in good faith is expected and, in most states, protected by law, and physician health programs aim at treatment and safe return to practice, not only punishment."
+      "imgNote": "In strongly hierarchical systems a trainee who reports a senior surgeon may be seen as disloyal, and the expected behavior is silence or quiet help. In the U.S. the duty to patients overrides rank; reporting in good faith is expected and, in most states, protected by law, and physician health programs aim at treatment and safe return to practice, not only punishment.",
+      "highYield": [
+        "A colleague who appears impaired must not treat patients: report now, before the case, to someone with authority to act.",
+        "A resident reports to the chief of surgery, department chair or supervisor on duty; the duty applies even toward a senior.",
+        "Reasonable suspicion is enough; proof of intoxication is not required.",
+        "Physician health programs offer confidential assessment and treatment, so reporting also helps the colleague.",
+        "Reporting impairment is an ethical duty of every physician and a legal duty in many states."
+      ]
     },
     "glossary": [
       {
@@ -1381,7 +1586,14 @@
         "E": "An ethics consultation takes time the child does not have and is not required when the standard is clear. It can be helpful afterward to support the family and the staff."
       },
       "pearl": "Capable adult refuses life-saving blood for self: respect it. Parents refuse it for a child: treat immediately in an emergency; seek a court order if there is time.",
-      "imgNote": "The distinction that matters on the exam is between the adult's right to refuse for himself and the limits on what parents may refuse for a child. In systems where the head of the family decides for all its members, this limit on parental authority may be unfamiliar. Note also that the same vignette with a capable adult patient has the opposite answer."
+      "imgNote": "The distinction that matters on the exam is between the adult's right to refuse for himself and the limits on what parents may refuse for a child. In systems where the head of the family decides for all its members, this limit on parental authority may be unfamiliar. Note also that the same vignette with a capable adult patient has the opposite answer.",
+      "highYield": [
+        "Parents cannot refuse life-saving emergency treatment for their child: transfuse immediately.",
+        "A capable adult may refuse blood for himself, even if he will die.",
+        "If the child's condition is serious but not immediately life-threatening, seek a court order.",
+        "A young child cannot make an informed refusal; an older adolescent's views carry more weight, but courts are usually involved.",
+        "Explain the decision respectfully to the parents, acknowledge their beliefs and document the emergency."
+      ]
     },
     "glossary": [
       {
@@ -1443,7 +1655,14 @@
         "E": "Independent double checks help for selected high-risk drugs, but they depend on two busy people, add workload, and are often skipped or done as a formality. They are weaker than removing the hazard."
       },
       "pearl": "Most errors come from system design, not bad individuals. The more a fix relies on memory and vigilance, the weaker it is: forcing functions beat automation, which beats checklists and double checks, which beat policies and education.",
-      "imgNote": "In many hospitals an error is followed by finding and punishing the person responsible. U.S. patient-safety teaching uses a non-punitive ('just culture') approach: human error is expected, staff are encouraged to report it, and the system is redesigned. On the exam, answers that blame, punish or simply retrain an individual are usually wrong unless the conduct was reckless."
+      "imgNote": "In many hospitals an error is followed by finding and punishing the person responsible. U.S. patient-safety teaching uses a non-punitive ('just culture') approach: human error is expected, staff are encouraged to report it, and the system is redesigned. On the exam, answers that blame, punish or simply retrain an individual are usually wrong unless the conduct was reckless.",
+      "highYield": [
+        "Root cause analysis asks why the system allowed the error, not who is to blame.",
+        "The strongest fix makes the error impossible (forcing function): no concentrated potassium chloride on the ward.",
+        "Strength of fixes: forcing functions, then automation (barcode scanning), then checklists and double checks, then policies, warnings and education.",
+        "Discipline is for reckless behavior or deliberate rule violation, not for a slip in an error-prone system.",
+        "Earlier near misses with the same hazard show a system problem; near misses should always be reported."
+      ]
     },
     "glossary": [
       {
