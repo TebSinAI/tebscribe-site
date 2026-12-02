@@ -21,6 +21,7 @@
 .tbx-timer__col{display:flex;flex-direction:column;line-height:1.15;min-width:5.2rem}
 .tbx-timer__time{font-size:1.05rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tbx-timer__pace{min-height:.9rem;font-size:.72rem;color:var(--tbq-fg2);white-space:nowrap}
+.tbx-timer.is-off .tbx-timer__time{font-size:.85rem;font-weight:650;line-height:1.45}
 .tbx-timer.is-warn{border-color:var(--tbq-warn)}
 .tbx-timer.is-warn .tbx-timer__time{color:var(--tbq-warn)}
 .tbx-tools{display:none;align-items:center;gap:.15rem;padding-inline-start:.4rem;margin-inline-start:.2rem;border-inline-start:1px solid var(--tbq-line)}
@@ -34,6 +35,7 @@
 @media (min-width:560px){.tbx-exit{display:inline-flex}}
 @media (max-width:559px){.tbx-block{display:none}.tbx-count__long{display:none}}
 @media (max-width:399px){.tbx-timer{min-width:0;padding-inline:.5rem}.tbx-timer>svg{display:none}.tbx-count{padding-inline:.55rem}}
+@media (max-width:359px){.tbx-top{gap:.25rem}.tbx-count svg{display:none}.tbx-timer__col{min-width:4.5rem}.tbx-timer__time{font-size:.95rem}.tbx-top .tbx-tool{min-width:44px}}
 @media (min-width:1100px){.tbx-tools{display:flex}.tbx-top{padding-inline:1rem}}
 .tbx:not([data-state=question]) .tbx-count,.tbx:not([data-state=question]) .tbx-flag,.tbx:not([data-state=question]) .tbx-tools,
 .tbx:not([data-state=question]) .tbx-bottom{display:none}
@@ -44,7 +46,7 @@
 .tbx-main{flex:1 0 auto;padding:1rem var(--tbq-gutter) 1.75rem}
 .tbx-col{max-width:46rem;margin-inline:auto}
 .tbx-qhead{margin-block-end:.7rem;font-size:var(--tbq-fs-sm);font-weight:650;color:var(--tbq-fg2);letter-spacing:.02em}
-.tbx-bottom{position:sticky;bottom:0;z-index:40;display:flex;align-items:center;gap:.5rem;
+.tbx-bottom{position:sticky;bottom:0;z-index:40;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:.5rem;
   padding:.5rem max(.6rem,env(safe-area-inset-right,0px)) calc(.5rem + env(safe-area-inset-bottom,0px)) max(.6rem,env(safe-area-inset-left,0px));
   background:var(--tbq-bg2);border-block-start:1px solid var(--tbq-line)}
 .tbx-bottom .tbq-btn{white-space:nowrap}
@@ -55,8 +57,12 @@
 .tbx-panel{display:grid;gap:1rem;justify-items:start;max-width:40rem;margin:1.5rem auto}
 .tbx-panel>.tbq-table-wrap,.tbx-panel>.tbq-banner{justify-self:stretch}
 
-/* the site consent banner must not cover Previous / Next / Submit */
+/* the site consent banner and toasts must not cover Previous / Next / Submit */
 html.tbq-chrome-none #tb-consent{bottom:calc(76px + env(safe-area-inset-bottom,0px))!important}
+html.tbq-chrome-none .tbq-toasts{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+
+/* practice.css parks the skip link at top:-80px; at 320px with large text it wraps, grows taller than that and shows */
+.tbq-skip:not(:focus){transform:translateY(-300%)}
 
 /* ---------- question ---------- */
 .tbx-q{font-size:1.0625rem;line-height:1.65}
@@ -114,6 +120,7 @@ html.tbq-chrome-none #tb-consent{bottom:calc(76px + env(safe-area-inset-bottom,0
 
 /* ---------- explanation ---------- */
 .tbx-exp{display:grid;gap:1.1rem;padding:1rem;border-radius:var(--tbq-radius);border:1px solid var(--tbq-line);background:var(--tbq-panel);line-height:1.6}
+.tbx-exp .tbq-chip{white-space:normal}
 .tbx-exp__h{margin-block-end:.3rem;font-size:var(--tbq-fs-sm);font-weight:750;color:var(--tbq-fg2);letter-spacing:.02em}
 .tbx-exp__part p+p{margin-block-start:.6rem}
 .tbx-exp__goal,.tbx-exp__pearl,.tbx-exp__img{padding:.7rem .9rem;border-radius:12px;border-inline-start:4px solid var(--tbq-accent);background:var(--tbq-accent-tint)}
@@ -159,7 +166,8 @@ html.tbq-chrome-none #tb-consent{bottom:calc(76px + env(safe-area-inset-bottom,0
 .tbx-labs__bar .tbq-field:first-child{flex:1 1 12rem}
 .tbx-labs__out{display:grid;gap:.9rem}
 .tbx-labs__table th[scope=row]{font-weight:600}
-.tbx-labs__table td{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbx-labs__table td{font-variant-numeric:tabular-nums}
+.tbx-labs__table thead th{white-space:normal}
 .tbx-calc{display:grid;gap:.7rem;max-width:22rem;margin-inline:auto}
 .tbx-calc__screen{display:block;min-height:3.2rem;padding:.5rem .8rem;border-radius:12px;border:1px solid var(--tbq-line2);background:var(--tbq-bg);
   font-size:1.6rem;font-weight:650;font-variant-numeric:tabular-nums;text-align:end;white-space:nowrap;overflow:hidden}

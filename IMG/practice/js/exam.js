@@ -500,6 +500,7 @@
       if (t !== shownTime) { timeText.textContent = shownTime = t; }
       if (p !== shownPace) { paceEl.textContent = shownPace = p; }
       timerBtn.classList.toggle("is-warn", limit != null && state === "question" && remaining <= 300000);
+      timerBtn.classList.toggle("is-off", hideTimer && state !== "break");
     }
     function labelTimer() {
       timerBtn.setAttribute("aria-label", state === "break" ? "Break time left" : hideTimer ? "Show the timer" : (limit != null ? "Time left. " : "Time used. ") + "Press to hide the timer");
@@ -617,14 +618,13 @@
       Array.prototype.forEach.call(confChips.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", Number(b.dataset.c) === c ? "true" : "false"); });
     }
     function setConf(c) { save({ confidence: c }); syncConf(); if (c) say("Marked as " + lab("confidence", c).toLowerCase() + "."); }
-    function letterOf(id) { return id; }
     function select(id) {
       if (locked(qid())) return;
       var patch = { selected: id, elapsedMs: it0().elapsedMs };
       if (id && qst.struck.indexOf(id) > -1) { qst.struck = qst.struck.filter(function (x) { return x !== id; }); patch.struck = qst.struck; }
       save(patch);
       qst.selected = id; qv.sync(); drawClock();
-      say(id ? "Choice " + letterOf(id) + " selected." : "Answer cleared.");
+      say(id ? "Choice " + id + " selected." : "Answer cleared.");
     }
     function strike(id) {
       if (locked(qid())) return;
