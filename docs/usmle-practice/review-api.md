@@ -94,3 +94,27 @@ uses these endpoints:
    `uncertain`, a refusal, a failed verification or repeated errors -> `needs-owner`, question stays aside.
 5. Every report, verdict, correction and message stays in the bucket for the owner, who can approve, revert,
    release, re-run or reply from the admin page.
+
+## Implementation notes (added by the service implementation; nothing above changed)
+- `GET /v1/admin/reports` returns `{ "items": [ { id, questionId, kind, status, outcome, verdict, decision, message (first
+  160 characters), createdAt, updatedAt } ], "cursor": "<opaque> | null" }`.
+  The `status` filter values are:
+  - `open`: queued, reviewing or needs-owner (not yet resolved).
+  - `needs-owner`.
+  - `fixed`, `upheld`, `reverted`, `released`: resolved with that outcome.
+  - `all`.
+
+  The default `limit` is 25 (maximum 100).
+- `GET /v1/admin/reports/:id` and `POST .../action` both return
+  `{ "report": {...}, "question": { published, current, before, after, override, setAside, keepAside, openReports } }`.
+- `POST /v1/admin/overrides/:questionId/folded` takes an optional body `{ "rev": 2 }`. The service refuses the
+  request if `rev` is not the revision in force. After folding, the question is no longer in `overrides`, and the
+  site file is the current version.
+- `GET /v1/admin/overrides` returns `{ exportedAt, siteOrigin, count, overrides: { id: { rev, at, summary, reportId,
+  keyChanged, question } } }`. This is the file `apply-overrides.mjs` reads.
+- Error responses:
+  - A browser `POST` to a public endpoint from an origin not in `ALLOWED_ORIGINS` gets `403 unauthorized`.
+  - If the bank cannot be loaded from the site, the response is `503 internal`.
+  - A body over 16 KB gets `413 bad-request`.
+- A report sent within `QUESTION_COOLDOWN_HOURS` after the question was upheld or released is accepted and
+  reviewed, but it does not set the question aside again.

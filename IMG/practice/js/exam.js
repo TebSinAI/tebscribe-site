@@ -1237,7 +1237,7 @@
       return parts.length ? "?" + parts.join("&") : "";
     }
     function href(n) { return "#/review/" + sid + "/" + n + query(); }
-    var posText = area ? (at > -1 ? (at + 1) + " of " + list.length : list.length) + " · " + area.label + (filter !== "all" ? ", " + (filter === "incorrect" ? "missed" : filter) : "")
+    var posText = area ? (at > -1 ? (at + 1) + " of " + list.length : String(list.length))
       : filter === "all" ? (idx + 1) + " of " + res.items.length : (at > -1 ? (at + 1) + " of " + list.length : list.length) + " " + filter;
     function navRow(cls) {
       return el("nav.tbx-revnav" + (cls || ""), { "aria-label": "Review navigation" },
@@ -1250,6 +1250,7 @@
       el("p.tbq-crumb", null, el("a", { href: backHref }, area ? "← Back to results: " + area.label : "← Back to results")),
       el("div.tbq-row.tbq-row--between", null, el("h1.tbq-h1", null, "Question " + (idx + 1) + " of " + res.items.length),
         el("div.tbq-row", null, verdictChip(it), it.flag ? el("span.tbq-chip.tbq-chip--accent", null, "Flagged in the test") : null)),
+      area ? el("p.tbq-small.tbq-muted", null, "Showing: " + area.label + (filter !== "all" ? ", " + (filter === "incorrect" ? "missed and not answered" : filter) : ", all questions in this area")) : null,
       navRow());
     if (!q) page.appendChild(ui.banner("warning", "This question is no longer in the question bank on this device, so it cannot be shown."));
     else {
@@ -1317,7 +1318,7 @@
     function navRow(cls) {
       return el("nav.tbx-revnav" + (cls || ""), { "aria-label": "Review navigation" },
         prev === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, icon("chevron-left"), "Previous") : el("a.tbq-btn.tbq-btn--secondary", { href: href(prev) }, icon("chevron-left"), "Previous"),
-        el("span.tbx-revnav__pos", null, (at > -1 ? (at + 1) + " of " + ids.length : plural(ids.length, "question")) + " · " + ctxList.label),
+        el("span.tbx-revnav__pos", null, at > -1 ? (at + 1) + " of " + ids.length : plural(ids.length, "question")),
         next === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, "Next", icon("chevron-right")) : el("a.tbq-btn.tbq-btn--primary", { href: href(next) }, "Next", icon("chevron-right")));
     }
     var verdict = !last ? el("p.tbq-muted", null, "You have not answered this question yet. The correct answer is " + q.answer + ".")
@@ -1332,8 +1333,9 @@
     }
     var page = el("div.tbq-page.tbq-page--narrow.tbq-stack", null,
       el("p.tbq-crumb", null, el("a", { href: ctxList.back }, "← " + ctxList.backLabel)),
-      el("div.tbq-row.tbq-row--between", null, el("h1.tbq-h1", null, "Your answer: " + (q.topic || "practice question")),
+      el("div.tbq-row.tbq-row--between", null, el("h1.tbq-h1", null, "Question review"),
         el("div.tbq-row", null, statusChip(q), el("span.tbq-chip", null, lab("step", q.step)))),
+      el("p.tbq-small.tbq-muted", null, "Showing: " + ctxList.label),
       navRow(),
       buildQuestion(q, { selected: sel, struck: [], highlights: [], locked: true, reveal: true, answer: q.answer, glossary: false }).el,
       verdict,

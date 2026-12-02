@@ -54,3 +54,14 @@ The GET above only submits `/`. After a deploy that changes several pages, submi
 200 or 202 means accepted (up to 10,000 URLs per POST; we send 17). 422 usually means the key file is not reachable yet.
 Google does not take IndexNow: use the sitemap in Search Console. Submit `https://tebscribe.com/sitemap.xml` there and in
 Bing Webmaster Tools once, then they re-read it on their own.
+
+## Question review service (USMLE practice)
+
+The "report a question" feature in `/IMG/practice/` talks to a separate Cloudflare Worker in `_workers/qbank-review/`.
+The leading underscore keeps it off GitHub Pages: Jekyll skips `_` folders, so do not add a `.nojekyll` file.
+It is deployed with `wrangler`, not by the Pages publish. The steps are in `_workers/qbank-review/README.md`:
+create the KV namespace, set the `ANTHROPIC_API_KEY` and `ADMIN_TOKEN` secrets, `npx wrangler deploy`, then put
+the worker URL in `IMG/practice/data/config.json` (`reviewApi`). An empty `reviewApi` keeps the feature off.
+Its tests run with `cd _workers/qbank-review && npm test`. Its API contract is `docs/usmle-practice/review-api.md`.
+To fold corrections from the service into the question files, run
+`node _workers/qbank-review/tools/apply-overrides.mjs <overrides.json>`. Then bump the `?v=` keys as above.
