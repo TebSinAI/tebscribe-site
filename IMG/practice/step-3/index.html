@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" class="tbe" data-tb-nav-pad-off>
+<head>
+<script>
+/* Campaign tags from the landing URL, kept for this tab only (sessionStorage "tb_utm"),
+   same as /IMG/. Values cut to 64 chars. */
+(function () {
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], u = {}, found = false;
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = (q.get(k) || "").trim().slice(0, 64); if (v) { u[k] = v; found = true; } });
+  } catch (e) {}
+  try {
+    if (found) sessionStorage.setItem("tb_utm", JSON.stringify(u));
+    else {
+      var saved = JSON.parse(sessionStorage.getItem("tb_utm") || "{}") || {};
+      KEYS.forEach(function (k) { if (typeof saved[k] === "string" && saved[k]) u[k] = saved[k].slice(0, 64); });
+    }
+  } catch (e) {}
+  window.tbUtm = u;
+})();
+</script>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>USMLE Step 3 Practice Questions for IMGs, Free | TebScribe</title>
+<meta name="description" content="Free USMLE Step 3 multiple-choice practice for international medical graduates, for Day 1 and Day 2. No account. CCS cases are not included. Not official." />
+<link rel="canonical" href="https://tebscribe.com/IMG/practice/step-3/" />
+<meta property="og:title" content="USMLE Step 3 Practice Questions for IMGs, Free | TebScribe" />
+<meta property="og:description" content="Original Step 3 multiple-choice practice questions with explanations, for Day 1 (FIP) and Day 2 (ACM). Free, no account. The CCS case simulations are not included. Not affiliated with the USMLE program." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tebscribe.com/IMG/practice/step-3/" />
+<meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#06070C" />
+<meta name="color-scheme" content="dark light" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"USMLE Step 3 practice questions for IMGs","url":"https://tebscribe.com/IMG/practice/step-3/","description":"Free USMLE Step 3 multiple-choice practice for international medical graduates, for Day 1 and Day 2. No account. CCS cases are not included. Not official.","inLanguage":"en","isAccessibleForFree":true,"about":{"@type":"Thing","name":"United States Medical Licensing Examination (USMLE) Step 3"},"audience":{"@type":"EducationalAudience","educationalRole":"student"},"isPartOf":{"@type":"WebApplication","name":"TebScribe USMLE Practice","url":"https://tebscribe.com/IMG/practice/"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"IMG roadmap","item":"https://tebscribe.com/IMG/"},{"@type":"ListItem","position":2,"name":"USMLE practice","item":"https://tebscribe.com/IMG/practice/"},{"@type":"ListItem","position":3,"name":"Step 3","item":"https://tebscribe.com/IMG/practice/step-3/"}]},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"}}</script>
+<script src="/tb-nav.js?v=1"></script>
+<script defer src="/tb-consent.js" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-beacon.js" data-property="tebscribe"></script>
+<link rel="stylesheet" href="../practice.css?v=3" />
+<link rel="stylesheet" href="../exam-page.css?v=3" />
+<script src="../js/exam-page.js?v=3"></script>
+</head>
+<body>
+<a class="tbq-skip" href="#main">Skip to the content</a>
+
+<main id="main" class="tbq-intro tbe" tabindex="-1" data-step="step3" data-label="Step 3">
+  <p class="tbq-crumb"><a href="/IMG/">&larr; IMG roadmap</a> &nbsp;/&nbsp; <a href="/IMG/practice/?step=step3">USMLE practice</a></p>
+  <h1>USMLE Step 3 practice questions for IMGs</h1>
+  <p class="tbq-lede">Free multiple-choice practice questions for USMLE Step 3, with an explanation for every answer. They run in your browser with no account. The computer-based case simulations (CCS) are not part of this tool.</p>
+
+  <div class="tbe-actions">
+   <a class="tbq-btn tbq-btn--primary" href="/IMG/practice/#/start/step3">Start 10 practice questions</a>
+   <a class="tbq-btn tbq-btn--secondary" href="/IMG/practice/#/build?step=step3">Build a test</a>
+   <a class="tbq-btn tbq-btn--secondary" href="/IMG/practice/#/build?step=step3&amp;mode=exam">Exam simulation</a>
+  </div>
+  <p class="tbq-small tbq-muted">These open the practice app on Step 3. The first test is untimed and shows the explanation after each answer. <span data-tbe-count>The app shows how many Step 3 questions it has today.</span></p>
+  <noscript><p class="tbq-banner tbq-banner--warning">The practice app needs JavaScript to run tests and save your progress. This page and the <a href="/IMG/">IMG roadmap</a> work without it.</p></noscript>
+
+  <h2>What Step 3 is</h2>
+  <p>Step 3 is the final USMLE Step. It takes two days and tests whether you can care for patients without supervision. It is not one of the examinations for ECFMG Certification. Those are Step 1 and Step 2 CK.</p>
+  <p>Most doctors in the United States take Step 3 during residency. Many international graduates take it earlier, because Step 3 can matter for H-1B visa eligibility. Visa rules are outside this page: read the <a href="/IMG/#part-7">visa part of the IMG roadmap</a>, and check who may take Step 3 at <a href="https://www.usmle.org/" rel="noopener">usmle.org</a> before you plan around it.</p>
+
+  <h2>The two exam days</h2>
+  <p>This is the layout the exam simulation in this tool uses. You choose which day to simulate.</p>
+  <dl class="tbe-facts">
+   <div><dt>Day 1: Foundations of Independent Practice (FIP)</dt><dd>12 blocks<small>about 232 multiple-choice questions</small></dd></div>
+   <div><dt>Day 2: Advanced Clinical Medicine (ACM)</dt><dd>9 blocks<small>180 multiple-choice questions, then 13 case simulations (CCS)</small></dd></div>
+   <div><dt>Time per block</dt><dd>30 minutes<small>up to 20 questions, about 90 seconds each</small></dd></div>
+   <div><dt>Break time in this tool</dt><dd>45 minutes<small>per simulated day</small></dd></div>
+  </dl>
+  <p class="tbq-banner tbq-banner--info"><strong>The CCS cases are not included.</strong> On the real Day 2, the multiple-choice blocks are followed by 13 computer-based case simulations, in which you manage a patient over time. This tool has multiple-choice questions only. Practise the CCS cases with the official practice materials at <a href="https://www.usmle.org/" rel="noopener">usmle.org</a>.</p>
+  <p class="tbq-banner tbq-banner--warning">These numbers follow USMLE announcements about the 2026 change to 30-minute blocks. We could not check them first-hand. The break time shown is the figure from the earlier Step 3 format. Confirm the current format at <a href="https://www.usmle.org/" rel="noopener">usmle.org</a> before your exam.</p>
+  <p><a href="/IMG/practice/#/build?step=step3&amp;mode=exam&amp;day=day1">Simulate Day 1 (FIP)</a> &nbsp;·&nbsp; <a href="/IMG/practice/#/build?step=step3&amp;mode=exam&amp;day=day2">Simulate Day 2 (ACM)</a></p>
+
+  <h2>What the Step 3 practice set contains</h2>
+  <p>Clinical vignettes with one best answer. Every question explains why the answer is right, why each other choice is wrong, and what to review next. Each question is written for one of the two days:</p>
+  <ul>
+   <li><strong>Day 1 topics (FIP):</strong> the foundations a doctor needs to practise alone. Diagnosis and first steps in management, biostatistics and reading a study or a drug advertisement, ethics, communication, patient safety and the U.S. health system.</li>
+   <li><strong>Day 2 topics (ACM):</strong> managing patients over time. Choosing and changing treatment, prognosis, screening and health maintenance, and decisions in the clinic, the emergency department and the hospital.</li>
+  </ul>
+  <p>In the test builder you can filter by &ldquo;Day 1 topics (FIP)&rdquo; or &ldquo;Day 2 topics (ACM)&rdquo;. A Day 1 or Day 2 simulation uses the questions written for that day first. If there are too few, it fills the block with other Step 3 questions.</p>
+  <div class="tbe-sets" data-tbe-sets><p>The app lists the question sets and shows how many questions each one has.</p></div>
+
+  <h2>How to use it</h2>
+  <ol>
+   <li><strong>Start with 10 questions.</strong> The first test has no clock. After each answer you see the explanation.</li>
+   <li><strong>Read every explanation.</strong> Also for the questions you got right. Mark how sure you were, so the app can show where you are certain but wrong.</li>
+   <li><strong>Then simulate one day at a time.</strong> Build a Day 1 or Day 2 simulation with as many 30-minute blocks as you have time for. Plan separate practice for the CCS cases, which are not here.</li>
+  </ol>
+
+  <h2>What to know before you rely on it</h2>
+  <ul>
+   <li><strong>Free, with no account.</strong> There is nothing to sign up for and no paid tier.</li>
+   <li><strong>Your progress is saved in this browser only.</strong> It stays on this device. Clearing the browser data removes it, so export a backup file from Settings from time to time.</li>
+   <li><strong>The questions are drafts until a physician has reviewed them.</strong> Each question shows its status. If something looks wrong, check it against a current reference.</li>
+   <li><strong>No score and no pass prediction.</strong> The tool shows how often you were right, as a range. It does not estimate a USMLE score or your chance of passing.</li>
+   <li><strong>Not official.</strong> This tool is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. The questions are original. None is copied or recalled from a real examination.</li>
+   <li><strong>For study only.</strong> It is not medical advice.</li>
+  </ul>
+
+  <h2>The other exams, and the rest of the road</h2>
+  <nav class="tbq-exams" aria-label="Exam pages"><a href="../step-1/">Step 1</a> <a href="../step-2-ck/">Step 2 CK</a> <a href="../step-3/" aria-current="page">Step 3</a></nav>
+  <p><a href="/IMG/practice/?step=step3">Open the practice app</a> for your tests, your performance and your study plan. The <a href="/IMG/">IMG roadmap</a> covers the rest: ECFMG Certification, U.S. clinical experience, the Match and visas.</p>
+</main>
+
+<footer class="tbq-foot"><p>TebScribe USMLE Practice is for study only and is not medical advice. Not affiliated with or endorsed by the USMLE program, NBME or FSMB. <a href="/IMG/">IMG roadmap</a> · <a href="/IMG/practice/">USMLE practice</a> · <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+</body>
+</html>
