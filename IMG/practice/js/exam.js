@@ -1318,7 +1318,7 @@
     function navRow(cls) {
       return el("nav.tbx-revnav" + (cls || ""), { "aria-label": "Review navigation" },
         prev === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, icon("chevron-left"), "Previous") : el("a.tbq-btn.tbq-btn--secondary", { href: href(prev) }, icon("chevron-left"), "Previous"),
-        el("span.tbx-revnav__pos", null, at > -1 ? (at + 1) + " of " + ids.length : plural(ids.length, "question")),
+        el("span.tbx-revnav__pos", null, at > -1 ? (at + 1) + " of " + ids.length : "–"),
         next === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, "Next", icon("chevron-right")) : el("a.tbq-btn.tbq-btn--primary", { href: href(next) }, "Next", icon("chevron-right")));
     }
     var verdict = !last ? el("p.tbq-muted", null, "You have not answered this question yet. The correct answer is " + q.answer + ".")
