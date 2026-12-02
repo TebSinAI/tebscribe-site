@@ -163,7 +163,7 @@
    "research-abstract",
    "number-needed-to-harm"
   ],
-  "stem": "A cardiologist reads the following abstract while deciding whether to add a new oral antithrombotic drug to aspirin for patients with stable coronary artery disease.\n\nBackground: Ischemic risk remains high in stable coronary disease despite aspirin. Methods: In a double-blind trial, 8,000 adults with stable coronary artery disease who were taking aspirin were randomly assigned to drug X or placebo and followed for 3 years. The primary efficacy outcome was cardiovascular death, myocardial infarction or stroke. The primary safety outcome was major bleeding. Analysis was by intention to treat; follow-up was complete in 99%. Results: See table. Conclusion: Drug X reduced ischemic events and increased major bleeding.",
+  "stem": "A cardiologist in an outpatient clinic reads the following abstract while deciding whether to add a new oral antithrombotic drug to aspirin for patients with stable coronary artery disease.\n\nBackground: Ischemic risk remains high in stable coronary disease despite aspirin. Methods: In a double-blind trial, 8,000 adults with stable coronary artery disease who were taking aspirin were randomly assigned to drug X or placebo and followed for 3 years. The primary efficacy outcome was cardiovascular death, myocardial infarction or stroke. The primary safety outcome was major bleeding. Analysis was by intention to treat; follow-up was complete in 99%. Results: See table. Conclusion: Drug X reduced ischemic events and increased major bleeding.",
   "table": {
    "caption": "Outcomes at 3 years",
    "headers": [
@@ -221,7 +221,7 @@
     "E": "120 is the count of bleeding events in the drug group, not a number of patients treated per event. The calculation must use risks (proportions) and their difference."
    },
    "pearl": "NNH = 1 / (risk in treated - risk in control) for the adverse event. Express benefit and harm per 1,000 patients treated to see the trade-off at a glance.",
-   "imgNote": "By convention the number needed to treat is rounded up and the number needed to harm is rounded down (the conservative direction in each case). Here 83.3 rounds down to 83."
+   "imgNote": "A commonly taught convention is to round the number needed to treat up and the number needed to harm down (the conservative direction in each case); not every source follows it. Here 83.3 gives 83 under that convention and under ordinary rounding alike."
   },
   "glossary": [
    {
@@ -247,7 +247,7 @@
    "research-abstract",
    "composite-endpoint"
   ],
-  "stem": "An internist reviews the following abstract before a formulary committee meeting.\n\nMethods: In an open-label trial, 6,000 adults with chronic stable angina were randomly assigned to drug Y plus standard therapy or to standard therapy and followed for 2 years. The primary end point was a composite of death from any cause, myocardial infarction or urgent coronary revascularization; each patient was counted once, at the first event. The decision to perform revascularization was made by the treating cardiologist. Results: See table. Conclusion: Drug Y reduces death, myocardial infarction or urgent revascularization in chronic stable angina.",
+  "stem": "An internist at a community hospital reviews the following abstract before a formulary committee meeting.\n\nMethods: In an open-label trial, 6,000 adults with chronic stable angina were randomly assigned to drug Y plus standard therapy or to standard therapy and followed for 2 years. The primary end point was a composite of death from any cause, myocardial infarction or urgent coronary revascularization; each patient was counted once, at the first event. The decision to perform revascularization was made by the treating cardiologist. Results: See table. Conclusion: Drug Y reduces death, myocardial infarction or urgent revascularization in chronic stable angina.",
   "table": {
    "caption": "First events at 2 years",
    "headers": [
@@ -347,7 +347,7 @@
    "subgroup-analysis",
    "multiple-comparisons"
   ],
-  "stem": "An intensivist attends a sponsored lunch at which a speaker presents a randomized, double-blind trial of a new immunomodulating drug in 2,400 adults with septic shock. Mortality at 28 days did not differ between the drug and placebo groups (relative risk, 0.98; 95% confidence interval, 0.86 to 1.12). The investigators then examined 20 subgroups that had not been specified in the protocol, defined by age, sex, source of infection, organism and baseline laboratory values. In one of these, patients with a baseline platelet count below 100,000/mm3, mortality was lower with the drug (p = 0.03). No adjustment was made for the number of analyses. The speaker recommends the drug for septic patients with thrombocytopenia.",
+  "stem": "An intensivist attends a sponsored lunch at her hospital at which a speaker presents a randomized, double-blind trial of a new immunomodulating drug in 2,400 adults with septic shock. Mortality at 28 days did not differ between the drug and placebo groups (relative risk, 0.98; 95% confidence interval, 0.86 to 1.12). The investigators then examined 20 subgroups that had not been specified in the protocol, defined by age, sex, source of infection, organism and baseline laboratory values. In one of these, patients with a baseline platelet count below 100,000/mm3, mortality was lower with the drug (p = 0.03). No adjustment was made for the number of analyzes. The speaker recommends the drug for septic patients with thrombocytopenia.",
   "lead": "Which of the following is the most appropriate interpretation of the subgroup result?",
   "choices": [
    {
@@ -373,7 +373,7 @@
   ],
   "answer": "E",
   "explanation": {
-   "summary": "Unplanned subgroup analyses without correction for multiple testing commonly produce false-positive results; they generate hypotheses and do not justify a change in practice.",
+   "summary": "Unplanned subgroup analyzes without correction for multiple testing commonly produce false-positive results; they generate hypotheses and do not justify a change in practice.",
    "correct": "Method: (1) check the overall result first; here it is neutral with a narrow interval around 1.0. (2) Ask whether the subgroup was prespecified; it was not. (3) Count the comparisons; there were 20. (4) Estimate the chance of a false positive. With a threshold of 0.05, each test of a truly ineffective drug has a 5% chance of a 'significant' result, so the probability of at least one among 20 independent tests is 1 minus 0.95 to the power 20, which is about 64%. A single p of 0.03 among 20 unadjusted looks is therefore what chance alone would be expected to produce. A simple correction (Bonferroni) would require p below 0.05 divided by 20, or 0.0025. The finding is a hypothesis to be tested in a new trial that enrolls patients with thrombocytopenia.",
    "distractors": {
     "A": "Randomization distributes platelet count, like other baseline factors, evenly between the groups, so it cannot confound the overall comparison. A different effect in one subgroup would be effect modification, and that claim needs a formal test of interaction and replication.",
@@ -400,7 +400,7 @@
   "step": "step3",
   "system": "biostats",
   "discipline": "biostats",
-  "topic": "Evaluating a screening programme: overdiagnosis",
+  "topic": "Evaluating a screening program: overdiagnosis",
   "difficulty": 2,
   "tags": [
    "step3-fip",
@@ -408,7 +408,7 @@
    "screening",
    "overdiagnosis"
   ],
-  "stem": "A physician serves on a regional health board that is reviewing a programme begun 15 years ago, in which adults were offered neck ultrasonography to screen for thyroid cancer. Since the programme began, the annual incidence of thyroid cancer in the region has risen from 5 to 15 per 100,000 population. Almost all of the additional cases are papillary carcinomas smaller than 1 cm, found in people without symptoms. Five-year survival after diagnosis has risen from 94% to 99%. The annual mortality rate from thyroid cancer has remained 0.5 per 100,000 throughout the period. No new environmental exposure has been identified, and treatment has not changed. The programme's director describes the survival figures as proof of success.",
+  "stem": "A physician serves on a regional health board that is reviewing a program begun 15 years ago, in which adults were offered neck ultrasonography to screen for thyroid cancer. Since the program began, the annual incidence of thyroid cancer in the region has risen from 5 to 15 per 100,000 population. Almost all of the additional cases are papillary carcinomas smaller than 1 cm, found in people without symptoms. Five-year survival after diagnosis has risen from 94% to 99%. The annual mortality rate from thyroid cancer has remained 0.5 per 100,000 throughout the period. No new environmental exposure has been identified, and treatment has not changed. The program's director describes the survival figures as proof of success.",
   "lead": "Which of the following best explains these findings?",
   "choices": [
    {
@@ -434,7 +434,7 @@
   ],
   "answer": "A",
   "explanation": {
-   "summary": "A sustained rise in incidence with improved survival but unchanged mortality is the signature of overdiagnosis; population mortality, not survival after diagnosis, measures whether a screening programme works.",
+   "summary": "A sustained rise in incidence with improved survival but unchanged mortality is the signature of overdiagnosis; population mortality, not survival after diagnosis, measures whether a screening program works.",
    "correct": "Read the three population rates in order. Incidence tripled and has stayed high for 15 years. Survival after diagnosis improved. Mortality did not move. If screening were finding dangerous cancers earlier and curing them, deaths per 100,000 would fall. If more real disease were occurring, deaths would rise. Unchanged mortality with 10 extra cases per 100,000 each year means that the extra cases are tumors that would not have killed, or even been noticed, in the person's lifetime: overdiagnosis. Adding these harmless cases to the denominator inflates five-year survival automatically (almost none of them die), which is why survival statistics cannot be used to judge screening. The cost of overdiagnosis is real: thyroidectomy, lifelong thyroid hormone, surgical complications and the label of cancer.",
    "distractors": {
     "B": "This describes lead-time bias, which lengthens measured survival without changing the date of death. It contributes to the survival figure but does not explain a threefold rise in incidence persisting for 15 years; with lead time alone, incidence rises briefly when screening starts and then returns toward baseline.",
@@ -463,8 +463,8 @@
    "sensitivity-analysis",
    "missing-data"
   ],
-  "stem": "A physician reads a report of a 1-year randomized, double-blind trial of a new weight-loss drug in 1,500 adults. By 1 year, 18% of the drug group and 9% of the placebo group had stopped attending and had no final weight recorded. In the primary analysis the investigators estimated the missing weights with a statistical model, and the drug group lost a mean of 6.1 kg more than the placebo group (p < 0.001). The investigators then repeated the analysis several times: once assuming that every participant with a missing weight had returned to baseline weight, once using only participants who completed the trial, and once assuming that missing participants in the drug group had done as poorly as the placebo group. The difference remained statistically significant in every analysis.",
-  "lead": "The repeated analyses primarily serve which of the following purposes?",
+  "stem": "A physician in an office practice reads a report of a 1-year randomized, double-blind trial of a new weight-loss drug in 1,500 adults. By 1 year, 18% of the drug group and 9% of the placebo group had stopped attending and had no final weight recorded. In the primary analysis the investigators estimated the missing weights with a statistical model, and the drug group lost a mean of 6.1 kg more than the placebo group (p < 0.001). The investigators then repeated the analysis several times: once assuming that every participant with a missing weight had returned to baseline weight, once using only participants who completed the trial, and once assuming that missing participants in the drug group had done as poorly as the placebo group. The difference remained statistically significant in every analysis.",
+  "lead": "The repeated analyzes primarily serve which of the following purposes?",
   "choices": [
    {
     "id": "A",
@@ -490,12 +490,12 @@
   "answer": "D",
   "explanation": {
    "summary": "A sensitivity analysis repeats the main analysis under different plausible assumptions to see whether the conclusion is robust; it is especially important when follow-up is incomplete and unequal between groups.",
-   "correct": "The clue is that one end point (weight at 1 year) is analysed again and again while only the handling of missing data changes. Dropout was substantial and twice as common in the drug group, so the primary result rests on an unverifiable assumption about what happened to people who left. People who stop a weight-loss drug because of adverse effects or lack of effect probably did worse than those who stayed. By replacing that assumption with others, including pessimistic ones (everyone missing returned to baseline; missing drug patients behaved like placebo patients), the investigators show whether the answer changes. It does not, so the conclusion is robust to the missing data. Had the difference disappeared under a reasonable alternative assumption, the result would be fragile and should not change practice.",
+   "correct": "The clue is that one end point (weight at 1 year) is analyzed again and again while only the handling of missing data changes. Dropout was substantial and twice as common in the drug group, so the primary result rests on an unverifiable assumption about what happened to people who left. People who stop a weight-loss drug because of adverse effects or lack of effect probably did worse than those who stayed. By replacing that assumption with others, including pessimistic ones (everyone missing returned to baseline; missing drug patients behaved like placebo patients), the investigators show whether the answer changes. It does not, so the conclusion is robust to the missing data. Had the difference disappeared under a reasonable alternative assumption, the result would be fragile and should not change practice.",
    "distractors": {
     "A": "Confounding is handled by randomization and, where necessary, by adjusted (multivariable) analysis. Nothing here adjusts for a baseline characteristic. This would be the purpose of an analysis that added covariates such as baseline weight or sex.",
     "B": "Type I error from multiple end points is controlled by naming one primary end point in advance or by correcting the significance threshold. Here the same end point is being re-examined, not several different ones.",
-    "C": "Power is fixed by sample size, variability, effect size and the significance threshold before the trial. Re-analysing the same data cannot add power, and the completers-only analysis actually uses fewer participants.",
-    "E": "That describes subgroup analysis with a test of interaction (for example, men versus women). The repeated analyses here all include the whole trial population or its completers, not strata defined by patient characteristics."
+    "C": "Power is fixed by sample size, variability, effect size and the significance threshold before the trial. Re-analyzing the same data cannot add power, and the completers-only analysis actually uses fewer participants.",
+    "E": "That describes subgroup analysis with a test of interaction (for example, men versus women). The repeated analyzes here all include the whole trial population or its completers, not strata defined by patient characteristics."
    },
    "pearl": "When more than a small fraction of participants are lost, and especially when losses differ between arms, look for a sensitivity analysis. A result that survives a worst-case assumption can be believed.",
    "imgNote": "The term is easily confused with the sensitivity of a diagnostic test. They are unrelated: a sensitivity analysis asks how sensitive a study's conclusion is to its assumptions. The same idea is used in cost-effectiveness studies, where costs and probabilities are varied over a range."
@@ -510,7 +510,7 @@
   "step": "step3",
   "system": "biostats",
   "discipline": "biostats",
-  "topic": "Cluster-randomized trial analysed at the patient level",
+  "topic": "Cluster-randomized trial analyzed at the patient level",
   "difficulty": 3,
   "tags": [
    "step3-fip",
@@ -518,7 +518,7 @@
    "cluster-randomization",
    "study-design"
   ],
-  "stem": "The medical director of a primary care network reviews an evaluation of a pharmacist-led hypertension programme before deciding whether to pay for it in all clinics. Twenty-four clinics were randomly assigned, 12 to the programme and 12 to usual care, because a pharmacist working in a clinic could not be limited to some of its patients. Each clinic contributed 150 patients, for a total of 3,600. Blood pressure was measured at 1 year with an automated device by staff unaware of the clinic's assignment. The report compares the proportion of individual patients with controlled blood pressure in the two arms with a chi-square test, treating the 3,600 patients as independent observations, and gives p = 0.04. All patients were analysed in the arm to which their clinic was assigned.",
+  "stem": "The medical director of a primary care network reviews an evaluation of a pharmacist-led hypertension program before deciding whether to pay for it in all clinics. Twenty-four clinics were randomly assigned, 12 to the program and 12 to usual care, because a pharmacist working in a clinic could not be limited to some of its patients. Each clinic contributed 150 patients, for a total of 3,600. Blood pressure was measured at 1 year with an automated device by staff unaware of the clinic's assignment. The report compares the proportion of individual patients with controlled blood pressure in the two arms with a chi-square test, treating the 3,600 patients as independent observations, and gives p = 0.04. All patients were analyzed in the arm to which their clinic was assigned.",
   "lead": "Which of the following features is most likely to make the reported p value misleadingly small?",
   "choices": [
    {
@@ -552,8 +552,8 @@
     "D": "Cluster randomization was the right design: it prevents contamination, since the pharmacist could not avoid influencing control patients in the same clinic. The design is not the flaw; the flaw is an analysis that ignores the design. The price of the design is a larger required sample.",
     "E": "A two-sided test is the conventional and more conservative choice; for the same data it gives a p value twice as large as a one-sided test. It cannot make a result look more significant."
    },
-   "pearl": "Analyse as you randomize. If clinics, wards, schools or villages were randomized, look for the words 'intracluster correlation', 'design effect', 'mixed model' or 'generalized estimating equations' in the methods.",
-   "imgNote": "Cluster designs are now common in quality-improvement and health-services research, which Step 3 emphasizes because the practising physician is expected to judge system-level interventions, not only drug trials."
+   "pearl": "Analyze as you randomize. If clinics, wards, schools or villages were randomized, look for the words 'intracluster correlation', 'design effect', 'mixed model' or 'generalized estimating equations' in the methods.",
+   "imgNote": "Cluster designs are now common in quality-improvement and health-services research, which Step 3 emphasizes because the practicing physician is expected to judge system-level interventions, not only drug trials."
   },
   "refs": [
    "Review: cluster randomization, intracluster correlation coefficient, design effect and unit-of-analysis error"
@@ -1059,7 +1059,7 @@
   "step": "step3",
   "system": "ethics",
   "discipline": "ethics-communication",
-  "topic": "Prescription monitoring programme shows multiple prescribers",
+  "topic": "Prescription monitoring program shows multiple prescribers",
   "difficulty": 2,
   "tags": [
    "step3-fip",
@@ -1094,15 +1094,15 @@
   "answer": "B",
   "explanation": {
    "summary": "Prescription monitoring data that suggest multiple prescribers are clinical information: the physician discusses them openly with the patient, assesses for a substance use disorder and overdose risk, and offers treatment instead of either prescribing or dismissing.",
-   "correct": "The monitoring report shows a high-risk pattern: opioids and benzodiazepines together, from six prescribers and five pharmacies in 3 months. This combination carries a substantial risk of fatal overdose, so writing the requested prescriptions is unsafe. But the finding is also a sign of a probable medical condition, and the visit is an opportunity. The physician should tell her plainly and without accusation what the report shows, ask about her use, confirm the data (errors occur), screen for opioid and sedative use disorder and withdrawal risk, and agree on a safe plan. That plan may include medication treatment for opioid use disorder such as buprenorphine, a supervised benzodiazepine taper (abrupt cessation can cause seizures), naloxone for overdose rescue, and non-opioid treatment of her pain. The Centers for Disease Control and Prevention opioid prescribing guideline advises clinicians not to dismiss patients on the basis of monitoring-programme information.",
+   "correct": "The monitoring report shows a high-risk pattern: opioids and benzodiazepines together, from six prescribers and five pharmacies in 3 months. This combination carries a substantial risk of fatal overdose, so writing the requested prescriptions is unsafe. But the finding is also a sign of a probable medical condition, and the visit is an opportunity. The physician should tell her plainly and without accusation what the report shows, ask about her use, confirm the data (errors occur), screen for opioid and sedative use disorder and withdrawal risk, and agree on a safe plan. That plan may include medication treatment for opioid use disorder such as buprenorphine, a supervised benzodiazepine taper (abrupt cessation can cause seizures), naloxone for overdose rescue, and non-opioid treatment of her pain. The Centers for Disease Control and Prevention opioid prescribing guideline advises clinicians not to dismiss patients on the basis of monitoring-program information.",
    "distractors": {
     "A": "Refusing to continue unsafe prescriptions is correct, but ending the visit there leaves a patient with probable dependence on two drugs to withdraw unsupervised or to turn to illicit supplies. Declining is appropriate only together with assessment and an alternative plan.",
-    "C": "Dismissal abandons a patient at the moment a treatable and potentially lethal condition has been identified. Ending the relationship might be considered later for threats or violence, with proper notice, not for a monitoring-programme result.",
-    "D": "The report is a clinical tool intended to improve patient safety. Routine reporting of patients to the police is not expected and breaches confidentiality. Involving law enforcement could arise in circumstances such as a forged or stolen prescription, according to state law.",
+    "C": "Dismissal abandons a patient at the moment a treatable and potentially lethal condition has been identified. Ending the relationship might be considered later for threats or violence, with proper notice, not for a monitoring-program result.",
+    "D": "The report is a clinical tool intended to improve patient safety. Routine reporting of patients to the police is not expected and can breach confidentiality. Involving law enforcement could arise in circumstances such as a forged or stolen prescription, according to state law.",
     "E": "Co-prescribing an opioid and a benzodiazepine to a patient already receiving both from several sources adds directly to overdose risk. Requesting her old records is sensible, but a prescription could follow only after the picture is clarified and as part of a single-prescriber plan."
    },
-   "pearl": "Check the monitoring programme before prescribing a controlled substance. An unexpected result begins a conversation and an assessment; it does not end the relationship.",
-   "imgNote": "Prescription drug monitoring programs are state-run electronic databases that record every controlled-substance prescription dispensed; rules on when a prescriber must check them vary by state. IMGs from countries where opioids are rarely prescribed for outpatients should note both sides of U.S. teaching: caution in prescribing, and treating opioid use disorder as a medical illness."
+   "pearl": "Check the monitoring program before prescribing a controlled substance. An unexpected result begins a conversation and an assessment; it does not end the relationship.",
+   "imgNote": "Prescription drug monitoring programs are state-run electronic databases that record controlled-substance prescriptions dispensed by pharmacies; which drug schedules are included and when a prescriber must check the database vary by state. IMGs from countries where opioids are rarely prescribed for outpatients should note both sides of U.S. teaching: caution in prescribing, and treating opioid use disorder as a medical illness."
   },
   "glossary": [
    {
@@ -1128,8 +1128,8 @@
    "telemedicine",
    "licensure"
   ],
-  "stem": "A psychiatrist practises in an office in one state and holds a medical license in that state only. She has treated a 20-year-old man for major depressive disorder for 2 years. He has now moved to a university in a different state, where he will live for the academic year, although his permanent address remains his parents' home near her office. He sends a message through the patient portal asking to continue regular appointments by video from his dormitory room. He is stable on sertraline and has no suicidal ideation. Before agreeing, the psychiatrist considers what she must confirm.",
-  "lead": "Which of the following determines where the physician must be authorized to practise medicine for these visits?",
+  "stem": "A psychiatrist practices in an office in one state and holds a medical license in that state only. She has treated a 20-year-old man for major depressive disorder for 2 years. He has now moved to a university in a different state, where he will live for the academic year, although his permanent address remains his parents' home near her office. He sends a message through the patient portal asking to continue regular appointments by video from his dormitory room. He is stable on sertraline and has no suicidal ideation. Before agreeing, the psychiatrist considers what she must confirm.",
+  "lead": "Which of the following determines where the physician must be authorized to practice medicine for these visits?",
   "choices": [
    {
     "id": "A",
@@ -1159,7 +1159,7 @@
    "distractors": {
     "B": "Permanent address, insurance address or state of residence do not determine jurisdiction. If he were at his parents' home during a visit, he would be located in her state and her license would suffice.",
     "C": "The physician's own location matters to her own state board, but it does not give her authority to treat a patient who is in another state. It would be sufficient only if the patient were in the same state.",
-    "D": "The site of the office is irrelevant for the same reason: authority to practise follows the patient's location, not the place where the practice is registered.",
+    "D": "The site of the office is irrelevant for the same reason: authority to practice follows the patient's location, not the place where the practice is registered.",
     "E": "The technology vendor provides a communication tool and has no bearing on professional licensure. Its location matters only for business and data-security questions."
    },
    "pearl": "Telemedicine: the visit takes place where the patient is. Confirm the patient's location at the start of every remote visit and know that state's rules.",
@@ -1224,7 +1224,7 @@
     "D": "Repeating the test is reasonable, but it should be done tonight in a monitored setting together with an electrocardiogram. Waiting until Monday would be acceptable only for a borderline value in a hemolyzed specimen from a patient at low risk."
    },
    "pearl": "On call, every result that reaches you is yours. A good sign-out lists pending tests with an 'if-then' plan; a missing sign-out does not remove the covering physician's duty to act.",
-   "imgNote": "Most U.S. office practices share after-hours telephone coverage among partners, and the physician on call may never have met the patient. Courts and medical boards hold the covering physician to the same duty of care as the patient's own physician for the period of coverage."
+   "imgNote": "Most U.S. office practices share after-hours telephone coverage among partners, and the physician on call may never have met the patient. Courts and medical boards generally hold the covering physician to the same duty of care as the patient's own physician for the period of coverage."
   },
   "glossary": [
    {
@@ -1561,7 +1561,7 @@
     "E": "Restrictions can be reasonable for a person with very mild impairment and no driving incidents, with regular reassessment. Getting lost and crashing at a moderate stage of dementia show that restricted driving is not safe."
    },
    "pearl": "Unsafe driver: advise cessation clearly, involve the family, document, and know whether your state makes reporting mandatory or permissive.",
-   "imgNote": "Reporting rules differ from state to state (mandatory in a few, permitted with legal protection in most), and the exam tests only the common principle. Outside large cities, life in the U.S. depends heavily on driving, so this conversation is harder, and more important, than in countries with dense public transport. A formal on-road driving evaluation can help in borderline cases."
+   "imgNote": "Reporting rules differ from state to state (mandatory in a few, permitted in most others, with legal protection for good-faith reports in many but not all), so check the law where you practice; the exam tests only the common principle. Outside large cities, life in the U.S. depends heavily on driving, so this conversation is harder, and more important, than in countries with dense public transport. A formal on-road driving evaluation can help in borderline cases."
   },
   "refs": [
    "Review: assessment and counseling of older drivers, dementia and driving, physician reporting to licensing authorities (state-dependent)"
