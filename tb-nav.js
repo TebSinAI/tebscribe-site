@@ -65,7 +65,8 @@
   var MENU = [
     ".bar{height:56px;gap:12px}",
     ".links,.bar>.cta{display:none}",
-    ".tog{display:inline-flex}",
+    ".tog{display:inline-flex;margin-inline-start:auto}",
+    ".langslot:not(:empty)~.tog{margin-inline-start:0}",
     ".langslot{margin-inline-start:auto}",
     ".panel{position:fixed;top:56px;left:0;right:0;max-height:calc(100vh - 56px);max-height:calc(100dvh - 56px);overflow:auto;background:rgba(6,9,18,.98);border-bottom:1px solid rgba(255,255,255,.14);padding:8px 20px 20px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s}",
     ".panel.open{display:block;opacity:1;transform:none;visibility:visible}",
@@ -213,7 +214,29 @@
     }
   }
 
+  // Pick the widest layout whose bar fits the window: full, then tight, then the menu button.
+  function overflows() {
+    var bar = root.querySelector(".bar"), b = bar.getBoundingClientRect(), cs = getComputedStyle(bar), prev = null, bad = false;
+    var lo = b.left + parseFloat(cs.paddingLeft) - 0.5, hi = b.right - parseFloat(cs.paddingRight) + 0.5;
+    Array.prototype.forEach.call(bar.children, function (el) {
+      var r = el.getBoundingClientRect();
+      if (!r.width) return;
+      if (r.left < lo || r.right > hi) bad = true;
+      if (prev && (r.left < prev.right - 0.5 && r.right > prev.left + 0.5)) bad = true;
+      prev = r;
+    });
+    return bad;
+  }
+  function fit() {
+    if (!root || !root.querySelector(".bar")) return;
+    host.removeAttribute("data-fit");
+    if (window.innerWidth <= 1180 || !overflows()) return;
+    host.setAttribute("data-fit", "tight");
+    if (overflows()) host.setAttribute("data-fit", "menu");
+  }
+
   function measure() {
+    fit();
     var h = host.getBoundingClientRect().height || 64;
     document.documentElement.style.setProperty("--tbn-h", Math.round(h) + "px");
     return h;
@@ -233,6 +256,8 @@
     document.body.insertBefore(host, document.body.firstChild);
     adoptLang();
     window.addEventListener("load", adoptLang);
+    window.addEventListener("load", measure);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
     var h = measure();
     if (needPad) document.body.style.paddingTop = Math.round(h) + "px";
     window.addEventListener("resize", function () {

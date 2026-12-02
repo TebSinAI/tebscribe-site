@@ -121,6 +121,8 @@
     $$("[data-t]").forEach(function (el) { el.textContent = t(el.getAttribute("data-t")); });
     $$("[data-t-ph]").forEach(function (el) { el.setAttribute("placeholder", t(el.getAttribute("data-t-ph"))); });
     $$("[data-t-aria]").forEach(function (el) { el.setAttribute("aria-label", t(el.getAttribute("data-t-aria"))); });
+    // A translated line inside the English guide (data-t-lang) takes the page language and direction.
+    $$("[data-t-lang]").forEach(function (el) { el.lang = lang; el.dir = d.dir || "ltr"; });
     $("#chips").setAttribute("aria-label", t("langlabel"));
     $("#stepper").setAttribute("aria-label", t("stepper"));
     $$(".mtonly").forEach(function (el) { el.hidden = lang === "en"; });
