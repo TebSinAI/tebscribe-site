@@ -101,7 +101,7 @@
     var body = "Question ID: " + q.id + "\nTopic: " + (q.topic || "") + "\n\nWhat looks wrong:\n";
     var copied = h("span.tbq-hint", { role: "status" });
     var why = reason === "custom"
-      ? "This question comes from a set you imported yourself, so the review service cannot check it. If you got it from someone else, tell them."
+      ? "This question comes from a set you imported yourself, so the automatic review cannot check it. If the set came from someone else, tell them; you can also email us with the question ID."
       : reason === "offline"
         ? "You are offline. You can also email us; include the question ID."
         : "Automatic review of reports is not switched on yet. Email us instead and include the question ID; a physician reads every message.";
@@ -109,7 +109,7 @@
       h("p", null, why),
       h("p.tbr-id", null, "Question ID: ", h("code", null, q.id)),
       h("div.tbq-row", null,
-        reason === "custom" ? null : h("a.tbq-btn.tbq-btn--secondary.tbq-btn--sm", { href: "mailto:" + CONTACT + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body) }, "Email " + CONTACT),
+        h("a.tbq-btn.tbq-btn--secondary.tbq-btn--sm", { href: "mailto:" + CONTACT + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body) }, "Email " + CONTACT),
         h("button.tbq-btn.tbq-btn--quiet.tbq-btn--sm", { type: "button", onclick: function () {
           copyText(q.id).then(function () { copied.textContent = "Question ID copied."; }, function () { copied.textContent = "Could not copy. Select the ID above instead."; });
         } }, "Copy question ID"), copied));

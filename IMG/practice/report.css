@@ -6,6 +6,11 @@
 .tbq-head__msgs{position:relative}
 .tbq-badge{display:inline-flex;align-items:center;justify-content:center;min-width:1.25rem;height:1.25rem;padding:0 .3rem;border-radius:999px;
   background:var(--tbq-accent-bg);color:var(--tbq-on-accent);font-size:var(--tbq-fs-xs);font-weight:700;line-height:1}
+/* between phone and wide desktop the header is tight: icon + badge only (the link keeps its aria-label) */
+@media (min-width:860px) and (max-width:1439px){
+  .tbq-head__msgs-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .tbq-head__msgs{min-width:44px;justify-content:center}
+}
 @media (max-width:479px){
   .tbq-head__msgs-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .tbq-head__msgs{min-width:44px;justify-content:center}
@@ -25,7 +30,9 @@
 
 /* dialog */
 .tbr-dialog p{margin:0}
-.tbr-form{gap:1rem}
+.tbr-dialog .tbr-form>*+*{margin-block-start:1.1rem}
+.tbr-dialog .tbr-result>*+*{margin-block-start:.7rem}
+.tbr-fallback.tbr-fallback>*+*{margin-block-start:.75rem}
 .tbr-set{border:0;margin:0;padding:0;min-width:0}
 .tbr-set legend{padding:0;margin-block-end:.5rem}
 .tbr-kinds{grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))}

@@ -32,6 +32,11 @@
  *   #/start/<step>  (starts a 10-question test for that exam; linked from the exam pages step-1/ step-2-ck/ step-3/)
  *   #/messages  (replies to the learner's question reports; js/report-ui.js. The header link [data-tbq-messages] starts
  *               hidden and report-ui.js shows it with its unread .tbq-badge.)
+ *   #/results/<sid>?area=system:cardio | subject:pathology   one area of a finished test (js/learn.js)
+ *   #/review/<sid>/<index>?area=<area>&f=wrong   review with Previous / Next only inside that area (and filter)
+ *   #/stats?area=<area>&step=<step|all>   one area of all practice so far (js/learn.js)
+ *   #/question/<id>?from=stats|highyield&...   the learner's most recent attempt, with Previous / Next in that list
+ *   #/highyield?step=<step|all>&g=system|subject   High-yield review: points and memory aids of missed questions
  *   /IMG/practice/?step=<step> opens the app with that exam chosen (handled in views.js).
  * NAV ids: home, build, stats, plan, browse, settings.
  *
@@ -91,6 +96,7 @@
     settings: { title: "Settings", nav: "settings" },
     help: { title: "Help", nav: "help" },
     messages: { title: "Messages", nav: "messages" },
+    highyield: { title: "High-yield review", nav: "stats" },
     start: { title: "Starting a test" }
   };
   var NAV = [

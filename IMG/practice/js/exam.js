@@ -283,7 +283,7 @@
     } else if (typeof mn.meaning === "string") body.appendChild(el("p.tbx-mn__meaning", null, mn.meaning));
     if (typeof mn.note === "string" && mn.note.trim()) body.appendChild(el("p.tbx-mn__note", null, mn.note));
     return el("div.tbx-exp__part.tbx-mn", null,
-      el("div.tbx-mn__head", null, el((headTag || "h3") + ".tbx-exp__h", null, "Memory aid"), el("span.tbq-chip.tbx-mn__src", null, mn.source === "classic" ? "Classic mnemonic" : "Memory aid")),
+      el("div.tbx-mn__head", null, el((headTag || "h3") + ".tbx-exp__h.tbx-mn__src", null, mn.source === "classic" ? "Classic mnemonic" : "Memory aid")),
       body);
   }
   TBQ.explainParts = { highYield: highYieldNode, memoryAid: memoryNode };
@@ -1114,6 +1114,9 @@
       wrongN ? btn("tbq-btn tbq-btn--secondary", "Retake incorrect as a new test", function () { retakeIncorrect(res, ctx); }) : null,
       link("tbq-btn tbq-btn--secondary", "#/build", "New test"), link("tbq-btn tbq-btn--quiet", "#/home", "Home")));
 
+    page.appendChild(TBQ.learn ? TBQ.learn.resultsAreas(sid, res) : el("section.tbq-stack", { "aria-labelledby": "tbx-r-area" }, el("h2.tbq-h2#tbx-r-area", null, "By area"),
+      el("div.tbq-grid.tbq-grid--2", null, breakdown("By system", res.bySystem), breakdown("By discipline", res.byDiscipline)),
+      el("p.tbq-small.tbq-muted", null, "Areas with only a few questions say little on their own. The Performance page adds up all your tests.")));
     // time
     var target = (set.secondsPerQuestion || 90) * ((ses.timer && ses.timer.multiplier) || 1);
     function stat(label, value, sub) { return el("div.tbq-stat", null, el("div.tbq-stat__label", null, label), el("div.tbq-stat__value", null, value), sub ? el("div.tbq-stat__sub", null, sub) : null); }
@@ -1130,9 +1133,6 @@
         el("tbody", null, res.blocks.map(function (b) { return el("tr", null, el("th", { scope: "row" }, "Block " + (b.index + 1)), el("td.tbq-num", null, b.answered + " of " + b.total), el("td.tbq-num", null, b.correct + " of " + b.total)); })))));
     }
 
-    page.appendChild(TBQ.learn ? TBQ.learn.resultsAreas(sid, res) : el("section.tbq-stack", { "aria-labelledby": "tbx-r-area" }, el("h2.tbq-h2#tbx-r-area", null, "By area"),
-      el("div.tbq-grid.tbq-grid--2", null, breakdown("By system", res.bySystem), breakdown("By discipline", res.byDiscipline)),
-      el("p.tbq-small.tbq-muted", null, "Areas with only a few questions say little on their own. The Performance page adds up all your tests.")));
 
     // answer changes
     var ch = res.changes, chN = ch.wrongToRight + ch.rightToWrong + ch.wrongToWrong;
