@@ -61,7 +61,7 @@ export function validateQuestion(q, where, fail) {
   if (!STATUS.includes(q.status)) fail(`${w}: status "${q.status}"`);
   const blob = JSON.stringify(q);
   if (/<[a-z/][^>]*>/i.test(blob)) fail(`${w}: contains HTML markup (plain text only; use \\n\\n for paragraphs)`);
-  if (/\b(uworld|amboss|kaplan|first aid|nbme form|usmle-rx|boards and beyond|pathoma|sketchy)\b/i.test(blob)) fail(`${w}: names a commercial prep product (content must be original and self-contained)`);
+  if (/\b(uworld|amboss|kaplan(?![- ]meier)|first aid for the usmle|nbme form|usmle-rx|boards and beyond|pathoma|sketchy)\b/i.test(blob)) fail(`${w}: names a commercial prep product (content must be original and self-contained)`);
 }
 
 function main() {
