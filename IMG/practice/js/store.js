@@ -489,7 +489,7 @@
     let blob = "";
     try { blob = JSON.stringify(q); } catch (x) { e.push("not serialisable"); }
     if (/<[a-z/][^>]*>/i.test(blob)) e.push("contains HTML markup (plain text only)");
-    if (/\b(uworld|amboss|kaplan|first aid|nbme form|usmle-rx|boards and beyond|pathoma|sketchy)\b/i.test(blob)) e.push("names a commercial prep product");
+    if (/\b(uworld|amboss|kaplan(?![- ]meier)|first aid for the usmle|nbme form|usmle-rx|boards and beyond|pathoma|sketchy)\b/i.test(blob)) e.push("names a commercial prep product");
     return e;
   }
   // Minimum a question needs for the app to run it (bank files are fully validated in CI, not on every load).
@@ -1410,8 +1410,14 @@
       const fa = a.first, fb = b.first, f = fa && fb ? (fa.at <= fb.at ? fa : fb) : fa || fb;
       if (f) {
         out.first = f; out.firstAttemptCorrect = f.correct;
-        out.repeatN = Math.max(a.repeatN || 0, b.repeatN || 0, out.n - 1);
-        out.repeatCorrect = Math.min(out.repeatN, Math.max(a.repeatCorrect || 0, b.repeatCorrect || 0));
+        if (attempts.length === out.n) {
+          // Nothing was lost to the 8-attempt cap, so the repeat counters can be recounted exactly.
+          out.repeatN = out.n - 1;
+          out.repeatCorrect = attempts.slice(1).filter((x) => x.correct).length;
+        } else {
+          out.repeatN = Math.max(a.repeatN || 0, b.repeatN || 0, out.n - 1);
+          out.repeatCorrect = Math.min(out.repeatN, Math.max(a.repeatCorrect || 0, b.repeatCorrect || 0));
+        }
         const sa = a.sr, sb = b.sr; out.sr = sa && sb ? (sa.last >= sb.last ? sa : sb) : sa || sb;
         if (!out.sr) delete out.sr;
       } else out.n = 0;
