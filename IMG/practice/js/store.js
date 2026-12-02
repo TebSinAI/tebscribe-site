@@ -28,7 +28,7 @@
  * - Question status: "unused" (never answered), "correct" / "incorrect" (by the MOST RECENT attempt).
  *   "flagged" and "due" are independent of those.
  * - Filter object (used by counts, stats, createSession, dueCount): every field optional,
- *     { step: "step1"|"step2ck", systems: [ids], disciplines: [ids], tags: [any-of], difficulty: [1,2,3],
+ *     { step: "step1"|"step2ck"|"step3" (any id in taxonomy().steps), systems: [ids], disciplines: [ids], tags: [any-of], difficulty: [1,2,3],
  *       fileId: "<file name or custom:<setId>>" }       (system / discipline / tag singular strings also work)
  *
  * ============================================================================================================
@@ -69,6 +69,16 @@
  *     each a list of { id, label } (systems / disciplines / steps also carry count = questions in the loaded
  *     bank INCLUDING imported custom sets, customCount = how many of those are imported, builtInCount = the
  *     rest; say "134 + 3 imported" rather than a bare 137). Labels: cardio "Cardiovascular", ethics "Ethics, communication & patient safety", ...
+ *     steps: the built-in exams (step1, step2ck, step3) plus any the manifest declares in manifest.steps
+ *     ([{ id, label, page }]); each entry also carries page = that exam's own page relative to the app
+ *     ("step-3/") or null. A step can have count 0 (no questions loaded yet): show "no questions yet".
+ * examConfig(step, dayId) -> null | { step, label, blocks, blockSize, blockSeconds, breakSeconds, note, excludes,
+ *     days: [{ id, label, short, tag, tagLabel, blocks, blockSize, blockSeconds, breakSeconds, items|null,
+ *              count (questions of this step carrying `tag`) }], day: the chosen day | null }
+ *     The exam layout from manifest.exam[step]. `days` is empty for a one-day exam. For an exam with days
+ *     (Step 3) pass dayId to get that day's layout in the top-level blocks / blockSize / ... fields (an unknown
+ *     id gives the first day). `excludes` is a plain sentence about what the simulation leaves out (Step 3:
+ *     the CCS case simulations); show it wherever the simulation is offered.
  * label(kind, id) -> human label; kind is "step"|"system"|"discipline"|"difficulty"|"confidence"|"errorCause"|
  *     "mode"|"pool". Unknown ids come back unchanged.
  * counts(filter) -> { total, used, unused, correct, incorrect, flagged, due }   (zeros before the bank loads)
@@ -102,7 +112,11 @@
  *              bank and repeats are dropped; the given order is kept unless order:"random" is given
  *              explicitly. count defaults to all of them. Filters and pool, if also given, narrow the list.
  *              Not an array -> "invalid"; nothing left -> "no-questions". session.opts.explicit is then true.
- *       blocks exam only: how many blocks (default manifest.exam[step].blocks)
+ *       blocks exam only: how many blocks (default manifest.exam[step].blocks, or the day's blocks)
+ *       day    exam only, for a step whose config has `days`: the day id ("day1" | "day2"). Default: the first
+ *              day. Questions carrying the day's tag are drawn first; when there are too few to fill the test the
+ *              rest comes from the other matching questions of the step. session.exam.day then is
+ *              { id, label, short, tag, fromTag: n drawn from the tag, filled: n taken from the rest }.
  *       label  free text;  seed  integer for a reproducible draw (default: random)
  *     Selection: seeded shuffle, never-answered questions first, then least recently answered. Choices are
  *     never shuffled. shortfall = requested - delivered when the pool is smaller than count.
@@ -246,7 +260,7 @@
  *     answeredToday, dailyGoal, suggestedPerDay|null, onTrack: boolean|null,
  *     nextAction: { type: "review"|"new"|"redo"|"done"|"setup", count, pool, mode, label }, message }
  *     dueToday / unseen cover the plan's Step when the plan names one, otherwise every question on this device
- *     (both Steps and imported sets). dueScope says which: "step1" | "step2ck" | null (= everything). Label the
+ *     (all Steps and imported sets). dueScope says which: a step id | null (= everything). Label the
  *     number accordingly; dueCount({step}) gives a per-Step figure.
  *     suggestedPerDay = unseen questions / remaining study days, recomputed every call, so missed days simply
  *     re-spread the rest. Messages are neutral by design.
@@ -305,7 +319,9 @@
     session: PREFIX + "session.", plan: PREFIX + "plan", activity: PREFIX + "activity", custom: PREFIX + "custom"
   };
 
-  const STEPS = ["step1", "step2ck"];
+  // Built-in exams. A manifest may declare more in manifest.steps ([{ id, label, page }]); see stepIds() below.
+  const STEPS = ["step1", "step2ck", "step3"];
+  const STEP_RE = /^[a-z][a-z0-9]{2,15}$/;
   const SYSTEMS = ["general", "immune-heme", "neuro-psych", "msk-skin", "cardio", "resp", "renal", "gi", "repro", "endo", "multisystem", "biostats", "ethics"];
   const DISCIPLINES = ["anatomy", "physiology", "biochem-genetics", "pathology", "pharmacology", "microbiology", "immunology", "behavioral", "biostats", "ethics-communication", "patient-safety", "medicine", "surgery", "pediatrics", "obgyn", "psychiatry", "emergency", "preventive"];
   const QSTATUS = ["draft-ai", "physician-reviewed"];
@@ -313,7 +329,7 @@
   const POOLS = ["all", "unused", "incorrect", "flagged", "due", "correct"];
   const CAUSES = ["knowledge", "misread", "timing", "changed-answer", "guess"];
   const LABELS = {
-    step: { step1: "Step 1", step2ck: "Step 2 CK" },
+    step: { step1: "Step 1", step2ck: "Step 2 CK", step3: "Step 3" },
     system: {
       general: "Foundational science", "immune-heme": "Blood & immune", "neuro-psych": "Nervous system & behavioral health",
       "msk-skin": "Musculoskeletal & skin", cardio: "Cardiovascular", resp: "Respiratory", renal: "Renal & urinary",
@@ -472,11 +488,12 @@
   }
 
   // Port of validateQuestion from tests/check-qbank.mjs. Returns a list of problems (empty = valid).
-  function validateQuestion(q) {
+  function validateQuestion(q, steps) {
     const e = [];
+    steps = Array.isArray(steps) ? steps : STEPS;
     if (!isObj(q)) return ["not an object"];
     if (!isStr(q.id) || !ID_RE.test(q.id)) e.push("id must match [a-z0-9-]{3,41}");
-    if (!STEPS.includes(q.step)) e.push('step "' + q.step + '"');
+    if (!steps.includes(q.step)) e.push('step "' + q.step + '"');
     if (!SYSTEMS.includes(q.system)) e.push('system "' + q.system + '"');
     if (!DISCIPLINES.includes(q.discipline)) e.push('discipline "' + q.discipline + '"');
     if (!isStr(q.topic, 3) || q.topic.length > 70) e.push("topic (3-70 chars)");
@@ -548,6 +565,17 @@
     const listeners = [];
     let S = {};          // caches: settings, history, index, sessions{}, plan, activity, custom
     let bankState = null, bankPromise = null, fileOf = Object.create(null), idCounter = 0;
+
+    // ---------- exams ("steps") ----------
+    // The built-in list, plus any exam the loaded manifest declares in manifest.steps. Views read the list from
+    // taxonomy().steps, so a new exam needs data only (manifest.steps + question files + optional exam config).
+    function manifestSteps() {
+      const m = bankState && bankState.manifest;
+      return m && Array.isArray(m.steps) ? m.steps.filter((x) => isObj(x) && typeof x.id === "string" && STEP_RE.test(x.id)) : [];
+    }
+    function stepIds() { const out = STEPS.slice(); for (const x of manifestSteps()) if (!out.includes(x.id)) out.push(x.id); return out; }
+    function isStep(id) { return typeof id === "string" && (STEPS.includes(id) || manifestSteps().some((x) => x.id === id)); }
+    function stepMeta(id) { return manifestSteps().find((x) => x.id === id) || null; }
 
     // ---------- storage primitives ----------
     function rawGet(key) { try { const v = storage.getItem(key); return typeof v === "string" ? v : null; } catch (e) { return null; } }
@@ -674,7 +702,7 @@
     function cleanPlan(p) {
       if (!isObj(p)) return null;
       return {
-        step: STEPS.includes(p.step) ? p.step : null,
+        step: STEPS.includes(p.step) || (typeof p.step === "string" && STEP_RE.test(p.step) && (!bankState || isStep(p.step))) ? p.step : null,
         examDate: typeof p.examDate === "string" && DAY_RE.test(p.examDate) && parseDay(p.examDate) ? p.examDate : null,
         daysPerWeek: Number.isInteger(p.daysPerWeek) && p.daysPerWeek >= 1 && p.daysPerWeek <= 7 ? p.daysPerWeek : 6,
         dailyGoal: Number.isInteger(p.dailyGoal) && p.dailyGoal >= 1 && p.dailyGoal <= 500 ? p.dailyGoal : null,
@@ -797,6 +825,7 @@
         }
         try { addCustomToBank(b); } catch (e) { b.errors.push({ file: "custom", message: String((e && e.message) || e) }); }
         bankState = b;
+        S.plan = undefined;   // a plan for an exam declared only in the manifest is recognisable from now on
         emit("bank");
         return b;
       }).catch((e) => { b.errors.push({ file: "*", message: String((e && e.message) || e) }); bankState = b; return b; });
@@ -813,7 +842,12 @@
       for (const s of custom().sets) out.push({ id: "custom:" + s.id, file: null, title: s.name, step: null, count: s.questions.length, custom: true });
       return out;
     }
-    function label(kind, id) { const t = LABELS[kind]; return (t && get(t, String(id))) || id; }
+    function label(kind, id) {
+      const t = LABELS[kind], v = t && get(t, String(id));
+      if (v) return v;
+      if (kind === "step") { const m = stepMeta(id); if (m && isStr(m.label)) return m.label.trim().slice(0, 40); }
+      return id;
+    }
     function taxonomy() {
       const qs = bankState ? bankState.questions : [];
       const list = (kind, ids, field) => ids.map((id) => {
@@ -825,16 +859,47 @@
         }
         return o;
       });
+      const steps = list("step", stepIds(), "step");
+      // page = the exam's own page, relative to the app ("step-3/"), when the manifest names one
+      for (const o of steps) { const m = stepMeta(o.id); o.page = m && typeof m.page === "string" && /^[a-z0-9-]+\/$/.test(m.page) ? m.page : null; }
       return {
-        steps: list("step", STEPS, "step"), systems: list("system", SYSTEMS, "system"), disciplines: list("discipline", DISCIPLINES, "discipline"),
+        steps: steps, systems: list("system", SYSTEMS, "system"), disciplines: list("discipline", DISCIPLINES, "discipline"),
         difficulties: list("difficulty", [1, 2, 3]), confidence: list("confidence", [1, 2, 3]), errorCauses: list("errorCause", CAUSES),
         modes: list("mode", MODES), pools: list("pool", POOLS)
       };
     }
+    // Normalised exam layout for a step, or null when the manifest has none. A step may split into days:
+    //   manifest.exam[step].days = [{ id, label, short, blocks, tag, tagLabel, items, blockSize?, blockSeconds?, breakSeconds? }]
+    // Each day inherits blockSize / blockSeconds / breakSeconds from the step. `tag` names the question tag that day
+    // draws from. Steps without `days` behave exactly as before.
+    function examConfig(step, dayId) {
+      const m = bankState && bankState.manifest, ex = m && isObj(m.exam) && typeof step === "string" ? get(m.exam, step) : null;
+      if (!isObj(ex) || !(ex.blockSize >= 1) || !(ex.blockSeconds >= 1) || !(ex.blocks >= 1)) return null;
+      const base = { step: step, label: isStr(ex.label) ? ex.label : label("step", step), blocks: Math.floor(ex.blocks), blockSize: Math.floor(ex.blockSize), blockSeconds: ex.blockSeconds,
+        breakSeconds: isNum(ex.breakSeconds) && ex.breakSeconds >= 0 ? ex.breakSeconds : 0, note: isStr(ex.note) ? ex.note : "", excludes: isStr(ex.excludes) ? ex.excludes : "", days: [], day: null };
+      const seen = Object.create(null);
+      for (const d of Array.isArray(ex.days) ? ex.days : []) {
+        if (!isObj(d) || typeof d.id !== "string" || !/^[a-z0-9-]{1,20}$/.test(d.id) || seen[d.id] || !(d.blocks >= 1)) continue;
+        seen[d.id] = true;
+        const tag = typeof d.tag === "string" && /^[a-z0-9-]{2,30}$/.test(d.tag) ? d.tag : null;
+        let n = 0;
+        if (tag) for (const q of bankState.questions) if (q.step === step && (q.tags || []).includes(tag)) n++;
+        base.days.push({ id: d.id, label: isStr(d.label) ? d.label : d.id, short: isStr(d.short) ? d.short : isStr(d.label) ? d.label : d.id, tag: tag,
+          tagLabel: isStr(d.tagLabel) ? d.tagLabel : null, blocks: Math.floor(d.blocks), blockSize: d.blockSize >= 1 ? Math.floor(d.blockSize) : base.blockSize,
+          blockSeconds: d.blockSeconds >= 1 ? d.blockSeconds : base.blockSeconds, breakSeconds: isNum(d.breakSeconds) && d.breakSeconds >= 0 ? d.breakSeconds : base.breakSeconds,
+          items: isNum(d.items) && d.items > 0 ? Math.floor(d.items) : null, count: n });
+      }
+      if (dayId !== undefined && dayId !== null && base.days.length) {
+        // an unknown or missing day falls back to the first one: a step with days is always simulated one day at a time
+        const d = base.days.find((x) => x.id === dayId) || base.days[0];
+        base.day = d; base.blocks = d.blocks; base.blockSize = d.blockSize; base.blockSeconds = d.blockSeconds; base.breakSeconds = d.breakSeconds;
+      }
+      return base;
+    }
     function normFilter(f) {
       f = isObj(f) ? f : {};
       return {
-        step: STEPS.includes(f.step) ? f.step : null,
+        step: isStep(f.step) ? f.step : null,
         systems: arr(f.systems !== undefined ? f.systems : f.system).filter((x) => typeof x === "string"),
         disciplines: arr(f.disciplines !== undefined ? f.disciplines : f.discipline).filter((x) => typeof x === "string"),
         tags: arr(f.tags !== undefined ? f.tags : f.tag).filter((x) => typeof x === "string"),
@@ -1003,9 +1068,10 @@
       let step = f.step, ex = null;
       if (mode === "exam") {
         step = step || cands[0].step;
-        ex = bankState.manifest && isObj(bankState.manifest.exam) ? get(bankState.manifest.exam, step) : null;
-        if (!isObj(ex) || !(ex.blockSize >= 1) || !(ex.blockSeconds >= 1) || !(ex.blocks >= 1)) return fail("no-exam-config");
+        ex = examConfig(step, typeof opts.day === "string" ? opts.day : "");
+        if (!ex) return fail("no-exam-config");
       }
+      const xday = ex && ex.day ? ex.day : null;
       let requested = Number.isInteger(opts.count) && opts.count > 0 ? opts.count : null;
       if (requested === null) {
         if (mode === "exam") requested = (Number.isInteger(opts.blocks) && opts.blocks > 0 ? Math.min(opts.blocks, ex.blocks) : ex.blocks) * ex.blockSize;
@@ -1014,8 +1080,24 @@
       requested = Math.min(requested, 2000);
       const seed = Number.isInteger(opts.seed) ? opts.seed >>> 0 : Math.floor(random() * 4294967296) >>> 0;
       const rnd = mulberry32(seed);
-      let chosen;
-      if (order === "bank" && explicit) chosen = cands.slice(0, requested);
+      let chosen, dayInfo = null;
+      // Exam day (e.g. Step 3 Day 1): draw from the questions carrying that day's tag. When the tag has too few to
+      // fill the test, the rest comes from the other questions that match (the whole step, unless filters narrow it).
+      const draw = (list, n) => {
+        const unseen = [], seen = [];
+        for (const q of shuffle(list, rnd)) { const e = entry(q.id); (e && e.n ? seen : unseen).push(q); }
+        const lastAt = (q) => { const l = lastAttempt(entry(q.id)); return l ? l.at : 0; };
+        seen.sort((a, b) => lastAt(a) - lastAt(b));
+        return unseen.concat(seen).slice(0, n);
+      };
+      if (xday && !explicit && !f.fileId && order !== "bank") {
+        const tagged = xday.tag ? cands.filter((q) => (q.tags || []).includes(xday.tag)) : [];
+        chosen = draw(tagged, requested);
+        const fromTag = chosen.length;
+        if (fromTag < requested) { const have = new Set(chosen.map((q) => q.id)); chosen = chosen.concat(draw(cands.filter((q) => !have.has(q.id)), requested - fromTag)); }
+        dayInfo = { id: xday.id, label: xday.label, short: xday.short, tag: xday.tag, fromTag: fromTag, filled: chosen.length - fromTag };
+        chosen = opts.interleave === false ? shuffle(chosen, rnd) : interleave(shuffle(chosen, rnd));
+      } else if (order === "bank" && explicit) chosen = cands.slice(0, requested);
       else if (order === "bank") {
         // Bank order: when there are more candidates than asked for, still prefer never-answered ones.
         if (cands.length <= requested) chosen = cands;
@@ -1025,18 +1107,14 @@
           chosen = cands.filter((q) => take.has(q.id));
         }
       } else {
-        const unseen = [], seen = [];
-        for (const q of shuffle(cands, rnd)) { const e = entry(q.id); (e && e.n ? seen : unseen).push(q); }
-        const lastAt = (q) => { const l = lastAttempt(entry(q.id)); return l ? l.at : 0; };
-        seen.sort((a, b) => lastAt(a) - lastAt(b));
-        chosen = unseen.concat(seen).slice(0, requested);
+        chosen = draw(cands, requested);
         chosen = opts.interleave === false ? shuffle(chosen, rnd) : interleave(shuffle(chosen, rnd));
       }
       const t = now(), mult = set.timeMultiplier, n = chosen.length;
       const s = {
         id: newId(), v: 1, label: isStr(opts.label) ? opts.label.trim().slice(0, 80) : label("mode", mode) + " · " + n + (n === 1 ? " question" : " questions"),
         mode: mode, step: step || null, status: "active", createdAt: t, finishedAt: null, seed: seed,
-        opts: { step: f.step, systems: f.systems, disciplines: f.disciplines, tags: f.tags, difficulty: f.difficulty, fileId: f.fileId, pool: pool, count: requested, mode: mode, order: order, explicit: !!explicit },
+        opts: { step: f.step, systems: f.systems, disciplines: f.disciplines, tags: f.tags, difficulty: f.difficulty, fileId: f.fileId, pool: pool, count: requested, mode: mode, order: order, explicit: !!explicit, day: xday ? xday.id : null },
         qids: chosen.map((q) => q.id), position: 0, key: Object.create(null), items: Object.create(null),
         timer: { limitMs: null, remainingMs: null, elapsedMs: 0, multiplier: mult, savedAt: t }, exam: null, pauses: 0, result: null
       };
@@ -1050,6 +1128,7 @@
         }
         const brk = Math.round((isNum(ex.breakSeconds) ? ex.breakSeconds : 0) * 1000 * Math.min(1, blocks.length / ex.blocks));
         s.exam = { blockSize: ex.blockSize, blockSeconds: ex.blockSeconds, blockIndex: 0, onBreak: false, breakTotalMs: brk, breakRemainingMs: brk, blocks: blocks };
+        if (xday) s.exam.day = dayInfo || { id: xday.id, label: xday.label, short: xday.short, tag: xday.tag, fromTag: null, filled: null };
         s.timer.limitMs = s.timer.remainingMs = blocks[0].limitMs;
       }
       if (!S.sessions) S.sessions = Object.create(null);
@@ -1338,7 +1417,7 @@
         for (const id of Object.keys(q)) { const e = q[id]; if (e.n && e.first) { used++; take(e, null); } }
       }
       changes.total = changes.wrongToRight + changes.rightToWrong + changes.wrongToWrong;
-      const order = { system: SYSTEMS, discipline: DISCIPLINES, step: STEPS, difficulty: ["1", "2", "3"] };
+      const order = { system: SYSTEMS, discipline: DISCIPLINES, step: stepIds(), difficulty: ["1", "2", "3"] };
       const rows = (kind) => Object.keys(by[kind]).sort((a, b) => {
         const o = order[kind]; if (!o) return by[kind][b].n - by[kind][a].n || (a < b ? -1 : 1);
         const ia = o.indexOf(a), ib = o.indexOf(b); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
@@ -1376,7 +1455,7 @@
     }
     function pct(x) { return Math.round(x * 100) + "%"; }
     function readiness(step) {
-      step = STEPS.includes(step) ? step : null;
+      step = isStep(step) ? step : null;
       const m = bankState && bankState.manifest, q = hist().q;
       const minNeeded = m && isObj(m.readiness) && Number.isInteger(m.readiness.minQuestions) && m.readiness.minQuestions > 0 ? m.readiness.minQuestions : 100;
       let n = 0, correct = 0, timed = 0;
@@ -1560,7 +1639,7 @@
     }
     function resetHistory(opt) {
       opt = isObj(opt) ? opt : {};
-      const step = STEPS.includes(opt.step) ? opt.step : null, system = typeof opt.system === "string" && opt.system ? opt.system : null;
+      const step = isStep(opt.step) ? opt.step : null, system = typeof opt.system === "string" && opt.system ? opt.system : null;
       if ((opt.step && !step) || (system && !SYSTEMS.includes(system))) return fail("invalid");
       if ((step || system) && !bankState) return fail("bank-not-loaded");
       const keepNotes = opt.keepNotes !== false, keepFlags = opt.keepFlags !== false, h = hist();
@@ -1602,7 +1681,7 @@
       if (bankState) for (const q of bankState.questions) taken.add(q.id);
       list.forEach((q, i) => {
         const where = q && typeof q.id === "string" ? q.id.slice(0, 41) : "question " + (i + 1);
-        const probs = validateQuestion(q);
+        const probs = validateQuestion(q, stepIds());
         if (!probs.length && taken.has(q.id)) probs.push("id is already used by another question");
         if (probs.length) { for (const p of probs.slice(0, 6)) errors.push(where + ": " + p); return; }
         taken.add(q.id); good.push(clone(q));
@@ -1644,6 +1723,7 @@
       reload: () => { S = {}; },
       // bank
       loadBank: loadBank, bank: () => bankState, getQuestion: getQuestion, files: orElse(files, () => []), taxonomy: taxonomy, label: label,
+      examConfig: orElse(examConfig, null),
       counts: orElse(counts, () => ({ total: 0, used: 0, unused: 0, correct: 0, incorrect: 0, flagged: 0, due: 0 })),
       questionStatus: orElse(questionStatus, () => ({ status: "unused", flagged: false, due: false, dueDay: null, attempts: 0, firstAttemptCorrect: null, note: "", errorCause: null })),
       // settings
@@ -1665,7 +1745,7 @@
       // backup / reset
       exportAll: exportAll, importAll: safe(importAll), resetAll: safe(resetAll), resetHistory: safe(resetHistory),
       // custom sets
-      importQuestions: safe(importQuestions), validateQuestion: validateQuestion, customSets: orElse(customSets, () => []), removeCustomSet: safe(removeCustomSet)
+      importQuestions: safe(importQuestions), validateQuestion: (q) => validateQuestion(q, stepIds()), customSets: orElse(customSets, () => []), removeCustomSet: safe(removeCustomSet)
     };
   }
 

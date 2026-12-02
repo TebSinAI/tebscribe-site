@@ -146,6 +146,11 @@ html[data-tbq-motion=reduce] *,html[data-tbq-motion=reduce] *::before,html[data-
 .tbq-intro li+li{margin-block-start:.5rem}
 .tbq-crumb{font-size:var(--tbq-fs-sm)}
 .tbq-crumb a{display:inline-flex;align-items:center;min-height:44px}
+/* row of links to the three exam pages (static intro, home, help, exam pages) */
+.tbq-exams{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;font-size:var(--tbq-fs-sm)}
+.tbq-exams a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border-radius:999px;border:1px solid var(--tbq-line2);background:var(--tbq-panel);color:var(--tbq-fg);font-weight:650;text-decoration:none}
+.tbq-exams a:hover{border-color:var(--tbq-accent);background:var(--tbq-panel2)}
+.tbq-exams a[aria-current=page]{border-color:var(--tbq-accent);background:var(--tbq-accent-tint)}
 
 /* ---------- shell ---------- */
 .tbq-head{position:sticky;top:var(--tbq-top);z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;
@@ -185,6 +190,7 @@ html[data-tbq-motion=reduce] *,html[data-tbq-motion=reduce] *::before,html[data-
   .tbq-nav .tbq-nav__long{display:none}
 }
 html.tbq-booting .tbq-nav{display:none}
+@media (max-width:859px){.tbq-head__exams{display:none!important}}
 @media (max-width:479px){.tbq-head{gap:.25rem .5rem}.tbq-head__links{gap:0}.tbq-head__help span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.tbq-head__help{min-width:44px;justify-content:center}}
 /* the site consent banner (tb-consent.js) sits above the phone tab bar, or above the bar a view pins to the
    bottom (--tbq-viewbar), instead of covering it. Toasts use the same offset (.tbq-toasts below). */

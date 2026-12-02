@@ -29,6 +29,8 @@
  *
  * Routes (hash): #/home (default) #/build #/exam/<sessionId> #/results/<sessionId>
  *   #/review/<sessionId>/<index> #/question/<questionId> #/stats #/plan #/browse #/settings #/help
+ *   #/start/<step>  (starts a 10-question test for that exam; linked from the exam pages step-1/ step-2-ck/ step-3/)
+ *   /IMG/practice/?step=<step> opens the app with that exam chosen (handled in views.js).
  * NAV ids: home, build, stats, plan, browse, settings.
  *
  * TBQ.go(path, {replace})   navigate: "/stats", "#/exam/abc", "review/abc/2". Same path re-renders.
@@ -85,7 +87,8 @@
     plan: { title: "Study plan", nav: "plan" },
     browse: { title: "Browse", nav: "browse" },
     settings: { title: "Settings", nav: "settings" },
-    help: { title: "Help", nav: "help" }
+    help: { title: "Help", nav: "help" },
+    start: { title: "Starting a test" }
   };
   var NAV = [
     { id: "home", label: "Home", icon: "home" },
@@ -630,7 +633,7 @@
     var head = el("header.tbq-head", null,
       el("a.tbq-brand", { href: "#/home" }, "USMLE Practice", el("span.tbq-tag", { title: "Questions are drafts until a physician has reviewed them" }, "Beta")),
       el("nav.tbq-nav", { "aria-label": "Practice app" }, list),
-      el("div.tbq-head__links", null, help, el("a", { href: "/IMG/" }, "IMG roadmap")));
+      el("div.tbq-head__links", null, el("a.tbq-head__exams", { href: "#/help?s=format" }, "Exams"), help, el("a", { href: "/IMG/" }, "IMG roadmap")));
     viewEl = el("div.tbq-view#tbq-view", { tabindex: "-1" });
     if (introEl && introEl.parentNode) introEl.parentNode.removeChild(introEl);
     appEl.textContent = "";
