@@ -625,7 +625,7 @@
       navLinks[n.id] = a;
       list.appendChild(el("li", null, a));
     });
-    var help = el("a", { href: "#/help" }, icon("help", { size: 18 }), "Help");
+    var help = el("a.tbq-head__help", { href: "#/help" }, icon("help", { size: 20 }), el("span", null, "Help"));
     navLinks.help = help;
     var head = el("header.tbq-head", null,
       el("a.tbq-brand", { href: "#/home" }, "USMLE Practice", el("span.tbq-tag", { title: "Questions are drafts until a physician has reviewed them" }, "Beta")),
