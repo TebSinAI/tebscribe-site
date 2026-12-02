@@ -25,7 +25,10 @@ var SITE = { "/tb-nav.js": 1, "/tb-consent.js": 1, "/tb-beacon.js": 1 };
 
 function inScope(u) { return u.origin === SCOPE.origin && u.pathname.indexOf(SCOPE.pathname) === 0; }
 function allowed(u) { return u.origin === SCOPE.origin && (inScope(u) || SITE[u.pathname] === 1); }
-function isData(u) { return inScope(u) && /\/data\/[^/]+\.json$/.test(u.pathname); }
+// data/config.json (the review service address) is never cached here: report.js reads it network first and keeps
+// its own copy for offline use, so a changed address takes effect on the next load.
+function isConfig(u) { return inScope(u) && /\/data\/config\.json$/.test(u.pathname); }
+function isData(u) { return inScope(u) && /\/data\/[^/]+\.json$/.test(u.pathname) && !isConfig(u); }
 function good(r) { return r && r.ok && r.type === "basic"; }
 function isApp(u) { return u.pathname === SCOPE.pathname || u.pathname === SCOPE.pathname + "index.html"; }
 // A static page in a sub-folder of this directory ("step-3/" or "step-3/index.html"), i.e. an exam page.
@@ -149,7 +152,7 @@ self.addEventListener("fetch", function (event) {
     else if (isSubPage(url)) event.respondWith(navigate(event, pageKey(url)));
     return;
   }
-  if (url.pathname === SCOPE.pathname + "sw.js") return;
+  if (url.pathname === SCOPE.pathname + "sw.js" || isConfig(url)) return;
   if (isData(url)) { event.respondWith(staleWhileRevalidate(event, DATA, url)); return; }
   if (/\.(?:js|css)$/.test(url.pathname)) event.respondWith(staleWhileRevalidate(event, SHELL, url));
 });

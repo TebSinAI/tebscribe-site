@@ -132,9 +132,9 @@
     var kindSet = h("fieldset.tbr-set", null, h("legend.tbq-label", null, "What is wrong?"), kindBox);
     var ansBox = h("div.tbq-seg.tbr-letters"), ansInputs = [];
     [["", "Not sure"]].concat(q.choices.map(function (c) { return [c.id, c.id]; })).forEach(function (a) {
-      var inp = h("input", { type: "radio", name: "tbr-ans-" + n, value: a[0], checked: a[0] === "" });
+      var inp = h("input", { type: "radio", name: "tbr-ans-" + n, value: a[0], checked: a[0] === "", "aria-label": a[0] ? "Choice " + a[0] : null });
       ansInputs.push(inp);
-      ansBox.appendChild(h("label", null, inp, h("span", a[0] ? { "aria-label": "Choice " + a[0] } : null, a[1])));
+      ansBox.appendChild(h("label", null, inp, h("span", null, a[1])));
     });
     var ansSet = h("fieldset.tbr-set", null, h("legend.tbq-label", null, "Which answer do you think is correct? ", h("span.tbq-muted", null, "(optional)")), ansBox);
     var taId = "tbr-msg-" + n, countId = taId + "-count", reqId = taId + "-req";

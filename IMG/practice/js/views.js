@@ -1191,6 +1191,7 @@
       h("p", null, h("strong", null, "Question status. "), reviewed + " of " + total.total + " questions have been reviewed by a physician. The rest are drafts and are marked \"Draft\". Drafts can contain mistakes. Check anything that looks wrong against a current reference."),
       h("p", null, h("strong", null, "Not official. "), "This tool is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. The questions are original and are not taken from any examination. The tool does not predict a score or a chance of passing."),
       h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
+      h("p", null, h("strong", null, "Reporting a question. "), "The one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), "."),
       h("p", null, "For study practice only. Not medical advice."),
       h("div.tbq-row", null, link("Help", "#/help", "secondary", "help"), link("IMG roadmap", "/IMG/", "quiet"))
     ]));
@@ -1281,6 +1282,12 @@
         ["U.S. and SI units", "USMLE questions usually give values in U.S. conventional units, for example glucose in mg/dL (confirm at usmle.org). If you trained with SI units, switch the lab units setting to SI while you learn, and back to U.S. units before the exam."],
         ["Terms glossary", "U.S. abbreviations and everyday terms in a question, such as ED, PCP or Medicaid, can be explained in plain words. Turn this on or off in Settings."]]),
       h("p", null, "The exams are one part of the road. The ", h("a", { href: "/IMG/" }, "IMG roadmap"), " covers ECFMG certification, U.S. clinical experience, the Match and visas.")]);
+
+    sec("report", "Reporting a problem with a question", [
+      p("Under every explanation there is \"Report a problem or contest the answer\". Say what is wrong (for example, the answer key, two correct answers, an outdated guideline or a typo), which answer you think is right, and why."),
+      p("Reports are checked by Claude Sonnet, an AI model made by Anthropic, usually within minutes. If the question is flawed, it is corrected, a second independent check confirms the correction, and the question comes back to the bank with a note saying what changed. If the question is right, you get a message explaining why. When the AI cannot reach a safe decision, the report waits for the physician who runs this site. The physician can see every report, every AI decision and every reply, and can undo any correction."),
+      p("What is sent: the question ID, the answer you chose, what you pick and write in the form, and a random number that identifies this browser so replies reach you. No name, email or account. Replies appear on the Messages page. While your report is open, the question is left out of your new tests unless you untick that box. Past tests and reviews still show it."),
+      p("Questions in sets you imported yourself cannot be sent; for those, and whenever the review service is not available, the form offers an email to " + "support@tebscribe.com" + " instead.")]);
 
     sec("question-format", "Question format for your own sets", [
       p("A question file is a JSON array of questions (or an object with a name and a questions array). Text is plain text; HTML is rejected. Each question needs these fields:"),

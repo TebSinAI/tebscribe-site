@@ -1,6 +1,7 @@
 // Question-bank guard for /IMG/practice/. Validates every data/*.json question file against the schema in
 // docs/usmle-practice/AUTHORING.md, checks ids are unique, the manifest lists exactly the files on disk,
-// and reports the answer-letter spread. Then runs the store unit tests if tests/qbank-store.test.mjs exists.
+// and reports the answer-letter spread. Then runs the store unit tests if tests/qbank-store.test.mjs exists, and the
+// report/review-flow tests if tests/report.test.mjs exists.
 // Usage: node tests/check-qbank.mjs [file.json ...]   (no args = whole bank + manifest)
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join, basename } from "node:path";
@@ -12,7 +13,7 @@ export const STEPS = ["step1", "step2ck", "step3"];
 export const SYSTEMS = ["general", "immune-heme", "neuro-psych", "msk-skin", "cardio", "resp", "renal", "gi", "repro", "endo", "multisystem", "biostats", "ethics"];
 export const DISCIPLINES = ["anatomy", "physiology", "biochem-genetics", "pathology", "pharmacology", "microbiology", "immunology", "behavioral", "biostats", "ethics-communication", "patient-safety", "medicine", "surgery", "pediatrics", "obgyn", "psychiatry", "emergency", "preventive"];
 const STATUS = ["draft-ai", "physician-reviewed"];
-const NON_Q = new Set(["manifest.json", "labs.json"]);
+const NON_Q = new Set(["manifest.json", "labs.json", "config.json"]);
 
 let bad = 0;
 const fail = (m) => { bad++; console.error("FAIL " + m); };
@@ -140,6 +141,11 @@ if (process.argv[1] && process.argv[1].endsWith("check-qbank.mjs")) {
   const t = join(ROOT, "tests", "qbank-store.test.mjs");
   if (process.argv.length <= 2 && existsSync(t)) {
     const r = await import(t);
+    if (typeof r.default === "function") code += await r.default();
+  }
+  const rt = join(ROOT, "tests", "report.test.mjs");
+  if (process.argv.length <= 2 && existsSync(rt)) {
+    const r = await import(rt);
     if (typeof r.default === "function") code += await r.default();
   }
   process.exit(code ? 1 : 0);

@@ -295,6 +295,7 @@
     var ex = q.explanation || {}, d = ex.distractors || {}, box = el("section.tbx-exp", { "aria-label": "Explanation" });
     function part(title, body, cls) { if (!body) return; box.appendChild(el("div.tbx-exp__part" + (cls ? "." + cls : ""), null, el("h3.tbx-exp__h", null, title), typeof body === "string" ? ui.text(body) : body)); }
     function choiceText(id) { var c = q.choices.filter(function (x) { return x.id === id; })[0]; return c ? c.text : ""; }
+    if (q.correction && TBQ.reportUI) box.appendChild(TBQ.reportUI.correctionNote(q));   // js/report-ui.js
     box.appendChild(el("div.tbq-row", null, statusChip(q),
       q.step ? el("span.tbq-chip", null, lab("step", q.step)) : null,
       q.topic ? el("span.tbq-chip", null, q.topic) : null,
@@ -464,7 +465,10 @@
     return m;
   }
 
-  function reportBox(q) {
+  // o: { selected | getSelected | sid } (the learner's answer). js/report-ui.js supplies the report dialog; the email
+  // fallback below is used only if that script did not load.
+  function reportBox(q, o) {
+    if (TBQ.reportUI) { try { return TBQ.reportUI.box(q, o || {}); } catch (e) { /* fall back to email */ } }
     var subject = "USMLE practice: problem with question " + q.id;
     var body = "Question ID: " + q.id + "\nTopic: " + (q.topic || "") + "\n\nWhat looks wrong:\n";
     var copied = el("span.tbq-hint", { role: "status" });
@@ -802,7 +806,7 @@
       afterBox.appendChild(el("div.tbq-row.tbx-afterrow", null,
         last ? btn("tbq-btn tbq-btn--primary", "Finish test", openEnd) : btn("tbq-btn tbq-btn--primary", ["Next question", icon("chevron-right")], function () { go(pos + 1); }),
         btn("tbq-btn tbq-btn--secondary", [icon("note", { size: 18 }), "Note"], function () { modal(openNote(id)); })));
-      afterBox.appendChild(reportBox(q));
+      afterBox.appendChild(reportBox(q, { selected: it.selected }));
       if (announce) { focus(head); head.scrollIntoView({ block: "nearest" }); say(ok ? "Correct." : "Incorrect. The correct answer is " + ses.key[id] + "."); }
     }
 
@@ -1071,6 +1075,7 @@
     // the same set as the "Incorrect" filter on the results page: wrong answers and unanswered questions
     var ids = res.items.filter(function (it) { return !it.correct; }).map(function (it) { return it.qid; });
     if (!ids.length) return;
+    if (TBQ.learn) { TBQ.learn.tryAgain(ctx, ids, { label: "Retake · " + plural(ids.length, "missed question") }); return; }
     var r = track(S.createSession({ qids: ids, mode: "tutor", label: "Retake · " + plural(ids.length, "missed question") }));
     if (!r.session) { ui.toast(r.message || "A new test could not be created.", { kind: "warning" }); return; }
     ctx.go("/exam/" + r.session.id);
@@ -1079,13 +1084,15 @@
     S = ctx.store || TBQ.store;
     var sid = params.args[0], res = sid ? S.getResults(sid) : null;
     if (!res) { unfinished(root, ctx, sid); return; }
+    // #/results/<sid>?area=system:cardio : one area's questions from this test (learn.js)
+    if (params.query.area && TBQ.learn) { var areaOut = TBQ.learn.renderResultsArea(root, params, ctx, res); if (areaOut !== false) return areaOut; }
     var ses = S.getSession(sid) || {}, set = settings(), page = el("div.tbq-page.tbq-stack.tbq-stack--lg");
     var pct = ui.fmtPct(res.accuracy), iv = res.interval, wrongN = res.items.filter(function (it) { return !it.correct; }).length;
     var warn = saveBanner();
     page.appendChild(warn.el);
     page.appendChild(el("div.tbq-stack.tbq-stack--sm", null,
       el("h1.tbq-h1", null, "Results"),
-      el("p.tbq-muted", null, (ses.label || lab("mode", res.mode)) + (ses.step && String(ses.label || "").indexOf(lab("step", ses.step)) < 0 ? " · " + lab("step", ses.step) : "") + (res.finishedAt ? " · " + new Date(res.finishedAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : ""))));
+      el("p.tbq-muted", null, (ses.label || modeName(res.mode, res.timed)) + (ses.step && String(ses.label || "").indexOf(lab("step", ses.step)) < 0 ? " · " + lab("step", ses.step) : "") + (res.finishedAt ? " · " + new Date(res.finishedAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : ""))));
 
     // score
     var score = el("section.tbq-card.tbx-score", { "aria-label": "Score" },
@@ -1123,7 +1130,7 @@
         el("tbody", null, res.blocks.map(function (b) { return el("tr", null, el("th", { scope: "row" }, "Block " + (b.index + 1)), el("td.tbq-num", null, b.answered + " of " + b.total), el("td.tbq-num", null, b.correct + " of " + b.total)); })))));
     }
 
-    page.appendChild(el("section.tbq-stack", { "aria-labelledby": "tbx-r-area" }, el("h2.tbq-h2#tbx-r-area", null, "By area"),
+    page.appendChild(TBQ.learn ? TBQ.learn.resultsAreas(sid, res) : el("section.tbq-stack", { "aria-labelledby": "tbx-r-area" }, el("h2.tbq-h2#tbx-r-area", null, "By area"),
       el("div.tbq-grid.tbq-grid--2", null, breakdown("By system", res.bySystem), breakdown("By discipline", res.byDiscipline)),
       el("p.tbq-small.tbq-muted", null, "Areas with only a few questions say little on their own. The Performance page adds up all your tests.")));
 
@@ -1205,31 +1212,42 @@
     }
     noteBtn = btn("tbq-btn tbq-btn--secondary tbq-btn--sm", [icon("note", { size: 18 }), el("span", null, "")], function () { openNote(q.id, drawNote); });
     sync(); drawNote(st.note);
-    return el("div.tbq-stack.tbq-stack--sm", null, el("div.tbq-row", null, flagBtn, noteBtn), noteText, o && o.cause ? causeChips(q.id) : null, reportBox(q));
+    return el("div.tbq-stack.tbq-stack--sm", null, el("div.tbq-row", null, flagBtn, noteBtn), noteText, o && o.cause ? causeChips(q.id) : null, reportBox(q, o));
   }
 
   function renderReview(root, params, ctx) {
     S = ctx.store || TBQ.store;
     var sid = params.args[0], res = sid ? S.getResults(sid) : null;
     if (!res) { unfinished(root, ctx, sid); return; }
-    var filter = FILTERS.some(function (f) { return f[0] === params.query.f; }) ? params.query.f : "all";
+    // ?f=incorrect|flagged|guessed ("wrong" = incorrect); ?area=system:cardio keeps Previous / Next inside one area
+    var fq = params.query.f === "wrong" ? "incorrect" : params.query.f;
+    var filter = FILTERS.some(function (f) { return f[0] === fq; }) ? fq : "all";
+    var area = params.query.area && TBQ.learn ? TBQ.learn.parseArea(params.query.area) : null;
     var idx = parseInt(params.args[1], 10);
     if (!(idx >= 0 && idx < res.items.length)) idx = 0;
     var it = res.items[idx], q = S.getQuestion(it.qid), set = settings();
-    var list = res.items.filter(function (x) { return matchFilter(x, filter); }).map(function (x) { return x.index; });
+    var list = res.items.filter(function (x) { return matchFilter(x, filter) && (!area || TBQ.learn.inArea(S.getQuestion(x.qid), area)); }).map(function (x) { return x.index; });
     var at = list.indexOf(idx), prev = null, next = null, i;
     if (at > -1) { prev = at > 0 ? list[at - 1] : null; next = at < list.length - 1 ? list[at + 1] : null; }
     else { for (i = 0; i < list.length; i++) { if (list[i] < idx) prev = list[i]; else if (list[i] > idx && next === null) next = list[i]; } }
-    function href(n) { return "#/review/" + sid + "/" + n + (filter !== "all" ? "?f=" + filter : ""); }
+    function query() {
+      var parts = [];
+      if (area) parts.push("area=" + encodeURIComponent(area.key));
+      if (filter !== "all") parts.push("f=" + (params.query.f === "wrong" ? "wrong" : filter));
+      return parts.length ? "?" + parts.join("&") : "";
+    }
+    function href(n) { return "#/review/" + sid + "/" + n + query(); }
+    var posText = area ? (at > -1 ? (at + 1) + " of " + list.length : list.length) + " · " + area.label + (filter !== "all" ? ", " + (filter === "incorrect" ? "missed" : filter) : "")
+      : filter === "all" ? (idx + 1) + " of " + res.items.length : (at > -1 ? (at + 1) + " of " + list.length : list.length) + " " + filter;
     function navRow(cls) {
       return el("nav.tbx-revnav" + (cls || ""), { "aria-label": "Review navigation" },
         prev === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, icon("chevron-left"), "Previous") : el("a.tbq-btn.tbq-btn--secondary", { href: href(prev) }, icon("chevron-left"), "Previous"),
-        el("span.tbx-revnav__pos", null, filter === "all" ? (idx + 1) + " of " + res.items.length : (at > -1 ? (at + 1) + " of " + list.length : list.length) + " " + filter),
+        el("span.tbx-revnav__pos", null, posText),
         next === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, "Next", icon("chevron-right")) : el("a.tbq-btn.tbq-btn--primary", { href: href(next) }, "Next", icon("chevron-right")));
     }
-    var warn = saveBanner();
+    var warn = saveBanner(), backHref = "#/results/" + sid + (area ? "?area=" + encodeURIComponent(area.key) : filter !== "all" ? "?f=" + filter : "");
     var page = el("div.tbq-page.tbq-page--narrow.tbq-stack", null, warn.el,
-      el("p.tbq-crumb", null, el("a", { href: "#/results/" + sid + (filter !== "all" ? "?f=" + filter : "") }, "← Back to results")),
+      el("p.tbq-crumb", null, el("a", { href: backHref }, area ? "← Back to results: " + area.label : "← Back to results")),
       el("div.tbq-row.tbq-row--between", null, el("h1.tbq-h1", null, "Question " + (idx + 1) + " of " + res.items.length),
         el("div.tbq-row", null, verdictChip(it), it.flag ? el("span.tbq-chip.tbq-chip--accent", null, "Flagged in the test") : null)),
       navRow());
@@ -1245,9 +1263,10 @@
       if (meta.length) page.appendChild(el("p.tbq-small.tbq-muted", null, meta.join(" · ")));
       page.appendChild(el("h2.tbq-vh", null, "Explanation"));   // keeps the heading order h1 > h2 > h3 for screen readers
       page.appendChild(buildExplanation(q, it.selected));
-      page.appendChild(sideTools(q, { cause: it.selected != null && !it.correct }));
+      page.appendChild(sideTools(q, { cause: it.selected != null && !it.correct, selected: it.selected }));
     }
     page.appendChild(navRow(".tbx-revnav--end"));
+    if (area) page.appendChild(el("div.tbq-row", null, link("tbq-btn tbq-btn--secondary", backHref, "Back to results")));
     root.appendChild(page);
     var off = set.keyboardShortcuts !== false ? ui.onKey({
       n: function () { if (next === null) return false; ctx.go(href(next)); }, ArrowRight: function () { if (next === null) return false; ctx.go(href(next)); },
@@ -1260,6 +1279,7 @@
     S = ctx.store || TBQ.store;
     var q = params.args[0] ? S.getQuestion(params.args[0]) : null;
     if (!q) { notFound(root, ctx, "Question not found", "There is no question with that ID in the question bank on this device."); return; }
+    if (params.query.from && TBQ.learn) return renderLastAttempt(root, params, ctx, q);
     var st = { selected: null, struck: [], highlights: [], locked: false, reveal: false, answer: null, glossary: settings().showGlossary !== false };
     var qv = buildQuestion(q, st, {
       onSelect: function (id) { st.selected = id; qv.sync(); },
@@ -1282,8 +1302,53 @@
       el("div.tbq-row.tbq-row--between", null, el("h1.tbq-h1", null, "Practice question"),
         el("div.tbq-row", null, statusChip(q), el("span.tbq-chip", null, lab("step", q.step)))),
       hist.attempts ? el("p.tbq-small.tbq-muted", null, "You have answered this question " + (hist.attempts === 1 ? "once" : hist.attempts + " times") + ". Last result: " + hist.status + ".") : null,
-      qv.el, el("div.tbq-row", null, showBtn), hint, after, sideTools(q, {}));
+      qv.el, el("div.tbq-row", null, showBtn), hint, after, sideTools(q, { getSelected: function () { return st.selected; } }));
     root.appendChild(page);
+  }
+
+  /* #/question/<id>?from=stats|highyield&area=system:cardio&step=step1 : the learner's most recent attempt at a question
+     answered outside one test (Performance drill-down, High-yield review), with Previous / Next through that list. */
+  function renderLastAttempt(root, params, ctx, q) {
+    var L = TBQ.learn, ctxList = L.listContext(params.query), ids = ctxList.ids, at = ids.indexOf(q.id);
+    var h = S.getHistory(q.id), last = h && h.attempts.length ? h.attempts[h.attempts.length - 1] : null, set = settings();
+    var sel = last ? last.selected : null, ok = !!(last && last.correct);
+    var prev = at > 0 ? ids[at - 1] : null, next = at > -1 && at < ids.length - 1 ? ids[at + 1] : null;
+    function href(id) { return "#/question/" + encodeURIComponent(id) + ctxList.query; }
+    function navRow(cls) {
+      return el("nav.tbx-revnav" + (cls || ""), { "aria-label": "Review navigation" },
+        prev === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, icon("chevron-left"), "Previous") : el("a.tbq-btn.tbq-btn--secondary", { href: href(prev) }, icon("chevron-left"), "Previous"),
+        el("span.tbx-revnav__pos", null, (at > -1 ? (at + 1) + " of " + ids.length : plural(ids.length, "question")) + " · " + ctxList.label),
+        next === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, "Next", icon("chevron-right")) : el("a.tbq-btn.tbq-btn--primary", { href: href(next) }, "Next", icon("chevron-right")));
+    }
+    var verdict = !last ? el("p.tbq-muted", null, "You have not answered this question yet. The correct answer is " + q.answer + ".")
+      : el("h2.tbx-verdict" + (ok ? ".is-ok" : ".is-bad"), null, icon(ok ? "check" : "x"),
+        sel == null ? "No answer. The correct answer is " + q.answer + "." : ok ? "Your most recent answer, " + sel + ", was correct." : "Your most recent answer was " + sel + ". The correct answer is " + q.answer + ".");
+    var meta = [];
+    if (last) {
+      meta.push("Answered " + new Date(last.at).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }));
+      if (last.ms) meta.push("time " + secs(last.ms));
+      if (last.confidence) meta.push("you said: " + lab("confidence", last.confidence).toLowerCase());
+      if (h.n > 1) meta.push(plural(h.n, "attempt") + " in all");
+    }
+    var page = el("div.tbq-page.tbq-page--narrow.tbq-stack", null,
+      el("p.tbq-crumb", null, el("a", { href: ctxList.back }, "← " + ctxList.backLabel)),
+      el("div.tbq-row.tbq-row--between", null, el("h1.tbq-h1", null, "Your answer: " + (q.topic || "practice question")),
+        el("div.tbq-row", null, statusChip(q), el("span.tbq-chip", null, lab("step", q.step)))),
+      navRow(),
+      buildQuestion(q, { selected: sel, struck: [], highlights: [], locked: true, reveal: true, answer: q.answer, glossary: false }).el,
+      verdict,
+      meta.length ? el("p.tbq-small.tbq-muted", null, meta.join(" · ")) : null,
+      el("h2.tbq-vh", null, "Explanation"),
+      buildExplanation(q, sel),
+      sideTools(q, { cause: !!last && !ok }),
+      el("div.tbq-row", null, link("tbq-btn tbq-btn--quiet tbq-btn--sm", "#/question/" + encodeURIComponent(q.id), "Answer it again without the answer shown")),
+      navRow(".tbx-revnav--end"),
+      el("div.tbq-row", null, link("tbq-btn tbq-btn--secondary", ctxList.back, ctxList.backLabel)));
+    root.appendChild(page);
+    return set.keyboardShortcuts !== false ? ui.onKey({
+      n: function () { if (next === null) return false; ctx.go(href(next)); }, ArrowRight: function () { if (next === null) return false; ctx.go(href(next)); },
+      p: function () { if (prev === null) return false; ctx.go(href(prev)); }, ArrowLeft: function () { if (prev === null) return false; ctx.go(href(prev)); }
+    }) : undefined;
   }
 
   /* ───────────────────────── registration ───────────────────────── */
