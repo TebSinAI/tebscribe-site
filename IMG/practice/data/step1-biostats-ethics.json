@@ -571,7 +571,7 @@
       "summary": "Tests interpretation of a hazard ratio from a survival analysis and the use of the 95% confidence interval to judge statistical significance.",
       "correct": "Step 1: what a hazard ratio means. In a survival analysis the hazard is the rate at which the event occurs, at any moment, among patients who have not yet had it. A hazard ratio of 0.70 means that throughout follow-up, patients on the drug died at 70% of the rate of patients on placebo: a 30% relative reduction in the rate of death. A hazard ratio of 1.0 means no difference.\n\nStep 2: use the confidence interval. For any ratio (hazard ratio, relative risk, odds ratio) the 'no effect' value is 1. If the 95% confidence interval excludes 1, the result is statistically significant at alpha = 0.05 (p less than 0.05). If it includes 1, it is not. Death: 0.55 to 0.89 lies entirely below 1, so it is significant. Stroke: 0.65 to 1.11 crosses 1, so it is not significant, even though the point estimate (0.85) favors the drug.",
       "distractors": {
-        "A": "This confuses a relative reduction in the rate of death with an absolute reduction in the proportion of patients who die. The absolute reduction depends on the baseline death rate, which is not given; if 20% of placebo patients died, the absolute reduction would be only a few percentage points.",
+        "A": "This confuses a relative reduction in the rate of death with an absolute reduction in the proportion of patients who die. The absolute reduction depends on the baseline death rate, which is not given; if 20% of placebo patients died, the absolute reduction would be only about 6 percentage points.",
         "B": "This would be correct if both confidence intervals excluded 1. The interval for stroke (0.65 to 1.11) includes 1, so a true hazard ratio of 1 (no effect) is compatible with the data.",
         "C": "A hazard ratio compares event rates over the whole follow-up; it is not a ratio of survival times. Median survival is read from the survival curve at the point where 50% of patients remain alive, and was not reported.",
         "E": "Because the 95% confidence interval for death (0.55 to 0.89) excludes 1, the p-value must be less than 0.05. A p-value above 0.05 would go with an interval that includes 1, as for stroke."
@@ -777,7 +777,7 @@
       },
       {
         "id": "C",
-        "text": "Treat the infection and keep the visit confidential from her parents"
+        "text": "Treat the infection and keep the visit confidential"
       },
       {
         "id": "D",
@@ -1005,11 +1005,11 @@
     "choices": [
       {
         "id": "A",
-        "text": "\"Try not to worry. Most women with this cancer do very well.\""
+        "text": "\"Try not to worry. Most women with this type of cancer do very well these days.\""
       },
       {
         "id": "B",
-        "text": "\"I can see this is very hard to hear. Take the time you need; I am here.\""
+        "text": "\"I can see this is very hard to hear. Take the time you need.\""
       },
       {
         "id": "C",
@@ -1060,11 +1060,11 @@
     "choices": [
       {
         "id": "A",
-        "text": "\"Why have you not been taking the medication I prescribed?\""
+        "text": "\"Why have you not been taking the medication that I prescribed for you?\""
       },
       {
         "id": "B",
-        "text": "\"If you keep missing your pills, you are going to have a stroke.\""
+        "text": "\"If you keep missing your pills, you are going to end up having a stroke.\""
       },
       {
         "id": "C",
@@ -1127,7 +1127,7 @@
       },
       {
         "id": "D",
-        "text": "Conduct the visit with the professional interpreter service"
+        "text": "Conduct the visit with the interpreter service"
       },
       {
         "id": "E",
@@ -1170,7 +1170,7 @@
     "choices": [
       {
         "id": "A",
-        "text": "Ask the patient how much he wants to know and who should make decisions"
+        "text": "Ask the patient how much he wants to know and whom to involve"
       },
       {
         "id": "B",
