@@ -7,10 +7,12 @@
  * - Time only runs while the page is visible and the test is active (not paused, not on a break).
  * - Highlights are stored per question as [{ p: paragraph index, s: start, e: end }] character offsets
  *   (stem paragraphs are numbered from 0; the lead-in question is the last paragraph).
- * - Two small keys are kept outside the store API (same tbq.v1. prefix, so "reset all" clears them):
- *     tbq.v1.ui.exam    { hideTimer, hidePace }
- *     tbq.v1.ui.marks   { <sessionId>: { <qid>: { s: [struck], h: [highlights] } } }  (a finished session
- *                       is stored compact by the store, so this keeps strikes/highlights for review)
+ * - Nothing is kept outside the store. "Hide timer" / "pace indicator" are the store settings showTimer /
+ *   showPace; strikes and highlights of a finished test are read from the stored session. Two keys written
+ *   by an earlier build are still read once: tbq.v1.ui.exam ({ hideTimer, hidePace }, moved into settings
+ *   and removed) and tbq.v1.ui.marks ({ sessionId: { qid: { s, h } } }, a read-only fallback for tests
+ *   finished before the store kept the marks).
+ * - TBQ.examShortcuts is the one list of keyboard shortcuts: the in-test help and the Help view render it.
  */
 (function () {
   "use strict";
@@ -25,22 +27,48 @@
   var seq = 0;
 
   /* ───────────────────────── small helpers ───────────────────────── */
-  function lsGet(key) { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch (e) { return {}; } }
-  function lsSet(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) { /* optional data */ } }
-  function pref(k, v) { var p = lsGet(PREF_KEY); if (arguments.length > 1) { p[k] = v; lsSet(PREF_KEY, p); } return p[k]; }
-  function saveMarks(ses) {
-    var all = lsGet(MARK_KEY), m = {}, any = false;
-    ses.qids.forEach(function (qid) {
-      var it = ses.items[qid];
-      if (it && ((it.struck && it.struck.length) || (it.highlights && it.highlights.length))) { m[qid] = { s: it.struck || [], h: it.highlights || [] }; any = true; }
-    });
-    if (any) all[ses.id] = m; else delete all[ses.id];
-    var live = {};
-    try { S.listSessions().forEach(function (x) { live[x.id] = 1; }); } catch (e) { live = null; }
-    if (live) Object.keys(all).forEach(function (id) { if (!live[id] && id !== ses.id) delete all[id]; });
-    lsSet(MARK_KEY, all);
+  function lsGet(key) { try { var v = JSON.parse(localStorage.getItem(key)); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } }
+  // One-time move of the old private preference key into store settings (so it is part of backups).
+  function migratePrefs() {
+    var raw = null;
+    try { raw = localStorage.getItem(PREF_KEY); } catch (e) { return; }
+    if (raw === null) return;
+    var old = lsGet(PREF_KEY), patch = {};
+    if (old.hideTimer === true) patch.showTimer = false;
+    if (old.hidePace === true) patch.showPace = false;
+    try { if (Object.keys(patch).length) S.setSettings(patch); localStorage.removeItem(PREF_KEY); } catch (e) { /* try again next time */ }
   }
-  function marksFor(sid, qid) { var m = lsGet(MARK_KEY)[sid]; return (m && m[qid]) || { s: [], h: [] }; }
+  function setPref(k, v) { var p = {}; p[k] = v; try { return S.setSettings(p); } catch (e) { return { ok: false }; } }
+  // Strikes and highlights for review: from the finished session; else from the old snapshot key.
+  function marksFor(ses, sid, qid) {
+    var it = ses && ses.items && ses.items[qid];
+    if (it && ((it.struck && it.struck.length) || (it.highlights && it.highlights.length))) return { s: it.struck || [], h: it.highlights || [] };
+    var m = lsGet(MARK_KEY)[sid], o = m && m[qid];
+    return { s: o && Array.isArray(o.s) ? o.s : [], h: o && Array.isArray(o.h) ? o.h : [] };
+  }
+
+  /* The keyboard shortcuts of the test screen, in one place. scope: "test" | "review".
+     tutor / timed: the row differs by mode (the in-test help shows the one that applies). */
+  var SHORTCUTS = [
+    { keys: "A to H, or 1 to 8", action: "Choose an answer (press again to clear it)", scope: "test" },
+    { keys: "Shift + letter", action: "Strike an answer out (press again to undo)", scope: "test" },
+    { keys: "S", action: "Strike mode on or off", scope: "test" },
+    { keys: "Enter", action: "Submit the answer, then go to the next question", scope: "test", mode: "tutor" },
+    { keys: "Enter", action: "Next question", scope: "test", mode: "timed" },
+    { keys: "1 to 3", action: "Answer the confidence question, when it is shown", scope: "test", mode: "tutor" },
+    { keys: "N / P", action: "Next / previous question", scope: "test" },
+    { keys: "F or Alt + F", action: "Flag the question (F alone works only when F is not an answer choice)", scope: "test" },
+    { keys: "G or Alt + G", action: "Question navigator (G alone works only when G is not an answer choice)", scope: "test" },
+    { keys: "H", action: "Highlight the selected text (only when H is not an answer choice)", scope: "test" },
+    { keys: "T", action: "Note", scope: "test" },
+    { keys: "L", action: "Lab values", scope: "test" },
+    { keys: "K or Alt + C", action: "Calculator", scope: "test" },
+    { keys: "?", action: "Help", scope: "test" },
+    { keys: "Esc", action: "Close a panel, or leave strike mode", scope: "test" },
+    { keys: "N or →", action: "Next question", scope: "review" },
+    { keys: "P or ←", action: "Previous question", scope: "review" }
+  ];
+  TBQ.examShortcuts = SHORTCUTS;
 
   // Storage health: any store result with persisted:false turns the banner on; a later good tick turns it off.
   var saveBad = false, saveSubs = [];
@@ -431,7 +459,8 @@
     var breakLeft = isExam ? ses.exam.breakRemainingMs : 0;
     var ended = false, state = "question", strikeMode = false, pendingSel = null, confOpen = false, qv = null, qst = null, warned = {};
     var opened = [], cleanups = [];
-    var hideTimer = !!pref("hideTimer"), hidePace = !!pref("hidePace");
+    migratePrefs(); set = settings();
+    var hideTimer = set.showTimer === false, hidePace = set.showPace === false;
     if (limit != null) { if (remaining <= 300000) warned[5] = 1; if (remaining <= 60000) warned[1] = 1; }
 
     function blk() { return isExam ? ses.exam.blocks[ses.exam.blockIndex] : { start: 0, end: ses.qids.length }; }
@@ -480,6 +509,15 @@
     var bottom = el("footer.tbx-bottom", null, prevBtn, endBtn, el("span.tbx-top__gap"), submitBtn, nextBtn);
     var shell = el("div.tbx", { dataset: { state: "question", mode: ses.mode } }, top, el("div.tbx-warnslot", null, warn.el), main, hlBtn, bottom);
     root.appendChild(shell);
+    // Tell the shell how tall the pinned bottom bar is, so toasts and the consent banner sit above it.
+    (function () {
+      var html = doc.documentElement, ro = null, last = -1;
+      function measure() { var h = Math.ceil(bottom.getBoundingClientRect().height) || 0; if (h !== last) { last = h; html.style.setProperty("--tbq-viewbar", h + "px"); } }
+      measure();
+      if (window.ResizeObserver) { ro = new ResizeObserver(measure); ro.observe(bottom); }
+      window.addEventListener("resize", measure);
+      cleanups.push(function () { if (ro) ro.disconnect(); window.removeEventListener("resize", measure); html.style.removeProperty("--tbq-viewbar"); });
+    })();
 
     /* ── clock ── */
     var lastT = Date.now(), lastSave = Date.now(), shownTime = "", shownPace = "";
@@ -543,7 +581,7 @@
     cleanups.push(function () { clearInterval(timerId); doc.removeEventListener("visibilitychange", onHide); window.removeEventListener("pagehide", flush); });
     function toggleTimer() {
       if (state === "break") return;
-      hideTimer = !hideTimer; pref("hideTimer", hideTimer);
+      hideTimer = !hideTimer; setPref("showTimer", !hideTimer);
       labelTimer(); drawClock();
       say(hideTimer ? "Timer hidden." : "Timer shown.");
     }
@@ -798,7 +836,7 @@
         item2("calculator", "Calculator", function () { modal(openCalc()); }),
         q ? item2("list", "Question navigator", openNav) : null,
         q ? item2("clock", hideTimer ? "Show timer" : "Hide timer", toggleTimer) : null,
-        q ? item2("chart", hidePace ? "Show pace" : "Hide pace", function () { hidePace = !hidePace; pref("hidePace", hidePace); drawClock(); say(hidePace ? "Pace indicator off." : "Pace indicator on."); }) : null,
+        q ? item2("chart", hidePace ? "Show pace" : "Hide pace", function () { hidePace = !hidePace; setPref("showPace", !hidePace); drawClock(); say(hidePace ? "Pace indicator off." : "Pace indicator on."); }) : null,
         el("div.tbx-sheet__font", { role: "group", "aria-label": "Text size" }, el("span", null, "Text size"),
           btn("tbq-btn tbq-btn--secondary tbq-btn--sm", "A−", function () { sizeEl.textContent = Math.round(fontStep(-0.1) * 100) + "%"; }, { "aria-label": "Smaller text" }), sizeEl,
           btn("tbq-btn tbq-btn--secondary tbq-btn--sm", "A+", function () { sizeEl.textContent = Math.round(fontStep(0.1) * 100) + "%"; }, { "aria-label": "Larger text" })),
@@ -808,9 +846,7 @@
       m = modal(ui.modal({ title: "Tools", body: body, actions: [{ label: "Close", kind: "secondary" }] }));
     }
     function openHelp() {
-      var rows = [["A to H, or 1 to 8", "Choose an answer (press again to clear it)"], ["Shift + letter", "Strike an answer out"], ["S", "Strike mode on or off"],
-        ["Enter", tutor ? "Submit, then next question" : "Next question"], ["N / P", "Next / previous question"], ["F", "Flag the question"], ["H", "Highlight the selected text"],
-        ["T", "Note"], ["L", "Lab values"], ["C or K", "Calculator (K always works; C only when C is not an answer choice)"], ["G", "Question navigator"], ["?", "This help"], ["Esc", "Close a panel, or leave strike mode"]];
+      var rows = SHORTCUTS.filter(function (r) { return r.scope === "test" && (!r.mode || (r.mode === "tutor") === tutor); }).map(function (r) { return [r.keys, r.action]; });
       var body = el("div.tbq-stack", null,
         el("p", null, "Your answers are saved on this device every time you change them. If the page reloads, the test opens on the same question with the same time left."),
         el("ul", null,
@@ -864,7 +900,7 @@
       panel([h,
         timedOut ? ui.banner("info", "Time ran out for block " + k + ". Your answers were saved.") : null,
         el("p", null, "Block " + k + " of " + x.blocks.length + " is finished and closed. It cannot be reopened."),
-        el("p.tbq-muted", null, "Your break time is one shared pool for the whole test. It counts down only while this screen is open. On the real exam, a break that runs past the pool is taken from your test time."),
+        el("p.tbq-muted", null, "Your break time is one shared pool for the whole test. It counts down only while this screen is open. USMLE announcements say that on the real exam a break that runs past the pool is taken from your test time; confirm at usmle.org."),
         el("div.tbq-row", null, startBtn),
         el("div.tbq-table-wrap", null, el("table.tbq-table", null, el("caption", null, "Blocks in this test"),
           el("thead", null, el("tr", null, el("th", { scope: "col" }, "Block"), el("th", { scope: "col" }, "Questions"), el("th", { scope: "col" }, "Time"), el("th", { scope: "col" }, "Status"))),
@@ -894,7 +930,6 @@
         }
       }
       ses.items = items;
-      saveMarks(ses);
       var f = track(S.finishSession(sid));
       if (!f.ok && !f.results) { ui.toast(f.message || "The test could not be finished. Try again.", { kind: "error" }); return; }
       ended = true;
@@ -991,7 +1026,7 @@
   }
   function breakdown(title, rows) {
     return el("div.tbq-table-wrap", null, el("table.tbq-table.tbx-break", null, el("caption", null, title),
-      el("thead", null, el("tr", null, el("th", { scope: "col" }, "Area"), el("th.tbq-num", { scope: "col" }, "Correct"), el("th", { scope: "col" }, "Share"))),
+      el("thead", null, el("tr", null, el("th", { scope: "col" }, "Area"), el("th.tbq-num", { scope: "col" }, "Correct"), el("th", { scope: "col" }, "Percent correct"))),
       el("tbody", null, rows.map(function (r) {
         var pct = Math.round((r.accuracy || 0) * 100);
         return el("tr", null, el("th", { scope: "row" }, r.label), el("td.tbq-num", null, r.correct + " of " + r.n),
@@ -999,21 +1034,11 @@
       }))));
   }
   function retakeIncorrect(res, ctx) {
-    var missed = res.items.filter(function (it) { return it.selected != null && !it.correct; }), qs = missed.map(function (it) { return S.getQuestion(it.qid); }).filter(Boolean);
-    if (!qs.length) return;
-    function uniq(k) { var o = {}; qs.forEach(function (q) { o[q[k]] = 1; }); return Object.keys(o); }
-    var f = { systems: uniq("system"), disciplines: uniq("discipline"), difficulty: uniq("difficulty").map(Number), pool: "incorrect", mode: "tutor", label: "Retake · missed questions" };
-    var steps = uniq("step");
-    if (steps.length === 1) f.step = steps[0];
-    if (qs.every(function (q) { return q.tags && q.tags.length; })) { var t = {}; qs.forEach(function (q) { q.tags.forEach(function (x) { t[x] = 1; }); }); f.tags = Object.keys(t); }
-    var pool = S.counts(f).incorrect;
-    f.count = pool <= Math.max(qs.length + 10, qs.length * 2) ? Math.max(pool, 1) : qs.length;
-    var r = track(S.createSession(f));
+    // the same set as the "Incorrect" filter on the results page: wrong answers and unanswered questions
+    var ids = res.items.filter(function (it) { return !it.correct; }).map(function (it) { return it.qid; });
+    if (!ids.length) return;
+    var r = track(S.createSession({ qids: ids, mode: "tutor", label: "Retake · " + plural(ids.length, "missed question") }));
     if (!r.session) { ui.toast(r.message || "A new test could not be created.", { kind: "warning" }); return; }
-    var mine = {}, hit = 0;
-    qs.forEach(function (q) { mine[q.id] = 1; });
-    r.session.qids.forEach(function (id) { if (mine[id]) hit++; });
-    if (hit < qs.length || r.session.qids.length > qs.length) ui.toast("This test is drawn from your incorrect questions in the same topics: " + hit + " of " + r.session.qids.length + " are from the test you just reviewed.", { timeout: 9000 });
     ctx.go("/exam/" + r.session.id);
   }
   function renderResults(root, params, ctx) {
@@ -1021,7 +1046,7 @@
     var sid = params.args[0], res = sid ? S.getResults(sid) : null;
     if (!res) { unfinished(root, ctx, sid); return; }
     var ses = S.getSession(sid) || {}, set = settings(), page = el("div.tbq-page.tbq-stack.tbq-stack--lg");
-    var pct = ui.fmtPct(res.accuracy), iv = res.interval, wrongN = res.items.filter(function (it) { return it.selected != null && !it.correct; }).length;
+    var pct = ui.fmtPct(res.accuracy), iv = res.interval, wrongN = res.items.filter(function (it) { return !it.correct; }).length;
     var warn = saveBanner();
     page.appendChild(warn.el);
     page.appendChild(el("div.tbq-stack.tbq-stack--sm", null,
@@ -1081,7 +1106,7 @@
     if (!rated.length) conf.appendChild(el("p.tbq-muted", null, "You did not rate your confidence in this test. Rating it shows where you are sure but wrong, which is the most useful thing to review."));
     else {
       conf.appendChild(el("div.tbq-table-wrap", null, el("table.tbq-table", null, el("caption", null, "How your confidence matched your answers"),
-        el("thead", null, el("tr", null, el("th", { scope: "col" }, "You said"), el("th.tbq-num", { scope: "col" }, "Correct"), el("th.tbq-num", { scope: "col" }, "Share"))),
+        el("thead", null, el("tr", null, el("th", { scope: "col" }, "You said"), el("th.tbq-num", { scope: "col" }, "Correct"), el("th.tbq-num", { scope: "col" }, "Percent correct"))),
         el("tbody", null, CONF.map(function (c) {
           var of = rated.filter(function (it) { return it.confidence === c[0]; }), ok = of.filter(function (it) { return it.correct; }).length;
           return el("tr", null, el("th", { scope: "row" }, c[1]), el("td.tbq-num", null, of.length ? ok + " of " + of.length : "–"), el("td.tbq-num", null, of.length ? ui.fmtPct(ok / of.length) : "–"));
@@ -1176,7 +1201,7 @@
       navRow());
     if (!q) page.appendChild(ui.banner("warning", "This question is no longer in the question bank on this device, so it cannot be shown."));
     else {
-      var m = marksFor(sid, q.id);
+      var m = marksFor(S.getSession(sid), sid, q.id);
       page.appendChild(buildQuestion(q, { selected: it.selected, struck: m.s, highlights: m.h, locked: true, reveal: true, answer: it.answer, glossary: false }).el);
       var meta = [];
       if (it.selected == null) meta.push("You did not answer this question.");
@@ -1184,6 +1209,7 @@
       if (it.confidence) meta.push("You said: " + lab("confidence", it.confidence).toLowerCase());
       if (it.changes) meta.push("Answer changed " + (it.changes === 1 ? "once" : it.changes + " times"));
       if (meta.length) page.appendChild(el("p.tbq-small.tbq-muted", null, meta.join(" · ")));
+      page.appendChild(el("h2.tbq-vh", null, "Explanation"));   // keeps the heading order h1 > h2 > h3 for screen readers
       page.appendChild(buildExplanation(q, it.selected));
       page.appendChild(sideTools(q, { cause: it.selected != null && !it.correct }));
     }

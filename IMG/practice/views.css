@@ -130,3 +130,10 @@ fieldset.tbq-field[hidden],.tbq-field[hidden]{display:none}
   .tbqv-cards td[data-label=Practise]{justify-content:flex-start;margin-inline-start:-.8rem}
 }
 [data-view=home] .tbq-grid--3,[data-view=stats] .tbq-grid--3,[data-view=plan] .tbq-grid--3{grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr))}
+
+/* plan: optional timeline, a collapsible card whose title is the summary */
+.tbqv-timeline>summary{display:flex;gap:.5rem;color:inherit;font-size:inherit;min-height:44px}
+.tbqv-timeline>summary::before{content:"";flex:none;width:.5rem;height:.5rem;border-inline-end:2px solid currentColor;border-block-end:2px solid currentColor;transform:rotate(-45deg);margin-inline:.15rem .25rem}
+.tbqv-timeline[open]>summary::before{transform:rotate(45deg)}
+.tbqv-timeline>summary::-webkit-details-marker{display:none}
+.tbqv-timeline>summary h2{margin:0}

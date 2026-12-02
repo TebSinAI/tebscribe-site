@@ -150,11 +150,13 @@ test("taxonomy labels", async () => {
 });
 test("settings: defaults, validation, persistence", async () => {
   const ctx = await fresh(), { store } = ctx;
-  assert.deepEqual(store.getSettings(), { theme: "auto", fontScale: 1, timeMultiplier: 1, secondsPerQuestion: 90, confidencePrompt: true, showGlossary: true, units: "us", dailyGoal: 20, keyboardShortcuts: true, reducedMotion: "auto" });
-  const r = store.setSettings({ theme: "dark", fontScale: 9, timeMultiplier: 1.5, units: "si", bogus: 1 });
+  assert.deepEqual(store.getSettings(), { theme: "auto", fontScale: 1, timeMultiplier: 1, secondsPerQuestion: 90, confidencePrompt: true, showGlossary: true, units: "us", dailyGoal: 20, keyboardShortcuts: true, reducedMotion: "auto", showTimer: true, showPace: true });
+  const r = store.setSettings({ theme: "dark", fontScale: 9, timeMultiplier: 1.5, units: "si", bogus: 1, showTimer: false, showPace: "no" });
   assert.equal(r.ok, true);
-  assert.deepEqual(r.rejected.sort(), ["bogus", "fontScale"]);
+  assert.deepEqual(r.rejected.sort(), ["bogus", "fontScale", "showPace"]);
   const again = (await reopen(ctx)).store.getSettings();
+  assert.equal(again.showTimer, false, "hide-timer preference is a stored setting"); assert.equal(again.showPace, true);
+  assert.equal(store.exportAll().data.settings.showTimer, false, "and is part of a backup");
   assert.equal(again.theme, "dark"); assert.equal(again.fontScale, 1); assert.equal(again.timeMultiplier, 1.5); assert.equal(again.units, "si");
 });
 test("createSession: filters, modes, seeded and interleaved selection", async () => {
@@ -346,13 +348,58 @@ test("scoring: omitted counts against the session but is not written to history"
   // finished sessions are stored compact, and results can be rebuilt after a reload
   const raw = JSON.parse(ctx.storage.getItem("tbq.v1.session." + session.id));
   assert.equal(raw.status, "finished");
-  assert.ok(!("struck" in raw.items[session.qids[0]]) && !("highlights" in raw.items[session.qids[0]]));
+  assert.ok(!("struck" in raw.items[session.qids[0]]) && !("highlights" in raw.items[session.qids[0]]) && !("submitted" in raw.items[session.qids[0]]), "empty marks are not stored");
   assert.equal(ctx.storage.getItem("tbq.v1.session." + session.id + ".bak"), null);
   const again = (await reopen(ctx)).store;
   assert.deepEqual(again.getResults(session.id), results);
   assert.equal(again.activeSession(), null);
   const row = again.listSessions()[0];
   assert.deepEqual({ status: row.status, count: row.count, answered: row.answered, correct: row.correct, accuracy: row.accuracy }, { status: "finished", count: 10, answered: 8, correct: 5, accuracy: 0.5 });
+});
+test("finished sessions keep the learner's strike-outs and highlights (and so do backups)", async () => {
+  const ctx = await fresh(), { store } = ctx;
+  const c = store.createSession({ step: "step1", count: 3, mode: "timed", seed: 5 }), [a, b, d] = c.session.qids;
+  const hl = [{ part: "stem", start: 3, end: 12 }];
+  assert.equal(store.recordAnswer(c.session.id, a, { selected: store.getQuestion(a).answer, struck: ["B", "D"], highlights: hl }).ok, true);
+  assert.equal(store.recordAnswer(c.session.id, b, { struck: ["C"] }).ok, true);          // marked but never answered
+  assert.equal(store.finishSession(c.session.id).ok, true);
+  const check = (st) => {
+    const s = st.getSession(c.session.id);
+    assert.equal(s.status, "finished");
+    assert.deepEqual(s.items[a].struck, ["B", "D"]); assert.deepEqual(s.items[a].highlights, hl);
+    assert.deepEqual(s.items[b], { struck: ["C"] }, "an omitted question keeps its marks and nothing else");
+    assert.equal(s.items[d], undefined);
+  };
+  check(store);
+  check((await reopen(ctx)).store);
+  const backup = JSON.parse(JSON.stringify(store.exportAll()));
+  const other = await fresh();
+  assert.equal(other.store.importAll(backup).ok, true);
+  check(other.store);
+  assert.equal(other.store.getResults(c.session.id).omitted, 2);
+});
+test("createSession({qids}): explicit ids, order kept, unknown ids dropped", async () => {
+  const { store } = await fresh();
+  const ids = ["fx-a-007", "nope", "fx-a-002", 42, "fx-b-021", "fx-a-002"];
+  let c = store.createSession({ qids: ids, mode: "tutor" });
+  assert.equal(c.ok, true, JSON.stringify(c));
+  assert.deepEqual(c.session.qids, ["fx-a-007", "fx-a-002", "fx-b-021"]);
+  assert.deepEqual({ requested: c.requested, shortfall: c.shortfall, explicit: c.session.opts.explicit, order: c.session.opts.order }, { requested: 3, shortfall: 0, explicit: true, order: "bank" });
+  assert.equal(c.session.key["fx-a-007"], store.getQuestion("fx-a-007").answer);
+  // already-answered questions are still delivered, in the order given
+  play(store, c.session, () => true); store.finishSession(c.session.id);
+  assert.deepEqual(store.createSession({ qids: ids }).session.qids, ["fx-a-007", "fx-a-002", "fx-b-021"]);
+  // count trims, filters narrow, order:"random" shuffles the same set
+  assert.deepEqual(store.createSession({ qids: ids, count: 2 }).session.qids, ["fx-a-007", "fx-a-002"]);
+  assert.deepEqual(store.createSession({ qids: ids, step: "step2ck" }).session.qids, ["fx-b-021"]);
+  const all = fixtureBank().map((q) => q.id), r = store.createSession({ qids: all, order: "random", seed: 3 });
+  assert.equal(r.session.qids.length, 30); assert.deepEqual([...r.session.qids].sort(), [...all].sort()); assert.notDeepEqual(r.session.qids, all);
+  const t = store.createSession({ qids: ids, mode: "timed" });
+  assert.equal(t.session.timer.limitMs, 3 * 90000);
+  assert.equal(store.createSession({ qids: ["nope", "also-nope"] }).error, "no-questions");
+  assert.equal(store.createSession({ qids: [] }).error, "no-questions");
+  assert.equal(store.createSession({ qids: "fx-a-007" }).error, "invalid");
+  assert.equal(store.createSession({ qids: null, step: "step1", count: 4 }).session.qids.length, 4, "null means not given");
 });
 test("first attempt is frozen; repeats are reported separately", async () => {
   const { store, clock: c } = await fresh();
@@ -619,6 +666,70 @@ test("study plan re-spreads the remaining questions without guilt wording", asyn
   assert.equal(store.setPlan(null).ok, true);
   assert.equal((await reopen(ctx)).store.getPlan(), null);
 });
+test("plan messages use the singular for one question; dueScope names what dueToday covers", async () => {
+  const ctx = await fresh(), { store, clock: c } = ctx;
+  assert.equal(store.planStatus().dueScope, null);
+  store.setPlan({ step: "step1", examDate: store.util.addDays(store.util.dayKey(c.now()), 28), daysPerWeek: 7 });
+  let p = store.planStatus();
+  assert.equal(p.suggestedPerDay, 1); assert.equal(p.dueScope, "step1");
+  assert.match(p.message, /About 1 new question per study day/); assert.ok(!/\b1 new questions\b/.test(p.message), p.message);
+  store.setPlan({ examDate: store.util.addDays(store.util.dayKey(c.now()), 7) });
+  assert.match(store.planStatus().message, /About 3 new questions per study day/);
+  store.setPlan({ dailyGoal: 1, examDate: store.util.addDays(store.util.dayKey(c.now()), 2) });
+  p = store.planStatus();
+  assert.equal(p.onTrack, false); assert.match(p.message, /about 10 new questions per study day/);
+  assert.match(p.nextAction.label, /^1 mixed timed question$/);
+  // due numbers: a Step 2 CK miss is not counted in a Step 1 plan's dueToday, but is when there is no plan
+  run(store, { step: "step2ck", count: 2, mode: "timed" }, () => false);
+  run(store, { step: "step1", count: 1, mode: "timed" }, () => false);
+  c.addDays(1);
+  assert.equal(store.planStatus().dueToday, 1);
+  store.setPlan(null);
+  p = store.planStatus();
+  assert.deepEqual({ dueToday: p.dueToday, dueScope: p.dueScope }, { dueToday: 3, dueScope: null });
+  assert.equal(store.dueCount({ step: "step2ck" }), 2);
+});
+test("plan: optional USMLE timeline fields are stored, validated and backed up", async () => {
+  const ctx = await fresh(), { store } = ctx;
+  assert.equal(store.setPlan({ step: "step2ck" }).ok, true);
+  assert.deepEqual({ e: store.getPlan().eligibilityEnd, a: store.getPlan().attemptsUsed, n: store.getPlan().timelineNotes }, { e: null, a: null, n: "" });
+  const r = store.setPlan({ eligibilityEnd: "2027-06-30", attemptsUsed: 1, timelineNotes: "Permit arrives in May.\r\n<b>Book early</b>" });
+  assert.equal(r.ok, true, JSON.stringify(r));
+  assert.deepEqual({ step: r.plan.step, e: r.plan.eligibilityEnd, a: r.plan.attemptsUsed, n: r.plan.timelineNotes }, { step: "step2ck", e: "2027-06-30", a: 1, n: "Permit arrives in May.\n<b>Book early</b>" });
+  assert.equal(store.setPlan({ eligibilityEnd: "30/06/2027" }).error, "invalid");
+  assert.equal(store.setPlan({ eligibilityEnd: "2027-02-31" }).error, "invalid");
+  assert.equal(store.setPlan({ examDate: "2027-02-31" }).error, "invalid", "an impossible calendar day is refused, not rolled over");
+  for (const bad of [5, -1, 1.5, "2"]) assert.equal(store.setPlan({ attemptsUsed: bad }).error, "invalid", String(bad));
+  assert.equal(store.getPlan().attemptsUsed, 1, "a refused value changes nothing");
+  assert.equal(store.setPlan({ attemptsUsed: 0 }).plan.attemptsUsed, 0);
+  assert.equal(store.setPlan({ attemptsUsed: 4 }).plan.attemptsUsed, 4);
+  assert.equal(store.setPlan({ timelineNotes: "x".repeat(5000) }).plan.timelineNotes.length, 1000);
+  assert.equal(store.setPlan({ examDate: "2027-03-01" }).plan.eligibilityEnd, "2027-06-30", "other fields keep their value");
+  const st = store.planStatus();
+  assert.equal(st.daysLeft > 0, true);
+  const again = (await reopen(ctx)).store.getPlan();
+  assert.deepEqual({ e: again.eligibilityEnd, a: again.attemptsUsed, n: again.timelineNotes.length }, { e: "2027-06-30", a: 4, n: 1000 });
+  const backup = JSON.parse(JSON.stringify(store.exportAll()));
+  assert.equal(backup.data.plan.eligibilityEnd, "2027-06-30");
+  const other = await fresh();
+  assert.equal(other.store.importAll(backup).ok, true);
+  assert.equal(other.store.getPlan().attemptsUsed, 4);
+  assert.equal(store.setPlan({ eligibilityEnd: null, attemptsUsed: null, timelineNotes: "" }).ok, true);
+  assert.deepEqual({ e: store.getPlan().eligibilityEnd, a: store.getPlan().attemptsUsed, n: store.getPlan().timelineNotes }, { e: null, a: null, n: "" });
+});
+test("activity() is a cheap copy of the per-day answer log", async () => {
+  const ctx = await fresh(), { store, clock: c } = ctx;
+  assert.deepEqual(store.activity(), {});
+  run(store, { step: "step1", count: 3, mode: "timed" }, () => true);
+  c.addDays(2);
+  run(store, { step: "step1", count: 2, mode: "tutor" }, () => false);
+  const d0 = store.util.dayKey(c.now() - 2 * DAY), d2 = store.util.dayKey(c.now());
+  assert.deepEqual(store.activity(), { [d0]: 3, [d2]: 2 });
+  assert.deepEqual(store.activity(), store.exportAll().data.activity);
+  const copy = store.activity(); copy[d2] = 99;
+  assert.equal(store.activity()[d2], 2, "the caller gets a copy");
+  assert.deepEqual((await reopen(ctx)).store.activity(), { [d0]: 3, [d2]: 2 });
+});
 test("export, reset, import round trip", async () => {
   const ctx = await fresh(), { store, clock: c } = ctx;
   store.setSettings({ theme: "dark", dailyGoal: 15 });
@@ -812,6 +923,12 @@ test("custom question sets: accept a valid set, reject HTML and bad keys", async
   assert.equal(store.getQuestion("fx-a-900").system, "endo");
   assert.equal(store.counts().total, 33);
   assert.equal(store.files().filter((f) => f.custom).length, 1);
+  // honest labels: built-in files and steps do not silently absorb imported questions
+  assert.deepEqual(store.files().map((f) => f.count), [12, 8, 10, 0, 3]);
+  const tx = store.taxonomy(), s1 = tx.steps.find((x) => x.id === "step1"), endo = tx.systems.find((x) => x.id === "endo");
+  assert.deepEqual({ count: s1.count, customCount: s1.customCount, builtInCount: s1.builtInCount }, { count: 22, customCount: 2, builtInCount: 20 });
+  assert.deepEqual({ count: endo.count, customCount: endo.customCount, builtInCount: endo.builtInCount }, { count: 2, customCount: 2, builtInCount: 0 });
+  assert.equal(tx.systems.find((x) => x.id === "cardio").customCount, 0);
   const s = store.createSession({ fileId: r.set.fileId, mode: "tutor" });
   assert.deepEqual(s.session.qids, ["fx-a-900", "fx-b-901", "fx-a-902"]);
   // survives a reload and is merged by loadBank

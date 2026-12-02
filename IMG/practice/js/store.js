@@ -63,10 +63,12 @@
  * bank() -> the same object synchronously, or null before loadBank resolved.
  * getQuestion(id) -> question object (shape in docs/usmle-practice/AUTHORING.md) or null.
  * files() -> [{ id, file, title, step, count, custom:boolean }] : manifest files then custom sets. id is what
- *     createSession({fileId}) and the filter's fileId take.
+ *     createSession({fileId}) and the filter's fileId take. count is the number of questions of that file
+ *     itself (a built-in file never includes imported questions; custom sets are their own entries).
  * taxonomy() -> { steps, systems, disciplines, difficulties, confidence, errorCauses, modes, pools }
  *     each a list of { id, label } (systems / disciplines / steps also carry count = questions in the loaded
- *     bank). Labels: cardio "Cardiovascular", ethics "Ethics, communication & patient safety", ...
+ *     bank INCLUDING imported custom sets, customCount = how many of those are imported, builtInCount = the
+ *     rest; say "134 + 3 imported" rather than a bare 137). Labels: cardio "Cardiovascular", ethics "Ethics, communication & patient safety", ...
  * label(kind, id) -> human label; kind is "step"|"system"|"discipline"|"difficulty"|"confidence"|"errorCause"|
  *     "mode"|"pool". Unknown ids come back unchanged.
  * counts(filter) -> { total, used, unused, correct, incorrect, flagged, due }   (zeros before the bank loads)
@@ -78,7 +80,9 @@
  * ============================================================================================================
  * getSettings() -> { theme: "auto"|"light"|"dark", fontScale: 0.9..1.5, timeMultiplier: 1|1.25|1.5|2,
  *     secondsPerQuestion: 30..600 (default 90), confidencePrompt: bool (true), showGlossary: bool (true),
- *     units: "us"|"si", dailyGoal: 1..500 (20), keyboardShortcuts: bool (true), reducedMotion: "auto"|"on"|"off" }
+ *     units: "us"|"si", dailyGoal: 1..500 (20), keyboardShortcuts: bool (true), reducedMotion: "auto"|"on"|"off",
+ *     showTimer: bool (true; false hides the running clock on the test screen, time is still counted and the
+ *     learner is still warned near the end), showPace: bool (true; the "on pace / behind" hint in timed tests) }
  * setSettings(patch) -> { ok, settings, rejected: [keys whose value was invalid and ignored] }
  * resetSettings() -> { ok, settings }
  *
@@ -224,14 +228,26 @@
  *     minNeeded comes from manifest.readiness.minQuestions (default 100). timedShare = share of first attempts
  *     made in timed or exam mode.
  *
+ * activity() -> { "YYYY-MM-DD": answers recorded that local day }      a copy; cheap (no bank, no history scan).
+ *     Only days with at least one answer are present. Use it for calendars / heat maps.
+ *
  * ============================================================================================================
  * 7. STUDY PLAN
  * ============================================================================================================
- * getPlan() -> null | { step, examDate: "YYYY-MM-DD"|null, daysPerWeek: 1..7, dailyGoal: n|null, createdAt }
- * setPlan({ step, examDate, daysPerWeek, dailyGoal }) -> { ok, plan }      setPlan(null) clears it
- * planStatus() -> { hasPlan, step, examDate, daysLeft|null, studyDaysLeft|null, unseen|null, dueToday,
+ * getPlan() -> null | { step, examDate: "YYYY-MM-DD"|null, daysPerWeek: 1..7, dailyGoal: n|null, createdAt,
+ *     eligibilityEnd: "YYYY-MM-DD"|null, attemptsUsed: 0..4|null, timelineNotes: string (plain text, <= 1000) }
+ *     The last three are the learner's own optional record of their USMLE timeline (end of the eligibility
+ *     period, attempts already used for this Step, free notes). They are stored and backed up, nothing more:
+ *     no calculation reads them. Render timelineNotes with textContent.
+ * setPlan({ step, examDate, daysPerWeek, dailyGoal, eligibilityEnd, attemptsUsed, timelineNotes }) -> { ok, plan }
+ *     Send only what changed; other fields keep their value. A malformed examDate / eligibilityEnd or an
+ *     attemptsUsed outside 0..4 is refused with "invalid" (null clears the field). setPlan(null) clears the plan.
+ * planStatus() -> { hasPlan, step, examDate, daysLeft|null, studyDaysLeft|null, unseen|null, dueToday, dueScope,
  *     answeredToday, dailyGoal, suggestedPerDay|null, onTrack: boolean|null,
  *     nextAction: { type: "review"|"new"|"redo"|"done"|"setup", count, pool, mode, label }, message }
+ *     dueToday / unseen cover the plan's Step when the plan names one, otherwise every question on this device
+ *     (both Steps and imported sets). dueScope says which: "step1" | "step2ck" | null (= everything). Label the
+ *     number accordingly; dueCount({step}) gives a per-Step figure.
  *     suggestedPerDay = unseen questions / remaining study days, recomputed every call, so missed days simply
  *     re-spread the rest. Messages are neutral by design.
  *
@@ -319,14 +335,14 @@
   };
   const SETTING_DEFAULTS = {
     theme: "auto", fontScale: 1, timeMultiplier: 1, secondsPerQuestion: 90, confidencePrompt: true, showGlossary: true,
-    units: "us", dailyGoal: 20, keyboardShortcuts: true, reducedMotion: "auto"
+    units: "us", dailyGoal: 20, keyboardShortcuts: true, reducedMotion: "auto", showTimer: true, showPace: true
   };
   const SETTING_CHECKS = {
     theme: (v) => ["auto", "light", "dark"].includes(v),
     fontScale: (v) => isNum(v) && v >= 0.9 && v <= 1.5,
     timeMultiplier: (v) => [1, 1.25, 1.5, 2].includes(v),
     secondsPerQuestion: (v) => isNum(v) && v >= 30 && v <= 600,
-    confidencePrompt: isBool, showGlossary: isBool, keyboardShortcuts: isBool,
+    confidencePrompt: isBool, showGlossary: isBool, keyboardShortcuts: isBool, showTimer: isBool, showPace: isBool,
     units: (v) => v === "us" || v === "si",
     dailyGoal: (v) => Number.isInteger(v) && v >= 1 && v <= 500,
     reducedMotion: (v) => ["auto", "on", "off"].includes(v)
@@ -373,7 +389,13 @@
   function fail(code, message, extra) { return Object.assign({ ok: false, error: code, message: message || MESSAGES[code] || code }, extra || {}); }
 
   function dayKey(ts) { const d = new Date(ts); return d.getFullYear() + "-" + p2(d.getMonth() + 1) + "-" + p2(d.getDate()); }
-  function parseDay(k) { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(k); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
+  // null for anything that is not a real calendar day ("2027-02-31" does not silently become 3 March).
+  function parseDay(k) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(k);
+    if (!m) return null;
+    const d = new Date(+m[1], +m[2] - 1, +m[3]);
+    return d.getFullYear() === +m[1] && d.getMonth() === +m[2] - 1 && d.getDate() === +m[3] ? d : null;
+  }
   function addDays(k, n) { const d = parseDay(k); d.setDate(d.getDate() + n); return dayKey(d.getTime()); }
   function dayDiff(a, b) {
     const x = parseDay(a), y = parseDay(b);
@@ -656,7 +678,11 @@
         examDate: typeof p.examDate === "string" && DAY_RE.test(p.examDate) && parseDay(p.examDate) ? p.examDate : null,
         daysPerWeek: Number.isInteger(p.daysPerWeek) && p.daysPerWeek >= 1 && p.daysPerWeek <= 7 ? p.daysPerWeek : 6,
         dailyGoal: Number.isInteger(p.dailyGoal) && p.dailyGoal >= 1 && p.dailyGoal <= 500 ? p.dailyGoal : null,
-        createdAt: isNum(p.createdAt) ? p.createdAt : now()
+        createdAt: isNum(p.createdAt) ? p.createdAt : now(),
+        // Optional "your USMLE timeline" fields: the learner's own record, never used in any calculation.
+        eligibilityEnd: typeof p.eligibilityEnd === "string" && DAY_RE.test(p.eligibilityEnd) && parseDay(p.eligibilityEnd) ? p.eligibilityEnd : null,
+        attemptsUsed: Number.isInteger(p.attemptsUsed) && p.attemptsUsed >= 0 && p.attemptsUsed <= 4 ? p.attemptsUsed : null,
+        timelineNotes: typeof p.timelineNotes === "string" ? p.timelineNotes.replace(/\r\n?/g, "\n").slice(0, 1000) : ""
       };
     }
     function custom() {
@@ -780,7 +806,10 @@
     function getQuestion(id) { return (bankState && typeof id === "string" && bankState.byId[id]) || null; }
     function files() {
       const out = [], m = bankState && bankState.manifest;
-      if (m && Array.isArray(m.files)) for (const f of m.files) if (isObj(f) && typeof f.file === "string") out.push({ id: f.file, file: f.file, title: f.title || f.file, step: f.step || null, count: isNum(f.count) ? f.count : null, custom: false });
+      const loaded = Object.create(null);
+      if (bankState) for (const q of bankState.questions) { const k = fileOf[q.id]; loaded[k] = (loaded[k] || 0) + 1; }
+      // count = questions really loaded from that file (falls back to the manifest number before the bank is in).
+      if (m && Array.isArray(m.files)) for (const f of m.files) if (isObj(f) && typeof f.file === "string") out.push({ id: f.file, file: f.file, title: f.title || f.file, step: f.step || null, count: bankState ? loaded[f.file] || 0 : isNum(f.count) ? f.count : null, custom: false });
       for (const s of custom().sets) out.push({ id: "custom:" + s.id, file: null, title: s.name, step: null, count: s.questions.length, custom: true });
       return out;
     }
@@ -789,7 +818,11 @@
       const qs = bankState ? bankState.questions : [];
       const list = (kind, ids, field) => ids.map((id) => {
         const o = { id: id, label: label(kind, id) };
-        if (field) o.count = qs.reduce((n, q) => n + (q[field] === id ? 1 : 0), 0);
+        if (field) {
+          o.count = 0; o.customCount = 0;
+          for (const q of qs) if (q[field] === id) { o.count++; if (String(fileOf[q.id]).indexOf("custom:") === 0) o.customCount++; }
+          o.builtInCount = o.count - o.customCount;
+        }
         return o;
       });
       return {
@@ -1389,6 +1422,8 @@
       const cur = plan() || {};
       const next = cleanPlan(Object.assign({ createdAt: cur.createdAt || now() }, cur, p));
       if (own(p, "examDate") && p.examDate && next.examDate !== p.examDate) return fail("invalid", "The exam date should look like 2027-03-15.");
+      if (own(p, "eligibilityEnd") && p.eligibilityEnd && next.eligibilityEnd !== p.eligibilityEnd) return fail("invalid", "The eligibility end date should look like 2027-03-15.");
+      if (own(p, "attemptsUsed") && p.attemptsUsed !== null && p.attemptsUsed !== undefined && next.attemptsUsed !== p.attemptsUsed) return fail("invalid", "Attempts used should be a whole number from 0 to 4.");
       S.plan = next;
       const r = write(K.plan, next, false);
       emit("plan");
@@ -1398,7 +1433,7 @@
       const p = plan(), today = dayKey(now()), t = todayInfo(), step = p ? p.step : null;
       const c = bankState ? counts(step ? { step: step } : null) : null;
       const out = { hasPlan: !!p, step: step, examDate: p ? p.examDate : null, daysLeft: null, studyDaysLeft: null, unseen: c ? c.unused : null,
-        dueToday: bankState ? c.due : dueList(null).length, answeredToday: t.answered, dailyGoal: t.goal, suggestedPerDay: null, onTrack: null, nextAction: null, message: "" };
+        dueToday: bankState ? c.due : dueList(null).length, dueScope: step, answeredToday: t.answered, dailyGoal: t.goal, suggestedPerDay: null, onTrack: null, nextAction: null, message: "" };
       if (p && p.examDate) {
         out.daysLeft = Math.max(0, dayDiff(today, p.examDate));
         out.studyDaysLeft = Math.max(1, Math.round(out.daysLeft * p.daysPerWeek / 7));
@@ -1408,7 +1443,7 @@
       const newCount = c ? Math.min(c.unused, Math.max(1, Math.min(t.remaining || t.goal, Math.max(t.goal, out.suggestedPerDay || 0)))) : 0;
       if (!bankState) out.nextAction = { type: "setup", count: 0, pool: null, mode: null, label: "Load the question bank" };
       else if (out.dueToday > 0) { const n = Math.min(out.dueToday, Math.max(t.goal, 10)); out.nextAction = { type: "review", count: n, pool: "due", mode: "tutor", label: "Review " + plural(n, "due question") }; }
-      else if (t.goalMet && c.unused > 0) out.nextAction = { type: "done", count: Math.min(c.unused, 10), pool: "unused", mode: "timed", label: "Today's goal is met. Optional: " + Math.min(c.unused, 10) + " more mixed, timed" };
+      else if (t.goalMet && c.unused > 0) out.nextAction = { type: "done", count: Math.min(c.unused, 10), pool: "unused", mode: "timed", label: "Today's goal is met. Optional: " + plural(Math.min(c.unused, 10), "more mixed, timed question") };
       else if (c.unused > 0) out.nextAction = { type: "new", count: newCount, pool: "unused", mode: "timed", label: plural(newCount, "mixed timed question") };
       else if (c.incorrect > 0) { const n = Math.min(c.incorrect, t.goal); out.nextAction = { type: "redo", count: n, pool: "incorrect", mode: "tutor", label: "Redo " + plural(n, "question") + " you missed" }; }
       else out.nextAction = { type: "done", count: 0, pool: null, mode: null, label: c.total ? "Every question is done and nothing is due today" : "No questions available yet" };
@@ -1417,8 +1452,8 @@
       else if (out.daysLeft === 0) out.message = "Your exam date is here. Light review only, then rest.";
       else if (out.suggestedPerDay === null) out.message = plural(out.daysLeft, "day") + " to your exam date.";
       else if (!c.unused) out.message = plural(out.daysLeft, "day") + " left and every question has been seen. Reviews and missed questions are the best use of time now.";
-      else if (out.onTrack) out.message = plural(out.daysLeft, "day") + " left. About " + out.suggestedPerDay + " new questions per study day covers everything in time.";
-      else out.message = plural(out.daysLeft, "day") + " left. Covering every remaining question would take about " + out.suggestedPerDay + " new questions per study day; you can raise the goal, move the date or simply prioritise your weaker areas.";
+      else if (out.onTrack) out.message = plural(out.daysLeft, "day") + " left. About " + plural(out.suggestedPerDay, "new question") + " per study day covers everything in time.";
+      else out.message = plural(out.daysLeft, "day") + " left. Covering every remaining question would take about " + plural(out.suggestedPerDay, "new question") + " per study day; you can raise the goal, move the date or simply prioritise your weaker areas.";
       return out;
     }
 
@@ -1626,6 +1661,7 @@
       stats: stats, readiness: readiness,
       // plan
       getPlan: orElse(getPlan, null), setPlan: safe(setPlan), planStatus: planStatus,
+      activity: orElse(() => Object.assign({}, activity()), () => ({})),
       // backup / reset
       exportAll: exportAll, importAll: safe(importAll), resetAll: safe(resetAll), resetHistory: safe(resetHistory),
       // custom sets

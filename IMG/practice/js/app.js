@@ -713,17 +713,19 @@
       whenChromeFull(function () {
         toast("Update available.", { kind: "info", timeout: 0, action: { label: "Reload", onClick: function () {
           reloading = true;
-          if (reg.waiting) reg.waiting.postMessage({ type: "SKIP_WAITING" }); else location.reload();
+          try { if (reg && reg.waiting) { reg.waiting.postMessage({ type: "SKIP_WAITING" }); return; } } catch (e) { /* worker went away: plain reload */ }
+          location.reload();
         } } });
       });
     }
-    function cacheData(worker) {
-      // Hand the worker the question files this first page load already fetched.
-      var urls = [];
+    function cacheData(worker, quiet) {
+      // Hand the worker the question files this first page load already fetched, plus the lab values table,
+      // which is only fetched when a test opens (it must be there for a first test taken offline).
+      var urls = [new URL("data/labs.json", location.href).href];
       try {
         performance.getEntriesByType("resource").forEach(function (r) { if (/\/data\/[^/?#]+\.json(?:[?#]|$)/.test(r.name)) urls.push(r.name); });
       } catch (e) {}
-      var done = function () { whenChromeFull(function () { toast("Ready to use offline.", { kind: "success" }); }); };
+      var done = function () { if (!quiet) whenChromeFull(function () { toast("Ready to use offline.", { kind: "success" }); }); };
       try {
         var ch = new MessageChannel();
         ch.port1.onmessage = done;
@@ -737,12 +739,22 @@
         if (worker.state === "activated" && !hadController) { hadController = true; TBQ.ready.then(function () { cacheData(worker); }); }
       });
     }
-    navigator.serviceWorker.addEventListener("controllerchange", function () { if (reloading) location.reload(); });
-    navigator.serviceWorker.register("sw.js", { scope: "./" }).then(function (reg) {
-      if (reg.waiting && hadController) offerUpdate(reg);
-      watch(reg, reg.installing);
-      reg.addEventListener("updatefound", function () { watch(reg, reg.installing); });
-    }).catch(function (e) { if (window.console) console.warn("[TBQ] offline support is unavailable", e); });
+    function unavailable(e) { if (window.console) console.warn("[TBQ] offline support is unavailable", e); }
+    // Registration can be refused (browser setting, private mode, enterprise policy): it may throw at once,
+    // reject, or resolve with nothing. None of that may break the page.
+    try {
+      navigator.serviceWorker.addEventListener("controllerchange", function () { if (reloading) { reloading = false; location.reload(); } });
+      var pending = navigator.serviceWorker.register("sw.js", { scope: "./" });
+      if (!pending || typeof pending.then !== "function") return;
+      pending.then(function (reg) {
+        if (!reg) return;
+        // Returning visitor: make sure the files an older build did not store are stored now (no message).
+        if (hadController && reg.active) TBQ.ready.then(function () { cacheData(reg.active, true); }).catch(function () {});
+        if (reg.waiting && hadController) offerUpdate(reg);
+        watch(reg, reg.installing);
+        if (typeof reg.addEventListener === "function") reg.addEventListener("updatefound", function () { watch(reg, reg.installing); });
+      }).catch(unavailable);
+    } catch (e) { unavailable(e); }
   }
 
   function boot() {

@@ -41,6 +41,10 @@
     if (plan && plan.step) return plan.step;
     return ids[0];
   }
+  /* "134 + 3 imported": built-in questions and the learner's own imported ones are never added up silently */
+  function countLabel(x) { return x.customCount ? (x.builtInCount ? x.builtInCount + " + " : "") + x.customCount + " imported" : String(x.count); }
+  function importedNote(x) { return x.customCount ? "Includes " + x.customCount + " you imported" : ""; }
+  function perQuestion(step) { var e = examCfg(step); return e && e.blockSize ? Math.round(e.blockSeconds / e.blockSize) : 90; }
   function manifest() { var b = S.bank(); return (b && b.manifest) || {}; }
   function examCfg(step) { var e = manifest().exam; return (e && e[step]) || null; }
   function page(root, mod) { var p = h("div.tbq-page.tbq-stack--lg" + (mod ? ".tbq-page--" + mod : "")); root.appendChild(p); return p; }
@@ -167,9 +171,9 @@
     box.appendChild(a);
     tile("IMG focus", "Ethics, communication, patient safety and biostatistics. " + plural(nImg, "question") + " with explanations as you go (" + img.unused + " of " + img.total + " unused).", nImg,
       "No IMG focus questions for " + stepLabel + " yet.", function () { startTest(ctx, { step: step, mode: "tutor", tags: ["img-focus"], count: nImg, label: "IMG focus" }); });
-    tile("Review due", plural(all.due, "question") + " due today. Spaced review brings back what you are about to forget.", nDue,
-      "Nothing is due today. Questions you answer come back here later.", function () { startTest(ctx, { step: step, mode: "tutor", pool: "due", count: nDue, label: "Review due" }); });
-    tile("Retry my incorrects", plural(all.incorrect, "question") + " you missed last time.", nBad,
+    tile("Review due", plural(all.due, stepLabel + " question") + " due today. Spaced review brings back what you are about to forget.", nDue,
+      "No " + stepLabel + " questions are due today. Questions you answer come back here later.", function () { startTest(ctx, { step: step, mode: "tutor", pool: "due", count: nDue, label: "Review due" }); });
+    tile("Retry my incorrects", plural(all.incorrect, stepLabel + " question") + " you missed last time.", nBad,
       "No missed questions for " + stepLabel + " right now.", function () { startTest(ctx, { step: step, mode: "tutor", pool: "incorrect", count: nBad, label: "Retry incorrects" }); });
     var b1 = S.files().filter(function (f) { return f.id === "step2ck-block1.json"; })[0];
     if (b1) {
@@ -196,7 +200,7 @@
     return h("li.tbqv-item", null, h("div.tbqv-item__main", null, h("div.tbqv-item__title", null, name), h("div.tbq-small.tbq-muted", null, meta), h("div.tbq-small", null, score)), h("div.tbq-row", null, actions));
   }
   function bankLine() {
-    return S.taxonomy().steps.map(function (s) { var c = S.counts({ step: s.id }); return s.label + ": " + plural(c.total, "question") + ", " + c.unused + " unused"; }).join(". ") + ".";
+    return S.taxonomy().steps.map(function (s) { var c = S.counts({ step: s.id }); return s.label + ": " + plural(c.total, "question") + (s.customCount ? " (" + s.customCount + " imported by you)" : "") + ", " + c.unused + " unused"; }).join(". ") + ".";
   }
   function renderHome(root, params, ctx) {
     var st = S.stats(), sessions = S.listSessions(), set = S.getSettings(), step = defaultStep();
@@ -252,26 +256,29 @@
     if (na && na.count > 0 && na.pool) {
       todayCard.appendChild(h("p", null, h("strong", null, "Suggested next: "), na.label + "."));
       actRow.appendChild(btn(na.type === "review" ? "Start review" : "Start", active ? "secondary" : "primary", function () {
-        startTest(ctx, { step: ps.step || step, pool: na.pool, mode: na.mode || "tutor", count: na.count, label: na.type === "review" ? "Review due" : na.type === "redo" ? "Retry incorrects" : undefined });
+        /* a review covers what the number beside it covers: the plan's Step, or everything when there is no plan */
+        startTest(ctx, { step: na.type === "review" ? ps.dueScope || undefined : ps.step || step, pool: na.pool, mode: na.mode || "tutor", count: na.count, label: na.type === "review" ? "Review due" : na.type === "redo" ? "Retry incorrects" : undefined });
       }, "play"));
     } else if (na) todayCard.appendChild(h("p", null, na.label + "."));
     actRow.appendChild(link(ps.hasPlan ? "Study plan" : "Set an exam date", "#/plan", "quiet", "calendar"));
-    todayCard.appendChild(h("p.tbq-small.tbq-muted", null, plural(ps.dueToday, "review") + " due today" + (ps.step ? " for " + S.label("step", ps.step) : "") + ". " + (ps.message || "")));
+    var dueWhere = ps.dueScope ? " for " + S.label("step", ps.dueScope) + " (the exam in your study plan)" : stepIds().length > 1 ? ", counting all exams" : "";
+    todayCard.appendChild(h("p.tbq-small.tbq-muted", null, plural(ps.dueToday, "review") + " due today" + dueWhere + ". " + (ps.message || "")));
     todayCard.appendChild(actRow);
     pg.appendChild(todayCard);
 
     /* quick starts */
     var quickBox = h("div"), quick = h("section.tbq-stack", null, h("h2.tbq-h2", null, "Quick start"));
     function drawQuick() { quickBox.textContent = ""; quickBox.appendChild(quickStarts(ctx, step, set)); }
-    quick.appendChild(seg("Exam", S.taxonomy().steps.map(function (s) { var c = S.counts({ step: s.id }); return { id: s.id, label: s.label + " (" + c.total + ")" }; }), step, function (v) { step = v; savePrefs({ step: v }); drawQuick(); ctx.announce("Quick starts now use " + S.label("step", v) + "."); }));
+    quick.appendChild(seg("Exam", S.taxonomy().steps.map(function (s) { return { id: s.id, label: s.label + " (" + countLabel(s) + ")" }; }), step, function (v) { step = v; savePrefs({ step: v }); drawQuick(); ctx.announce("Quick starts now use " + S.label("step", v) + "."); }));
     quick.appendChild(quickBox);
+    quick.appendChild(small("Block size and time per block follow USMLE announcements. Confirm the current format at usmle.org."));
     quick.appendChild(h("div.tbq-row", null, link("Build your own test", "#/build", "secondary", "plus"), link("Performance", "#/stats", "quiet", "chart")));
     drawQuick();
     pg.appendChild(quick);
 
     /* bank */
     var tiles = h("div.tbq-grid.tbq-grid--3");
-    S.taxonomy().steps.forEach(function (s) { var c = S.counts({ step: s.id }); tiles.appendChild(stat(s.label + " questions", String(c.total), c.unused + " unused · " + c.incorrect + " to retry")); });
+    S.taxonomy().steps.forEach(function (s) { var c = S.counts({ step: s.id }); tiles.appendChild(stat(s.label + " questions", String(c.total), (s.customCount ? importedNote(s) + " · " : "") + c.unused + " unused · " + c.incorrect + " to retry")); });
     pg.appendChild(h("section.tbq-stack", null, h("h2.tbq-h2", null, "In the question bank"), tiles, small(draftNote())));
 
     /* recent tests */
@@ -329,6 +336,17 @@
       /* a set from another exam: follow the set */
       stepIds().forEach(function (id) { if (S.counts({ step: id, fileId: o.fileId }).total > S.counts({ step: o.step, fileId: o.fileId }).total) o.step = id; });
     }
+
+    if (!o.fileId && !q.step && (q.systems || q.disciplines || q.tags)) {
+      /* a "practise this" link without an exam (from the "All" performance view): open the exam that has the most
+         questions for that area, so the area is not silently empty (internal medicine only exists in Step 2 CK) */
+      var areaCount = function (id) { var f = { step: id }; if (o.systems.length) f.systems = o.systems; if (o.disciplines.length) f.disciplines = o.disciplines; if (o.tags.length) f.tags = o.tags; return S.counts(f).total; };
+      stepIds().forEach(function (id) { if (areaCount(id) > areaCount(o.step)) o.step = id; });
+    }
+    /* never keep a filter the page cannot show: drop systems / disciplines that have no questions in this exam */
+    ["systems", "disciplines"].forEach(function (kind) {
+      o[kind] = o[kind].filter(function (id) { var f = { step: o.step }; f[kind] = [id]; return S.counts(f).total > 0; });
+    });
 
     function filter(skip) {
       var f = { step: o.step };
@@ -401,7 +419,7 @@
     tagField.appendChild(h("span.tbq-hint", null, "IMG focus = areas international graduates most often report as weak: ethics, communication, patient safety, the U.S. health system and biostatistics."));
     var diffField = chips("difficulty", "Difficulty", "Any difficulty", function () { return tax.difficulties.map(function (d) { return d.id; }); }, function (id) { return S.label("difficulty", id); });
     function fileOpts() {
-      return [{ id: "", label: "All question sets" }].concat(S.files().filter(function (f) { return f.custom || f.step === o.step; }).map(function (f) { return { id: f.id, label: f.title + (f.custom ? " (your set)" : "") }; }));
+      return [{ id: "", label: "All question sets" }].concat(S.files().filter(function (f) { return f.custom || f.step === o.step; }).map(function (f) { return { id: f.id, label: f.title + " (" + (f.custom ? "your set, " : "") + (f.count || 0) + ")" }; }));
     }
     var fileField = select("Question set", fileOpts(), o.fileId, function (v) { o.fileId = v; change(); }, "Optional. Limit the test to one file, such as Block 1 or a set you imported.");
 
@@ -470,7 +488,7 @@
         presetBtns.forEach(function (pb) { pb.b.disabled = pb.n > avail; pb.b.setAttribute("aria-pressed", state.count === pb.n ? "true" : "false"); });
         countField.hint(avail ? "Up to " + avail + " with these choices." : "");
         text = plural(avail, "question") + " match." + (avail ? " This test: " + plural(state.count, "question") + "." : "");
-        timeNote.textContent = o.mode === "timed" ? mins(state.count * o.spq * o.mult) + " in total: " + o.spq + " seconds per question" + (o.mult !== 1 ? " × " + o.mult : "") + ". The exam allows about 90 seconds per question."
+        timeNote.textContent = o.mode === "timed" ? mins(state.count * o.spq * o.mult) + " in total: " + o.spq + " seconds per question" + (o.mult !== 1 ? " × " + o.mult : "") + ". The exam allows about " + perQuestion(o.step) + " seconds per question (confirm at usmle.org)."
           : "Tutor mode has no clock. Time per question is still recorded so you can see your pace.";
       }
       if (o.mode !== "tutor" && (o.spq !== set.secondsPerQuestion || o.mult !== set.timeMultiplier)) timeNote.textContent += " Your time choices are saved as your new default.";
@@ -483,10 +501,21 @@
     pg.appendChild(card("1. Exam and mode", [stepSeg, modeSeg]));
     pg.appendChild(card("2. Questions", [poolField, sysField, disField, tagField, diffField, fileField]));
     pg.appendChild(card("3. Length and time", [countField, blockField, spqField, multSeg, orderSeg, timeNote]));
-    pg.appendChild(h("div.tbq-card.tbqv-startbar", null, summary, start, reason));
+    var startBar = h("div.tbq-card.tbqv-startbar", null, summary, start, reason);
+    pg.appendChild(startBar);
     change(true);
     summary.textContent = plural(state.available, "question") + " match.";
-    return function () { sayCount.cancel(); };
+    /* the start bar is pinned above the tab bar: tell the shell its height (--tbq-viewbar, see practice.css) so
+       toasts and the site consent banner sit above it instead of covering the Start button */
+    var docEl = document.documentElement, ro = null, lastH = -1;
+    function measureBar() {
+      var pinned = getComputedStyle(startBar).position === "sticky", hh = pinned ? Math.ceil(startBar.getBoundingClientRect().height) + 8 : 0;
+      if (hh !== lastH) { lastH = hh; docEl.style.setProperty("--tbq-viewbar", hh + "px"); }
+    }
+    measureBar();
+    if (window.ResizeObserver) { ro = new ResizeObserver(measureBar); ro.observe(startBar); }
+    window.addEventListener("resize", measureBar);
+    return function () { sayCount.cancel(); if (ro) ro.disconnect(); window.removeEventListener("resize", measureBar); docEl.style.removeProperty("--tbq-viewbar"); };
   }
 
   /* ───────────── stats (performance) ───────────── */
@@ -750,34 +779,64 @@
         S.setPlan(null); ctx.announce("Plan cleared."); ctx.go(params.path);
       });
     });
+    var clearRow = h("div.tbq-row", null, clear), unsaved = small("Nothing is saved until you change something above.");
     pg.appendChild(card("Your plan", [
       seg("Exam", S.taxonomy().steps, o.step, function (v) { o.step = v; save(); }),
       h("div.tbq-field", null, h("label.tbq-label", { for: dateId }, "Exam date"), date, h("span.tbq-hint", { id: "tbqv-date-hint" }, "Optional. Leave it empty if you have not booked yet."), dateErr),
       stepper("Study days per week", o.daysPerWeek, 1, 7, 1, function (v) { o.daysPerWeek = v; save(); }, { unit: "days", hint: "Any days. A rest day each week is a good idea." }),
       stepper("Daily goal", o.dailyGoal, 1, 500, 5, function (v) { o.dailyGoal = v; save(); }, { unit: "questions", hint: "A goal you can keep on a working day is better than a large one you cannot." }),
-      plan ? h("div.tbq-row", null, clear) : small("Nothing is saved until you change something above.")
+      clearRow, unsaved
     ]));
+
+    /* optional: the learner's own record of their USMLE timeline. Stored with the plan; no calculation uses it. */
+    var tl = { eligibilityEnd: (plan && plan.eligibilityEnd) || "", attemptsUsed: plan && plan.attemptsUsed != null ? plan.attemptsUsed : null, timelineNotes: (plan && plan.timelineNotes) || "" };
+    var tlMsg = h("span.tbq-hint", { role: "status" }), tlErr = h("span.tbq-hint.tbq-hint--error", { id: "tbqv-elig-err" });
+    function saveTimeline(patch, msg) {
+      var r = S.setPlan(patch);
+      if (!r.ok) { tlErr.textContent = r.message || "That could not be saved."; return; }
+      tlErr.textContent = ""; tlMsg.textContent = msg;
+      draw();
+      ctx.announce(msg);
+    }
+    var elig = h("input.tbq-input", { type: "date", id: "tbqv-elig", value: tl.eligibilityEnd, "aria-describedby": "tbqv-elig-hint tbqv-elig-err" });
+    elig.addEventListener("change", function () { saveTimeline({ eligibilityEnd: elig.value || null }, elig.value ? "Eligibility end date saved." : "Eligibility end date removed."); });
+    var attempts = select("Attempts already used for this Step", [{ id: "", label: "Not recorded" }].concat([0, 1, 2, 3, 4].map(function (n) { return { id: String(n), label: n + " of 4" }; })),
+      tl.attemptsUsed == null ? "" : String(tl.attemptsUsed), function (v) { saveTimeline({ attemptsUsed: v === "" ? null : Number(v) }, v === "" ? "Attempts removed." : "Attempts saved."); },
+      "Four attempts per Step: confirm current rules at usmle.org.");
+    var notes = h("textarea.tbq-textarea", { id: "tbqv-tlnotes", rows: "3", maxlength: "1000" });
+    notes.value = tl.timelineNotes;
+    notes.addEventListener("change", function () { saveTimeline({ timelineNotes: notes.value }, "Notes saved."); });
+    pg.appendChild(h("section.tbq-card.tbq-card--flat", null, h("details.tbqv-details.tbqv-timeline", { open: !!(tl.eligibilityEnd || tl.attemptsUsed != null || tl.timelineNotes) },
+      h("summary", null, h("h2.tbq-card__title", null, "Your USMLE timeline (optional)")),
+      h("div.tbq-stack", null,
+        small("A place to keep your own dates. The app only stores them: it does not check them and they change nothing else. They are saved with your study plan and in your backup file."),
+        h("div.tbq-field", null, h("label.tbq-label", { for: "tbqv-elig" }, "Eligibility period ends"), elig, h("span.tbq-hint", { id: "tbqv-elig-hint" }, "The last day of the period in which you may take this Step. It is on your scheduling permit."), tlErr),
+        attempts,
+        h("div.tbq-field", null, h("label.tbq-label", { for: "tbqv-tlnotes" }, "Notes"), notes, h("span.tbq-hint", null, "For example: permit received, test centre booked, documents still needed. Up to 1000 characters.")),
+        tlMsg))));
     pg.appendChild(out);
 
     function draw() {
       out.textContent = "";
-      var ps = S.planStatus(), st = S.stats(), cur = S.getSettings(), step = ps.step || o.step, f = { step: step };
+      var ps = S.planStatus(), st = S.stats(), cur = S.getSettings(), step = ps.step || o.step, f = ps.hasPlan && !ps.dueScope ? null : { step: step };
+      clearRow.hidden = !ps.hasPlan; unsaved.hidden = ps.hasPlan;
       var tiles = h("div.tbq-grid.tbq-grid--3");
       if (ps.daysLeft != null) { tiles.appendChild(stat("Days left", String(ps.daysLeft), "Until " + fmtDay(ps.examDate, { day: "numeric", month: "short", year: "numeric" }))); tiles.appendChild(stat("Study days left", String(ps.studyDaysLeft), "At " + plural(o.daysPerWeek, "day") + " a week")); }
       if (ps.suggestedPerDay != null) tiles.appendChild(stat("Suggested per study day", String(ps.suggestedPerDay), "New questions, to see all " + ps.unseen + " unused in time"));
       else if (ps.unseen != null) tiles.appendChild(stat("Unused questions", String(ps.unseen), S.label("step", step)));
-      tiles.appendChild(stat("Reviews due today", String(ps.dueToday), "From spaced review"));
+      tiles.appendChild(stat("Reviews due today", String(ps.dueToday), "From spaced review" + (ps.dueScope ? ", " + S.label("step", ps.dueScope) : stepIds().length > 1 ? ", all exams" : "")));
       tiles.appendChild(stat("Answered today", ps.answeredToday + " of " + ps.dailyGoal, ps.answeredToday >= ps.dailyGoal ? "Today's goal is met" : "Daily goal"));
       var na = ps.nextAction, status = h("section.tbq-card.tbq-card--flat.tbq-stack", null, h("h2.tbq-card__title", null, "Where you are"), tiles, p(ps.message));
       if (ps.onTrack === true) status.appendChild(h("p", null, h("span.tbq-chip.tbq-chip--ok", null, "On track"), " Your daily goal covers the questions that are left."));
       else if (ps.onTrack === false) status.appendChild(h("p", null, h("span.tbq-chip.tbq-chip--accent", null, "Tight"), " The remaining questions need more than your daily goal. You do not have to see every question: mixed blocks and your weaker areas matter more than finishing the bank."));
-      if (na && na.count > 0 && na.pool) status.appendChild(h("div.tbq-row", null, btn(na.label, "primary", function () { startTest(ctx, { step: step, pool: na.pool, mode: na.mode || "tutor", count: na.count }); }, "play")));
+      if (na && na.count > 0 && na.pool) status.appendChild(h("p", null, h("strong", null, "Suggested next: "), na.label + "."));
+      if (na && na.count > 0 && na.pool) status.appendChild(h("div.tbq-row", null, btn(na.type === "review" ? "Start review" : "Start", "primary", function () { startTest(ctx, { step: na.type === "review" ? ps.dueScope || undefined : step, pool: na.pool, mode: na.mode || "tutor", count: na.count }); }, "play")));
       else if (na) status.appendChild(p(na.label + ".", "tbq-muted"));
       out.appendChild(status);
 
       /* week */
       var t = today(), dow = (dayDate(t).getDay() + 6) % 7, act = {};
-      try { act = S.exportAll().data.activity || {}; } catch (e) {}
+      try { act = S.activity() || {}; } catch (e) {}
       var rows = [];
       for (var i = 0; i < 7; i++) {
         var d = S.util.addDays(t, i - dow), isToday = d === t, text;
@@ -817,7 +876,7 @@
     pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Browse questions"), p("Every question in the bank. Search looks at topics and tags only, so answers are not given away.", "tbq-muted")));
     var searchId = "tbqv-search", search = h("input.tbq-input", { type: "search", id: searchId, value: b.q, placeholder: "For example: anemia, consent, screening", autocomplete: "off", enterkeyhint: "search" });
     search.addEventListener("input", ui.debounce(function () { b.q = search.value; b.page = 0; draw(true); }, 200));
-    function opt(first, items) { return [{ id: "", label: first }].concat(items.filter(function (x) { return x.count == null || x.count > 0; }).map(function (x) { return { id: x.id, label: x.label + (x.count != null ? " (" + x.count + ")" : "") }; })); }
+    function opt(first, items) { return [{ id: "", label: first }].concat(items.filter(function (x) { return x.count == null || x.count > 0; }).map(function (x) { return { id: x.id, label: x.label + (x.count != null ? " (" + countLabel(x) + ")" : "") }; })); }
     function sel(label, key, opts) { return select(label, opts, b[key], function (v) { b[key] = v; b.page = 0; draw(true); }); }
     var hide = check("Hide topics of questions I have not answered", b.hide, function (v) { b.hide = v; draw(); });
     pg.appendChild(h("section.tbq-card.tbq-card--flat.tbq-stack", { "aria-label": "Filters" },
@@ -912,13 +971,16 @@
 
     var plan = S.getPlan();
     pg.appendChild(card("Test defaults", [
-      stepper("Time per question", set.secondsPerQuestion, 30, 600, 15, function (v) { put({ secondsPerQuestion: v }); }, { unit: "seconds", hint: "Used for timed tests. The exam allows about 90 seconds per question." }),
+      stepper("Time per question", set.secondsPerQuestion, 30, 600, 15, function (v) { put({ secondsPerQuestion: v }); }, { unit: "seconds", hint: "Used for timed tests. The exam allows about " + perQuestion(defaultStep()) + " seconds per question (confirm at usmle.org)." }),
       seg("Extra time", MULTS.map(function (m) { return { id: m, label: multLabel(m) }; }), set.timeMultiplier, function (v) { put({ timeMultiplier: v }); }, "Extra time: for approved accommodations, or while you build reading speed in English. Applies to timed tests and exam simulations."),
       h("fieldset.tbq-field", null, h("legend", null, "During a test"), h("div.tbq-choices", null,
         check("Ask how sure I am after each answer", set.confidencePrompt, function (v) { put({ confidencePrompt: v }); }),
         check("Explain U.S. terms and abbreviations (glossary)", set.showGlossary, function (v) { put({ showGlossary: v }); }),
-        check("Keyboard shortcuts", set.keyboardShortcuts, function (v) { put({ keyboardShortcuts: v }); }))),
-      seg("Lab units", [{ id: "us", label: "U.S. conventional" }, { id: "si", label: "SI" }], set.units, function (v) { put({ units: v }); }, "The exam uses U.S. conventional units. SI is there if you trained with it; the lab values reference shows the unit you choose first."),
+        check("Show the timer", set.showTimer !== false, function (v) { put({ showTimer: v }, v ? "The timer will be shown." : "The timer will be hidden."); }),
+        check("Show the pace hint under the timer (ahead of pace, on pace, behind pace)", set.showPace !== false, function (v) { put({ showPace: v }); }),
+        check("Keyboard shortcuts", set.keyboardShortcuts, function (v) { put({ keyboardShortcuts: v }); })),
+        h("span.tbq-hint", null, "With the timer hidden, time is still counted and you are still told when 5 minutes and 1 minute are left. You can also switch the timer and the pace hint during a test.")),
+      seg("Lab units", [{ id: "us", label: "U.S. conventional" }, { id: "si", label: "SI" }], set.units, function (v) { put({ units: v }); }, "USMLE questions usually give values in U.S. conventional units (confirm at usmle.org). SI is there if you trained with it; the lab values reference shows the unit you choose first."),
       stepper("Daily goal", set.dailyGoal, 1, 500, 5, function (v) { put({ dailyGoal: v }); }, { unit: "questions", hint: plan && plan.dailyGoal ? "Your study plan has its own daily goal (" + plan.dailyGoal + "), which is used while the plan exists." : "Used for today's progress on the home screen." })
     ]));
 
@@ -1049,6 +1111,22 @@
   }
 
   /* ───────────── help ───────────── */
+  /* The shortcut list belongs to exam.js (TBQ.examShortcuts: [{ keys, action, scope: "test"|"review", mode? }]), which
+     binds the keys. The copy below is only used if that script did not load. */
+  var KEYS_FALLBACK = [
+    { keys: "A to H, or 1 to 8", action: "Choose an answer (press again to clear it)", scope: "test" },
+    { keys: "Enter", action: "Next question (in tutor mode: submit the answer, then next)", scope: "test" },
+    { keys: "N / P", action: "Next / previous question", scope: "test" },
+    { keys: "?", action: "Show every key for the test screen", scope: "test" },
+    { keys: "N or →", action: "Next question", scope: "review" },
+    { keys: "P or ←", action: "Previous question", scope: "review" }
+  ];
+  function keyRows(scope) {
+    var list = Array.isArray(T.examShortcuts) && T.examShortcuts.length ? T.examShortcuts : KEYS_FALLBACK;
+    return list.filter(function (r) { return r.scope === scope; }).map(function (r) {
+      return [r.keys, r.action + (r.mode === "tutor" ? " (tutor mode)" : r.mode === "timed" ? " (timed tests and exam simulations)" : "")];
+    });
+  }
   function renderHelp(root, params, ctx) {
     var pg = page(root, "narrow"), set = S.getSettings(), toc = h("ul.tbqv-toc"), secsBox = h("div.tbq-stack--lg"), want = params.query && params.query.s, target = null;
     pg.appendChild(h("header.tbq-stack--sm", null, h("p.tbq-crumb", null, h("a", { href: "/IMG/" }, "← IMG roadmap")), h("h1.tbq-h1", null, "Help"), p("Short answers about how this practice tool works.", "tbq-muted")));
@@ -1079,8 +1157,9 @@
       p("A timed test of 20 questions here is one block at exam length. The exam simulation uses the same block size, time and break rules, for as many blocks as you choose.")]);
 
     sec("keys", "Keyboard shortcuts", [
-      p("On a computer you can answer and move between questions with the keyboard during a test. Press ? during a test to see the full list for that screen. Shortcuts are " + (set.keyboardShortcuts ? "on" : "off") + " now; you can change this in Settings."),
-      plainTable("Keys during a test", ["Key", "What it does"], [["A to H, or 1 to 8", "Choose an answer"], ["Enter", "Next question (in tutor mode: submit, then next)"], ["N and P", "Next and previous question"], ["F", "Flag the question"], ["T", "Open your note"], ["L", "Lab values"], ["K", "Calculator"], ["G", "Question list"], ["?", "Show all keys for the screen you are on"], ["Esc", "Close a panel or dialog"]], 9),
+      p("On a computer you can answer and move between questions with the keyboard during a test. Press ? during a test to see this list again. Shortcuts are " + (set.keyboardShortcuts ? "on" : "off") + " now; you can change this in Settings."),
+      plainTable("Keys during a test", ["Key", "What it does"], keyRows("test"), 9),
+      plainTable("Keys while you review a finished test", ["Key", "What it does"], keyRows("review"), 9),
       p("Everything also works by touch and by mouse. No part of the app needs a keyboard.")]);
 
     sec("review", "Spaced review", [
@@ -1105,7 +1184,7 @@
     sec("img", "For international graduates", [
       dl([["The IMG focus set", "Questions on ethics, communication, patient safety, the U.S. health system and biostatistics (" + img + " questions now). These are the areas international graduates most often report as weak, because they depend on U.S. practice and law more than on medical science."],
         ["Extra time early is fine", "Reading long vignettes in a second language is slower at first. You can start at 1.25× or 1.5× time and move to 1× as you get faster. The Study plan page shows one way to do this. Aim to practise at standard time for the last weeks."],
-        ["U.S. and SI units", "The exam shows U.S. conventional units, for example glucose in mg/dL. If you trained with SI units, switch the lab units setting to SI while you learn, and back to U.S. units before the exam."],
+        ["U.S. and SI units", "USMLE questions usually give values in U.S. conventional units, for example glucose in mg/dL (confirm at usmle.org). If you trained with SI units, switch the lab units setting to SI while you learn, and back to U.S. units before the exam."],
         ["Terms glossary", "U.S. abbreviations and everyday terms in a question, such as ED, PCP or Medicaid, can be explained in plain words. Turn this on or off in Settings."]]),
       h("p", null, "The exams are one part of the road. The ", h("a", { href: "/IMG/" }, "IMG roadmap"), " covers ECFMG certification, U.S. clinical experience, the Match and visas.")]);
 

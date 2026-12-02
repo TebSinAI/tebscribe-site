@@ -21,6 +21,7 @@
 .tbx-timer__col{display:flex;flex-direction:column;line-height:1.15;min-width:5.2rem}
 .tbx-timer__time{font-size:1.05rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tbx-timer__pace{min-height:.9rem;font-size:.72rem;color:var(--tbq-fg2);white-space:nowrap}
+.tbx-timer__pace:empty{display:none}
 .tbx-timer.is-off .tbx-timer__time{font-size:.85rem;font-weight:650;line-height:1.45}
 .tbx-timer.is-warn{border-color:var(--tbq-warn)}
 .tbx-timer.is-warn .tbx-timer__time{color:var(--tbq-warn)}
@@ -53,16 +54,11 @@
 .tbx-navbtn{padding-inline:.8rem}
 @media (max-width:479px){.tbx-navbtn:not(.tbx-navbtn--label) span{display:none}.tbx-navbtn:not(.tbx-navbtn--label){width:48px;padding-inline:0}.tbx-bottom .tbq-btn{padding-inline:.8rem}.tbx-bottom .tbx-navbtn:not(.tbx-navbtn--label){padding-inline:0}}
 @media (min-width:1100px){.tbx-bottom{padding-inline:1rem}}
-.tbx-hlpill{position:fixed;z-index:45;left:50%;transform:translateX(-50%);bottom:calc(74px + env(safe-area-inset-bottom,0px));box-shadow:var(--tbq-shadow);white-space:nowrap}
+.tbx-hlpill{position:fixed;z-index:45;left:50%;transform:translateX(-50%);bottom:calc(var(--tbq-viewbar,62px) + 12px);box-shadow:var(--tbq-shadow);white-space:nowrap}
 .tbx-panel{display:grid;gap:1rem;justify-items:start;max-width:40rem;margin:1.5rem auto}
 .tbx-panel>.tbq-table-wrap,.tbx-panel>.tbq-banner{justify-self:stretch}
 
-/* the site consent banner and toasts must not cover Previous / Next / Submit */
-html.tbq-chrome-none #tb-consent{bottom:calc(76px + env(safe-area-inset-bottom,0px))!important}
-html.tbq-chrome-none .tbq-toasts{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
-
-/* practice.css parks the skip link at top:-80px; at 320px with large text it wraps, grows taller than that and shows */
-.tbq-skip:not(:focus){transform:translateY(-300%)}
+/* The consent banner and toasts stay clear of this bar: exam.js reports its height as --tbq-viewbar (practice.css). */
 
 /* ---------- question ---------- */
 .tbx-q{font-size:1.0625rem;line-height:1.65}
