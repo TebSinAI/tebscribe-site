@@ -45,9 +45,46 @@ The owner's own block (`step2ck-block1.json`) was not edited in review; see `blo
 - **s1-be-014, s1-be-016** Minors' consent and duty to warn: read the state-variation wording.
 - **s1-be-015** Health care agent vs spouse: "refer to the ethics committee" may be too attractive a distractor.
 
+## 2026-12-02 (second round): 150 more questions (100 Step 3, 50 Step 2 CK)
+
+Same method. All 150 blind answers matched the key.
+
+| File | Blind answers matching key | Items edited | Notable fixes |
+|---|---|---|---|
+| step2ck-medicine-2 | 25/25 | 5 | Osteomyelitis, hyperosmolar fluids and aldosteronism confirmatory-testing wording made accurate |
+| step2ck-mixed-2 | 25/25 | 7 | NSTEMI stem changed so pain resolves (persisting pain made immediate angiography defensible, s2-mx2-013); "intravenous" ciprofloxacin became "systemic" (s2-mx2-012) |
+| step3-acm-ambulatory | 25/25 | 5 | A product that does not exist in the U.S. replaced (s3-amb-011); a bleeding-risk comparison corrected (s3-amb-024) |
+| step3-peds-obgyn-psych-geri | 25/25 | 6 + 1 replaced | Lab values the explanation relied on were missing from the stem (s3-pop-020); s3-pop-022 replaced because it duplicated s3-amb-025 |
+| step3-fip-foundations | 25/25 | 8 | State-law variation stated accurately (s3-fip-017, -019, -024); care settings added; every statistic recomputed and correct |
+| step3-acm-inpatient-emergency | 25/25 | 5 | "Continue usual steroid dose" was a second defensible answer and was replaced (s3-inp-018); anaphylaxis observation time lengthened (s3-inp-025); transfusion guideline claim corrected (s3-inp-022) |
+
+British spellings in these files were changed to U.S. spellings.
+
+### Look at these first (second round)
+
+- **s2-md2-013** Diabetic foot osteomyelitis: MRI is keyed; some would go straight to bone biopsy (not offered).
+- **s2-md2-021** Immune thrombocytopenia at 7,000 with mucosal bleeding: prednisone is keyed; many would add IVIG (not offered).
+- **s2-mx2-013** NSTEMI: a clinical detail in the stem was changed in review.
+- **s2-md2-008, s2-mx2-014** Sit on guidance that is moving (confirmatory testing in primary aldosteronism; early valve replacement in asymptomatic severe aortic stenosis).
+- **s3-amb-009** Adrenal incidentaloma: says metanephrines can be omitted for a lipid-rich adenoma (European guidance); much U.S. teaching tests everyone.
+- **s3-amb-019** Varices, primary prophylaxis: carvedilol is keyed (current AASLD/Baveno); older teaching names propranolol or nadolol.
+- **s3-amb-022** Migraine prevention in a woman who may conceive: amitriptyline is keyed by exclusion.
+- **s3-amb-023, s3-pop-015** Antidepressant partial response (increase dose) vs no response (switch): the conventional rule; some would augment.
+- **s3-amb-001** Primary aldosteronism screening: newer Endocrine Society guidance may be broader than "resistant hypertension".
+- **s3-pop-012** Hot flashes on tamoxifen: the CYP2D6 interaction is standard teaching but debated.
+- **s3-pop-013** Mastitis: antibiotics are keyed; newer breastfeeding-medicine guidance favours conservative care first in milder cases.
+- **s3-inp-018** Perioperative stress-dose steroids: confirm the replaced distractor.
+- **s3-inp-025** Anaphylaxis observation period: confirm against local teaching.
+- **s3-inp-006** Low-risk pulmonary embolism discharged on apixaban: guideline-supported, but some departments admit all.
+- **s3-fip-014** Attorney subpoena and HIPAA: a legal or risk-management glance would help.
+- **s3-fip-017, s3-fip-024** Prescription monitoring and reporting unsafe drivers: state-law wording.
+- **s3-fip-023** Capacity fluctuating with delirium: the stem does not say whether there is a spouse.
+- **Guideline years** in step3-acm-ambulatory were cited from memory by the writer and confirmed from memory by the reviewer; none was looked up.
+
 ## Not covered yet
 
 - No question has an image, audio or video (ECGs, radiographs, histology, heart sounds).
 - No multi-question abstract or drug-advertisement sets (single items describe them in words).
-- Blueprint coverage is uneven at this size: foundational science (8), multisystem (11), renal (13) and endocrine (13) are thin.
+- Blueprint coverage is uneven at this size; Step 1 foundational science (8 questions) is the thinnest area.
+- Step 3 computer-based case simulations (CCS) are not built; the Step 3 set is multiple-choice only.
 - Questions 9, 10, 11, 32, 33 and 34 of the owner's Block 1 were lost in transit and are absent.
