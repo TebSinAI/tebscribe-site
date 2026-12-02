@@ -8,8 +8,10 @@
 <meta name="description" content="This page doesn't exist. Find TebScribe's homepage or product hub — tebIQ, tebChart, and tebDictate." />
 <meta name="robots" content="noindex" />
 <script>
-/* GitHub Pages paths are case-sensitive: /img (any case but /IMG/) is not a file, so land here and forward to /IMG/. */
-(function(){var p=location.pathname;if(/^\/img\/?$/i.test(p)){location.replace("/IMG/"+location.search+location.hash);}
+/* GitHub Pages paths are case-sensitive. Any /img... path (any case) that is not a file lands here: forward it to
+   /IMG/ with the rest of the path lower-cased (everything under IMG/ is lower-case on disk), keeping query and hash.
+   A path that is already /IMG/ + lower case is a real 404 and stays here, so there is no loop. */
+(function(){var p=location.pathname,m=p.match(/^\/img(\/.*)?$/i);if(m){var to="/IMG"+(m[1]||"/").toLowerCase();if(to!==p){location.replace(to+location.search+location.hash);return;}}
 /* Same for /Bellody (any case): forward to the lowercase /bellody/ page. */
 if(/^\/bellody\/?$/i.test(p)){location.replace("/bellody/"+location.search+location.hash);}})();
 </script>
