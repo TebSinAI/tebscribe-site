@@ -36,7 +36,7 @@
  * TBQ.ready                 Promise<bank>, resolves once TBQ.store.loadBank() has succeeded.
  * TBQ.bank                  the bank (after ready).
  * TBQ.applySettings(s)      apply { theme: "auto"|"light"|"dark", fontScale: 0.85..1.5,
- *                           reducedMotion: bool } to the page. Call after saving settings.
+ *                           reducedMotion: true | "on" (else off) } to the page. Call after saving settings.
  *                           (Also applied on a window "tbq:settings" event with detail = settings.)
  *
  * TBQ.ui
@@ -301,7 +301,7 @@
   }
   function setInert(on) {
     Array.prototype.forEach.call(doc.body.children, function (n) {
-      if (n === overlays || n.tagName === "SCRIPT") return;
+      if (n === overlays || n.tagName === "SCRIPT" || n.id === "tb-consent") return; // the consent banner stays usable
       if (on) { if (!n.hasAttribute("inert")) { n.setAttribute("inert", ""); n.setAttribute("data-tbq-inert", ""); } }
       else if (n.hasAttribute("data-tbq-inert")) { n.removeAttribute("inert"); n.removeAttribute("data-tbq-inert"); }
     });
@@ -375,7 +375,7 @@
   doc.addEventListener("focusin", function (e) {
     if (!modals.length) return;
     var top = modals[modals.length - 1];
-    if (!top.box.contains(e.target) && !(toastBox && toastBox.contains(e.target))) { try { top.box.focus({ preventScroll: true }); } catch (err) {} }
+    if (!top.box.contains(e.target) && !(toastBox && toastBox.contains(e.target)) && !(e.target.closest && e.target.closest("#tb-consent"))) { try { top.box.focus({ preventScroll: true }); } catch (err) {} }
   });
 
   function confirmDialog(msg, opts) {
@@ -423,7 +423,7 @@
     var scale = Number(s.fontScale);
     if (isFinite(scale) && scale > 0) html.style.setProperty("--tbq-font-scale", String(Math.min(1.5, Math.max(0.85, scale))));
     else html.style.removeProperty("--tbq-font-scale");
-    if (s.reducedMotion) html.setAttribute("data-tbq-motion", "reduce"); else html.removeAttribute("data-tbq-motion");
+    if (s.reducedMotion === true || s.reducedMotion === "on") html.setAttribute("data-tbq-motion", "reduce"); else html.removeAttribute("data-tbq-motion");
     var meta = doc.querySelector('meta[name="theme-color"]');
     if (meta) {
       var light = theme === "light" || (theme === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches);
@@ -678,12 +678,20 @@
     viewEl.appendChild(skeleton(5));
     announce("Loading questions");
     var p;
-    try { p = Promise.resolve(TBQ.store.loadBank()); } catch (e) { p = Promise.reject(e); }
+    try { p = Promise.resolve(TBQ.store.loadBank(bankTries > 1 ? { force: true } : undefined)); } catch (e) { p = Promise.reject(e); }
     p.then(function (bank) {
       if (bank == null) throw new Error("The question bank came back empty.");
+      // store.js resolves with per-file errors instead of rejecting: no questions at all plus
+      // errors (or no manifest) means nothing usable was loaded.
+      if (!bank.stub && Array.isArray(bank.questions) && !bank.questions.length && ((bank.errors && bank.errors.length) || bank.manifest === null)) {
+        throw new Error((bank.errors || []).slice(0, 5).map(function (e) { return (e.file ? e.file + ": " : "") + (e.message || e); }).join("\n") || "No question files could be read.");
+      }
       TBQ.bank = bank;
       resolveReady(bank);
       startRouter();
+      if (bank.errors && bank.errors.length && bank.manifest) {
+        whenChromeFull(function () { toast("Some question files could not be loaded. The rest are available.", { kind: "warning", timeout: 8000 }); });
+      }
     }).catch(bankError);
   }
   function startRouter() {
@@ -750,6 +758,9 @@
     html.classList.add("tbq-booting");
     buildChrome();
     loadSettings();
+    if (typeof TBQ.store.subscribe === "function") {
+      try { TBQ.store.subscribe(function (e) { if (!e || !e.type || e.type === "settings") loadSettings(); }); } catch (e) {}
+    }
     loadBank();
     registerSW();
   }

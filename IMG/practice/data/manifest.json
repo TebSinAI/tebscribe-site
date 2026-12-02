@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "updated": "2026-12-02",
+  "files": [
+    {
+      "file": "step1-biostats-ethics.json",
+      "count": 25,
+      "step": "step1",
+      "title": "Step 1: biostatistics, ethics"
+    },
+    {
+      "file": "step1-cardio-resp-renal.json",
+      "count": 25,
+      "step": "step1",
+      "title": "Step 1: cardiovascular, respiratory, renal"
+    },
+    {
+      "file": "step1-gi-endo-repro-msk.json",
+      "count": 25,
+      "step": "step1",
+      "title": "Step 1: GI, endocrine, reproductive, musculoskeletal"
+    },
+    {
+      "file": "step1-neuro-heme-foundations.json",
+      "count": 25,
+      "step": "step1",
+      "title": "Step 1: neuro, blood & immune, foundations"
+    },
+    {
+      "file": "step2ck-block1.json",
+      "count": 34,
+      "step": "step2ck",
+      "title": "Step 2 CK: Block 1"
+    },
+    {
+      "file": "step2ck-ethics-biostats-prevention.json",
+      "count": 25,
+      "step": "step2ck",
+      "title": "Step 2 CK: ethics, biostatistics, prevention"
+    },
+    {
+      "file": "step2ck-medicine.json",
+      "count": 25,
+      "step": "step2ck",
+      "title": "Step 2 CK: medicine"
+    },
+    {
+      "file": "step2ck-peds-obgyn-psych.json",
+      "count": 25,
+      "step": "step2ck",
+      "title": "Step 2 CK: pediatrics, OB/GYN, psychiatry"
+    },
+    {
+      "file": "step2ck-surgery-em-neuro.json",
+      "count": 25,
+      "step": "step2ck",
+      "title": "Step 2 CK: surgery, emergency, neuro"
+    }
+  ],
+  "exam": {
+    "step1": {
+      "label": "Step 1",
+      "blocks": 14,
+      "blockSize": 20,
+      "blockSeconds": 1800,
+      "breakSeconds": 3300,
+      "note": "Reflects the 2026 test-delivery change as reported in usmle.org search results: 30-minute blocks of up to 20 items, 14 blocks (up to 280 items) and 55 minutes of break time. We could not open usmle.org directly to confirm, so check the current USMLE bulletin before relying on these numbers."
+    },
+    "step2ck": {
+      "label": "Step 2 CK",
+      "blocks": 16,
+      "blockSize": 20,
+      "blockSeconds": 1800,
+      "breakSeconds": 3300,
+      "note": "Reflects the 2026 test-delivery change as reported in usmle.org search results: 30-minute blocks of up to 20 items, 16 blocks (up to about 316 items) and 55 minutes of break time. We could not open usmle.org directly to confirm, so check the current USMLE bulletin before relying on these numbers."
+    }
+  },
+  "readiness": {
+    "minQuestions": 100
+  },
+  "blueprint": {
+    "step1": {
+      "approximate": true,
+      "source": "https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications",
+      "note": "Approximate mapping of the official system weight ranges (percent of the exam) onto this site's system ids. Ranges overlap and do not sum to 100. The foundational-science range is from memory of the official General Principles row and should be re-checked.",
+      "areas": [
+        {
+          "label": "Foundational science (general principles)",
+          "systems": [
+            "general"
+          ],
+          "min": 12,
+          "max": 16,
+          "unverified": true
+        },
+        {
+          "label": "Blood & immune",
+          "systems": [
+            "immune-heme"
+          ],
+          "min": 9,
+          "max": 13
+        },
+        {
+          "label": "Behavioral health & nervous system",
+          "systems": [
+            "neuro-psych"
+          ],
+          "min": 10,
+          "max": 14
+        },
+        {
+          "label": "Musculoskeletal & skin",
+          "systems": [
+            "msk-skin"
+          ],
+          "min": 8,
+          "max": 12
+        },
+        {
+          "label": "Cardiovascular",
+          "systems": [
+            "cardio"
+          ],
+          "min": 7,
+          "max": 11
+        },
+        {
+          "label": "Respiratory & renal/urinary",
+          "systems": [
+            "resp",
+            "renal"
+          ],
+          "min": 11,
+          "max": 15
+        },
+        {
+          "label": "Gastrointestinal",
+          "systems": [
+            "gi"
+          ],
+          "min": 6,
+          "max": 10
+        },
+        {
+          "label": "Reproductive & endocrine",
+          "systems": [
+            "repro",
+            "endo"
+          ],
+          "min": 12,
+          "max": 16
+        },
+        {
+          "label": "Multisystem processes & disorders",
+          "systems": [
+            "multisystem"
+          ],
+          "min": 8,
+          "max": 12
+        },
+        {
+          "label": "Biostatistics & epidemiology",
+          "systems": [
+            "biostats"
+          ],
+          "min": 4,
+          "max": 6
+        },
+        {
+          "label": "Social sciences: communication & ethics",
+          "systems": [
+            "ethics"
+          ],
+          "min": 6,
+          "max": 9
+        }
+      ]
+    },
+    "step2ck": {
+      "approximate": true,
+      "source": "https://www.usmle.org/exam-resources/step-2-ck-materials/step-2-ck-content-outline-specifications",
+      "note": "Approximate mapping of the official system weight ranges (percent of the exam) onto this site's system ids. Ranges overlap and do not sum to 100. This site files pregnancy under the reproductive system, so the official renal/urinary/reproductive range (7-13) and the pregnancy range (3-7) are combined into one area. Foundational-science questions have no separate area here.",
+      "areas": [
+        {
+          "label": "Social sciences: ethics, communication & patient safety",
+          "systems": [
+            "ethics"
+          ],
+          "min": 10,
+          "max": 15
+        },
+        {
+          "label": "Biostatistics & epidemiology",
+          "systems": [
+            "biostats"
+          ],
+          "min": 3,
+          "max": 5
+        },
+        {
+          "label": "Cardiovascular",
+          "systems": [
+            "cardio"
+          ],
+          "min": 6,
+          "max": 12
+        },
+        {
+          "label": "Respiratory",
+          "systems": [
+            "resp"
+          ],
+          "min": 5,
+          "max": 10
+        },
+        {
+          "label": "Gastrointestinal",
+          "systems": [
+            "gi"
+          ],
+          "min": 5,
+          "max": 10
+        },
+        {
+          "label": "Musculoskeletal & skin",
+          "systems": [
+            "msk-skin"
+          ],
+          "min": 6,
+          "max": 12
+        },
+        {
+          "label": "Endocrine",
+          "systems": [
+            "endo"
+          ],
+          "min": 3,
+          "max": 7
+        },
+        {
+          "label": "Multisystem processes & disorders",
+          "systems": [
+            "multisystem"
+          ],
+          "min": 4,
+          "max": 8
+        },
+        {
+          "label": "Blood & immune",
+          "systems": [
+            "immune-heme"
+          ],
+          "min": 5,
+          "max": 10
+        },
+        {
+          "label": "Nervous system & behavioral health",
+          "systems": [
+            "neuro-psych"
+          ],
+          "min": 10,
+          "max": 20
+        },
+        {
+          "label": "Renal, urinary & reproductive, with pregnancy",
+          "systems": [
+            "renal",
+            "repro"
+          ],
+          "min": 10,
+          "max": 20,
+          "components": [
+            {
+              "label": "Renal/urinary & reproductive",
+              "min": 7,
+              "max": 13
+            },
+            {
+              "label": "Pregnancy, childbirth & puerperium",
+              "min": 3,
+              "max": 7
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
