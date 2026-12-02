@@ -180,7 +180,7 @@ html[data-tbq-motion=reduce] *,html[data-tbq-motion=reduce] *::before,html[data-
 html.tbq-booting .tbq-nav{display:none}
 @media (max-width:479px){.tbq-head{gap:.25rem .5rem}.tbq-head__links{gap:0}.tbq-head__help span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.tbq-head__help{min-width:44px;justify-content:center}}
 /* the site consent banner (tb-consent.js) sits above the phone tab bar instead of covering it */
-#tb-consent{bottom:calc(var(--tbq-bottom) + 12px + env(safe-area-inset-bottom,0px))!important}
+#tb-consent{bottom:calc(var(--tbq-bottom) + 12px)!important}
 .tbq-view{min-width:0}
 .tbq-view:focus{outline:none}
 .tbq-foot{padding:1.25rem var(--tbq-gutter) 1.5rem;border-block-start:1px solid var(--tbq-line);color:var(--tbq-fg2);font-size:var(--tbq-fs-sm);line-height:1.5}
