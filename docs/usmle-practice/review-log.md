@@ -81,6 +81,28 @@ British spellings in these files were changed to U.S. spellings.
 - **s3-fip-023** Capacity fluctuating with delirium: the stem does not say whether there is a spouse.
 - **Guideline years** in step3-acm-ambulatory were cited from memory by the writer and confirmed from memory by the reviewer; none was looked up.
 
+## 2026-12-02 (third round): high-yield points and memory aids on every question
+
+Every question now has 3-6 high-yield points (`explanation.highYield`); 128 have a memory aid (`explanation.mnemonic`,
+labelled "classic" for widely used mnemonics and "original" for ones written here). Writers were told to add only
+these two fields; a script check confirmed nothing else changed (one spelling fix aside). In the owner's Block 1 his
+text is untouched; the points were written to avoid repeating the claims flagged in `block1-review-notes.md`.
+
+An independent second reader then checked every point and every memory aid: 36 corrections, none to a key or an
+explanation. The ones worth knowing:
+- Swapped timings in the antipsychotic "Rule of 4s" (s1-germ-006): akathisia is about 4 days, parkinsonism about 4 weeks.
+- TCA overdose (s1-nhf-004): QRS 100 ms or more predicts seizures, 160 ms or more ventricular arrhythmias.
+- "Bedwetting arises from N3 sleep" (s1-nhf-006) removed again; enuresis is not stage-specific.
+- A point implying a DNR order rules out emergency surgery (s2-ebp-004) corrected.
+- "Thiamine before glucose" (s2-sen-015) replaced: treat low glucose at once, give thiamine without delaying it.
+- A composite end point wrongly called an internal-validity issue (s3-fip-012) corrected.
+- Asthma admission criteria (s3-inp-008) and the abnormal-uterine-bleeding workup (s2-pop-016) made accurate.
+
+Owner, look at these first: Block 1 q23 (his aspirin rationale has the direction backwards) and q14 (older potassium
+and pH thresholds); the q14 dextrose and q31 severe-feature wording in the new points; s2-med-010 (albumin given
+without the usual criteria in the explanation); s3-amb-012 (COPD survival pearl omits newer evidence); whether to keep
+the "lemon epidural, banana subdural" aid (s2-sen-017), which now carries a note about the unrelated spina bifida signs.
+
 ## Not covered yet
 
 - No question has an image, audio or video (ECGs, radiographs, histology, heart sounds).
