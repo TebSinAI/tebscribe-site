@@ -41,7 +41,7 @@ function makeQ(i, step, system, extra = {}) {
   const distractors = {};
   for (const l of LETTERS) if (l !== answer) distractors[l] = `Option ${l} would fit a different presentation than the one described here.`;
   return {
-    id: `fx-${step === "step1" ? "a" : "b"}-${String(i).padStart(3, "0")}`, step, system, discipline: step === "step1" ? "pathology" : "medicine",
+    id: `fx-${step === "step1" ? "a" : step === "step2ck" ? "b" : "c"}-${String(i).padStart(3, "0")}`, step, system, discipline: step === "step1" ? "pathology" : "medicine",
     topic: `Synthetic topic ${i}`, difficulty: (i % 3) + 1, tags: i % 4 === 0 ? ["img-focus"] : ["fixture"],
     stem: `A ${30 + i}-year-old person comes to the clinic because of a synthetic complaint number ${i} that has lasted for several days. ` +
       "The vital signs are within normal limits and the physical examination shows no abnormalities that matter here.",
@@ -950,7 +950,8 @@ test("custom question sets: accept a valid set, reject HTML and bad keys", async
   reject({ ...base(), id: "Bad ID!" }, /id must match/);
   reject({ ...base(), id: "__proto__" }, /id must match/);
   reject({ ...base(), answer: "Z" }, /not a choice id/);
-  reject({ ...base(), step: "step3" }, /step/);
+  reject({ ...base(), step: "step9" }, /step/);
+  assert.deepEqual(store.validateQuestion({ ...base(), step: "step3" }), [], "step3 is a valid step for custom sets");
   reject({ ...base(), system: "heart" }, /system/);
   reject({ ...base(), difficulty: 7 }, /difficulty/);
   reject({ ...base(), choices: base().choices.slice(0, 2) }, /4-8 choices/);
@@ -1008,6 +1009,151 @@ test("the ported validator agrees with tests/check-qbank.mjs", async () => {
   assert.deepEqual(TBQ.validateQuestion(variants[variants.length - 1]), [], "Kaplan-Meier and plain 'first aid' are allowed");
   assert.equal(TBQ.validateQuestion(variants[variants.length - 3]).length, 1);
 });
+// ---------- Step 3 and data-driven exams ----------
+function step3Fetch({ fip = 7, acm = 5, plain = 3, steps, withQuestions = true } = {}) {
+  const base = fixtureBank(), s3 = [];
+  let i = 600;
+  for (let k = 0; k < fip; k++) s3.push(makeQ(i++, "step3", k % 2 ? "ethics" : "biostats", { tags: ["step3-fip"] }));
+  for (let k = 0; k < acm; k++) s3.push(makeQ(i++, "step3", k % 2 ? "cardio" : "gi", { tags: ["step3-acm", "img-focus"] }));
+  for (let k = 0; k < plain; k++) s3.push(makeQ(i++, "step3", "renal", { tags: ["fixture"] }));
+  const m = JSON.parse(JSON.stringify(FIX_MANIFEST));
+  m.files = m.files.filter((f) => f.file !== "broken.json");
+  if (withQuestions) m.files.push({ file: "s3-a.json", count: s3.length, step: "step3", title: "Step 3 A" });
+  m.exam.step3 = { label: "Step 3", blocks: 4, blockSize: 4, blockSeconds: 400, breakSeconds: 600, excludes: "CCS is not included.", note: "confirm",
+    days: [{ id: "day1", short: "Day 1 (FIP)", label: "Day 1: FIP", tag: "step3-fip", tagLabel: "Day 1 topics (FIP)", blocks: 4, items: 16 },
+      { id: "day2", short: "Day 2 (ACM)", label: "Day 2: ACM", tag: "step3-acm", blocks: 3, items: 12, breakSeconds: 300 }] };
+  if (steps) m.steps = steps;
+  const files = { "data/manifest.json": m, "data/s1-a.json": base.slice(0, 12), "data/s1-b.json": base.slice(12, 20), "data/s2-a.json": base.slice(20), "data/s3-a.json": s3 };
+  return (url) => (url in files ? Promise.resolve(JSON.parse(JSON.stringify(files[url]))) : Promise.reject(new Error("HTTP 404")));
+}
+test("step3 is a first-class step: taxonomy, counts, filters, sessions, stats, plan, reset", async () => {
+  const { store, bank } = await fresh({ fetchJson: step3Fetch() });
+  assert.equal(bank.errors.length, 0);
+  const t = store.taxonomy();
+  assert.deepEqual(t.steps.map((x) => [x.id, x.label, x.count]), [["step1", "Step 1", 20], ["step2ck", "Step 2 CK", 10], ["step3", "Step 3", 15]]);
+  assert.equal(store.label("step", "step3"), "Step 3");
+  assert.equal(store.counts({ step: "step3" }).total, 15);
+  assert.equal(store.counts({ step: "step3", tags: ["step3-fip"] }).total, 7);
+  assert.equal(store.counts({ step: "step3", tags: ["step3-acm"] }).total, 5);
+  assert.equal(store.counts({ step: "step3", tags: ["img-focus"] }).total, 5);
+  assert.equal(store.files().find((f) => f.id === "s3-a.json").step, "step3");
+  assert.deepEqual(TBQ.validateQuestion(makeQ(990, "step3", "cardio", { tags: ["step3-acm"] })), []);
+  const r = run(store, { step: "step3", mode: "tutor", count: 6, seed: 4 }, (q, i) => i % 2 === 0);
+  assert.equal(r.session.step, "step3");
+  assert.ok(r.session.qids.every((id) => store.getQuestion(id).step === "step3"));
+  assert.equal(r.results.correct, 3);
+  const st = store.stats({ step: "step3" });
+  assert.equal(st.total, 15); assert.equal(st.firstAttempt.n, 6);
+  assert.deepEqual(store.stats().byStep.map((x) => x.id), ["step1", "step2ck", "step3"]);
+  assert.equal(store.stats().byStep.find((x) => x.id === "step3").n, 6);
+  assert.equal(store.dueCount({ step: "step3" }, store.util.addDays(store.util.dayKey(Date.UTC(2026, 11, 2, 12)), 400)), 6);
+  assert.equal(store.setPlan({ step: "step3", daysPerWeek: 5 }).ok, true);
+  assert.equal(store.getPlan().step, "step3");
+  const ps = store.planStatus();
+  assert.equal(ps.step, "step3"); assert.equal(ps.dueScope, "step3"); assert.equal(ps.unseen, 9);
+  assert.equal(store.resetHistory({ step: "step3" }).cleared, 6);
+  assert.equal(store.counts({ step: "step3" }).unused, 15);
+  const imp = store.importQuestions([makeQ(995, "step3", "endo", { tags: ["step3-fip"] })], { name: "My Step 3" });
+  assert.equal(imp.ok, true, JSON.stringify(imp));
+  const s3 = store.taxonomy().steps.find((x) => x.id === "step3");
+  assert.deepEqual([s3.count, s3.customCount, s3.builtInCount], [16, 1, 15]);
+});
+test("step3 exam config has days; a day simulation draws its tag first and falls back to the rest of the step", async () => {
+  const { store } = await fresh({ fetchJson: step3Fetch() });
+  const all = store.examConfig("step3");
+  assert.equal(all.days.length, 2); assert.equal(all.day, null); assert.equal(all.excludes, "CCS is not included.");
+  assert.deepEqual(all.days.map((d) => [d.id, d.blocks, d.blockSize, d.blockSeconds, d.breakSeconds, d.tag, d.count, d.items]),
+    [["day1", 4, 4, 400, 600, "step3-fip", 7, 16], ["day2", 3, 4, 400, 300, "step3-acm", 5, 12]]);
+  assert.equal(all.days[0].tagLabel, "Day 1 topics (FIP)"); assert.equal(all.days[1].tagLabel, null);
+  const d2 = store.examConfig("step3", "day2");
+  assert.deepEqual([d2.day.id, d2.blocks, d2.breakSeconds], ["day2", 3, 300]);
+  assert.equal(store.examConfig("step3", "nope").day.id, "day1", "an unknown day is the first day");
+  // a one-day exam is unchanged, and has no days
+  const one = store.examConfig("step1");
+  assert.deepEqual([one.blocks, one.blockSize, one.days.length, one.day, one.excludes], [3, 5, 0, null, ""]);
+  assert.equal(store.examConfig("step1", "day2").day, null);
+  assert.equal(store.examConfig("step2ck"), null); assert.equal(store.examConfig("nope"), null);
+  const tagOf = (s, tag) => s.qids.filter((id) => store.getQuestion(id).tags.includes(tag)).length;
+  // enough tagged questions: only that day's questions
+  const a = store.createSession({ step: "step3", mode: "exam", day: "day1", blocks: 1, seed: 1 });
+  assert.equal(a.ok, true, JSON.stringify(a));
+  assert.equal(a.session.qids.length, 4); assert.equal(tagOf(a.session, "step3-fip"), 4);
+  assert.deepEqual(a.session.exam.day, { id: "day1", label: "Day 1: FIP", short: "Day 1 (FIP)", tag: "step3-fip", fromTag: 4, filled: 0 });
+  assert.equal(a.session.opts.day, "day1"); assert.equal(a.session.step, "step3");
+  assert.equal(a.session.exam.breakTotalMs, Math.round(600000 * 1 / 4));
+  assert.equal(a.session.exam.blocks[0].limitMs, 400000);
+  // too few tagged questions: all of them, then the rest of Step 3 (never another step)
+  const b = store.createSession({ step: "step3", mode: "exam", day: "day2", seed: 2 });
+  assert.equal(b.session.qids.length, 12, "day 2 = 3 blocks x 4");
+  assert.equal(tagOf(b.session, "step3-acm"), 5);
+  assert.deepEqual([b.session.exam.day.fromTag, b.session.exam.day.filled], [5, 7]);
+  assert.ok(b.session.qids.every((id) => store.getQuestion(id).step === "step3"));
+  assert.equal(new Set(b.session.qids).size, 12);
+  assert.equal(b.session.exam.blocks.length, 3); assert.equal(b.session.exam.breakTotalMs, 300000);
+  // day 1 at full length asks for 16, the step has 15
+  const c = store.createSession({ step: "step3", mode: "exam", day: "day1", seed: 3 });
+  assert.deepEqual([c.requested, c.session.qids.length, c.shortfall, c.session.exam.day.fromTag, c.session.exam.day.filled], [16, 15, 1, 7, 8]);
+  // no day given: the first day; a filter narrows the fallback too
+  assert.equal(store.createSession({ step: "step3", mode: "exam", blocks: 1 }).session.exam.day.id, "day1");
+  const d = store.createSession({ step: "step3", mode: "exam", day: "day1", systems: ["renal"], blocks: 1, seed: 5 });
+  assert.deepEqual([d.session.qids.length, d.session.exam.day.fromTag, d.session.exam.day.filled], [3, 0, 3]);
+  // the whole thing runs to results, and a one-day exam has no day
+  const e = store.createSession({ step: "step3", mode: "exam", day: "day2", blocks: 2, seed: 6 }).session;
+  const answer = (from, to) => e.qids.slice(from, to).forEach((qid) => assert.equal(store.recordAnswer(e.id, qid, { selected: store.getQuestion(qid).answer, elapsedMs: 50000 }).ok, true));
+  answer(0, 4);
+  assert.equal(store.recordAnswer(e.id, e.qids[5], { selected: "A" }).error, "block-not-open");
+  assert.equal(store.nextBlock(e.id).done, false);
+  answer(4, 7);
+  assert.equal(store.nextBlock(e.id).done, true);
+  const res = store.finishSession(e.id).results;
+  assert.deepEqual([res.total, res.correct, res.omitted, res.blocks.map((x) => x.correct)], [8, 7, 1, [4, 3]]);
+  assert.equal(store.stats({ step: "step3" }).firstAttempt.n, 7);
+  assert.equal(store.createSession({ step: "step1", mode: "exam", blocks: 1 }).session.exam.day, undefined);
+  assert.equal(store.createSession({ step: "step1", mode: "exam", day: "day2", blocks: 1 }).session.opts.day, null);
+});
+test("a step with no blueprint and a step with no questions degrade without errors", async () => {
+  const { store } = await fresh({ fetchJson: step3Fetch() });
+  run(store, { step: "step3", mode: "timed", count: 15 }, (q, i) => i % 3 !== 0);
+  const r = store.readiness("step3");
+  assert.equal(r.blueprintCoverage, null); assert.equal(r.n, 15); assert.equal(r.enoughData, true);
+  assert.ok(r.interval[0] < r.firstAttemptAccuracy && r.firstAttemptAccuracy < r.interval[1]);
+  assert.ok(!/content areas/.test(r.message), r.message);
+  assert.ok(!/score of|\bpass(ing)? (rate|probab)/i.test(r.message));
+  // no questions at all for the step
+  const empty = (await fresh({ fetchJson: step3Fetch({ withQuestions: false }) })).store;
+  const s3 = empty.taxonomy().steps.find((x) => x.id === "step3");
+  assert.deepEqual([s3.label, s3.count, s3.customCount], ["Step 3", 0, 0]);
+  assert.deepEqual(empty.counts({ step: "step3" }), { total: 0, used: 0, unused: 0, correct: 0, incorrect: 0, flagged: 0, due: 0 });
+  for (const o of [{ step: "step3" }, { step: "step3", mode: "timed" }, { step: "step3", mode: "exam", day: "day1" }, { step: "step3", mode: "exam", day: "day2", blocks: 1 }]) assert.equal(empty.createSession(o).error, "no-questions", JSON.stringify(o));
+  assert.equal(empty.listSessions().length, 0, "never an empty test");
+  assert.deepEqual(empty.examConfig("step3").days.map((d) => d.count), [0, 0]);
+  const e = empty.readiness("step3");
+  assert.deepEqual([e.n, e.firstAttemptAccuracy, e.interval, e.blueprintCoverage, e.enoughData], [0, null, null, null, false]);
+  const st = empty.stats({ step: "step3" });
+  assert.deepEqual([st.total, st.firstAttempt.n, st.bySystem.filter((x) => x.total).length, st.weakest.length], [0, 0, 0, 0]);
+  assert.equal(empty.setPlan({ step: "step3", examDate: "2027-03-01" }).ok, true);
+  const ps = empty.planStatus();
+  assert.deepEqual([ps.step, ps.unseen, ps.nextAction.type, ps.nextAction.count], ["step3", 0, "done", 0]);
+  assert.equal(empty.resetHistory({ step: "step3" }).cleared, 0);
+});
+test("a new exam can be added by data alone (manifest.steps)", async () => {
+  const steps = [{ id: "step1", label: "Step 1", page: "step-1/" }, { id: "step3", label: "ignored: built-in label wins", page: "../../evil/" }, { id: "comlex1", label: "COMLEX Level 1", page: "comlex-1/" }, { id: "Bad Id", label: "x" }, null];
+  const fetchJson = step3Fetch({ steps });
+  const withNew = async (url) => { const v = await fetchJson(url); if (url === "data/s3-a.json") v.slice(0, 4).forEach((q) => { q.step = "comlex1"; }); return v; };
+  const ctx = await fresh({ fetchJson: withNew }), { store } = ctx;
+  const t = store.taxonomy().steps;
+  assert.deepEqual(t.map((x) => [x.id, x.label, x.count, x.page]), [["step1", "Step 1", 20, "step-1/"], ["step2ck", "Step 2 CK", 10, null], ["step3", "Step 3", 11, null], ["comlex1", "COMLEX Level 1", 4, "comlex-1/"]]);
+  assert.equal(store.counts({ step: "comlex1" }).total, 4);
+  const s = store.createSession({ step: "comlex1", count: 3 });
+  assert.equal(s.ok, true); assert.equal(s.session.step, "comlex1");
+  assert.equal(store.createSession({ step: "comlex1", mode: "exam" }).error, "no-exam-config");
+  assert.equal(store.readiness("comlex1").blueprintCoverage, null);
+  assert.deepEqual(store.validateQuestion(makeQ(996, "comlex1", "cardio")), [], "the instance knows the manifest's exams");
+  assert.equal(TBQ.validateQuestion(makeQ(996, "comlex1", "cardio")).length, 1, "an instance without that manifest does not");
+  assert.equal(store.setPlan({ step: "comlex1" }).ok, true);
+  assert.equal((await reopen({ ...ctx, storage: ctx.storage })).store.counts({ step: "step1" }).total, 20);
+  assert.equal(store.counts({ step: "nope" }).total, store.counts().total, "an unknown step is no filter, as before");
+});
 test("subscribe, deleteSession, notes, module shape", async () => {
   const { store } = await fresh();
   const seen = [], off = store.subscribe((e) => seen.push(e.type));
@@ -1052,6 +1198,26 @@ test("store.js is a dependency-free classic script that attaches window.TBQ.stor
 test("shipped data: manifest exam config and blueprint, labs table, real bank end to end", async () => {
   const m = JSON.parse(readFileSync(join(DATA, "manifest.json"), "utf8"));
   assert.equal(m.version, 1); assert.ok(Array.isArray(m.files));
+  // Step 3: two days, multiple-choice only, no blueprint weights
+  const e3 = m.exam.step3;
+  assert.deepEqual({ blockSize: e3.blockSize, blockSeconds: e3.blockSeconds }, { blockSize: 20, blockSeconds: 1800 });
+  assert.deepEqual(e3.days.map((d) => [d.id, d.blocks, d.tag, d.items]), [["day1", 12, "step3-fip", 232], ["day2", 9, "step3-acm", 180]]);
+  assert.match(e3.note, /confirm at usmle\.org/i); assert.match(e3.excludes, /CCS/); assert.match(e3.excludes, /not included/);
+  assert.equal(m.blueprint.step3, undefined, "no blueprint weights for Step 3 unless they are certain");
+  assert.deepEqual(m.steps.map((x) => [x.id, x.page]), [["step1", "step-1/"], ["step2ck", "step-2-ck/"], ["step3", "step-3/"]]);
+  // the static exam pages state the same layout as the manifest, link into the app on their exam, and say what is missing
+  const PRACTICE = join(DATA, "..");
+  for (const x of m.steps) {
+    const f = join(PRACTICE, x.page, "index.html");
+    assert.ok(existsSync(f), x.page + "index.html is missing");
+    const html = readFileSync(f, "utf8"), e = m.exam[x.id];
+    for (const n of e.days ? e.days.map((d) => d.blocks) : [e.blocks]) assert.ok(html.includes(`>${n} blocks<`) || html.includes(`<dd>${n}<`), `${x.page}: block count ${n} not shown`);
+    assert.ok(html.includes(`${e.blockSeconds / 60} minutes`) && html.includes(`${e.breakSeconds / 60} minutes`), x.page + ": block or break time differs from the manifest");
+    assert.ok(html.includes(`#/start/${x.id}"`) && html.includes(`#/build?step=${x.id}"`) && html.includes(`#/build?step=${x.id}&amp;mode=exam"`), x.page + ": app links");
+    assert.match(html, /usmle\.org/); assert.match(html, /not affiliated with or endorsed by the USMLE program/i);
+    assert.ok(!/\b\d+ questions? (in|are|right)\b/.test(html.replace(/<script[\s\S]*?<\/script>/g, "")), x.page + ": question counts must not be hard-coded");
+    if (x.id === "step3") assert.match(html, /CCS cases are not included/);
+  }
   for (const [step, blocks] of [["step1", 14], ["step2ck", 16]]) {
     const e = m.exam[step];
     assert.deepEqual({ blocks: e.blocks, blockSize: e.blockSize, blockSeconds: e.blockSeconds, breakSeconds: e.breakSeconds }, { blocks, blockSize: 20, blockSeconds: 1800, breakSeconds: 3300 });
@@ -1076,6 +1242,20 @@ test("shipped data: manifest exam config and blueprint, labs table, real bank en
   const listed = m.files.filter((f) => existsSync(join(DATA, f.file)));
   if (!listed.length) return;
   assert.ok(bank.questions.length > 0);
+  // Step 3 on the real bank: works with or without question files (writers may still be adding them)
+  assert.equal(store.taxonomy().steps.find((x) => x.id === "step3").label, "Step 3");
+  assert.equal(store.readiness("step3").blueprintCoverage, null);
+  const have3 = store.counts({ step: "step3" }).total;
+  for (const d of e3.days) {
+    const s3 = store.createSession({ step: "step3", mode: "exam", day: d.id, blocks: 1 });
+    if (!have3) { assert.equal(s3.error, "no-questions"); continue; }
+    assert.equal(s3.ok, true, JSON.stringify(s3));
+    assert.equal(s3.session.qids.length, Math.min(20, have3));
+    assert.equal(s3.session.exam.day.id, d.id);
+    assert.equal(s3.session.exam.breakTotalMs, Math.round(2700000 / d.blocks));
+    assert.ok(s3.session.qids.every((id) => store.getQuestion(id).step === "step3"));
+    store.deleteSession(s3.session.id);
+  }
   for (const step of ["step1", "step2ck"]) {
     const have = store.counts({ step }).total;
     if (!have) continue;

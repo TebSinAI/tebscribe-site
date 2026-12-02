@@ -1,0 +1,1636 @@
+[
+ {
+  "id": "s3-fip-001",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Drug advertisement: relative risk without absolute rates",
+  "difficulty": 1,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "drug-advertisement",
+   "absolute-risk"
+  ],
+  "stem": "A family physician in the office is handed a glossy advertisement by a pharmaceutical representative. It reads:\n\n\"LIPIVANCE (fictional drug). 36% FEWER HEART ATTACKS. p < 0.001. In a 5-year randomized, double-blind, placebo-controlled trial of 8,000 adults aged 40 to 70 years with elevated LDL cholesterol and no known cardiovascular disease, Lipivance reduced the relative risk of a first myocardial infarction by 36%. Serious adverse events were similar in the two groups.\"\n\nA bar graph shows two bars labeled \"relative risk\"; no event counts are given. The physician is considering the drug for healthy patients in her practice who resemble the trial participants.",
+  "lead": "Which of the following additional pieces of information is most needed to judge how much these patients would benefit from the drug?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Exact p value for the primary comparison"
+   },
+   {
+    "id": "B",
+    "text": "Mechanism by which the drug lowers LDL cholesterol"
+   },
+   {
+    "id": "C",
+    "text": "Rate of myocardial infarction in the placebo group"
+   },
+   {
+    "id": "D",
+    "text": "Relative risk reduction in the subgroup with diabetes"
+   },
+   {
+    "id": "E",
+    "text": "Wholesale price of the drug compared with its competitors"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "A relative risk reduction cannot be translated into clinical benefit without the baseline (control-group) event rate, which gives the absolute risk reduction and the number needed to treat.",
+   "correct": "The advertisement reports only a relative figure. Method: (1) find the event rate in the control group; (2) multiply by the relative risk reduction to get the absolute risk reduction; (3) take the reciprocal to get the number needed to treat. The same 36% relative reduction means very different things at different baseline risks. If 5.0% of placebo patients had a myocardial infarction over 5 years, the treated rate is 3.2%, the absolute reduction is 1.8 percentage points and about 56 people must be treated for 5 years to prevent one event. If the placebo rate was 0.5%, the treated rate is 0.32%, the absolute reduction is 0.18 percentage points and about 556 must be treated. In a primary-prevention population without cardiovascular disease the baseline rate is usually low, so the placebo-group rate is the missing number that decides whether the benefit is worth the cost, inconvenience and adverse effects.",
+   "distractors": {
+    "A": "The advertisement already states that p is below 0.001, so chance is an unlikely explanation. A smaller p value says the effect is more certainly real, not that it is larger or more important. With 8,000 participants even a tiny absolute difference can be highly significant.",
+    "B": "Mechanism helps to explain a result but does not measure benefit to patients. It would matter more if the trial had reported only a laboratory (surrogate) outcome and one had to judge whether a clinical benefit was plausible.",
+    "D": "A subgroup estimate is another relative figure and has the same limitation; it is also less reliable than the overall result. It would be of interest for a patient with diabetes only after the overall absolute benefit is known.",
+    "E": "Cost matters for the final prescribing decision, but it cannot be weighed until the size of the benefit is known. Cost per event prevented is calculated from the number needed to treat, which itself requires the placebo-group rate."
+   },
+   "pearl": "Relative risk reduction tends to stay constant across risk groups; absolute risk reduction shrinks as baseline risk falls. Ask of every advertisement: reduced from what to what?",
+   "imgNote": "Prescription-drug promotion to physicians (and directly to the public) is far more visible in the U.S. than in most countries, and Step 3 presents mock advertisements for you to criticize. Headlines almost always quote relative reductions because they look larger; expect to convert them to absolute figures yourself."
+  },
+  "glossary": [
+   {
+    "term": "pharmaceutical representative",
+    "plain": "A salesperson employed by a drug company who visits offices and hospitals to promote its products to physicians."
+   }
+  ],
+  "refs": [
+   "Review: relative vs absolute risk reduction, number needed to treat, critical reading of drug advertisements"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-002",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Drug advertisement: surrogate versus clinical end points",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "drug-advertisement",
+   "surrogate-endpoint"
+  ],
+  "stem": "A 66-year-old man with type 2 diabetes mellitus and a myocardial infarction 2 years ago comes to the office. He takes metformin, and his hemoglobin A1c is 8.1%. He brings an advertisement for Glucanor (a fictional drug) and asks whether adding it would lower his risk of another heart attack. The advertisement reads: \"GLUCANOR: POWERFUL CONTROL YOU CAN SEE. Randomized, double-blind, 26-week trial in 2,400 adults with type 2 diabetes inadequately controlled with metformin. Funded by the manufacturer.\" The results printed in the advertisement are shown.",
+  "table": {
+   "caption": "Results at 26 weeks, as printed in the advertisement",
+   "headers": [
+    "Outcome",
+    "Glucanor (n = 1,200)",
+    "Placebo (n = 1,200)",
+    "Comparison"
+   ],
+   "rows": [
+    [
+     "Mean change in hemoglobin A1c",
+     "-1.2%",
+     "-0.1%",
+     "p < 0.001"
+    ],
+    [
+     "Mean change in body weight",
+     "+2.1 kg",
+     "+0.2 kg",
+     "p < 0.001"
+    ],
+    [
+     "Cardiovascular death, myocardial infarction or stroke",
+     "21 (1.8%)",
+     "18 (1.5%)",
+     "Relative risk 1.17 (95% CI, 0.62 to 2.18)"
+    ]
+   ]
+  },
+  "lead": "Which of the following is the most accurate statement to make to this patient about the drug?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "It improved a laboratory marker; an effect on cardiovascular events has not been shown"
+   },
+   {
+    "id": "B",
+    "text": "It is contraindicated for him because cardiovascular events were more frequent with the drug"
+   },
+   {
+    "id": "C",
+    "text": "It will lower his cardiovascular risk in proportion to the fall in hemoglobin A1c"
+   },
+   {
+    "id": "D",
+    "text": "Its cardiovascular safety is established because event rates were not statistically different"
+   },
+   {
+    "id": "E",
+    "text": "Its results cannot apply to him because the trial was funded by the manufacturer"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "A trial that shows improvement in a surrogate end point (hemoglobin A1c) does not establish benefit, or safety, for the clinical end point the patient cares about (myocardial infarction).",
+   "correct": "Step 1: identify what the patient is asking about, which is a clinical outcome (another heart attack). Step 2: identify what the trial was designed to measure, which is hemoglobin A1c at 26 weeks, a surrogate. Step 3: ask whether the trial tells us anything reliable about the clinical outcome. It does not: there were only 39 cardiovascular events in 6 months, and the confidence interval for the relative risk (0.62 to 2.18) is compatible with a 38% reduction or a doubling of risk. So the only demonstrated effect is on a laboratory value, together with weight gain. Lowering glucose does not reliably lower macrovascular events; some glucose-lowering drugs have done so in dedicated outcome trials and others have not, which is why outcome data are needed for each drug. For a patient with established cardiovascular disease, a drug with proven cardiovascular benefit is preferred.",
+   "distractors": {
+    "B": "The numerical excess (21 versus 18 events) is far from statistically significant; the interval includes 1.0 and the trial was short and not powered for these events. Harm has not been shown any more than benefit has. This would be correct if a large outcome trial had shown a significant increase in events.",
+    "C": "This assumes that the surrogate predicts the clinical outcome. For macrovascular events in type 2 diabetes that assumption has repeatedly failed. It would be reasonable only for a surrogate validated for that drug class and outcome.",
+    "D": "Absence of a significant difference in a small, short trial is not evidence of safety. The upper limit of the interval (2.18) does not exclude a doubling of risk. Safety would be supported by a large trial with a narrow interval around 1.0.",
+    "E": "Industry funding is a reason to read critically, not a reason to discard a randomized, double-blind trial. The real applicability problem is the end point, not the sponsor. He would in fact have been eligible for a trial of this kind."
+   },
+   "pearl": "Surrogate end points (hemoglobin A1c, LDL cholesterol, blood pressure, bone density, tumor shrinkage) answer \"does the drug change a measurement?\" Only clinical end points answer \"will the patient live longer or better?\"",
+   "imgNote": "On Step 3 advertisement items, read the small print and the table before the headline. The question is usually about what the data do not show: a clinical outcome, an absolute difference, or relevance to the patient described."
+  },
+  "glossary": [
+   {
+    "term": "hemoglobin A1c",
+    "plain": "Glycated hemoglobin (HbA1c), reported in the U.S. as a percentage. 8.1% is about 65 mmol/mol."
+   }
+  ],
+  "refs": [
+   "Review: surrogate vs clinical end points, underpowered safety comparisons, critical reading of drug advertisements"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-003",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Research abstract: number needed to harm",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "research-abstract",
+   "number-needed-to-harm"
+  ],
+  "stem": "A cardiologist reads the following abstract while deciding whether to add a new oral antithrombotic drug to aspirin for patients with stable coronary artery disease.\n\nBackground: Ischemic risk remains high in stable coronary disease despite aspirin. Methods: In a double-blind trial, 8,000 adults with stable coronary artery disease who were taking aspirin were randomly assigned to drug X or placebo and followed for 3 years. The primary efficacy outcome was cardiovascular death, myocardial infarction or stroke. The primary safety outcome was major bleeding. Analysis was by intention to treat; follow-up was complete in 99%. Results: See table. Conclusion: Drug X reduced ischemic events and increased major bleeding.",
+  "table": {
+   "caption": "Outcomes at 3 years",
+   "headers": [
+    "Outcome",
+    "Drug X (n = 4,000)",
+    "Placebo (n = 4,000)",
+    "Relative risk (95% CI)"
+   ],
+   "rows": [
+    [
+     "Cardiovascular death, myocardial infarction or stroke",
+     "200 (5.0%)",
+     "260 (6.5%)",
+     "0.77 (0.64 to 0.92)"
+    ],
+    [
+     "Major bleeding",
+     "120 (3.0%)",
+     "72 (1.8%)",
+     "1.67 (1.25 to 2.22)"
+    ]
+   ]
+  },
+  "lead": "Based on these results, approximately how many patients must be treated with drug X for 3 years to cause one additional major bleeding event?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "33"
+   },
+   {
+    "id": "B",
+    "text": "56"
+   },
+   {
+    "id": "C",
+    "text": "67"
+   },
+   {
+    "id": "D",
+    "text": "83"
+   },
+   {
+    "id": "E",
+    "text": "120"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "The number needed to harm is the reciprocal of the absolute risk increase for the adverse outcome; comparing it with the number needed to treat puts benefit and harm on the same scale.",
+   "correct": "Step 1: take the harm outcome only (major bleeding). Step 2: absolute risk increase = rate with drug minus rate with placebo = 3.0% minus 1.8% = 1.2 percentage points, or 0.012. Step 3: number needed to harm = 1 divided by 0.012 = 83. So for every 83 patients treated for 3 years, one extra major bleed occurs. Now compare with the benefit: absolute risk reduction for the efficacy outcome = 6.5% minus 5.0% = 1.5 percentage points, so the number needed to treat is 1 divided by 0.015 = 67. Treating 1,000 patients for 3 years prevents about 15 ischemic events and causes about 12 major bleeds, a narrow margin that depends on how severe each kind of event is and on the individual patient's bleeding risk.",
+   "distractors": {
+    "A": "33 is 1 divided by 0.03, the reciprocal of the bleeding rate in the drug group. That ignores the bleeding that occurs anyway on placebo; harm attributable to the drug is the difference between the groups.",
+    "B": "56 is 1 divided by 0.018, the reciprocal of the bleeding rate in the placebo group, which is the background risk and not the excess caused by the drug.",
+    "C": "67 is the number needed to treat for the efficacy outcome (1 divided by 0.015). It answers how many must be treated to prevent one ischemic event, not how many to cause one bleed.",
+    "E": "120 is the count of bleeding events in the drug group, not a number of patients treated per event. The calculation must use risks (proportions) and their difference."
+   },
+   "pearl": "NNH = 1 / (risk in treated - risk in control) for the adverse event. Express benefit and harm per 1,000 patients treated to see the trade-off at a glance.",
+   "imgNote": "By convention the number needed to treat is rounded up and the number needed to harm is rounded down (the conservative direction in each case). Here 83.3 rounds down to 83."
+  },
+  "glossary": [
+   {
+    "term": "intention to treat",
+    "plain": "Analysis of every participant in the group to which he or she was randomly assigned, whether or not the treatment was actually taken."
+   }
+  ],
+  "refs": [
+   "Review: absolute risk increase, number needed to harm, weighing benefit against harm in a trial report"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-004",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Research abstract: composite end points",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "research-abstract",
+   "composite-endpoint"
+  ],
+  "stem": "An internist reviews the following abstract before a formulary committee meeting.\n\nMethods: In an open-label trial, 6,000 adults with chronic stable angina were randomly assigned to drug Y plus standard therapy or to standard therapy and followed for 2 years. The primary end point was a composite of death from any cause, myocardial infarction or urgent coronary revascularization; each patient was counted once, at the first event. The decision to perform revascularization was made by the treating cardiologist. Results: See table. Conclusion: Drug Y reduces death, myocardial infarction or urgent revascularization in chronic stable angina.",
+  "table": {
+   "caption": "First events at 2 years",
+   "headers": [
+    "End point",
+    "Drug Y (n = 3,000)",
+    "Standard therapy (n = 3,000)",
+    "Relative risk (95% CI)"
+   ],
+   "rows": [
+    [
+     "Primary composite",
+     "360 (12.0%)",
+     "450 (15.0%)",
+     "0.80 (0.70 to 0.91)"
+    ],
+    [
+     "Death from any cause",
+     "90 (3.0%)",
+     "93 (3.1%)",
+     "0.97 (0.73 to 1.29)"
+    ],
+    [
+     "Myocardial infarction",
+     "120 (4.0%)",
+     "123 (4.1%)",
+     "0.98 (0.76 to 1.25)"
+    ],
+    [
+     "Urgent revascularization",
+     "150 (5.0%)",
+     "234 (7.8%)",
+     "0.64 (0.53 to 0.78)"
+    ]
+   ]
+  },
+  "lead": "Which of the following is the most appropriate conclusion from these data?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Because the composite was reduced, each of its components was reduced"
+   },
+   {
+    "id": "B",
+    "text": "The benefit was driven by revascularization, not by death or myocardial infarction"
+   },
+   {
+    "id": "C",
+    "text": "The composite end point makes the trial invalid, so the result should be disregarded"
+   },
+   {
+    "id": "D",
+    "text": "The drug prolongs survival, because death was included in the primary end point"
+   },
+   {
+    "id": "E",
+    "text": "The trial was too small to detect a difference in the primary end point"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "A significant composite end point must be broken into its components: the effect is often driven by the least important and most subjective component.",
+   "correct": "Method for any composite: (1) list the components and rank them by importance to patients; (2) look at the event counts and the confidence interval for each; (3) ask which component produced the difference; (4) ask whether that component could be influenced by knowledge of treatment. Here the composite fell from 450 to 360 events, a difference of 90. Deaths differed by 3 and myocardial infarctions by 3; urgent revascularizations differed by 84. The intervals for death and infarction both include 1.0. So essentially the whole effect is a reduction in a procedure, and in an open-label trial the cardiologist who decided on that procedure knew which treatment the patient was receiving, which can bias the decision. The authors' conclusion, worded to include death and infarction, overstates what was shown.",
+   "distractors": {
+    "A": "A composite result is a weighted mixture of its components and says nothing about each one individually. The table shows this directly: two of the three components did not change. The statement would be reasonable only if all components moved in the same direction by a similar amount.",
+    "C": "Composite end points are legitimate and widely used to increase the number of events and so the power of a trial. The problem is interpretation, not validity. The result should be read component by component, not discarded.",
+    "D": "Including death in a composite does not show an effect on death. Deaths were 90 versus 93, with a relative risk of 0.97 and an interval from 0.73 to 1.29. A survival claim would need a significant reduction in mortality itself.",
+    "E": "The trial did detect a statistically significant difference in its primary end point (interval 0.70 to 0.91 excludes 1.0). It was, however, not large enough to give a precise answer about death or infarction separately."
+   },
+   "pearl": "For every composite end point ask three things: are the components equally important, did they occur with similar frequency, and did the treatment affect them similarly? If not, report the component that actually changed.",
+   "imgNote": "Step 3 abstracts often end with an authors' conclusion that goes slightly beyond the data. The question is frequently whether you can see the gap between the table and the conclusion."
+  },
+  "glossary": [
+   {
+    "term": "open-label",
+    "plain": "A trial in which patients and their physicians know which treatment is being given (no blinding)."
+   },
+   {
+    "term": "formulary committee",
+    "plain": "The hospital or health-plan committee that decides which drugs will be stocked or covered."
+   }
+  ],
+  "refs": [
+   "Review: composite end points, open-label bias in clinician-driven outcomes, reading component results in a trial table"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-005",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Post hoc subgroup analysis and multiple comparisons",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "subgroup-analysis",
+   "multiple-comparisons"
+  ],
+  "stem": "An intensivist attends a sponsored lunch at which a speaker presents a randomized, double-blind trial of a new immunomodulating drug in 2,400 adults with septic shock. Mortality at 28 days did not differ between the drug and placebo groups (relative risk, 0.98; 95% confidence interval, 0.86 to 1.12). The investigators then examined 20 subgroups that had not been specified in the protocol, defined by age, sex, source of infection, organism and baseline laboratory values. In one of these, patients with a baseline platelet count below 100,000/mm3, mortality was lower with the drug (p = 0.03). No adjustment was made for the number of analyses. The speaker recommends the drug for septic patients with thrombocytopenia.",
+  "lead": "Which of the following is the most appropriate interpretation of the subgroup result?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Confounding by platelet count explains the neutral result in the whole trial population"
+   },
+   {
+    "id": "B",
+    "text": "The drug should be used in the subgroup, because p is below 0.05"
+   },
+   {
+    "id": "C",
+    "text": "The neutral overall result is a type II error that the subgroup analysis has corrected"
+   },
+   {
+    "id": "D",
+    "text": "The subgroup result is more valid, because that subgroup is more homogeneous"
+   },
+   {
+    "id": "E",
+    "text": "The subgroup result may well be a chance finding and needs a confirmatory trial"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Unplanned subgroup analyses without correction for multiple testing commonly produce false-positive results; they generate hypotheses and do not justify a change in practice.",
+   "correct": "Method: (1) check the overall result first; here it is neutral with a narrow interval around 1.0. (2) Ask whether the subgroup was prespecified; it was not. (3) Count the comparisons; there were 20. (4) Estimate the chance of a false positive. With a threshold of 0.05, each test of a truly ineffective drug has a 5% chance of a 'significant' result, so the probability of at least one among 20 independent tests is 1 minus 0.95 to the power 20, which is about 64%. A single p of 0.03 among 20 unadjusted looks is therefore what chance alone would be expected to produce. A simple correction (Bonferroni) would require p below 0.05 divided by 20, or 0.0025. The finding is a hypothesis to be tested in a new trial that enrolls patients with thrombocytopenia.",
+   "distractors": {
+    "A": "Randomization distributes platelet count, like other baseline factors, evenly between the groups, so it cannot confound the overall comparison. A different effect in one subgroup would be effect modification, and that claim needs a formal test of interaction and replication.",
+    "B": "A p value below 0.05 keeps its meaning only for a prespecified analysis or after correction for the number of tests. This would be appropriate if the subgroup had been the prespecified primary hypothesis of an adequately powered trial.",
+    "C": "A type II error is failing to detect a true effect, usually in a small trial with a wide interval. This trial had 2,400 patients and an interval of 0.86 to 1.12, which makes a large missed benefit unlikely. A post hoc subgroup cannot rescue a neutral trial.",
+    "D": "Subgroups are smaller than the whole trial, so their estimates are less precise and more prone to chance findings, not more valid. Homogeneity does not compensate for the loss of the protection that prespecification gives."
+   },
+   "pearl": "Trust a subgroup claim only if it was prespecified, one of few, biologically plausible, supported by a significant test of interaction and reproduced in another study.",
+   "imgNote": "Industry-sponsored educational meals are common in U.S. hospitals. Physicians are expected to appraise the data themselves; the exam tests whether you can identify the weakness in a promotional claim."
+  },
+  "glossary": [
+   {
+    "term": "sponsored lunch",
+    "plain": "A meal paid for by a drug or device company at which a speaker presents the company's product."
+   }
+  ],
+  "refs": [
+   "Review: multiple comparisons, family-wise error rate, prespecified vs post hoc subgroup analysis"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-006",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Evaluating a screening programme: overdiagnosis",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "screening",
+   "overdiagnosis"
+  ],
+  "stem": "A physician serves on a regional health board that is reviewing a programme begun 15 years ago, in which adults were offered neck ultrasonography to screen for thyroid cancer. Since the programme began, the annual incidence of thyroid cancer in the region has risen from 5 to 15 per 100,000 population. Almost all of the additional cases are papillary carcinomas smaller than 1 cm, found in people without symptoms. Five-year survival after diagnosis has risen from 94% to 99%. The annual mortality rate from thyroid cancer has remained 0.5 per 100,000 throughout the period. No new environmental exposure has been identified, and treatment has not changed. The programme's director describes the survival figures as proof of success.",
+  "lead": "Which of the following best explains these findings?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Detection of tumors that would never have caused symptoms or death"
+   },
+   {
+    "id": "B",
+    "text": "Earlier diagnosis of tumors, with death occurring at the same time as before"
+   },
+   {
+    "id": "C",
+    "text": "Improved outcome of treatment when tumors are found at a small size"
+   },
+   {
+    "id": "D",
+    "text": "Preferential participation in screening by people who are healthier"
+   },
+   {
+    "id": "E",
+    "text": "True increase in the occurrence of thyroid cancer in the region"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "A sustained rise in incidence with improved survival but unchanged mortality is the signature of overdiagnosis; population mortality, not survival after diagnosis, measures whether a screening programme works.",
+   "correct": "Read the three population rates in order. Incidence tripled and has stayed high for 15 years. Survival after diagnosis improved. Mortality did not move. If screening were finding dangerous cancers earlier and curing them, deaths per 100,000 would fall. If more real disease were occurring, deaths would rise. Unchanged mortality with 10 extra cases per 100,000 each year means that the extra cases are tumors that would not have killed, or even been noticed, in the person's lifetime: overdiagnosis. Adding these harmless cases to the denominator inflates five-year survival automatically (almost none of them die), which is why survival statistics cannot be used to judge screening. The cost of overdiagnosis is real: thyroidectomy, lifelong thyroid hormone, surgical complications and the label of cancer.",
+   "distractors": {
+    "B": "This describes lead-time bias, which lengthens measured survival without changing the date of death. It contributes to the survival figure but does not explain a threefold rise in incidence persisting for 15 years; with lead time alone, incidence rises briefly when screening starts and then returns toward baseline.",
+    "C": "If small tumors found by screening were being cured that would otherwise have been fatal, the mortality rate would have fallen. It has not, and the stem states that treatment did not change. This would be the explanation if mortality had dropped as incidence rose.",
+    "D": "Volunteer (healthy-user) bias can make screened people appear to do better than unscreened people in an observational comparison. It does not create new cases in a whole population or explain unchanged population mortality.",
+    "E": "A true rise in disease would be expected to bring more symptomatic and advanced cases and, in time, more deaths. Here the extra cases are subcentimeter tumors in people without symptoms, no exposure has been found, and mortality is flat."
+   },
+   "pearl": "Screening success is shown by lower disease-specific mortality in the screened population (best of all in a randomized trial). Rising incidence plus rising survival plus flat mortality equals overdiagnosis.",
+   "imgNote": "Length-time bias (screening preferentially finds slow-growing disease) and overdiagnosis are related; overdiagnosis is the extreme case in which the disease would never have become clinically apparent. Lead-time bias is a separate concept already familiar from basic epidemiology."
+  },
+  "refs": [
+   "Review: overdiagnosis, lead-time and length-time bias, why mortality and not survival is the measure of screening benefit"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-007",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Purpose of a sensitivity analysis",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "sensitivity-analysis",
+   "missing-data"
+  ],
+  "stem": "A physician who runs an obesity clinic reads a report of a 1-year randomized, double-blind trial of a new weight-loss drug in 1,500 adults. By 1 year, 18% of the drug group and 9% of the placebo group had stopped attending and had no final weight recorded. In the primary analysis the investigators estimated the missing weights with a statistical model, and the drug group lost a mean of 6.1 kg more than the placebo group (p < 0.001). The investigators then repeated the analysis several times: once assuming that every participant with a missing weight had returned to baseline weight, once using only participants who completed the trial, and once assuming that missing participants in the drug group had done as poorly as the placebo group. The difference remained statistically significant in every analysis.",
+  "lead": "The repeated analyses primarily serve which of the following purposes?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "To adjust for baseline confounding between the groups"
+   },
+   {
+    "id": "B",
+    "text": "To control type I error from testing several end points"
+   },
+   {
+    "id": "C",
+    "text": "To increase the statistical power of the trial"
+   },
+   {
+    "id": "D",
+    "text": "To show whether the conclusion depends on the assumptions made"
+   },
+   {
+    "id": "E",
+    "text": "To test whether the effect differs among subgroups of patients"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "A sensitivity analysis repeats the main analysis under different plausible assumptions to see whether the conclusion is robust; it is especially important when follow-up is incomplete and unequal between groups.",
+   "correct": "The clue is that one end point (weight at 1 year) is analysed again and again while only the handling of missing data changes. Dropout was substantial and twice as common in the drug group, so the primary result rests on an unverifiable assumption about what happened to people who left. People who stop a weight-loss drug because of adverse effects or lack of effect probably did worse than those who stayed. By replacing that assumption with others, including pessimistic ones (everyone missing returned to baseline; missing drug patients behaved like placebo patients), the investigators show whether the answer changes. It does not, so the conclusion is robust to the missing data. Had the difference disappeared under a reasonable alternative assumption, the result would be fragile and should not change practice.",
+   "distractors": {
+    "A": "Confounding is handled by randomization and, where necessary, by adjusted (multivariable) analysis. Nothing here adjusts for a baseline characteristic. This would be the purpose of an analysis that added covariates such as baseline weight or sex.",
+    "B": "Type I error from multiple end points is controlled by naming one primary end point in advance or by correcting the significance threshold. Here the same end point is being re-examined, not several different ones.",
+    "C": "Power is fixed by sample size, variability, effect size and the significance threshold before the trial. Re-analysing the same data cannot add power, and the completers-only analysis actually uses fewer participants.",
+    "E": "That describes subgroup analysis with a test of interaction (for example, men versus women). The repeated analyses here all include the whole trial population or its completers, not strata defined by patient characteristics."
+   },
+   "pearl": "When more than a small fraction of participants are lost, and especially when losses differ between arms, look for a sensitivity analysis. A result that survives a worst-case assumption can be believed.",
+   "imgNote": "The term is easily confused with the sensitivity of a diagnostic test. They are unrelated: a sensitivity analysis asks how sensitive a study's conclusion is to its assumptions. The same idea is used in cost-effectiveness studies, where costs and probabilities are varied over a range."
+  },
+  "refs": [
+   "Review: sensitivity analysis, differential loss to follow-up, handling of missing data in randomized trials"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-008",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Cluster-randomized trial analysed at the patient level",
+  "difficulty": 3,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "cluster-randomization",
+   "study-design"
+  ],
+  "stem": "The medical director of a primary care network reviews an evaluation of a pharmacist-led hypertension programme before deciding whether to pay for it in all clinics. Twenty-four clinics were randomly assigned, 12 to the programme and 12 to usual care, because a pharmacist working in a clinic could not be limited to some of its patients. Each clinic contributed 150 patients, for a total of 3,600. Blood pressure was measured at 1 year with an automated device by staff unaware of the clinic's assignment. The report compares the proportion of individual patients with controlled blood pressure in the two arms with a chi-square test, treating the 3,600 patients as independent observations, and gives p = 0.04. All patients were analysed in the arm to which their clinic was assigned.",
+  "lead": "Which of the following features is most likely to make the reported p value misleadingly small?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Analysis by intention to treat"
+   },
+   {
+    "id": "B",
+    "text": "Dichotomization of blood pressure into controlled or uncontrolled"
+   },
+   {
+    "id": "C",
+    "text": "Failure to account for correlation among patients within a clinic"
+   },
+   {
+    "id": "D",
+    "text": "Randomization of clinics instead of individual patients"
+   },
+   {
+    "id": "E",
+    "text": "Use of a two-sided instead of a one-sided test"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "In a cluster-randomized trial the unit of randomization is the cluster, and the analysis must allow for the similarity of patients within a cluster; ignoring it overstates precision and produces falsely small p values.",
+   "correct": "Step 1: identify the unit of randomization. It is the clinic (24 units), not the patient. Step 2: ask whether the analysis matches. It does not: the chi-square test assumes 3,600 independent patients. Step 3: understand why that matters. Patients in the same clinic share physicians, staff, local habits and socioeconomic setting, so their outcomes are correlated (the intracluster correlation coefficient, ICC). Each additional patient from the same clinic adds less than one patient's worth of information. The loss is measured by the design effect, 1 + (m - 1) x ICC, where m is the cluster size. With m = 150 and even a modest ICC of 0.05, the design effect is 1 + 149 x 0.05 = 8.45, and the effective sample size is 3,600 divided by 8.45, about 426. A p value of 0.04 calculated as if there were 3,600 independent patients would very probably not be significant after correct analysis (for example, a mixed-effects model or a comparison of clinic-level summaries).",
+   "distractors": {
+    "A": "Intention-to-treat analysis preserves the benefit of randomization and, if anything, biases toward no difference. It is the correct approach here and does not shrink the p value artificially.",
+    "B": "Converting a continuous measure to a yes-or-no outcome discards information and usually reduces power, making p values larger, not smaller. It would be a concern mainly if the cut-off had been chosen after looking at the data.",
+    "D": "Cluster randomization was the right design: it prevents contamination, since the pharmacist could not avoid influencing control patients in the same clinic. The design is not the flaw; the flaw is an analysis that ignores the design. The price of the design is a larger required sample.",
+    "E": "A two-sided test is the conventional and more conservative choice; for the same data it gives a p value twice as large as a one-sided test. It cannot make a result look more significant."
+   },
+   "pearl": "Analyse as you randomize. If clinics, wards, schools or villages were randomized, look for the words 'intracluster correlation', 'design effect', 'mixed model' or 'generalized estimating equations' in the methods.",
+   "imgNote": "Cluster designs are now common in quality-improvement and health-services research, which Step 3 emphasizes because the practising physician is expected to judge system-level interventions, not only drug trials."
+  },
+  "refs": [
+   "Review: cluster randomization, intracluster correlation coefficient, design effect and unit-of-analysis error"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-009",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Negative test result when pretest probability is high",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "pretest-probability",
+   "diagnostic-testing"
+  ],
+  "stem": "A 58-year-old woman comes to the office because of 3 days of swelling and aching of the entire right leg. She had a right total knee replacement 3 weeks ago. Her temperature is 36.9 C (98.4 F), pulse is 84/min and respirations are 14/min; oxygen saturation is 98% on room air. The right leg has pitting edema, the calf is 4 cm larger in circumference than the left, and there is tenderness along the course of the deep veins. There is no erythema or warmth, and the wound is healed. The physician estimates the probability of deep venous thrombosis to be 60%. A D-dimer assay ordered by the triage nurse before the visit is negative. In this laboratory the assay has a sensitivity of 95% and a specificity of 40%.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Discharge her and repeat the D-dimer assay in 1 week"
+   },
+   {
+    "id": "B",
+    "text": "Obtain compression ultrasonography of the right leg now"
+   },
+   {
+    "id": "C",
+    "text": "Order CT pulmonary angiography"
+   },
+   {
+    "id": "D",
+    "text": "Reassure her that deep venous thrombosis has been excluded"
+   },
+   {
+    "id": "E",
+    "text": "Treat for cellulitis with an oral antibiotic"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "The meaning of a test result depends on the pretest probability: a negative result of a sensitive but nonspecific test cannot exclude a disease that was highly probable before testing.",
+   "correct": "Work through the numbers. Step 1: convert the pretest probability to odds: 0.60 / 0.40 = 1.5. Step 2: the negative likelihood ratio is (1 - sensitivity) / specificity = 0.05 / 0.40 = 0.125. Step 3: post-test odds = 1.5 x 0.125 = 0.19. Step 4: convert back to probability: 0.19 / 1.19 = about 16%. A one-in-six chance of deep venous thrombosis is far above any level at which it is safe to stop, so the diagnosis is still open and definitive imaging is needed. Compression ultrasonography is the test of choice. The clinical lesson is that a D-dimer assay is useful for excluding thrombosis only when the pretest probability is low; with recent major surgery, whole-leg swelling, a calf difference above 3 cm, pitting edema and deep-vein tenderness, the probability is high and the patient should go straight to imaging. Had the pretest probability been 10%, the same negative result would have lowered it to about 1%.",
+   "distractors": {
+    "A": "Repeating a test that cannot answer the question delays diagnosis while she remains at risk of pulmonary embolism. Repeat testing at about 1 week has a role for ultrasonography limited to the proximal veins when the first study is negative and suspicion persists, not for the D-dimer assay.",
+    "C": "CT pulmonary angiography looks for pulmonary embolism. She has no dyspnea, chest pain, tachycardia or hypoxemia. It would be appropriate if respiratory symptoms or signs were present.",
+    "D": "This treats the negative result as conclusive. It would be reasonable in a patient with a low pretest probability, in whom a negative sensitive D-dimer assay lowers the probability to about 1% and imaging can be omitted.",
+    "E": "There is no erythema, warmth or fever, so cellulitis is unlikely, and an antibiotic leaves the probable diagnosis untreated. It would be appropriate for a warm, red, tender area of skin with a low suspicion of thrombosis."
+   },
+   "pearl": "Tests change management most at intermediate probabilities. Sensitive tests rule out disease only when it was unlikely to begin with; do not order a test whose result cannot move you across a decision threshold.",
+   "imgNote": "U.S. practice relies on structured pretest probability scores (for example, the Wells score) to decide between a D-dimer assay and immediate imaging. Step 3 expects you to act on the probability, not on the test result in isolation."
+  },
+  "glossary": [
+   {
+    "term": "triage nurse",
+    "plain": "The nurse who assesses patients on arrival, decides urgency and may start tests under standing orders before the physician sees the patient."
+   }
+  ],
+  "refs": [
+   "Review: pretest probability, likelihood ratios, testing and treatment thresholds, evaluation of suspected deep venous thrombosis"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-010",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Incremental cost-effectiveness ratio",
+  "difficulty": 1,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "cost-effectiveness",
+   "qaly"
+  ],
+  "stem": "A physician on the pharmacy and therapeutics committee of a health plan is asked to review an economic analysis of a new treatment for a chronic rheumatologic disease. The analysis follows two hypothetical groups of identical patients over their remaining lifetimes. With standard treatment, the average lifetime cost is $20,000 per patient and the average patient gains 5.2 quality-adjusted life-years (QALYs). With the new treatment, the average lifetime cost is $60,000 per patient and the average patient gains 6.0 QALYs. The committee wishes to compare the new treatment with standard treatment.",
+  "lead": "Which of the following is the incremental cost-effectiveness ratio of the new treatment compared with standard treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "$3,800 per QALY"
+   },
+   {
+    "id": "B",
+    "text": "$10,000 per QALY"
+   },
+   {
+    "id": "C",
+    "text": "$32,000 per QALY"
+   },
+   {
+    "id": "D",
+    "text": "$40,000 per QALY"
+   },
+   {
+    "id": "E",
+    "text": "$50,000 per QALY"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "The incremental cost-effectiveness ratio is the extra cost of a new strategy divided by the extra health benefit it produces, each measured against the alternative it would replace.",
+   "correct": "Step 1: extra cost = $60,000 - $20,000 = $40,000. Step 2: extra benefit = 6.0 - 5.2 = 0.8 QALY. Step 3: divide: $40,000 / 0.8 = $50,000 per QALY gained. The word 'incremental' is the key: the new treatment is not being compared with doing nothing, so both the cost and the benefit that the patient would have had anyway with standard treatment must be subtracted. A QALY combines length and quality of life: one year in perfect health is 1 QALY, and one year at a quality weight of 0.5 is 0.5 QALY. The ratio is then compared with what the payer is willing to spend for a year of healthy life. There is no official U.S. threshold; figures of about $50,000 to $150,000 per QALY are often quoted as benchmarks.",
+   "distractors": {
+    "A": "$20,000 / 5.2 is about $3,800. This is the average cost per QALY of standard treatment and makes no comparison at all.",
+    "B": "$60,000 / 6.0 = $10,000. This is the average cost per QALY of the new treatment by itself. Average ratios make an expensive treatment look cheap by crediting it with benefit that the old treatment already delivered.",
+    "C": "$40,000 x 0.8 = $32,000. The extra cost has been multiplied by the extra benefit instead of divided by it.",
+    "D": "$40,000 is the extra cost alone. It would be the ratio only if the new treatment added exactly 1.0 QALY; here it adds 0.8, so each full QALY costs more."
+   },
+   "pearl": "ICER = (cost of new - cost of old) / (effect of new - effect of old). A strategy that costs less and works better is called dominant and needs no ratio.",
+   "imgNote": "Unlike some national health systems that apply an explicit cost-per-QALY threshold through a single assessment agency, the U.S. has many public and private payers and no single official threshold. The exam tests the calculation and its meaning, not a particular cut-off."
+  },
+  "glossary": [
+   {
+    "term": "pharmacy and therapeutics committee",
+    "plain": "The committee of a hospital or insurer that decides which drugs are covered or stocked."
+   },
+   {
+    "term": "health plan",
+    "plain": "A health insurance organization that pays for its members' care."
+   }
+  ],
+  "refs": [
+   "Review: cost-effectiveness analysis, quality-adjusted life-years, incremental vs average cost-effectiveness ratios"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-011",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "Asymmetric funnel plot and publication bias",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "meta-analysis",
+   "publication-bias"
+  ],
+  "stem": "A 61-year-old woman with osteoarthritis of the knees asks her physician in the office about an herbal supplement. The physician finds a meta-analysis of 22 randomized, placebo-controlled trials that reports a moderate pooled reduction in pain. The article includes a funnel plot in which each trial's effect size is plotted on the horizontal axis against its sample size on the vertical axis. The five largest trials lie at the top of the plot, clustered close to the line of no effect. The 17 small trials lie at the bottom, and all of them fall on the side that favors the supplement, several showing large effects. The lower corner on the side showing no effect or harm is empty. The supplement's manufacturers funded most of the small trials.",
+  "lead": "Which of the following is the most likely explanation for the appearance of the plot?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Confounding by indication within the individual trials"
+   },
+   {
+    "id": "B",
+    "text": "Failure of small trials with null or negative results to be published"
+   },
+   {
+    "id": "C",
+    "text": "Inadequate statistical power of the pooled analysis"
+   },
+   {
+    "id": "D",
+    "text": "Measurement of pain with different scales in different trials"
+   },
+   {
+    "id": "E",
+    "text": "Random variation among the results of the large trials"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "An asymmetric funnel plot, with small studies missing from the unfavorable side, suggests publication bias, which makes a pooled estimate overstate the treatment effect.",
+   "correct": "How to read a funnel plot: large trials are precise, so they sit at the top and cluster near the true effect. Small trials are imprecise, so chance should scatter them widely and equally to both sides, giving the shape of an inverted, symmetric funnel. Here the top of the funnel sits near no effect, and the base has only one side: every small trial favors the supplement and the corner where small null or unfavorable trials should lie is empty. Those trials were almost certainly performed, since chance must have produced some, but were not published, a pattern made more likely by commercial sponsorship. Because the meta-analysis can pool only what was published, its moderate pooled benefit is inflated. The most trustworthy evidence is the group of large trials, which show little or no effect, and that is what the patient should be told.",
+   "distractors": {
+    "A": "Confounding by indication arises in observational studies when physicians choose treatment according to prognosis. Random allocation removes it. It would be a concern if the meta-analysis had pooled cohort studies.",
+    "C": "Pooling 22 trials increases power, and the pooled result was in fact statistically significant. Low power would produce a wide interval, not a one-sided gap in the plot.",
+    "D": "Use of different pain scales adds variability (heterogeneity) and is handled by standardized effect sizes. It would widen the scatter on both sides and would not selectively remove unfavorable small studies.",
+    "E": "Random variation affects small trials far more than large ones and is symmetric. The large trials here agree with one another near no effect; the problem is the one-sided distribution of the small trials."
+   },
+   "pearl": "Symmetric inverted funnel: no evidence of publication bias. A missing lower corner on the 'no benefit' side: suspect unpublished negative small studies and distrust the pooled estimate.",
+   "imgNote": "The exam often describes a figure in words, as here. Translate the description into a picture before answering: where are the large studies, where are the small ones, and which region is empty?"
+  },
+  "refs": [
+   "Review: funnel plots, publication bias and small-study effects in meta-analysis, trial registration"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-012",
+  "step": "step3",
+  "system": "biostats",
+  "discipline": "biostats",
+  "topic": "External validity: applying trial results to a patient",
+  "difficulty": 1,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "external-validity",
+   "generalizability"
+  ],
+  "stem": "An 86-year-old woman who lives in a nursing home is seen there by her physician. She has moderate Alzheimer dementia, type 2 diabetes mellitus and two falls in the past 3 months. Her blood pressure is 148/70 mm Hg seated and 126/64 mm Hg after standing for 1 minute. Her daughter brings a report of a large randomized trial and asks that her mother's systolic pressure be lowered to below 120 mm Hg. The trial enrolled ambulatory adults aged 50 years or older at increased cardiovascular risk; it excluded people with diabetes mellitus, dementia, residence in a nursing home or a standing systolic pressure below 110 mm Hg. Participants and physicians knew the assigned target. The primary composite cardiovascular outcome was lower with the intensive target (hazard ratio, 0.75; 95% confidence interval, 0.64 to 0.89).",
+  "lead": "Which of the following is the main limitation in applying this trial's result to this patient?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Its participants were not blinded to the treatment target"
+   },
+   {
+    "id": "B",
+    "text": "Its primary outcome was a composite end point"
+   },
+   {
+    "id": "C",
+    "text": "Its relative risk reduction was not statistically significant"
+   },
+   {
+    "id": "D",
+    "text": "Its selection criteria excluded patients like her"
+   },
+   {
+    "id": "E",
+    "text": "Its treatment effect was reported as a hazard ratio"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "External validity (generalizability) asks whether the result of a sound trial applies to a particular patient; it fails when the patient would not have been eligible and differs in ways that change the balance of benefit and harm.",
+   "correct": "Separate two questions. Internal validity: was the trial conducted well enough for its result to be true for the people studied? External validity: is my patient similar enough to those people for the result to apply? The practical test for the second is to read the eligibility criteria and ask whether the patient could have enrolled. This patient meets three separate exclusion criteria (diabetes, dementia and nursing home residence), and in addition her systolic pressure falls by 22 mm Hg on standing and she has fallen twice. The trial therefore provides no information on benefit in people like her, and the harms of intensive treatment (hypotension, syncope, falls) are exactly those to which she is most vulnerable. The result may be entirely valid and still not be applicable to her.",
+   "distractors": {
+    "A": "Lack of blinding is a threat to internal validity and matters most for subjective outcomes. Blinding to a blood pressure target is not feasible, and the outcome events were objective. It does not explain why the result fails to apply to this particular patient.",
+    "B": "A composite outcome requires a look at its components, but that is a question about interpreting the trial for anyone, not about this patient's difference from the participants.",
+    "C": "This is factually wrong for the data given: the interval of 0.64 to 0.89 excludes 1.0, so the result is statistically significant. It would be the main limitation if the interval had included 1.0.",
+    "E": "A hazard ratio is the standard measure for time-to-event outcomes and is not a limitation. One would also want the absolute risk reduction, but that again concerns the trial in general."
+   },
+   "pearl": "Before applying a trial, ask: would my patient have been enrolled? Then ask whether her baseline risk and her vulnerability to harm resemble those of the participants.",
+   "imgNote": "U.S. families frequently bring trial reports or news stories to visits and ask for the treatment described. The expected response is to explain respectfully why the evidence does or does not fit the patient, and to make the decision together with the patient or surrogate."
+  },
+  "glossary": [
+   {
+    "term": "nursing home",
+    "plain": "A residential facility providing 24-hour nursing care for people who cannot live independently."
+   }
+  ],
+  "refs": [
+   "Review: internal vs external validity, eligibility criteria and generalizability, individualized blood pressure goals in frail older adults"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-013",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "patient-safety",
+  "topic": "Attending responsibility for a supervised resident's error",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "supervision",
+   "error-disclosure"
+  ],
+  "stem": "An attending physician on the inpatient ward is supervising a second-year resident. A 74-year-old man with pneumonia and chronic kidney disease (estimated creatinine clearance 20 mL/min) was started by the resident on full-dose enoxaparin for a newly found deep venous thrombosis, without adjustment of the dose for kidney function. The attending physician co-signed the admission orders without noticing. On hospital day 3 the patient developed a rectus sheath hematoma and required transfusion of 2 units of packed red blood cells; he is now hemodynamically stable. The resident recognizes the dosing error, is visibly distressed and reports it to the attending physician. The patient asks why he bled.",
+  "lead": "Which of the following is the most appropriate action by the attending physician?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Disclose the error to the patient with the resident present"
+   },
+   {
+    "id": "B",
+    "text": "Document the bleeding as a known complication of therapy"
+   },
+   {
+    "id": "C",
+    "text": "Instruct the resident to disclose the error alone"
+   },
+   {
+    "id": "D",
+    "text": "Refer the resident for disciplinary action"
+   },
+   {
+    "id": "E",
+    "text": "Withhold disclosure until risk management completes its review"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "The supervising physician is responsible for care delivered by trainees, leads the disclosure of a harmful error, and treats the event as a system and teaching problem and not as grounds for punishment.",
+   "correct": "Three facts decide the answer. First, an error occurred and caused harm (hemorrhage and transfusion), and the patient has asked directly; he is owed a truthful explanation, an apology and a plan. Second, the attending physician is the physician of record and co-signed the order, so responsibility for both the error and the disclosure rests with the attending, who should lead the conversation. Third, the resident reported the error honestly and is distressed; including the resident models how disclosure is done and supports a colleague who is a 'second victim'. The same visit should cover what happened, what is being done (dose correction, monitoring) and what will be done to prevent recurrence. The event should also be entered in the hospital's safety reporting system so that a system fix, such as a renal dosing alert, can be considered.",
+   "distractors": {
+    "B": "Bleeding is a known risk of anticoagulation, but here it followed an avoidable dosing error. Recording it only as a complication, and answering the patient in those terms, is deception by omission. It would be accurate if the dose had been correct for his kidney function.",
+    "C": "Delegating the conversation leaves a trainee to carry a responsibility that belongs to the supervisor, and the patient to hear serious news from the less experienced physician. A resident may take the lead in a disclosure when well prepared, but with the attending present.",
+    "D": "A single honest error that was self-reported is managed with feedback, teaching and system review. Punishment discourages reporting. Formal referral would be appropriate for reckless conduct, concealment or a repeated pattern despite remediation.",
+    "E": "Risk management should be informed promptly and can advise, but the facts needed for an initial disclosure are already known, and delay damages trust. Waiting is reasonable only for details that are still uncertain, and the patient should be told that more information will follow."
+   },
+   "pearl": "The attending is accountable for what the team does. After a harmful error: care for the patient, disclose and apologize, report to the safety system, support the trainee.",
+   "imgNote": "In many training systems outside the U.S. a junior doctor's error is handled inside the hierarchy and the patient may not be told. U.S. standards (professional codes and hospital accreditation requirements) expect disclosure of harmful errors to the patient, led by the responsible attending, within a non-punitive 'just culture'."
+  },
+  "glossary": [
+   {
+    "term": "attending physician",
+    "plain": "The fully licensed senior physician with final legal responsibility for the patient's care and for supervising residents (equivalent to a consultant)."
+   },
+   {
+    "term": "risk management",
+    "plain": "The hospital department that deals with adverse events, patient complaints and legal liability."
+   }
+  ],
+  "refs": [
+   "Review: supervision and accountability, disclosure of harmful errors, just culture and the second victim"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-014",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "Responding to an attorney's subpoena for records",
+  "difficulty": 3,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "confidentiality",
+   "medical-records"
+  ],
+  "stem": "A family physician in private practice receives a subpoena at the office. It is signed by an attorney who represents the defendant in a lawsuit brought by one of the physician's patients, a 39-year-old woman injured in a motor vehicle collision. It requests her complete medical record within 14 days. The record includes treatment of depression and a past termination of pregnancy. No authorization signed by the patient is enclosed, the document is not signed by a judge, and nothing indicates that the patient or her attorney has been told of the request. The office manager asks what to do.",
+  "lead": "Which of the following is the most appropriate response?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Disregard the subpoena because no judge signed it"
+   },
+   {
+    "id": "B",
+    "text": "Mail the complete record to the attorney today"
+   },
+   {
+    "id": "C",
+    "text": "Remove the sensitive entries and send the remainder"
+   },
+   {
+    "id": "D",
+    "text": "Send a summary letter in place of the record"
+   },
+   {
+    "id": "E",
+    "text": "Verify patient authorization or notice before any release"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "A subpoena issued by an attorney is not a court order: it must be answered, but records are released only with the patient's authorization or after assurance that the patient was notified and could object.",
+   "correct": "Distinguish two documents. A court order signed by a judge compels disclosure of what it specifies. A subpoena signed by an attorney or court clerk is a formal demand that cannot be ignored but does not, by itself, override confidentiality. Under the federal privacy rule (HIPAA), a practice may release records in response to such a subpoena only if the patient has authorized it, or if the practice receives satisfactory assurance that the patient was given notice and a chance to object, or that a protective order has been sought. None of these is present. The correct course is to respond within the deadline but release nothing yet: contact the patient (or her attorney) for written authorization or confirmation of notice, and involve the practice's attorney or malpractice insurer. Many states add stricter protection for mental health and reproductive health records.",
+   "distractors": {
+    "A": "A subpoena is a legal instrument even without a judge's signature. Ignoring it can lead to a finding of contempt. A timely response is required, even if the response is an objection or a request for authorization.",
+    "B": "Immediate release without authorization or assurance of notice breaches confidentiality and the privacy rule. This would be appropriate if a valid authorization signed by the patient accompanied the request, or if a judge's order required it.",
+    "C": "Editing the record on the physician's own judgment neither satisfies the subpoena nor protects the patient, since the remainder is still released without her permission. Limiting what is produced is decided by the patient's authorization or by the court. Records must never be altered.",
+    "D": "A summary does not comply with a demand for records and still discloses protected information without authorization. A narrative report is sometimes provided at the request of the patient's own attorney, with her consent."
+   },
+   "pearl": "Court order signed by a judge: comply with exactly what it specifies. Attorney's subpoena: do not ignore it and do not release yet; obtain the patient's authorization or proof of notice, and call counsel.",
+   "imgNote": "Physicians in the U.S. receive legal requests for records far more often than in most countries, and patients themselves have a legal right to obtain copies of their records. The details differ from state to state, which is why the safe uniform answer is to respond on time, protect the record until authorization or a court order exists, and take legal advice."
+  },
+  "glossary": [
+   {
+    "term": "subpoena",
+    "plain": "A formal written legal demand to produce documents or to testify. It may be issued by an attorney or court clerk and is not the same as an order from a judge."
+   },
+   {
+    "term": "defendant",
+    "plain": "The person or company being sued."
+   }
+  ],
+  "refs": [
+   "Review: HIPAA disclosures in judicial proceedings, subpoena vs court order, release of sensitive records"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-015",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "Request to treat and prescribe for a family member",
+  "difficulty": 1,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "professional-boundaries",
+   "controlled-substances"
+  ],
+  "stem": "A 38-year-old internist receives a telephone call at home from her 67-year-old father, who lives nearby. He has hypertension and chronic low back pain, for which his primary care physician prescribed lisinopril and oxycodone. That physician retired last month. Her father says that finding a new doctor is a nuisance and asks her to take over his blood pressure treatment and to renew both prescriptions regularly, since \"you know me better than any stranger would.\" He feels well, has no new symptoms and has a 3-week supply of both medications.",
+  "lead": "Which of the following is the most appropriate response?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Agree to manage his hypertension but not his pain"
+   },
+   {
+    "id": "B",
+    "text": "Ask a partner to sign the prescriptions without a visit"
+   },
+   {
+    "id": "C",
+    "text": "Decline to prescribe and help him find a new physician"
+   },
+   {
+    "id": "D",
+    "text": "Prescribe both medications after documenting an examination"
+   },
+   {
+    "id": "E",
+    "text": "Prescribe oxycodone for 1 week as a bridge"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Physicians should not act as the treating physician for immediate family members except in emergencies or for minor short-term problems, and should not prescribe controlled substances for them.",
+   "correct": "The request is for ongoing management of a chronic disease and repeated prescription of an opioid, with no emergency: he is well and has 3 weeks of medication, which is enough time to establish care elsewhere. Treating a parent compromises care in predictable ways. Objectivity is lost; the physician may avoid sensitive questions and examinations; the relative may not disclose everything or may feel unable to refuse advice; and records and follow-up tend to be informal. With opioids there is the added difficulty of monitoring for misuse in a parent and regulatory risk for the physician. The helpful response is to decline kindly, explain why, and actively help him to obtain an appointment with a new primary care physician before his supply ends.",
+   "distractors": {
+    "A": "Avoiding the opioid removes one problem, but long-term management of hypertension is still ongoing care of a family member, with the same loss of objectivity and documentation. Informal treatment would be acceptable only for an emergency or a minor, self-limited problem.",
+    "B": "A prescription from a physician who has not evaluated the patient is improper prescribing and draws a colleague into the conflict. It would be appropriate for the partner to see him as a new patient in a proper visit.",
+    "D": "Writing a note does not remove the conflict of roles. A documented encounter is necessary whenever a physician does treat a relative in an emergency, but it does not make routine chronic care or opioid prescribing appropriate.",
+    "E": "He has a 3-week supply, so no bridge is needed, and a controlled substance is the least appropriate thing to prescribe for a relative. In a true emergency with no other physician available, brief treatment until care can be transferred is acceptable."
+   },
+   "pearl": "Family and self-treatment: emergencies and minor short-term problems only, document what you did, hand over promptly, and no controlled substances.",
+   "imgNote": "In many countries it is normal, even expected, for a physician to treat parents and siblings. U.S. professional guidance (American Medical Association Code of Medical Ethics) discourages it, and state medical boards have disciplined physicians for prescribing controlled drugs to relatives without a proper physician-patient relationship and record."
+  },
+  "glossary": [
+   {
+    "term": "primary care physician",
+    "plain": "The generalist (family physician, internist or pediatrician) who provides a patient's routine and continuing care; often abbreviated PCP."
+   }
+  ],
+  "refs": [
+   "Review: treating self and family, professional boundaries, prescribing of controlled substances"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-016",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "Ending a physician-patient relationship properly",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "patient-abandonment",
+   "professionalism"
+  ],
+  "stem": "A 47-year-old man with well-controlled hypertension has been a patient of a solo family physician for 4 years. During the past year he has shouted at the receptionist on several visits and twice threatened to \"make her sorry\" when his appointment started late. The physician discussed this with him, and he signed a written behavior agreement 3 months ago. Today in the office he again swore at and threatened a medical assistant. He has no acute medical problem and has a 2-month supply of his medication. After he leaves, the physician decides to end the relationship. Other primary care practices in the town are accepting new patients.",
+  "lead": "Which of the following is the most appropriate way to proceed?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask the front desk to stop offering him appointments"
+   },
+   {
+    "id": "B",
+    "text": "Decline further refills so that he seeks care elsewhere"
+   },
+   {
+    "id": "C",
+    "text": "Inform him by telephone that he is discharged effective today"
+   },
+   {
+    "id": "D",
+    "text": "Send written notice and remain available during a transition period"
+   },
+   {
+    "id": "E",
+    "text": "Transfer his records to another practice without notifying him"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "A physician may end a relationship with a patient for good reason but must avoid abandonment: written notice, a reasonable period of continued care, help with transfer and release of records.",
+   "correct": "The physician is entitled to end the relationship: the behavior is repeated, threatens staff, and has continued after a warning and a written agreement, and the patient is medically stable with other physicians available. What matters is the process. Abandonment is ending care unilaterally without giving the patient a reasonable opportunity to find another physician. The accepted steps are: (1) notify the patient in writing, usually by a letter that can be tracked; (2) state a date after which care will end, giving reasonable time (30 days is commonly used); (3) continue to provide necessary and urgent care and prescriptions until that date; (4) offer help in finding another physician; and (5) transfer a copy of the record promptly when he authorizes it. The reason and the steps are documented in the chart.",
+   "distractors": {
+    "A": "Quietly blocking access ends care without notice, which is the definition of abandonment, and leaves staff to deliver the message. Appointments may be restricted only after formal notice and the transition period.",
+    "B": "Refusing necessary medication to push a patient away exposes him to harm from untreated hypertension and is abandonment. Prescriptions should continue through the notice period.",
+    "C": "Notice should be in writing, and immediate termination gives him no time to arrange care. Immediate discharge is considered only in exceptional situations such as violence, and even then written notice and information on obtaining emergency care are provided.",
+    "E": "Records are transferred at the patient's request and with his authorization, to a physician he has chosen. Sending them without telling him neither gives notice nor respects confidentiality."
+   },
+   "pearl": "Ending a relationship is permitted; abandonment is not. Written notice, reasonable time, interim urgent care, help with transfer, records on request. Never end it in the middle of an acute illness.",
+   "imgNote": "In systems where patients are assigned to a clinic or attend any available doctor, the idea of formally 'discharging' a patient may be unfamiliar. In the U.S. the relationship is treated as a continuing duty of care, and ending it improperly can lead to a complaint to the state medical board or a lawsuit for abandonment. The exact notice period is set by state rules and custom."
+  },
+  "glossary": [
+   {
+    "term": "medical assistant",
+    "plain": "An office staff member who rooms patients, records vital signs and assists the physician; not a nurse or physician."
+   },
+   {
+    "term": "behavior agreement",
+    "plain": "A written statement of the conduct expected of a patient, signed by the patient after a problem has occurred."
+   }
+  ],
+  "refs": [
+   "Review: termination of the physician-patient relationship, patient abandonment, managing disruptive patients"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-017",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "Prescription monitoring programme shows multiple prescribers",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "controlled-substances",
+   "opioid-use-disorder"
+  ],
+  "stem": "A 44-year-old woman comes to the office as a new patient. She reports chronic neck pain after a collision 3 years ago and requests prescriptions for oxycodone and alprazolam, stating that her previous physician moved away and that she will run out in 2 days. She appears comfortable. Vital signs are normal, and examination shows mild paraspinal tenderness with a normal neurologic examination. Before prescribing, the physician checks the state prescription drug monitoring program. It shows that during the past 3 months she has filled opioid prescriptions from four prescribers and benzodiazepine prescriptions from two others, at five pharmacies.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Decline all prescriptions and end the visit"
+   },
+   {
+    "id": "B",
+    "text": "Discuss the findings with her and assess for opioid use disorder"
+   },
+   {
+    "id": "C",
+    "text": "Dismiss her from the practice"
+   },
+   {
+    "id": "D",
+    "text": "Notify law enforcement of prescription fraud"
+   },
+   {
+    "id": "E",
+    "text": "Prescribe the requested medications for 30 days"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Prescription monitoring data that suggest multiple prescribers are clinical information: the physician discusses them openly with the patient, assesses for a substance use disorder and overdose risk, and offers treatment instead of either prescribing or dismissing.",
+   "correct": "The monitoring report shows a high-risk pattern: opioids and benzodiazepines together, from six prescribers and five pharmacies in 3 months. This combination carries a substantial risk of fatal overdose, so writing the requested prescriptions is unsafe. But the finding is also a sign of a probable medical condition, and the visit is an opportunity. The physician should tell her plainly and without accusation what the report shows, ask about her use, confirm the data (errors occur), screen for opioid and sedative use disorder and withdrawal risk, and agree on a safe plan. That plan may include medication treatment for opioid use disorder such as buprenorphine, a supervised benzodiazepine taper (abrupt cessation can cause seizures), naloxone for overdose rescue, and non-opioid treatment of her pain. The Centers for Disease Control and Prevention opioid prescribing guideline advises clinicians not to dismiss patients on the basis of monitoring-programme information.",
+   "distractors": {
+    "A": "Refusing to continue unsafe prescriptions is correct, but ending the visit there leaves a patient with probable dependence on two drugs to withdraw unsupervised or to turn to illicit supplies. Declining is appropriate only together with assessment and an alternative plan.",
+    "C": "Dismissal abandons a patient at the moment a treatable and potentially lethal condition has been identified. Ending the relationship might be considered later for threats or violence, with proper notice, not for a monitoring-programme result.",
+    "D": "The report is a clinical tool intended to improve patient safety. Routine reporting of patients to the police is not expected and breaches confidentiality. Involving law enforcement could arise in circumstances such as a forged or stolen prescription, according to state law.",
+    "E": "Co-prescribing an opioid and a benzodiazepine to a patient already receiving both from several sources adds directly to overdose risk. A prescription could follow only after the picture is clarified and as part of a single-prescriber plan."
+   },
+   "pearl": "Check the monitoring programme before prescribing a controlled substance. An unexpected result begins a conversation and an assessment; it does not end the relationship.",
+   "imgNote": "Prescription drug monitoring programs are state-run electronic databases that record every controlled-substance prescription dispensed; rules on when a prescriber must check them vary by state. IMGs from countries where opioids are rarely prescribed for outpatients should note both sides of U.S. teaching: caution in prescribing, and treating opioid use disorder as a medical illness."
+  },
+  "glossary": [
+   {
+    "term": "prescription drug monitoring program",
+    "plain": "A state database (PDMP) listing the controlled-substance prescriptions a patient has filled, with prescriber and pharmacy, which clinicians can consult before prescribing."
+   }
+  ],
+  "refs": [
+   "Review: prescription drug monitoring programs, opioid and benzodiazepine co-prescribing, assessment and treatment of opioid use disorder"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-018",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "Telemedicine across state lines: where licensure applies",
+  "difficulty": 1,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "telemedicine",
+   "licensure"
+  ],
+  "stem": "A psychiatrist practises in an office in one state and holds a medical license in that state only. She has treated a 20-year-old man for major depressive disorder for 2 years. He has now moved to a university in a different state, where he will live for the academic year, although his permanent address remains his parents' home near her office. He sends a message through the patient portal asking to continue regular appointments by video from his dormitory room. He is stable on sertraline and has no suicidal ideation. Before agreeing, the psychiatrist considers what she must confirm.",
+  "lead": "Which of the following determines where the physician must be authorized to practise medicine for these visits?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Location of the patient at the time of the visit"
+   },
+   {
+    "id": "B",
+    "text": "Location of the patient's permanent home address"
+   },
+   {
+    "id": "C",
+    "text": "Location of the physician at the time of the visit"
+   },
+   {
+    "id": "D",
+    "text": "Location of the physician's primary office"
+   },
+   {
+    "id": "E",
+    "text": "Location of the telemedicine company's headquarters"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "For telemedicine, the practice of medicine is considered to occur where the patient is physically located during the encounter, so the physician must satisfy that state's licensure rules.",
+   "correct": "Medical licensure in the U.S. is granted by each state, to protect the public of that state. The general rule adopted by state medical boards is that care is delivered where the patient is at the moment of the encounter. During these visits the patient will be in his dormitory in the second state, so the psychiatrist needs a license, or some other form of permission recognized by that state (some states offer telemedicine registration, exceptions for continuity of care with an established patient, or an expedited license through an interstate compact). Her task before agreeing is to check that state's rules, and those of her malpractice insurer. If she cannot meet them, she should help him to establish care with a clinician licensed there and remain available when he is physically back in her state.",
+   "distractors": {
+    "B": "Permanent address, insurance address or state of residence do not determine jurisdiction. If he were at his parents' home during a visit, he would be located in her state and her license would suffice.",
+    "C": "The physician's own location matters to her own state board, but it does not give her authority to treat a patient who is in another state. It would be sufficient only if the patient were in the same state.",
+    "D": "The site of the office is irrelevant for the same reason: authority to practise follows the patient's location, not the place where the practice is registered.",
+    "E": "The technology vendor provides a communication tool and has no bearing on professional licensure. Its location matters only for business and data-security questions."
+   },
+   "pearl": "Telemedicine: the visit takes place where the patient is. Confirm the patient's location at the start of every remote visit and know that state's rules.",
+   "imgNote": "Graduates from countries with a single national medical register are often surprised that a U.S. license is valid in one state only. Exceptions and compacts exist and change, so the exam tests only the principle: the patient's location at the time of care governs."
+  },
+  "glossary": [
+   {
+    "term": "patient portal",
+    "plain": "A secure website or application through which patients send messages to the office, see results and request appointments."
+   }
+  ],
+  "refs": [
+   "Review: state medical licensure, telemedicine standards of state medical boards, interstate licensure compact (principle)"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-019",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "patient-safety",
+  "topic": "Covering physician and a critical result on a colleague's patient",
+  "difficulty": 1,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "cross-coverage",
+   "critical-results"
+  ],
+  "stem": "An internist is on call by telephone on a Saturday evening for the patients of her group practice. The laboratory calls with a critical result on a specimen drawn on Friday afternoon at the request of one of her partners, who is away until Monday. The patient is a 72-year-old man with stage 3 chronic kidney disease who takes lisinopril and spironolactone. The serum potassium concentration is 6.7 mEq/L; the laboratory reports that the specimen was not hemolyzed. The partner's sign-out list did not mention any pending tests. The patient's telephone number is in the electronic record.",
+  "lead": "Which of the following is the most appropriate action?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask the laboratory to call the ordering physician on Monday"
+   },
+   {
+    "id": "B",
+    "text": "Forward the result to the partner's electronic inbox"
+   },
+   {
+    "id": "C",
+    "text": "Leave a note for the office staff to schedule a visit"
+   },
+   {
+    "id": "D",
+    "text": "Order a repeat potassium measurement for Monday morning"
+   },
+   {
+    "id": "E",
+    "text": "Telephone the patient now and direct him to the emergency department"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "The covering physician assumes full responsibility for the practice's patients during the coverage period, including acting on critical results of tests that someone else ordered.",
+   "correct": "Coverage is not message-taking. For the period of the call the covering physician is this patient's physician, and a critical result communicated to her is hers to act on. A potassium of 6.7 mEq/L in a non-hemolyzed specimen, in a man with chronic kidney disease taking two drugs that raise potassium, is a real and dangerous finding that can cause a fatal arrhythmia without warning symptoms. It needs an electrocardiogram, repeat measurement and treatment within hours, not days. The right action is to reach the patient now, explain the result, tell him to stop the two drugs and go to the emergency department, call ahead to the department, document the call, and inform the partner afterwards. If he cannot be reached by telephone, the next step is his emergency contact and, failing that, a welfare check by emergency services.",
+   "distractors": {
+    "A": "The laboratory has done its job by reaching the responsible on-call physician. Sending the result back into a queue for Monday leaves a life-threatening abnormality unaddressed for more than 36 hours.",
+    "B": "Forwarding is appropriate for non-urgent results that the ordering physician can handle on return. It is also a courtesy after acting on an urgent one. It is not a substitute for acting.",
+    "C": "An office visit next week is suitable for a mildly abnormal, non-urgent result. Severe hyperkalemia requires cardiac monitoring and treatment that an office note cannot arrange in time.",
+    "D": "Repeating the test is reasonable, but it should be done tonight in a monitored setting together with an electrocardiogram. Waiting until Monday would be acceptable only for a borderline value in a hemolyzed specimen from a patient at low risk."
+   },
+   "pearl": "On call, every result that reaches you is yours. A good sign-out lists pending tests with an 'if-then' plan; a missing sign-out does not remove the covering physician's duty to act.",
+   "imgNote": "Most U.S. office practices share after-hours telephone coverage among partners, and the physician on call may never have met the patient. Courts and medical boards hold the covering physician to the same duty of care as the patient's own physician for the period of coverage."
+  },
+  "glossary": [
+   {
+    "term": "on call",
+    "plain": "Responsible, usually by telephone from home, for urgent problems of the practice's patients outside office hours."
+   },
+   {
+    "term": "sign-out",
+    "plain": "The handoff summary one physician gives to the colleague who will cover his or her patients."
+   },
+   {
+    "term": "group practice",
+    "plain": "An office shared by several physicians who share staff and cover one another's patients."
+   }
+  ],
+  "refs": [
+   "Review: cross-coverage responsibilities, communication of critical laboratory values, follow-up of pending test results"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-020",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "patient-safety",
+  "topic": "Disclosure after a serious adverse event still under review",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "error-disclosure",
+   "adverse-event"
+  ],
+  "stem": "A 58-year-old woman was admitted to the surgical ward after an uncomplicated cholecystectomy. Six hours later she was found unresponsive and without a pulse; she was resuscitated and is now in the intensive care unit with severe anoxic brain injury. Her attending surgeon has learned that the infusion pump delivering her hydromorphone was set to ten times the ordered rate. How this happened is not yet known, and the hospital has begun a formal review that will take several weeks. Her husband, who is her health care agent, asks the surgeon what happened. A hospital administrator has advised the surgeon to say nothing about the pump until the review is finished.",
+  "lead": "Which of the following is the most appropriate response to the husband?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Arrange for the hospital attorney to meet him instead"
+   },
+   {
+    "id": "B",
+    "text": "Explain that respiratory arrest is a recognized risk of opioids"
+   },
+   {
+    "id": "C",
+    "text": "Tell him now what is known, apologize, and promise updates"
+   },
+   {
+    "id": "D",
+    "text": "Tell him that the nurse who set the pump was at fault"
+   },
+   {
+    "id": "E",
+    "text": "Wait for the review to finish before discussing the cause"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "After a serious adverse event, the responsible physician promptly tells the patient or surrogate the facts known so far, including that an error occurred, expresses regret, avoids speculation and blame, and commits to sharing the findings of the investigation.",
+   "correct": "The key facts are that serious harm has occurred, that one cause is already established (the pump ran at ten times the ordered rate), and that the details of how are still unknown. Disclosure does not wait for a complete account. The surgeon should meet the husband promptly and in private, and say what is known: his wife received far more opioid than was ordered, this caused her breathing and heart to stop, and it should not have happened. The surgeon should apologize, explain her current condition and care, say that the hospital is investigating exactly how it occurred, and give a time for the next conversation and a name to contact. Statements should be limited to facts; what is not known should be called unknown. As her agent, the husband needs this information to make decisions for her, and families who later discover concealment lose trust and are more, not less, likely to sue.",
+   "distractors": {
+    "A": "Risk management and legal staff should be informed and may attend, but disclosure is the duty of the treating physician, who has the relationship with the family. Sending a lawyer in the physician's place signals concealment.",
+    "B": "The statement is true in general and deliberately misleading here, because it hides a known tenfold dosing error. It would be an honest explanation only if the ordered dose had been given correctly.",
+    "D": "Who or what was responsible is not yet known; pump design, the order, pharmacy labelling and staffing may all have contributed. Naming an individual is speculation and unjust blame. The findings are shared when the review establishes them.",
+    "E": "A review lasting weeks cannot justify weeks of silence about facts already established. Waiting is appropriate only for conclusions that depend on the review, and the family should be told that these will follow."
+   },
+   "pearl": "Disclose early, disclose what is known, say what is not yet known, apologize, and come back. Disclosure is a series of conversations, not a single meeting after the investigation.",
+   "imgNote": "In many health systems families are told little after a catastrophic event, and physicians fear that an apology is an admission of liability. U.S. professional and accreditation standards require disclosure of unanticipated outcomes, and many states have laws that limit the use of an expression of sympathy as evidence in court; the scope of that protection varies by state."
+  },
+  "glossary": [
+   {
+    "term": "health care agent",
+    "plain": "The person a patient has legally appointed to make medical decisions if the patient cannot (also called a health care proxy or holder of a durable power of attorney for health care)."
+   },
+   {
+    "term": "attending surgeon",
+    "plain": "The fully licensed senior surgeon with final responsibility for the patient's care."
+   }
+  ],
+  "refs": [
+   "Review: disclosure of adverse events and medical errors, communication with surrogates, apology and institutional response"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-021",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "Quality improvement versus research requiring review",
+  "difficulty": 3,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "research-ethics",
+   "quality-improvement"
+  ],
+  "stem": "A physician in a large group practice has designed a smartphone application that instructs patients with hypertension to increase their own medication doses according to home blood pressure readings. This approach is not part of current care in the practice. She proposes to assign 400 of the practice's patients at random to the application or to usual office-based care, to collect their blood pressure readings and adverse events for 1 year in a file that includes their names, and to submit the comparison for publication so that other practices can decide whether to adopt the method. A colleague suggests that the plan is simply a quality improvement project and can begin next week.",
+  "lead": "Which of the following is the most appropriate step before the project starts?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Apply to an institutional review board for review of the protocol"
+   },
+   {
+    "id": "B",
+    "text": "Ask the practice's medical director to approve it as quality improvement"
+   },
+   {
+    "id": "C",
+    "text": "Begin enrollment, since both groups receive antihypertensive drugs"
+   },
+   {
+    "id": "D",
+    "text": "Obtain verbal agreement and record it in each patient's chart"
+   },
+   {
+    "id": "E",
+    "text": "Register the project with the state medical board"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "A systematic investigation designed to produce generalizable knowledge is research on human subjects and needs review by an institutional review board before it begins; quality improvement applies accepted practice locally and does not.",
+   "correct": "Ask what the project is designed to do. Quality improvement puts an already accepted practice into effect in one's own setting and measures whether local performance improves, for example a checklist to raise the rate of recommended vaccination. Research is a systematic investigation designed to develop or contribute to generalizable knowledge. This plan has the marks of research: the intervention is untested and outside current care; patients are allocated by chance and not by clinical judgment; identifiable data are collected for the study; and the stated aim is to inform other practices. Participants also bear risk, since self-directed dose increases can cause hypotension or electrolyte and kidney problems. The project must therefore go to an institutional review board, which decides on the consent process and safeguards, before any patient is enrolled. When a project's status is uncertain, the board, not the investigator, makes the determination.",
+   "distractors": {
+    "B": "Leadership approval is appropriate for genuine quality improvement, such as applying an accepted guideline and auditing the results. A medical director cannot waive independent review of human-subjects research, and calling a randomized trial 'quality improvement' does not change what it is.",
+    "C": "The drugs are standard but the strategy for adjusting them is experimental, and patients are being randomized to it. Starting without review would be acceptable only for a change in routine practice that the whole clinic adopts as accepted care.",
+    "D": "Consent is necessary but is one element of what the board reviews; the board decides what form it must take. An undocumented verbal agreement obtained without independent review does not meet the standard for a randomized study with identifiable data.",
+    "E": "State medical boards license and discipline physicians. They do not review or register research protocols. Clinical trials are registered in a public trial registry, in addition to and not instead of ethics review."
+   },
+   "pearl": "Research versus quality improvement turns on design and purpose: random allocation, a novel intervention and the aim of generalizable knowledge point to research. If in doubt, ask the institutional review board.",
+   "imgNote": "An institutional review board is the U.S. equivalent of a research ethics committee. An intention to publish does not by itself make a project research, since quality improvement work is also published, but it is one sign of an aim to generalize. Physicians in office practice without a hospital board can use an affiliated or independent board."
+  },
+  "glossary": [
+   {
+    "term": "group practice",
+    "plain": "An office shared by several physicians with common staff, records and patients."
+   }
+  ],
+  "refs": [
+   "Review: definition of human-subjects research, institutional review board oversight, distinguishing quality improvement from research"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-022",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "Pay-for-performance target conflicting with patient welfare",
+  "difficulty": 3,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "pay-for-performance",
+   "conflict-of-interest"
+  ],
+  "stem": "An 84-year-old woman comes to the office for follow-up of type 2 diabetes mellitus of 22 years' duration. She lives alone and has mild cognitive impairment, stage 3 chronic kidney disease and coronary artery disease. Medications include insulin glargine at bedtime and glipizide. In the past 2 months she has had two episodes of confusion with fingerstick glucose readings near 50 mg/dL (2.8 mmol/L); one caused a fall. Her hemoglobin A1c is 8.3%. The practice's insurer pays the physician an annual bonus based on the proportion of patients with diabetes whose hemoglobin A1c is below 8.0%, and the practice manager has flagged this patient as \"not at goal.\"",
+  "lead": "Which of the following is the most appropriate management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Add mealtime insulin to bring her hemoglobin A1c below 8%"
+   },
+   {
+    "id": "B",
+    "text": "Advise her to transfer her care to another practice"
+   },
+   {
+    "id": "C",
+    "text": "Increase the glargine dose and recheck in 3 months"
+   },
+   {
+    "id": "D",
+    "text": "Refer her to an endocrinologist so that she leaves the measured panel"
+   },
+   {
+    "id": "E",
+    "text": "Simplify her regimen to reduce hypoglycemia and document an individualized goal"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "When a financial incentive tied to a performance measure conflicts with what is best for an individual patient, the physician's obligation is to the patient: individualize the goal, document the reasoning and accept the effect on the measure.",
+   "correct": "Decide first what is medically right, as if no bonus existed. She is 84, frail, cognitively impaired, lives alone, has kidney disease and has had two episodes of significant hypoglycemia, one with a fall. For such a patient the harm of tight control is immediate (hypoglycemia, falls, arrhythmia) while any microvascular benefit lies years ahead; the American Diabetes Association Standards of Care advise less stringent glycemic goals for older adults with multiple chronic illnesses, cognitive impairment or a risk of hypoglycemia. The right treatment is therefore to reduce risk: stop the sulfonylurea, which is cleared poorly in kidney disease and is the likely cause, review the insulin dose, and record a higher individualized goal with the reasons. Then look at the incentive. Intensifying treatment to earn the bonus would place the physician's financial interest above her welfare, which is a conflict of interest. Measures apply to populations, and some patients will properly fall outside them.",
+   "distractors": {
+    "A": "Adding mealtime insulin makes the regimen more complex and more dangerous for a cognitively impaired woman living alone, in order to satisfy a number. It could suit a robust patient with a long life expectancy and no hypoglycemia.",
+    "B": "Removing patients who lower the practice's scores is known as 'cherry-picking' and is abandonment for financial reasons. Transfer is appropriate when the patient wishes it or needs services the practice cannot offer.",
+    "C": "Raising the basal insulin dose in a patient who already has symptomatic hypoglycemia invites a more severe episode. It would be reasonable for a patient above an appropriate goal who has no hypoglycemia.",
+    "D": "Referral is made for the patient's benefit, when specialist expertise is needed. Using referral to shift a patient out of a measured panel is manipulation of the measure ('gaming') and is dishonest."
+   },
+   "pearl": "A quality measure describes good care for the average patient. For the patient in front of you, do what is right, write down why, and never select, discharge or overtreat patients to improve a score.",
+   "imgNote": "Many U.S. insurers, including Medicare, link part of a physician's payment to quality measures such as hemoglobin A1c or blood pressure control (often called pay-for-performance or value-based payment). Step 3 expects you to recognize the conflict of interest this can create and to put the individual patient first."
+  },
+  "glossary": [
+   {
+    "term": "practice manager",
+    "plain": "The non-physician administrator who runs the business side of a medical office."
+   },
+   {
+    "term": "hemoglobin A1c",
+    "plain": "Glycated hemoglobin (HbA1c), reported in the U.S. as a percentage. 8.0% is about 64 mmol/mol."
+   },
+   {
+    "term": "insurer",
+    "plain": "The public or private health insurance organization that pays the practice for its patients' care."
+   }
+  ],
+  "refs": [
+   "Review: pay-for-performance and conflicts of interest, individualized glycemic goals in older adults, unintended consequences of quality measures"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-023",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "Consent when capacity fluctuates with delirium",
+  "difficulty": 2,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "decision-making-capacity",
+   "delirium"
+  ],
+  "stem": "An 81-year-old man is on the inpatient ward 3 days after repair of a hip fracture. He has had postoperative delirium: nurses record that he is alert, oriented and conversing appropriately each morning but becomes disoriented and agitated after sunset. Telemetry has shown intermittent sinus pauses with brief lightheadedness, and the cardiologist recommends a permanent pacemaker within the next few days; it is not an emergency. He has no advance directive and no cognitive impairment before admission. At 8 PM the hospitalist finds him unable to say where he is or to repeat what a pacemaker is. His daughter is at the bedside and offers to sign the consent form.",
+  "lead": "Which of the following is the most appropriate way to obtain consent for the procedure?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask his daughter to give consent this evening"
+   },
+   {
+    "id": "B",
+    "text": "Petition a court to appoint a guardian"
+   },
+   {
+    "id": "C",
+    "text": "Reassess him when he is lucid and seek his own consent"
+   },
+   {
+    "id": "D",
+    "text": "Request psychiatric consultation to declare him incompetent"
+   },
+   {
+    "id": "E",
+    "text": "Schedule the procedure under implied consent"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Decision-making capacity is specific to a decision and to a moment; when it fluctuates, as in delirium, and the decision can wait, the patient should be assessed and asked during a lucid interval.",
+   "correct": "Capacity is not a permanent label. It is the ability, at a given time, to understand the relevant information, appreciate how it applies to oneself, reason about the options and express a choice. At 8 PM this patient lacks it. But three facts in the stem point to the answer: his delirium has a predictable pattern with clear mornings, he had normal cognition before admission, and the pacemaker is needed within days, not hours. Because the decision can safely be postponed, the physician should return in the morning, assess capacity for this particular decision, and if it is present obtain the patient's own informed consent, ideally with his daughter present and with documentation of the assessment. A surrogate decides only when the patient lacks capacity and the decision cannot wait for it to return. Treating the causes of delirium also helps to restore capacity.",
+   "distractors": {
+    "A": "The daughter would be the appropriate surrogate if he lacked capacity and the decision could not wait, or if his incapacity were persistent. Using a surrogate when the patient is expected to be able to decide tomorrow bypasses his autonomy unnecessarily.",
+    "B": "Guardianship is a slow legal process for people with lasting incapacity and no suitable surrogate. It has no place in a transient, fluctuating state when a willing family member exists.",
+    "D": "Any physician can and should assess capacity; psychiatric consultation helps in difficult cases, such as suspected psychiatric illness affecting judgment. 'Competence' is a legal status decided by a court, and a declaration is neither needed nor appropriate for temporary delirium.",
+    "E": "Implied consent applies to emergencies in which delay would cause serious harm and no one is available to consent. The stem states that the procedure is not an emergency."
+   },
+   "pearl": "Capacity is decision-specific and time-specific. In delirium: treat the cause, choose the lucid interval, and let the patient decide if the decision can wait.",
+   "imgNote": "In many cultures the family routinely decides for an elderly hospitalized relative, and a willing daughter's signature would be accepted. In the U.S. an adult who has capacity, even intermittently, makes his or her own decisions; the family is turned to only when the patient cannot decide. 'Capacity' is a clinical judgment made by the treating physician, while 'competence' is determined by a court."
+  },
+  "glossary": [
+   {
+    "term": "hospitalist",
+    "plain": "A physician, usually an internist, whose practice consists of caring for patients admitted to the hospital."
+   },
+   {
+    "term": "advance directive",
+    "plain": "A legal document, such as a living will or the appointment of a health care agent, stating a person's wishes for care if he or she cannot decide."
+   },
+   {
+    "term": "Telemetry",
+    "plain": "Continuous bedside monitoring of the heart rhythm on a hospital ward."
+   }
+  ],
+  "refs": [
+   "Review: assessment of decision-making capacity, delirium and fluctuating capacity, order of surrogate decision-making"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-024",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "The unsafe older driver with dementia",
+  "difficulty": 1,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "driving-safety",
+   "dementia"
+  ],
+  "stem": "An 82-year-old man is brought to the office by his daughter. He has had Alzheimer dementia for 4 years and now needs help with managing money and medications. During the past 3 months he has had two minor collisions in parking lots, and last week he was found by police 20 miles from home, unable to explain where he was going. He says that he has driven for 60 years without trouble and intends to continue; his daughter is frightened but does not want to upset him. His score on a standard cognitive screening test is in the range of moderate dementia. Vision and motor examination are normal.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Advise the daughter to disable his car without telling him"
+   },
+   {
+    "id": "B",
+    "text": "Counsel him to stop driving and follow the state's reporting law"
+   },
+   {
+    "id": "C",
+    "text": "Document his wish to drive and readdress it in 1 year"
+   },
+   {
+    "id": "D",
+    "text": "Order MRI of the brain before giving any advice"
+   },
+   {
+    "id": "E",
+    "text": "Recommend that he drive only in daylight on familiar roads"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "A physician who identifies a patient as an unsafe driver must tell the patient directly to stop driving, involve the family in alternatives, document the advice, and report to the licensing authority as the state's law requires or permits.",
+   "correct": "There is clear evidence of unsafe driving: moderate dementia with loss of instrumental activities, two collisions and an episode of getting lost at the wheel. The physician has duties both to the patient and to the public, and they point the same way. The uniform steps are: (1) tell the patient, honestly and with empathy, that he is no longer safe to drive and should stop now; (2) include his daughter and plan practical alternatives for transport, since loss of driving threatens independence; (3) document the assessment and the advice; and (4) follow the law of the state on reporting to the driver licensing agency. Some states require physicians to report specified conditions, and most others permit reporting in good faith. Where reporting is permitted but not required, it is appropriate when a patient who poses a clear danger refuses to stop, and he should be told that the report is being made.",
+   "distractors": {
+    "A": "Families sometimes have to restrict access to a car, but arranging this in secret as the first step is deception and omits the physician's own duty to counsel the patient. It may become part of the plan after an honest conversation if he continues to drive.",
+    "C": "Respect for autonomy does not extend to choices that seriously endanger other people, and his insight is impaired by the disease. Recording his preference and waiting a year leaves a known hazard on the road.",
+    "D": "Imaging will not change the conclusion, which rests on his function and recent events. It could be part of the initial evaluation of a new cognitive disorder, not a condition for safety advice in established dementia.",
+    "E": "Restrictions can be reasonable for a person with very mild impairment and no driving incidents, with regular reassessment. Getting lost and crashing at a moderate stage of dementia show that restricted driving is not safe."
+   },
+   "pearl": "Unsafe driver: advise cessation clearly, involve the family, document, and know whether your state makes reporting mandatory or permissive.",
+   "imgNote": "Reporting rules differ from state to state (mandatory in a few, permitted with legal protection in most), and the exam tests only the common principle. Outside large cities, life in the U.S. depends heavily on driving, so this conversation is harder, and more important, than in countries with dense public transport. A formal on-road driving evaluation can help in borderline cases."
+  },
+  "refs": [
+   "Review: assessment and counseling of older drivers, dementia and driving, physician reporting to licensing authorities (state-dependent)"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "s3-fip-025",
+  "step": "step3",
+  "system": "ethics",
+  "discipline": "ethics-communication",
+  "topic": "Opioid titration at the end of life: double effect",
+  "difficulty": 3,
+  "tags": [
+   "step3-fip",
+   "img-focus",
+   "end-of-life-care",
+   "double-effect"
+  ],
+  "stem": "A 67-year-old woman with metastatic lung cancer is on the inpatient ward receiving comfort-focused care. Two days ago, while she had decision-making capacity, she stated that her only goal was relief of pain and breathlessness, and a do-not-resuscitate order was written. Today she is drowsy but grimacing and moaning, and she is using accessory muscles to breathe at 32/min despite a continuous morphine infusion and extra doses, which give relief for only a few minutes. The nurse is reluctant to give more morphine because \"it might stop her breathing.\" Her son, in tears, asks the physician to \"give her enough to end this now.\"",
+  "lead": "Which of the following is the most appropriate action?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Continue the current morphine rate to avoid respiratory depression"
+   },
+   {
+    "id": "B",
+    "text": "Give a dose of morphine large enough to end her life"
+   },
+   {
+    "id": "C",
+    "text": "Obtain an ethics consultation before changing treatment"
+   },
+   {
+    "id": "D",
+    "text": "Titrate the morphine upward until she is comfortable"
+   },
+   {
+    "id": "E",
+    "text": "Transfer her to the intensive care unit for noninvasive ventilation"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Under the principle of double effect, it is ethical to increase opioids as far as needed to relieve suffering in a dying patient even if death might be hastened, provided that the intent is relief of symptoms and the dose is proportionate; giving a dose intended to cause death is not.",
+   "correct": "She is dying, she is suffering (grimacing, moaning, labored breathing at 32/min), and she stated her goal clearly while she had capacity. The present dose is failing, so it must be increased, in steps proportionate to her distress, until she is comfortable. The principle of double effect explains why this is permissible even with a foreseen risk of respiratory depression: (1) the act itself, giving an analgesic, is good; (2) the intended effect is relief of pain and breathlessness; (3) the bad effect, possibly earlier death, is foreseen but not intended; (4) the bad effect is not the means by which relief is achieved; and (5) the reason is proportionately serious. In practice, opioids titrated to symptoms rarely hasten death. The nurse and the son should each have this explained. If symptoms cannot be controlled by any other means, proportionate palliative sedation, with consent from the patient or surrogate, rests on the same reasoning.",
+   "distractors": {
+    "A": "Holding the dose leaves a dying patient in uncontrolled pain and dyspnea, contrary to her stated wishes, out of a fear that is ethically and clinically unfounded here. Caution about respiratory depression is appropriate for an opioid-naive patient whose goal is recovery.",
+    "B": "A dose chosen in order to cause death is euthanasia: death is the intended effect and the means of ending suffering, which fails the conditions of double effect. It is illegal throughout the U.S., whatever the family asks. The son's request should be heard as a plea for relief of her suffering.",
+    "C": "Ethics consultation is valuable for unresolved conflict or real uncertainty about goals. Neither exists: her wishes are documented and the standard of care is clear. Waiting for a consultation prolongs suffering; educating the nurse at the bedside is quicker and sufficient.",
+    "E": "Escalation to intensive care and ventilatory support contradicts her comfort-focused goals and would prolong dying. It would be considered for a patient with a reversible cause of respiratory failure who wants life-prolonging treatment."
+   },
+   "pearl": "Double effect turns on intent and proportion: dose to comfort, not to death. Relief of terminal suffering is an obligation, not an option.",
+   "imgNote": "In many countries opioids are scarce, restricted or feared, and dying patients are often undertreated. In U.S. practice aggressive symptom control at the end of life is the standard of care and is distinct from both euthanasia (illegal in every state) and physician-assisted dying (in which a capable patient self-administers a prescribed drug, legal in some states only)."
+  },
+  "glossary": [
+   {
+    "term": "do-not-resuscitate order",
+    "plain": "A medical order that cardiopulmonary resuscitation should not be attempted if the heart or breathing stops (DNR). It does not limit other treatment."
+   },
+   {
+    "term": "comfort-focused care",
+    "plain": "Care whose aim is relief of symptoms and quality of life and not prolongation of life."
+   }
+  ],
+  "refs": [
+   "Review: principle of double effect, opioid titration for terminal pain and dyspnea, palliative sedation vs euthanasia and assisted dying"
+  ],
+  "status": "draft-ai"
+ }
+]
