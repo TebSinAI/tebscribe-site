@@ -121,7 +121,8 @@
  *     exam: null | { blockSize, blockSeconds, blockIndex, onBreak: bool, breakTotalMs, breakRemainingMs,
  *                    blocks: [{ start, end (exclusive), limitMs, status: "pending"|"active"|"done" }] },
  *     pauses: n, result: null | results summary (see finishSession; without items) }
- *   A finished session is stored compact: struck / highlights / submitted are dropped.
+ *   A finished session is stored compact: `submitted` and empty fields are dropped. `struck` and `highlights`
+ *   are kept (when not empty) so review can show the learner's own marks, and so they are part of backups.
  *
  * getSession(id) -> session | null
  * listSessions() -> newest first [{ id, label, mode, step, status, createdAt, finishedAt, count, answered,
@@ -1172,7 +1173,18 @@
         const ok = answered && it.selected === s.key[qid];
         correctAt[i] = answered ? ok : null;
         bump(sys, q ? q.system : "unknown", ok); bump(disc, q ? q.discipline : "unknown", ok);
-        if (!answered) { res.omitted++; if (it && it.flag) items[qid] = { flag: true }; return; }
+        const marks = (c) => {
+          if (it && Array.isArray(it.struck) && it.struck.length) c.struck = it.struck;
+          if (it && Array.isArray(it.highlights) && it.highlights.length) c.highlights = it.highlights;
+          return c;
+        };
+        if (!answered) {
+          res.omitted++;
+          const c = marks({});
+          if (it && it.flag) c.flag = true;
+          if (c.flag || c.struck || c.highlights) items[qid] = c;
+          return;
+        }
         const change = classifyChange(it, s.key[qid]);
         let firstTime = !!it.firstTime;
         if (!it.recorded) firstTime = recordAttempt(qid, { at: at, selected: it.selected, correct: ok, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, change: change }).firstTime;
@@ -1189,7 +1201,7 @@
         if (it.confidence) c.confidence = it.confidence;
         if (it.flag) c.flag = true;
         if (firstTime) c.firstTime = true;
-        items[qid] = c;
+        items[qid] = marks(c);
       });
       res.incorrect = res.total - res.correct;
       res.accuracy = ratio(res.correct, res.total); res.accuracyAnswered = ratio(res.correct, res.answered); res.interval = wilson(res.correct, res.total);
