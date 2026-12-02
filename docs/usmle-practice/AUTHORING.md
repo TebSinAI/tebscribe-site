@@ -50,7 +50,8 @@ After adding a file, list it in `data/manifest.json` with its question count.
 }
 ```
 
-- `step`: `step1` | `step2ck`
+- `step`: `step1` | `step2ck` | `step3`. Step 3 items also carry the tag `step3-fip` (Foundations of Independent
+  Practice: day 1) or `step3-acm` (Advanced Clinical Medicine: day 2).
 - `system`: `general` (foundational science: biochemistry, genetics, cell biology, general pharmacology and
   microbiology) | `immune-heme` | `neuro-psych` | `msk-skin` | `cardio` | `resp` | `renal` | `gi` | `repro`
   (reproductive, breast, pregnancy) | `endo` | `multisystem` | `biostats` (biostatistics, epidemiology,

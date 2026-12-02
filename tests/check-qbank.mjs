@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "IMG", "practice", "data");
-export const STEPS = ["step1", "step2ck"];
+export const STEPS = ["step1", "step2ck", "step3"];
 export const SYSTEMS = ["general", "immune-heme", "neuro-psych", "msk-skin", "cardio", "resp", "renal", "gi", "repro", "endo", "multisystem", "biostats", "ethics"];
 export const DISCIPLINES = ["anatomy", "physiology", "biochem-genetics", "pathology", "pharmacology", "microbiology", "immunology", "behavioral", "biostats", "ethics-communication", "patient-safety", "medicine", "surgery", "pediatrics", "obgyn", "psychiatry", "emergency", "preventive"];
 const STATUS = ["draft-ai", "physician-reviewed"];
