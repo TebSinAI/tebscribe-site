@@ -94,6 +94,10 @@
  *              "exam"  (simulation in blocks; see below)
  *       order  "random" (default) | "bank";   interleave (default true): avoid runs of one system
  *       fileId take questions from one file, in bank order unless order:"random" is given explicitly
+ *       qids   [question ids]: take exactly these questions (e.g. "retake the ones I missed"). Ids not in the
+ *              bank and repeats are dropped; the given order is kept unless order:"random" is given
+ *              explicitly. count defaults to all of them. Filters and pool, if also given, narrow the list.
+ *              Not an array -> "invalid"; nothing left -> "no-questions". session.opts.explicit is then true.
  *       blocks exam only: how many blocks (default manifest.exam[step].blocks)
  *       label  free text;  seed  integer for a reproducible draw (default: random)
  *     Selection: seeded shuffle, never-answered questions first, then least recently answered. Choices are
@@ -948,8 +952,19 @@
       const f = normFilter(opts), set = settings(), day = dayKey(now());
       const mode = MODES.includes(opts.mode) ? opts.mode : "tutor";
       const pool = POOLS.includes(opts.pool) ? opts.pool : "all";
-      const order = opts.order === "bank" || opts.order === "random" ? opts.order : f.fileId ? "bank" : "random";
-      const cands = bankState.questions.filter((q) => matches(q, f) && inPool(q.id, pool, day));
+      // Explicit ids: unknown and repeated ids are dropped, the given order is kept unless order:"random" is asked.
+      let explicit = null;
+      if (opts.qids !== undefined && opts.qids !== null) {
+        if (!Array.isArray(opts.qids)) return fail("invalid", "qids must be a list of question ids.");
+        const seenIds = new Set();
+        explicit = [];
+        for (const id of opts.qids.slice(0, 5000)) {
+          const q = typeof id === "string" ? bankState.byId[id] : null;
+          if (q && !seenIds.has(id)) { seenIds.add(id); explicit.push(q); }
+        }
+      }
+      const order = opts.order === "bank" || opts.order === "random" ? opts.order : f.fileId || explicit ? "bank" : "random";
+      const cands = explicit ? explicit.filter((q) => matches(q, f) && inPool(q.id, pool, day)) : bankState.questions.filter((q) => matches(q, f) && inPool(q.id, pool, day));
       if (!cands.length) return fail("no-questions");
       let step = f.step, ex = null;
       if (mode === "exam") {
@@ -960,13 +975,14 @@
       let requested = Number.isInteger(opts.count) && opts.count > 0 ? opts.count : null;
       if (requested === null) {
         if (mode === "exam") requested = (Number.isInteger(opts.blocks) && opts.blocks > 0 ? Math.min(opts.blocks, ex.blocks) : ex.blocks) * ex.blockSize;
-        else requested = f.fileId ? cands.length : 20;
+        else requested = f.fileId || explicit ? cands.length : 20;
       }
       requested = Math.min(requested, 2000);
       const seed = Number.isInteger(opts.seed) ? opts.seed >>> 0 : Math.floor(random() * 4294967296) >>> 0;
       const rnd = mulberry32(seed);
       let chosen;
-      if (order === "bank") {
+      if (order === "bank" && explicit) chosen = cands.slice(0, requested);
+      else if (order === "bank") {
         // Bank order: when there are more candidates than asked for, still prefer never-answered ones.
         if (cands.length <= requested) chosen = cands;
         else {
@@ -986,7 +1002,7 @@
       const s = {
         id: newId(), v: 1, label: isStr(opts.label) ? opts.label.trim().slice(0, 80) : label("mode", mode) + " · " + n + (n === 1 ? " question" : " questions"),
         mode: mode, step: step || null, status: "active", createdAt: t, finishedAt: null, seed: seed,
-        opts: { step: f.step, systems: f.systems, disciplines: f.disciplines, tags: f.tags, difficulty: f.difficulty, fileId: f.fileId, pool: pool, count: requested, mode: mode, order: order },
+        opts: { step: f.step, systems: f.systems, disciplines: f.disciplines, tags: f.tags, difficulty: f.difficulty, fileId: f.fileId, pool: pool, count: requested, mode: mode, order: order, explicit: !!explicit },
         qids: chosen.map((q) => q.id), position: 0, key: Object.create(null), items: Object.create(null),
         timer: { limitMs: null, remainingMs: null, elapsedMs: 0, multiplier: mult, savedAt: t }, exam: null, pauses: 0, result: null
       };
