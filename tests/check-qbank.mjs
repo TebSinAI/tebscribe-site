@@ -50,6 +50,32 @@ export function validateQuestion(q, where, fail) {
       if (!isStr(ex.correct, 150)) fail(`${w}: explanation.correct too short (min 150 chars)`);
       if (!isStr(ex.pearl, 20)) fail(`${w}: explanation.pearl missing`);
       if (ex.imgNote !== undefined && !isStr(ex.imgNote, 20)) fail(`${w}: explanation.imgNote too short`);
+      if (ex.highYield !== undefined) {
+        const hy = ex.highYield;
+        if (!Array.isArray(hy) || hy.length < 3 || hy.length > 6) fail(`${w}: explanation.highYield must be an array of 3-6 points`);
+        else {
+          hy.forEach((h, i) => { if (!isStr(h, 15) || h.length > 240) fail(`${w}: explanation.highYield[${i}] must be 15-240 characters`); });
+          if (new Set(hy.map((h) => String(h).trim().toLowerCase())).size !== hy.length) fail(`${w}: explanation.highYield has duplicate points`);
+        }
+      }
+      if (ex.mnemonic !== undefined) {
+        const mn = ex.mnemonic;
+        if (!mn || typeof mn !== "object") fail(`${w}: explanation.mnemonic must be an object`);
+        else {
+          if (!["acronym", "phrase", "image"].includes(mn.type)) fail(`${w}: explanation.mnemonic.type must be acronym, phrase or image`);
+          if (!["classic", "original"].includes(mn.source)) fail(`${w}: explanation.mnemonic.source must be classic or original`);
+          if (!isStr(mn.text, 2) || mn.text.length > 90) fail(`${w}: explanation.mnemonic.text must be 2-90 characters`);
+          if (mn.type === "acronym") {
+            if (!Array.isArray(mn.meaning) || mn.meaning.length < 2 || mn.meaning.some((m) => !isStr(m, 2) || m.length > 120)) fail(`${w}: an acronym mnemonic needs meaning[] with one entry per letter`);
+            else if (isStr(mn.text)) {
+              const letters = mn.text.toUpperCase().replace(/[^A-Z0-9]/g, "");
+              const initials = mn.meaning.map((m) => (m.match(/[A-Za-z0-9]/) || [""])[0].toUpperCase()).join("");
+              if (letters !== initials) fail(`${w}: mnemonic "${mn.text}" does not match the first letters of its meaning entries (${initials})`);
+            }
+          } else if (!isStr(mn.meaning, 15) || mn.meaning.length > 400) fail(`${w}: a ${mn.type} mnemonic needs meaning as a 15-400 character explanation`);
+          if (mn.note !== undefined && (!isStr(mn.note, 5) || mn.note.length > 200)) fail(`${w}: explanation.mnemonic.note must be 5-200 characters`);
+        }
+      }
       const d = ex.distractors || {};
       for (const c of ch) if (c.id !== q.answer && !isStr(d[c.id], 25)) fail(`${w}: explanation.distractors.${c.id} missing or too short`);
       for (const k of Object.keys(d)) if (!ch.some((c) => c.id === k) || k === q.answer) fail(`${w}: explanation.distractors.${k} is not a wrong choice`);
@@ -68,6 +94,8 @@ function main() {
   const args = process.argv.slice(2);
   const files = args.length ? args : (existsSync(DATA) ? readdirSync(DATA).filter((f) => f.endsWith(".json") && !NON_Q.has(f)).sort().map((f) => join(DATA, f)) : []);
   const ids = new Map(), letters = {}, perStep = {}, perSystem = {};
+  const noHY = [];
+  let withMn = 0;
   let n = 0;
   for (const f of files) {
     let arr;
@@ -79,11 +107,15 @@ function main() {
       if (q && q.id) { if (ids.has(q.id)) fail(`${basename(f)} ${q.id}: duplicate id (also in ${ids.get(q.id)})`); else ids.set(q.id, basename(f)); }
       if (q && q.answer) { letters[q.answer] = (letters[q.answer] || 0) + 1; fl[q.answer] = (fl[q.answer] || 0) + 1; }
       if (q) { perStep[q.step] = (perStep[q.step] || 0) + 1; perSystem[q.system] = (perSystem[q.system] || 0) + 1; }
+      if (q && q.explanation && !Array.isArray(q.explanation.highYield)) noHY.push(q.id);
+      if (q && q.explanation && q.explanation.mnemonic) withMn++;
       n++;
     }
     const top = Math.max(0, ...Object.values(fl));
     if (arr.length >= 12 && top / arr.length > 0.34) fail(`${basename(f)}: one answer letter is correct in ${top}/${arr.length} questions (spread the correct answers; max 34%)`);
   }
+  // Every question in the shipped bank must carry high-yield points (custom imports may omit them).
+  if (noHY.length) fail(`${noHY.length} question(s) have no explanation.highYield, e.g. ${noHY.slice(0, 5).join(", ")}`);
   if (!args.length) {
     const mf = join(DATA, "manifest.json");
     if (!existsSync(mf)) fail("data/manifest.json missing");
@@ -98,7 +130,7 @@ function main() {
       }
     }
   }
-  console.log(`${files.length} question files, ${n} questions, steps ${JSON.stringify(perStep)}, answers ${JSON.stringify(letters)}, ${bad} failing`);
+  console.log(`${files.length} question files, ${n} questions, steps ${JSON.stringify(perStep)}, answers ${JSON.stringify(letters)}, ${n - noHY.length} with high-yield points, ${withMn} with a memory aid, ${bad} failing`);
   if (!args.length) console.log("by system " + JSON.stringify(perSystem));
   return bad;
 }

@@ -42,7 +42,19 @@ After adding a file, list it in `data/manifest.json` with its question count.
     "correct": "Why the right answer is right, tied to the clues in the stem (150+ characters).",
     "distractors": { "A": "Why A is wrong and when it WOULD be right.", "B": "...", "D": "...", "E": "..." },
     "pearl": "One memorable high-yield takeaway.",
-    "imgNote": "Optional. U.S.-practice context an international graduate may not have met."
+    "imgNote": "Optional. U.S.-practice context an international graduate may not have met.",
+    "highYield": [
+      "Required, 3-6 points. Each one is a fact worth memorizing, short enough to read in one breath.",
+      "Cover the tested concept and the facts that separate it from the closest distractors.",
+      "Arrow style is fine: \"Crescendo-decrescendo murmur louder with Valsalva -> HCM, not aortic stenosis\"."
+    ],
+    "mnemonic": {
+      "type": "acronym",
+      "source": "classic",
+      "text": "MUDPILES",
+      "meaning": ["Methanol", "Uremia", "Diabetic ketoacidosis", "Propylene glycol", "Iron or isoniazid", "Lactic acidosis", "Ethylene glycol", "Salicylates"],
+      "note": "Optional, one line: how to use it or what it leaves out."
+    }
   },
   "glossary": [ { "term": "ED", "plain": "Emergency department (the hospital's emergency room)." } ],
   "refs": ["Review: valvular heart disease, systolic murmurs and dynamic maneuvers"],
@@ -62,6 +74,16 @@ After adding a file, list it in `data/manifest.json` with its question count.
 - `difficulty`: 1 (most prepared test-takers get it), 2, 3 (hard)
 - `tags`: kebab-case; use `img-focus` on items in areas international graduates most often report as weak
   (ethics, communication, U.S. health system, patient safety, biostatistics, drug ads and abstracts)
+- `explanation.highYield` is required for every question in the shipped bank (3-6 points, 15-240 characters each).
+  It is what the learner should remember: the tested fact, the discriminating facts against the distractors, and
+  one neighbouring fact that is commonly tested with it. Do not repeat the stem; do not add guideline numbers that
+  change.
+- `explanation.mnemonic` is optional. Add one only where it genuinely helps. `source: "classic"` for a widely used
+  mnemonic, `"original"` for one written for this question. `type: "acronym"` needs `meaning` as a list whose
+  first letters spell `text` (the validator checks this); `"phrase"` and `"image"` need `meaning` as a sentence
+  explaining what the phrase or picture stands for. Every element must be medically correct and current; leave
+  out a classic mnemonic that contains an outdated item. No crude, sexual or demeaning mnemonics, and avoid puns
+  that only work for native English speakers.
 - `table` and `glossary` and `imgNote` are optional. Every glossary `term` must appear verbatim in the stem.
   Use the glossary for U.S. abbreviations, idioms and culture-specific terms (ED, PCP, OTC, "pack-years",
   "health care proxy", "Medicaid"), not for medical vocabulary a physician already knows.
