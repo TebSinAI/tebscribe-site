@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-tb-nav-pad-off>
+<head>
+<script>
+/* Campaign tags from the landing URL, kept for this tab only (sessionStorage "tb_utm"),
+   same as /IMG/. Values cut to 64 chars. */
+(function () {
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], u = {}, found = false;
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = (q.get(k) || "").trim().slice(0, 64); if (v) { u[k] = v; found = true; } });
+  } catch (e) {}
+  try {
+    if (found) sessionStorage.setItem("tb_utm", JSON.stringify(u));
+    else {
+      var saved = JSON.parse(sessionStorage.getItem("tb_utm") || "{}") || {};
+      KEYS.forEach(function (k) { if (typeof saved[k] === "string" && saved[k]) u[k] = saved[k].slice(0, 64); });
+    }
+  } catch (e) {}
+  window.tbUtm = u;
+})();
+</script>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Free USMLE Practice Questions for IMGs | TebScribe</title>
+<meta name="description" content="Free USMLE Step 1 and Step 2 CK practice questions for international medical graduates. No account, works offline. Not affiliated with the USMLE program." />
+<link rel="canonical" href="https://tebscribe.com/IMG/practice/" />
+<meta property="og:title" content="Free USMLE Practice Questions for IMGs | TebScribe" />
+<meta property="og:description" content="Timed and tutor-mode practice tests with explanations, for Step 1 and Step 2 CK. Free, no account, progress stays in your browser. Not affiliated with the USMLE program." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tebscribe.com/IMG/practice/" />
+<meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#06070C" />
+<meta name="color-scheme" content="dark light" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"TebScribe USMLE Practice","url":"https://tebscribe.com/IMG/practice/","description":"Free practice questions for USMLE Step 1 and Step 2 CK, written for TebScribe for international medical graduates. Runs in the browser with no account. For study practice only. Not affiliated with or endorsed by the USMLE program, NBME or FSMB.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"student"},"isPartOf":{"@type":"WebPage","url":"https://tebscribe.com/IMG/"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"}}</script>
+<script src="/tb-nav.js?v=1"></script>
+<script defer src="/tb-consent.js" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-beacon.js" data-property="tebscribe"></script>
+<link rel="stylesheet" href="practice.css?v=1" />
+<link rel="stylesheet" href="exam.css?v=1" />
+<link rel="stylesheet" href="views.css?v=1" />
+</head>
+<body>
+<a class="tbq-skip" href="#tbq-app">Skip to the practice app</a>
+
+<main id="tbq-app" tabindex="-1">
+ <!-- Static intro: what a reader or a search engine gets without JavaScript.
+      app.js lifts this element out and hands it to views as ctx.intro. -->
+ <section id="tbq-intro" class="tbq-intro">
+  <p class="tbq-crumb"><a href="/IMG/">&larr; IMG roadmap</a></p>
+  <h1>Free USMLE practice questions for IMGs</h1>
+  <p class="tbq-lede">Practice tests for USMLE Step 1 and Step 2 CK that run in your browser. Free, with no account. Made for international medical graduates studying on any connection.</p>
+
+  <noscript>
+   <p class="tbq-banner tbq-banner--warning">This practice tool needs JavaScript to run tests and save your progress. Turn JavaScript on in your browser and reload this page. The <a href="/IMG/">IMG roadmap</a> works without it.</p>
+  </noscript>
+
+  <h2>What is in it</h2>
+  <ul>
+   <li><strong>Build your own test.</strong> Choose the Step, the organ systems and disciplines, the number of questions, and timed or tutor mode.</li>
+   <li><strong>An exam-style screen.</strong> Single-best-answer clinical vignettes with flagging, strike-through, highlighting, notes, a lab values reference and a calculator.</li>
+   <li><strong>An explanation for every question.</strong> Why the answer is right, why each other choice is wrong, and what to review next.</li>
+   <li><strong>Your own performance view.</strong> Accuracy by system and discipline, shown as a range, plus a study plan drawn from your missed and flagged questions.</li>
+   <li><strong>Saved in this browser only.</strong> No sign-up. Your answers and notes stay on this device, and you can export or delete them at any time.</li>
+   <li><strong>Works offline after the first visit.</strong> Once the page has loaded, you can keep practicing without a connection.</li>
+  </ul>
+
+  <h2>What it is not</h2>
+  <ul>
+   <li><strong>Not official.</strong> This tool is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. USMLE is a joint program of the FSMB and NBME.</li>
+   <li><strong>Not real exam questions.</strong> Every question is original and was written for TebScribe. Nothing here is copied or recalled from an actual examination.</li>
+   <li><strong>Not fully reviewed yet.</strong> Each question is labelled as a draft until a physician has reviewed it. Check anything that looks wrong against a current reference.</li>
+   <li><strong>Not a score predictor.</strong> The tool does not estimate a USMLE score or your chance of passing.</li>
+   <li><strong>Not medical advice.</strong> It is for study practice only and must not be used to make decisions about patient care.</li>
+  </ul>
+ </section>
+</main>
+
+<div id="tbq-status" class="tbq-vh" role="status" aria-live="polite"></div>
+<div id="tbq-overlays"></div>
+
+<footer class="tbq-foot"><p>TebScribe USMLE Practice is for study only and is not medical advice. Not affiliated with or endorsed by the USMLE program, NBME or FSMB. <a href="/IMG/">IMG roadmap</a> · <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+
+<script defer src="js/store.js?v=1"></script>
+<script defer src="js/app.js?v=1"></script>
+<script defer src="js/exam.js?v=1"></script>
+<script defer src="js/views.js?v=1"></script>
+</body>
+</html>
