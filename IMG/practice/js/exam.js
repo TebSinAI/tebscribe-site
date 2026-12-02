@@ -101,6 +101,7 @@
   function countdown(ms) { return ui.fmtTime(Math.ceil(Math.max(0, ms) / 1000) * 1000); }
   function plural(n, one, many) { return n + " " + (n === 1 ? one : many || one + "s"); }
   function lab(kind, id) { try { return S.label(kind, id); } catch (e) { return id; } }
+  function modeName(mode, timed) { try { return S.modeLabel ? S.modeLabel(mode, timed) : lab("mode", mode); } catch (e) { return lab("mode", mode); } }
   function settings() { try { return S.getSettings(); } catch (e) { return {}; } }
   function modalOpen() { return doc.documentElement.classList.contains("tbq-modal-open"); }
   function focus(node) { if (node) { try { node.focus({ preventScroll: true }); } catch (e) { /* detached */ } } }
@@ -261,7 +262,35 @@
     return { el: root, sync: sync, drawText: drawText, group: group };
   }
 
+  // High-yield points and memory aids (explanation.highYield / explanation.mnemonic, see AUTHORING.md). Both optional:
+  // questions without them (custom imports) simply leave the parts out. Also used by the High-yield review (learn.js).
+  function highYieldNode(list, headTag) {
+    if (!Array.isArray(list) || !list.length) return null;
+    return el("div.tbx-exp__part.tbx-hy", null, el((headTag || "h3") + ".tbx-exp__h", null, "High-yield points"),
+      el("ul.tbx-hy__list", null, list.map(function (t) { return el("li", null, icon("check", { size: 18 }), el("span", null, String(t))); })));
+  }
+  function memoryNode(mn, headTag) {
+    if (!mn || typeof mn !== "object" || typeof mn.text !== "string" || !mn.text.trim()) return null;
+    var body = el("div.tbx-mn__body");
+    body.appendChild(el("p.tbx-mn__text", { lang: "en" }, mn.text));
+    if (mn.type === "acronym" && Array.isArray(mn.meaning)) {
+      var letters = mn.text.toUpperCase().replace(/[^A-Z0-9]/g, "").split("");
+      body.appendChild(el("ul.tbx-mn__letters", { "aria-label": "What each letter stands for" }, mn.meaning.map(function (m, i) {
+        m = String(m);
+        var k = letters.length === mn.meaning.length ? letters[i] : ((m.match(/[A-Za-z0-9]/) || [""])[0]).toUpperCase();
+        return el("li", null, el("strong.tbx-mn__letter", { "aria-hidden": "true" }, k), el("span.tbq-vh", null, k + ": "), el("span", null, m));
+      })));
+    } else if (typeof mn.meaning === "string") body.appendChild(el("p.tbx-mn__meaning", null, mn.meaning));
+    if (typeof mn.note === "string" && mn.note.trim()) body.appendChild(el("p.tbx-mn__note", null, mn.note));
+    return el("div.tbx-exp__part.tbx-mn", null,
+      el("div.tbx-mn__head", null, el((headTag || "h3") + ".tbx-exp__h", null, "Memory aid"), el("span.tbq-chip.tbx-mn__src", null, mn.source === "classic" ? "Classic mnemonic" : "Memory aid")),
+      body);
+  }
+  TBQ.explainParts = { highYield: highYieldNode, memoryAid: memoryNode };
+
   // The explanation, laid out for learning. `selected` is the learner's choice (or null).
+  // Order: (verdict, drawn by the caller) bottom line, high-yield points, memory aid, why the answer is right, why each
+  // other answer is wrong (the learner's own wrong choice first), then the IMG note, terms and what to review.
   function buildExplanation(q, selected) {
     var ex = q.explanation || {}, d = ex.distractors || {}, box = el("section.tbx-exp", { "aria-label": "Explanation" });
     function part(title, body, cls) { if (!body) return; box.appendChild(el("div.tbx-exp__part" + (cls ? "." + cls : ""), null, el("h3.tbx-exp__h", null, title), typeof body === "string" ? ui.text(body) : body)); }
@@ -270,8 +299,13 @@
       q.step ? el("span.tbq-chip", null, lab("step", q.step)) : null,
       q.topic ? el("span.tbq-chip", null, q.topic) : null,
       el("span.tbq-chip", null, lab("system", q.system)), el("span.tbq-chip", null, lab("discipline", q.discipline))));
-    part("Educational objective", ex.summary, "tbx-exp__goal");
-    part("Why " + q.answer + " is correct: " + choiceText(q.answer), ex.correct);
+    part("Bottom line", ex.pearl, "tbx-exp__pearl");
+    var hy = highYieldNode(ex.highYield); if (hy) box.appendChild(hy);
+    var mn = memoryNode(ex.mnemonic); if (mn) box.appendChild(mn);
+    var why = el("div");
+    if (ex.summary) why.appendChild(el("p.tbx-exp__goal", null, el("strong", null, "What this question tests: "), ex.summary));
+    if (ex.correct) why.appendChild(ui.text(ex.correct));
+    if (why.childNodes.length) part("Why " + q.answer + " is correct: " + choiceText(q.answer), why, "tbx-exp__right");
     var wrong = q.choices.filter(function (c) { return c.id !== q.answer; });
     if (selected && selected !== q.answer) wrong.sort(function (a, b) { return (b.id === selected) - (a.id === selected); });
     var list = el("ul.tbx-exp__wrong");
@@ -282,7 +316,6 @@
         el("p", null, d[c.id])));
     });
     if (list.children.length) part("Why the other options are wrong", list);
-    part("Key point", ex.pearl, "tbx-exp__pearl");
     part("For international graduates", ex.imgNote, "tbx-exp__img");
     if (q.glossary && q.glossary.length) {
       var dl = el("dl.tbx-terms__list");
@@ -596,7 +629,7 @@
       countBtn.appendChild(el("span", null, " of " + n));
       countBtn.appendChild(icon("list", { size: 18 }));
       countBtn.setAttribute("aria-label", "Question " + k + " of " + n + ". Open the question navigator");
-      blockEl.textContent = isExam ? "Block " + (ses.exam.blockIndex + 1) + " of " + ses.exam.blocks.length : lab("mode", ses.mode);
+      blockEl.textContent = isExam ? "Block " + (ses.exam.blockIndex + 1) + " of " + ses.exam.blocks.length : modeName(ses.mode, ses.timed);
       flagBtn.setAttribute("aria-pressed", flagged ? "true" : "false");
       flagBtn.lastChild.textContent = flagged ? "Flagged" : "Flag";
       strikeBtn.setAttribute("aria-pressed", strikeMode ? "true" : "false");

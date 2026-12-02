@@ -30,6 +30,8 @@
  * Routes (hash): #/home (default) #/build #/exam/<sessionId> #/results/<sessionId>
  *   #/review/<sessionId>/<index> #/question/<questionId> #/stats #/plan #/browse #/settings #/help
  *   #/start/<step>  (starts a 10-question test for that exam; linked from the exam pages step-1/ step-2-ck/ step-3/)
+ *   #/messages  (replies to the learner's question reports; js/report-ui.js. The header link [data-tbq-messages] starts
+ *               hidden and report-ui.js shows it with its unread .tbq-badge.)
  *   /IMG/practice/?step=<step> opens the app with that exam chosen (handled in views.js).
  * NAV ids: home, build, stats, plan, browse, settings.
  *
@@ -88,6 +90,7 @@
     browse: { title: "Browse", nav: "browse" },
     settings: { title: "Settings", nav: "settings" },
     help: { title: "Help", nav: "help" },
+    messages: { title: "Messages", nav: "messages" },
     start: { title: "Starting a test" }
   };
   var NAV = [
@@ -630,10 +633,12 @@
     });
     var help = el("a.tbq-head__help", { href: "#/help" }, icon("help", { size: 20 }), el("span", null, "Help"));
     navLinks.help = help;
+    var msgs = el("a.tbq-head__msgs", { href: "#/messages", hidden: true, "data-tbq-messages": "" }, icon("note", { size: 20 }), el("span.tbq-head__msgs-label", null, "Messages"), el("span.tbq-badge", { hidden: true }));
+    navLinks.messages = msgs;
     var head = el("header.tbq-head", null,
       el("a.tbq-brand", { href: "#/home" }, "USMLE Practice", el("span.tbq-tag", { title: "Questions are drafts until a physician has reviewed them" }, "Beta")),
       el("nav.tbq-nav", { "aria-label": "Practice app" }, list),
-      el("div.tbq-head__links", null, el("a.tbq-head__exams", { href: "#/help?s=format" }, "Exams"), help, el("a", { href: "/IMG/" }, "IMG roadmap")));
+      el("div.tbq-head__links", null, el("a.tbq-head__exams", { href: "#/help?s=format" }, "Exams"), help, msgs, el("a", { href: "/IMG/" }, "IMG roadmap")));
     viewEl = el("div.tbq-view#tbq-view", { tabindex: "-1" });
     if (introEl && introEl.parentNode) introEl.parentNode.removeChild(introEl);
     appEl.textContent = "";
