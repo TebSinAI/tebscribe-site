@@ -78,7 +78,18 @@ After adding a file, list it in `data/manifest.json` with its question count.
   It is what the learner should remember: the tested fact, the discriminating facts against the distractors, and
   one neighbouring fact that is commonly tested with it. Do not repeat the stem; do not add guideline numbers that
   change.
-- `explanation.mnemonic` is optional. Add one only where it genuinely helps. `source: "classic"` for a widely used
+- **Originality and copyright (applies to everything).** Every stem, choice, explanation, high-yield point and
+  memory aid is written for this bank. Never copy or paraphrase text, questions, tables, images or memory aids from
+  commercial prep books, question banks, courses or apps, and never name them. A memory aid may be labelled
+  `"classic"` only if it is a short generic acronym or saying that is widely used across medical teaching and not
+  tied to one commercial product (for example MUDPILES, SPIKES, ABCDE); anything you know mainly from one
+  commercial source, or are unsure about, is replaced with an original aid. Facts are not owned by anyone; wording,
+  illustrations and creative mnemonics can be.
+- `explanation.mnemonic` is optional, but aim to give almost every question one memory technique. Types:
+  `acronym` (letters must match `meaning` entries), `phrase` (a short saying), `image` (a picture to imagine),
+  `story` (a two- or three-sentence scene linking the facts), `rule` (a rule of thumb or number pattern, e.g.
+  "rule of 2s"), `contrast` (a side-by-side "X versus Y" distinction in one or two sentences). For every type but
+  `acronym`, `meaning` is the 15-400 character explanation. Add one only where it genuinely helps. `source: "classic"` for a widely used
   mnemonic, `"original"` for one written for this question. `type: "acronym"` needs `meaning` as a list whose
   first letters spell `text` (the validator checks this); `"phrase"` and `"image"` need `meaning` as a sentence
   explaining what the phrase or picture stands for. Every element must be medically correct and current; leave

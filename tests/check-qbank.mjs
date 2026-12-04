@@ -64,7 +64,7 @@ export function validateQuestion(q, where, fail) {
         const mn = ex.mnemonic;
         if (!mn || typeof mn !== "object") fail(`${w}: explanation.mnemonic must be an object`);
         else {
-          if (!["acronym", "phrase", "image"].includes(mn.type)) fail(`${w}: explanation.mnemonic.type must be acronym, phrase or image`);
+          if (!["acronym", "phrase", "image", "story", "rule", "contrast"].includes(mn.type)) fail(`${w}: explanation.mnemonic.type must be acronym, phrase, image, story, rule or contrast`);
           if (!["classic", "original"].includes(mn.source)) fail(`${w}: explanation.mnemonic.source must be classic or original`);
           if (!isStr(mn.text, 2) || mn.text.length > 90) fail(`${w}: explanation.mnemonic.text must be 2-90 characters`);
           if (mn.type === "acronym") {
