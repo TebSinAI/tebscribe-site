@@ -274,7 +274,7 @@ test("sign-up and Academy events: allowlisted, consent-gated, and never carry an
   assert.deepEqual(events(w, "practice_signup").map((p) => [p.placement, p.result]), [["home", "ok"], ["settings", "error"], [undefined, "ok"]]);
   assert.deepEqual(events(w, "generate_lead").map((p) => Object.keys(p).sort()), [["form", "page_location"]]);
   assert.equal(events(w, "generate_lead")[0].form, "practice_app");
-  assert.deepEqual(events(w, "practice_academy_click").map((p) => [p.link, p.placement]), [["spots", "results"], ["email", "results"]]);
+  assert.deepEqual(events(w, "practice_academy_click").map((p) => [p.link, p.placement, p.transport_type]), [["spots", "results", "beacon"], ["email", "results", "beacon"]], "beacon: the spots link leaves the page");
   assertClean(w, ["@", "example.com", "doc"]);
   // declined: nothing at all
   const d = fakeWin({ consent: DECLINED }), b = A.create({ win: d });

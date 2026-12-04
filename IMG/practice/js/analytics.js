@@ -43,7 +43,7 @@
   const SAFE = /^[A-Za-z0-9_.:\- ]{1,100}$/;
   const URL_RE = /^https?:\/\/[^\s?#]{1,95}$/;
   const MAX_NUM = 1e7;
-  const BEACON = { practice_question_answered: 1, practice_test_finish: 1, practice_report_fallback: 1 };
+  const BEACON = { practice_question_answered: 1, practice_test_finish: 1, practice_report_fallback: 1, practice_academy_click: 1 };
 
   function isObj(v) { return v !== null && typeof v === "object" && !Array.isArray(v); }
 
