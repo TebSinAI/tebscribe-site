@@ -1,5 +1,5 @@
 /* app.js — shell for /IMG/practice/ (TebScribe USMLE Practice): router, chrome, UI helpers, boot.
- * Classic deferred script. Load order: store.js, app.js, exam.js, views.js. No dependencies.
+ * Classic deferred script. Load order: store.js, report.js, analytics.js, app.js, exam.js, views.js. No dependencies.
  *
  * ── CONTRACT FOR VIEW AUTHORS ───────────────────────────────────────────────────────────────
  * Global: window.TBQ. This file never replaces TBQ.store.
@@ -38,6 +38,8 @@
  *   #/question/<id>?from=stats|highyield&...   the learner's most recent attempt, with Previous / Next in that list
  *   #/highyield?step=<step|all>&g=system|subject   High-yield review: points and memory aids of missed questions
  *   /IMG/practice/?step=<step> opens the app with that exam chosen (handled in views.js).
+ * Each render dispatches window "tbq:route" (detail: { name, args, query, path }) before the view runs; js/analytics.js
+ *   turns it into the practice_view usage event (sent only with analytics consent).
  * NAV ids: home, build, stats, plan, browse, settings.
  *
  * TBQ.go(path, {replace})   navigate: "/stats", "#/exam/abc", "review/abc/2". Same path re-renders.
@@ -567,6 +569,8 @@
       isCurrent: function () { return token === seq; }
     };
     cur = entry;
+    // For js/analytics.js (practice_view): a copy of the route, before the view renders (a view may start a test).
+    try { window.dispatchEvent(new CustomEvent("tbq:route", { detail: { name: def ? route.name : "notfound", args: route.args.slice(), query: Object.assign({}, route.query), path: route.path } })); } catch (e) {}
     if (introEl && introEl.parentNode) introEl.parentNode.removeChild(introEl);
     viewEl.textContent = "";
     viewEl.appendChild(body);

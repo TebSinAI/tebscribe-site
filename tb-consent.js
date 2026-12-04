@@ -70,7 +70,10 @@
     document.head.appendChild(s);
     gtag("js", new Date());
     gtag("consent", "update", { analytics_storage: "granted" });
-    gtag("config", GA, { anonymize_ip: true });
+    // page_location without the #fragment: app routes such as /IMG/practice/#/exam/<id> carry local ids.
+    var loc = "";
+    try { loc = location.href.split("#")[0]; } catch (e) {}
+    gtag("config", GA, loc ? { anonymize_ip: true, page_location: loc } : { anonymize_ip: true });
   }
 
   var banner = null;

@@ -6,6 +6,9 @@
  *       [data-tbe-file="<file>"]     the question count of that one file
  *       [data-tbe-sets]              a list of the question sets for this exam
  *   - registers the practice app's service worker, so the page and the app also open offline later
+ *   - sends one anonymous practice_view { view: "exam_page", step } to Google Analytics, only if the visitor accepted
+ *     analytics on the cookie banner (localStorage "tb_consent") and Do Not Track / Global Privacy Control are off.
+ *     Same rules as ../js/analytics.js (docs/usmle-practice/analytics.md).
  */
 (function () {
   "use strict";
@@ -40,7 +43,19 @@
       el.appendChild(lead); el.appendChild(ul);
     });
   }
+  function trackView() {
+    try {
+      var nav = navigator, dnt = nav.doNotTrack || window.doNotTrack || nav.msDoNotTrack;
+      if (nav.globalPrivacyControl === true || dnt === "1" || dnt === "yes" || typeof window.gtag !== "function") return;
+      var c = JSON.parse(localStorage.getItem("tb_consent"));
+      if (!c || c.analytics !== true) return;
+      var main = doc.querySelector("main[data-step]"), step = main && main.getAttribute("data-step"), p = { view: "exam_page", page_location: location.origin + location.pathname };
+      if (step && /^[a-z0-9-]{1,20}$/.test(step)) p.step = step;
+      window.gtag("event", "practice_view", p);
+    } catch (e) {}
+  }
   function start() {
+    trackView();
     var base = new URL("../", location.href);
     try {
       fetch(new URL("data/manifest.json", base).href).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(fill).catch(function () { /* the static text stays */ });
