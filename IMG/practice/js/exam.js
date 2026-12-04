@@ -283,7 +283,8 @@
     } else if (typeof mn.meaning === "string") body.appendChild(el("p.tbx-mn__meaning", null, mn.meaning));
     if (typeof mn.note === "string" && mn.note.trim()) body.appendChild(el("p.tbx-mn__note", null, mn.note));
     return el("div.tbx-exp__part.tbx-mn", null,
-      el("div.tbx-mn__head", null, el((headTag || "h3") + ".tbx-exp__h.tbx-mn__src", null, mn.source === "classic" ? "Classic mnemonic" : "Memory aid")),
+      el("div.tbx-mn__head", null, el((headTag || "h3") + ".tbx-exp__h.tbx-mn__src", null, mn.source === "classic" ? "Classic mnemonic" : "Memory aid"),
+        el("a.tbx-mn__how", { href: "#/memorize?s=mnemonics" }, "How to use memory aids")),
       body);
   }
   TBQ.explainParts = { highYield: highYieldNode, memoryAid: memoryNode };

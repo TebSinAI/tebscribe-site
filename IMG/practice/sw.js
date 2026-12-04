@@ -17,7 +17,7 @@
  * "Update available". Bump DATA only if the question-file format changes incompatibly.
  */
 "use strict";
-var SHELL = "tbq-shell-v7";
+var SHELL = "tbq-shell-v8";
 var DATA = "tbq-data-v1";
 var SCOPE = new URL("./", self.location.href);
 var INDEX = SCOPE.href;

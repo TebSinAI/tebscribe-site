@@ -33,7 +33,7 @@ fieldset.tbq-field[hidden],.tbq-field[hidden]{display:none}
 
 /* ---------- "How do you want to practise?" (home and build) ---------- */
 .tbqv-ways{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,13.5rem),1fr))}
-.tbqv-ways--compact{grid-template-columns:repeat(auto-fill,minmax(min(100%,11.5rem),1fr));gap:.5rem}
+.tbqv-ways--compact{grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr));gap:.5rem}
 .tbqv-way{display:flex;flex-direction:column;gap:.25rem;min-width:0}
 .tbqv-way__main{display:flex;flex-direction:column;align-items:stretch;gap:.3rem;flex:1;width:100%;min-height:5rem;padding:.75rem .85rem;font:inherit;text-align:start;color:var(--tbq-fg);
   background:var(--tbq-panel);border:1px solid var(--tbq-line2);border-radius:var(--tbq-radius);cursor:pointer}
@@ -45,6 +45,7 @@ fieldset.tbq-field[hidden],.tbq-field[hidden]{display:none}
 .tbqv-way__n{font-size:var(--tbq-fs-sm);font-weight:650;font-variant-numeric:tabular-nums;color:var(--tbq-fg2);white-space:nowrap}
 .tbqv-way__sub{font-size:var(--tbq-fs-sm);line-height:1.45;color:var(--tbq-fg2);overflow-wrap:anywhere}
 .tbqv-ways--compact .tbqv-way__main{min-height:0;padding:.6rem .75rem}
+.tbqv-ways--compact .tbqv-way__head{flex-direction:column;align-items:flex-start}
 .tbqv-ways--compact .tbqv-way__main[aria-pressed=true]{padding:calc(.6rem - 1px) calc(.75rem - 1px)}
 .tbqv-way--off .tbqv-way__main{cursor:not-allowed;border-style:dashed;border-color:var(--tbq-line);background:transparent}
 .tbqv-way--off .tbqv-way__main:hover{background:transparent;border-color:var(--tbq-line)}

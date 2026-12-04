@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en" data-tb-nav-pad-off>
+<head>
+<script>
+/* Campaign tags from the landing URL, kept for this tab only (sessionStorage "tb_utm"),
+   same as /IMG/. Values cut to 64 chars. */
+(function () {
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], u = {}, found = false;
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = (q.get(k) || "").trim().slice(0, 64); if (v) { u[k] = v; found = true; } });
+  } catch (e) {}
+  try {
+    if (found) sessionStorage.setItem("tb_utm", JSON.stringify(u));
+    else {
+      var saved = JSON.parse(sessionStorage.getItem("tb_utm") || "{}") || {};
+      KEYS.forEach(function (k) { if (typeof saved[k] === "string" && saved[k]) u[k] = saved[k].slice(0, 64); });
+    }
+  } catch (e) {}
+  window.tbUtm = u;
+})();
+</script>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>IMG Getting Started Guide: A Plan for Your Stage | TebScribe</title>
+<meta name="description" content="Pre-med, medical student, graduate or practicing doctor abroad: a step-by-step plan toward U.S. or Canadian residency and licensure, with official sources." />
+<link rel="canonical" href="https://tebscribe.com/IMG/start/" />
+<meta property="og:title" content="IMG Getting Started Guide: A Plan for Your Stage | TebScribe" />
+<meta property="og:description" content="Pre-med, medical student, graduate or practicing doctor abroad: a step-by-step plan toward U.S. or Canadian residency and licensure, with official sources." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://tebscribe.com/IMG/start/" />
+<meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#06070C" />
+<meta name="color-scheme" content="dark light" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Getting started: a plan for your stage, from medical school abroad to U.S. or Canadian residency","description":"A step-by-step plan for four stages: high school or college students choosing a medical school abroad, medical students, international medical graduates and practicing physicians abroad. U.S. and Canadian routes are kept separate, with links to the official sources.","inLanguage":"en","author":{"@type":"Person","name":"Mohammad Chelehmalzadeh","jobTitle":"Emergency physician"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"},"datePublished":"2026-12-04","dateModified":"2026-12-04","mainEntityOfPage":"https://tebscribe.com/IMG/start/","isPartOf":{"@type":"WebSite","name":"TebScribe","url":"https://tebscribe.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TebScribe","item":"https://tebscribe.com/"},{"@type":"ListItem","position":2,"name":"IMG roadmap","item":"https://tebscribe.com/IMG/"},{"@type":"ListItem","position":3,"name":"Getting started","item":"https://tebscribe.com/IMG/start/"}]}]}</script>
+<script src="/tb-nav.js?v=1"></script>
+<script defer src="/tb-consent.js" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-beacon.js" data-property="tebscribe"></script>
+<script defer src="/IMG/start/start.js?v=1"></script>
+<noscript><style>.choices{display:none!important}.choice-links{display:flex!important}</style></noscript>
+<style>
+:root{--tbn-h:64px;--bg:#060A14;--bg2:#0A1222;--panel:#0D1830;--panel2:#12214A;--fg:#F3F6FC;--fg2:#AAB4CA;--blue:#4DA3FF;--amber:#FFC457;--amber-t:#FFD27A;--us:#4DA3FF;--ca:#FF7A7A;--hair:rgba(255,255,255,.13);--shadow:0 18px 50px rgba(0,0,0,.45);--sm:calc(var(--tbn-h) + 20px)}
+@media (max-width:1180px){:root{--tbn-h:56px}}
+@media (prefers-color-scheme:light){:root{--bg:#F5F8FD;--bg2:#E9F0FB;--panel:#FFFFFF;--panel2:#EEF3FC;--fg:#0B1326;--fg2:#44506B;--blue:#0A63D6;--amber-t:#8A5700;--us:#0A63D6;--ca:#C2272D;--hair:rgba(10,20,50,.15);--shadow:0 14px 40px rgba(20,40,90,.12)}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;overflow-wrap:break-word}
+a{color:var(--blue);word-break:break-word}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #7AB8FF;outline-offset:2px}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;z-index:2000;background:#fff;color:#06070C;padding:12px 16px;border-radius:10px;font-weight:700}
+.skip:focus{top:calc(var(--tbn-h) + 8px)}
+h1,h2,h3,h4{margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+
+/* hero: the same night sky as /IMG/, shorter */
+.hero{position:relative;overflow:hidden;color:#F5F8FF;padding:calc(var(--tbn-h) + 22px) 0 40px;
+  background:radial-gradient(900px 520px at 85% 20%,#14357a 0%,transparent 62%),radial-gradient(700px 460px at 0% 0%,#0d2150 0%,transparent 58%),linear-gradient(180deg,#050914 0%,#07112b 78%,#060A14 100%)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.6;
+  background-image:radial-gradient(1.4px 1.4px at 7% 22%,#fff,transparent),radial-gradient(1px 1px at 17% 64%,#cfe3ff,transparent),radial-gradient(1.6px 1.6px at 31% 12%,#fff,transparent),radial-gradient(1px 1px at 44% 78%,#bcd6ff,transparent),radial-gradient(1.3px 1.3px at 58% 30%,#fff,transparent),radial-gradient(1.5px 1.5px at 83% 14%,#fff,transparent),radial-gradient(1px 1px at 93% 55%,#bcd6ff,transparent)}
+@media (prefers-color-scheme:light){.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60px;background:linear-gradient(180deg,transparent,var(--bg));pointer-events:none}}
+.hero .wrap{position:relative}
+.crumb{margin:0 0 14px;font-size:.95rem}
+.crumb a{color:#BFD8FF;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.crumb a:hover{text-decoration:underline}
+.hero h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Source Serif 4",Georgia,serif;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.15;letter-spacing:-.01em;font-weight:700;margin:0 0 .45em;text-wrap:balance}
+.lede{margin:0 0 14px;max-width:40em;color:#C3CCE0;font-size:1.08rem}
+.checked{display:inline-block;margin:4px 0 0;padding:8px 14px;border-radius:999px;background:rgba(255,196,87,.14);border:1px solid rgba(255,196,87,.45);color:#FFDC9A;font-size:.92rem;font-weight:600;line-height:1.4}
+
+/* "where are you now?" */
+.where{margin:30px 0 0}
+.where h2{font-size:1.5rem;line-height:1.3}
+.where .sub-l{margin:4px 0 16px;color:var(--fg2)}
+.choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.choice{display:flex;flex-direction:column;align-items:flex-start;gap:6px;width:100%;min-height:44px;padding:16px;border-radius:18px;border:2px solid var(--hair);background:var(--panel);color:var(--fg);font:inherit;text-align:start;cursor:pointer;box-shadow:var(--shadow);transition:border-color .15s,transform .15s}
+.choice:hover{border-color:var(--blue);transform:translateY(-2px)}
+.choice .n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--panel2);border:2px solid var(--hair);font-weight:800;font-size:.9rem}
+.choice b{font-size:1.04rem;line-height:1.3}
+.choice span.d{color:var(--fg2);font-size:.9rem;line-height:1.45}
+.choice[aria-pressed=true]{border-color:var(--amber);background:linear-gradient(135deg,rgba(255,196,87,.16),rgba(255,196,87,.05)),var(--panel)}
+.choice[aria-pressed=true] .n{background:var(--amber);border-color:var(--amber);color:#201400}
+.choice-links{display:none;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.choice-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--hair);background:var(--panel);text-decoration:none;font-weight:600}
+.status{margin:14px 0 0;color:var(--fg2);font-size:.95rem;min-height:1.5em}
+.status button{font:inherit;font-weight:650;color:var(--blue);background:none;border:0;padding:0 2px;min-height:44px;cursor:pointer;text-decoration:underline}
+
+.note{border:1px solid var(--hair);border-radius:14px;padding:14px 16px;color:var(--fg2);font-size:.95rem;margin:26px 0 0;background:var(--panel)}
+.note strong{color:var(--fg)}
+
+/* paths */
+.paths{display:flex;flex-direction:column;gap:22px;margin:30px 0 0}
+.path{scroll-margin-top:var(--sm);background:var(--panel);border:1px solid var(--hair);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}
+.path.is-current{border:2px solid var(--amber)}
+.path-h{padding:22px 22px 6px}
+.path-tag{display:inline-block;margin:0 0 6px;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--fg2);font-weight:700}
+.path.is-current .path-tag{color:var(--amber-t)}
+.path h2{font-size:1.45rem;line-height:1.3;outline:none}
+.path-sum{margin:8px 0 0;color:var(--fg2)}
+.path-toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:12px 0 10px;padding:0 16px;border-radius:999px;border:1px solid var(--hair);background:var(--panel2);color:var(--fg);font:650 .95rem/1 inherit;cursor:pointer}
+.path-toggle:hover{border-color:var(--blue)}
+.path-toggle[hidden]{display:none}
+.path-body{padding:6px 22px 24px}
+.path-body[hidden]{display:none}
+.country{margin:18px 0 0;padding:18px 0 0;border-top:1px solid var(--hair)}
+.country>h3{display:flex;align-items:center;gap:10px;font-size:1.12rem;line-height:1.3}
+.country>h3 .flag{flex:none;display:inline-grid;place-items:center;min-width:42px;height:28px;padding:0 8px;border-radius:8px;font-size:.78rem;font-weight:800;letter-spacing:.05em;color:#fff}
+.country.us>h3 .flag{background:var(--us)}
+.country.ca>h3 .flag{background:var(--ca)}
+.country.both>h3 .flag{background:linear-gradient(90deg,var(--us) 50%,var(--ca) 50%)}
+.country>p.c-sum{margin:6px 0 0;color:var(--fg2);font-size:.95rem}
+
+/* the timeline */
+.tl{list-style:none;margin:14px 0 0;padding:0;counter-reset:st}
+.step{position:relative;padding:0 0 22px 52px;counter-increment:st}
+[dir=rtl] .step{padding:0 52px 22px 0}
+.step::before{content:counter(st);position:absolute;inset-inline-start:0;top:0;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.9rem;background:var(--panel2);border:2px solid var(--hair);color:var(--fg)}
+.step::after{content:"";position:absolute;inset-inline-start:17px;top:40px;bottom:2px;width:2px;background:var(--hair)}
+.step:last-child{padding-bottom:4px}
+.step:last-child::after{display:none}
+.us .step::before{border-color:var(--us)}
+.ca .step::before{border-color:var(--ca)}
+.both .step::before{border-color:var(--amber)}
+.step h4{font-size:1.04rem;line-height:1.35;padding-top:5px}
+.step p{margin:6px 0 0}
+.step ul{margin:6px 0 0}
+.step li{margin:3px 0}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin:10px 0 0}
+.meta div{padding:10px 12px;border-radius:12px;background:var(--panel2);border:1px solid var(--hair)}
+.meta dt{font-size:.74rem;letter-spacing:.07em;text-transform:uppercase;color:var(--fg2);font-weight:700}
+.meta dd{margin:2px 0 0;font-size:.94rem;line-height:1.5}
+.links{margin:8px 0 0;font-size:.92rem;line-height:1.7}
+.links .lb{font-weight:700;color:var(--fg2);margin-inline-end:4px}
+.links a{margin-inline-end:10px}
+.links.site a{font-weight:600}
+.flagnote{display:inline-block;font-size:.8rem;font-weight:700;color:var(--amber-t)}
+
+/* data teaser, sources, closing */
+.block{margin:46px 0 0}
+.block>h2{font-size:1.45rem;line-height:1.3;margin:0 0 8px}
+.teaser{padding:24px 22px;border-radius:22px;border:1px dashed var(--amber);background:linear-gradient(135deg,rgba(255,196,87,.10),rgba(75,73,214,.10)),var(--panel)}
+.teaser p{margin:8px 0 0}
+.src-list{padding-inline-start:1.2em;font-size:.94rem}
+.src-list li{margin:.35em 0}
+.src-list .h{font-weight:700}
+.next{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;font:650 1rem/1.2 -apple-system,"Segoe UI",system-ui,sans-serif;text-decoration:none;border:1px solid var(--hair);background:var(--panel);color:var(--fg)}
+.btn.primary{background:linear-gradient(135deg,#0A6FE0,#4B49D6);color:#fff;border-color:transparent;box-shadow:0 10px 30px rgba(46,102,230,.35)}
+.btn:hover{border-color:var(--blue)}
+footer{max-width:900px;margin:0 auto;padding:44px 20px 70px;color:var(--fg2);font-size:.9rem}
+footer p{margin:0 0 8px}
+
+@media (max-width:860px){.choices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  footer{padding-inline:16px}
+  .choices{grid-template-columns:minmax(0,1fr)}
+  .choice{flex-direction:row;align-items:center;flex-wrap:wrap;column-gap:12px;padding:14px}
+  .choice span.d{flex-basis:100%}
+  .path-h{padding:18px 16px 4px}
+  .path-body{padding:4px 16px 20px}
+  .meta{grid-template-columns:minmax(0,1fr)}
+  .step{padding-inline-start:46px}
+  .btn{flex:1 1 100%}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#where" >Skip to the guide</a>
+
+<header class="hero">
+ <div class="wrap">
+  <p class="crumb"><a href="/IMG/">&larr; IMG roadmap</a></p>
+  <h1>Getting started: a plan for your stage</h1>
+  <p class="lede">From choosing a medical school abroad to a residency position or a license in the United States or Canada. Tell us where you are now and the guide puts your steps first: what to do now, typical timing, and the official pages to confirm each rule. Written by Dr. Mohammad Chelehmalzadeh, an emergency physician.</p>
+  <p class="checked">Checked against official sources on December 4, 2026</p>
+ </div>
+</header>
+
+<main class="wrap" id="main">
+ <section class="where" id="where" aria-labelledby="where-h" tabindex="-1">
+  <h2 id="where-h">Where are you now?</h2>
+  <p class="sub-l">Choose the closest one. Your path moves to the top; the other three stay below.</p>
+  <div class="choices" role="group" aria-labelledby="where-h">
+   <button type="button" class="choice" data-path="premed" aria-pressed="false" aria-controls="path-premed"><span class="n" aria-hidden="true">1</span><b>High school or college</b><span class="d">You want to study medicine. Choose a school that keeps U.S. and Canadian options open.</span></button>
+   <button type="button" class="choice" data-path="student" aria-pressed="false" aria-controls="path-student"><span class="n" aria-hidden="true">2</span><b>Medical student</b><span class="d">USMLE or MCC exams, U.S. clinical experience and residency research.</span></button>
+   <button type="button" class="choice" data-path="graduate" aria-pressed="false" aria-controls="path-graduate"><span class="n" aria-hidden="true">3</span><b>Graduated (IMG)</b><span class="d">ECFMG certification, Pathways, USCE, ERAS, the Match and visas, or CaRMS.</span></button>
+   <button type="button" class="choice" data-path="doctor" aria-pressed="false" aria-controls="path-doctor"><span class="n" aria-hidden="true">4</span><b>Practicing doctor abroad</b><span class="d">Licensing routes, including newer state pathways and Canada's practice-ready assessment.</span></button>
+  </div>
+  <ul class="choice-links" aria-label="Jump to your stage">
+   <li><a href="#path-premed">1. High school or college</a></li>
+   <li><a href="#path-student">2. Medical student</a></li>
+   <li><a href="#path-graduate">3. Graduated (IMG)</a></li>
+   <li><a href="#path-doctor">4. Practicing doctor abroad</a></li>
+  </ul>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+ </section>
+
+ <p class="note"><strong>Read this first.</strong> Rules change every year. This page was checked against the official pages listed under each step on December 4, 2026. Where a rule changes often (ECFMG Pathways, the accreditation policy, state laws), we say so, date it and link to the official page instead of copying details. This is general information, not legal or immigration advice, and nothing here promises an outcome. TebScribe is not affiliated with ECFMG, Intealth, the USMLE program, NRMP, AAMC, ACGME, CaRMS or the MCC. The <span class="flagnote">U.S.</span> and <span class="flagnote">Canada</span> routes are separate systems with separate rules; each path shows them in separate blocks.</p>
+
+ <div class="paths" id="paths">
+
+  <!-- ===================== PATH 1: high school / college ===================== -->
+  <section class="path" id="path-premed" data-path="premed" aria-labelledby="h-premed">
+   <div class="path-h">
+    <p class="path-tag">Path 1 · High school or college</p>
+    <h2 id="h-premed" tabindex="-1">You want to study medicine: choose a school that keeps your options open</h2>
+    <p class="path-sum">If you might study medicine outside the United States or Canada, the school you pick decides which exams you can take later. Check it before you pay a deposit.</p>
+    <button type="button" class="path-toggle" aria-expanded="true" aria-controls="body-premed" hidden>Show this path</button>
+   </div>
+   <div class="path-body" id="body-premed">
+    <div class="country both">
+     <h3><span class="flag" aria-hidden="true">US·CA</span> Choosing a medical school abroad (both countries)</h3>
+     <ol class="tl">
+      <li class="step">
+       <h4>Know the two ways in</h4>
+       <p>You can study medicine inside the U.S. or Canada, or at a school abroad and then enter as an international medical graduate (IMG). For the USMLE, U.S. schools must be accredited by the LCME (MD) or COCA (DO); a school outside the U.S. must be listed in the World Directory of Medical Schools as meeting ECFMG eligibility requirements. In the U.S. and Canada, medical school usually follows university study; programs abroad are often entered straight from high school.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Write down which countries you might want to practice in. That list decides which school checks below matter.</dd></div><div><dt>Typical timing</dt><dd>Before you apply anywhere: final years of high school or during college.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.usmle.org/bulletin-information/eligibility" rel="noopener" target="_blank">USMLE eligibility</a><a href="https://students-residents.aamc.org/" rel="noopener" target="_blank">AAMC: applying to U.S. medical school</a></p>
+      </li>
+      <li class="step">
+       <h4>Find the school in the World Directory and read its Sponsor Notes</h4>
+       <p>The <a href="https://search.wdoms.org/" rel="noopener" target="_blank">World Directory of Medical Schools</a> (WDOMS) is the official list that replaced the old WHO directory of medical schools. Open the school's listing and its <strong>Sponsor Notes</strong> tab:</p>
+       <ul>
+        <li><strong>For the U.S.:</strong> an ECFMG Sponsor Note that covers your expected graduation year. Without it, students and graduates cannot take the USMLE or pursue ECFMG Certification.</li>
+        <li><strong>For Canada:</strong> a Canada Sponsor Note saying the school is acceptable in Canada. The MCC requires it for the MCCQE and the NAC exam, and CaRMS requires a school "recognized in Canada".</li>
+       </ul>
+       <p>Being listed in the directory is not enough on its own. Look for the notes.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Screenshot each school's Sponsor Notes tab with the date. Ask the school in writing which sponsor notes it holds.</dd></div><div><dt>Typical timing</dt><dd>Before you accept an offer. Check again each year you are enrolled.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://search.wdoms.org/" rel="noopener" target="_blank">Search the World Directory</a><a href="https://www.wdoms.org/" rel="noopener" target="_blank">About WDOMS</a><a href="https://www.ecfmg.org/resources/sponsor-notes.html" rel="noopener" target="_blank">ECFMG: sponsor notes</a><a href="https://mcc.ca/examinations-assessments/mccqe/eligibility-and-application/" rel="noopener" target="_blank">MCC: MCCQE eligibility</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-1-s1">Roadmap Part 1: check your medical school</a></p>
+      </li>
+      <li class="step">
+       <h4>Check accreditation: Intealth's Recognized Accreditation Policy</h4>
+       <p>Intealth (the parent of ECFMG) began its Recognized Accreditation Policy in November 2024. A school meets it when its accrediting agency is recognized by the World Federation for Medical Education (WFME) or by the U.S. Department of Education's NCFMEA. Schools that meet it get a notation on the Sponsor Notes tab of the World Directory.</p>
+       <p><strong>As of Intealth's policy sheet dated March 31, 2025, the policy has no impact on eligibility for ECFMG Certification</strong>, and Intealth says the policy "will continue to evolve". Because the rules can tighten later, a school that already meets the policy is the safer choice. Confirm the current status on Intealth's page before you decide.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Find the school's accrediting agency, then look it up on the WFME list of recognized agencies or the NCFMEA comparability decisions.</dd></div><div><dt>Typical timing</dt><dd>Before you accept an offer.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.intealth.org/accreditation/" rel="noopener" target="_blank">Intealth: Recognized Accreditation Policy</a><a href="https://www.intealth.org/pdfs/RAP-one-sheet.pdf" rel="noopener" target="_blank">Policy sheet (PDF, March 31, 2025)</a><a href="https://www.wfme.org/accreditation/accrediting-agencies-status" rel="noopener" target="_blank">WFME recognized agencies</a><a href="https://sites.ed.gov/ncfmea/comparability-decisions" rel="noopener" target="_blank">NCFMEA decisions</a></p>
+      </li>
+      <li class="step">
+       <h4>Ask the school hard questions, and verify the answers</h4>
+       <ul>
+        <li>What language is teaching and clinical training in, and where do clinical rotations happen?</li>
+        <li>Can students do electives in the U.S. or Canada, and has the school done this before?</li>
+        <li>Can graduates get a license in the school's own country? Some later ECFMG Pathways depend on licensure or on the school's exams and accreditation.</li>
+        <li>Ask for evidence, not marketing: which official sources back each claim about exams or residency results?</li>
+       </ul>
+       <dl class="meta"><div><dt>Do now</dt><dd>Keep the answers in writing. Compare them with the World Directory and the accreditation lists.</dd></div><div><dt>Typical timing</dt><dd>While comparing offers.</dd></div></dl>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-9">Roadmap Part 9: official sites to bookmark</a></p>
+      </li>
+      <li class="step">
+       <h4>Think about citizenship and visas early</h4>
+       <p>Canada's residency match (CaRMS R-1) is open to Canadian citizens and permanent residents (some exceptions apply). In the U.S., an applicant who is not a citizen or permanent resident needs a visa for residency, and not every program sponsors one. These are separate from medical rules, and this is not immigration advice.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Know your status in each country. If you hold neither, read the visa part of the roadmap early.</dd></div><div><dt>Typical timing</dt><dd>Any time before residency applications.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/" rel="noopener" target="_blank">CaRMS R-1 eligibility</a><a href="https://travel.state.gov/content/travel/en/us-visas.html" rel="noopener" target="_blank">U.S. Department of State: visas</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-7">Roadmap Part 7: visas for doctors</a></p>
+      </li>
+      <li class="step">
+       <h4>Once you start medical school, move to Path 2</h4>
+       <p>The medical student path covers the exams, clinical electives and residency research.</p>
+       <p class="links site"><span class="lb">Next:</span><a href="#path-student" data-go="student">Path 2: medical student</a></p>
+      </li>
+     </ol>
+    </div>
+    <div class="country us">
+     <h3><span class="flag" aria-hidden="true">U.S.</span> A note for the United States</h3>
+     <p class="c-sum">Graduates of Canadian medical schools on or after July 1, 2025 are treated as IMGs for U.S. residency and go through ECFMG Certification, because Canadian schools are now accredited only by CACMS (NRMP, 2027 Match eligibility). <a href="https://www.nrmp.org/residency-applicants/get-ready-for-the-match/are-you-eligible/" rel="noopener" target="_blank">NRMP: are you eligible?</a></p>
+    </div>
+    <div class="country ca">
+     <h3><span class="flag" aria-hidden="true">CA</span> A note for Canada</h3>
+     <p class="c-sum">For CaRMS, graduates of U.S. allopathic (MD) schools on or after July 1, 2025 are considered IMGs. If you plan to study in the U.S. and train in Canada, read the CaRMS eligibility rules first. <a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/" rel="noopener" target="_blank">CaRMS R-1 eligibility</a></p>
+    </div>
+   </div>
+  </section>
+
+  <!-- ===================== PATH 2: medical student ===================== -->
+  <section class="path" id="path-student" data-path="student" aria-labelledby="h-student">
+   <div class="path-h">
+    <p class="path-tag">Path 2 · Medical student</p>
+    <h2 id="h-student" tabindex="-1">Medical student: exams, clinical experience and residency research</h2>
+    <p class="path-sum">Much of the work can be done before graduation: confirm your school, start your exams, and plan clinical electives while you are still a student.</p>
+    <button type="button" class="path-toggle" aria-expanded="true" aria-controls="body-student" hidden>Show this path</button>
+   </div>
+   <div class="path-body" id="body-student">
+    <div class="country us">
+     <h3><span class="flag" aria-hidden="true">U.S.</span> United States route</h3>
+     <ol class="tl">
+      <li class="step">
+       <h4>Confirm your school and graduation year</h4>
+       <p>Your school needs an ECFMG Sponsor Note in the World Directory that covers your graduation year. Note whether the school meets Intealth's Recognized Accreditation Policy (see Path 1).</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Check the Sponsor Notes tab today and save a dated copy.</dd></div><div><dt>Typical timing</dt><dd>First year of medical school, then once a year.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://search.wdoms.org/" rel="noopener" target="_blank">World Directory</a><a href="https://www.intealth.org/accreditation/" rel="noopener" target="_blank">Intealth: accreditation policy</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-1">Roadmap Part 1</a></p>
+      </li>
+      <li class="step">
+       <h4>Open your MyIntealth account and start ECFMG</h4>
+       <p>ECFMG Certification is how IMGs qualify for U.S. residency. You establish your identity with Intealth and your medical credentials are verified. Verification takes time, so start early.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Create the account with your name exactly as on your passport. The USMLE says your name with FSMB must match your Intealth name of record.</dd></div><div><dt>Typical timing</dt><dd>Before you register for your first USMLE exam.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.ecfmg.org/certification/" rel="noopener" target="_blank">ECFMG Certification</a><a href="https://www.myintealth.org/" rel="noopener" target="_blank">MyIntealth</a><a href="https://www.usmle.org/common-questions" rel="noopener" target="_blank">USMLE common questions</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-2">Roadmap Part 2: ECFMG Certification</a></p>
+      </li>
+      <li class="step">
+       <h4>USMLE Step 1, then Step 2 CK</h4>
+       <p>Students of a school listed in the World Directory as meeting ECFMG requirements can take Step 1 and Step 2 CK. Step 1 has been reported pass/fail only since January 26, 2022; Step 2 CK gets a three-digit score, which programs use in selection. Students and graduates of schools outside the U.S. register through FSMB.</p>
+       <p>Attempts are limited: you may not take the same Step more than three times in 12 months, and four or more attempts at a Step without passing makes you ineligible for the USMLE.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Pick your exam window and practice under timed conditions.</dd></div><div><dt>Typical timing</dt><dd>Step 1 after the basic sciences; Step 2 CK during or after clinical years. Both must be passed in time for the Match (see Path 3).</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.usmle.org/bulletin-information/eligibility" rel="noopener" target="_blank">USMLE eligibility and attempt limits</a><a href="https://www.usmle.org/scores-transcripts/examination-results-and-scoring" rel="noopener" target="_blank">USMLE results and scoring</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/practice/">Free USMLE practice questions</a><a href="/IMG/practice/step-1/">Step 1</a><a href="/IMG/practice/step-2-ck/">Step 2 CK</a></p>
+      </li>
+      <li class="step">
+       <h4>Get U.S. clinical experience as a student</h4>
+       <p>Electives are usually for current students and can include supervised patient care and U.S. letters of recommendation. Many U.S. institutions list visiting-student electives in AAMC's Visiting Student Learning Opportunities (VSLO). Once you graduate, most options become observerships.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Ask your dean's office which U.S. electives it can approve, then search VSLO.</dd></div><div><dt>Typical timing</dt><dd>Clinical years, before graduation.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://students-residents.aamc.org/visiting-student-learning-opportunities/visiting-student-learning-opportunities-vslo" rel="noopener" target="_blank">AAMC VSLO</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-3">Roadmap Part 3: U.S. clinical experience</a></p>
+      </li>
+      <li class="step">
+       <h4>Plan your ECFMG Pathway and OET Medicine</h4>
+       <p>Step 2 CS no longer exists. For the 2027 Match, ECFMG uses Pathways to meet the clinical and communication skills requirements (NRMP confirms this for 2027). Which Pathway fits depends on your school and license; the OET Medicine test is part of the Pathways requirements. Pathways are set each year: read the current ECFMG page rather than older advice.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Read the current Pathways page and note which one you may qualify for.</dd></div><div><dt>Typical timing</dt><dd>Final year of school, so it is done before the Match deadline.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.ecfmg.org/certification-pathways/" rel="noopener" target="_blank">ECFMG Pathways</a><a href="https://www.nrmp.org/residency-applicants/get-ready-for-the-match/are-you-eligible/" rel="noopener" target="_blank">NRMP: IMG eligibility</a><a href="https://oet.com/" rel="noopener" target="_blank">OET</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-2-s4">Roadmap Part 2: Pathways and OET</a></p>
+      </li>
+      <li class="step">
+       <h4>Research residency programs</h4>
+       <p>Find programs that take IMGs, sponsor the visa you need, and accept your graduation year and exam history. ACGME accredits U.S. residency programs; NRMP's Program Directory lists Match programs.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Start a spreadsheet of programs: IMG residents, visa sponsorship, graduation-year limits, Step 2 CK expectations.</dd></div><div><dt>Typical timing</dt><dd>The year before you apply. NRMP lists June to September as the research window.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://programdirectory.nrmp.org/" rel="noopener" target="_blank">NRMP Program Directory</a><a href="https://www.acgme.org/" rel="noopener" target="_blank">ACGME</a><a href="https://freida.ama-assn.org/" rel="noopener" target="_blank">FREIDA (AMA)</a><a href="https://www.residencyexplorer.org/" rel="noopener" target="_blank">Residency Explorer</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-4">Roadmap Part 4: finding residency</a></p>
+      </li>
+      <li class="step">
+       <h4>When you graduate, move to Path 3</h4>
+       <p>Path 3 covers ECFMG Certification, ERAS, the Match and visas, with the 2027 dates.</p>
+       <p class="links site"><span class="lb">Next:</span><a href="#path-graduate" data-go="graduate">Path 3: graduated (IMG)</a></p>
+      </li>
+     </ol>
+    </div>
+    <div class="country ca">
+     <h3><span class="flag" aria-hidden="true">CA</span> Canada route</h3>
+     <ol class="tl">
+      <li class="step">
+       <h4>Check your school's Canada Sponsor Note</h4>
+       <p>The MCC exams require a school listed in the World Directory with a Canada Sponsor Note.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Check the Sponsor Notes tab for the Canada note.</dd></div><div><dt>Typical timing</dt><dd>Early in medical school.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://mcc.ca/examinations-assessments/mccqe/eligibility-and-application/" rel="noopener" target="_blank">MCC: MCCQE eligibility</a></p>
+      </li>
+      <li class="step">
+       <h4>Open a physiciansapply.ca account and take the MCCQE</h4>
+       <p>The MCCQE (formerly the MCCQE Part I) is a one-day computer-based exam given in Canada and over 70 countries. Students can apply up to 15 months before their expected graduation. Passing it is required for IMGs applying to Canadian residency. You can take it up to four times.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Create your physiciansapply.ca account and check the next session dates.</dd></div><div><dt>Typical timing</dt><dd>Final 15 months of school or after graduation.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://mcc.ca/examinations-assessments/mccqe/" rel="noopener" target="_blank">MCC: the MCCQE</a><a href="https://physiciansapply.ca/" rel="noopener" target="_blank">physiciansapply.ca</a></p>
+      </li>
+      <li class="step">
+       <h4>Plan the NAC Examination</h4>
+       <p>The NAC Examination is a half-day clinical exam (OSCE) held twice a year at centres in Canada. IMGs must take it to apply through CaRMS. Students can take it if they expect to finish their degree within 15 months of the exam date. Maximum three attempts.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Sign up for NAC session notices on the MCC site.</dd></div><div><dt>Typical timing</dt><dd>Within 15 months of graduation, or after.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://mcc.ca/examinations-assessments/nac-examination/eligibility-and-application/" rel="noopener" target="_blank">MCC: NAC eligibility</a></p>
+      </li>
+      <li class="step">
+       <h4>Check you can enter CaRMS</h4>
+       <p>CaRMS R-1 requires Canadian citizenship or permanent residence (some exceptions apply), plus provincial criteria. Read the province pages now, so electives and language tests match what they ask.</p>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/" rel="noopener" target="_blank">CaRMS R-1 eligibility</a></p>
+       <p class="links site"><span class="lb">Next:</span><a href="#path-graduate" data-go="graduate">Path 3: the Canada steps after graduation</a></p>
+      </li>
+     </ol>
+    </div>
+   </div>
+  </section>
+
+  <!-- ===================== PATH 3: IMG graduate ===================== -->
+  <section class="path" id="path-graduate" data-path="graduate" aria-labelledby="h-graduate">
+   <div class="path-h">
+    <p class="path-tag">Path 3 · Graduated (IMG)</p>
+    <h2 id="h-graduate" tabindex="-1">International medical graduate: certification, applications and the Match</h2>
+    <p class="path-sum">You have your degree. Next comes certification, then applying for residency, then the visa. For the U.S., the 2027 Match dates are below; for Canada, the CaRMS steps.</p>
+    <button type="button" class="path-toggle" aria-expanded="true" aria-controls="body-graduate" hidden>Show this path</button>
+   </div>
+   <div class="path-body" id="body-graduate">
+    <div class="country us">
+     <h3><span class="flag" aria-hidden="true">U.S.</span> United States route</h3>
+     <ol class="tl">
+      <li class="step">
+       <h4>Finish the ECFMG Certification requirements</h4>
+       <p>Step 1, Step 2 CK, a Pathway (with OET Medicine) and verification of your medical credentials. ECFMG Certification is required to start residency; it is not a medical license. If you have not started, go back to Path 2 for the first steps.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Log in to MyIntealth and list what is still open.</dd></div><div><dt>Typical timing</dt><dd>For the Match, the exam, clinical skills and communication skills requirements must be verified by the Rank Order List deadline (March 3, 2027 for the 2027 Match).</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.ecfmg.org/certification/" rel="noopener" target="_blank">ECFMG Certification</a><a href="https://www.ecfmg.org/certification-pathways/" rel="noopener" target="_blank">ECFMG Pathways</a><a href="https://www.nrmp.org/residency-applicants/get-ready-for-the-match/are-you-eligible/" rel="noopener" target="_blank">NRMP: IMG eligibility</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-2">Roadmap Part 2</a><a href="/IMG/practice/step-2-ck/">Step 2 CK practice</a></p>
+      </li>
+      <li class="step">
+       <h4>Decide about Step 3</h4>
+       <p>For graduates of schools outside the U.S., Step 3 requires passing Step 1 and Step 2 CK and a valid, unexpired ECFMG Certificate. The USMLE recommends being in, or near the end of, a first year of accredited U.S. residency. Some programs that sponsor H-1B visas look for Step 3; check each program.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>If you will need an H-1B, ask your target programs whether they want Step 3 before ranking.</dd></div><div><dt>Typical timing</dt><dd>After ECFMG Certification; often during residency.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.usmle.org/bulletin-information/eligibility" rel="noopener" target="_blank">USMLE: Step 3 eligibility</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/practice/step-3/">Step 3 practice</a><a href="/IMG/#part-7">Roadmap Part 7: H-1B and Step 3</a></p>
+      </li>
+      <li class="step">
+       <h4>U.S. clinical experience and letters</h4>
+       <p>After graduation most options are observerships or externships. Ask exactly what you may do, who supervises you and whether you will get an individual letter before you pay anyone.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Use the ten questions in roadmap Part 3 before paying any USCE company.</dd></div><div><dt>Typical timing</dt><dd>Months before you apply, so letters are ready in September.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.ama-assn.org/member-groups-sections/international-medical-graduates-section-imgs/finding-observership-faqs" rel="noopener" target="_blank">AMA: observership FAQs</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-3-s4">Roadmap Part 3: before paying any USCE company</a></p>
+      </li>
+      <li class="step">
+       <h4>Apply through ERAS (or the service the program uses)</h4>
+       <p>Most programs take applications through AAMC's ERAS; some use ResidencyCAS. NRMP's Program Directory shows which service each program uses. IMGs get their ERAS access through ECFMG. For the 2027 season, ERAS opened June 4, 2026; applicants could submit from September 2, 2026 and programs began reviewing on September 23, 2026. Individual programs set their own deadlines.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>2027 season: applications are already with programs. For the 2028 season, watch AAMC for the new dates (posted each spring).</dd></div><div><dt>Typical timing</dt><dd>Season opens in June; submissions in September.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.aamc.org/services/eras-institutions/program-staff/timeline" rel="noopener" target="_blank">AAMC: ERAS 2027 timeline</a><a href="https://students-residents.aamc.org/applying-residencies-eras/applying-residencies-eras" rel="noopener" target="_blank">AAMC: applying with ERAS</a><a href="https://www.ecfmg.org/" rel="noopener" target="_blank">ECFMG (ERAS for IMGs)</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-4">Roadmap Part 4</a></p>
+      </li>
+      <li class="step">
+       <h4>Register for the Match with NRMP, separately</h4>
+       <p>Applying to programs and registering for the Match are separate. For the 2027 Main Residency Match: registration opened September 15, 2026; standard registration closes January 29, 2027; ranking opens February 1; the Rank Order List certification deadline is March 3, 2027 (also the deadline for IMGs to meet the ECFMG verification requirements); applicants learn whether they matched on March 15, when SOAP begins; Match Day is March 19, 2027.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Register in NRMP's R3 system with the same name you use with ECFMG and AAMC.</dd></div><div><dt>Typical timing</dt><dd>September to March of the application year.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.nrmp.org/match-calendars/main-residency-applicants/" rel="noopener" target="_blank">NRMP: 2027 applicant calendar</a><a href="https://www.nrmp.org/residency-applicants/soap/" rel="noopener" target="_blank">NRMP: SOAP</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-4-s6">Roadmap: ERAS is not the Match</a><a href="/IMG/#part-5">Part 5: if you don't match</a></p>
+      </li>
+      <li class="step">
+       <h4>Plan the visa together with the programs</h4>
+       <p>Passing exams and ECFMG Certification do not give you permission to work. Many IMG residents train on a J-1, which ECFMG sponsors for clinical training; some programs sponsor H-1B. Ask programs which they sponsor before you rank them. This is not immigration advice: talk to a qualified immigration lawyer.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Add "visa sponsored" to your program spreadsheet.</dd></div><div><dt>Typical timing</dt><dd>Before ranking; paperwork starts right after the Match.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.ecfmg.org/evsp/" rel="noopener" target="_blank">ECFMG: J-1 sponsorship</a><a href="https://travel.state.gov/content/travel/en/us-visas.html" rel="noopener" target="_blank">U.S. visas</a><a href="https://www.uscis.gov/" rel="noopener" target="_blank">USCIS</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-7">Roadmap Part 7: visas</a><a href="/IMG/#part-8">Part 8: immigration lawyers</a></p>
+      </li>
+     </ol>
+    </div>
+    <div class="country ca">
+     <h3><span class="flag" aria-hidden="true">CA</span> Canada route</h3>
+     <ol class="tl">
+      <li class="step">
+       <h4>Source-verify your degree and pass the MCC exams</h4>
+       <p>Through physiciansapply.ca, have your medical degree source-verified (for Ontario, the MCC says to contact the College of Physicians and Surgeons of Ontario). Pass the MCCQE (up to four attempts) and the NAC Examination (up to three attempts, two sessions a year).</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Submit the source verification request for your degree; you can apply for the NAC once it is submitted and paid.</dd></div><div><dt>Typical timing</dt><dd>The MCC said that for the 2027 R-1 match, citizenship verification through the MCC needed the MCCQE application by October 16, 2026.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://mcc.ca/credentials-and-services/pathways-to-licensure/pathways-for-international-medical-graduates/" rel="noopener" target="_blank">MCC: pathways for IMGs</a><a href="https://mcc.ca/examinations-assessments/mccqe/eligibility-and-application/" rel="noopener" target="_blank">MCCQE</a><a href="https://mcc.ca/examinations-assessments/nac-examination/eligibility-and-application/" rel="noopener" target="_blank">NAC</a></p>
+      </li>
+      <li class="step">
+       <h4>Check CaRMS eligibility, the IMG streams and your province</h4>
+       <p>To enter the R-1 match as an IMG you need Canadian citizenship or permanent residence, a degree from a school recognized in Canada, and the NAC and MCCQE (some provinces allow exceptions). Residency positions are grouped into application streams set by provincial ministries; some streams are only for IMGs. British Columbia, Alberta and Quebec require an assessment before you apply. Some provinces add language proficiency, Casper or other requirements.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Read the criteria for every province you are considering, plus the citizenship and MCC exam summaries.</dd></div><div><dt>Typical timing</dt><dd>Before CaRMS opens; for the 2027 R-1 match, file review opened November 26, 2026.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/" rel="noopener" target="_blank">CaRMS R-1 eligibility</a><a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/r-1-summary-of-citizenship-requirements/" rel="noopener" target="_blank">Citizenship requirements</a><a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/r-1-summary-of-mcc-examination-requirements/" rel="noopener" target="_blank">MCC exam requirements by province</a></p>
+      </li>
+      <li class="step">
+       <h4>Understand return-of-service commitments</h4>
+       <p>Some provinces tie IMG positions to a return-of-service agreement. Ontario's IMG Return of Service program, for example, offers a training position in return for a commitment to practice in an eligible Ontario community right after training.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Read the return-of-service section of each province page before ranking.</dd></div><div><dt>Typical timing</dt><dd>Before you rank; agreements are signed after the match.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/ontario/" rel="noopener" target="_blank">CaRMS: Ontario criteria</a></p>
+      </li>
+      <li class="step">
+       <h4>Apply in the CaRMS R-1 Main Residency Match</h4>
+       <p>The R-1 match has two iterations. The first is for applicants with no previous accredited residency training in Canada or the U.S. (some exceptions apply); the second is also open to those with previous training. You will need your Medical Identification Number for Canada (MINC).</p>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.carms.ca/match/r-1-main-residency-match/" rel="noopener" target="_blank">CaRMS R-1 Main Residency Match</a></p>
+      </li>
+     </ol>
+    </div>
+   </div>
+  </section>
+
+  <!-- ===================== PATH 4: practicing doctor abroad ===================== -->
+  <section class="path" id="path-doctor" data-path="doctor" aria-labelledby="h-doctor">
+   <div class="path-h">
+    <p class="path-tag">Path 4 · Practicing doctor abroad</p>
+    <h2 id="h-doctor" tabindex="-1">Practicing physician abroad: licensing routes before you repeat training</h2>
+    <p class="path-sum">If you finished residency and practiced independently abroad, look at the newer routes before deciding to repeat residency. They are real but narrow, and they differ by state and province.</p>
+    <button type="button" class="path-toggle" aria-expanded="true" aria-controls="body-doctor" hidden>Show this path</button>
+   </div>
+   <div class="path-body" id="body-doctor">
+    <div class="country us">
+     <h3><span class="flag" aria-hidden="true">U.S.</span> United States route</h3>
+     <ol class="tl">
+      <li class="step">
+       <h4>Learn the newer state pathways (dated: December 2026)</h4>
+       <p>A growing number of states have passed laws creating additional licensing pathways for internationally trained physicians who do not repeat a full U.S. residency. Typical conditions include ECFMG Certification, completed training and years of practice abroad, a U.S. job offer, a provisional license and supervised practice before full licensure. Laws are new, details differ by state, and implementation can lag behind the law.</p>
+       <p>In December 2023 the FSMB, Intealth and ACGME formed the Advisory Commission on Additional Licensing Models to guide states. It released guidance on eligibility in February 2025 and draft recommendations on assessment and supervision in May 2025.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>List the states you would consider and read each state medical board's own page. Do not rely on lists in social media.</dd></div><div><dt>Typical timing</dt><dd>Before you spend money on a new residency application.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.fsmb.org/contact-a-state-medical-board/" rel="noopener" target="_blank">FSMB: state medical boards</a><a href="https://www.fsmb.org/advisory-commission-on-additional-licensing-models" rel="noopener" target="_blank">FSMB: Advisory Commission</a><a href="https://www.acgme.org/newsroom/2025/5/advisory-commission-on-additional-licensing-models-releases-second-set-of-recommendations/" rel="noopener" target="_blank">ACGME: Commission news (May 2025)</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-6">Roadmap Part 6: practicing without repeating residency</a></p>
+      </li>
+      <li class="step">
+       <h4>Get ECFMG Certification on track</h4>
+       <p>Most routes, new or traditional, start with ECFMG Certification: Step 1, Step 2 CK, a Pathway and OET Medicine. ECFMG's Pathways include one for physicians who hold, or recently held, a license to practice; check the current year's rules.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Open MyIntealth and read the current Pathways page.</dd></div><div><dt>Typical timing</dt><dd>Start now; verification and exams take months.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.ecfmg.org/certification-pathways/" rel="noopener" target="_blank">ECFMG Pathways</a><a href="https://www.myintealth.org/" rel="noopener" target="_blank">MyIntealth</a><a href="https://www.usmle.org/bulletin-information/eligibility" rel="noopener" target="_blank">USMLE eligibility</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/practice/">Free USMLE practice</a><a href="/IMG/#part-2">Roadmap Part 2</a></p>
+      </li>
+      <li class="step">
+       <h4>Build your evidence file</h4>
+       <ul>
+        <li>Medical school, residency and fellowship records</li>
+        <li>Specialty or board certification and every license you have held</li>
+        <li>Years of independent practice and recent clinical activity</li>
+       </ul>
+       <dl class="meta"><div><dt>Do now</dt><dd>Request certified copies now; institutions abroad can be slow.</dd></div><div><dt>Typical timing</dt><dd>In parallel with the exams.</dd></div></dl>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-6-s1">Roadmap Part 6: the ten-item checklist</a><a href="/IMG/#part-10-s6">Part 10: master checklist for experienced physicians</a></p>
+      </li>
+      <li class="step">
+       <h4>Solve the job and the visa separately</h4>
+       <p>A state license does not give you permission to work in the U.S. Most new state pathways also need an employer. Plan immigration with a qualified lawyer; this page is not immigration advice.</p>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.uscis.gov/" rel="noopener" target="_blank">USCIS</a><a href="https://travel.state.gov/content/travel/en/us-visas.html" rel="noopener" target="_blank">U.S. visas</a></p>
+       <p class="links site"><span class="lb">On TebScribe:</span><a href="/IMG/#part-7">Roadmap Part 7</a><a href="/IMG/#part-8">Part 8</a></p>
+      </li>
+      <li class="step">
+       <h4>Compare with the residency route</h4>
+       <p>U.S. residency through the Match is still the main route. If no state pathway fits you, follow Path 3.</p>
+       <p class="links site"><span class="lb">Next:</span><a href="#path-graduate" data-go="graduate">Path 3: ERAS, the Match and visas</a></p>
+      </li>
+     </ol>
+    </div>
+    <div class="country ca">
+     <h3><span class="flag" aria-hidden="true">CA</span> Canada route</h3>
+     <ol class="tl">
+      <li class="step">
+       <h4>Book the MCC's free navigation consultation</h4>
+       <p>The MCC offers a free, one-time, one-on-one virtual consultation for internationally trained physicians to explore which practice pathways fit them. Licensing rules are set by each province's or territory's medical regulatory authority.</p>
+       <p class="links"><span class="lb">Official:</span><a href="https://mcc.ca/credentials-and-services/pathways-to-licensure/pathways-for-international-medical-graduates/licensure-pathway-navigation-service/" rel="noopener" target="_blank">MCC: Licensure Pathway Navigation Service</a><a href="https://mcc.ca/credentials-and-services/pathways-to-licensure/pathways-for-international-medical-graduates/" rel="noopener" target="_blank">MCC: pathways for IMGs</a></p>
+      </li>
+      <li class="step">
+       <h4>Practice-Ready Assessment (PRA)</h4>
+       <p>Provincial PRA programs are for physicians who completed postgraduate training and practiced independently outside Canada. Each runs a clinical workplace-based assessment of about 12 weeks under supervision, mostly in family medicine, followed by a return-of-service agreement in an area of need. Admission is competitive and each province sets its own intake rules: most use the MCCQE as a screen, some the NAC, and most require the Therapeutics Decision-Making (TDM) exam. You apply directly to the provincial program.</p>
+       <dl class="meta"><div><dt>Do now</dt><dd>Read MCC's applicant page and the program page of each province you would consider; start source verification of your training through physiciansapply.ca.</dd></div><div><dt>Typical timing</dt><dd>Intakes vary by province.</dd></div></dl>
+       <p class="links"><span class="lb">Official:</span><a href="https://mcc.ca/examinations-assessments/practice-ready-assessment/" rel="noopener" target="_blank">MCC: Practice-Ready Assessment</a><a href="https://mcc.ca/examinations-assessments/practice-ready-assessment/information-for-applicants/" rel="noopener" target="_blank">PRA: information for applicants</a></p>
+      </li>
+      <li class="step">
+       <h4>Specialist routes for approved or recognized training</h4>
+       <p>If you trained in a jurisdiction approved by the Royal College, the CFPC or the Collège des médecins du Québec, or completed a recognized primary specialty abroad, there may be a route to certification without retraining (for example, the Royal College's Practice Eligibility Route).</p>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.royalcollege.ca/en/eligibility-and-exams/exam-eligibility/practice-eligibility-route.html" rel="noopener" target="_blank">Royal College: Practice Eligibility Route</a><a href="https://www.royalcollege.ca/en/eligibility-and-exams/exam-eligibility/approved-jurisdiction-route/approved-jurisdictions.html" rel="noopener" target="_blank">Approved jurisdictions</a></p>
+      </li>
+      <li class="step">
+       <h4>Or retrain through CaRMS</h4>
+       <p>Practicing physicians can also enter Canadian residency through CaRMS, which has its own eligibility rules for practicing physicians and for those with previous training. Citizenship or permanent residence is required.</p>
+       <p class="links"><span class="lb">Official:</span><a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/r-1-summary-of-eligibility-for-practicing-physicians/" rel="noopener" target="_blank">CaRMS: practicing physicians</a></p>
+       <p class="links site"><span class="lb">Next:</span><a href="#path-graduate" data-go="graduate">Path 3: the Canada steps</a></p>
+      </li>
+     </ol>
+    </div>
+   </div>
+  </section>
+ </div>
+
+ <section class="block" id="data" aria-labelledby="data-h">
+  <div class="teaser">
+   <h2 id="data-h">Coming next: residency data for IMGs</h2>
+   <p>We are compiling data on international medical graduates in U.S. and Canadian residency programs from official sources (NRMP, AAMC, ACGME and CaRMS reports). Nothing is published here yet, and we will not show numbers until each one is checked against its source.</p>
+   <p>Until then, the official reports are here: <a href="https://www.nrmp.org/match-data/" rel="noopener" target="_blank">NRMP Match data</a> and <a href="https://www.carms.ca/" rel="noopener" target="_blank">CaRMS</a>.</p>
+   <p><a href="/IMG/spots/">Sign up for early access to tebIQ Academy</a> to hear when it is ready.</p>
+  </div>
+ </section>
+
+ <section class="block" id="sources" aria-labelledby="src-h">
+  <h2 id="src-h">Official sources used on this page</h2>
+  <p class="sub-l" style="color:var(--fg2);margin:0">Read on December 4, 2026, except where noted. ECFMG and World Directory pages are linked for you to read the current version; we did not copy details from them that change each year.</p>
+  <ul class="src-list">
+   <li><span class="h">World Directory of Medical Schools:</span> <a href="https://search.wdoms.org/" rel="noopener" target="_blank">search.wdoms.org</a>, <a href="https://www.wdoms.org/" rel="noopener" target="_blank">wdoms.org</a></li>
+   <li><span class="h">ECFMG / Intealth:</span> <a href="https://www.ecfmg.org/certification/" rel="noopener" target="_blank">Certification</a>, <a href="https://www.ecfmg.org/certification-pathways/" rel="noopener" target="_blank">Pathways</a>, <a href="https://www.ecfmg.org/resources/sponsor-notes.html" rel="noopener" target="_blank">Sponsor notes</a>, <a href="https://www.ecfmg.org/evsp/" rel="noopener" target="_blank">J-1 sponsorship</a>, <a href="https://www.intealth.org/accreditation/" rel="noopener" target="_blank">Recognized Accreditation Policy</a>, <a href="https://www.intealth.org/pdfs/RAP-one-sheet.pdf" rel="noopener" target="_blank">policy sheet (PDF, March 31, 2025)</a></li>
+   <li><span class="h">USMLE:</span> <a href="https://www.usmle.org/bulletin-information/eligibility" rel="noopener" target="_blank">Eligibility, attempts</a>, <a href="https://www.usmle.org/scores-transcripts/examination-results-and-scoring" rel="noopener" target="_blank">Results and scoring</a>, <a href="https://www.usmle.org/common-questions" rel="noopener" target="_blank">Common questions</a></li>
+   <li><span class="h">NRMP:</span> <a href="https://www.nrmp.org/match-calendars/main-residency-applicants/" rel="noopener" target="_blank">2027 applicant calendar</a>, <a href="https://www.nrmp.org/residency-applicants/get-ready-for-the-match/are-you-eligible/" rel="noopener" target="_blank">Eligibility</a>, <a href="https://www.nrmp.org/residency-applicants/soap/" rel="noopener" target="_blank">SOAP</a>, <a href="https://programdirectory.nrmp.org/" rel="noopener" target="_blank">Program Directory</a></li>
+   <li><span class="h">AAMC / ERAS:</span> <a href="https://www.aamc.org/services/eras-institutions/program-staff/timeline" rel="noopener" target="_blank">ERAS 2027 timeline</a>, <a href="https://students-residents.aamc.org/applying-residencies-eras/applying-residencies-eras" rel="noopener" target="_blank">Applying with ERAS</a>, <a href="https://students-residents.aamc.org/visiting-student-learning-opportunities/visiting-student-learning-opportunities-vslo" rel="noopener" target="_blank">VSLO</a></li>
+   <li><span class="h">ACGME:</span> <a href="https://www.acgme.org/" rel="noopener" target="_blank">acgme.org</a>, <a href="https://www.acgme.org/newsroom/2025/5/advisory-commission-on-additional-licensing-models-releases-second-set-of-recommendations/" rel="noopener" target="_blank">Advisory Commission news (May 2025)</a></li>
+   <li><span class="h">FSMB:</span> <a href="https://www.fsmb.org/contact-a-state-medical-board/" rel="noopener" target="_blank">State medical boards</a>, <a href="https://www.fsmb.org/advisory-commission-on-additional-licensing-models" rel="noopener" target="_blank">Advisory Commission</a></li>
+   <li><span class="h">Accreditation recognition:</span> <a href="https://www.wfme.org/accreditation/accrediting-agencies-status" rel="noopener" target="_blank">WFME recognized agencies</a>, <a href="https://sites.ed.gov/ncfmea/comparability-decisions" rel="noopener" target="_blank">NCFMEA comparability decisions</a></li>
+   <li><span class="h">Medical Council of Canada:</span> <a href="https://mcc.ca/examinations-assessments/mccqe/" rel="noopener" target="_blank">MCCQE</a>, <a href="https://mcc.ca/examinations-assessments/mccqe/eligibility-and-application/" rel="noopener" target="_blank">MCCQE eligibility</a>, <a href="https://mcc.ca/examinations-assessments/nac-examination/" rel="noopener" target="_blank">NAC</a>, <a href="https://mcc.ca/examinations-assessments/nac-examination/eligibility-and-application/" rel="noopener" target="_blank">NAC eligibility</a>, <a href="https://mcc.ca/examinations-assessments/practice-ready-assessment/" rel="noopener" target="_blank">Practice-Ready Assessment</a>, <a href="https://mcc.ca/credentials-and-services/pathways-to-licensure/pathways-for-international-medical-graduates/" rel="noopener" target="_blank">Pathways for IMGs</a></li>
+   <li><span class="h">CaRMS:</span> <a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/" rel="noopener" target="_blank">R-1 eligibility</a>, <a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/r-1-summary-of-citizenship-requirements/" rel="noopener" target="_blank">Citizenship requirements</a>, <a href="https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/ontario/" rel="noopener" target="_blank">Ontario criteria</a></li>
+  </ul>
+  <div class="next">
+   <a class="btn primary" href="/IMG/">Read the full 10-part IMG roadmap <span aria-hidden="true">&rarr;</span></a>
+   <a class="btn" href="/IMG/practice/">Free USMLE practice questions</a>
+   <a class="btn" href="/IMG/spots/">tebIQ Academy early access</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <p>Updated December 4, 2026. Requirements change. Always confirm current requirements with the official agency (ECFMG, USMLE, NRMP, AAMC, MCC, CaRMS, the state or provincial medical board) before acting. This is general information, not legal or immigration advice.</p>
+ <p><a href="/IMG/">IMG roadmap</a> · <a href="/IMG/practice/">USMLE practice</a> · <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a> · <a href="#top">Back to top</a></p>
+</footer>
+</body>
+</html>

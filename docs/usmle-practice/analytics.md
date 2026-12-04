@@ -35,7 +35,7 @@ Every event also carries `page_location` (origin and path only).
 
 | Event | When | Parameters |
 |---|---|---|
-| `practice_view` | Every screen change in the app; once per open of an exam landing page | `view`: home, build, exam, results, review, question, stats, plan, browse, settings, help, messages, highyield, start, feedback, `exam_page` (the landing pages step-1/, step-2-ck/, step-3/) or other. `step` when known (step1, step2ck, step3) |
+| `practice_view` | Every screen change in the app; once per open of an exam landing page | `view`: home, build, exam, results, review, question, stats, plan, browse, settings, help, messages, highyield, start, feedback, memorize (the "How to memorize for the USMLE" guide), `exam_page` (the landing pages step-1/, step-2-ck/, step-3/) or other. `step` when known (step1, step2ck, step3) |
 | `practice_test_start` | A test is created | `step`, `mode`, `timed`, `question_count`, `pool`, `source`, `file` (only when a whole question file was started, e.g. `step2ck-block1`), `day` (Step 3 simulation: day1 or day2), `blocks` (exam simulation) |
 | `practice_question_answered` | Once per question, when the answer becomes final: on Submit in tutor mode; when the test ends for end-of-test and exam simulations (one event per answered question) | `question_id`, `step`, `system`, `discipline`, `correct` (true/false), `first_attempt` (true = the learner's first ever try at this question), `mode`, `timed`, `confidence` (1 guessing, 2 fairly sure, 3 certain, or `none`), `seconds` (time on the question, rounded) |
 | `practice_test_finish` | A test ends (finished, ended early, or time ran out) | `step`, `mode`, `timed`, `question_count`, `answered`, `unanswered`, `correct`, `percent_correct` (0 to 100, of all questions in the test), `minutes` (rounded), `day` (Step 3 simulation) |
@@ -58,8 +58,13 @@ Values used above:
 - `source`: `quickstart` (Home screen buttons, including "Start 10 practice questions"), `builder` (New test screen),
   `start_link` (the "Start 10 practice questions" link on an exam landing page), `retry` (retake missed questions /
   try again from results, performance or high-yield), `file` (a whole file such as Step 2 CK Block 1),
-  `plan` (Study plan screen), `other`.
-- `pool`: `all`, `unused`, `incorrect`, `flagged`, `due`, `correct`, or `explicit` (a fixed list of questions, as in
+  `plan` (Study plan screen), `other`. Tests started from the "How do you want to practise?" chooser (Home and the New
+  test screen) carry the choice instead: `simulation` (Full simulated exam), `system` (By body system), `subject`
+  (By subject), `weakest` (My weakest areas), `missed` (Everything I got wrong, or its "Only wrong on my last try"
+  option; `pool` tells them apart). On the New test screen the chooser's source is kept only while the choices still
+  fit it (for example, `simulation` only while the kind of test is still an exam simulation of all systems).
+- `pool`: `all`, `unused`, `incorrect` (wrong on the last try), `missed` (ever answered wrong, even if later right),
+  `flagged`, `due`, `correct`, or `explicit` (a fixed list of questions, as in
   a retry).
 - `kind` (report): `wrong-key`, `two-answers`, `outdated`, `explanation-error`, `unclear`, `typo`, `other`.
 - `system` and `discipline` are the ids from `docs/usmle-practice/AUTHORING.md` (cardio, renal, ...; medicine,

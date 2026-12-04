@@ -1,5 +1,5 @@
 /* app.js — shell for /IMG/practice/ (TebScribe USMLE Practice): router, chrome, UI helpers, boot.
- * Classic deferred script. Load order: store.js, report.js, analytics.js, app.js, signup.js, exam.js, views.js, report-ui.js, learn.js, feedback.js. No dependencies.
+ * Classic deferred script. Load order: store.js, report.js, analytics.js, app.js, signup.js, exam.js, views.js, report-ui.js, learn.js, memorize.js, feedback.js. No dependencies.
  *
  * ── CONTRACT FOR VIEW AUTHORS ───────────────────────────────────────────────────────────────
  * Global: window.TBQ. This file never replaces TBQ.store.
@@ -39,6 +39,8 @@
  *   #/stats?area=<area>&step=<step|all>   one area of all practice so far (js/learn.js)
  *   #/question/<id>?from=stats|highyield&...   the learner's most recent attempt, with Previous / Next in that list
  *   #/highyield?step=<step|all>&g=system|subject   High-yield review: points and memory aids of missed questions
+ *   #/memorize?s=<section>   "How to memorize for the USMLE" guide (js/memorize.js)
+ *   #/build?preset=simulation|system|subject|weakest|missed   the builder with a "How do you want to practise?" choice applied (views.js)
  *   /IMG/practice/?step=<step> opens the app with that exam chosen (handled in views.js).
  * Each render dispatches window "tbq:route" (detail: { name, args, query, path }) before the view runs; js/analytics.js
  *   turns it into the practice_view usage event (sent only with analytics consent).
@@ -102,6 +104,7 @@
     messages: { title: "Messages", nav: "messages" },
     feedback: { title: "Tell us what you need", nav: "feedback" },
     highyield: { title: "High-yield review", nav: "stats" },
+    memorize: { title: "How to memorize for the USMLE", nav: "help" },
     start: { title: "Starting a test" }
   };
   var NAV = [

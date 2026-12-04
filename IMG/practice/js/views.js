@@ -8,6 +8,14 @@
  *          &difficulty=2,3&count=20&fileId=step2ck-block1.json&day=day1   (day: exam simulation of one Step 3 day)
  *   mode: tutor (explanations after each question) | timed (explanations at the end) | exam;  timer: on | off (not for
  *   exam). Without timer, tutor starts untimed and timed starts with a clock.
+ *   pool: all | unused | incorrect ("Wrong on my last try") | missed ("Ever answered wrong") | flagged | due
+ *   areas=system:cardio,discipline:pathology   any-of area filter (the weakest-areas preset fills it)
+ *   preset=simulation|system|subject|weakest|missed   applies a "How do you want to practise?" choice (see waysData):
+ *     simulation = exam mode, all systems, as many blocks as the bank supports (up to the official length);
+ *     system / subject = that chip group, scrolled to and focused; weakest = TBQ.store.weakestFilter (prefer missed);
+ *     missed = pool missed (add pool=incorrect for "only wrong on my last try"). Tests started from a preset pass
+ *     createSession({ source }) for practice_test_start (simulation | system | subject | weakest | missed).
+ * Home and the builder both show the chooser; on Home "My weakest areas" starts at once with the last builder choices.
  * Performance drill-down (#/stats?area=system:cardio&step=step1) and the High-yield review (#/highyield) are in learn.js.
  * Opening the app on one exam (used by the exam pages /IMG/practice/step-1/ step-2-ck/ step-3/):
  *   /IMG/practice/?step=step3        app home with that exam chosen (the parameter is removed from the address)
@@ -169,7 +177,8 @@
     var r = S.createSession(opts);
     if (!r || !r.ok) { ui.toast((r && r.message) || "The test could not be started.", { kind: "error" }); return false; }
     if (r.persisted === false) ui.toast("This test could not be saved on this device. Storage may be full. Export a backup in Settings.", { kind: "warning", timeout: 0 });
-    else if (r.shortfall > 0) ui.toast("Only " + plural(r.session.qids.length, "question") + " matched, so this test is shorter than you asked for.", { kind: "info" });
+    /* an exam simulation's last block is simply shorter (the builder already says how many questions it has) */
+    else if (r.shortfall > 0 && r.session.mode !== "exam") ui.toast("Only " + plural(r.session.qids.length, "question") + " matched, so this test is shorter than you asked for.", { kind: "info" });
     ctx.go("/exam/" + r.session.id);
     return true;
   }
@@ -209,17 +218,20 @@
     out.push({ id: "simulation", title: "Full simulated exam", n: ex && all.total ? plural(blocks, "block") : "",
       sub: !ex ? "" : blocks >= ex.blocks ? plural(blocks, "timed block") + " of up to " + ex.blockSize + " questions, " + mins(ex.blockSeconds) + " each, with break time. Like test day."
         : plural(blocks, "timed block") + " (" + plural(nq, "question") + "), " + mins(ex.blockSeconds) + " each, with break time. The real exam has " + ex.blocks + "; the bank has enough " + name + " questions for " + blocks + " so far.",
+      short: !ex ? "" : blocks >= ex.blocks ? "Timed blocks with breaks, like test day." : blocks + " of " + ex.blocks + " blocks: what the bank has so far.",
       off: none || (ex ? null : "Exam simulation is not set up for " + name + " yet.") });
     out.push({ id: "system", title: "By body system", n: plural(sys.length, "system"),
-      sub: "Choose one or more, such as " + listWords(sys.slice(0, 2).map(function (x) { return x.label; })) + ". As practice, or as a timed simulation.", off: none });
+      sub: "Choose one or more, such as " + listWords(sys.slice(0, 2).map(function (x) { return x.label; })) + ". As practice, or as a timed simulation.", short: "Pick systems. Practice or a timed simulation.", off: none });
     out.push({ id: "subject", title: "By subject", n: plural(sub.length, "subject"),
-      sub: "Choose one or more, such as " + listWords(sub.slice(0, 2).map(function (x) { return x.label; })) + ". As practice, or as a timed simulation.", off: none });
+      sub: "Choose one or more, such as " + listWords(sub.slice(0, 2).map(function (x) { return x.label; })) + ". As practice, or as a timed simulation.", short: "Pick subjects. Practice or a timed simulation.", off: none });
     out.push({ id: "weakest", title: "My weakest areas", n: weak.enough ? plural(weak.count, "question") : "", weak: weak,
       sub: weak.enough ? listWords(weak.areas.map(function (a) { return a.label + " (" + pct(a.accuracy) + ")"; })) + ". " + plural(Math.min(20, weak.count), "question") + " in one tap, new and missed ones first; " + choiceWords(last) + "." : "",
+      short: weak.enough ? listWords(weak.areas.map(function (a) { return a.label; })) + ". Starts at once." : "",
       off: none || (weak.enough ? null : "Answer at least " + weak.minN + " questions in an area to find your weakest."),
       alt: !none && !weak.enough ? { id: "mixed", label: "Start a mixed test instead" } : null });
     out.push({ id: "missed", title: "Everything I got wrong", n: all.missed ? plural(all.missed, "question") : "",
       sub: "Every " + name + " question you have answered wrong at least once, even if you got it right later.",
+      short: "Wrong at least once, even if right later.",
       off: none || (all.missed ? null : "Nothing answered wrong yet. Questions you miss collect here."),
       alt: all.incorrect ? { id: "incorrect", label: "Only wrong on my last try (" + all.incorrect + ")" } : null });
     return out;
@@ -231,7 +243,7 @@
     waysData(step).forEach(function (w) {
       var off = !!w.off, main = h("button.tbqv-way__main", { type: "button", "data-way": w.id, "aria-disabled": off ? "true" : null, "aria-pressed": o.pressable ? String(o.pressed === w.id) : null },
         h("span.tbqv-way__head", null, h("span.tbqv-way__title", null, w.title), w.n && !off ? h("span.tbqv-way__n", null, w.n) : null),
-        h("span.tbqv-way__sub", null, off ? w.off : w.sub));
+        h("span.tbqv-way__sub", null, off ? w.off : o.compact && w.short ? (o.pressable ? w.short.replace(" Starts at once.", "") : w.short) : w.sub));
       main.addEventListener("click", function () { if (off) { if (o.announce) o.announce(w.off); return; } onPick(w.id, w); });
       var alt = w.alt ? h("button.tbq-btn.tbq-btn--quiet.tbq-btn--sm.tbqv-way__alt", { type: "button", "data-way-alt": w.alt.id }, w.alt.label) : null;
       if (alt) alt.addEventListener("click", function () { onPick(w.alt.id, w); });
@@ -533,7 +545,7 @@
        prefers new and missed questions). Everything wrong = pool "missed" (or "incorrect" for the last-try choice).
        Weakest and everything wrong switch an exam simulation back to a practice test; Explanations and Timer are kept. */
     var waysWrap = h("div");
-    function drawWays() { waysWrap.textContent = ""; waysWrap.appendChild(waysBox(o.step, function (id) { applyPreset(id, true); }, { pressable: true, pressed: o.preset, announce: ctx.announce })); }
+    function drawWays() { waysWrap.textContent = ""; waysWrap.appendChild(waysBox(o.step, function (id) { applyPreset(id, true); }, { pressable: true, compact: true, pressed: o.preset, announce: ctx.announce })); }
     function clearFilters() { o.systems = []; o.disciplines = []; o.tags = []; o.difficulty = []; o.areas = []; o.fileId = ""; }
     function applyPreset(id, byClick) {
       var ex = examCfg(o.step, ""), msg = "";
