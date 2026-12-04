@@ -1,5 +1,5 @@
 /* app.js — shell for /IMG/practice/ (TebScribe USMLE Practice): router, chrome, UI helpers, boot.
- * Classic deferred script. Load order: store.js, report.js, analytics.js, app.js, signup.js, exam.js, views.js, report-ui.js, learn.js, memorize.js, feedback.js. No dependencies.
+ * Classic deferred script. Load order: store.js, report.js, analytics.js, app.js, signup.js, exam.js, sim.js, views.js, report-ui.js, learn.js, memorize.js, feedback.js. No dependencies.
  *
  * ── CONTRACT FOR VIEW AUTHORS ───────────────────────────────────────────────────────────────
  * Global: window.TBQ. This file never replaces TBQ.store.

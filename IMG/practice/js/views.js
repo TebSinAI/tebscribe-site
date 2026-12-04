@@ -1455,7 +1455,7 @@
   function keyRows(scope) {
     var list = Array.isArray(T.examShortcuts) && T.examShortcuts.length ? T.examShortcuts : KEYS_FALLBACK;
     return list.filter(function (r) { return r.scope === scope; }).map(function (r) {
-      return [r.keys, r.action + (r.mode === "tutor" ? " (explanations after each question)" : r.mode === "timed" ? " (explanations at the end, and exam simulations)" : "")];
+      return [r.keys, r.action + (r.mode === "tutor" ? " (explanations after each question)" : r.mode === "timed" ? " (explanations at the end)" : "")];
     });
   }
   function renderHelp(root, params, ctx) {
@@ -1478,7 +1478,7 @@
         ["Explanations at the end of the test", "You answer every question first, then see your results and all explanations, as on the real exam. Good for practising test conditions."],
         ["Timer on", "One clock for the whole test: your time per question (Settings, 90 seconds unless you change it) times the number of questions, times your extra time. When it reaches zero, the test ends and your answers are saved."],
         ["Timer off", "No countdown. The clock counts the time you have used; you can hide it. The time you spend on each question is still recorded, so Performance can show your pace."],
-        ["Exam simulation", "Always timed. Several blocks in a row, each with its own clock, and a shared pool of break time. You cannot pause, and you cannot return to a block after you end it."]]),
+        ["Exam simulation", "Always timed. Several blocks in a row, each with its own clock, and a shared pool of break time. You cannot pause, and you cannot return to a block after you end it. The screen follows the layout of the computer-based USMLE exams: a Question Status column on the left, tools along the top, the block clock, Lock and End Block along the bottom. It is TebScribe's own practice screen, not the official software."]]),
       p("Any mix works: explanations after each question with a timer, or at the end without one. There is no good evidence that one way is better than another. Use what fits the day. As your exam date gets closer, do more timed tests with explanations at the end, so the pace is familiar.")]);
 
     sec("ways", "Ways to practise", [
@@ -1510,6 +1510,7 @@
       p("On a computer you can answer and move between questions with the keyboard during a test. Press ? during a test to see this list again. Shortcuts are " + (set.keyboardShortcuts ? "on" : "off") + " now; you can change this in Settings."),
       plainTable("Keys during a test", ["Key", "What it does"], keyRows("test"), 9),
       plainTable("Keys while you review a finished test", ["Key", "What it does"], keyRows("review"), 9),
+      T.sim && T.sim.keys ? plainTable("Keys in an exam simulation (as on the exam screen; the shortcuts above do not apply there)", ["Key", "What it does"], T.sim.keys, 9) : null,
       p("Everything also works by touch and by mouse. No part of the app needs a keyboard.")]);
 
     sec("memorize", "How to memorize", [

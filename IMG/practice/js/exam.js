@@ -13,6 +13,12 @@
  *   and removed) and tbq.v1.ui.marks ({ sessionId: { qid: { s, h } } }, a read-only fallback for tests
  *   finished before the store kept the marks).
  * - TBQ.examShortcuts is the one list of keyboard shortcuts: the in-test help and the Help view render it.
+ * - Exam simulations (mode "exam") are drawn by js/sim.js (TBQ.sim.render), which reuses the helpers in TBQ.examKit.
+ * - Practice tests on screens >= 1100 px wide (exam.css): a full-height two-pane screen with no page scroll. Left pane:
+ *   the question (.tbx-pane--q); right pane: the answer and explanation (.tbx-pane--x), or a placeholder until the
+ *   tutor-mode answer is submitted. During an end-of-test test the right pane is hidden. A splitter between the panes
+ *   (drag, arrow keys, double-click for 50/50, 60/40, 40/60) is remembered per device in localStorage
+ *   "tbq.v1.ui.split" (left share in %, 30..70; a display convenience only). The review screen uses the same split.
  */
 (function () {
   "use strict";
@@ -119,6 +125,49 @@
     }
     try { if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(str).catch(fallback); } catch (e) { /* fall through */ }
     return fallback();
+  }
+
+  /* ───────────────────────── two-pane splitter (wide screens) ───────────────────────── */
+  var SPLIT_KEY = "tbq.v1.ui.split", SPLIT_PRESETS = [50, 60, 40], splitBoxes = [];
+  function splitGet() { var v = 50; try { v = Number(localStorage.getItem(SPLIT_KEY)) || 50; } catch (e) { /* default */ } return Math.min(70, Math.max(30, v)); }
+  function splitSet(v) {
+    v = Math.round(Math.min(70, Math.max(30, v)));
+    try { localStorage.setItem(SPLIT_KEY, String(v)); } catch (e) { /* display convenience only */ }
+    splitBoxes = splitBoxes.filter(function (b) { return doc.contains(b); });
+    splitBoxes.forEach(applySplit);
+    return v;
+  }
+  function applySplit(box) {
+    var v = splitGet();
+    box.style.setProperty("--tbx-l", String(v));
+    if (splitBoxes.indexOf(box) < 0) splitBoxes.push(box);
+    var sep = box.querySelector(":scope > .tbx-splitter");
+    if (sep) { sep.setAttribute("aria-valuenow", String(v)); sep.setAttribute("aria-valuetext", "Question " + v + " percent, explanation " + (100 - v) + " percent"); }
+  }
+  function splitter() {
+    var sep = el("div.tbx-splitter", { role: "separator", tabindex: "0", "aria-orientation": "vertical", "aria-valuemin": "30", "aria-valuemax": "70", "aria-label": "Resize the question and explanation panes",
+      title: "Drag to resize. Double-click to switch between 50/50, 60/40 and 40/60." }, el("span.tbx-splitter__grip", { "aria-hidden": "true" }));
+    function cycle() { var i = SPLIT_PRESETS.indexOf(splitGet()); splitSet(SPLIT_PRESETS[(i + 1) % SPLIT_PRESETS.length]); }
+    sep.addEventListener("pointerdown", function (e) {
+      if (e.button !== 0) return;
+      e.preventDefault();
+      var box = sep.parentNode, r = box.getBoundingClientRect();
+      sep.classList.add("is-drag");
+      try { sep.setPointerCapture(e.pointerId); } catch (err) { /* old browser */ }
+      function move(ev) { splitSet((ev.clientX - r.left) / r.width * 100); }
+      function up() { sep.classList.remove("is-drag"); sep.removeEventListener("pointermove", move); sep.removeEventListener("pointerup", up); sep.removeEventListener("pointercancel", up); }
+      sep.addEventListener("pointermove", move); sep.addEventListener("pointerup", up); sep.addEventListener("pointercancel", up);
+    });
+    sep.addEventListener("dblclick", cycle);
+    sep.addEventListener("keydown", function (e) {
+      var v = splitGet(), k = e.key;
+      if (k === "ArrowLeft") splitSet(v - 2); else if (k === "ArrowRight") splitSet(v + 2);
+      else if (k === "Home") splitSet(30); else if (k === "End") splitSet(70);
+      else if (k === "Enter" || k === " ") cycle();
+      else return;
+      e.preventDefault(); e.stopPropagation();
+    });
+    return sep;
   }
 
   /* ───────────────────────── highlights ───────────────────────── */
@@ -492,6 +541,7 @@
     var sid = params.args[0], ses = sid ? S.getSession(sid) : null;
     if (!ses) { notFound(root, ctx, "This test is not on this device", "It may have been deleted, or started in another browser. Tests are saved only in the browser where you take them."); return; }
     if (ses.status === "finished") { ctx.go("/results/" + sid, { replace: true }); return; }
+    if (ses.mode === "exam" && ses.exam && TBQ.sim) return TBQ.sim.render(root, params, ctx, ses, TBQ.examKit);
 
     var set = settings(), tutor = ses.mode === "tutor", isExam = ses.mode === "exam" && !!ses.exam;
     var items = ses.items, pos = ses.position, remaining = ses.timer.remainingMs, limit = ses.timer.limitMs, elapsed = ses.timer.elapsedMs || 0;
@@ -539,6 +589,10 @@
     var warn = saveBanner();
     cleanups.push(warn.off);
     var main = el("div.tbx-main");
+    var qpane = el("section.tbx-pane.tbx-pane--q", { "aria-label": "Question" });
+    var xpane = el("section.tbx-pane.tbx-pane--x", { "aria-label": tutor ? "Answer and explanation" : "Explanations at the end" });
+    var split = el("div.tbx-split", null, qpane, splitter(), xpane);
+    applySplit(split);
     var hlBtn = btn("tbq-btn tbq-btn--primary tbq-btn--sm tbx-hlpill", [icon("highlight", { size: 18 }), "Highlight selection"], highlightSel, { hidden: true });
     hlBtn.addEventListener("mousedown", function (e) { e.preventDefault(); });
     var prevBtn = btn("tbq-btn tbq-btn--secondary tbx-navbtn", [icon("chevron-left"), el("span", null, "Previous")], function () { go(pos - 1); }, { "aria-label": "Previous question" });
@@ -546,7 +600,7 @@
     var submitBtn = btn("tbq-btn tbq-btn--primary", "Submit", submit, { hidden: !tutor });
     var endBtn = btn("tbq-btn tbq-btn--secondary tbx-end", isExam ? "End block" : "End test", openEnd);
     var bottom = el("footer.tbx-bottom", null, prevBtn, endBtn, el("span.tbx-top__gap"), submitBtn, nextBtn);
-    var shell = el("div.tbx", { dataset: { state: "question", mode: ses.mode } }, top, el("div.tbx-warnslot", null, warn.el), main, hlBtn, bottom);
+    var shell = el("div.tbx", { dataset: { state: "question", mode: ses.mode, layout: tutor ? "two" : "one" } }, top, el("div.tbx-warnslot", null, warn.el), main, hlBtn, bottom);
     root.appendChild(shell);
     // Tell the shell how tall the pinned bottom bar is, so toasts and the consent banner sit above it.
     (function () {
@@ -557,6 +611,20 @@
       window.addEventListener("resize", measure);
       cleanups.push(function () { if (ro) ro.disconnect(); window.removeEventListener("resize", measure); html.style.removeProperty("--tbq-viewbar"); });
     })();
+
+    // Wide screens: while a tool drawer (labs, calculator, note) is open the page behind it is inert, so the mouse wheel
+    // over a pane would scroll nothing. Scroll the pane under the pointer instead.
+    function onWheel(e) {
+      if (!modalOpen() || !doc.querySelector(".tbx-drawer")) return;
+      [qpane, xpane].forEach(function (p) {
+        var r = p.getBoundingClientRect();
+        if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom || getComputedStyle(p).overflowY !== "auto") return;
+        p.scrollBy(0, e.deltaMode === 1 ? e.deltaY * 32 : e.deltaY);
+        e.preventDefault();
+      });
+    }
+    doc.addEventListener("wheel", onWheel, { passive: false });
+    cleanups.push(function () { doc.removeEventListener("wheel", onWheel, { passive: false }); });
 
     /* ── clock ── */
     var lastT = Date.now(), lastSave = Date.now(), shownTime = "", shownPace = "";
@@ -583,8 +651,18 @@
       timerBtn.setAttribute("aria-label", state === "break" ? "Break time left" : hideTimer ? "Show the timer" : (limit != null ? "Time left. " : "Time used. ") + "Press to hide the timer");
       timerBtn.title = hideTimer ? "Show the timer" : "Hide the timer";
     }
+    // charge the time since the last clock step (up to 250 ms) before saving, so a quick answer still records its time
+    function catchUp() {
+      var now = Date.now(), dt = Math.max(0, Math.min(now - lastT, 1500));
+      if (!running() || state !== "question" || !dt) return;
+      lastT = now; elapsed += dt;
+      var cid = qid();
+      if (!locked(cid)) { var ci = item(cid); ci.elapsedMs = (ci.elapsedMs || 0) + dt; ci._dirty = 1; }
+      if (limit != null) remaining = Math.max(0, remaining - dt);
+    }
     function flush() {
       if (ended) return;
+      catchUp();
       var id = qid(), it = items[id];
       if (state === "question" && it && it._dirty && !locked(id)) { delete it._dirty; var r = track(S.recordAnswer(sid, id, { elapsedMs: it.elapsedMs })); if (r.item) items[id] = r.item; }
       var t = { elapsedMs: elapsed };
@@ -659,14 +737,18 @@
     doc.addEventListener("selectionchange", onSelection);
     cleanups.push(function () { doc.removeEventListener("selectionchange", onSelection); });
 
-    var afterBox = null, confChips = null, headEl = null;
+    var afterBox = null, askSlot = null, confChips = null, headEl = null;
     function drawQuestion(moveFocus) {
       var id = qid(), q = curQ(), it = items[id] || {}, b = blk();
       state = "question"; shell.dataset.state = "question"; confOpen = false;
-      main.textContent = ""; setPending(null);
+      main.textContent = ""; qpane.textContent = ""; xpane.textContent = ""; setPending(null);
+      main.appendChild(split);
       headEl = el("h1.tbx-qhead", { tabindex: "-1", "data-tbq-focus": "" }, (isExam ? "Block " + (ses.exam.blockIndex + 1) + " of " + ses.exam.blocks.length + " · " : "") + "Question " + (pos - b.start + 1) + " of " + (b.end - b.start));
       var col = el("article.tbx-col", null, headEl);
-      main.appendChild(col);
+      qpane.appendChild(col);
+      afterBox = el("div.tbx-after");
+      askSlot = el("div.tbx-askslot");
+      xpane.appendChild(el("div.tbx-col.tbx-col--x", null, afterBox));
       if (!q) {
         col.appendChild(ui.banner("warning", "This question is no longer in the question bank on this device. Go to the next question."));
         qv = null;
@@ -681,12 +763,12 @@
           col.appendChild(confChips);
           syncConf();
         }
-        afterBox = el("div.tbx-after");
-        col.appendChild(afterBox);
+        col.appendChild(askSlot);
         if (locked(id)) drawReveal(false);
+        else if (tutor) afterBox.appendChild(el("div.tbx-xph", null, icon("book", { size: 28 }), el("p", null, "Choose an answer and press Submit to see the explanation here.")));
       }
       drawTop(); drawBottom(); drawClock(); labelTimer();
-      if (moveFocus) { window.scrollTo(0, 0); focus(headEl); }
+      if (moveFocus) { window.scrollTo(0, 0); qpane.scrollTop = 0; xpane.scrollTop = 0; focus(headEl); }
     }
     function it0() { return item(qid()); }
     function syncConf() {
@@ -770,7 +852,7 @@
     }
     function askConf() {
       confOpen = true;
-      afterBox.textContent = "";
+      askSlot.textContent = "";
       var first = null;
       var box = el("div.tbx-confask", { role: "group", "aria-labelledby": "tbx-confq" },
         el("h2.tbx-confask__q#tbx-confq", null, "Before you see the answer: how sure are you?"),
@@ -780,7 +862,7 @@
           return b;
         }), btn("tbq-btn tbq-btn--quiet", "Skip", reveal)),
         el("p.tbq-hint", null, "This shows later whether your confidence matches your results. You can turn the question off in Settings."));
-      afterBox.appendChild(box);
+      askSlot.appendChild(box);
       focus(first);
       box.scrollIntoView({ block: "nearest" });
       say("How sure are you? Guessing, fairly sure, or certain. You can skip.");
@@ -790,7 +872,8 @@
       confOpen = false;
       flush();
       var r = track(S.submitQuestion(sid, id));
-      if (!r.ok && r.persisted !== false) { afterBox.textContent = ""; ui.toast(r.message || "That could not be submitted.", { kind: "warning" }); return; }
+      askSlot.textContent = "";
+      if (!r.ok && r.persisted !== false) { ui.toast(r.message || "That could not be submitted.", { kind: "warning" }); return; }
       var it = item(id);
       it.submitted = true; it.correct = !!r.correct;
       qst.locked = true; qst.reveal = true; qst.answer = ses.key[id];
@@ -808,7 +891,7 @@
         last ? btn("tbq-btn tbq-btn--primary", "Finish test", openEnd) : btn("tbq-btn tbq-btn--primary", ["Next question", icon("chevron-right")], function () { go(pos + 1); }),
         btn("tbq-btn tbq-btn--secondary", [icon("note", { size: 18 }), "Note"], function () { modal(openNote(id)); })));
       afterBox.appendChild(reportBox(q, { selected: it.selected }));
-      if (announce) { focus(head); head.scrollIntoView({ block: "nearest" }); say(ok ? "Correct." : "Incorrect. The correct answer is " + ses.key[id] + "."); }
+      if (announce) { xpane.scrollTop = 0; focus(head); head.scrollIntoView({ block: "nearest" }); say(ok ? "Correct." : "Incorrect. The correct answer is " + ses.key[id] + "."); }
     }
 
     /* ── navigator, end-of-block review, tools sheet, help ── */
@@ -1015,7 +1098,7 @@
       if (tutor && !locked(qid())) submit(); else go(pos + 1);
     };
     map.Escape = function () {
-      if (confOpen) { confOpen = false; afterBox.textContent = ""; focus(submitBtn); return; }
+      if (confOpen) { confOpen = false; askSlot.textContent = ""; focus(submitBtn); return; }
       if (strikeMode) { toggleStrikeMode(); return; }
       return false;
     };
@@ -1252,7 +1335,9 @@
         next === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, "Next", icon("chevron-right")) : el("a.tbq-btn.tbq-btn--primary", { href: href(next) }, "Next", icon("chevron-right")));
     }
     var warn = saveBanner(), backHref = "#/results/" + sid + (area ? "?area=" + encodeURIComponent(area.key) : filter !== "all" ? "?f=" + filter : "");
-    var page = el("div.tbq-page.tbq-page--narrow.tbq-stack", null, warn.el,
+    var qside = el("div.tbx-revpane.tbx-revpane--q"), xside = el("div.tbx-revpane.tbx-revpane--x"), revsplit = el("div.tbx-revsplit", null, qside, xside);
+    applySplit(revsplit);
+    var page = el("div.tbq-page.tbq-page--narrow.tbq-stack.tbx-rev", null, warn.el,
       el("p.tbq-crumb", null, el("a", { href: backHref }, area ? "← Back to results: " + area.label : "← Back to results")),
       el("div.tbq-row.tbq-row--between", null, el("h1.tbq-h1", null, "Question " + (idx + 1) + " of " + res.items.length),
         el("div.tbq-row", null, verdictChip(it), it.flag ? el("span.tbq-chip.tbq-chip--accent", null, "Flagged in the test") : null)),
@@ -1261,25 +1346,34 @@
     if (!q) page.appendChild(ui.banner("warning", "This question is no longer in the question bank on this device, so it cannot be shown."));
     else {
       var m = marksFor(S.getSession(sid), sid, q.id);
-      page.appendChild(buildQuestion(q, { selected: it.selected, struck: m.s, highlights: m.h, locked: true, reveal: true, answer: it.answer, glossary: false }).el);
+      qside.appendChild(buildQuestion(q, { selected: it.selected, struck: m.s, highlights: m.h, locked: true, reveal: true, answer: it.answer, glossary: false }).el);
       var meta = [];
       if (it.selected == null) meta.push("You did not answer this question.");
       if (it.ms) meta.push("Time: " + secs(it.ms));
       if (it.confidence) meta.push("You said: " + lab("confidence", it.confidence).toLowerCase());
       if (it.changes) meta.push("Answer changed " + (it.changes === 1 ? "once" : it.changes + " times"));
-      if (meta.length) page.appendChild(el("p.tbq-small.tbq-muted", null, meta.join(" · ")));
-      page.appendChild(el("h2.tbq-vh", null, "Explanation"));   // keeps the heading order h1 > h2 > h3 for screen readers
-      page.appendChild(buildExplanation(q, it.selected));
-      page.appendChild(sideTools(q, { cause: it.selected != null && !it.correct, selected: it.selected }));
+      if (meta.length) qside.appendChild(el("p.tbq-small.tbq-muted", null, meta.join(" · ")));
+      xside.appendChild(el("h2.tbq-vh", null, "Explanation"));   // keeps the heading order h1 > h2 > h3 for screen readers
+      xside.appendChild(buildExplanation(q, it.selected));
+      xside.appendChild(sideTools(q, { cause: it.selected != null && !it.correct, selected: it.selected }));
+      page.appendChild(revsplit);
     }
     page.appendChild(navRow(".tbx-revnav--end"));
     if (area) page.appendChild(el("div.tbq-row", null, link("tbq-btn tbq-btn--secondary", backHref, "Back to results")));
     root.appendChild(page);
+    // Wide screens: the review fills the screen (no site chrome) with the question and the explanation side by side.
+    var mq = window.matchMedia ? window.matchMedia("(min-width: 1100px)") : null;
+    function fitScreen() { var on = !!(mq && mq.matches && q); page.classList.toggle("tbx-rev--full", on); ctx.setChrome(on ? "none" : "full"); }
+    fitScreen();
+    if (mq) { if (mq.addEventListener) mq.addEventListener("change", fitScreen); else if (mq.addListener) mq.addListener(fitScreen); }
     var off = set.keyboardShortcuts !== false ? ui.onKey({
       n: function () { if (next === null) return false; ctx.go(href(next)); }, ArrowRight: function () { if (next === null) return false; ctx.go(href(next)); },
       p: function () { if (prev === null) return false; ctx.go(href(prev)); }, ArrowLeft: function () { if (prev === null) return false; ctx.go(href(prev)); }
     }) : null;
-    return function () { warn.off(); if (off) off(); };
+    return function () {
+      warn.off(); if (off) off();
+      if (mq) { if (mq.removeEventListener) mq.removeEventListener("change", fitScreen); else if (mq.removeListener) mq.removeListener(fitScreen); }
+    };
   }
 
   function renderQuestionView(root, params, ctx) {
@@ -1358,6 +1452,10 @@
       p: function () { if (prev === null) return false; ctx.go(href(prev)); }, ArrowLeft: function () { if (prev === null) return false; ctx.go(href(prev)); }
     }) : undefined;
   }
+
+  /* Helpers shared with js/sim.js (the exam-simulation screen). */
+  TBQ.examKit = { splitParas: splitParas, mergeHl: mergeHl, paraNode: paraNode, captureSelection: captureSelection, tableNode: tableNode,
+    track: track, saveBanner: saveBanner, loadLabs: loadLabs, focus: focus, modalOpen: modalOpen, settings: settings };
 
   /* ───────────────────────── registration ───────────────────────── */
   TBQ.views.exam = { title: "Test", chrome: "none", render: renderExam };
