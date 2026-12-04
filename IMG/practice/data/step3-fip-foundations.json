@@ -54,7 +54,13 @@
         "Same 36% RRR: control rate 5% -> ARR 1.8% -> NNT about 56; control rate 0.5% -> ARR 0.18% -> NNT about 556.",
         "A smaller p value means the effect is more certainly real, not that it is larger; huge trials make tiny differences significant.",
         "Primary-prevention populations have low baseline risk, so absolute benefit is usually small."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Absolute benefit = baseline risk x relative reduction",
+        "meaning": "A 30% relative reduction of a 10% risk is 3 percentage points (number needed to treat about 33); of a 1% risk it is 0.3 points (about 333). Without the control-group rate, the relative figure cannot tell you which."
+      }
     },
     "glossary": [
       {
@@ -151,7 +157,13 @@
         "A small, short trial with few events and a wide CI (0.62 to 2.18) shows neither harm nor safety.",
         "Absence of a significant difference is not evidence of safety; safety needs a large trial with a narrow CI around 1.0.",
         "Industry funding is a reason to read critically, not to discard a randomized, double-blind trial."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "A number on the lab report versus a longer, better life",
+        "meaning": "A surrogate end point (hemoglobin A1c, LDL, blood pressure) shows that the drug changes a measurement. A clinical end point (death, myocardial infarction, stroke) shows that the patient benefits. A drug can improve the first and not the second."
+      }
     },
     "glossary": [
       {
@@ -242,7 +254,13 @@
         "Always use the difference between groups; the reciprocal of one group's rate (33 or 56 here) ignores background risk.",
         "Per 1,000 treated for 3 years: about 15 ischemic events prevented and 12 major bleeds caused.",
         "Use risks (proportions), never event counts: 120 is the number of bleeds in the drug group, not a number needed to harm."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Subtract first, then flip",
+        "meaning": "Number needed to harm = 1 / (risk of the harm on drug - risk on placebo). Here 3.0% - 1.8% = 1.2%, and 1 / 0.012 is about 83. Taking the reciprocal of one group's rate alone ignores the events that happen anyway."
+      }
     },
     "glossary": [
       {
@@ -345,7 +363,13 @@
         "In an open-label trial, a clinician-decided outcome such as revascularization can be biased by knowledge of treatment.",
         "Including death in a composite does not show an effect on death; a survival claim needs a significant mortality result itself.",
         "Composites are legitimate (more events, more power); the issue is interpretation, not validity."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Look inside the fruit salad",
+        "meaning": "Picture the composite end point as a bowl of fruit salad made of death, heart attack and revascularization. The bowl got smaller, but when you look inside, only the revascularization pieces were taken out; death and heart attack are unchanged."
+      }
     },
     "glossary": [
       {
@@ -417,7 +441,13 @@
         "Bonferroni correction: divide the significance threshold by the number of tests (0.05 / 20 = 0.0025).",
         "Randomization balances baseline factors, so they cannot confound the overall result; a different subgroup effect is effect modification and needs a test of interaction.",
         "Subgroups are smaller and less precise than the whole trial, not more valid."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Drawing the target around the dart",
+        "meaning": "Picture someone throwing many darts at a wall and then painting a target around the one that landed best. A post hoc subgroup with p below 0.05, found among many tests, may be that dart: treat it as a new hypothesis for a confirmatory trial."
+      }
     },
     "glossary": [
       {
@@ -553,7 +583,13 @@
         "If the result survives worst-case assumptions it is robust; if it disappears under a reasonable assumption it is fragile.",
         "Re-analysis cannot add power; power is set by sample size, variability, effect size and alpha.",
         "Not the same as the sensitivity of a diagnostic test; the same idea is used in cost-effectiveness studies."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Change the assumptions; see if the answer holds",
+        "meaning": "A sensitivity analysis repeats the main analysis under different assumptions, for example a worst-case value for every missing participant. If the conclusion stays the same, it is robust; if it changes, it rests on the assumption."
+      }
     },
     "refs": [
       "Review: sensitivity analysis, differential loss to follow-up, handling of missing data in randomized trials"
@@ -615,7 +651,13 @@
         "With m = 150 and an ICC of 0.05: 1 + 149 x 0.05 = 8.45; effective sample size = 3,600 / 8.45 = about 426.",
         "Correct analyses: mixed-effects models, generalized estimating equations, or comparison of cluster-level summaries.",
         "Cluster randomization is the right design when contamination between patients in one clinic is likely; its price is a larger sample size."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Twenty classrooms, not two thousand students",
+        "meaning": "Picture a trial that randomizes 20 classrooms. Students in one classroom resemble one another, so the real amount of independent information is closer to 20 units than 2,000 people. Counting every student as independent makes the p value too small."
+      }
     },
     "refs": [
       "Review: cluster randomization, intracluster correlation coefficient, design effect and unit-of-analysis error"
@@ -677,7 +719,13 @@
         "Post-test odds = pretest odds x LR: odds 0.60/0.40 = 1.5; 1.5 x 0.125 = 0.19; probability 0.19/1.19 = about 16%.",
         "D-dimer rules out DVT only when pretest probability is low; high pretest probability -> go straight to compression ultrasonography.",
         "Probability -> odds: p / (1 - p); odds -> probability: odds / (1 + odds)."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "A negative test only rules out what was unlikely",
+        "meaning": "A sensitive test with a negative result excludes disease only when the pretest probability was low. When suspicion is high, a negative D-dimer cannot bring the probability low enough, so go straight to imaging."
+      }
     },
     "glossary": [
       {
@@ -891,7 +939,13 @@
         "Excluded groups (here diabetes, dementia, nursing home residents, low standing pressure) give no evidence of benefit for similar patients.",
         "Frail older adults with orthostatic hypotension and falls are most vulnerable to harms of intensive BP lowering (hypotension, syncope, falls).",
         "Lack of blinding (internal validity) and a composite end point (interpretation) concern the trial for everyone, not whether it fits this patient."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Internal validity versus external validity",
+        "meaning": "Internal validity asks whether the result is true for the people in the trial. External validity asks whether it is true for my patient. Look first at the exclusion criteria: would my patient have been enrolled?"
+      }
     },
     "glossary": [
       {
@@ -959,7 +1013,13 @@
         "Also report the event to the hospital safety system so a system fix (such as a renal dosing alert) can be considered.",
         "Self-reported honest error -> feedback, teaching and system review; discipline is for recklessness, concealment or a repeated pattern.",
         "Do not delay disclosure for risk management when the facts are known; inform risk management promptly and share more later."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Care, tell, report, support",
+        "meaning": "After a harmful error: care for the patient, tell the patient honestly with an apology (the attending leads, with the resident present), report the event to the safety system, and support the trainee."
+      }
     },
     "glossary": [
       {
@@ -1027,7 +1087,13 @@
         "Never ignore a subpoena (risk of contempt), and never edit or alter a record before producing it.",
         "Contact the patient or her attorney, and involve the practice's attorney or malpractice insurer.",
         "Many states add stricter protection for mental health and reproductive health records."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "A judge's order commands; an attorney's subpoena asks",
+        "meaning": "A court order signed by a judge must be followed exactly as written. An attorney's subpoena must be answered, not ignored, but records are released only with the patient's authorization or proof that she was notified."
+      }
     },
     "glossary": [
       {
@@ -1099,7 +1165,13 @@
         "Treating relatives loses objectivity, skips sensitive questions and exams, and leaves records and follow-up informal.",
         "If you do treat a relative in an emergency, document it and hand over care promptly.",
         "A partner signing prescriptions without seeing the patient is improper prescribing; help the relative find a new physician."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Family: emergencies and minor problems only, never controlled drugs",
+        "meaning": "A physician may treat a relative in an emergency or for a minor, short-term problem, with documentation and a prompt handover. Ongoing chronic care and controlled substances belong to another physician."
+      }
     },
     "glossary": [
       {
@@ -1167,7 +1239,13 @@
         "Never end care in the middle of an acute illness; never stop needed medications to push a patient away.",
         "Records go to a physician the patient chooses, with the patient's authorization.",
         "The exact notice period is set by state rules and custom; document the reason and the steps."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Build a bridge, do not leave a cliff",
+        "meaning": "Picture the physician building a bridge before stepping away: written notice, a reasonable period of continued care including urgent care, help finding a new physician and records sent on request. Stopping care suddenly drops the patient off a cliff: abandonment."
+      }
     },
     "glossary": [
       {
@@ -1239,7 +1317,13 @@
         "Treatment options: buprenorphine for opioid use disorder, naloxone, supervised benzodiazepine taper (abrupt stop can cause seizures), non-opioid pain care.",
         "Do not dismiss the patient or report her to police based on PDMP data; it is a clinical safety tool.",
         "PDMPs are state-run; which drugs are covered and when prescribers must check vary by state."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "A surprising report opens a conversation",
+        "meaning": "An unexpected prescription monitoring result is a reason to talk with the patient and assess for a substance use disorder, not a reason to dismiss her or call the police. Plan safe care, with a single prescriber and treatment if needed."
+      }
     },
     "glossary": [
       {
@@ -1307,7 +1391,13 @@
         "Patient's permanent address, the physician's location and the vendor's location do not decide jurisdiction.",
         "Confirm the patient's location at the start of every remote visit; also check the malpractice insurer's coverage.",
         "If you cannot meet the other state's rules, help the patient establish care with a clinician licensed there."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "The license follows the patient",
+        "meaning": "In telemedicine the visit happens where the patient is at that moment, not where the physician sits or where the patient lives. Confirm the patient's location at the start of each visit; the physician needs authority to practice in that state."
+      }
     },
     "glossary": [
       {
@@ -1375,7 +1465,13 @@
         "Call ahead to the ED, document the call, then inform the ordering partner.",
         "If the patient cannot be reached: emergency contact, then a welfare check by emergency services.",
         "Forwarding to an inbox or scheduling a visit is only for non-urgent results."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "If it reaches you, it is yours",
+        "meaning": "A covering physician who receives a critical result must act on it now, as if the patient were his own. A missing sign-out does not remove that duty; forwarding the result to the partner comes after acting, not instead of acting."
+      }
     },
     "glossary": [
       {
@@ -1451,7 +1547,13 @@
         "Disclosure is the treating physician's duty, not the lawyer's; risk management may be informed and attend.",
         "Do not wait weeks for a review to share facts already established.",
         "Many states limit use of an expression of sympathy as evidence in court; the scope varies by state."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Tell what you know, say what you don't, come back",
+        "meaning": "Disclose established facts early, apologize, explain which questions the review is still answering, and promise to return with the findings. Disclosure is a series of conversations, not a single meeting at the end."
+      }
     },
     "glossary": [
       {
@@ -1523,7 +1625,13 @@
         "Signs of research: random allocation, a novel intervention outside current care, identifiable data collected for the study, aim to inform others.",
         "When status is unclear, the IRB, not the investigator, decides.",
         "A medical director cannot waive IRB review; state medical boards do not review protocols."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Quality improvement versus research",
+        "meaning": "Quality improvement applies accepted care to local patients and measures the result. Research tests something new, often by random allocation, to create knowledge for others, and it needs review by an institutional review board."
+      }
     },
     "glossary": [
       {
@@ -1591,7 +1699,13 @@
         "Glyburide is a long-acting sulfonylurea with active metabolites that accumulate in kidney disease; avoid it in older adults, especially with CKD (glipizide is the safer sulfonylurea).",
         "Overtreating for a score is a conflict of interest; dismissing patients to improve scores ('cherry-picking') is abandonment.",
         "Referring a patient to remove her from a measured panel ('gaming') is dishonest; refer only for the patient's benefit."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Treat the patient, not the score",
+        "meaning": "A quality measure describes good care for the average patient. When it does not fit the patient in front of you, choose a safe individual goal and document why; never overtreat, select or discharge patients to improve a score."
+      }
     },
     "glossary": [
       {
@@ -1671,7 +1785,13 @@
         "A surrogate decides only when the patient lacks capacity and the decision cannot wait, or incapacity is persistent.",
         "Any treating physician can assess capacity; 'competence' is a legal status decided by a court.",
         "Implied consent is only for emergencies in which delay would cause serious harm."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Wait for the flickering light to shine",
+        "meaning": "Picture capacity in delirium as a light that flickers on and off. If the decision can wait, treat the cause and ask the patient during the lucid interval, when the light is on; a surrogate is used only if it cannot wait or the light stays off."
+      }
     },
     "glossary": [
       {
@@ -1747,7 +1867,13 @@
         "Where reporting is permitted but not required, report a dangerous patient who refuses to stop, and tell him you are reporting.",
         "Getting lost while driving and crashes in moderate dementia show that restricted driving is not safe.",
         "Secretly disabling the car as a first step is deception and skips the physician's own duty to counsel."
-      ]
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The lost driver and the honest talk",
+        "meaning": "A man with moderate dementia gets lost and dents his car. His physician tells him plainly that he must stop driving, brings his daughter into the plan, writes the advice in the chart, and follows the state's reporting law."
+      }
     },
     "refs": [
       "Review: assessment and counseling of older drivers, dementia and driving, physician reporting to licensing authorities (state-dependent)"
@@ -1809,7 +1935,13 @@
         "Opioids titrated to symptoms rarely hasten death; undertreating terminal pain and dyspnea is the real error.",
         "Physician-assisted dying (patient self-administers a prescribed drug) is legal only in some states and is distinct from euthanasia.",
         "If symptoms cannot be controlled otherwise, proportionate palliative sedation with consent rests on the same reasoning."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Dose to comfort versus dose to death",
+        "meaning": "Raising morphine until a dying patient is comfortable is ethical even if it might shorten life, because the intent is relief and the dose is proportionate. Choosing a dose in order to end life is euthanasia."
+      }
     },
     "glossary": [
       {

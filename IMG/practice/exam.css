@@ -180,6 +180,58 @@
   html:has(.tbx-drawer) .tbx-main{padding-inline-end:calc(30rem + var(--tbq-gutter))}
 }
 
+/* ---------- practice: two panes on wide screens (question left, answer and explanation right) ---------- */
+.tbx-askslot{margin-block-end:1rem}
+.tbx-askslot:empty{display:none}
+.tbx-xph,.tbx-splitter{display:none}
+@media (max-width:1099px){.tbx-pane--x:has(.tbx-after:empty),.tbx-pane--x:has(.tbx-after>.tbx-xph:only-child){display:none}}
+@media (min-width:1100px){
+  .tbx{height:100vh;height:100dvh;min-height:0;overflow:hidden}
+  .tbx-main{flex:1 1 0;min-height:0;padding:0;display:flex;flex-direction:column;overflow:auto}
+  .tbx-main>.tbx-panel{margin:1.5rem auto;padding-inline:var(--tbq-gutter)}
+  .tbx-split{flex:1 1 0;min-height:0;display:grid;grid-template-columns:minmax(0,calc(var(--tbx-l,50) * 1%)) 12px minmax(0,1fr)}
+  .tbx-pane{position:relative;min-height:0;overflow:auto;overscroll-behavior:contain;padding:1.25rem clamp(1rem,2.2vw,2.25rem) 2.25rem}
+  .tbx-pane--q .tbx-col{max-width:50rem}
+  .tbx-pane--x{background:var(--tbq-bg2)}
+  .tbx-pane--x .tbx-col--x{max-width:52rem;margin-inline:auto}
+  .tbx-xph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;min-height:min(22rem,60vh);padding:2rem;border-radius:var(--tbq-radius);
+    border:1px dashed var(--tbq-line2);color:var(--tbq-fg2);text-align:center;font-size:var(--tbq-fs-md)}
+  .tbx-xph p{max-width:22rem}
+  .tbx-splitter{display:flex;align-items:center;justify-content:center;cursor:col-resize;touch-action:none;background:var(--tbq-bg);
+    border-inline:1px solid var(--tbq-line);border-radius:0}
+  .tbx-splitter__grip{width:4px;height:48px;border-radius:2px;background:var(--tbq-line2)}
+  .tbx-splitter:hover .tbx-splitter__grip,.tbx-splitter.is-drag .tbx-splitter__grip,.tbx-splitter:focus-visible .tbx-splitter__grip{background:var(--tbq-accent)}
+  .tbx-splitter:focus-visible{outline-offset:-3px}
+  .tbx[data-layout=one] .tbx-split{grid-template-columns:minmax(0,1fr)}
+  .tbx[data-layout=one] .tbx-splitter,.tbx[data-layout=one] .tbx-pane--x{display:none}
+  .tbx[data-layout=one] .tbx-pane--q .tbx-col{max-width:58rem}
+  .tbx-pane--x .tbx-verdict{margin-block-start:0}
+  body:has(#tb-consent) .tbx-main{padding-block-end:0}
+  body:has(#tb-consent) .tbx-pane{padding-block-end:12rem}
+  html.tbq-modal-open:has(.tbx-drawer):has(.tbx){overflow:hidden}
+  html:has(.tbx-drawer) .tbx-main{padding-inline-end:27rem}
+  html:has(.tbx-drawer .tbq-modal--wide) .tbx-main{padding-inline-end:30rem}
+}
+
+/* ---------- review after a test: the same two panes on wide screens ---------- */
+.tbx-revsplit,.tbx-revpane{display:grid;gap:1rem;align-content:start}
+@media (min-width:1100px){
+  .tbx-rev.tbq-page--narrow{max-width:none;padding-inline:clamp(1rem,2.5vw,2.5rem)}
+  .tbx-revsplit{grid-template-columns:minmax(0,calc(var(--tbx-l,50) * 1% - .6rem)) minmax(0,1fr);gap:1.2rem;align-items:start}
+  .tbx-revpane{position:sticky;top:calc(var(--tbq-top) + .75rem);max-height:calc(100vh - var(--tbq-top) - 1.5rem);max-height:calc(100dvh - var(--tbq-top) - 1.5rem);
+    overflow:auto;overscroll-behavior:contain;padding:1.1rem 1.25rem 1.5rem;border:1px solid var(--tbq-line);border-radius:var(--tbq-radius);background:var(--tbq-bg2)}
+  .tbx-revpane--x{background:var(--tbq-panel)}
+  .tbx-revpane--x>.tbx-exp{padding:0;border:0;background:none}
+  /* full screen (js sets .tbx-rev--full and hides the site chrome): no page scroll, each pane scrolls */
+  .tbx-rev--full.tbq-page--narrow{height:100vh;height:100dvh;display:flex;flex-direction:column;padding-block:.4rem .9rem}
+  .tbx-rev--full.tbq-stack>*+*{margin-block-start:.45rem}
+  .tbx-rev--full .tbq-h1{font-size:var(--tbq-fs-xl)}
+  .tbx-rev--full .tbx-revsplit{flex:1 1 0;min-height:0;grid-template-rows:minmax(0,1fr);align-items:stretch}
+  .tbx-rev--full .tbx-revpane{position:relative;max-height:none;min-height:0}
+  .tbx-rev--full .tbx-revnav--end{display:none}
+  body:has(#tb-consent) .tbx-rev--full .tbx-revpane{padding-block-end:12rem}
+}
+
 /* ---------- results ---------- */
 .tbx-score{display:grid;gap:.8rem}
 .tbx-score__big{font-size:var(--tbq-fs-xl);line-height:1.25}

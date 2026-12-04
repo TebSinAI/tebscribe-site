@@ -139,6 +139,7 @@ test("practice_view: route name and step only, never ids", () => {
   assert.deepEqual(events(w, "practice_view").map((p) => [p.view, p.step]), [["exam", "step3"], ["question", "step1"], ["stats", undefined], ["other", undefined], ["highyield", "step2ck"]]);
   assert.deepEqual(events(w, "practice_highyield_view").map((p) => [p.step, p.group]), [["step2ck", "subject"]]);
   assertClean(w, ["s-1", "q1\""]);
+  assert.equal(A.viewParams({ name: "memorize", args: [], query: {} }, store).view, "memorize", "the How to memorize guide is its own view");
 });
 
 test("timed test: start, one answered event per answered question at the end, finish with the unanswered count", async () => {
@@ -219,6 +220,11 @@ test("finishEvents: pure, skips already-sent and unanswered questions; Step 3 da
   assert.equal(A.startParams({ qids: [] }, { fileId: "step2ck-block1.json" }, "home").file, "step2ck-block1");
   assert.equal(A.startParams({ qids: [] }, { fileId: "custom:abc" }, "home").file, "custom");
   assert.equal(A.startParams({ qids: [] }, { step: "step1" }, "start").source, "start_link");
+  // the "How do you want to practise?" chooser names its own source; unknown values fall back to the route
+  for (const src of ["simulation", "system", "subject", "weakest", "missed"]) assert.equal(A.startParams({ qids: [] }, { source: src }, "home").source, src);
+  assert.equal(A.startParams({ qids: [] }, { source: "evil<script>" }, "build").source, "builder");
+  assert.equal(A.startParams({ qids: [] }, { source: "weakest", qids: ["a"] }, "home").source, "retry", "a fixed list of ids is still a retry");
+  assert.equal(A.startParams({ qids: [] }, { pool: "missed", source: "missed" }, "build").pool, "missed");
 });
 
 test("imported questions are sent as question_id \"custom\"", () => {
@@ -258,6 +264,30 @@ test("reports: submit (sent / queued), result outcomes once each, no text or tok
   fire({ type: "reply", records: [rec({ localId: "l2", status: "resolved", outcome: "upheld" })] });
   assert.deepEqual(events(w, "practice_report_result").map((p) => p.outcome), ["needs_owner", "fixed", "upheld"]);
   assertClean(w, ["secret-token", "srv-1", "key is C", "physician", "right"]);
+});
+
+test("sign-up and Academy events: allowlisted, consent-gated, and never carry an email address", () => {
+  const w = fakeWin(), a = A.create({ win: w });
+  for (const name of ["practice_signup", "practice_academy_click", "generate_lead"]) assert.ok(A.EVENTS.includes(name), name);
+  for (const k of ["placement", "result", "link", "form"]) assert.ok(A.PARAMS.includes(k), k);
+  a.track("practice_signup", { placement: "home", result: "ok", email: "doc@example.com" });
+  a.track("practice_signup", { placement: "settings", result: "error" });
+  a.track("generate_lead", { form: "practice_app", email: "doc@example.com", value: 1, currency: "USD" });
+  a.track("practice_academy_click", { link: "spots", placement: "results" });
+  a.track("practice_academy_click", { link: "email", placement: "results" });
+  // even an email address passed under an allowed name is dropped (SAFE has no "@")
+  a.track("practice_signup", { placement: "doc@example.com", result: "ok" });
+  assert.deepEqual(events(w, "practice_signup").map((p) => [p.placement, p.result]), [["home", "ok"], ["settings", "error"], [undefined, "ok"]]);
+  assert.deepEqual(events(w, "generate_lead").map((p) => Object.keys(p).sort()), [["form", "page_location"]]);
+  assert.equal(events(w, "generate_lead")[0].form, "practice_app");
+  assert.deepEqual(events(w, "practice_academy_click").map((p) => [p.link, p.placement, p.transport_type]), [["spots", "results", "beacon"], ["email", "results", "beacon"]], "beacon: the spots link leaves the page");
+  assertClean(w, ["@", "example.com", "doc"]);
+  // declined: nothing at all
+  const d = fakeWin({ consent: DECLINED }), b = A.create({ win: d });
+  b.track("practice_signup", { placement: "home", result: "ok" });
+  b.track("generate_lead", { form: "practice_app" });
+  b.track("practice_academy_click", { link: "spots", placement: "results" });
+  assert.equal(d.calls.length, 0);
 });
 
 export default async function runAll() {

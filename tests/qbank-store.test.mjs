@@ -122,7 +122,7 @@ test("loadBank merges files, reports the broken one, indexes by id", async () =>
   assert.equal(store.getQuestion("nope"), null);
   assert.equal(store.getQuestion("constructor"), null);
   assert.equal(store.bank(), bank);
-  assert.deepEqual(store.counts(), { total: 30, used: 0, unused: 30, correct: 0, incorrect: 0, flagged: 0, due: 0 });
+  assert.deepEqual(store.counts(), { total: 30, used: 0, unused: 30, correct: 0, incorrect: 0, missed: 0, flagged: 0, due: 0 });
   assert.equal(store.counts({ step: "step1", systems: ["cardio"] }).total, 8);
   assert.equal(store.counts({ fileId: "s1-b.json" }).total, 8);
   assert.equal(store.files().length, 4);
@@ -199,7 +199,7 @@ test("pools: unused, incorrect, correct, flagged, due; unseen questions are pref
   const { store, clock: c } = await fresh();
   const first = run(store, { step: "step1", count: 10, mode: "timed", seed: 1 }, (q, i) => i < 6);
   const seen = new Set(first.session.qids);
-  assert.deepEqual(store.counts({ step: "step1" }), { total: 20, used: 10, unused: 10, correct: 6, incorrect: 4, flagged: 0, due: 0 });
+  assert.deepEqual(store.counts({ step: "step1" }), { total: 20, used: 10, unused: 10, correct: 6, incorrect: 4, missed: 4, flagged: 0, due: 0 });
   const unused = store.createSession({ step: "step1", pool: "unused", count: 20 });
   assert.equal(unused.session.qids.length, 10);
   assert.ok(unused.session.qids.every((id) => !seen.has(id)));
@@ -806,7 +806,7 @@ test("resetHistory is granular and keeps notes unless asked", async () => {
   assert.equal(store.listSessions().length, 1, "tests stay listed unless sessions:true");
   r = store.resetHistory({ keepNotes: false, keepFlags: false, sessions: true });
   assert.equal(r.cleared, 12); assert.equal(store.getHistory("fx-a-000"), null); assert.equal(store.listSessions().length, 0);
-  assert.deepEqual(store.counts(), { total: 30, used: 0, unused: 30, correct: 0, incorrect: 0, flagged: 0, due: 0 });
+  assert.deepEqual(store.counts(), { total: 30, used: 0, unused: 30, correct: 0, incorrect: 0, missed: 0, flagged: 0, due: 0 });
   // after a reset the next attempt is a first attempt again
   run(store, { fileId: "s1-a.json", count: 1, order: "bank", mode: "timed" }, () => true);
   assert.equal(store.getHistory("fx-a-000").firstAttemptCorrect, true);
@@ -1123,7 +1123,7 @@ test("a step with no blueprint and a step with no questions degrade without erro
   const empty = (await fresh({ fetchJson: step3Fetch({ withQuestions: false }) })).store;
   const s3 = empty.taxonomy().steps.find((x) => x.id === "step3");
   assert.deepEqual([s3.label, s3.count, s3.customCount], ["Step 3", 0, 0]);
-  assert.deepEqual(empty.counts({ step: "step3" }), { total: 0, used: 0, unused: 0, correct: 0, incorrect: 0, flagged: 0, due: 0 });
+  assert.deepEqual(empty.counts({ step: "step3" }), { total: 0, used: 0, unused: 0, correct: 0, incorrect: 0, missed: 0, flagged: 0, due: 0 });
   for (const o of [{ step: "step3" }, { step: "step3", mode: "timed" }, { step: "step3", mode: "exam", day: "day1" }, { step: "step3", mode: "exam", day: "day2", blocks: 1 }]) assert.equal(empty.createSession(o).error, "no-questions", JSON.stringify(o));
   assert.equal(empty.listSessions().length, 0, "never an empty test");
   assert.deepEqual(empty.examConfig("step3").days.map((d) => d.count), [0, 0]);
@@ -1252,9 +1252,19 @@ test("shipped data: manifest exam config and blueprint, labs table, real bank en
     assert.equal(s3.ok, true, JSON.stringify(s3));
     assert.equal(s3.session.qids.length, Math.min(20, have3));
     assert.equal(s3.session.exam.day.id, d.id);
-    assert.equal(s3.session.exam.breakTotalMs, Math.round(3300000 / d.blocks));
+    assert.equal(s3.session.exam.breakTotalMs, Math.round((d.id === "day2" ? 2700000 : 3300000) / d.blocks));
     assert.ok(s3.session.qids.every((id) => store.getQuestion(id).step === "step3"));
     store.deleteSession(s3.session.id);
+  }
+  // a full Day 1 form stops at the published 232 items, spread 4 x 20 + 8 x 19, every block a full 30 minutes
+  const d1 = e3.days.find((d) => d.id === "day1");
+  if (d1 && d1.items && store.counts({ step: "step3", tags: [d1.tag] }).total >= d1.items) {
+    const f1 = store.createSession({ step: "step3", mode: "exam", day: "day1" }).session;
+    assert.equal(f1.qids.length, d1.items);
+    assert.ok(f1.qids.every((id) => store.getQuestion(id).tags.includes(d1.tag)));
+    assert.deepEqual(f1.exam.blocks.map((b) => b.end - b.start), [20, 20, 20, 20, 19, 19, 19, 19, 19, 19, 19, 19]);
+    assert.ok(f1.exam.blocks.every((b) => b.limitMs === 1800000));
+    store.deleteSession(f1.id);
   }
   for (const step of ["step1", "step2ck"]) {
     const have = store.counts({ step }).total;
@@ -1357,6 +1367,108 @@ test("sessions, history and backups from before the timer choice stay readable",
   assert.equal(other.store.importAll(bak).ok, true);
   assert.equal(other.store.getSession(a.id).timed, true); assert.equal(other.store.getSession(b.id).timed, false);
   assert.equal(other.store.getHistory(qid).first.timed, true);
+});
+test("pool missed = ever answered wrong, including questions later answered right", async () => {
+  const { store, clock: c } = await fresh();
+  const one = run(store, { systems: ["cardio"], count: 4, order: "bank", mode: "timed" }, (q, i) => i >= 2);   // 1st, 2nd wrong; 3rd, 4th right
+  const ids = one.session.qids;
+  assert.deepEqual(store.counts({ systems: ["cardio"] }).missed, 2);
+  c.addMs(60000);
+  run(store, { qids: [ids[0]], mode: "timed" }, () => true);        // corrected: no longer "incorrect", still "missed"
+  c.addMs(60000);
+  run(store, { qids: [ids[3]], mode: "timed" }, () => false);       // right first, wrong later: now both
+  c.addMs(60000);
+  run(store, { qids: [ids[3]], mode: "timed" }, () => true);        // and right again: missed only
+  const k = store.counts({ systems: ["cardio"] });
+  assert.equal(k.incorrect, 1, "only the 2nd is wrong on the last try");
+  assert.equal(k.missed, 3, "1st (corrected), 2nd and 4th (wrong on a repeat) were wrong at some point");
+  assert.ok(k.missed >= k.incorrect);
+  assert.deepEqual(store.listQuestions({ systems: ["cardio"] }, { pool: "missed" }).sort(), [ids[0], ids[1], ids[3]].sort());
+  assert.deepEqual(store.listQuestions({ systems: ["cardio"] }, { pool: "incorrect" }), [ids[1]]);
+  const s = store.createSession({ pool: "missed", count: 50, mode: "tutor" });
+  assert.deepEqual(s.session.qids.slice().sort(), [ids[0], ids[1], ids[3]].sort());
+  assert.equal(s.session.opts.pool, "missed");
+  assert.equal(store.label("pool", "missed"), "Ever answered wrong");
+  assert.equal(store.label("pool", "incorrect"), "Wrong on my last try");
+  assert.ok(store.taxonomy().pools.some((p) => p.id === "missed"));
+  // the attempt list is capped at 8, but a wrong first attempt is never forgotten
+  const q0 = ids[0];
+  for (let i = 0; i < 9; i++) { c.addMs(60000); run(store, { qids: [q0], mode: "timed" }, () => true); }
+  assert.equal(store.getHistory(q0).attempts.every((a) => a.correct), true);
+  assert.ok(store.listQuestions({}, { pool: "missed" }).includes(q0));
+  // survives a backup round trip
+  const ctx2 = await fresh();
+  assert.equal(ctx2.store.importAll(store.exportAll()).ok, true);
+  assert.equal(ctx2.store.counts({ systems: ["cardio"] }).missed, 3);
+});
+test("weakestFilter: weakest systems / subjects as an any-of filter; plain message without enough history", async () => {
+  const { store } = await fresh();
+  let w = store.weakestFilter("step1");
+  assert.equal(w.enough, false); assert.equal(w.filter, null); assert.equal(w.best, null); assert.equal(w.minN, 8);
+  assert.match(w.message, /^Answer at least 8 questions in an area to find your weakest\./);
+  run(store, { systems: ["gi"], count: 5, mode: "timed" }, () => false);
+  w = store.weakestFilter(null);
+  assert.equal(w.enough, false);
+  assert.deepEqual([w.best.kind, w.best.id, w.best.n], ["system", "gi", 5], "a tie (gi and medicine, 5 each) goes to the system");
+  assert.match(w.message, /most-answered area is Gastrointestinal, with 5\.$/);
+  // cardio 8 answered, 2 right; renal 6 answered all right; resp 6 answered, 3 right
+  let i = 0, j = 0;
+  run(store, { systems: ["cardio"], count: 8, mode: "timed" }, () => i++ < 2);
+  run(store, { systems: ["renal"], count: 6, mode: "timed" }, () => true);
+  run(store, { systems: ["resp"], count: 6, mode: "timed" }, () => j++ < 3);
+  w = store.weakestFilter("step1", { minN: 6, areas: 2, kinds: ["system"] });
+  assert.equal(w.enough, true);
+  assert.deepEqual(w.areas.map((a) => a.id), ["cardio", "resp"], "same order as stats().weakest");
+  assert.deepEqual(w.areas.map((a) => a.id), store.stats({ step: "step1" }, { minN: 6 }).weakest.filter((x) => x.kind === "system").slice(0, 2).map((x) => x.id));
+  assert.deepEqual(w.filter, { step: "step1", areas: ["system:cardio", "system:resp"] });
+  assert.equal(w.count, 14); assert.equal(store.counts(w.filter).total, 14);
+  assert.equal(w.label, "Weakest areas: Cardiovascular and Respiratory");
+  // any-of across kinds: a system OR a discipline
+  assert.equal(store.counts({ areas: ["system:gi", "discipline:pathology"] }).total, 25);
+  assert.equal(store.counts({ areas: ["subject:pathology"] }).total, 20, "subject: is an alias of discipline:");
+  assert.equal(store.counts({ areas: ["bogus"] }).total, 30, "an unreadable area key is ignored");
+  // default: both kinds, 3 areas, minN 8 -> pathology (20 answered) and cardio (8)
+  const d = store.weakestFilter("step1");
+  assert.ok(d.enough && d.areas.every((a) => a.n >= 8));
+  assert.deepEqual(d.areas.map((a) => a.kind + ":" + a.id).sort(), ["discipline:pathology", "system:cardio"]);
+  // a session from it stays in those areas and prefers never-answered and missed questions over right ones
+  const s = store.createSession(Object.assign({ count: 6, mode: "tutor", prefer: w.prefer, seed: 4 }, w.filter));
+  assert.equal(s.ok, true);
+  assert.ok(s.session.qids.every((id) => ["cardio", "resp"].includes(store.getQuestion(id).system)));
+  assert.equal(s.session.opts.prefer, "missed");
+  assert.deepEqual(s.session.opts.areas, ["system:cardio", "system:resp"]);
+  const st = (id) => store.questionStatus(id).status;
+  assert.ok(s.session.qids.every((id) => st(id) !== "correct"), "6 places, 9 missed (6 cardio + 3 resp): no question answered right is taken");
+  const all = store.createSession(Object.assign({ count: 14, mode: "tutor", prefer: "missed" }, w.filter));
+  assert.equal(all.session.qids.length, 14);
+  // with unseen questions in the area: alternates unseen and missed
+  const ctx2 = await fresh(), s2 = ctx2.store;
+  let k = 0;
+  run(s2, { systems: ["cardio"], count: 4, order: "bank", mode: "timed" }, () => k++ < 1);   // 1 right, 3 wrong, 4 unseen
+  const mix = s2.createSession({ systems: ["cardio"], count: 4, prefer: "missed", seed: 9 });
+  const kinds = mix.session.qids.map((id) => s2.questionStatus(id).status).sort();
+  assert.deepEqual(kinds, ["incorrect", "incorrect", "unused", "unused"]);
+  const plain = s2.createSession({ systems: ["cardio"], count: 4, seed: 9 });
+  assert.ok(plain.session.qids.every((id) => s2.questionStatus(id).status === "unused"), "without prefer, never-answered questions come first");
+});
+test("exam simulation honours system and subject filters: 30-minute style blocks of the filtered questions, breaks scaled", async () => {
+  const { store } = await fresh();
+  const sys = store.createSession({ step: "step1", systems: ["cardio"], mode: "exam", blocks: 3 });
+  assert.equal(sys.ok, true);
+  assert.equal(sys.session.qids.length, 8); assert.equal(sys.shortfall, 7);
+  assert.ok(sys.session.qids.every((id) => store.getQuestion(id).system === "cardio"));
+  assert.deepEqual(sys.session.exam.blocks.map((b) => [b.start, b.end, b.limitMs]), [[0, 5, 600000], [5, 8, 360000]]);
+  assert.equal(sys.session.exam.breakTotalMs, 200000, "2 of 3 blocks: two thirds of the break pool");
+  store.deleteSession(sys.session.id);
+  const sub = store.createSession({ step: "step2ck", disciplines: ["medicine"], mode: "exam" });
+  assert.equal(sub.error, "no-exam-config", "no layout for step2ck in the fixture manifest");
+  const sub1 = store.createSession({ step: "step1", disciplines: ["pathology"], mode: "exam", blocks: 2, seed: 3 });
+  assert.equal(sub1.session.qids.length, 10);
+  assert.ok(sub1.session.qids.every((id) => store.getQuestion(id).discipline === "pathology"));
+  const weak = store.createSession({ step: "step1", areas: ["system:resp", "system:renal"], mode: "exam" });
+  assert.equal(weak.session.qids.length, 12);
+  assert.ok(weak.session.qids.every((id) => ["resp", "renal"].includes(store.getQuestion(id).system)));
+  assert.equal(weak.session.exam.blocks.length, 3);
 });
 test("listQuestions: filter + pool, most recent first", async () => {
   const { store, clock: c } = await fresh();

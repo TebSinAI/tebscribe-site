@@ -146,8 +146,8 @@
       "distractors": {
         "A": "3% is the probability of disease after a NEGATIVE result: LR- = (1 - sensitivity) / specificity = 0.10 / 0.80 = 0.125; post-test odds = 0.25 x 0.125 = 0.031; probability = 0.031 / 1.031 = 3%. It would be correct if the test had been negative.",
         "B": "20% is the pretest probability. It would stay unchanged only if the test carried no information (a likelihood ratio of 1).",
-        "D": "80% is the specificity, a property of the test in people without disease. It is not the probability of disease in this patient.",
-        "E": "90% is the sensitivity. It is also the result of the common error of multiplying the pretest probability directly by the likelihood ratio (0.20 x 4.5 = 0.90). Likelihood ratios multiply odds, not probabilities."
+        "D": "80% is the specificity, a property of the test in people without disease. It is not the probability of disease in this patient. It would be the answer if the question asked for the specificity of the test.",
+        "E": "90% is the sensitivity. It is also the result of the common error of multiplying the pretest probability directly by the likelihood ratio (0.20 x 4.5 = 0.90). Likelihood ratios multiply odds, not probabilities. It would be the answer if the question asked for the sensitivity of the test."
       },
       "pearl": "LR+ = sensitivity / (1 - specificity); LR- = (1 - sensitivity) / specificity. Likelihood ratios multiply odds, so convert probability to odds first and back again at the end.",
       "highYield": [
@@ -156,7 +156,13 @@
         "Here LR+ = 0.90 / (1 - 0.80) = 4.5, so post-test odds = 0.25 x 4.5 = 1.125, which is a probability of 53%.",
         "Trap: multiplying a probability by the LR (0.20 x 4.5 = 0.90) is wrong; likelihood ratios act on odds only.",
         "Check without formulas: a table of 1,000 patients gives 180 true positives and 160 false positives, 180 / 340 = 53%."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Odds in, odds out",
+        "meaning": "Likelihood ratios multiply odds, not probabilities. Change the pretest probability to odds (p / (1 - p)), multiply by the LR, then change back (odds / (1 + odds)). Here 20% becomes odds of 0.25; 0.25 x 4.5 = 1.125; 1.125 / 2.125 is about 53%."
+      }
     },
     "refs": [
       "Review: likelihood ratios, pretest and post-test probability, odds versus probability"
@@ -207,7 +213,7 @@
       "distractors": {
         "A": "0.29 is the inverse of the correct odds ratio (1,200 / 4,200), obtained by multiplying the wrong diagonal. It would be correct only if the exposure were being described as protective with the table reversed.",
         "B": "0.50 is 30/60, the number of exposed controls divided by the number of exposed cases. This compares raw counts and is not a measure of association.",
-        "C": "1.8 comes from treating the table like a cohort study: (60/90) / (40/110) = 0.67 / 0.36 = 1.8. A relative risk requires following exposed and unexposed groups forward to measure incidence. Here the 1:1 ratio of cases to controls was set by the investigators, so these 'risks' are meaningless.",
+        "C": "1.8 comes from treating the table like a cohort study: (60/90) / (40/110) = 0.67 / 0.36 = 1.8. A relative risk requires following exposed and unexposed groups forward to measure incidence. Here the 1:1 ratio of cases to controls was set by the investigators, so these 'risks' are meaningless. A relative risk is the right measure for a cohort study, in which groups are chosen by exposure and followed for outcomes.",
         "D": "2.0 is the ratio of exposure proportions (60% of cases exposed / 30% of controls exposed). It is a ratio of proportions, not of odds, and is not the measure reported for a case-control study."
       },
       "pearl": "Case-control study: start with disease, look back for exposure, report an odds ratio = ad/bc. The odds ratio approximates the relative risk only when the disease is rare.",
@@ -217,7 +223,13 @@
         "A relative risk cannot be calculated in a case-control study: the investigators fixed the number of cases, so incidence is unknown.",
         "When the disease is rare, the odds ratio is a good estimate of the relative risk.",
         "Multiplying the wrong diagonal gives the inverse (0.29); an OR below 1 would suggest a protective exposure."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Chosen by disease? Cross-multiply for the odds ratio",
+        "meaning": "A case-control study picks people by outcome, so it cannot measure risk. Report the odds ratio: multiply one diagonal of the 2x2 table and divide by the other diagonal (ad / bc), here (60 x 70) / (30 x 40) = 3.5."
+      }
     },
     "refs": [
       "Review: case-control studies, odds ratio versus relative risk, rare disease assumption"
@@ -266,9 +278,9 @@
       "summary": "Tests calculation of absolute risk reduction and number needed to treat from trial event counts, and the distinction from relative risk reduction.",
       "correct": "Step 1: event rate in each group. Placebo (control event rate) = 120 / 1,000 = 0.12 (12%). Drug (experimental event rate) = 80 / 1,000 = 0.08 (8%). Step 2: absolute risk reduction (ARR) = control rate - treatment rate = 0.12 - 0.08 = 0.04 (4 percentage points). Step 3: number needed to treat (NNT) = 1 / ARR = 1 / 0.04 = 25. The ARR must be entered as a decimal (0.04), not as a percentage (4). Check: treating 1,000 people prevented 120 - 80 = 40 infarctions; 1,000 / 40 = 25 people treated for each infarction prevented.",
       "distractors": {
-        "A": "4 is the absolute risk reduction expressed in percentage points (12% - 8%). The NNT is its reciprocal after converting to a decimal: 1 / 0.04.",
-        "B": "8 is the event rate in the drug group expressed as a percentage (80 / 1,000). It describes risk on treatment, not the benefit of treatment.",
-        "C": "12 is the event rate in the placebo group expressed as a percentage (120 / 1,000), the baseline risk.",
+        "A": "4 is the absolute risk reduction expressed in percentage points (12% - 8%). The NNT is its reciprocal after converting to a decimal: 1 / 0.04. It would be the answer if the question asked for the absolute risk reduction in percentage points.",
+        "B": "8 is the event rate in the drug group expressed as a percentage (80 / 1,000). It describes risk on treatment, not the benefit of treatment. It would be the answer if the question asked for the 5-year event rate in the drug group.",
+        "C": "12 is the event rate in the placebo group expressed as a percentage (120 / 1,000), the baseline risk. It would be the answer if the question asked for the baseline 5-year event rate in the placebo group.",
         "E": "33 is the relative risk reduction in percent: ARR / control rate = 0.04 / 0.12 = 33% (equivalently 1 - relative risk, where relative risk = 0.08 / 0.12 = 0.67). It would be correct if the question asked by what proportion the drug lowers baseline risk."
       },
       "pearl": "NNT = 1 / ARR. Relative risk reduction sounds larger than absolute risk reduction (33% versus 4% here), which is why drug advertisements usually quote the relative figure.",
@@ -278,7 +290,13 @@
         "RRR = ARR / control event rate = 0.04 / 0.12 = 33%; also RRR = 1 - RR.",
         "NNH = 1 / absolute risk increase; it is calculated the same way for harms.",
         "Always give the NNT with its time frame: 25 patients treated for 5 years to prevent one MI."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "NNT = 100 divided by the difference in percent",
+        "meaning": "Subtract the event rates in percentage points (12 - 8 = 4), then divide 100 by that number: 100 / 4 = 25 patients treated for 5 years to prevent one myocardial infarction."
+      }
     },
     "glossary": [
       {
@@ -413,7 +431,13 @@
         "Prospective cohort: participants are enrolled now and followed forward for outcomes that have not happened yet.",
         "Case-control also looks into the past, but it starts from disease status and gives an odds ratio.",
         "Equal case counts do not mean equal risk: RR = (40 / 400) / (40 / 800) = 10% / 5% = 2.0."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Grouped by exposure: cohort. Grouped by disease: case-control.",
+        "meaning": "First ask how the groups were chosen. Chosen by exposure means a cohort study: retrospective if the outcomes had already happened when the study began, prospective if they will happen later. Chosen by disease means a case-control study."
+      }
     },
     "refs": [
       "Review: observational study designs and the measure each yields (relative risk, odds ratio, prevalence)"
@@ -464,7 +488,7 @@
       "distractors": {
         "A": "Confounding means a third factor related to both screening and survival explains the difference, for example if screened patients were younger and healthier. That would be expected to change age at death, which is identical here.",
         "C": "Length-time bias occurs because periodic screening preferentially finds slow-growing tumors, which stay in the detectable symptom-free phase longer and have a better prognosis anyway. It would be the answer if screen-detected tumors were lower grade or slower growing; the stem says they were not.",
-        "D": "Recall bias is inaccurate memory of past exposures that differs between people with and without disease, typically in case-control studies using interviews. No exposure is being recalled here.",
+        "D": "Recall bias is inaccurate memory of past exposures that differs between people with and without disease, typically in case-control studies using interviews. No exposure is being recalled here. It would be the answer in a case-control study in which people with the disease remember past exposures more completely than controls.",
         "E": "Selection bias arises when the people studied differ systematically from the target population, for example when health-conscious volunteers choose screening. It does not explain a longer survival with an identical age at death."
       },
       "pearl": "A screening test is shown to work by a fall in disease-specific mortality, not by longer survival from diagnosis. Lead-time bias: earlier start of the clock. Length-time bias: slower tumors caught.",
@@ -531,8 +555,8 @@
       "correct": "Method: stratify by the third variable and compare the stratum-specific results with each other and with the overall (crude) result. If the strata give clearly different measures of association from each other, the third variable changes the size of the exposure's effect: effect modification. Here the relative risk is 7.0 in carriers and 1.6 in noncarriers (illustrative numbers for this teaching scenario, not published estimates), so the contraceptive raises clot risk far more in women with the mutation. If instead the strata had given similar results to each other but different from the crude value (for example crude 2.5, both strata 1.0), the third variable would be a confounder. A confounder must also be associated with the exposure; the stem states that carriers were equally common among users and nonusers, so the mutation cannot be confounding the association. Effect modification is a real biologic finding to be reported, not an error to be removed.",
       "distractors": {
         "A": "A confounder is associated with both exposure and outcome and distorts the crude association; after stratification the stratum-specific relative risks are similar to each other and differ from the crude value. Here the strata differ sharply and the mutation is not associated with contraceptive use.",
-        "C": "Observer bias occurs when the person measuring the outcome knows the exposure status and is influenced by it. It is prevented by blinding and has nothing to do with different results across strata.",
-        "D": "Recall bias is differential accuracy of remembered exposure between people with and without disease, mainly in case-control studies. This is a cohort study and the mutation is determined by a laboratory test.",
+        "C": "Observer bias occurs when the person measuring the outcome knows the exposure status and is influenced by it. It is prevented by blinding and has nothing to do with different results across strata. It would be the answer if outcome assessors who knew each woman's contraceptive use judged unclear cases differently.",
+        "D": "Recall bias is differential accuracy of remembered exposure between people with and without disease, mainly in case-control studies. This is a cohort study and the mutation is determined by a laboratory test. It would be the answer in a case-control study in which women with clots recalled past pill use more completely than women without clots.",
         "E": "Selection bias results from non-random enrollment or loss to follow-up that makes the study groups unrepresentative. It would not produce a consistent difference in relative risk between genetic subgroups."
       },
       "pearl": "After stratifying: strata differ from each other = effect modification (report each separately). Strata agree with each other but not with the crude value = confounding (report the adjusted value).",
@@ -542,7 +566,13 @@
         "A confounder must be associated with both the exposure and the outcome; if it is not linked to the exposure, it cannot confound.",
         "Effect modification is a real biologic finding to report, not a bias to remove.",
         "Confounding is controlled by randomization in the design, or by stratification, matching or multivariable adjustment."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Strata differ: modifier. Strata agree but differ from crude: confounder.",
+        "meaning": "After splitting the data by the third factor, compare the strata with each other first. Clearly different results in each stratum mean effect modification (report them separately). Similar strata that both differ from the crude result mean confounding (report the adjusted result)."
+      }
     },
     "refs": [
       "Review: confounding, effect modification (interaction) and stratified analysis"
@@ -672,7 +702,14 @@
         "A point estimate that favors the drug (HR 0.85) is not significant if its CI crosses 1 (0.65 to 1.11).",
         "The absolute risk reduction needs the baseline event rate; a hazard ratio alone cannot give it.",
         "Median survival is read from the Kaplan-Meier curve where 50% remain event-free; it is not the same as the hazard ratio."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Does the interval cross 1?",
+        "meaning": "For a hazard, risk or odds ratio, the 'no effect' value is 1. A 95% confidence interval that excludes 1 means p < 0.05. Death (0.55 to 0.89) excludes 1, so the effect is significant; stroke (0.65 to 1.11) includes 1, so it is not.",
+        "note": "For a difference, such as a difference in means, the 'no effect' value is 0."
+      }
     },
     "refs": [
       "Review: survival analysis, hazard ratio, reading Kaplan-Meier curves, confidence intervals and p-values"
@@ -732,7 +769,13 @@
         "Categorical outcome (proportions, yes or no) -> chi-square test.",
         "Linear relationship between two continuous variables -> Pearson correlation coefficient (r from -1 to +1).",
         "Running many t-tests instead of one ANOVA raises the overall chance of a type I error."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Two means: t-test. Three or more means: ANOVA.",
+        "meaning": "Choose the test from the outcome type and the number of groups. Means of 2 groups: t-test (paired if the same people are measured twice). Means of 3 or more groups: analysis of variance. Proportions: chi-square. Two continuous variables: correlation."
+      }
     },
     "glossary": [
       {
@@ -867,7 +910,13 @@
         "Dementia or another diagnosis does not by itself remove capacity; capacity is judged for each specific decision.",
         "Capacity is a clinical judgment by the treating physician; competence is a legal status decided by a court.",
         "Family members decide as surrogates only when the patient lacks capacity."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Disagreeing is not lacking capacity",
+        "meaning": "A patient who understands, appreciates, reasons and states a stable choice may refuse even life-saving surgery. Refusing the physician's advice is not, by itself, a sign that capacity is missing."
+      }
     },
     "refs": [
       "Review: elements of decision-making capacity, informed consent and informed refusal"
@@ -929,7 +978,13 @@
         "Parental consent remains the default for most non-emergency care of minors, such as elective surgery.",
         "Emancipated minors (for example married, in the military or by court order; criteria vary by state) consent as adults.",
         "A minor's confidentiality may be broken for serious risk of harm, such as suspected abuse."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The teenager holds her own key",
+        "meaning": "Picture the teenager holding her own key to the clinic door for sexually transmitted infection care: in every U.S. state she can open it without a parent, and the visit stays confidential."
+      }
     },
     "refs": [
       "Review: consent and confidentiality for minors, emancipated minor, exceptions to parental consent"
@@ -991,7 +1046,13 @@
         "Substituted judgment: the agent decides as the patient would have decided, not as the agent would prefer.",
         "Family agreement is desirable but not required when a valid agent is acting on the patient's known wishes.",
         "Ethics committees advise and mediate; courts are a last resort (no valid surrogate, or an agent acting in bad faith)."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "The patient's own choice of agent comes before the family order",
+        "meaning": "A health care agent whom the patient named comes before the default next-of-kin order, including a spouse. The agent decides using what the patient would have wanted (substituted judgment)."
+      }
     },
     "glossary": [
       {
@@ -1053,7 +1114,7 @@
         "B": "Keeping the statement private is the right response to most disclosures in psychotherapy, including angry feelings without a plan or an identifiable victim. Here a specific, imminent plan to kill a named person makes silence indefensible.",
         "C": "Permission is required for most disclosures, but not when disclosure is needed to prevent serious harm to another person. Asking is reasonable; being bound by his refusal is not.",
         "D": "Seeking legal advice is sensible when time allows and the situation is unclear, but protective action for an imminent threat must not wait for approval. The duty belongs to the physician.",
-        "E": "More frequent therapy and careful documentation are useful additions but do nothing to protect the intended victim before Friday."
+        "E": "More frequent therapy and careful documentation are useful additions but do nothing to protect the intended victim before Friday. These steps alone would be appropriate for a patient who expresses anger without a plan or an identifiable victim."
       },
       "pearl": "Confidentiality may be broken to prevent serious harm to an identifiable person, and for legally required reports: suspected child abuse, certain infectious diseases, and, in most states, elder abuse and gunshot wounds.",
       "imgNote": "In some countries medical confidentiality is treated as nearly absolute, and in others the physician would simply inform the patient's family. The U.S. approach is specific: protect the potential victim directly and involve law enforcement, disclosing only what is necessary.",
@@ -1063,7 +1124,14 @@
         "The rule comes from the Tarasoff case (California); state laws vary: some require protective action, others only permit disclosure.",
         "Angry feelings without a plan or an identifiable victim stay confidential.",
         "Protective action for an imminent threat does not wait for the patient's permission or a lawyer's approval."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Named victim plus a real plan: act to protect",
+        "meaning": "Confidentiality gives way when a patient makes a serious, credible threat against an identifiable person. Take steps to protect that person, such as warning the person at risk and notifying law enforcement, and assess the need for hospitalization.",
+        "note": "The exact legal duty differs by state, but protective action does not wait."
+      }
     },
     "refs": [
       "Review: exceptions to confidentiality, duty to warn and protect, reportable conditions"
@@ -1125,7 +1193,13 @@
         "The treating team has the disclosure conversation; risk management can advise but does not replace it.",
         "A near miss that never reached the patient goes to the safety reporting system; disclosure to the patient is not required.",
         "A capable adult is told about her own care directly, not through her family."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Reached the patient? Tell the patient.",
+        "meaning": "Any error that reaches the patient is disclosed promptly by the treating team, with an apology and a monitoring plan, even when no harm has occurred. A near miss that never reached the patient is reported to the safety system."
+      }
     },
     "glossary": [
       {
@@ -1258,7 +1332,7 @@
         "A": "A question beginning with 'why' sounds like an accusation and invites a defensive answer. 'The medication I prescribed' centers the physician's authority instead of the patient's experience.",
         "B": "A threat uses fear to force compliance. Explaining risks is appropriate, but after the physician understands the barrier and in a way that informs, not frightens.",
         "C": "This assumes the drug has failed when the record shows it was not taken. Increasing the dose would be reasonable only if blood pressure stayed high despite confirmed adherence.",
-        "D": "This is a closed (yes or no) question with a pressuring tone ('every single day'). It invites the socially expected answer 'yes' and gives no information about barriers."
+        "D": "This is a closed (yes or no) question with a pressuring tone ('every single day'). It invites the socially expected answer 'yes' and gives no information about barriers. Closed questions are useful later in the visit, to confirm details such as the dose and the time of day he takes it."
       },
       "pearl": "For nonadherence: normalize, then ask an open question. Avoid 'why' questions, threats, and closed questions that invite the answer the patient thinks you want.",
       "imgNote": "In hierarchical medical cultures a physician may be expected to correct or lecture a patient who has not followed instructions. U.S. practice treats nonadherence as a problem to be solved with the patient (shared decision making), and exam answers that scold, threaten or simply give orders are almost always wrong.",
@@ -1267,7 +1341,13 @@
         "Avoid 'why' questions (they sound like accusations), threats and closed yes or no questions.",
         "Confirm whether the drug is being taken before increasing the dose or calling it a treatment failure.",
         "Common barriers to look for: cost, side effects (such as ACE inhibitor cough), beliefs about the illness, complex schedules, forgetting."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Normalize first, then ask an open question",
+        "meaning": "Start with a statement that many people find daily pills hard (normalizing), then ask an open question such as 'How has it been for you?' Avoid 'why' questions, threats and yes-or-no questions."
+      }
     },
     "refs": [
       "Review: patient-centered interviewing, open-ended questions, motivational approach to adherence"
@@ -1329,7 +1409,13 @@
         "A relative may help briefly only in a true emergency while a professional interpreter is being reached.",
         "Speak directly to the patient in short sentences and look at her, not at the interpreter.",
         "Gestures and consumer translation apps are a last resort when no interpreter can be reached."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Bilingual is not the same as trained",
+        "meaning": "A relative or a bilingual receptionist may speak both languages but is not trained in medical interpretation and may change or hold back information. Use the professional interpreter service, in person, by telephone or by video."
+      }
     },
     "refs": [
       "Review: care of patients with limited English proficiency, working with medical interpreters"
@@ -1391,7 +1477,13 @@
         "Never lie to the patient, and do not force information on him either.",
         "Ethics consultation is for conflicts that remain after the patient has been asked.",
         "Use a professional interpreter and, ideally, some time alone with the patient."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Ask the patient, not the family",
+        "meaning": "When relatives ask you to hide a diagnosis, ask the patient how much he wants to know and whom he wants involved. Only a capable patient can decide to hand information or decisions to his family."
+      }
     },
     "refs": [
       "Review: truth telling, cultural requests for nondisclosure, patient autonomy and the right not to know"
@@ -1453,7 +1545,13 @@
         "Large gifts risk a sense of obligation, influence on judgment (or its appearance) and expectation of special treatment.",
         "An offered gift is not a reason to transfer the patient's care.",
         "Trading gifts for waived fees makes the boundary problem worse and can break insurance rules."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Small token: accept. Large gift: thank and decline.",
+        "meaning": "Accept small, inexpensive tokens of thanks graciously. Thank the patient warmly but decline gifts of substantial value, cash, or anything tied to expected favors, and continue his care as before."
+      }
     },
     "glossary": [
       {
@@ -1521,7 +1619,13 @@
         "Reasonable suspicion is enough; proof of intoxication is not required.",
         "Physician health programs offer confidential assessment and treatment, so reporting also helps the colleague.",
         "Reporting impairment is an ethical duty of every physician and a legal duty in many states."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Pull the stop cord before the first cut",
+        "meaning": "Picture a factory worker pulling the stop cord as soon as a hazard appears. A surgeon who seems intoxicated is reported now to the person with authority to act, the chief of surgery, before the patient is harmed, not after the case."
+      }
     },
     "glossary": [
       {
@@ -1593,7 +1697,13 @@
         "If the child's condition is serious but not immediately life-threatening, seek a court order.",
         "A young child cannot make an informed refusal; an older adolescent's views carry more weight, but courts are usually involved.",
         "Explain the decision respectfully to the parents, acknowledge their beliefs and document the emergency."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Adult refuses for self: respect. Parents refuse for child: treat.",
+        "meaning": "A capable adult may refuse life-saving blood for himself. Parents may not refuse life-saving emergency treatment for their child: transfuse now, and seek a court order only when the situation is serious but not an emergency."
+      }
     },
     "glossary": [
       {
@@ -1662,7 +1772,13 @@
         "Strength of fixes: forcing functions, then automation (barcode scanning), then checklists and double checks, then policies, warnings and education.",
         "Discipline is for reckless behavior or deliberate rule violation, not for a slip in an error-prone system.",
         "Earlier near misses with the same hazard show a system problem; near misses should always be reported."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Remove the hazard; do not rely on memory",
+        "meaning": "Error-prevention strategies from strongest to weakest: forcing functions and removing the hazard, then automation, then checklists and double checks, then policies, labels and education. Removing concentrated potassium chloride from the ward makes this error impossible."
+      }
     },
     "glossary": [
       {

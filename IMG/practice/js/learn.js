@@ -14,7 +14,7 @@
  *       then starts a test of exactly those questions (store.createSession({ qids, mode, timer })).
  *   listContext(query) -> { ids, label, query, back, backLabel }   for #/question/<id>?from=stats|highyield
  *   timerChoice(value, onChange, hint) -> a "Timer: On / Off" segmented control; timerHint(n, on) -> its hint text
- * Views: highyield  #/highyield?step=<step|all>&g=system|subject
+ * Views: highyield  #/highyield?step=<step|all>&g=system|subject  (links to the How to memorize guide, js/memorize.js)
  */
 (function () {
   "use strict";
@@ -262,7 +262,8 @@
     var pg = h("div.tbq-page.tbq-page--narrow.tbq-stack.tbq-stack--lg.tbl-hy"), body = h("div.tbq-stack--lg");
     pg.appendChild(h("p.tbq-crumb", null, h("a", { href: "#/stats" }, "← Performance"), " · ", h("a", { href: "#/browse" }, "Browse")));
     pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "High-yield review"),
-      h("p.tbq-muted", null, "The high-yield points and memory aids from the questions you got wrong on your most recent try. Read them, then try the questions again. When you answer a question correctly, it leaves this list.")));
+      h("p.tbq-muted", null, "The high-yield points and memory aids from the questions you got wrong on your most recent try. Read them, then try the questions again. When you answer a question correctly, it leaves this list."),
+      h("p.tbq-small.tbl-noprint", null, "Reading is not enough on its own: cover each point and try to recall it first. ", h("a", { href: "#/memorize" }, "How to memorize for the USMLE"), ".")));
     var steps = [{ id: "all", label: "All" }].concat(S().taxonomy().steps.filter(function (s) { return s.count > 0; }).map(function (s) { return { id: s.id, label: s.label }; }));
     var controls = h("div.tbl-hy__controls.tbl-noprint", null,
       seg("Exam", steps, step, function (v) { step = v; ctx.go("/highyield?step=" + enc(step) + "&g=" + g, { replace: true }); }),

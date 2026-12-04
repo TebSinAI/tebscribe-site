@@ -8,6 +8,14 @@
  *          &difficulty=2,3&count=20&fileId=step2ck-block1.json&day=day1   (day: exam simulation of one Step 3 day)
  *   mode: tutor (explanations after each question) | timed (explanations at the end) | exam;  timer: on | off (not for
  *   exam). Without timer, tutor starts untimed and timed starts with a clock.
+ *   pool: all | unused | incorrect ("Wrong on my last try") | missed ("Ever answered wrong") | flagged | due
+ *   areas=system:cardio,discipline:pathology   any-of area filter (the weakest-areas preset fills it)
+ *   preset=simulation|system|subject|weakest|missed   applies a "How do you want to practise?" choice (see waysData):
+ *     simulation = exam mode, all systems, as many blocks as the bank supports (up to the official length);
+ *     system / subject = that chip group, scrolled to and focused; weakest = TBQ.store.weakestFilter (prefer missed);
+ *     missed = pool missed (add pool=incorrect for "only wrong on my last try"). Tests started from a preset pass
+ *     createSession({ source }) for practice_test_start (simulation | system | subject | weakest | missed).
+ * Home and the builder both show the chooser; on Home "My weakest areas" starts at once with the last builder choices.
  * Performance drill-down (#/stats?area=system:cardio&step=step1) and the High-yield review (#/highyield) are in learn.js.
  * Opening the app on one exam (used by the exam pages /IMG/practice/step-1/ step-2-ck/ step-3/):
  *   /IMG/practice/?step=step3        app home with that exam chosen (the parameter is removed from the address)
@@ -21,7 +29,11 @@
   "use strict";
   var T = (window.TBQ = window.TBQ || {}), ui = T.ui, S = T.store;
   // The one sentence about usage counts (js/analytics.js), used in Settings and Help. Keep it in step with index.html and the exam pages.
-  var USAGE_NOTE = "Only if you accepted analytics on the site's cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions), with no notes, written text or personal details.";
+  // The one sentence about the optional email sign-up (js/signup.js), used in Settings and Help.
+  var SIGNUP_NOTE = "If you choose to sign up for updates, your email address is sent to TebScribe's mailing list; nothing else from the app is attached to it.";
+  var USAGE_NOTE = "Only if you accepted analytics on the site's cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions, and the choices ticked on the feedback form), with no notes, written text or personal details.";
+  // "Tell us what you need" (js/feedback.js, #/feedback): a quiet one-line link, or nothing if that script did not load.
+  function fbLine(lead, placement) { return T.feedback && typeof T.feedback.line === "function" ? T.feedback.line(lead, placement) : null; }
   if (!ui || !S) return;
   var h = ui.el, uid = 0, MIN_N = 8, PAGE = 25;
   var CAVEAT = "Per USMLE announcements; confirm at usmle.org.";
@@ -165,7 +177,8 @@
     var r = S.createSession(opts);
     if (!r || !r.ok) { ui.toast((r && r.message) || "The test could not be started.", { kind: "error" }); return false; }
     if (r.persisted === false) ui.toast("This test could not be saved on this device. Storage may be full. Export a backup in Settings.", { kind: "warning", timeout: 0 });
-    else if (r.shortfall > 0) ui.toast("Only " + plural(r.session.qids.length, "question") + " matched, so this test is shorter than you asked for.", { kind: "info" });
+    /* an exam simulation's last block is simply shorter (the builder already says how many questions it has) */
+    else if (r.shortfall > 0 && r.session.mode !== "exam") ui.toast("Only " + plural(r.session.qids.length, "question") + " matched, so this test is shorter than you asked for.", { kind: "info" });
     ctx.go("/exam/" + r.session.id);
     return true;
   }
@@ -183,6 +196,73 @@
   }
   function draftNote() {
     return "Every question here is a draft until a physician has reviewed it. Reviewed questions are marked. If something looks wrong, check it against a current reference.";
+  }
+
+  /* ───────────── "How do you want to practise?" (Home and the builder) ─────────────
+     Five ways in, with live counts for one exam. Each returns { id, title, n (badge), sub, off (reason when it cannot
+     be used), alt: { label, id } (a secondary choice), weak (store.weakestFilter result) }. The caller decides what a
+     pick does: Home opens the builder preset (#/build?preset=<id>) or starts directly; the builder applies the preset. */
+  var WAYS = ["simulation", "system", "subject", "weakest", "missed"];
+  function areaIds(step, kind) { var list = kind === "systems" ? S.taxonomy().systems : S.taxonomy().disciplines; return list.filter(function (x) { var f = { step: step }; f[kind] = [x.id]; return S.counts(f).total > 0; }); }
+  function simBlocks(step, ex, total) { return ex ? Math.max(1, Math.min(ex.blocks, Math.ceil(total / ex.blockSize))) : 0; }
+  function weakOf(step) { return typeof S.weakestFilter === "function" ? S.weakestFilter(step, { areas: 3, minN: MIN_N }) : { enough: false, minN: MIN_N, message: "", areas: [] }; }
+  function lastChoices() {
+    var b = prefs().build || {}, mode = b.mode === "timed" ? "timed" : "tutor";
+    return { mode: mode, timer: typeof b.timer === "boolean" ? b.timer : mode === "timed" };
+  }
+  function choiceWords(c) { return (c.mode === "timed" ? "explanations at the end" : "explanations after each question") + ", " + (c.timer ? "timer on" : "no timer"); }
+  function waysData(step) {
+    var all = S.counts({ step: step }), ex = examCfg(step, ""), name = S.label("step", step), none = all.total ? null : noQs(step);
+    var sys = areaIds(step, "systems"), sub = areaIds(step, "disciplines"), weak = weakOf(step), last = lastChoices();
+    var blocks = simBlocks(step, ex, all.total), nq = ex ? Math.min(all.total, blocks * ex.blockSize) : 0, out = [];
+    out.push({ id: "simulation", title: "Full simulated exam", n: ex && all.total ? plural(blocks, "block") : "",
+      sub: !ex ? "" : blocks >= ex.blocks ? plural(blocks, "timed block") + " of up to " + ex.blockSize + " questions, " + mins(ex.blockSeconds) + " each, with break time. Like test day."
+        : plural(blocks, "timed block") + " (" + plural(nq, "question") + "), " + mins(ex.blockSeconds) + " each, with break time. The real exam has " + ex.blocks + "; the bank has enough " + name + " questions for " + blocks + " so far.",
+      short: !ex ? "" : blocks >= ex.blocks ? "Timed blocks with breaks, like test day." : blocks + " of " + ex.blocks + " blocks: what the bank has so far.",
+      off: none || (ex ? null : "Exam simulation is not set up for " + name + " yet.") });
+    out.push({ id: "system", title: "By body system", n: plural(sys.length, "system"),
+      sub: "Choose one or more, such as " + listWords(sys.slice(0, 2).map(function (x) { return x.label; })) + ". As practice, or as a timed simulation.", short: "Pick systems. Practice or a timed simulation.", off: none });
+    out.push({ id: "subject", title: "By subject", n: plural(sub.length, "subject"),
+      sub: "Choose one or more, such as " + listWords(sub.slice(0, 2).map(function (x) { return x.label; })) + ". As practice, or as a timed simulation.", short: "Pick subjects. Practice or a timed simulation.", off: none });
+    out.push({ id: "weakest", title: "My weakest areas", n: weak.enough ? plural(weak.count, "question") : "", weak: weak,
+      sub: weak.enough ? listWords(weak.areas.map(function (a) { return a.label + " (" + pct(a.accuracy) + ")"; })) + ". " + plural(Math.min(20, weak.count), "question") + " in one tap, new and missed ones first; " + choiceWords(last) + "." : "",
+      short: weak.enough ? listWords(weak.areas.map(function (a) { return a.label; })) + ". Starts at once." : "",
+      off: none || (weak.enough ? null : "Answer at least " + weak.minN + " questions in an area to find your weakest."),
+      alt: !none && !weak.enough ? { id: "mixed", label: "Start a mixed test instead" } : null });
+    out.push({ id: "missed", title: "Everything I got wrong", n: all.missed ? plural(all.missed, "question") : "",
+      sub: "Every " + name + " question you have answered wrong at least once, even if you got it right later.",
+      short: "Wrong at least once, even if right later.",
+      off: none || (all.missed ? null : "Nothing answered wrong yet. Questions you miss collect here."),
+      alt: all.incorrect ? { id: "incorrect", label: "Only wrong on my last try (" + all.incorrect + ")" } : null });
+    return out;
+  }
+  /* the chooser itself; onPick(id) for a usable choice, onPick(alt.id) for a secondary one; pressed = selected id (builder) */
+  function waysBox(step, onPick, o) {
+    o = o || {};
+    var box = h("div.tbqv-ways" + (o.compact ? ".tbqv-ways--compact" : ""), { role: "group", "aria-label": "How do you want to practise?" });
+    waysData(step).forEach(function (w) {
+      var off = !!w.off, main = h("button.tbqv-way__main", { type: "button", "data-way": w.id, "aria-disabled": off ? "true" : null, "aria-pressed": o.pressable ? String(o.pressed === w.id) : null },
+        h("span.tbqv-way__head", null, h("span.tbqv-way__title", null, w.title), w.n && !off ? h("span.tbqv-way__n", null, w.n) : null),
+        h("span.tbqv-way__sub", null, off ? w.off : o.compact && w.short ? (o.pressable ? w.short.replace(" Starts at once.", "") : w.short) : w.sub));
+      main.addEventListener("click", function () { if (off) { if (o.announce) o.announce(w.off); return; } onPick(w.id, w); });
+      var alt = w.alt ? h("button.tbq-btn.tbq-btn--quiet.tbq-btn--sm.tbqv-way__alt", { type: "button", "data-way-alt": w.alt.id }, w.alt.label) : null;
+      if (alt) alt.addEventListener("click", function () { onPick(w.alt.id, w); });
+      box.appendChild(h("div.tbqv-way" + (off ? ".tbqv-way--off" : ""), { "data-way-card": w.id }, main, alt));
+    });
+    return box;
+  }
+  /* Home: what a pick does. Simulation, system, subject and "everything wrong" open the builder preset; weakest starts at once. */
+  function homePick(ctx, step) {
+    return function (id, w) {
+      if (id === "weakest") {
+        var wk = w.weak, last = lastChoices();
+        startTest(ctx, Object.assign({}, wk.filter, { mode: last.mode, timer: last.timer, count: Math.min(20, wk.count), prefer: "missed", label: wk.label, source: "weakest" }));
+      } else if (id === "mixed") {
+        var l2 = lastChoices(), n = Math.min(20, S.counts({ step: step }).total);
+        startTest(ctx, { step: step, mode: l2.mode, timer: l2.timer, count: n, label: S.label("step", step) + " mixed test" });
+      } else if (id === "incorrect") ctx.go(buildHref({ step: step, preset: "missed", pool: "incorrect" }).slice(1));
+      else ctx.go(buildHref({ step: step, preset: id }).slice(1));
+    };
   }
 
   /* ───────────── home ───────────── */
@@ -261,9 +341,12 @@
         savePrefs({ step: pick });
         startTest(ctx, { step: pick, mode: "tutor", count: total(), label: "First practice" });
       }, "play");
+      var ways0 = h("div");
+      var drawWays0 = function () { ways0.textContent = ""; ways0.appendChild(waysBox(pick, homePick(ctx, pick), { compact: true, announce: ctx.announce })); };
       var cta = h("div.tbq-card.tbq-stack.tbqv-cta", { "data-tbqv-cta": "" },
-        seg("Which exam are you studying for?", stepOpts(false), pick, function (v) { pick = v; savePrefs({ step: v }); go.setAttribute("aria-disabled", total() ? "false" : "true"); }),
+        seg("Which exam are you studying for?", stepOpts(false), pick, function (v) { pick = v; savePrefs({ step: v }); go.setAttribute("aria-disabled", total() ? "false" : "true"); drawWays0(); }),
         h("div.tbq-row", null, go, link("Build your own test", "#/build", "secondary")),
+        h("section.tbq-stack--sm.tbqv-waysec", { "aria-labelledby": "tbqv-ways0" }, h("h2#tbqv-ways0", null, "How do you want to practise?"), ways0),
         small("The first test is untimed and shows the explanation after each answer. No account is needed. " + bankLine()),
         h("h2", null, "How to use this"),
         h("ol.tbqv-steps", null,
@@ -271,16 +354,24 @@
           h("li", null, h("strong", null, "Read every explanation. "), "Also for the questions you got right. Mark how sure you were, so the app can show you where you are certain but wrong."),
           h("li", null, h("strong", null, "Come back for the reviews that are due. "), "Missed questions return the next day, and correct ones return after longer and longer gaps.")),
         storageBanner());
+      drawWays0();
       var body = ctx.intro || page(root, "narrow");
       var lede = body.querySelector(".tbq-lede");
       if (lede && lede.parentNode === body) body.insertBefore(cta, lede.nextSibling); else body.appendChild(cta);
       if (ctx.intro) root.appendChild(ctx.intro); else body.insertBefore(h("h1.tbq-h1", null, "Free USMLE practice questions for IMGs"), body.firstChild);
-      return function () { cta.remove(); };
+      /* the static intro carries the "All we ask" line with the feedback link; without it, add one */
+      var fb0 = ctx.intro && ctx.intro.querySelector('a[href="#/feedback"]') ? null : fbLine("Free, with no sign-up. All we ask is honest feedback.", "home");
+      if (fb0) body.appendChild(fb0);
+      /* optional email updates (js/signup.js): homeCard() is null until a first test is finished, so not on a first visit */
+      var mail0 = T.signup ? T.signup.homeCard() : null;
+      if (mail0) body.appendChild(mail0);
+      return function () { cta.remove(); if (fb0) fb0.remove(); if (mail0) mail0.remove(); };
     }
 
     /* returning learner */
     var pg = page(root), ps = S.planStatus(), active = S.activeSession(), sb = storageBanner();
-    pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Your practice"), p("Everything here is saved on this device only.", "tbq-muted")));
+    pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Your practice"), p("Everything here is saved on this device only.", "tbq-muted"),
+      fbLine("Free, with no sign-up. All we ask is honest feedback: what works, what doesn't and what you need next.", "home")));
     if (sb) pg.appendChild(sb);
     if (active) {
       var answered = Object.keys(active.items || {}).filter(function (k) { return active.items[k] && active.items[k].selected; }).length;
@@ -312,17 +403,22 @@
     todayCard.appendChild(actRow);
     pg.appendChild(todayCard);
 
-    /* quick starts */
-    var quickBox = h("div"), quick = h("section.tbq-stack", null, h("h2.tbq-h2", null, "Quick start"));
+    /* how do you want to practise? (the five ways in) + quick starts, both for the exam chosen here */
+    var waysEl = h("div"), quickBox = h("div"), quick = h("section.tbq-stack", null, h("h2.tbq-h2", null, "Quick start"));
     var qTimer = ["suggested", "on", "off"].indexOf(prefs().quickTimer) > -1 ? prefs().quickTimer : "suggested";
-    function drawQuick() { quickBox.textContent = ""; quickBox.appendChild(quickStarts(ctx, step, set, qTimer)); }
-    quick.appendChild(seg("Exam", stepOpts(true), step, function (v) { step = v; savePrefs({ step: v }); drawQuick(); ctx.announce("Quick starts now use " + S.label("step", v) + "."); }));
+    function drawQuick() {
+      quickBox.textContent = ""; quickBox.appendChild(quickStarts(ctx, step, set, qTimer));
+      waysEl.textContent = ""; waysEl.appendChild(waysBox(step, homePick(ctx, step), { compact: true, announce: ctx.announce }));
+    }
+    pg.appendChild(h("section.tbq-stack.tbqv-waysec", { "aria-labelledby": "tbqv-ways" }, h("h2.tbq-h2#tbqv-ways", null, "How do you want to practise?"),
+      seg("Exam", stepOpts(true), step, function (v) { step = v; savePrefs({ step: v }); drawQuick(); ctx.announce("Practice choices and quick starts now use " + S.label("step", v) + "."); }),
+      waysEl));
     quick.appendChild(seg("Timer", [{ id: "suggested", label: "Suggested" }, { id: "on", label: "On" }, { id: "off", label: "Off" }], qTimer, function (v) {
       qTimer = v; savePrefs({ quickTimer: v }); drawQuick(); ctx.announce(v === "on" ? "Quick starts are timed." : v === "off" ? "Quick starts have no timer." : "Quick starts use the suggested timer.");
     }, "Suggested: a timer for the blocks, no timer when you see the explanation after each question."));
     quick.appendChild(quickBox);
     quick.appendChild(small("Block size and time per block follow USMLE announcements. Confirm the current format at usmle.org."));
-    quick.appendChild(h("div.tbq-row", null, link("Build your own test", "#/build", "secondary", "plus"), link("Performance", "#/stats", "quiet", "chart")));
+    quick.appendChild(h("div.tbq-row", null, link("Build your own test", "#/build", "secondary", "plus"), link("Performance", "#/stats", "quiet", "chart"), link("How to memorize", "#/memorize", "quiet", "book")));
     drawQuick();
     pg.appendChild(quick);
 
@@ -344,6 +440,9 @@
       }
     } else recent.appendChild(p("No tests yet. Pick a quick start above.", "tbq-muted"));
     pg.appendChild(recent);
+    /* optional email updates (js/signup.js): last on the page, only after a first finished test, hidden for good after Subscribe or "Not now" */
+    var mail = T.signup ? T.signup.homeCard() : null;
+    if (mail) pg.appendChild(mail);
   }
 
   /* ───────────── build (new test) ───────────── */
@@ -352,13 +451,13 @@
     timed: "Answers and explanations come after you finish the test, like the real exam.",
     exam: "Blocks with a clock and break time, like test day. You cannot pause, and a finished block is locked."
   };
-  var POOL_LIST = ["all", "unused", "incorrect", "flagged", "due"];
+  var POOL_LIST = ["all", "unused", "incorrect", "missed", "flagged", "due"];
   function csv(v) { return v ? String(v).split(",").map(function (s) { return s.trim(); }).filter(Boolean) : []; }
   function renderBuild(root, params, ctx) {
     var tax = S.taxonomy(), set = S.getSettings(), saved = prefs().build || {}, q = params.query || {}, bank = S.bank();
     var o = {
       step: defaultStep(), mode: "tutor", pool: "all", systems: [], disciplines: [], tags: [], difficulty: [], count: 20, blocks: 2,
-      order: "random", fileId: "", day: "", spq: set.secondsPerQuestion, mult: set.timeMultiplier, timer: null
+      order: "random", fileId: "", day: "", spq: set.secondsPerQuestion, mult: set.timeMultiplier, timer: null, areas: [], preset: null
     };
     ["step", "mode", "pool", "count", "blocks", "order", "day", "timer"].forEach(function (k) { if (saved[k] != null) o[k] = saved[k]; });
     if (!Object.keys(q).length) ["systems", "disciplines", "tags", "difficulty", "fileId"].forEach(function (k) { if (saved[k] != null) o[k] = saved[k]; });
@@ -374,6 +473,8 @@
     if (q.difficulty) o.difficulty = csv(q.difficulty).map(Number);
     if (q.count) o.count = parseInt(q.count, 10) || o.count;
     if (q.fileId) o.fileId = q.fileId;
+    if (q.areas) o.areas = csv(q.areas);
+    if (WAYS.indexOf(q.preset) > -1) o.preset = q.preset;
     /* sanitise */
     if (stepIds().indexOf(o.step) < 0) o.step = stepIds()[0];
     if (!MODE_HELP[o.mode]) o.mode = "tutor";
@@ -386,6 +487,7 @@
     function known(list, ids) { return (Array.isArray(ids) ? ids : []).filter(function (id) { return list.some(function (x) { return x.id === id; }); }); }
     o.systems = known(tax.systems, o.systems); o.disciplines = known(tax.disciplines, o.disciplines); o.difficulty = known(tax.difficulties, o.difficulty);
     o.tags = (Array.isArray(o.tags) ? o.tags : []).filter(function (x) { return typeof x === "string"; });
+    o.areas = o.areas.filter(function (x) { return /^(system|discipline):[a-z0-9-]{1,40}$/.test(x); });
     o.count = Math.max(1, Math.min(2000, parseInt(o.count, 10) || 20)); o.blocks = Math.max(1, parseInt(o.blocks, 10) || 2);
     if (o.fileId && !S.files().some(function (f) { return f.id === o.fileId; })) o.fileId = "";
     if (o.fileId && !q.step && !S.counts({ step: o.step, fileId: o.fileId }).total) {
@@ -411,6 +513,7 @@
       if (skip !== "tags" && o.tags.length) f.tags = o.tags;
       if (skip !== "difficulty" && o.difficulty.length) f.difficulty = o.difficulty;
       if (o.fileId) f.fileId = o.fileId;
+      if (o.areas.length) f.areas = o.areas;
       return f;
     }
     function facet(kind, id) { var f = filter(kind); f[kind] = [id]; return poolCount(S.counts(f), o.pool); }
@@ -435,6 +538,58 @@
     pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "New test"), p("Choose what to practise. Your last choices are remembered on this device.", "tbq-muted")));
     var active = S.activeSession();
     if (active) pg.appendChild(ui.banner("info", h("p", null, "You have an unfinished test (" + (active.label || "Test") + "). ", h("a", { href: "#/exam/" + active.id }, "Resume it"), ", or start a new one below. Both are kept.")));
+
+    /* "How do you want to practise?": presets on top of the usual choices. Simulation = exam mode, all systems, as many
+       blocks as the bank supports (up to the official length). System / subject = that chip group, focused; the kind of
+       test is kept, so it can be practice or a simulation. Weakest = store.weakestFilter (an any-of area filter that
+       prefers new and missed questions). Everything wrong = pool "missed" (or "incorrect" for the last-try choice).
+       Weakest and everything wrong switch an exam simulation back to a practice test; Explanations and Timer are kept. */
+    var waysWrap = h("div");
+    function drawWays() { waysWrap.textContent = ""; waysWrap.appendChild(waysBox(o.step, function (id) { applyPreset(id, true); }, { pressable: true, compact: true, pressed: o.preset, announce: ctx.announce })); }
+    function clearFilters() { o.systems = []; o.disciplines = []; o.tags = []; o.difficulty = []; o.areas = []; o.fileId = ""; }
+    function applyPreset(id, byClick) {
+      var ex = examCfg(o.step, ""), msg = "";
+      if (id === "simulation") {
+        clearFilters(); o.pool = "all"; o.mode = "exam"; o.blocks = ex ? ex.blocks : o.blocks;
+        msg = "Full simulated exam chosen. Check the number of blocks, then press Start test.";
+      } else if (id === "system" || id === "subject") {
+        var keep = id === "system" ? "systems" : "disciplines";
+        var kept = o[keep];
+        clearFilters(); o[keep] = kept; o.pool = "all";
+        msg = (id === "system" ? "Choose one or more body systems." : "Choose one or more subjects.") + (o.mode === "exam" ? " The test is an exam simulation." : "");
+      } else if (id === "weakest") {
+        var w = weakOf(o.step);
+        if (!w.enough) { ctx.announce(w.message); return; }
+        clearFilters(); o.areas = w.filter.areas.slice(); o.pool = "all"; o.count = Math.min(20, w.count);
+        if (o.mode === "exam") o.mode = o.explain;
+        msg = w.label + ". Press Start test.";
+      } else if (id === "missed" || id === "incorrect") {
+        clearFilters(); o.pool = id; id = "missed";
+        if (o.mode === "exam") o.mode = o.explain;
+        msg = (o.pool === "missed" ? "Questions you have ever answered wrong." : "Questions that were wrong on your last try.") + " Press Start test.";
+      } else return;
+      o.preset = id;
+      kindSeg.set(o.mode === "exam" ? "exam" : "practice");
+      change();
+      if (byClick) { ctx.announce(msg); if (id === "system" || id === "subject") focusGroup(id === "system" ? sysField : disField); }
+    }
+    function focusGroup(fs) {
+      fs.scrollIntoView({ block: "center" });
+      var b = fs.querySelector(".tbqv-chips .tbq-chip:not([aria-pressed=true])") || fs.querySelector(".tbq-chip");
+      if (b) b.focus({ preventScroll: true });
+      fs.classList.add("tbqv-focus");
+      setTimeout(function () { fs.classList.remove("tbqv-focus"); }, 2400);
+    }
+    /* the weakest-areas filter, shown above the chips while it is on */
+    var areasBox = h("div.tbqv-areas", { hidden: true });
+    function drawAreas() {
+      areasBox.textContent = "";
+      areasBox.hidden = !o.areas.length;
+      if (!o.areas.length) return;
+      areasBox.appendChild(h("p", null, h("strong", null, "Your weakest areas: "), listWords(o.areas.map(function (k) { var a = k.split(":"); return S.label(a[0], a[1]); })) + "."));
+      areasBox.appendChild(h("p.tbq-small.tbq-muted", null, "Questions from any of these areas. New questions and ones you missed come first. Ranked by first-try accuracy, counting areas with at least " + MIN_N + " answers."));
+      areasBox.appendChild(btn("Clear weakest areas", "quiet", function () { o.areas = []; if (o.preset === "weakest") o.preset = null; change(); ctx.announce("Weakest areas cleared."); }));
+    }
 
     /* chip groups: an empty selection means "all" */
     function chips(kind, legend, allLabel, items, labelOf) {
@@ -466,9 +621,9 @@
     }
     function inStep(kind, list) { return function () { return list.filter(function (x) { var f = { step: o.step }; f[kind] = [x.id]; return S.counts(f).total > 0; }).map(function (x) { return x.id; }); }; }
 
-    var stepSeg = seg("Exam", stepOpts(false), o.step, function (v) { o.step = v; o.systems = []; o.disciplines = []; o.tags = []; if (o.fileId && o.fileId.indexOf("custom:") !== 0) o.fileId = ""; chooseExam(v); change(true); });
+    var stepSeg = seg("Exam", stepOpts(false), o.step, function (v) { o.step = v; o.systems = []; o.disciplines = []; o.tags = []; o.areas = []; if (o.preset === "weakest") o.preset = null; if (o.fileId && o.fileId.indexOf("custom:") !== 0) o.fileId = ""; chooseExam(v); change(true); });
     var kindSeg = seg("Kind of test", [{ id: "practice", label: "Practice test" }, { id: "exam", label: "Exam simulation" }], o.mode === "exam" ? "exam" : "practice",
-      function (v) { o.mode = v === "exam" ? "exam" : o.explain; change(); });
+      function (v) { o.mode = v === "exam" ? "exam" : o.explain; if (o.preset === "simulation" && v !== "exam") o.preset = null; change(); });
     var explainSeg = seg("Explanations", [{ id: "tutor", label: "After each question" }, { id: "timed", label: "At the end of the test" }], o.explain,
       function (v) { o.explain = v; o.mode = v; change(); });
     var timerSeg = seg("Timer", [{ id: true, label: "On" }, { id: false, label: "Off" }], o.timer, function (v) { o.timer = v; change(); });
@@ -488,7 +643,7 @@
       poolRefs.push({ id: id, n: n, inp: inp });
     });
     var poolField = h("fieldset.tbq-field", null, h("legend", null, "Which questions"), poolBox,
-      h("span.tbq-hint", null, "Unused = never answered. Incorrect = missed on your latest try. Due = spaced review says it is time to see it again."));
+      h("span.tbq-hint", null, "Unused = never answered. Wrong on my last try = your most recent answer was wrong. Ever answered wrong = wrong at least once, even if you got it right later. Due = spaced review says it is time to see it again."));
     var sysField = chips("systems", "Systems", "All systems", inStep("systems", tax.systems), function (id) { return S.label("system", id); });
     var disField = chips("disciplines", "Disciplines", "All disciplines", inStep("disciplines", tax.disciplines), function (id) { return S.label("discipline", id); });
     var tagField = chips("tags", "Topics and tags", "Any tag", tagList, tagLabel);
@@ -524,6 +679,7 @@
     var orderSeg = seg("Order", [{ id: "random", label: "Mixed" }, { id: "bank", label: "Bank order" }], o.order, function (v) { o.order = v; change(); },
       "Mixed is recommended. Switching between systems feels harder, but studies of learning show it helps you remember and tell similar conditions apart. The real exam is mixed too.");
 
+    var simNote = h("p.tbq-small.tbqv-simnote");
     var summary = h("p.tbqv-summary", { role: "status" }), reason = h("p.tbq-hint.tbq-hint--error", { id: "tbqv-reason" }), timeNote = h("p.tbq-small.tbq-muted");
     var start = btn("Start test", "primary", function () {
       if (start.getAttribute("aria-disabled") === "true") { ctx.announce(reason.textContent); return; }
@@ -536,6 +692,15 @@
       opts.mode = o.mode; opts.pool = o.pool; opts.order = o.order;
       if (o.mode !== "exam") opts.timer = o.timer;
       if (o.fileId) opts.fileId = o.fileId;
+      if (o.areas.length) opts.prefer = "missed";
+      var src = sourceNow();
+      if (src) opts.source = src;
+      if (src === "weakest") opts.label = "Weakest areas";
+      else if (src === "missed") opts.label = o.pool === "missed" ? "Ever answered wrong" : "Wrong on my last try";
+      else if ((src === "system" || src === "subject") && (o.systems.length || o.disciplines.length)) {
+        var names = o.systems.map(function (id) { return S.label("system", id); }).concat(o.disciplines.map(function (id) { return S.label("discipline", id); }));
+        opts.label = (names.length > 2 ? names.slice(0, 2).join(", ") + " and " + (names.length - 2) + " more" : names.join(" and ")) + (o.mode === "exam" ? " simulation" : "");
+      } else if (src === "simulation") opts.label = S.label("step", o.step) + " full simulation";
       if (o.mode === "exam") {
         opts.blocks = state.blocks;
         var exNow = examCfg(o.step, o.day);
@@ -546,16 +711,26 @@
     start.classList.add("tbq-btn--block");
     start.setAttribute("aria-describedby", "tbqv-reason");
     var state = { available: 0, count: 0, blocks: 0 };
+    /* the chooser's source for practice_test_start, only while the choices still fit it */
+    function sourceNow() {
+      var p = o.preset;
+      if (p === "simulation") return o.mode === "exam" && !o.systems.length && !o.disciplines.length && !o.areas.length ? "simulation" : null;
+      if (p === "weakest") return o.areas.length ? "weakest" : null;
+      if (p === "missed") return o.pool === "missed" || o.pool === "incorrect" ? "missed" : null;
+      if (p === "system" || p === "subject") return p;
+      return null;
+    }
     function remember() { savePrefs({ step: o.step, build: { step: o.step, mode: o.mode, timer: o.timer, pool: o.pool, systems: o.systems, disciplines: o.disciplines, tags: o.tags, difficulty: o.difficulty, count: o.count, blocks: o.blocks, order: o.order, fileId: o.fileId, day: o.day } }); }
     var sayCount = ui.debounce(function (t) { summary.textContent = t; }, 250);
 
     function change(stepChanged) {
       var exAll = examCfg(o.step), exam = o.mode === "exam";
+      simNote.textContent = "";
       if (exAll && exAll.days.length && !exAll.days.some(function (d) { return d.id === o.day; })) o.day = exAll.days[0].id;
       var c = S.counts(filter()), avail = poolCount(c, o.pool), ex = examCfg(o.step, o.day), day = ex && ex.day;
       state.available = avail;
       if (stepChanged) {
-        fileField.fill(fileOpts(), o.fileId); stepSeg.set(o.step); drawDays(exAll);
+        fileField.fill(fileOpts(), o.fileId); stepSeg.set(o.step); drawDays(exAll); drawWays();
         var dts = dayTags();
         dayTagHint.textContent = dts.length ? listWords(dts.map(function (d) { return tagLabel(d.tag); })) + " = questions written for that day of " + S.label("step", o.step) + "." : "";
         dayTagHint.hidden = !dts.length;
@@ -565,6 +740,8 @@
       excl.textContent = "";
       if (exam && ex && ex.excludes) excl.appendChild(ui.banner("info", ex.excludes));
       updaters.forEach(function (fn) { fn(stepChanged); });
+      drawAreas();
+      waysWrap.querySelectorAll("[data-way]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-way") === o.preset)); });
       poolRefs.forEach(function (r) { r.n.textContent = "(" + poolCount(c, r.id) + ")"; r.inp.checked = r.id === o.pool; });
       modeSeg.hint();
       var clock = exam || o.timer;
@@ -572,7 +749,8 @@
       var why = "", text;
       if (!avail) {
         why = o.pool === "due" ? "Nothing is due for review with these choices. Reviews appear after you answer questions."
-          : o.pool === "incorrect" ? "No missed questions match these choices."
+          : o.pool === "incorrect" ? "No questions that were wrong on your last try match these choices."
+          : o.pool === "missed" ? "Nothing you have answered wrong matches these choices. Questions you miss collect here."
           : o.pool === "flagged" ? "No flagged questions match these choices. Flag a question during a test to find it here."
           : o.pool === "unused" ? "No unused questions match these choices. Choose \"All questions\" or widen the systems."
           : "No questions match these choices. Remove a filter.";
@@ -597,6 +775,11 @@
           dayHint.textContent = day.label + ". " + note;
         }
         text = plural(avail, "question") + " match. This test: " + plural(state.blocks, "block") + ", " + plural(nq, "question") + ".";
+        var filtered = o.systems.length || o.disciplines.length || o.tags.length || o.difficulty.length || o.areas.length || o.fileId || o.pool !== "all";
+        if (maxBlocks < ex.blocks) {
+          simNote.textContent = "Shorter than a full exam: " + plural(maxBlocks, "block") + " at most instead of " + ex.blocks + ", because " + (filtered ? "only " + plural(avail, "question") + " match your choices." : "the bank has " + plural(avail, S.label("step", o.step) + " question") + " so far.");
+        } else if (filtered) simNote.textContent = "A simulation of only the questions you chose: the same block time and break rules as test day.";
+        else simNote.textContent = "";
         timeNote.textContent = "About " + mins(nq / ex.blockSize * ex.blockSeconds * o.mult) + " of test time" + (o.mult !== 1 ? " at " + multLabel(o.mult) : "") + ", plus breaks.";
       } else {
         countField.limits(1, Math.max(1, avail));
@@ -607,6 +790,7 @@
         timeNote.textContent = o.timer ? mins(state.count * o.spq * o.mult) + " in total: " + o.spq + " seconds per question" + (o.mult !== 1 ? " × " + o.mult : "") + ". The exam allows about " + perQuestion(o.step) + " seconds per question (confirm at usmle.org)."
           : "No timer. Time per question is still recorded so you can see your pace.";
       }
+      simNote.hidden = !simNote.textContent;
       if (clock && (o.spq !== set.secondsPerQuestion || o.mult !== set.timeMultiplier)) timeNote.textContent += " Your time choices are saved as your new default.";
       reason.textContent = why;
       if (why) start.setAttribute("aria-disabled", "true"); else start.removeAttribute("aria-disabled");
@@ -614,12 +798,20 @@
       remember();
     }
 
-    pg.appendChild(card("1. Exam and kind of test", [stepSeg, modeSeg, dayBox, excl]));
-    pg.appendChild(card("2. Questions", [poolField, sysField, disField, tagField, diffField, fileField]));
+    pg.appendChild(h("section.tbq-card.tbq-card--flat.tbq-stack.tbqv-waysec", { "aria-labelledby": "tbqv-ways-b" }, h("h2.tbq-card__title#tbqv-ways-b", null, "How do you want to practise?"),
+      p("A shortcut to the choices below. You can still change anything before you start.", "tbq-small tbq-muted"), waysWrap));
+    pg.appendChild(card("1. Exam and kind of test", [stepSeg, modeSeg, simNote, dayBox, excl]));
+    pg.appendChild(card("2. Questions", [areasBox, poolField, sysField, disField, tagField, diffField, fileField]));
     pg.appendChild(card("3. Length and time", [countField, blockField, spqField, multSeg, orderSeg, timeNote]));
     var startBar = h("div.tbq-card.tbqv-startbar", null, summary, start, reason);
     pg.appendChild(startBar);
     change(true);
+    if (o.preset) {
+      /* from Home's chooser or a link: apply it once the page exists (system / subject also scroll to their chips) */
+      var pre = o.preset === "missed" && q.pool === "incorrect" ? "incorrect" : o.preset;
+      if (pre === "weakest" && o.areas.length) { change(); } else applyPreset(pre, false);
+      if (o.preset === "system" || o.preset === "subject") setTimeout(function () { if (ctx.isCurrent()) focusGroup(o.preset === "system" ? sysField : disField); }, 80);
+    }
     summary.textContent = plural(state.available, "question") + " match.";
     /* the start bar is pinned above the tab bar: tell the shell its height (--tbq-viewbar, see practice.css) so
        toasts and the site consent banner sit above it instead of covering the Start button */
@@ -794,6 +986,7 @@
             h("div.tbq-small.tbq-muted", null, pct(w.accuracy) + " · range " + rangeText(w.interval) + " · " + plural(w.n, "question"))),
             h("a.tbq-btn.tbq-btn--secondary.tbq-btn--sm", { href: buildHref(q), "aria-label": "Practise this: " + w.label }, "Practise this"));
         })));
+        if (one) weak.appendChild(h("div.tbq-row", null, link("Practise my weakest areas together", buildHref({ step: step, preset: "weakest" }), "secondary", "play")));
       } else weak.appendChild(p("Not enough questions in any one area yet. An area is listed after " + MIN_N + " first attempts in it. Mixed blocks will get you there.", "tbq-muted"));
       body.appendChild(weak);
 
@@ -1197,7 +1390,8 @@
         download("tebscribe-usmle-practice-" + today() + ".json", JSON.stringify(S.exportAll()));
         ui.toast("Backup file saved to your downloads. Keep it somewhere safe.", { kind: "success" });
       }, "download"), filePicker("Import a backup…", "secondary", doImport)),
-      importMsg, h("hr.tbqv-hr"), resetBox, h("hr.tbqv-hr"), eraseBox
+      importMsg, h("hr.tbqv-hr"), resetBox, h("hr.tbqv-hr"), eraseBox,
+      T.signup ? h("hr.tbqv-hr") : null, T.signup ? T.signup.settingsBlock() : null
     ]));
 
     /* custom sets */
@@ -1239,10 +1433,11 @@
       examLinks("A page about each exam:"),
       h("p", null, h("strong", null, "Question status. "), reviewed + " of " + total.total + " questions have been reviewed by a physician. The rest are drafts and are marked \"Draft\". Drafts can contain mistakes. Check anything that looks wrong against a current reference."),
       h("p", null, h("strong", null, "Not official. "), "This tool is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. The questions are original and are not taken from any examination. The tool does not predict a score or a chance of passing."),
-      h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. " + USAGE_NOTE + " The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
-      h("p", null, h("strong", null, "Reporting a question. "), "Apart from those counts, the one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), "."),
+      h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. " + USAGE_NOTE + " " + SIGNUP_NOTE + " The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
+      h("p", null, h("strong", null, "Reporting a question. "), "Apart from those counts and an email address you choose to sign up with, the one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), "."),
+      h("p", null, h("strong", null, "Feedback. "), "The tool is free, with no sign-up. All we ask is honest feedback: tell us what works, what doesn't and what you need next. It goes by email from your own email app; nothing is sent automatically."),
       h("p", null, "For study practice only. Not medical advice."),
-      h("div.tbq-row", null, link("Help", "#/help", "secondary", "help"), link("IMG roadmap", "/IMG/", "quiet"))
+      h("div.tbq-row", null, link("Tell us what you need", "#/feedback", "secondary", "note"), link("Help", "#/help", "secondary", "help"), link("How to memorize", "#/memorize", "quiet", "book"), link("IMG roadmap", "/IMG/", "quiet"))
     ]));
   }
 
@@ -1260,12 +1455,13 @@
   function keyRows(scope) {
     var list = Array.isArray(T.examShortcuts) && T.examShortcuts.length ? T.examShortcuts : KEYS_FALLBACK;
     return list.filter(function (r) { return r.scope === scope; }).map(function (r) {
-      return [r.keys, r.action + (r.mode === "tutor" ? " (explanations after each question)" : r.mode === "timed" ? " (explanations at the end, and exam simulations)" : "")];
+      return [r.keys, r.action + (r.mode === "tutor" ? " (explanations after each question)" : r.mode === "timed" ? " (explanations at the end)" : "")];
     });
   }
   function renderHelp(root, params, ctx) {
     var pg = page(root, "narrow"), set = S.getSettings(), toc = h("ul.tbqv-toc"), secsBox = h("div.tbq-stack--lg"), want = params.query && params.query.s, target = null;
-    pg.appendChild(h("header.tbq-stack--sm", null, h("p.tbq-crumb", null, h("a", { href: "/IMG/" }, "← IMG roadmap")), h("h1.tbq-h1", null, "Help"), p("Short answers about how this practice tool works.", "tbq-muted")));
+    pg.appendChild(h("header.tbq-stack--sm", null, h("p.tbq-crumb", null, h("a", { href: "/IMG/" }, "← IMG roadmap")), h("h1.tbq-h1", null, "Help"), p("Short answers about how this practice tool works.", "tbq-muted"),
+      fbLine("Something missing, unclear or wrong?", "help")));
     pg.appendChild(h("nav", { "aria-label": "On this page" }, toc));
     pg.appendChild(secsBox);
     function sec(id, title, kids) {
@@ -1282,8 +1478,15 @@
         ["Explanations at the end of the test", "You answer every question first, then see your results and all explanations, as on the real exam. Good for practising test conditions."],
         ["Timer on", "One clock for the whole test: your time per question (Settings, 90 seconds unless you change it) times the number of questions, times your extra time. When it reaches zero, the test ends and your answers are saved."],
         ["Timer off", "No countdown. The clock counts the time you have used; you can hide it. The time you spend on each question is still recorded, so Performance can show your pace."],
-        ["Exam simulation", "Always timed. Several blocks in a row, each with its own clock, and a shared pool of break time. You cannot pause, and you cannot return to a block after you end it."]]),
+        ["Exam simulation", "Always timed. Several blocks in a row, each with its own clock, and a shared pool of break time. You cannot pause, and you cannot return to a block after you end it. The screen follows the layout of the computer-based USMLE exams: a Question Status column on the left, tools along the top, the block clock, Lock and End Block along the bottom. It is TebScribe's own practice screen, not the official software."]]),
       p("Any mix works: explanations after each question with a timer, or at the end without one. There is no good evidence that one way is better than another. Use what fits the day. As your exam date gets closer, do more timed tests with explanations at the end, so the pace is familiar.")]);
+
+    sec("ways", "Ways to practise", [
+      p("Home and New test start with \"How do you want to practise?\". Each choice fills in the test builder for you; you can still change anything before you start."),
+      dl([["Full simulated exam", "Timed 30-minute blocks of up to 20 questions with break time, from all systems. It has as many blocks as the question bank can fill, up to the length of the real exam."],
+        ["By body system, or by subject", "Opens the builder with the systems (or subjects) ready to choose. Pick one or more. Under \"Kind of test\" you can make it a practice test or an exam simulation of only those questions; a simulation with fewer questions has fewer blocks and a smaller share of break time."],
+        ["My weakest areas", "Up to three systems or subjects where your first-try accuracy is lowest, counting only areas with at least " + MIN_N + " answers so a few unlucky questions do not decide. New questions and ones you missed come first. It starts with your last choices for explanations and timer."],
+        ["Everything I got wrong", "Every question you have ever answered wrong, even if you got it right later. \"Only wrong on my last try\" keeps just the ones whose most recent answer was wrong."]])]);
 
     var fmt = S.taxonomy().steps.map(function (st) { return { s: st, e: examCfg(st.id) }; }).filter(function (x) { return x.e; });
     var paces = fmt.map(function (x) { return Math.round(x.e.blockSeconds / x.e.blockSize); }).filter(function (v, i, a) { return a.indexOf(v) === i; });
@@ -1307,7 +1510,12 @@
       p("On a computer you can answer and move between questions with the keyboard during a test. Press ? during a test to see this list again. Shortcuts are " + (set.keyboardShortcuts ? "on" : "off") + " now; you can change this in Settings."),
       plainTable("Keys during a test", ["Key", "What it does"], keyRows("test"), 9),
       plainTable("Keys while you review a finished test", ["Key", "What it does"], keyRows("review"), 9),
+      T.sim && T.sim.keys ? plainTable("Keys in an exam simulation (as on the exam screen; the shortcuts above do not apply there)", ["Key", "What it does"], T.sim.keys, 9) : null,
       p("Everything also works by touch and by mouse. No part of the app needs a keyboard.")]);
+
+    sec("memorize", "How to memorize", [
+      p("A short guide to the study methods with the best support from learning research, such as testing yourself, spacing your reviews and mixing topics, and how to use memory aids without relying on them too much. It ends with a sample week for a working doctor."),
+      h("div.tbq-row", null, link("How to memorize for the USMLE", "#/memorize", "secondary", "book"))]);
 
     sec("review", "Spaced review", [
       p("Each question you answer is given a date to come back. A question you missed comes back the next day. A question you got right comes back after a week, then after longer and longer gaps. A lucky guess comes back after three days."),
@@ -1325,7 +1533,8 @@
     sec("privacy", "Privacy: what stays on this device", [
       p("Your answers, notes, flags, plan and settings are saved in this browser only and are never sent to us. There is no account."),
       p(USAGE_NOTE + " These counts follow the choice you made in the cookie banner; you can change it at any time, and Do Not Track or Global Privacy Control turns them off."),
-      h("p", null, h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), ". A report you choose to send about a question is the one other thing that leaves this device; see \"Reporting a problem with a question\" below.")]);
+      p(SIGNUP_NOTE + " Signing up is optional; the form is in Settings, under Your data."),
+      h("p", null, h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), ". Apart from that, a report you choose to send about a question is the one other thing that leaves this device; see \"Reporting a problem with a question\" below.")]);
 
     sec("offline", "Using it offline, and adding it to your home screen", [
       p("After the first full load, the app and the questions are kept on your device, so you can practise without a connection. When you see the message \"Ready to use offline\", it is done. This also saves mobile data: later visits download very little."),
@@ -1345,6 +1554,11 @@
       p("Reports are checked by Claude Sonnet, an AI model made by Anthropic, usually within minutes. If the question is flawed, it is corrected, a second independent check confirms the correction, and the question comes back to the bank with a note saying what changed. If the question is right, you get a message explaining why. When the AI cannot reach a safe decision, the report waits for the physician who runs this site. The physician can see every report, every AI decision and every reply, and can undo any correction."),
       p("What is sent: the question ID, the answer you chose, what you pick and write in the form, and a random number that identifies this browser so replies reach you. No name, email or account. Replies appear on the Messages page. While your report is open, the question is left out of your new tests unless you untick that box. Past tests and reviews still show it."),
       p("Questions in sets you imported yourself cannot be sent; for those, and whenever the review service is not available, the form offers an email to " + "support@tebscribe.com" + " instead.")]);
+
+    sec("feedback", "Feedback: tell us what you need", [
+      p("The tool is free and needs no sign-up. All we ask is honest feedback: what works, what doesn't and what you need next, for example more questions for your exam, images, full-length exams, or practice for U.S. patient interviews and notes."),
+      p("The feedback page asks a few optional questions and builds an email for you. Your own email app sends it to support@tebscribe.com, so nothing is sent automatically, and we read every message. For a problem with one question, \"Report a problem\" under its explanation is quicker."),
+      h("div.tbq-row", null, link("Tell us what you need", "#/feedback", "secondary", "note"))]);
 
     sec("question-format", "Question format for your own sets", [
       p("A question file is a JSON array of questions (or an object with a name and a questions array). Text is plain text; HTML is rejected. Each question needs these fields:"),

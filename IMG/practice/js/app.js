@@ -1,5 +1,5 @@
 /* app.js — shell for /IMG/practice/ (TebScribe USMLE Practice): router, chrome, UI helpers, boot.
- * Classic deferred script. Load order: store.js, report.js, analytics.js, app.js, exam.js, views.js. No dependencies.
+ * Classic deferred script. Load order: store.js, report.js, analytics.js, app.js, signup.js, exam.js, sim.js, views.js, report-ui.js, learn.js, memorize.js, feedback.js. No dependencies.
  *
  * ── CONTRACT FOR VIEW AUTHORS ───────────────────────────────────────────────────────────────
  * Global: window.TBQ. This file never replaces TBQ.store.
@@ -30,6 +30,8 @@
  * Routes (hash): #/home (default) #/build #/exam/<sessionId> #/results/<sessionId>
  *   #/review/<sessionId>/<index> #/question/<questionId> #/stats #/plan #/browse #/settings #/help
  *   #/start/<step>  (starts a 10-question test for that exam; linked from the exam pages step-1/ step-2-ck/ step-3/)
+ *   #/feedback  "Tell us what you need": optional feedback sent by the learner's own email app (js/feedback.js). The header
+ *               link [data-tbq-feedback] "Feedback" (accessible name "Give feedback") shows from 860 px up; narrower screens reach it from Help and Home.
  *   #/messages  (replies to the learner's question reports; js/report-ui.js. The header link [data-tbq-messages] starts
  *               hidden and report-ui.js shows it with its unread .tbq-badge.)
  *   #/results/<sid>?area=system:cardio | subject:pathology   one area of a finished test (js/learn.js)
@@ -37,6 +39,8 @@
  *   #/stats?area=<area>&step=<step|all>   one area of all practice so far (js/learn.js)
  *   #/question/<id>?from=stats|highyield&...   the learner's most recent attempt, with Previous / Next in that list
  *   #/highyield?step=<step|all>&g=system|subject   High-yield review: points and memory aids of missed questions
+ *   #/memorize?s=<section>   "How to memorize for the USMLE" guide (js/memorize.js)
+ *   #/build?preset=simulation|system|subject|weakest|missed   the builder with a "How do you want to practise?" choice applied (views.js)
  *   /IMG/practice/?step=<step> opens the app with that exam chosen (handled in views.js).
  * Each render dispatches window "tbq:route" (detail: { name, args, query, path }) before the view runs; js/analytics.js
  *   turns it into the practice_view usage event (sent only with analytics consent).
@@ -98,7 +102,9 @@
     settings: { title: "Settings", nav: "settings" },
     help: { title: "Help", nav: "help" },
     messages: { title: "Messages", nav: "messages" },
+    feedback: { title: "Tell us what you need", nav: "feedback" },
     highyield: { title: "High-yield review", nav: "stats" },
+    memorize: { title: "How to memorize for the USMLE", nav: "help" },
     start: { title: "Starting a test" }
   };
   var NAV = [
@@ -645,10 +651,13 @@
     navLinks.help = help;
     var msgs = el("a.tbq-head__msgs", { href: "#/messages", hidden: true, "data-tbq-messages": "" }, icon("note", { size: 20 }), el("span.tbq-head__msgs-label", null, "Messages"), el("span.tbq-badge", { hidden: true }));
     navLinks.messages = msgs;
+    // visible "Feedback" (short, so the header keeps one row at 1280 px); the accessible name contains it
+    var fb = el("a.tbq-head__fb", { href: "#/feedback", "data-tbq-feedback": "", "aria-label": "Give feedback", title: "Give feedback: tell us what you need" }, "Feedback");
+    navLinks.feedback = fb;
     var head = el("header.tbq-head", null,
       el("a.tbq-brand", { href: "#/home" }, "USMLE Practice", el("span.tbq-tag", { title: "Questions are drafts until a physician has reviewed them" }, "Beta")),
       el("nav.tbq-nav", { "aria-label": "Practice app" }, list),
-      el("div.tbq-head__links", null, el("a.tbq-head__exams", { href: "#/help?s=format" }, "Exams"), help, msgs, el("a", { href: "/IMG/" }, "IMG roadmap")));
+      el("div.tbq-head__links", null, el("a.tbq-head__exams", { href: "#/help?s=format" }, "Exams"), fb, help, msgs, el("a", { href: "/IMG/" }, "IMG roadmap")));
     viewEl = el("div.tbq-view#tbq-view", { tabindex: "-1" });
     if (introEl && introEl.parentNode) introEl.parentNode.removeChild(introEl);
     appEl.textContent = "";

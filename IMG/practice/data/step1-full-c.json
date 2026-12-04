@@ -1,0 +1,1885 @@
+[
+  {
+    "id": "s1f-c-001",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "physiology",
+    "topic": "Iron absorption in the duodenum: iron deficiency in celiac disease",
+    "difficulty": 1,
+    "tags": [
+      "anemia",
+      "iron",
+      "malabsorption"
+    ],
+    "stem": "A 34-year-old woman comes to the office because of 4 months of fatigue and shortness of breath when climbing stairs. She has had loose stools and bloating for 2 years. Her menstrual periods are regular and light. She eats red meat several times a week and takes no medications.\n\nHer conjunctivae are pale. Hemoglobin is 9.6 g/dL (96 g/L), mean corpuscular volume is 71 fL, and serum ferritin is 5 ng/mL. Serum IgA tissue transglutaminase antibody titer is markedly elevated. Duodenal biopsy shows villous atrophy with crypt hyperplasia and intraepithelial lymphocytes.",
+    "lead": "Impaired absorption in which part of the gastrointestinal tract best explains her anemia?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Gastric fundus"
+      },
+      {
+        "id": "B",
+        "text": "Duodenum"
+      },
+      {
+        "id": "C",
+        "text": "Mid-jejunum"
+      },
+      {
+        "id": "D",
+        "text": "Terminal ileum"
+      },
+      {
+        "id": "E",
+        "text": "Ascending colon"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Dietary iron is absorbed mainly in the duodenum, so celiac disease, which damages the proximal small bowel most, commonly presents with iron deficiency anemia that does not respond to oral iron.",
+      "correct": "Her microcytic anemia with a very low ferritin is iron deficiency, but she has no blood loss and an iron-rich diet. The positive tissue transglutaminase antibody and duodenal villous atrophy show celiac disease, which injures the proximal small intestine most severely. Iron is absorbed almost entirely in the duodenum (and upper jejunum): ferric iron is reduced to ferrous iron by duodenal cytochrome b on the brush border, enters the enterocyte through divalent metal transporter 1 (DMT1), and leaves through ferroportin on the basolateral side. Loss of duodenal villi removes this absorptive surface.",
+      "distractors": {
+        "A": "The stomach does not absorb meaningful amounts of iron. Gastric acid helps keep iron soluble and reducible, so achlorhydria (for example after gastrectomy or with long-term proton pump inhibitor use) can contribute to iron deficiency, but the absorption itself happens in the duodenum.",
+        "C": "The jejunum is the main site of folate absorption. Folate deficiency causes a macrocytic anemia, whereas her MCV is low and ferritin is depleted, pointing to iron.",
+        "D": "The terminal ileum absorbs vitamin B12 (bound to intrinsic factor) and bile salts. Ileal disease such as Crohn disease or resection causes macrocytic B12 deficiency, not this microcytic picture.",
+        "E": "The colon absorbs water and electrolytes and does not absorb dietary iron. Colonic disease causes iron deficiency through blood loss (for example colon cancer), not malabsorption."
+      },
+      "pearl": "Iron deficiency without blood loss, or iron deficiency that does not respond to oral iron, should prompt testing for celiac disease, because the duodenum is both the iron-absorbing segment and the segment celiac disease damages most.",
+      "highYield": [
+        "Iron is absorbed in the duodenum: Fe3+ is reduced to Fe2+ by duodenal cytochrome b, enters via DMT1 and exits via ferroportin.",
+        "Hephaestin oxidizes exported iron back to Fe3+ so it can bind transferrin in plasma.",
+        "Hepcidin from the liver degrades ferroportin and blocks iron export; it rises in inflammation.",
+        "Absorption sites: iron in the duodenum, folate in the jejunum, vitamin B12 and bile salts in the terminal ileum.",
+        "Iron deficiency labs: low ferritin, high TIBC (transferrin), low transferrin saturation, microcytic hypochromic cells."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Iron first, folate second, B12 last",
+        "meaning": "Follow food down the small bowel: iron is absorbed first (duodenum), folate second (jejunum), and vitamin B12 last (terminal ileum). Disease of a segment causes deficiency of the nutrient absorbed there."
+      }
+    },
+    "refs": [
+      "Review: iron absorption, transport and regulation by hepcidin",
+      "Review: celiac disease presentations outside the gut"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-002",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "biochem-genetics",
+    "topic": "Lead poisoning: ferrochelatase inhibition",
+    "difficulty": 2,
+    "tags": [
+      "anemia",
+      "heme-synthesis",
+      "toxicology",
+      "pediatrics"
+    ],
+    "stem": "A 3-year-old boy is brought to the office because of 2 months of irritability, intermittent abdominal pain and constipation. His family moved into a house built in 1938 six months ago, and they are removing old paint during renovation. He often puts objects in his mouth.\n\nHe is pale. Hemoglobin is 9.1 g/dL (91 g/L) and mean corpuscular volume is 68 fL. A peripheral blood smear shows hypochromic red cells with coarse basophilic stippling. Erythrocyte zinc protoporphyrin concentration is markedly elevated.",
+    "lead": "Inhibition of which of the following enzymes most directly explains the elevated zinc protoporphyrin?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Aminolevulinic acid dehydratase"
+      },
+      {
+        "id": "B",
+        "text": "Aminolevulinic acid synthase"
+      },
+      {
+        "id": "C",
+        "text": "Porphobilinogen deaminase"
+      },
+      {
+        "id": "D",
+        "text": "Ferrochelatase"
+      },
+      {
+        "id": "E",
+        "text": "Uroporphyrinogen decarboxylase"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Lead inhibits ferrochelatase, the final enzyme of heme synthesis, so protoporphyrin cannot receive iron; zinc is inserted instead, and erythrocyte zinc protoporphyrin rises.",
+      "correct": "Exposure to old lead paint, abdominal pain, constipation, irritability, microcytic anemia and coarse basophilic stippling indicate lead poisoning. Ferrochelatase, in the mitochondria, inserts ferrous iron into protoporphyrin IX to make heme. Lead inhibits this enzyme, so protoporphyrin accumulates in developing red cells and zinc is placed into it in place of iron, producing zinc protoporphyrin. Lead also inhibits pyrimidine 5'-nucleotidase, leaving undegraded ribosomal RNA that forms the basophilic stippling.",
+      "distractors": {
+        "A": "Lead also inhibits ALA dehydratase, which raises aminolevulinic acid in blood and urine and contributes to neurotoxicity. That block occurs early in the pathway and cannot by itself cause protoporphyrin to accumulate; the zinc protoporphyrin rise comes from the ferrochelatase block.",
+        "B": "ALA synthase is the rate-limiting first enzyme of heme synthesis. Its deficiency (X-linked sideroblastic anemia, often responsive to pyridoxine) causes ringed sideroblasts with low, not high, protoporphyrin.",
+        "C": "Porphobilinogen deaminase deficiency causes acute intermittent porphyria, with attacks of abdominal pain and neuropsychiatric symptoms and elevated urinary porphobilinogen, but no anemia or protoporphyrin accumulation.",
+        "E": "Uroporphyrinogen decarboxylase deficiency causes porphyria cutanea tarda: blistering photosensitive skin lesions in adults with urine uroporphyrin excess, not a microcytic anemia with stippling."
+      },
+      "pearl": "Lead blocks two heme enzymes, ALA dehydratase and ferrochelatase; the ferrochelatase block raises zinc protoporphyrin, and coarse basophilic stippling comes from inhibited RNA breakdown.",
+      "imgNote": "In the United States, housing built before 1978 may contain lead paint, and blood lead screening is recommended for children at risk (Medicaid-enrolled children are tested at ages 1 and 2 years). Pediatric chelation commonly uses oral succimer.",
+      "highYield": [
+        "Lead inhibits ferrochelatase and ALA dehydratase -> raised zinc protoporphyrin and raised ALA.",
+        "Coarse basophilic stippling results from lead inhibiting pyrimidine 5'-nucleotidase (retained ribosomal RNA).",
+        "Lead poisoning in children: irritability, abdominal colic, constipation, developmental delay, encephalopathy in severe cases.",
+        "Adults: wrist or foot drop, colic, lead lines on gums; children: lead lines at the metaphyses on radiographs.",
+        "Chelation: succimer orally for children; dimercaprol plus calcium disodium EDTA for encephalopathy or very high levels."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A lead lock on the iron door",
+        "meaning": "Picture ferrochelatase as the last door of heme synthesis, where iron walks into protoporphyrin. Lead locks the door, iron cannot enter, and zinc slips in instead, so zinc protoporphyrin builds up."
+      }
+    },
+    "refs": [
+      "Review: heme synthesis and its enzyme defects",
+      "Review: lead poisoning in children"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-003",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pathology",
+    "topic": "Hereditary spherocytosis: membrane cytoskeleton defect",
+    "difficulty": 1,
+    "tags": [
+      "anemia",
+      "hemolysis",
+      "genetics",
+      "pediatrics"
+    ],
+    "stem": "An 8-year-old girl is brought to the office because of fatigue and several episodes of yellow eyes over the past 2 years, the most recent during a viral illness. Her mother had her spleen removed as a teenager because of anemia.\n\nThe girl has scleral icterus and the spleen is palpable 3 cm below the left costal margin.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Hemoglobin",
+          "9.7 g/dL (97 g/L)"
+        ],
+        [
+          "Mean corpuscular volume",
+          "80 fL"
+        ],
+        [
+          "Mean corpuscular hemoglobin concentration",
+          "37.8 g/dL (high)"
+        ],
+        [
+          "Reticulocytes",
+          "9%"
+        ],
+        [
+          "Indirect bilirubin",
+          "3.1 mg/dL (53 µmol/L)"
+        ],
+        [
+          "Direct antiglobulin (Coombs) test",
+          "Negative"
+        ],
+        [
+          "Peripheral smear",
+          "Many small, round red cells without central pallor"
+        ]
+      ]
+    },
+    "lead": "A defect in which of the following proteins is the most likely cause of her condition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Ankyrin"
+      },
+      {
+        "id": "B",
+        "text": "Glucose-6-phosphate dehydrogenase"
+      },
+      {
+        "id": "C",
+        "text": "Hemoglobin beta chain"
+      },
+      {
+        "id": "D",
+        "text": "Phosphatidylinositol glycan class A"
+      },
+      {
+        "id": "E",
+        "text": "Pyruvate kinase"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Hereditary spherocytosis is caused by defects in red cell membrane cytoskeleton proteins (most often ankyrin, also spectrin, band 3 and protein 4.2), producing spherocytes that are trapped and destroyed in the spleen.",
+      "correct": "Coombs-negative hemolysis (high reticulocyte count, indirect hyperbilirubinemia), splenomegaly, spherocytes on smear, a high MCHC and a parent cured by splenectomy are classic for hereditary spherocytosis, usually autosomal dominant. Ankyrin links spectrin to band 3 and anchors the cytoskeleton to the lipid bilayer. When it is defective, the membrane loses small vesicles, surface area falls relative to volume, and the cell becomes a dense sphere that cannot deform through the splenic cords and is removed by splenic macrophages (extravascular hemolysis).",
+      "distractors": {
+        "B": "G6PD deficiency causes episodic oxidant hemolysis with bite cells and Heinz bodies after infections, fava beans or certain drugs. It is X-linked, so an affected mother cured by splenectomy and persistent spherocytes do not fit.",
+        "C": "A beta-chain point mutation (glutamate to valine) produces sickle cell disease, with sickled cells, vaso-occlusive pain and autosplenectomy in childhood rather than persistent splenomegaly and spherocytes.",
+        "D": "A somatic PIGA mutation causes paroxysmal nocturnal hemoglobinuria: complement-mediated intravascular hemolysis, hemoglobinuria, cytopenias and thrombosis in adults, not inherited spherocytosis.",
+        "E": "Pyruvate kinase deficiency (autosomal recessive) causes hemolysis from ATP depletion, with rigid echinocytes (burr cells) rather than spherocytes, and no affected parent would usually be seen."
+      },
+      "pearl": "Spherocytes with a negative Coombs test and a family history point to hereditary spherocytosis; spherocytes with a positive Coombs test point to warm autoimmune hemolytic anemia.",
+      "highYield": [
+        "Hereditary spherocytosis: defects in ankyrin, spectrin, band 3 or protein 4.2; usually autosomal dominant.",
+        "Clues: Coombs-negative extravascular hemolysis, splenomegaly, spherocytes, increased MCHC.",
+        "Diagnosis: eosin-5-maleimide (EMA) binding by flow cytometry is reduced; osmotic fragility is increased.",
+        "Complications: pigment (calcium bilirubinate) gallstones and aplastic crisis with parvovirus B19.",
+        "Splenectomy corrects the anemia (spherocytes remain); vaccinate against encapsulated bacteria first."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Same spheres, different Coombs",
+        "meaning": "Hereditary spherocytosis: spherocytes, Coombs negative, family history, cytoskeleton defect. Warm autoimmune hemolytic anemia: spherocytes, Coombs positive (IgG on red cells), often with lupus, CLL or drugs."
+      }
+    },
+    "refs": [
+      "Review: red cell membrane disorders",
+      "Review: approach to hemolytic anemia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-004",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pathology",
+    "topic": "Paroxysmal nocturnal hemoglobinuria: GPI anchor defect",
+    "difficulty": 3,
+    "tags": [
+      "hemolysis",
+      "complement",
+      "thrombosis"
+    ],
+    "stem": "A 36-year-old man is evaluated on the inpatient ward for 3 days of right upper quadrant pain and abdominal distension. For several months he has been tired and has noticed dark brown urine on waking that clears later in the day. Doppler ultrasonography shows thrombosis of the hepatic veins.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Hemoglobin",
+          "8.3 g/dL (83 g/L)"
+        ],
+        [
+          "Leukocyte count",
+          "3,100/mm3"
+        ],
+        [
+          "Platelet count",
+          "96,000/mm3"
+        ],
+        [
+          "Reticulocytes",
+          "5.5%"
+        ],
+        [
+          "Lactate dehydrogenase",
+          "1,480 U/L"
+        ],
+        [
+          "Haptoglobin",
+          "Undetectable"
+        ],
+        [
+          "Direct antiglobulin (Coombs) test",
+          "Negative"
+        ],
+        [
+          "Urine hemosiderin",
+          "Positive"
+        ]
+      ]
+    },
+    "lead": "An acquired mutation in a gene required for which of the following processes is the most likely cause of his condition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Attachment of spectrin to the red cell membrane"
+      },
+      {
+        "id": "B",
+        "text": "Generation of NADPH in the pentose phosphate pathway"
+      },
+      {
+        "id": "C",
+        "text": "Cleavage of von Willebrand factor multimers"
+      },
+      {
+        "id": "D",
+        "text": "Production of ATP by glycolysis"
+      },
+      {
+        "id": "E",
+        "text": "Synthesis of glycosylphosphatidylinositol anchors"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Paroxysmal nocturnal hemoglobinuria is caused by an acquired PIGA mutation in a hematopoietic stem cell that prevents synthesis of GPI anchors, so the complement regulators CD55 and CD59 are missing and complement lyses red cells.",
+      "correct": "Coombs-negative intravascular hemolysis (very high LDH, absent haptoglobin, hemosiderinuria, dark morning urine), pancytopenia and thrombosis at an unusual site (hepatic veins, Budd-Chiari syndrome) are the triad of paroxysmal nocturnal hemoglobinuria. A somatic mutation in PIGA, an X-linked gene, in a hematopoietic stem cell blocks the first step of glycosylphosphatidylinositol (GPI) anchor synthesis. Decay-accelerating factor (CD55) and membrane inhibitor of reactive lysis (CD59) need GPI anchors, so blood cells from this clone lack them and are lysed by the membrane attack complex. Complement-activated platelets and free hemoglobin that scavenges nitric oxide promote thrombosis.",
+      "distractors": {
+        "A": "Defects in spectrin or ankyrin cause hereditary spherocytosis, an inherited extravascular hemolysis with spherocytes and splenomegaly, without pancytopenia, hemosiderinuria or venous thrombosis.",
+        "B": "Inherited G6PD deficiency limits NADPH production and causes episodic oxidant hemolysis after drugs, infection or fava beans, with bite cells and Heinz bodies. It does not cause cytopenias or hepatic vein thrombosis.",
+        "C": "Deficient ADAMTS13 activity causes thrombotic thrombocytopenic purpura: microangiopathic hemolysis with schistocytes, severe thrombocytopenia and arterial microthrombi. Leukopenia and hemosiderinuria with large-vein thrombosis fit PNH instead.",
+        "D": "Pyruvate kinase deficiency impairs glycolytic ATP production and causes inherited extravascular hemolysis from childhood, without leukopenia, thrombocytopenia or thrombosis."
+      },
+      "pearl": "Coombs-negative intravascular hemolysis plus cytopenias plus thrombosis in an unusual vein should make you think of paroxysmal nocturnal hemoglobinuria; confirm with flow cytometry for loss of CD55 and CD59.",
+      "highYield": [
+        "PNH: acquired PIGA mutation -> no GPI anchors -> loss of CD55 (DAF) and CD59 (MIRL) on blood cells.",
+        "Triad: Coombs-negative intravascular hemolysis, cytopenias, and thrombosis (hepatic, portal, cerebral veins).",
+        "Thrombosis is the leading cause of death in PNH.",
+        "Diagnosis: flow cytometry showing absent CD55 and CD59 (or FLAER binding) on red cells and granulocytes.",
+        "Eculizumab blocks C5; it raises the risk of Neisseria meningitidis infection, so vaccinate first."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Shields with no anchors",
+        "meaning": "Picture CD55 and CD59 as shields bolted to the cell by GPI anchors. With the PIGA gene broken, no anchors are made, the shields float away, and complement punches holes in the red cells, platelets and white cells of that clone."
+      }
+    },
+    "refs": [
+      "Review: paroxysmal nocturnal hemoglobinuria",
+      "Review: complement regulatory proteins"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-005",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "immunology",
+    "topic": "Heparin-induced thrombocytopenia: anti-PF4-heparin antibodies",
+    "difficulty": 2,
+    "tags": [
+      "thrombocytopenia",
+      "anticoagulation",
+      "hypersensitivity"
+    ],
+    "stem": "A 67-year-old woman is on the inpatient ward 8 days after surgical repair of a hip fracture. Since admission she has received subcutaneous unfractionated heparin for prevention of venous thromboembolism. Today her left calf is swollen and tender, and compression ultrasonography shows a deep vein thrombosis of the left femoral vein.\n\nHer platelet count was 238,000/mm3 on admission and is 94,000/mm3 today. Prothrombin time, fibrinogen concentration and the peripheral smear are normal, without schistocytes.",
+    "lead": "Which of the following is the most likely mechanism of her thrombocytopenia?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Autoantibodies against platelet glycoprotein IIb/IIIa"
+      },
+      {
+        "id": "B",
+        "text": "Consumption of platelets and clotting factors by widespread microthrombi"
+      },
+      {
+        "id": "C",
+        "text": "IgG antibodies against platelet factor 4 bound to heparin"
+      },
+      {
+        "id": "D",
+        "text": "Nonimmune direct platelet clumping caused by heparin"
+      },
+      {
+        "id": "E",
+        "text": "Platelet aggregation on uncleaved von Willebrand factor multimers"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Heparin-induced thrombocytopenia is caused by IgG antibodies against complexes of platelet factor 4 and heparin; the immune complexes activate platelets, causing thrombocytopenia and, paradoxically, thrombosis.",
+      "correct": "A fall in platelet count of more than 50% that begins 5 to 10 days after heparin is started, together with a new venous thrombosis and no other explanation (normal PT and fibrinogen, no schistocytes), is classic for heparin-induced thrombocytopenia (HIT). Heparin binds platelet factor 4 (PF4), released from platelet granules, and exposes new epitopes. The patient makes IgG against the PF4-heparin complex; these immune complexes bind platelet Fc-gamma RIIa receptors, activating platelets, which release more PF4 and procoagulant microparticles. Activated platelets are cleared (thrombocytopenia) and thrombin generation increases (thrombosis).",
+      "distractors": {
+        "A": "Autoantibodies to GPIIb/IIIa cause immune thrombocytopenia (ITP), which causes bleeding and petechiae rather than thrombosis and has no particular link to the timing of heparin.",
+        "B": "Disseminated intravascular coagulation consumes both platelets and clotting factors, so the PT would be prolonged and fibrinogen low, and schistocytes are common. Her normal PT, fibrinogen and smear argue against it.",
+        "D": "This describes nonimmune heparin-associated thrombocytopenia (sometimes called type 1): a mild fall in platelets within the first 1 to 2 days of heparin that recovers on its own and does not cause thrombosis.",
+        "E": "Uncleaved ultralarge von Willebrand factor multimers from ADAMTS13 deficiency cause thrombotic thrombocytopenic purpura, with schistocytes, hemolysis and often neurologic findings, which are absent here."
+      },
+      "pearl": "Platelets falling by more than half 5 to 10 days into heparin, especially with a new clot, is HIT until proven otherwise: stop all heparin and start a nonheparin anticoagulant.",
+      "highYield": [
+        "HIT: IgG against PF4-heparin complexes activates platelets via Fc-gamma RIIa -> thrombocytopenia and thrombosis.",
+        "Typical timing is 5 to 10 days after starting heparin; it can begin within a day if heparin was given in the previous 100 days.",
+        "Risk is higher with unfractionated heparin than with low-molecular-weight heparin.",
+        "Treatment: stop all heparin (including flushes) and give a nonheparin anticoagulant such as argatroban, bivalirudin or fondaparinux.",
+        "Do not start warfarin until platelets recover: early warfarin can cause venous limb gangrene from protein C depletion."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "TTTT",
+        "meaning": [
+          "Thrombocytopenia: fall of more than 50%",
+          "Timing: 5 to 10 days after heparin starts",
+          "Thrombosis or other new sequelae",
+          "The absence of another cause"
+        ],
+        "note": "The 4 Ts clinical score estimates the probability of HIT before antibody testing; the fourth T is usually written 'oTher causes of thrombocytopenia'."
+      }
+    },
+    "refs": [
+      "Review: heparin-induced thrombocytopenia",
+      "Review: mechanisms of drug-induced thrombocytopenia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-006",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "biochem-genetics",
+    "topic": "Factor V Leiden: resistance to activated protein C",
+    "difficulty": 2,
+    "tags": [
+      "thrombophilia",
+      "genetics",
+      "thrombosis"
+    ],
+    "stem": "A 27-year-old woman comes to the office for evaluation after completing 3 months of anticoagulation for a deep vein thrombosis of the left leg. The thrombosis occurred 4 months after she started a combined estrogen-progestin oral contraceptive. Her mother had a pulmonary embolism at age 41 years.\n\nOff anticoagulation, her prothrombin time and activated partial thromboplastin time (aPTT) are normal. Antithrombin, protein C and protein S activities are normal, and lupus anticoagulant testing is negative. When activated protein C is added to her plasma, her aPTT lengthens much less than normal plasma does.",
+    "lead": "Which of the following best describes the molecular basis of her condition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Antibodies against phospholipid-bound beta2-glycoprotein I"
+      },
+      {
+        "id": "B",
+        "text": "A clotting factor that resists cleavage by activated protein C"
+      },
+      {
+        "id": "C",
+        "text": "A gain-of-function variant in the prothrombin gene"
+      },
+      {
+        "id": "D",
+        "text": "Loss-of-function mutation in the antithrombin gene"
+      },
+      {
+        "id": "E",
+        "text": "Reduced hepatic synthesis of protein C"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Factor V Leiden, a point mutation (Arg506Gln) at an activated protein C cleavage site, makes factor Va resistant to inactivation and is the most common inherited thrombophilia in people of European ancestry.",
+      "correct": "A young woman with an estrogen-associated deep vein thrombosis and a first-degree relative with venous thromboembolism has a likely inherited thrombophilia. The key clue is activated protein C resistance: adding activated protein C normally inactivates factors Va and VIIIa and prolongs the aPTT, but her plasma barely responds. In factor V Leiden, a single base change replaces arginine 506 with glutamine at a cleavage site for activated protein C. Factor Va stays active longer, the prothrombinase complex keeps generating thrombin, and venous thrombosis risk rises, multiplied further by estrogen.",
+      "distractors": {
+        "A": "Antiphospholipid antibodies (lupus anticoagulant, anticardiolipin, anti-beta2-glycoprotein I) cause acquired thrombosis and pregnancy loss and often prolong the aPTT. Her lupus anticoagulant test is negative and her baseline aPTT is normal.",
+        "C": "The prothrombin G20210A variant raises prothrombin levels and is the second most common inherited thrombophilia. It does not cause resistance to activated protein C, which is the abnormal finding here.",
+        "D": "Antithrombin deficiency causes venous thrombosis and resistance to unfractionated heparin, but her antithrombin activity is normal.",
+        "E": "Protein C deficiency causes thrombosis and warfarin-induced skin necrosis, but her protein C activity is normal; the problem is a factor that does not respond to normally functioning protein C."
+      },
+      "pearl": "Activated protein C resistance means factor V Leiden: protein C works normally, but its target, factor Va, cannot be cut.",
+      "highYield": [
+        "Factor V Leiden: Arg506Gln point mutation in factor V -> factor Va resists cleavage by activated protein C.",
+        "Most common inherited thrombophilia in people of European descent; heterozygotes have a moderately raised risk, homozygotes a much higher one.",
+        "Estrogen (oral contraceptives, pregnancy) multiplies the venous thrombosis risk.",
+        "Protein C or S deficiency -> warfarin-induced skin necrosis; antithrombin deficiency -> heparin resistance.",
+        "Prothrombin G20210A: second most common inherited thrombophilia, raises prothrombin level."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Scissors that cannot cut",
+        "meaning": "Picture activated protein C as scissors that cut factor Va to stop clotting. In factor V Leiden the scissors are fine, but the cutting site on factor V has changed, so the blade slips off and clotting keeps going."
+      }
+    },
+    "refs": [
+      "Review: inherited thrombophilias",
+      "Review: the protein C anticoagulant pathway"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-007",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pathology",
+    "topic": "Thrombotic thrombocytopenic purpura: ADAMTS13 deficiency",
+    "difficulty": 2,
+    "tags": [
+      "thrombocytopenia",
+      "microangiopathy",
+      "hemolysis"
+    ],
+    "stem": "A 31-year-old woman is brought to the emergency department (ED) by her husband because of 2 days of headache and episodes of confusion. She has new small red spots on her legs. Her temperature is 38.2°C (100.8°F). She is drowsy but follows commands, and there are petechiae on both lower legs.\n\nHemoglobin is 8.0 g/dL (80 g/L), platelet count is 13,000/mm3, lactate dehydrogenase is 1,250 U/L, haptoglobin is undetectable and the direct Coombs test is negative. Serum creatinine is 1.4 mg/dL (124 µmol/L). Prothrombin time and activated partial thromboplastin time are normal. A blood smear shows many schistocytes.",
+    "lead": "Deficient activity of which of the following is the most likely cause of her condition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Antithrombin"
+      },
+      {
+        "id": "B",
+        "text": "Coagulation factor VIII"
+      },
+      {
+        "id": "C",
+        "text": "Platelet glycoprotein Ib"
+      },
+      {
+        "id": "D",
+        "text": "Protein C"
+      },
+      {
+        "id": "E",
+        "text": "ADAMTS13"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Thrombotic thrombocytopenic purpura results from severely deficient ADAMTS13 activity, usually from an acquired autoantibody, which leaves ultralarge von Willebrand factor multimers that trap platelets in microthrombi.",
+      "correct": "Microangiopathic hemolytic anemia (schistocytes, high LDH, absent haptoglobin, negative Coombs test), severe thrombocytopenia, neurologic changes, fever and mild kidney injury with normal PT and aPTT are characteristic of thrombotic thrombocytopenic purpura (TTP). ADAMTS13 normally cleaves the very large von Willebrand factor multimers secreted by endothelial cells. In acquired TTP, an IgG autoantibody inhibits ADAMTS13; ultralarge multimers then bind platelets and form platelet-rich microthrombi in small vessels of the brain, kidney and other organs. Red cells are sheared as they pass these thrombi.",
+      "distractors": {
+        "A": "Antithrombin deficiency causes venous thromboembolism and heparin resistance, not thrombocytopenia with schistocytes and hemolysis.",
+        "B": "Factor VIII deficiency (hemophilia A) causes deep tissue and joint bleeding with a prolonged aPTT and a normal platelet count; her aPTT is normal.",
+        "C": "Platelet glycoprotein Ib deficiency (Bernard-Soulier syndrome) causes lifelong mucocutaneous bleeding with large platelets and mild thrombocytopenia, without hemolysis or neurologic findings.",
+        "D": "Protein C deficiency causes venous thrombosis and warfarin-induced skin necrosis; severe neonatal deficiency causes purpura fulminans with consumption, but not this adult picture with normal clotting times."
+      },
+      "pearl": "Schistocytes plus severe thrombocytopenia with normal PT and aPTT is TTP until proven otherwise; it is treated urgently with plasma exchange, which removes the antibody and replaces ADAMTS13.",
+      "highYield": [
+        "TTP: severe ADAMTS13 deficiency -> ultralarge vWF multimers -> platelet microthrombi.",
+        "Acquired TTP is caused by an IgG autoantibody against ADAMTS13; congenital TTP by ADAMTS13 gene mutations.",
+        "Normal PT and aPTT separate TTP from DIC, where clotting factors are consumed.",
+        "The full pentad (anemia, thrombocytopenia, fever, neurologic and renal findings) is often incomplete; do not wait for it.",
+        "Treatment: urgent plasma exchange plus glucocorticoids; platelet transfusion is generally avoided."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Missing scissors, tangled strings",
+        "meaning": "Picture ADAMTS13 as scissors that trim long von Willebrand factor strings. Without the scissors, the long strings snag platelets in small vessels, and red cells are sliced into schistocytes as they squeeze past."
+      }
+    },
+    "glossary": [
+      {
+        "term": "emergency department (ED)",
+        "plain": "The hospital emergency room."
+      }
+    ],
+    "refs": [
+      "Review: thrombotic microangiopathies (TTP, HUS)",
+      "Review: von Willebrand factor processing"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-008",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pharmacology",
+    "topic": "Desmopressin in von Willebrand disease",
+    "difficulty": 2,
+    "tags": [
+      "bleeding-disorders",
+      "hemostasis"
+    ],
+    "stem": "A 19-year-old woman comes to the office before a planned extraction of four wisdom teeth. She has had heavy menstrual periods since menarche and frequent nosebleeds, and she bled for 2 days after a tooth extraction 3 years ago. Her father bruises easily.\n\nPlatelet count is 255,000/mm3 and prothrombin time is normal. Activated partial thromboplastin time is slightly prolonged. Von Willebrand factor antigen and von Willebrand factor activity are both reduced to about 35% of normal, and multimer analysis shows all multimer sizes present. A drug given intravenously before the procedure raises her von Willebrand factor and factor VIII levels within 30 to 60 minutes.",
+    "lead": "Which of the following is the mechanism of action of this drug?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Release of stored von Willebrand factor from endothelial cells"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of the conversion of plasminogen to plasmin"
+      },
+      {
+        "id": "C",
+        "text": "Increased hepatic gamma-carboxylation of clotting factors"
+      },
+      {
+        "id": "D",
+        "text": "Replacement of factor VIII from a recombinant source"
+      },
+      {
+        "id": "E",
+        "text": "Stimulation of platelet production through the thrombopoietin receptor"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Desmopressin, a vasopressin V2 receptor agonist, releases von Willebrand factor (and with it factor VIII) from endothelial Weibel-Palade bodies and is the standard preparation for minor procedures in type 1 von Willebrand disease.",
+      "correct": "Lifelong mucocutaneous bleeding (menorrhagia, epistaxis, bleeding after dental work), a dominant family pattern, a normal platelet count, a mildly prolonged aPTT and a proportional reduction of von Willebrand factor antigen and activity with normal multimers define type 1 von Willebrand disease, a partial quantitative deficiency. Desmopressin (DDAVP) acts on endothelial V2 receptors and triggers exocytosis of Weibel-Palade bodies, which store von Willebrand factor. Because von Willebrand factor carries and protects factor VIII, factor VIII levels rise too, within 30 to 60 minutes. It works only when the patient can make functional von Willebrand factor, as in type 1.",
+      "distractors": {
+        "B": "Tranexamic acid and aminocaproic acid block plasminogen activation and are useful adjuncts for mouth and menstrual bleeding in von Willebrand disease, but they do not raise von Willebrand factor or factor VIII levels.",
+        "C": "Vitamin K is the cofactor for gamma-carboxylation of factors II, VII, IX and X and proteins C and S. It corrects warfarin effect or vitamin K deficiency, and it has no effect on von Willebrand factor.",
+        "D": "Recombinant factor VIII treats hemophilia A. It raises factor VIII but not von Willebrand factor, and its effect is immediate on infusion rather than a release of the patient's own stores.",
+        "E": "Thrombopoietin receptor agonists (romiplostim, eltrombopag) raise platelet counts in immune thrombocytopenia. Her platelet count is normal; her problem is platelet adhesion, which depends on von Willebrand factor."
+      },
+      "pearl": "Desmopressin releases the patient's own von Willebrand factor from Weibel-Palade bodies: useful in type 1 von Willebrand disease and mild hemophilia A, useless in type 3, where there is none to release.",
+      "highYield": [
+        "Desmopressin (DDAVP) is a V2 agonist that releases vWF and factor VIII from endothelial Weibel-Palade bodies.",
+        "von Willebrand disease is the most common inherited bleeding disorder; type 1 (partial quantitative deficiency) is the most common type.",
+        "vWF mediates platelet adhesion via GPIb and carries factor VIII, so aPTT may be mildly prolonged.",
+        "Ristocetin-induced platelet aggregation is reduced in von Willebrand disease and in Bernard-Soulier syndrome.",
+        "Desmopressin side effects: hyponatremia from water retention, and tachyphylaxis with repeated doses."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Surface bleeding versus deep bleeding",
+        "meaning": "Platelet-type bleeding (skin, gums, nose, heavy periods, starts at once) means von Willebrand disease or a platelet disorder. Factor-type bleeding (joints, muscles, delayed after injury) means hemophilia or another clotting factor deficiency."
+      }
+    },
+    "refs": [
+      "Review: von Willebrand disease types and treatment",
+      "Review: pharmacology of hemostatic agents"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-009",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pharmacology",
+    "topic": "Dabigatran reversal with idarucizumab",
+    "difficulty": 3,
+    "tags": [
+      "anticoagulation",
+      "reversal-agents"
+    ],
+    "stem": "A 77-year-old man is brought to the emergency department 1 hour after he fell and struck his head. He has atrial fibrillation and takes an oral anticoagulant twice daily that acts by directly inhibiting thrombin; his last dose was 3 hours ago. He is drowsy and has a large right scalp hematoma.\n\nCT of the head shows an acute subdural hematoma with midline shift. Serum creatinine is 1.0 mg/dL (88 µmol/L). The thrombin time is markedly prolonged and the activated partial thromboplastin time is prolonged. Neurosurgery plans urgent evacuation.",
+    "lead": "Which of the following is the specific reversal agent for this patient's anticoagulant?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Andexanet alfa"
+      },
+      {
+        "id": "B",
+        "text": "Fresh frozen plasma"
+      },
+      {
+        "id": "C",
+        "text": "Protamine sulfate"
+      },
+      {
+        "id": "D",
+        "text": "Idarucizumab"
+      },
+      {
+        "id": "E",
+        "text": "Vitamin K (phytonadione)"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Dabigatran, the oral direct thrombin inhibitor, is reversed specifically by idarucizumab, a humanized monoclonal antibody fragment that binds dabigatran with very high affinity.",
+      "correct": "An oral twice-daily anticoagulant that directly inhibits thrombin is dabigatran. The very prolonged thrombin time confirms a thrombin inhibitor effect. With a life-threatening intracranial bleed and planned surgery, its effect must be reversed at once. Idarucizumab is a humanized monoclonal antibody Fab fragment that binds free and thrombin-bound dabigatran with an affinity far greater than thrombin's, neutralizing it within minutes. Dabigatran is mainly renally cleared and can also be removed by hemodialysis, but idarucizumab is the specific agent.",
+      "distractors": {
+        "A": "Andexanet alfa is a modified, catalytically inactive factor Xa that acts as a decoy to bind factor Xa inhibitors such as apixaban and rivaroxaban. It does not bind a direct thrombin inhibitor.",
+        "B": "Fresh frozen plasma replaces clotting factors, but dabigatran in the circulation inhibits the thrombin generated from them, so plasma is ineffective as a reversal for direct thrombin inhibitors.",
+        "C": "Protamine is a positively charged protein that binds negatively charged heparin, fully reversing unfractionated heparin and partially reversing low-molecular-weight heparin. It has no effect on dabigatran.",
+        "E": "Vitamin K restores gamma-carboxylation of factors II, VII, IX and X and reverses warfarin over hours (given with four-factor prothrombin complex concentrate for urgent reversal). Dabigatran does not act through vitamin K."
+      },
+      "pearl": "Match the antidote to the target: dabigatran (thrombin) -> idarucizumab; apixaban and rivaroxaban (factor Xa) -> andexanet alfa; heparin -> protamine; warfarin -> vitamin K plus prothrombin complex concentrate.",
+      "highYield": [
+        "Dabigatran: oral direct thrombin inhibitor (prodrug dabigatran etexilate), cleared mainly by the kidneys.",
+        "Idarucizumab: humanized antibody fragment that binds dabigatran and reverses it within minutes.",
+        "Andexanet alfa: inactive decoy factor Xa that binds apixaban and rivaroxaban.",
+        "Dabigatran prolongs the thrombin time markedly; a normal thrombin time essentially excludes a meaningful dabigatran effect.",
+        "Unlike apixaban and rivaroxaban, dabigatran has low protein binding, so hemodialysis can remove it."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Read the drug name: -gatran thrombin, -xaban Xa",
+        "meaning": "Drugs ending in -gatran (dabigatran) block thrombin and are reversed by idarucizumab, an antibody fragment. Drugs ending in -xaban (apixaban, rivaroxaban) block factor Xa and are reversed by andexanet alfa, a decoy Xa."
+      }
+    },
+    "refs": [
+      "Review: direct oral anticoagulants and their reversal agents"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-010",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "immunology",
+    "topic": "Acute hemolytic transfusion reaction: ABO incompatibility",
+    "difficulty": 1,
+    "tags": [
+      "transfusion",
+      "hypersensitivity",
+      "patient-safety"
+    ],
+    "stem": "A 54-year-old woman is on the surgical ward after a hysterectomy complicated by blood loss. Fifteen minutes into a transfusion of packed red blood cells, she develops chills, a temperature of 39.0°C (102.2°F), pain in her lower back and flanks, and a sense of impending doom. Her blood pressure falls from 128/76 mm Hg to 84/50 mm Hg. Her urine becomes red.\n\nThe transfusion is stopped. A direct antiglobulin test on a new blood sample is positive. Review shows that the unit was intended for another patient; she is blood group O and the unit was group A.",
+    "lead": "Which of the following best describes the mechanism of this reaction?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Anti-IgA antibodies reacting with IgA in the donor plasma"
+      },
+      {
+        "id": "B",
+        "text": "Donor antibodies against recipient leukocyte antigens activating neutrophils in the lungs"
+      },
+      {
+        "id": "C",
+        "text": "Preformed recipient IgM anti-A antibodies fixing complement on donor red cells"
+      },
+      {
+        "id": "D",
+        "text": "Cytokines released by donor leukocytes during storage of the unit"
+      },
+      {
+        "id": "E",
+        "text": "Recipient IgG antibodies to a minor red cell antigen formed after a prior transfusion"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "An ABO-incompatible transfusion causes an acute intravascular hemolytic reaction: the recipient's preformed IgM isohemagglutinins bind donor red cells and activate complement (a type II hypersensitivity reaction).",
+      "correct": "A group O recipient has naturally occurring anti-A and anti-B antibodies, mostly IgM, made in response to similar carbohydrate antigens on gut bacteria. When group A red cells are infused, IgM binds the A antigen and strongly activates the classical complement pathway, and the membrane attack complex lyses the cells within the circulation. Free hemoglobin causes red urine, and complement fragments and cytokines cause fever, hypotension, flank pain and sometimes disseminated intravascular coagulation and acute kidney injury. The positive direct antiglobulin test shows antibody or complement on the remaining donor cells. Most such reactions result from identification errors.",
+      "distractors": {
+        "A": "Anaphylaxis from anti-IgA antibodies occurs in IgA-deficient recipients within minutes, with urticaria, bronchospasm, angioedema and hypotension, but without fever, hemolysis, red urine or a positive direct antiglobulin test.",
+        "B": "This describes transfusion-related acute lung injury (TRALI): hypoxemia and noncardiogenic pulmonary edema within 6 hours. It does not cause hemoglobinuria or a positive direct antiglobulin test.",
+        "D": "Cytokines from donor leukocytes cause febrile nonhemolytic transfusion reactions: fever and chills without hemolysis or hypotension, prevented by leukoreduction.",
+        "E": "Recipient IgG alloantibodies to minor antigens (such as Kidd or Rh) cause delayed hemolytic reactions 3 to 10 days later, with extravascular hemolysis, falling hemoglobin and jaundice rather than immediate red urine and shock."
+      },
+      "pearl": "Fever, flank pain, hypotension and red urine within minutes of a transfusion is ABO incompatibility until proven otherwise: stop the transfusion immediately and check the patient's identity and the unit.",
+      "imgNote": "U.S. hospitals require two-person (or electronic) bedside verification of patient identity against the unit before every transfusion, because wrong-patient errors cause most ABO-incompatible reactions.",
+      "highYield": [
+        "ABO isohemagglutinins are mainly IgM, appear in the first months of life, and fix complement strongly.",
+        "Acute hemolytic reaction is type II hypersensitivity with intravascular hemolysis: hemoglobinuria, low haptoglobin, high LDH.",
+        "Group O individuals have anti-A and anti-B; group AB individuals have neither (universal plasma donors).",
+        "Delayed hemolytic reaction: IgG to minor antigens, days later, extravascular hemolysis and jaundice.",
+        "Febrile nonhemolytic reaction (donor leukocyte cytokines) is the most common reaction and is reduced by leukoreduction."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Minutes and red urine versus days and jaundice",
+        "meaning": "Reaction within minutes with red urine and shock: ABO mismatch, IgM, complement, intravascular hemolysis. Reaction 3 to 10 days later with falling hemoglobin and jaundice: IgG against a minor antigen, extravascular hemolysis."
+      }
+    },
+    "refs": [
+      "Review: transfusion reactions",
+      "Review: type II hypersensitivity"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-011",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pharmacology",
+    "topic": "Chronic myeloid leukemia: BCR-ABL1 tyrosine kinase inhibition",
+    "difficulty": 1,
+    "tags": [
+      "leukemia",
+      "targeted-therapy",
+      "oncology"
+    ],
+    "stem": "A 52-year-old man comes to the office because of 3 months of fatigue, night sweats and feeling full after small meals. His spleen is palpable 10 cm below the left costal margin.\n\nHemoglobin is 10.8 g/dL (108 g/L), leukocyte count is 146,000/mm3 and platelet count is 510,000/mm3. The blood smear shows neutrophils, metamyelocytes, myelocytes and increased basophils, with 1% blasts. Cytogenetic analysis of the bone marrow shows a translocation between chromosomes 9 and 22.",
+    "lead": "The drug most appropriate for long-term control of his disease acts by which of the following mechanisms?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Binding CD20 on B lymphocytes"
+      },
+      {
+        "id": "B",
+        "text": "Inducing differentiation through the retinoic acid receptor"
+      },
+      {
+        "id": "C",
+        "text": "Inhibiting the proteasome"
+      },
+      {
+        "id": "D",
+        "text": "Inhibiting ribonucleotide reductase"
+      },
+      {
+        "id": "E",
+        "text": "Inhibiting a constitutively active tyrosine kinase"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Chronic myeloid leukemia is driven by the BCR-ABL1 fusion protein, a constitutively active tyrosine kinase; tyrosine kinase inhibitors such as imatinib block its ATP-binding site and are the standard long-term treatment.",
+      "correct": "Marked leukocytosis with the full range of maturing granulocytes, basophilia, few blasts, thrombocytosis and massive splenomegaly are chronic-phase chronic myeloid leukemia. The t(9;22) translocation (the Philadelphia chromosome) fuses BCR on chromosome 22 with ABL1 on chromosome 9. The fusion protein is a tyrosine kinase that is always switched on, driving proliferation and resisting apoptosis. Imatinib, and the later agents dasatinib and nilotinib, occupy the ATP-binding pocket of the kinase and stop signaling, producing durable remissions in most patients.",
+      "distractors": {
+        "A": "Rituximab, an anti-CD20 antibody, treats B-cell neoplasms such as chronic lymphocytic leukemia and many non-Hodgkin lymphomas. CML is a myeloid neoplasm, and its cells do not express CD20.",
+        "B": "All-trans retinoic acid induces differentiation of promyelocytes in acute promyelocytic leukemia with t(15;17), which presents with many blasts and coagulopathy rather than chronic-phase CML.",
+        "C": "Proteasome inhibitors such as bortezomib treat multiple myeloma, in which plasma cells make large amounts of immunoglobulin and depend on protein disposal.",
+        "D": "Hydroxyurea inhibits ribonucleotide reductase and may be used briefly to lower a very high white count while CML is being confirmed, but it does not target BCR-ABL1 or control the disease long term."
+      },
+      "pearl": "Philadelphia chromosome t(9;22) -> BCR-ABL1 tyrosine kinase -> imatinib or another tyrosine kinase inhibitor; drugs ending in -tinib are tyrosine kinase inhibitors.",
+      "highYield": [
+        "CML: t(9;22) Philadelphia chromosome creates the BCR-ABL1 fusion tyrosine kinase.",
+        "Chronic phase: leukocytosis with all stages of granulocytes, basophilia, splenomegaly, few blasts.",
+        "Imatinib competes with ATP at the BCR-ABL1 kinase; the T315I mutation confers resistance to most older inhibitors.",
+        "CML can progress to blast crisis, which resembles acute leukemia (myeloid or lymphoid).",
+        "A leukemoid reaction (infection) has high leukocyte alkaline phosphatase and no BCR-ABL1; CML has low leukocyte alkaline phosphatase."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "9 + 22 = Philadelphia; -tinib turns off the kinase",
+        "meaning": "Chromosomes 9 and 22 swap pieces to form the Philadelphia chromosome and the always-on BCR-ABL1 kinase. Drug names ending in -tinib (imatinib, dasatinib, nilotinib) are tyrosine kinase inhibitors that switch it off."
+      }
+    },
+    "refs": [
+      "Review: chronic myeloid leukemia",
+      "Review: targeted cancer therapies"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-012",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pathology",
+    "topic": "Chronic lymphocytic leukemia: immunophenotype",
+    "difficulty": 2,
+    "tags": [
+      "leukemia",
+      "flow-cytometry",
+      "oncology"
+    ],
+    "stem": "A 71-year-old man comes to the office for a routine visit. He feels well. He has small, painless, rubbery lymph nodes in both sides of the neck and both axillae, and the spleen tip is palpable.\n\nHemoglobin is 13.2 g/dL (132 g/L), leukocyte count is 46,000/mm3 with 86% lymphocytes, and platelet count is 182,000/mm3. The blood smear shows many small, mature-appearing lymphocytes with dense, clumped chromatin and scant cytoplasm, and many smudged, ruptured cells.",
+    "lead": "Flow cytometry of his blood lymphocytes would most likely show which of the following immunophenotypes?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "CD3+, CD4+, CD25+"
+      },
+      {
+        "id": "B",
+        "text": "CD5+, CD19+, CD23+"
+      },
+      {
+        "id": "C",
+        "text": "CD5+, CD19+, CD23-, cyclin D1+"
+      },
+      {
+        "id": "D",
+        "text": "CD10+, CD19+, TdT+"
+      },
+      {
+        "id": "E",
+        "text": "CD11c+, CD19+, CD103+"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Chronic lymphocytic leukemia is a clonal proliferation of mature B cells that characteristically coexpress the T-cell antigen CD5 and CD23, with weak surface immunoglobulin and CD20.",
+      "correct": "An older adult with an incidental absolute lymphocytosis of small, mature-looking lymphocytes, smudge cells (fragile cells crushed during smear preparation), painless generalized lymphadenopathy and mild splenomegaly has chronic lymphocytic leukemia (CLL), the most common leukemia of adults in Western countries. The neoplastic cells are B cells (CD19+, CD20 dim) that also express CD5, normally a T-cell marker, and CD23. This CD5+ CD23+ pattern separates CLL from other small B-cell neoplasms. When the disease is mainly in lymph nodes, the same disease is called small lymphocytic lymphoma.",
+      "distractors": {
+        "A": "CD4+ CD25+ T cells are typical of adult T-cell leukemia-lymphoma, associated with HTLV-1, which causes flower-shaped lymphocytes, skin lesions and hypercalcemia.",
+        "C": "CD5+ B cells that are CD23-negative and express cyclin D1 are mantle cell lymphoma, caused by t(11;14). It also affects older men but is more aggressive.",
+        "D": "CD10+ TdT+ B cells are lymphoblasts of B-cell acute lymphoblastic leukemia, the most common childhood cancer, which presents with cytopenias and blasts, not mature lymphocytes.",
+        "E": "CD11c+ CD103+ B cells are hairy cell leukemia, which presents with pancytopenia, massive splenomegaly, cells with hairlike projections and usually a dry marrow tap, not lymphocytosis with smudge cells."
+      },
+      "pearl": "Small mature lymphocytes with smudge cells in an older adult that are CD5+ and CD23+ B cells = CLL; CD5+ but CD23- with cyclin D1 = mantle cell lymphoma.",
+      "highYield": [
+        "CLL: mature B cells that are CD19+, CD20 dim, CD5+ and CD23+; smudge cells on the smear.",
+        "Most common adult leukemia in Western countries; often found incidentally on a routine blood count.",
+        "Complications: warm autoimmune hemolytic anemia, immune thrombocytopenia, hypogammaglobulinemia with infections.",
+        "Richter transformation: CLL becomes an aggressive diffuse large B-cell lymphoma (rapid node growth, B symptoms).",
+        "Hairy cell leukemia is CD11c+, CD103+ and annexin A1 positive, with a BRAF V600E mutation."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "CLL is 5 and 23; mantle is 5 without 23",
+        "meaning": "Both CLL and mantle cell lymphoma are CD5+ B-cell neoplasms. CLL is CD23+ and indolent, with smudge cells; mantle cell lymphoma is CD23-negative, expresses cyclin D1 from t(11;14), and behaves more aggressively."
+      }
+    },
+    "refs": [
+      "Review: chronic lymphocytic leukemia",
+      "Review: immunophenotyping of B-cell neoplasms"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-013",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pathology",
+    "topic": "Classic Hodgkin lymphoma: Reed-Sternberg cell markers",
+    "difficulty": 1,
+    "tags": [
+      "lymphoma",
+      "oncology"
+    ],
+    "stem": "A 23-year-old woman comes to the office because of a painless lump in the left side of her neck for 2 months. She has had drenching night sweats and has lost 5 kg (11 lb). There is a firm, nontender 3-cm left supraclavicular lymph node. Chest radiograph shows an anterior mediastinal mass.\n\nExcisional biopsy of the node shows bands of collagen dividing the node into nodules. There are scattered large cells with two mirror-image nuclei, each with a large eosinophilic nucleolus, and large cells sitting in clear spaces, in a background of small lymphocytes, eosinophils and histiocytes.",
+    "lead": "Which of the following immunophenotypes is most characteristic of the large neoplastic cells?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "CD3+, CD4+, CD8-"
+      },
+      {
+        "id": "B",
+        "text": "CD10+, BCL6+, CD20+"
+      },
+      {
+        "id": "C",
+        "text": "CD5+, CD19+, CD23+"
+      },
+      {
+        "id": "D",
+        "text": "CD15+, CD30+, CD45-"
+      },
+      {
+        "id": "E",
+        "text": "CD20+, CD45+, CD15-, CD30-"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "In classic Hodgkin lymphoma, the neoplastic Reed-Sternberg cells and their variants are CD15+ and CD30+ and usually lack CD45 and most B-cell markers, even though they arise from germinal center B cells.",
+      "correct": "A young woman with painless supraclavicular lymphadenopathy, B symptoms (night sweats, weight loss) and an anterior mediastinal mass, whose node shows collagen bands, binucleate cells with owl-eye nucleoli (Reed-Sternberg cells) and lacunar cells in a reactive background, has nodular sclerosis classic Hodgkin lymphoma, the most common subtype. Reed-Sternberg cells are a small minority of the tumor; the background cells are reactive, recruited by cytokines the tumor cells secrete. These cells are derived from germinal center B cells but have lost most of their B-cell program: they express CD15 and CD30 and are typically negative for CD45 (leukocyte common antigen).",
+      "distractors": {
+        "A": "CD4+ T cells make up much of the reactive background in Hodgkin lymphoma and are also the neoplastic cells in mycosis fungoides and adult T-cell leukemia-lymphoma, but not the large neoplastic cells here.",
+        "B": "CD10+ BCL6+ B cells are germinal center-type B cells, the phenotype of follicular lymphoma and Burkitt lymphoma, which lack Reed-Sternberg cells.",
+        "C": "CD5+ CD23+ B cells are chronic lymphocytic leukemia and small lymphocytic lymphoma, a disease of older adults with small mature lymphocytes.",
+        "E": "CD20+ CD45+ large cells that lack CD15 and CD30 are the popcorn (lymphocyte-predominant) cells of nodular lymphocyte-predominant Hodgkin lymphoma, which lacks the collagen bands and lacunar cells described here."
+      },
+      "pearl": "Reed-Sternberg cells: binucleate owl-eye cells that are CD15+ and CD30+ and CD45-negative; nodular sclerosis (collagen bands, lacunar cells, mediastinal mass in a young woman) is the most common type.",
+      "highYield": [
+        "Classic Hodgkin lymphoma: Reed-Sternberg cells are CD15+ and CD30+, CD45-negative, derived from germinal center B cells.",
+        "Neoplastic cells are a minority; most of the mass is reactive lymphocytes, eosinophils, histiocytes and plasma cells.",
+        "Nodular sclerosis: most common subtype, young women, mediastinal mass, collagen bands, lacunar cells.",
+        "Mixed cellularity subtype is most often associated with EBV infection.",
+        "Hodgkin lymphoma spreads to contiguous node groups, unlike most non-Hodgkin lymphomas."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Hodgkin is 15 and 30",
+        "meaning": "Classic Reed-Sternberg cells express CD15 and CD30 (one number doubled from the other) and lack CD45. The lymphocyte-predominant variant flips this: CD20 and CD45 positive, CD15 and CD30 negative."
+      }
+    },
+    "refs": [
+      "Review: Hodgkin lymphoma subtypes",
+      "Review: lymph node pathology"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-014",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pharmacology",
+    "topic": "Tumor lysis syndrome: rasburicase mechanism",
+    "difficulty": 3,
+    "tags": [
+      "oncology",
+      "lymphoma",
+      "pediatrics",
+      "electrolytes"
+    ],
+    "stem": "A 9-year-old boy is on the pediatric oncology ward 36 hours after starting chemotherapy for Burkitt lymphoma, which presented as a large abdominal mass. His urine output has fallen over the past 8 hours, and he has had muscle cramps. He is receiving intravenous fluids. Glucose-6-phosphate dehydrogenase activity measured before treatment was normal.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": [
+        "Test",
+        "Before chemotherapy",
+        "Now"
+      ],
+      "rows": [
+        [
+          "Potassium",
+          "4.3 mEq/L",
+          "6.2 mEq/L"
+        ],
+        [
+          "Phosphate",
+          "4.9 mg/dL (1.58 mmol/L)",
+          "9.0 mg/dL (2.91 mmol/L)"
+        ],
+        [
+          "Calcium",
+          "9.4 mg/dL (2.35 mmol/L)",
+          "6.9 mg/dL (1.72 mmol/L)"
+        ],
+        [
+          "Uric acid",
+          "8.1 mg/dL (482 µmol/L)",
+          "14.8 mg/dL (880 µmol/L)"
+        ],
+        [
+          "Creatinine",
+          "0.5 mg/dL (44 µmol/L)",
+          "1.4 mg/dL (124 µmol/L)"
+        ]
+      ]
+    },
+    "lead": "A drug is given to rapidly lower the uric acid that is already in his blood. Which of the following is its mechanism of action?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Enzymatic oxidation of uric acid to allantoin"
+      },
+      {
+        "id": "B",
+        "text": "Inhibition of xanthine oxidase"
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of uric acid reabsorption in the proximal tubule"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of microtubule polymerization in neutrophils"
+      },
+      {
+        "id": "E",
+        "text": "Alkalinization of the urine to dissolve urate crystals"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Rasburicase, a recombinant urate oxidase, converts existing uric acid to the much more soluble allantoin and lowers serum uric acid within hours in tumor lysis syndrome; it is contraindicated in G6PD deficiency.",
+      "correct": "Hyperkalemia, hyperphosphatemia, secondary hypocalcemia (calcium binds the excess phosphate), hyperuricemia and rising creatinine soon after chemotherapy for a rapidly dividing tumor such as Burkitt lymphoma are tumor lysis syndrome. Nucleic acids from lysed cells are broken down to purines and then to uric acid, which crystallizes in the acidic renal tubules. Humans lack urate oxidase, but rasburicase, a recombinant form of this enzyme, oxidizes uric acid already present to allantoin, which is far more soluble and easily excreted. The reaction generates hydrogen peroxide, which is why normal G6PD activity had to be confirmed first.",
+      "distractors": {
+        "B": "Allopurinol (and febuxostat) inhibit xanthine oxidase and prevent new uric acid from forming, so they are used to prevent tumor lysis. They do not remove uric acid that is already present, so they lower a high level slowly.",
+        "C": "Probenecid inhibits urate reabsorption by URAT1 and increases urinary uric acid. In tumor lysis this would raise the tubular uric acid load and worsen crystal nephropathy.",
+        "D": "Colchicine inhibits microtubule polymerization in neutrophils and treats acute gout inflammation. It does not lower serum uric acid.",
+        "E": "Urine alkalinization with sodium bicarbonate is not routinely recommended in current tumor lysis guidance: it adds little to urate removal and promotes calcium phosphate precipitation in the kidney when phosphate is high."
+      },
+      "pearl": "Allopurinol prevents new uric acid; rasburicase destroys uric acid already formed. Check G6PD before rasburicase, because it can cause hemolysis and methemoglobinemia.",
+      "highYield": [
+        "Tumor lysis syndrome: high potassium, high phosphate, high uric acid, low calcium and acute kidney injury.",
+        "Highest risk: Burkitt lymphoma, acute lymphoblastic leukemia and other bulky, rapidly dividing tumors.",
+        "Rasburicase is recombinant urate oxidase: uric acid -> allantoin (soluble) plus hydrogen peroxide.",
+        "Rasburicase is contraindicated in G6PD deficiency (hemolysis, methemoglobinemia).",
+        "Prevention: vigorous intravenous hydration plus allopurinol, or rasburicase in high-risk patients."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Turn off the tap versus drain the tub",
+        "meaning": "Allopurinol turns off the tap: it blocks xanthine oxidase so no new uric acid is made. Rasburicase drains the tub: it destroys the uric acid already in the blood by converting it to allantoin."
+      }
+    },
+    "refs": [
+      "Review: tumor lysis syndrome",
+      "Review: drugs that lower uric acid"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-015",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pathology",
+    "topic": "Multiple myeloma: RANKL-mediated lytic bone lesions",
+    "difficulty": 2,
+    "tags": [
+      "plasma-cell-disorders",
+      "hypercalcemia",
+      "oncology"
+    ],
+    "stem": "A 66-year-old man comes to the office because of 3 months of low back pain, fatigue and increased thirst. He has a tender lower thoracic spine.\n\nHemoglobin is 9.3 g/dL (93 g/L), serum calcium is 12.0 mg/dL (3.0 mmol/L), creatinine is 2.1 mg/dL (186 µmol/L), total protein is 9.8 g/dL and albumin is 3.3 g/dL. Alkaline phosphatase is normal. Serum protein electrophoresis shows a narrow spike in the gamma region. Radiographs show multiple sharply defined round lytic lesions in the skull and a compression fracture of T11. Bone marrow biopsy shows 40% clonal plasma cells.",
+    "lead": "Which of the following best explains his bone lesions?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Production of bone matrix by malignant osteoblasts"
+      },
+      {
+        "id": "B",
+        "text": "Secretion of parathyroid hormone by the tumor cells"
+      },
+      {
+        "id": "C",
+        "text": "Increased RANK ligand signaling that activates osteoclasts"
+      },
+      {
+        "id": "D",
+        "text": "Conversion of vitamin D to calcitriol by the tumor cells"
+      },
+      {
+        "id": "E",
+        "text": "Metastatic deposits of prostatic adenocarcinoma"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "In multiple myeloma, plasma cells increase RANK ligand (RANKL) signaling in the marrow microenvironment and suppress osteoblasts, causing purely lytic bone lesions, fractures and hypercalcemia.",
+      "correct": "Anemia, hypercalcemia, renal insufficiency, lytic bone lesions, a monoclonal gamma spike with a high protein gap and clonal plasma cells in the marrow are multiple myeloma. Myeloma cells and the marrow stromal cells they stimulate increase expression of RANKL and decrease its decoy receptor osteoprotegerin. RANKL binds RANK on osteoclast precursors and drives their maturation and activation; myeloma cells also secrete factors such as MIP-1-alpha and IL-6 that support osteoclasts. At the same time, myeloma cells suppress osteoblasts (for example through DKK1), so no new bone forms. This is why the lesions are punched out, alkaline phosphatase is normal and bone scans are often negative.",
+      "distractors": {
+        "A": "Malignant osteoblasts producing osteoid define osteosarcoma, a tumor of adolescents near the knee with a sunburst periosteal reaction, not multiple lytic skull lesions with a monoclonal protein.",
+        "B": "True ectopic PTH secretion by tumors is very rare. Malignancy-associated humoral hypercalcemia is usually caused by PTH-related peptide from squamous cell or renal carcinomas, without lytic skull lesions or a monoclonal spike.",
+        "D": "Tumor production of calcitriol (1-alpha-hydroxylase activity) causes hypercalcemia in some lymphomas and in granulomatous diseases such as sarcoidosis; it raises calcium by gut absorption, not by punched-out lesions.",
+        "E": "Prostate cancer metastases to bone are typically osteoblastic (sclerotic), with raised alkaline phosphatase and a positive bone scan, not purely lytic lesions with a monoclonal spike."
+      },
+      "pearl": "Myeloma bone disease is pure osteoclast activation (RANKL up, osteoprotegerin down) with osteoblast suppression: punched-out lesions, normal alkaline phosphatase, cold bone scan.",
+      "highYield": [
+        "Multiple myeloma features: hypercalcemia, renal insufficiency, anemia and lytic bone lesions (CRAB).",
+        "Bone loss: RANKL up and osteoprotegerin down -> osteoclast activation; DKK1 suppresses osteoblasts.",
+        "Alkaline phosphatase is usually normal and bone scan may be negative; use a skeletal survey or low-dose whole-body CT.",
+        "Kidney injury: light chain (Bence Jones) cast nephropathy, hypercalcemia and AL amyloidosis.",
+        "Smear shows rouleaux (red cells stacked like coins) due to high serum protein."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "CRAB",
+        "meaning": [
+          "Calcium elevated",
+          "Renal insufficiency",
+          "Anemia",
+          "Bone lesions (lytic)"
+        ],
+        "note": "These end-organ features help separate myeloma from monoclonal gammopathy of undetermined significance."
+      }
+    },
+    "refs": [
+      "Review: multiple myeloma and plasma cell disorders",
+      "Review: RANK-RANKL-osteoprotegerin signaling"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-016",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "biochem-genetics",
+    "topic": "Polycythemia vera: JAK2 V617F mutation",
+    "difficulty": 2,
+    "tags": [
+      "myeloproliferative",
+      "genetics",
+      "oncology"
+    ],
+    "stem": "A 58-year-old man comes to the office because of 6 months of headaches and intense itching after hot showers. He does not smoke and has no lung or heart disease. His face is ruddy and the spleen is palpable 4 cm below the left costal margin. Oxygen saturation is 98% on room air.\n\nHemoglobin is 19.8 g/dL (198 g/L), hematocrit is 60%, leukocyte count is 13,200/mm3 and platelet count is 540,000/mm3. Serum erythropoietin concentration is below the reference range. Abdominal ultrasonography shows splenomegaly and normal kidneys.",
+    "lead": "Which of the following is the most likely underlying molecular abnormality?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "BCR-ABL1 fusion gene from t(9;22)"
+      },
+      {
+        "id": "B",
+        "text": "Germline loss of function of the VHL gene"
+      },
+      {
+        "id": "C",
+        "text": "Hypoxia-driven increase in erythropoietin gene transcription"
+      },
+      {
+        "id": "D",
+        "text": "Mutation in the calreticulin (CALR) gene"
+      },
+      {
+        "id": "E",
+        "text": "Activating point mutation in the JAK2 gene"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Polycythemia vera is a myeloproliferative neoplasm in which an acquired activating JAK2 V617F mutation (present in about 95% of cases) lets erythroid precursors grow without erythropoietin, so serum erythropoietin is low.",
+      "correct": "An elevated hemoglobin with leukocytosis, thrombocytosis, splenomegaly, aquagenic pruritus (itching after warm water, from mast cell and basophil histamine release) and plethora, with normal oxygen saturation and a low serum erythropoietin, is polycythemia vera. JAK2 is the tyrosine kinase that transmits signals from the erythropoietin receptor (and the thrombopoietin and G-CSF receptors). The V617F substitution disrupts the kinase's autoinhibitory pseudokinase domain, so JAK2-STAT signaling is on without hormone. Cells proliferate independently of erythropoietin, and the high red cell mass suppresses the kidney's erythropoietin production.",
+      "distractors": {
+        "A": "BCR-ABL1 defines chronic myeloid leukemia, which causes marked leukocytosis with immature granulocytes and basophilia; a markedly raised red cell mass with low erythropoietin and only mild leukocytosis is not its pattern.",
+        "B": "Germline VHL mutations cause von Hippel-Lindau disease; renal cell carcinoma or hemangioblastoma can secrete erythropoietin, causing secondary polycythemia with a high (not low) erythropoietin, and his kidneys are normal.",
+        "C": "Hypoxia (lung disease, smoking, high altitude, sleep apnea) increases erythropoietin through HIF stabilization, causing secondary polycythemia with a high erythropoietin and usually no splenomegaly, leukocytosis or thrombocytosis.",
+        "D": "CALR mutations occur in many JAK2-negative cases of essential thrombocythemia and primary myelofibrosis but are not a cause of polycythemia vera."
+      },
+      "pearl": "High hemoglobin with low erythropoietin = primary polycythemia (polycythemia vera, JAK2); high hemoglobin with high erythropoietin = secondary polycythemia (hypoxia or an erythropoietin-secreting tumor).",
+      "highYield": [
+        "Polycythemia vera: acquired JAK2 V617F mutation in about 95% of cases; serum erythropoietin is low.",
+        "Clues: aquagenic pruritus, plethora, splenomegaly, erythromelalgia, often raised white cells and platelets.",
+        "Major complication is thrombosis, including unusual sites such as the hepatic veins (Budd-Chiari syndrome).",
+        "Treatment: phlebotomy to a target hematocrit, low-dose aspirin, hydroxyurea for high-risk patients; ruxolitinib inhibits JAK1/2.",
+        "JAK2 mutations also occur in roughly 50 to 60% of essential thrombocythemia and primary myelofibrosis."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "EPO low: the marrow is the problem; EPO high: the body is asking",
+        "meaning": "In polycythemia vera the marrow makes red cells on its own (JAK2 always on), so the kidney stops making erythropoietin. In secondary polycythemia the body is asking for more red cells because of hypoxia or a tumor, so erythropoietin is high."
+      }
+    },
+    "refs": [
+      "Review: myeloproliferative neoplasms",
+      "Review: JAK-STAT signaling"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-017",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "biochem-genetics",
+    "topic": "Adenosine deaminase deficiency SCID: dATP toxicity",
+    "difficulty": 2,
+    "tags": [
+      "immunodeficiency",
+      "purine-metabolism",
+      "pediatrics"
+    ],
+    "stem": "A 5-month-old girl is admitted to the hospital with fever, tachypnea and hypoxemia. She has had oral thrush since 6 weeks of age despite treatment, chronic watery diarrhea and poor weight gain. Her parents are first cousins.\n\nShe is below the 3rd percentile for weight. Chest radiograph shows diffuse bilateral interstitial infiltrates and no thymic shadow. Bronchoalveolar lavage shows Pneumocystis jirovecii. The absolute lymphocyte count is 280/mm3, with very low numbers of T cells, B cells and natural killer cells. Serum immunoglobulins are very low.",
+    "lead": "Accumulation of which of the following in her lymphocytes is the most likely cause of her immunodeficiency?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Deoxyguanosine triphosphate"
+      },
+      {
+        "id": "B",
+        "text": "Deoxyadenosine triphosphate"
+      },
+      {
+        "id": "C",
+        "text": "Galactose 1-phosphate"
+      },
+      {
+        "id": "D",
+        "text": "Orotic acid"
+      },
+      {
+        "id": "E",
+        "text": "Uric acid"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Adenosine deaminase deficiency, an autosomal recessive cause of severe combined immunodeficiency, leads to accumulation of deoxyadenosine and dATP, which inhibits ribonucleotide reductase and kills developing lymphocytes.",
+      "correct": "Opportunistic infection (Pneumocystis pneumonia), persistent thrush, chronic diarrhea and failure to thrive in early infancy, absent thymic shadow and profound lymphopenia affecting T, B and NK cells indicate severe combined immunodeficiency (SCID); parental consanguinity suggests an autosomal recessive form. Adenosine deaminase (ADA) converts adenosine and deoxyadenosine to inosine and deoxyinosine in the purine salvage pathway. Without it, deoxyadenosine is phosphorylated to deoxyadenosine triphosphate (dATP), which builds up in lymphocytes. dATP inhibits ribonucleotide reductase, starving the cells of the other deoxynucleotides needed for DNA synthesis, and deoxyadenosine also triggers apoptosis, so lymphocyte precursors die.",
+      "distractors": {
+        "A": "Deoxyguanosine triphosphate accumulates in purine nucleoside phosphorylase deficiency, which mainly depletes T cells while B and NK cell numbers are relatively preserved, and often causes neurologic problems and low uric acid.",
+        "C": "Galactose 1-phosphate accumulates in classic galactosemia (GALT deficiency), causing vomiting, jaundice, hepatomegaly, cataracts and E. coli sepsis in newborns fed milk, not lymphopenia with Pneumocystis pneumonia.",
+        "D": "Orotic acid accumulates in hereditary orotic aciduria (UMP synthase deficiency), with megaloblastic anemia unresponsive to B12 and folate, and in ornithine transcarbamylase deficiency, with hyperammonemia.",
+        "E": "Uric acid overproduction occurs in Lesch-Nyhan syndrome (HGPRT deficiency) with self-injury, dystonia and gout; it does not cause immunodeficiency."
+      },
+      "pearl": "ADA deficiency: dATP builds up and blocks ribonucleotide reductase, so the most rapidly dividing cells, lymphocytes, cannot make DNA: T, B and NK cells are all absent.",
+      "imgNote": "U.S. states screen all newborns for SCID by measuring T-cell receptor excision circles (TRECs) in the dried blood spot; very low TRECs prompt urgent evaluation before infections begin.",
+      "highYield": [
+        "ADA deficiency: autosomal recessive SCID; dATP accumulates and inhibits ribonucleotide reductase.",
+        "The most common form of SCID is X-linked, caused by mutations in the common gamma chain (IL2RG) of cytokine receptors.",
+        "SCID clues: thrush, chronic diarrhea, failure to thrive, opportunistic infections, absent thymic shadow, lymphopenia.",
+        "Avoid live vaccines and give only irradiated, CMV-safe blood products to infants with suspected SCID.",
+        "Treatment: hematopoietic stem cell transplantation; ADA deficiency can also be treated with enzyme replacement (PEG-ADA) or gene therapy."
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The jammed DNA factory",
+        "meaning": "Without adenosine deaminase, deoxyadenosine piles up and becomes dATP. dATP jams ribonucleotide reductase, the machine that makes DNA building blocks, so the busiest factories, dividing lymphocytes, shut down and the infant has no T, B or NK cells."
+      }
+    },
+    "refs": [
+      "Review: severe combined immunodeficiency",
+      "Review: purine salvage pathway"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-018",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "immunology",
+    "topic": "Chronic granulomatous disease: NADPH oxidase deficiency",
+    "difficulty": 1,
+    "tags": [
+      "immunodeficiency",
+      "phagocytes",
+      "pediatrics"
+    ],
+    "stem": "A 4-year-old boy is brought to the clinic because of 1 week of fever and right upper quadrant pain. Since infancy he has had recurrent skin abscesses and suppurative cervical lymphadenitis. Last year he was treated for Aspergillus pneumonia. His maternal uncle died of recurrent infections in childhood.\n\nCT of the abdomen shows a liver abscess, and drainage grows Staphylococcus aureus. Neutrophil count is normal. When his neutrophils are stimulated in the laboratory, they do not reduce nitroblue tetrazolium dye.",
+    "lead": "Deficiency of which of the following enzymes is the most likely cause of his condition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Adenosine deaminase"
+      },
+      {
+        "id": "B",
+        "text": "Myeloperoxidase"
+      },
+      {
+        "id": "C",
+        "text": "Superoxide dismutase"
+      },
+      {
+        "id": "D",
+        "text": "NADPH oxidase"
+      },
+      {
+        "id": "E",
+        "text": "Lysozyme"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Chronic granulomatous disease is caused by defective phagocyte NADPH oxidase, which prevents the respiratory burst; patients get recurrent infections with catalase-positive bacteria and fungi such as Staphylococcus aureus and Aspergillus.",
+      "correct": "Recurrent abscesses of skin, lymph nodes and liver, Staphylococcus aureus and Aspergillus infections, a maternal uncle with a similar history (X-linked inheritance) and a negative nitroblue tetrazolium test indicate chronic granulomatous disease. NADPH oxidase on the phagosome membrane transfers electrons from NADPH to oxygen to make superoxide, the start of the respiratory burst that produces hydrogen peroxide and, with myeloperoxidase, hypochlorous acid. Without it, neutrophils ingest microbes but cannot kill them. Catalase-negative organisms release their own hydrogen peroxide into the phagosome and are still killed, but catalase-positive organisms destroy that peroxide and survive, causing abscesses and granulomas. The most common form is X-linked (CYBB gene).",
+      "distractors": {
+        "A": "Adenosine deaminase deficiency causes severe combined immunodeficiency in early infancy with profound lymphopenia and opportunistic infections, not phagocyte killing defects with a normal neutrophil count.",
+        "B": "Myeloperoxidase deficiency is common and usually asymptomatic or causes Candida infections, especially in people with diabetes. The respiratory burst is intact, so the nitroblue tetrazolium test is normal.",
+        "C": "Superoxide dismutase converts superoxide to hydrogen peroxide; an inherited phagocyte deficiency of it is not a recognized cause of recurrent infection, and superoxide production, which the dye test detects, would be normal.",
+        "E": "Lysozyme hydrolyzes bacterial peptidoglycan in secretions and granules; lysozyme deficiency is not a recognized cause of this syndrome and would not affect the nitroblue tetrazolium test."
+      },
+      "pearl": "Recurrent catalase-positive infections (Staphylococcus aureus, Aspergillus, Serratia, Burkholderia cepacia, Nocardia) with an abnormal nitroblue tetrazolium or dihydrorhodamine test = chronic granulomatous disease.",
+      "highYield": [
+        "Chronic granulomatous disease: NADPH oxidase defect -> no respiratory burst -> phagocytes cannot kill.",
+        "Most common form is X-linked (CYBB, gp91phox); autosomal recessive forms also exist.",
+        "Typical organisms are catalase-positive: Staphylococcus aureus, Aspergillus, Serratia, Burkholderia cepacia, Nocardia.",
+        "Screening tests: dihydrorhodamine flow cytometry (abnormal) or nitroblue tetrazolium test (no blue color).",
+        "Prophylaxis: trimethoprim-sulfamethoxazole, itraconazole and interferon-gamma."
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The bugs that bring their own bleach remover",
+        "meaning": "Neutrophils in chronic granulomatous disease have no NADPH oxidase, so they make no bleach of their own and borrow peroxide from the microbes they swallow. Catalase-positive microbes carry a bleach remover, catalase, destroy that peroxide, and survive."
+      }
+    },
+    "refs": [
+      "Review: phagocyte disorders",
+      "Review: the respiratory burst"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-019",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "immunology",
+    "topic": "Antiphospholipid syndrome: anti-beta2-glycoprotein I antibodies",
+    "difficulty": 3,
+    "tags": [
+      "thrombosis",
+      "autoimmunity",
+      "pregnancy"
+    ],
+    "stem": "A 32-year-old woman comes to the office 2 months after treatment was started for an unprovoked deep vein thrombosis of the right leg. A year ago she had a fetal death at 15 weeks' gestation in a pregnancy that had shown normal fetal anatomy. She has no family history of thrombosis.\n\nBefore treatment, her platelet count was 112,000/mm3, prothrombin time was normal and activated partial thromboplastin time (aPTT) was 54 seconds (normal, 25 to 35 seconds). The aPTT did not correct after mixing her plasma 1:1 with normal plasma, and a dilute Russell viper venom time was prolonged and corrected by adding excess phospholipid. The same results are found 12 weeks later.",
+    "lead": "The antibodies responsible for her findings are most likely directed against which of the following?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Beta2-glycoprotein I"
+      },
+      {
+        "id": "B",
+        "text": "Coagulation factor VIII"
+      },
+      {
+        "id": "C",
+        "text": "Double-stranded DNA"
+      },
+      {
+        "id": "D",
+        "text": "Platelet factor 4 complexed with heparin"
+      },
+      {
+        "id": "E",
+        "text": "Platelet glycoprotein IIb/IIIa"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Antiphospholipid syndrome is an autoimmune thrombophilia defined by persistent antibodies against phospholipid-binding proteins, chiefly beta2-glycoprotein I, plus thrombosis or pregnancy morbidity; the lupus anticoagulant prolongs clotting tests in vitro while causing clots in vivo.",
+      "correct": "An unprovoked venous thrombosis plus an unexplained fetal death after 10 weeks, a prolonged aPTT that does not correct with mixing (an inhibitor), a phospholipid-dependent dilute Russell viper venom time and persistence after 12 weeks fulfill the criteria for antiphospholipid syndrome. The antibodies bind phospholipid-protein complexes, mainly beta2-glycoprotein I (and also prothrombin). In the test tube they compete for the phospholipid that clotting reactions need, prolonging the aPTT (the lupus anticoagulant effect). In the body they activate endothelial cells, platelets, monocytes and complement and interfere with natural anticoagulants, causing arterial and venous thrombosis and placental damage. Mild thrombocytopenia is common.",
+      "distractors": {
+        "B": "An acquired factor VIII inhibitor (acquired hemophilia) also prolongs the aPTT and fails to correct on mixing, but it causes sudden large bleeds, not thrombosis and pregnancy loss, and the dilute Russell viper venom time, which activates factor X directly and bypasses factor VIII, would be normal.",
+        "C": "Anti-double-stranded DNA antibodies are specific for systemic lupus erythematosus and are linked to lupus nephritis. Antiphospholipid antibodies often occur in lupus, but anti-dsDNA does not cause thrombosis or a lupus anticoagulant effect.",
+        "D": "Antibodies to PF4-heparin cause heparin-induced thrombocytopenia, which needs heparin exposure in the previous days to weeks. Her thrombocytopenia and prolonged aPTT were present before any treatment.",
+        "E": "Antibodies to GPIIb/IIIa cause immune thrombocytopenia, with bleeding and isolated thrombocytopenia and a normal aPTT."
+      },
+      "pearl": "Lupus anticoagulant is a double misnomer: it is often found without lupus, and it causes clotting in the patient while prolonging the clotting time in the tube.",
+      "highYield": [
+        "Antiphospholipid syndrome: thrombosis (venous or arterial) or pregnancy morbidity plus persistent antiphospholipid antibodies at least 12 weeks apart.",
+        "Laboratory tests: lupus anticoagulant, anticardiolipin and anti-beta2-glycoprotein I antibodies.",
+        "Lupus anticoagulant prolongs the aPTT, does not correct on mixing, and corrects with excess phospholipid.",
+        "May be primary or secondary to SLE; can cause a false-positive nontreponemal syphilis test (VDRL, RPR).",
+        "Long-term anticoagulation is with warfarin; in pregnancy, low-molecular-weight heparin plus low-dose aspirin."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Clots in the patient, slow clotting in the tube",
+        "meaning": "Lupus anticoagulant takes away the phospholipid that the aPTT test needs, so the test tube clots slowly. In the patient the same antibodies activate platelets, endothelium and complement, so the patient forms clots."
+      }
+    },
+    "refs": [
+      "Review: antiphospholipid syndrome",
+      "Review: interpretation of mixing studies"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-020",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "pharmacology",
+    "topic": "Tacrolimus: calcineurin inhibition via FKBP12",
+    "difficulty": 2,
+    "tags": [
+      "transplant",
+      "immunosuppressants"
+    ],
+    "stem": "A 45-year-old man comes to the transplant clinic 3 months after a deceased-donor kidney transplant. He takes three drugs to prevent rejection: a glucocorticoid, mycophenolate mofetil and a third drug whose blood trough level is monitored. Two weeks ago he started taking clarithromycin for sinusitis. He now has a fine tremor of both hands.\n\nHis blood pressure is 154/94 mm Hg. Serum creatinine has risen from 1.2 mg/dL (106 µmol/L) to 1.8 mg/dL (159 µmol/L), potassium is 5.6 mEq/L, and fasting glucose is 168 mg/dL (9.3 mmol/L). The trough level of the third drug is well above the target range. Biopsy of the graft shows no rejection.",
+    "lead": "Which of the following best describes the mechanism of the drug responsible for these findings?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Binds CD25 and blocks the IL-2 receptor"
+      },
+      {
+        "id": "B",
+        "text": "Binds FKBP12 and inhibits mTOR"
+      },
+      {
+        "id": "C",
+        "text": "Binds FKBP12 and inhibits calcineurin"
+      },
+      {
+        "id": "D",
+        "text": "Inhibits inosine monophosphate dehydrogenase"
+      },
+      {
+        "id": "E",
+        "text": "Binds CD80 and CD86 on antigen-presenting cells"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tacrolimus binds FKBP12 (FK506-binding protein) and the complex inhibits calcineurin, blocking NFAT activation and IL-2 transcription in T cells; toxicity includes nephrotoxicity, neurotoxicity (tremor), hyperglycemia, hypertension and hyperkalemia, worsened by CYP3A4 inhibitors.",
+      "correct": "The drug with a monitored trough level whose level rose after clarithromycin (a CYP3A4 inhibitor), producing tremor, a rising creatinine without rejection, hypertension, hyperkalemia and new hyperglycemia, is tacrolimus, the standard calcineurin inhibitor after kidney transplantation. Tacrolimus binds the immunophilin FKBP12, and the complex inhibits calcineurin, a phosphatase. Calcineurin normally dephosphorylates the transcription factor NFAT, allowing it to enter the nucleus and switch on IL-2 and other cytokine genes after T-cell receptor signaling. Blocking it prevents T-cell activation and proliferation. Cyclosporine shares this toxicity profile and the CYP3A4 interaction but reaches calcineurin through a different immunophilin, cyclophilin. Calcineurin inhibitors constrict the afferent arterioles, causing acute nephrotoxicity, and their toxicity is related to the blood level.",
+      "distractors": {
+        "A": "Basiliximab is a monoclonal antibody against CD25, the IL-2 receptor alpha chain, given only as induction at the time of transplant. It is not a maintenance drug with trough monitoring, is not nephrotoxic and is not metabolized by CYP3A4.",
+        "B": "Sirolimus (and everolimus) binds FKBP12 but inhibits mTOR, blocking the T cell's response to IL-2 rather than IL-2 production. It is not significantly nephrotoxic but causes hyperlipidemia, poor wound healing, mouth ulcers and cytopenias.",
+        "D": "Mycophenolate inhibits inosine monophosphate dehydrogenase, blocking de novo guanine synthesis in lymphocytes. Its toxicity is diarrhea and bone marrow suppression, not tremor, hyperkalemia and nephrotoxicity, and its levels are not routinely monitored.",
+        "E": "Belatacept is a CTLA-4-Ig fusion protein that binds CD80 and CD86 and blocks costimulation through CD28. It is given intravenously, is not nephrotoxic and is not affected by clarithromycin."
+      },
+      "pearl": "Calcineurin inhibitors stop IL-2 being made (tacrolimus via FKBP12, cyclosporine via cyclophilin); sirolimus stops T cells responding to IL-2 (FKBP12 then mTOR).",
+      "highYield": [
+        "Tacrolimus: binds FKBP12 -> inhibits calcineurin -> NFAT stays phosphorylated -> no IL-2 transcription.",
+        "Calcineurin inhibitor toxicity: nephrotoxicity, tremor and other neurotoxicity, hypertension, hyperkalemia, hypomagnesemia, hyperglycemia.",
+        "Tacrolimus causes more diabetes; cyclosporine causes more gingival hyperplasia and hirsutism.",
+        "Both are CYP3A4 substrates: macrolides, azole antifungals and grapefruit raise levels; rifampin lowers them.",
+        "Sirolimus binds FKBP12 but inhibits mTOR; it is not nephrotoxic but impairs wound healing and raises lipids."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Stop making IL-2 versus stop hearing IL-2",
+        "meaning": "Tacrolimus and cyclosporine block calcineurin, so the T cell never makes IL-2. Sirolimus blocks mTOR, so the T cell makes IL-2 but cannot respond to it. Tacrolimus and sirolimus share the same binding protein, FKBP12, but hit different targets."
+      }
+    },
+    "refs": [
+      "Review: immunosuppressive drugs in transplantation",
+      "Review: T-cell activation and IL-2 signaling"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-021",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "immunology",
+    "topic": "Conjugate vaccines: T-cell help for polysaccharide antigens",
+    "difficulty": 2,
+    "tags": [
+      "vaccines",
+      "humoral-immunity",
+      "pediatrics"
+    ],
+    "stem": "A 2-month-old girl is brought to the office for a well-child visit. Her mother asks why her daughter is getting a pneumococcal vaccine in which the bacterial capsular polysaccharides are chemically linked to a protein, when the infant's 70-year-old grandfather received a vaccine made of purified capsular polysaccharides alone. The physician explains that infants respond poorly to purified polysaccharides, which produce mainly short-lived IgM and no memory, but respond well to the linked form.",
+    "lead": "Linking the polysaccharide to a carrier protein improves the infant's antibody response mainly by which of the following mechanisms?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Allowing the vaccine organism to replicate in the respiratory mucosa"
+      },
+      {
+        "id": "B",
+        "text": "Cross-linking B-cell receptors without the need for T cells"
+      },
+      {
+        "id": "C",
+        "text": "Presenting the polysaccharide on MHC class I molecules to CD8+ T cells"
+      },
+      {
+        "id": "D",
+        "text": "Activating natural killer cells through Fc receptors"
+      },
+      {
+        "id": "E",
+        "text": "Recruiting CD4+ T-cell help for polysaccharide-specific B cells"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Conjugate vaccines convert a T-cell-independent polysaccharide antigen into a T-cell-dependent one: B cells that recognize the polysaccharide present carrier peptides on MHC class II to CD4+ helper T cells, which drive class switching to IgG, affinity maturation and memory.",
+      "correct": "Pure capsular polysaccharides are T-cell-independent antigens. Their repeating units cross-link B-cell receptors, mainly on marginal zone B cells, which are immature in children younger than about 2 years, and the response is weak, mostly IgM and without memory. In a conjugate vaccine, a B cell whose receptor binds the polysaccharide internalizes the whole conjugate, digests the protein carrier and presents carrier peptides on MHC class II. CD4+ helper T cells specific for these peptides then provide CD40 ligand and cytokines to that B cell, driving germinal center reactions: class switching to IgG, affinity maturation and long-lived memory B cells and plasma cells. The antibodies produced are still against the polysaccharide.",
+      "distractors": {
+        "A": "Mucosal replication with IgA induction is a property of live attenuated vaccines such as oral polio or rotavirus. Conjugate vaccines are inactivated subunit vaccines that cannot replicate.",
+        "B": "Cross-linking B-cell receptors without T-cell help is exactly how the purified polysaccharide vaccine works, and it is why infants respond poorly to it.",
+        "C": "MHC class I presents peptides from proteins made inside cells to CD8+ T cells, which kill infected cells. Polysaccharides are not presented on MHC molecules, and CD8+ T cells do not drive antibody class switching.",
+        "D": "Natural killer cells kill antibody-coated cells through Fc receptors (antibody-dependent cellular cytotoxicity), an effector mechanism that uses antibody after it is made; it does not help produce antibody."
+      },
+      "pearl": "Polysaccharide alone = T-independent, IgM, no memory, poor before age 2; polysaccharide plus protein carrier = T-dependent, IgG, memory, works in infants.",
+      "highYield": [
+        "Polysaccharide antigens are T-cell independent: mainly IgM, no memory, poor response before about age 2 years.",
+        "Conjugation to a protein lets the B cell present carrier peptides on MHC class II and get CD4+ T-cell help (CD40L, cytokines).",
+        "T-cell help gives class switching to IgG, affinity maturation and memory, so boosters work.",
+        "Conjugate vaccines: Haemophilus influenzae type b, pneumococcal conjugate and meningococcal ACWY.",
+        "Conjugate vaccines also reduce nasopharyngeal carriage, protecting unvaccinated people (herd immunity)."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The protein is the passport",
+        "meaning": "Picture the protein carrier as a passport stapled to the sugar. The B cell that grabs the sugar shows the passport (carrier peptide on MHC class II) to a helper T cell, which stamps approval for IgG and memory."
+      }
+    },
+    "refs": [
+      "Review: T-cell-dependent and T-cell-independent antigens",
+      "Review: types of vaccines"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-022",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "microbiology",
+    "topic": "Plasmodium vivax relapse: hypnozoites and primaquine",
+    "difficulty": 2,
+    "tags": [
+      "malaria",
+      "parasites",
+      "travel-medicine"
+    ],
+    "stem": "A 26-year-old man comes to the clinic because of 1 week of fevers, chills and drenching sweats that recur every 2 days. He returned 6 weeks ago from 4 months of volunteer work in rural India and did not take malaria prophylaxis.\n\nHis temperature is 39.4°C (102.9°F) and the spleen tip is palpable. Hemoglobin is 11.2 g/dL (112 g/L) and platelet count is 98,000/mm3. A thin blood smear shows enlarged red cells containing ameboid trophozoites and fine red-staining granules (Schuffner dots); parasitemia is 0.5%. He is treated with chloroquine and improves. Glucose-6-phosphate dehydrogenase activity is normal, and a second drug is prescribed for 14 days.",
+    "lead": "The second drug is needed because of which of the following features of the infecting organism?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Antigenic variation of proteins on infected red cells"
+      },
+      {
+        "id": "B",
+        "text": "Dormant forms persisting in hepatocytes"
+      },
+      {
+        "id": "C",
+        "text": "Resistance of blood-stage parasites to chloroquine"
+      },
+      {
+        "id": "D",
+        "text": "Sequestration of infected red cells in cerebral capillaries"
+      },
+      {
+        "id": "E",
+        "text": "Encysted forms persisting in skeletal muscle"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Plasmodium vivax and P. ovale form dormant liver-stage hypnozoites that can cause relapse months later; chloroquine kills only blood stages, so primaquine (or tafenoquine) is added, after G6PD deficiency is excluded, for radical cure.",
+      "correct": "Fever every 48 hours after travel to India, enlarged infected red cells with Schuffner dots and ameboid trophozoites, and a low parasitemia indicate Plasmodium vivax malaria. After a mosquito bite, sporozoites infect hepatocytes; in P. vivax and P. ovale some become hypnozoites that stay dormant for weeks to months and then reactivate, causing relapse even after the blood infection is cleared. Chloroquine acts on blood-stage parasites (preventing heme detoxification in the food vacuole) and does not reach hypnozoites. Primaquine, an 8-aminoquinoline, kills the liver forms. It causes oxidant hemolysis in G6PD deficiency, so G6PD activity must be checked first, as was done here.",
+      "distractors": {
+        "A": "Antigenic variation of PfEMP1 on infected red cells helps Plasmodium falciparum avoid antibodies and cause cytoadherence, but this does not explain a need for a second, liver-stage drug.",
+        "C": "Chloroquine resistance would cause failure of the first drug; this patient improved. Resistance is common in P. falciparum and occurs in P. vivax in some areas, but it is treated with a different blood-stage drug, not a 14-day course after recovery.",
+        "D": "Sequestration of infected red cells in cerebral capillaries causes cerebral malaria and is a feature of Plasmodium falciparum, which does not form hypnozoites; falciparum shows banana-shaped gametocytes and normal-sized red cells.",
+        "E": "Encysted larvae in skeletal muscle are a feature of Trichinella spiralis, and tissue cysts in muscle and brain occur with Toxoplasma gondii; Plasmodium species do not encyst in muscle."
+      },
+      "pearl": "P. vivax and P. ovale relapse from liver hypnozoites: after blood-stage treatment, give primaquine or tafenoquine, but only after testing for G6PD deficiency.",
+      "highYield": [
+        "P. vivax and P. ovale form hypnozoites in the liver -> relapse weeks to months later.",
+        "Primaquine or tafenoquine kills hypnozoites; test for G6PD deficiency first because they cause oxidant hemolysis.",
+        "P. vivax: enlarged red cells with Schuffner dots, 48-hour fever cycle; it needs the Duffy antigen to enter red cells.",
+        "P. falciparum: no hypnozoites, banana-shaped gametocytes, high parasitemia, cerebral malaria and severe disease.",
+        "P. malariae causes a 72-hour fever cycle, band forms, and is associated with nephrotic syndrome."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "V and O come back from the liver",
+        "meaning": "Only Plasmodium vivax and P. ovale leave sleeping forms (hypnozoites) in the liver and can come back months later. Treat the blood with chloroquine (or another blood-stage drug) and the liver with primaquine, after checking G6PD."
+      }
+    },
+    "refs": [
+      "Review: Plasmodium species and malaria treatment",
+      "Review: G6PD deficiency and oxidant drugs"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-023",
+    "step": "step1",
+    "system": "immune-heme",
+    "discipline": "microbiology",
+    "topic": "Vancomycin-resistant enterococcus: D-Ala-D-Lac precursors",
+    "difficulty": 3,
+    "tags": [
+      "antimicrobial-resistance",
+      "bacteremia",
+      "hospital-acquired"
+    ],
+    "stem": "A 63-year-old woman is on the hematology ward receiving induction chemotherapy for acute myeloid leukemia. She has a tunneled central venous catheter and has received several courses of intravenous vancomycin and broad-spectrum cephalosporins over the past 6 weeks. She develops a temperature of 38.9°C (102.0°F); her absolute neutrophil count is 200/mm3.\n\nBlood cultures from the catheter and a peripheral vein grow gram-positive cocci in pairs and short chains that are catalase-negative, grow in 6.5% sodium chloride and hydrolyze esculin in the presence of bile. The isolate is resistant to vancomycin.",
+    "lead": "Which of the following best explains this organism's resistance to vancomycin?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "An altered penicillin-binding protein with low drug affinity"
+      },
+      {
+        "id": "B",
+        "text": "An efflux pump that removes the drug from the cytoplasm"
+      },
+      {
+        "id": "C",
+        "text": "Production of an enzyme that hydrolyzes the drug"
+      },
+      {
+        "id": "D",
+        "text": "Precursors ending in D-Ala-D-Lac instead of D-Ala-D-Ala"
+      },
+      {
+        "id": "E",
+        "text": "Methylation of the 23S ribosomal RNA binding site"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Vancomycin binds the D-alanyl-D-alanine terminus of peptidoglycan precursors; vancomycin-resistant enterococci (usually Enterococcus faecium carrying vanA) build precursors ending in D-alanyl-D-lactate, which vancomycin binds about 1,000-fold less well.",
+      "correct": "Catalase-negative gram-positive cocci in pairs and chains that grow in 6.5% salt and hydrolyze bile esculin are enterococci; prior vancomycin and cephalosporin exposure, a central catheter and neutropenia are classic risks for vancomycin-resistant Enterococcus faecium. Vancomycin, a glycopeptide, binds the D-Ala-D-Ala end of the pentapeptide side chain of cell wall precursors and sterically blocks transglycosylation and transpeptidation. The vanA gene cluster, carried on a transposon, encodes enzymes that make precursors ending in D-Ala-D-lactate instead and destroy normal D-Ala-D-Ala precursors. Loss of one hydrogen bond reduces vancomycin binding about a thousandfold. Options include linezolid and daptomycin.",
+      "distractors": {
+        "A": "An altered penicillin-binding protein (PBP2a from mecA) explains methicillin resistance in Staphylococcus aureus and resistance to beta-lactams. Vancomycin does not bind penicillin-binding proteins, so PBP changes do not cause vancomycin resistance.",
+        "B": "Efflux pumps are a major mechanism of resistance to tetracyclines (and contribute to macrolide and fluoroquinolone resistance). Vancomycin acts outside the cytoplasmic membrane, so cytoplasmic efflux is irrelevant.",
+        "C": "Drug-hydrolyzing enzymes such as beta-lactamases explain resistance to penicillins and cephalosporins. Glycopeptide resistance is not caused by enzymatic destruction of vancomycin.",
+        "E": "Methylation of 23S ribosomal RNA (erm genes) causes resistance to macrolides, lincosamides (clindamycin) and streptogramin B. Vancomycin does not act on the ribosome."
+      },
+      "pearl": "Vancomycin grips D-Ala-D-Ala; VRE swaps the last residue for D-lactate and the grip fails. Treat VRE bacteremia with linezolid or daptomycin.",
+      "highYield": [
+        "Vancomycin binds D-Ala-D-Ala of cell wall precursors and blocks peptidoglycan polymerization; it covers gram-positive organisms only.",
+        "VRE: vanA or vanB genes -> precursors end in D-Ala-D-Lac; most VRE are Enterococcus faecium.",
+        "Enterococci: catalase-negative, grow in 6.5% NaCl and bile esculin; intrinsically resistant to cephalosporins.",
+        "Treatment of VRE: linezolid or daptomycin (daptomycin is inactivated by surfactant, so not for pneumonia).",
+        "Vancomycin adverse effects: nephrotoxicity, ototoxicity and vancomycin infusion reaction (flushing from histamine release)."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Swap one unit, lose the grip",
+        "meaning": "Vancomycin holds on to D-Ala-D-Ala at the end of the cell wall precursor. Resistant enterococci change the last unit from alanine to lactate (D-Ala-D-Lac), and vancomycin can no longer grip the precursor."
+      }
+    },
+    "refs": [
+      "Review: mechanisms of antibiotic resistance",
+      "Review: enterococcal infections"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-024",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Consent for teaching examinations under anesthesia",
+    "difficulty": 1,
+    "tags": [
+      "informed-consent",
+      "medical-education",
+      "img-focus"
+    ],
+    "stem": "A third-year medical student is in the operating room for a laparoscopic removal of an ovarian cyst in a 38-year-old woman, who is now under general anesthesia. The student did not meet the patient before surgery. The signed consent form covers the laparoscopy and examination by the surgical team and makes no mention of examinations by students. Before the first incision, the attending surgeon says, \"Do a pelvic exam first, so you can learn what an adnexal mass feels like. It will only take a minute.\"",
+    "lead": "Which of the following is the most appropriate response by the student?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Perform the examination, because the patient is asleep and will not be harmed"
+      },
+      {
+        "id": "B",
+        "text": "Perform the examination, because consent for surgery covers teaching"
+      },
+      {
+        "id": "C",
+        "text": "Respectfully decline, because the patient has not agreed to a student examination"
+      },
+      {
+        "id": "D",
+        "text": "Perform the examination and tell the patient about it after surgery"
+      },
+      {
+        "id": "E",
+        "text": "Ask the anesthesiologist whether the examination may proceed"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "An examination performed for a learner's education on an anesthetized patient requires the patient's specific prior informed consent; consent for surgery does not include it, and the student should decline politely.",
+      "correct": "A pelvic examination done so that a student can learn, not as part of the planned operation, is a separate intrusion on a patient who cannot object. Respect for autonomy and bodily integrity requires that she be told before surgery that a learner may examine her and that she agree. Her consent form covers the operation and the surgical team, not teaching examinations by a student she has never met. The student should politely decline and explain the reason, for example by suggesting that consent be requested from future patients before anesthesia. Learners should not perform any procedure on a patient without consent, even when asked by a supervisor.",
+      "distractors": {
+        "A": "Lack of physical harm does not replace consent. An intimate examination without permission violates the patient's autonomy and dignity whether or not she is aware of it.",
+        "B": "General consent to surgery does not imply consent to examinations done only for teaching. Consent covers the specific procedure and the people performing it as discussed with the patient.",
+        "D": "Telling her afterward is disclosure, not consent. Consent must be obtained before the act, while she can still refuse.",
+        "E": "The anesthesiologist cannot give consent for the patient. Only the patient (or a legally authorized surrogate when she lacks capacity) can consent, and the question here is not one of anesthetic safety."
+      },
+      "pearl": "Asleep is not agreement: any examination done for teaching on an anesthetized patient needs her specific consent before anesthesia, and a learner should decline if it was not obtained.",
+      "imgNote": "Many U.S. states now have laws requiring specific consent for pelvic, rectal, breast or prostate examinations performed on anesthetized patients for teaching, and hospital policies increasingly require it; the exact rules vary by state and institution. Students are encouraged to speak up and may decline such requests.",
+      "highYield": [
+        "Teaching examinations on anesthetized patients require specific prior informed consent from the patient.",
+        "Consent for surgery covers the procedure discussed, not additional examinations for education.",
+        "Consent must be obtained before the act; telling the patient afterward is not consent.",
+        "Only the patient or a legally authorized surrogate can give consent, not another member of the team.",
+        "A learner asked to do something unethical should decline respectfully and explain why."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Asleep is not agreement",
+        "meaning": "Any examination done on an anesthetized patient for teaching needs her own consent obtained before anesthesia. If it was not obtained, the learner declines, whoever is asking."
+      }
+    },
+    "refs": [
+      "Review: elements of informed consent",
+      "Review: ethics of medical education and learners"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-025",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Request for antibiotics for a viral illness",
+    "difficulty": 2,
+    "tags": [
+      "communication",
+      "antimicrobial-stewardship",
+      "img-focus"
+    ],
+    "stem": "A 34-year-old man comes to the office because of 4 days of nasal congestion, sore throat and cough with clear sputum. His temperature is 37.6°C (99.7°F). He has clear nasal discharge, mild pharyngeal redness without exudate and clear lungs. The physician diagnoses a viral upper respiratory infection.\n\nThe patient says, \"I have the biggest presentation of my career on Monday. The last time I had this, my old doctor gave me a Z-Pak and I was better in a day. Please just give me an antibiotic.\"",
+    "lead": "Which of the following is the most appropriate initial response by the physician?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "\"Tell me more about what worries you most about this illness and Monday.\""
+      },
+      {
+        "id": "B",
+        "text": "\"Because your presentation is so important, I will prescribe the antibiotic this time.\""
+      },
+      {
+        "id": "C",
+        "text": "\"Antibiotics are dangerous, and I am not allowed to prescribe them for colds.\""
+      },
+      {
+        "id": "D",
+        "text": "\"If you want antibiotics, you will need to see a different physician.\""
+      },
+      {
+        "id": "E",
+        "text": "\"Let me order a chest x-ray so we can decide whether you need an antibiotic.\""
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "When a patient requests an inappropriate treatment, the physician should first explore the patient's concerns and expectations, then explain the reasoning and offer a plan that addresses those concerns, rather than complying or refusing abruptly.",
+      "correct": "The diagnosis is a viral upper respiratory infection, for which antibiotics give no benefit and carry risks (adverse effects, Clostridioides difficile infection, resistance). The patient's real concern is being well enough for an important event, and he believes antibiotics worked before. Asking an open-ended question about his worries builds rapport and uncovers his expectations. The physician can then explain that the earlier recovery was most likely the natural course of a viral illness, offer specific symptom relief (for example decongestants, analgesics, honey or lozenges), and give clear return precautions. Patients who feel heard are usually satisfied without an antibiotic.",
+      "distractors": {
+        "B": "Prescribing an antibiotic that will not help exposes him to adverse effects and promotes resistance. Patient pressure does not make an ineffective treatment appropriate, and physicians are not obliged to provide treatment without medical benefit.",
+        "C": "Saying antibiotics are dangerous and blaming a rule shuts down the conversation, misstates the reason (it is lack of benefit, not a ban) and does not address his concern about Monday.",
+        "D": "Sending him away abandons the patient and damages the relationship. The physician should continue to care for him and address his concerns.",
+        "E": "A chest radiograph is not indicated with normal vital signs and clear lungs. Ordering a test to avoid a difficult conversation exposes him to unnecessary cost and radiation."
+      },
+      "pearl": "For a request for an inappropriate test or drug: explore concerns first, then explain, then offer a plan that meets the real need. Do not simply comply or flatly refuse.",
+      "imgNote": "Z-Pak is a common U.S. brand name for a 5-day azithromycin pack. Avoiding unnecessary antibiotics for respiratory infections is tracked by widely used U.S. quality measures, and antibiotic stewardship is expected in outpatient practice.",
+      "highYield": [
+        "First response to a request for an inappropriate treatment: explore the patient's concerns and expectations with an open question.",
+        "Physicians are not obliged to provide treatments without medical benefit, but must not abandon the patient.",
+        "Antibiotics do not shorten viral upper respiratory infections and cause adverse effects, C. difficile infection and resistance.",
+        "Offer something concrete: symptom relief, expected duration of illness and clear reasons to return.",
+        "Avoid ordering unnecessary tests to avoid a difficult conversation."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Explore, explain, offer",
+        "meaning": "Explore what the patient is worried about and hoping for, explain why the requested treatment will not help, and offer a plan that meets the real need, such as symptom relief and a safety net."
+      }
+    },
+    "glossary": [
+      {
+        "term": "Z-Pak",
+        "plain": "A U.S. brand name for a 5-day pack of azithromycin tablets."
+      }
+    ],
+    "refs": [
+      "Review: responding to patient requests for inappropriate treatment",
+      "Review: outpatient antibiotic stewardship"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-c-026",
+    "step": "step1",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Withdrawing life-sustaining treatment: stopping dialysis",
+    "difficulty": 2,
+    "tags": [
+      "end-of-life",
+      "autonomy",
+      "img-focus"
+    ],
+    "stem": "An 81-year-old woman with end-stage kidney disease has received hemodialysis three times a week for 4 years. She also has heart failure and severe fatigue that keeps her in bed most days. At the last three visits she has asked to stop dialysis. She is alert and oriented, describes her condition accurately, understands that stopping dialysis will lead to her death within days to weeks, and explains that she wants to spend her remaining time at home. Screening for depression is negative.\n\nHer daughter says, \"Stopping is the same as suicide. If she was going to quit, she should never have started.\"",
+    "lead": "Which of the following is the most appropriate next step by the physician?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Continue dialysis until the daughter agrees with the decision"
+      },
+      {
+        "id": "B",
+        "text": "Obtain a court order before stopping dialysis"
+      },
+      {
+        "id": "C",
+        "text": "Request a psychiatric evaluation before honoring her decision"
+      },
+      {
+        "id": "D",
+        "text": "Explain that stopping a treatment is ethically worse than not starting it"
+      },
+      {
+        "id": "E",
+        "text": "Honor her decision to stop dialysis and arrange hospice care"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "A patient with decision-making capacity may refuse or stop any treatment, including life-sustaining dialysis; withdrawing a treatment is ethically equivalent to withholding it, and the physician should honor the decision and provide palliative care.",
+      "correct": "She has decision-making capacity: she understands her condition and the consequence of stopping, appreciates that it applies to her, reasons in line with her values and has expressed a consistent choice over several visits, with no sign of depression distorting it. A competent adult can decline any treatment, including dialysis. Ethically and legally, stopping a treatment already started is equivalent to not starting it; death that follows is from the underlying kidney disease, not suicide or killing. The physician should honor her decision, arrange hospice and symptom control at home, and support the daughter by explaining these points and acknowledging her grief.",
+      "distractors": {
+        "A": "A family member's disagreement does not override the decision of a patient with capacity. The daughter needs support and explanation, not a veto.",
+        "B": "Courts are not needed when a patient with capacity refuses treatment. Legal involvement is reserved for unresolved disputes about capacity or surrogate decisions.",
+        "C": "The treating physician can assess capacity. A psychiatric consultation is useful when capacity is unclear or a psychiatric disorder is suspected, but here capacity is clear and depression screening is negative, so requiring it would only delay her decision.",
+        "D": "This is incorrect. There is no ethical difference between withholding and withdrawing a treatment, and believing there is one can discourage trials of treatment that could be stopped later."
+      },
+      "pearl": "Withholding and withdrawing treatment are ethically the same; a patient with capacity may stop dialysis, ventilation or feeding, and death then results from the disease.",
+      "imgNote": "In the United States, the right of a competent adult to refuse or withdraw life-sustaining treatment is well established in law and is distinct from physician-assisted death, which is legal only in some states.",
+      "highYield": [
+        "A patient with decision-making capacity may refuse or stop any treatment, including life-sustaining treatment.",
+        "Withholding and withdrawing treatment are ethically and legally equivalent.",
+        "Stopping treatment at a capable patient's request is not suicide or euthanasia; the underlying disease causes death.",
+        "Capacity is decision-specific and can be judged by any treating physician; psychiatry is usually consulted when capacity is unclear.",
+        "Family disagreement does not override a capable patient; address their grief and offer palliative care support."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Withhold equals withdraw; neither equals euthanasia",
+        "meaning": "Not starting a treatment and stopping it are ethically the same, and in both the disease causes death. Euthanasia and physician-assisted death differ because an act or drug from the physician directly causes the death."
+      }
+    },
+    "refs": [
+      "Review: withholding and withdrawing life-sustaining treatment",
+      "Review: assessing decision-making capacity"
+    ],
+    "status": "draft-ai"
+  }
+]
