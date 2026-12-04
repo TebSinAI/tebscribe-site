@@ -143,6 +143,36 @@ calculations, guideline claims and memory aids. **635 of 635 blind answers match
 - Browser run: one full-length simulation of each exam answered item by item through the exam screen, every block
   ended, results complete; no console errors.
 
+## 2026-12-04 (later): bank-wide audit of memory techniques, originality and answer detail
+
+The owner asked that every question come with a detailed answer and a current memory technique, royalty free, with
+nothing copied. Five writer/reviewer pairs worked through the 17 older files (the full-length files were already done).
+
+- **Every question in the bank now has a memory technique: 1,019 of 1,019.** 297 were added, using all six types
+  (acronym, phrase, image, story, rule, contrast).
+- **Originality:** 24 aids were replaced with original ones because they are known mainly from one commercial review
+  book, course or program, or because their origin was uncertain. Among them: SHiNE SKiS, SHIPP, FEVER, LMNOP, HELPERR,
+  the "Rule of 2s" and "Rule of 4s", the hyper-GLUC thiazide acronym, CRASH and Burn, FAT RN, the 5 Ps of interstitial
+  nephritis, and a Ewing sarcoma aid that named a real person. About 45 short, generic aids taught everywhere stay
+  labelled "classic" (for example SPIKES, JONES, MUDPILES, CRAB, PALM-COEIN, Hs and Ts, ABCDE).
+- **Answer detail:** 79 wrong-option explanations got one appended sentence saying when that option would be the right
+  answer. Existing text was not rewritten; where no natural case exists, none was invented.
+- **The owner's Block 1:** only memory aids were added; his text is unchanged. Thin or garbled explanations in it are
+  listed in `audit-notes.md` (q05 C, q07, q13, q22, q30, q35, q36, q38, q39).
+- **Independent review:** the second readers checked every aid and appended sentence and made 21 corrections, for
+  example: the Gram stain in s1-crr-013 (no organisms), testes vs pituitary in hemochromatosis (s2-mx2-021), return to
+  sports after mononucleosis (s2-md2-016), and aspirin risk factors in pregnancy (s3-pop-008). A script check confirmed
+  that only `explanation.mnemonic` changed, plus text appended to the end of `explanation.distractors`.
+
+### Look at these first (audit)
+
+- **s2-b1-q14** (owner's block): the potassium cutoff for holding insulin is 3.3 in his text and 3.5 in the 2024 consensus; the new aid names both.
+- **s3-pop-016** Clozapine: the explanation gives the monitoring schedule as current practice; the FDA ended the clozapine REMS in 2025.
+- **s1-be-014, s1-be-016** Confidentiality and duty-to-protect aids simplify state law; check against the explanations' caveats.
+- **s3-amb-009** The aid says every adrenal incidentaloma needs a 1-mg dexamethasone test (matches guidance, memorized as an absolute).
+- **s2-med-008** The original acronym HEAF for Lofgren syndrome shares its name with the Heaf tuberculin test; consider renaming.
+- Confirm you agree with dropping the replaced "classic" aids listed above.
+
 ## Not covered yet
 
 - No question has an image, audio or video (ECGs, radiographs, histology, heart sounds).

@@ -226,7 +226,13 @@
         "Neurologic damage (subacute combined degeneration of the dorsal columns and lateral corticospinal tracts) occurs with B12 deficiency, not folate deficiency.",
         "Giving folate alone to a B12-deficient patient can correct the anemia while the neurologic damage progresses.",
         "Causes of B12 deficiency: pernicious anemia, gastrectomy or gastric bypass, terminal ileal disease or resection, strict vegan diet, metformin and fish tapeworm."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "B12 has two jobs, folate has one",
+        "meaning": "Vitamin B12 serves two enzymes, methylmalonyl-CoA mutase and methionine synthase, so its lack raises both methylmalonic acid and homocysteine. Folate works only at the methionine synthase step, so its lack raises homocysteine alone."
+      }
     },
     "refs": [
       "Review: vitamin B12 and folate metabolism, methylmalonic acid and homocysteine"
@@ -418,7 +424,7 @@
       "distractors": {
         "A": "Interleukin-1 is a key endogenous pyrogen, but it acts upstream by inducing cyclooxygenase-2; ibuprofen does not block its release. Interleukin-1 blockers (such as anakinra) treat autoinflammatory fevers.",
         "C": "Thromboxane A2 is a cyclooxygenase product made mainly in platelets, where it causes aggregation and vasoconstriction. It does not reset the hypothalamic set point; its inhibition explains the antiplatelet effect of aspirin.",
-        "D": "Leukotriene B4 is made by the lipoxygenase pathway, which NSAIDs do not inhibit. It is a neutrophil chemoattractant, not a pyrogen.",
+        "D": "Leukotriene B4 is made by the lipoxygenase pathway, which NSAIDs do not inhibit. It is a neutrophil chemoattractant, not a pyrogen. It would be the answer for the lipoxygenase product that recruits neutrophils, the pathway that zileuton blocks.",
         "E": "TNF-alpha is an endogenous pyrogen released by macrophages in sepsis. Like IL-1, it acts upstream of prostaglandin E2, and NSAIDs do not reduce its production."
       },
       "pearl": "Fever: IL-1, IL-6 and TNF-alpha induce COX-2, and prostaglandin E2 raises the hypothalamic set point; NSAIDs and acetaminophen lower fever by reducing prostaglandin E2.",
@@ -429,7 +435,13 @@
         "Fever raises the set point (antipyretics work); hyperthermia from heat stroke or drugs does not (antipyretics do not help).",
         "Leukotrienes come from 5-lipoxygenase, which NSAIDs do not block; LTB4 attracts neutrophils.",
         "Acetaminophen reduces fever centrally but has little anti-inflammatory effect in peripheral tissue."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "PGE2 turns the hypothalamic thermostat up",
+        "meaning": "Picture IL-1, IL-6 and TNF-alpha calling a COX-2 worker in the hypothalamus, who turns the thermostat up with a key made of prostaglandin E2. Ibuprofen and acetaminophen take the key away; the cytokines are still there, but the set point comes down."
+      }
     },
     "glossary": [
       {
@@ -486,7 +498,7 @@
       "distractors": {
         "A": "Interleukin-4 drives Th2 differentiation and IgE class switching. Blocking its receptor (dupilumab) treats atopic dermatitis and asthma and does not reactivate tuberculosis.",
         "B": "Interleukin-5 stimulates eosinophil growth and activation. Anti-IL-5 antibodies (mepolizumab) treat eosinophilic asthma; they do not impair granulomas.",
-        "C": "Interleukin-10 is an anti-inflammatory cytokine that dampens Th1 responses. Blocking it would, if anything, strengthen antimycobacterial immunity.",
+        "C": "Interleukin-10 is an anti-inflammatory cytokine that dampens Th1 responses. Blocking it would, if anything, strengthen antimycobacterial immunity. It would be the answer for the cytokine, made by regulatory T cells and macrophages, that suppresses Th1 responses and macrophage activation.",
         "E": "VEGF drives angiogenesis. Its inhibition (bevacizumab) causes hypertension, proteinuria and impaired wound healing, not tuberculosis reactivation."
       },
       "pearl": "TNF-alpha holds granulomas together; anti-TNF therapy can reactivate latent tuberculosis, so screen with an interferon-gamma release assay or tuberculin skin test first.",
@@ -496,7 +508,13 @@
         "TNF-alpha inhibitors: infliximab, adalimumab, certolizumab, golimumab (antibodies) and etanercept (a decoy receptor).",
         "Anti-TNF therapy raises the risk of reactivated tuberculosis (often miliary or extrapulmonary) and other granulomatous infections such as histoplasmosis.",
         "Defects in the IL-12/interferon-gamma axis cause severe, disseminated mycobacterial infections in children."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "TNF-alpha is the mortar in the granuloma wall",
+        "meaning": "Picture a granuloma as a stone wall built around sleeping tuberculosis bacteria, with TNF-alpha as the mortar between the stones. An anti-TNF drug dissolves the mortar, the wall falls and the bacteria wake up, so screen for latent tuberculosis before starting one."
+      }
     },
     "glossary": [
       {
@@ -661,7 +679,13 @@
         "Serum amyloid A is an acute-phase reactant made by the liver in response to IL-6, IL-1 and TNF-alpha.",
         "Kidney involvement presents as nephrotic syndrome; other targets are the liver, spleen, heart and gut.",
         "Dialysis-related amyloid is beta-2 microglobulin; Alzheimer plaques are amyloid beta from amyloid precursor protein."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "AA from inflammation versus AL from plasma cells",
+        "meaning": "AA amyloid is made from serum amyloid A, an acute-phase protein, after years of chronic inflammation (chronic infection, rheumatoid arthritis, familial Mediterranean fever). AL amyloid is made from light chains produced by a clone of plasma cells."
+      }
     },
     "refs": [
       "Review: amyloidosis types and precursor proteins"
@@ -710,7 +734,7 @@
       "correct": "Bilateral, multifocal retinoblastoma in a young child whose father had an eye tumor indicates hereditary retinoblastoma: every cell carries one inherited mutant RB1 allele, and a single somatic second hit in a retinal cell produces a tumor. This is Knudson's two-hit hypothesis. The Rb protein, when hypophosphorylated, binds E2F transcription factors and keeps the cell in G1. Cyclin D-CDK4/6 phosphorylates Rb, releasing E2F to transcribe genes needed for S phase. Without Rb, E2F is always free and cells pass the G1/S checkpoint unchecked. Survivors are at high risk of osteosarcoma.",
       "distractors": {
         "A": "p53 senses DNA damage and induces p21, a CDK inhibitor that stops the cycle at G1/S, or triggers apoptosis. Germline TP53 mutation causes Li-Fraumeni syndrome (sarcomas, breast cancer, brain tumors, adrenocortical carcinoma).",
-        "B": "Receptor tyrosine kinases such as RET, HER2 and EGFR are proto-oncogenes, activated by gain-of-function changes that need only one mutant allele, not two hits.",
+        "B": "Receptor tyrosine kinases such as RET, HER2 and EGFR are proto-oncogenes, activated by gain-of-function changes that need only one mutant allele, not two hits. A gain-of-function RET mutation would be the answer for medullary thyroid cancer in multiple endocrine neoplasia type 2.",
         "D": "APC is part of the complex that degrades beta-catenin. Its germline loss causes familial adenomatous polyposis, with hundreds of colonic polyps and colon cancer.",
         "E": "Mismatch repair genes (MLH1, MSH2, MSH6, PMS2) correct replication errors. Their germline loss causes Lynch syndrome, with colorectal and endometrial cancers and microsatellite instability."
       },
@@ -721,7 +745,13 @@
         "Hypophosphorylated Rb binds E2F (cycle stopped); hyperphosphorylated Rb releases E2F (cell enters S phase).",
         "HPV E7 binds and inactivates Rb; HPV E6 promotes degradation of p53.",
         "Survivors of hereditary retinoblastoma have a high risk of osteosarcoma, especially after radiation."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Rb is the hand that holds E2F at the G1 line",
+        "meaning": "Picture Rb as a hand holding the E2F car at the G1 stop line. Cyclin D-CDK4/6 phosphorylates the hand, it opens, and E2F drives the cell into S phase. Lose both copies of Rb (two hits) and nothing holds the car."
+      }
     },
     "refs": [
       "Review: tumor suppressor genes, the G1/S checkpoint and retinoblastoma"
@@ -781,7 +811,13 @@
         "Aflatoxin (from Aspergillus on stored grains) causes a TP53 mutation and hepatocellular carcinoma.",
         "Other occupational carcinogens: asbestos (mesothelioma, lung cancer), benzene (leukemia), aromatic amines and aniline dyes (bladder cancer).",
         "Cavernous hemangioma is the most common benign liver tumor; do not biopsy it because it can bleed."
-      ]
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The plastic-pipe worker and the moldy peanuts",
+        "meaning": "A man works for years in a factory making plastic (PVC) pipes and breathes vinyl chloride; the endothelial cells of his liver turn malignant: angiosarcoma. His neighbor, who ate moldy peanuts contaminated with aflatoxin, gets hepatocellular carcinoma instead."
+      }
     },
     "refs": [
       "Review: chemical carcinogens and liver tumors"
@@ -841,7 +877,13 @@
         "Endosomal TLRs sense nucleic acids: TLR3 (double-stranded RNA), TLR7/8 (single-stranded RNA), TLR9 (unmethylated CpG DNA).",
         "Endotoxin (LPS) is part of the gram-negative outer membrane and is heat stable; exotoxins are secreted proteins.",
         "TNF-alpha, IL-1 and IL-6 cause fever, vasodilation, capillary leak and the acute-phase response."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "LPS 4, lipoteichoic acid 2, flagellin 5",
+        "meaning": "Number the macrophage's doors: lipid A of gram-negative lipopolysaccharide opens TLR4 (with CD14), gram-positive lipoteichoic acid opens TLR2, flagellin opens TLR5. Inside the cell, viral double-stranded RNA uses TLR3 and CpG DNA uses TLR9."
+      }
     },
     "glossary": [
       {
@@ -907,7 +949,13 @@
         "Hypovolemic: low CO, low PCWP, high SVR. Cardiogenic: low CO, high PCWP, high SVR. Septic (warm): high CO, low PCWP, low SVR.",
         "Spinal shock is different: temporary loss of all reflexes and flaccid paralysis below the lesion, not a blood pressure problem.",
         "In trauma, always exclude hemorrhage before attributing hypotension to neurogenic shock."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Neurogenic shock is warm and slow; bleeding is cold and fast",
+        "meaning": "Cord injury above T6 removes sympathetic tone: warm dry skin, bradycardia, and low output, wedge pressure and resistance. Hemorrhage triggers the sympathetic system: cold clammy skin, tachycardia and high vascular resistance."
+      }
     },
     "glossary": [
       {
@@ -977,7 +1025,13 @@
         "Staphylococcal toxic shock often has negative blood cultures; streptococcal toxic shock usually has bacteremia and a soft-tissue focus.",
         "Treatment includes removal of the source (tampon, packing), fluids and antibiotics; clindamycin is added to suppress toxin synthesis.",
         "Staphylococcal scalded skin syndrome is caused by exfoliative toxin, which cleaves desmoglein 1."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A staple clipping MHC II to the side of the T-cell receptor",
+        "meaning": "Picture the superantigen as a staple that clips MHC class II to the side of the T-cell receptor V-beta region, outside the antigen groove. It switches on a huge share of all T cells at once, and the cytokine flood causes fever, rash, shock and organ failure."
+      }
     },
     "glossary": [
       {
@@ -1046,10 +1100,11 @@
         "Neutrophils come from the bone marrow, not the spleen."
       ],
       "mnemonic": {
-        "type": "phrase",
-        "source": "classic",
-        "text": "SHiNE SKiS",
-        "meaning": "Encapsulated bacteria: Streptococcus pneumoniae, Haemophilus influenzae type b, Neisseria meningitidis, Escherichia coli, Salmonella, Klebsiella pneumoniae and group B Streptococcus."
+        "type": "image",
+        "source": "original",
+        "text": "The spleen is the net for slippery fish",
+        "meaning": "Picture the spleen as a fine net across a river. Encapsulated bacteria are slippery fish that antibody and complement grip poorly, so only the net catches them. Without the net, pneumococcus, Haemophilus influenzae type b and meningococcus swim free into the blood.",
+        "note": "This is why asplenic patients need vaccines against these three organisms."
       }
     },
     "glossary": [
@@ -1121,7 +1176,13 @@
         "Cockcroft-Gault: creatinine clearance = (140 - age) x weight in kg / (72 x serum creatinine), times 0.85 for women.",
         "Trimethoprim and cimetidine block creatinine secretion: creatinine rises with no true change in GFR.",
         "Renally cleared drugs that often need dose reduction in older adults: gabapentin, pregabalin, digoxin, enoxaparin, lithium."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Small muscles, small creatinine",
+        "meaning": "Creatinine comes from muscle. A small, frail older woman makes little of it, so a 'normal' serum value can hide a GFR near 30 mL/min. Dose renally cleared drugs by estimated clearance, not by the creatinine number alone."
+      }
     },
     "refs": [
       "Review: physiologic changes of aging and drug dosing in reduced kidney function"
@@ -1183,17 +1244,11 @@
         "Treatment is stopping the drug; symptoms usually resolve in weeks to months."
       ],
       "mnemonic": {
-        "type": "acronym",
+        "type": "image",
         "source": "original",
-        "text": "SHIPP",
-        "meaning": [
-          "Sulfonamides",
-          "Hydralazine",
-          "Isoniazid",
-          "Procainamide",
-          "Phenytoin"
-        ],
-        "note": "Common causes of drug-induced lupus; it does not list every cause (for example TNF-alpha inhibitors, minocycline)."
+        "text": "A slow car carrying hydralazine, procainamide and isoniazid",
+        "meaning": "Picture a slow car (a slow acetylator) carrying three passengers: hydralazine, procainamide and isoniazid. The driver cannot drop them off quickly, so they stay longer in the body and trigger antihistone antibodies: drug-induced lupus.",
+        "note": "Other causes exist (for example TNF-alpha inhibitors and minocycline) that do not depend on acetylation."
       }
     },
     "refs": [
@@ -1254,7 +1309,13 @@
         "The mechanism is a T-cell-mediated (type IV) reaction with keratinocyte death by apoptosis.",
         "The first step in management is stopping the culprit drug and giving supportive care, as for a burn.",
         "Carbamazepine also causes hyponatremia (SIADH), agranulocytosis and aplastic anemia, and it induces CYP3A4."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Abacavir 57, allopurinol 58, carbamazepine 15:02",
+        "meaning": "The two drugs that start with A sit side by side: abacavir with HLA-B*57:01 and allopurinol with HLA-B*58:01. Carbamazepine stands apart with HLA-B*15:02, which is found mainly in people of Asian ancestry."
+      }
     },
     "glossary": [
       {
@@ -1386,7 +1447,13 @@
         "People with an inactive ALDH2 variant, common in East Asian populations, flush after alcohol for the same reason.",
         "Fomepizole inhibits alcohol dehydrogenase and is used for methanol and ethylene glycol poisoning.",
         "Metronidazole treats bacterial vaginosis, trichomoniasis, giardiasis, amebiasis, Clostridioides difficile infection and other anaerobic infections."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Metronidazole locks the second door",
+        "meaning": "Picture alcohol leaving the body through two doors: alcohol dehydrogenase makes acetaldehyde, then aldehyde dehydrogenase clears it. Metronidazole, like disulfiram, locks the second door, so acetaldehyde piles up: flushing, vomiting, headache and low blood pressure."
+      }
     },
     "glossary": [
       {
@@ -1452,7 +1519,14 @@
         "CYP3A4 inducers: rifampin, carbamazepine, phenytoin, St John's wort.",
         "Gemfibrozil raises statin levels by inhibiting glucuronidation and hepatic uptake and also increases myopathy risk.",
         "Statins with little CYP3A4 metabolism: pravastatin, rosuvastatin, pitavastatin."
-      ]
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "Simvastatin, clarithromycin and grapefruit juice",
+        "meaning": "A man on simvastatin gets clarithromycin for pneumonia and drinks grapefruit juice with breakfast. Both block CYP3A4, his statin level climbs, and a week later he has aching muscles, dark urine and a very high creatine kinase.",
+        "note": "Pravastatin and rosuvastatin are not mainly cleared by CYP3A4."
+      }
     },
     "glossary": [
       {
@@ -1518,7 +1592,13 @@
         "Cardiovascular disease is the main cause of death: aortic root dilation, aortic regurgitation, dissection; mitral valve prolapse is common.",
         "Angiotensin II receptor blockers and beta-blockers are used to slow aortic root dilation.",
         "Homocystinuria: autosomal recessive, intellectual disability, thrombosis, high homocysteine; Marfan syndrome: autosomal dominant, normal intellect."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Marfan lens goes up; homocystinuria lens goes down",
+        "meaning": "Marfan syndrome (fibrillin-1, autosomal dominant) dislocates the lens upward and widens the aortic root. Homocystinuria (cystathionine beta-synthase, autosomal recessive) dislocates the lens downward and causes clots and intellectual disability."
+      }
     },
     "glossary": [
       {
@@ -1584,7 +1664,13 @@
         "Translocation Down syndrome is not linked to maternal age; parental karyotyping is indicated because a carrier parent raises recurrence risk.",
         "A carrier of a 21;21 Robertsonian translocation can have only children with Down syndrome or monosomy 21 (lethal).",
         "Down syndrome associations: endocardial cushion defects, duodenal atresia, Hirschsprung disease, early-onset Alzheimer disease, ALL and AML."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "A balanced carrier counts 45",
+        "meaning": "When two acrocentric chromosomes fuse, the carrier keeps all the important genetic material but has only 45 chromosomes and looks normal. Her child who inherits the fused chromosome plus a free 21 has 46 chromosomes but three copies of 21q: Down syndrome."
+      }
     },
     "refs": [
       "Review: chromosomal rearrangements and the cytogenetics of Down syndrome"
@@ -1644,7 +1730,13 @@
         "Premutations expand mainly when passed from the mother; female premutation carriers risk primary ovarian insufficiency, male carriers risk tremor/ataxia syndrome.",
         "Trinucleotide repeats: CGG fragile X, CAG Huntington disease, CTG myotonic dystrophy, GAA Friedreich ataxia.",
         "Diagnosis is by PCR and Southern blot for repeat size and methylation, not routine karyotype."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "An X chromosome with a long beaded tail about to snap",
+        "meaning": "Picture an X chromosome with a long tail of CGG beads near its tip, so heavy that it looks ready to break (the fragile site). The extra beads are methylated and silence FMR1. The boy has a long face, large ears and jaw and, after puberty, large testes."
+      }
     },
     "refs": [
       "Review: trinucleotide repeat disorders"
@@ -1783,7 +1875,13 @@
         "NF1 tumors: neurofibromas (plexiform ones can become malignant peripheral nerve sheath tumors), optic pathway gliomas, pheochromocytoma.",
         "NF2: bilateral vestibular schwannomas, meningiomas, juvenile cataracts.",
         "NF1 shows complete penetrance but variable expressivity; about half of cases are new mutations."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Neurofibromin is the hand on RAS's off switch",
+        "meaning": "Picture RAS as a lamp powered by GTP. Neurofibromin is the hand that switches it off by speeding the hydrolysis of GTP to GDP. Lose the hand (NF1) and the lamp stays on, sending growth signals without stop."
+      }
     },
     "refs": [
       "Review: neurocutaneous syndromes and tumor suppressor genes"
@@ -1915,7 +2013,13 @@
         "Polyhydramnios: impaired swallowing (anencephaly, esophageal or duodenal atresia), maternal diabetes, multiple gestation.",
         "The ureteric bud forms the ureter, renal pelvis, calyces and collecting ducts; the metanephric mesenchyme forms the nephrons up to the distal convoluted tubule.",
         "Sequence: one primary defect starts a cascade; syndrome: several defects with one cause; association: defects that occur together more often than by chance."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "No urine, no fluid, no room to grow",
+        "meaning": "Without kidneys the fetus makes no urine, so there is no amniotic fluid. Without fluid the lungs cannot grow (pulmonary hypoplasia), and the uterine wall presses on the fetus, flattening the face and bending the limbs."
+      }
     },
     "refs": [
       "Review: kidney development, amniotic fluid balance and Potter sequence"
@@ -1998,7 +2102,13 @@
         "Attributable risk percent in the exposed = attributable risk / risk in exposed = (RR - 1) / RR.",
         "Case-control studies report odds ratios, which approximate relative risk when the disease is rare.",
         "Aromatic amines (aniline dyes), smoking and cyclophosphamide are classic causes of urothelial bladder cancer."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "(RR - 1) / RR: with RR 4, three cases in four",
+        "meaning": "Attributable risk percent in the exposed is (RR - 1) / RR. With a relative risk of 4, 3 of every 4 cases in exposed people are due to the exposure (75%); the remaining 1 in 4 would have happened anyway."
+      }
     },
     "refs": [
       "Review: measures of association and attributable risk"
@@ -2044,7 +2154,7 @@
       "distractors": {
         "A": "High accuracy would require the results to cluster around the true value of 100 mg/dL; the well-calibrated analyzer shows this, but the new one reads consistently high.",
         "C": "High accuracy with low precision would show results scattered widely but averaging near 100 mg/dL. These results are tightly grouped and all wrong in the same direction.",
-        "D": "Low precision would mean results that vary widely from run to run. A spread of only 2 mg/dL is high precision."
+        "D": "Low precision would mean results that vary widely from run to run. A spread of only 2 mg/dL is high precision. It would describe an analyzer whose results were both widely scattered and centered away from the true value."
       },
       "pearl": "Precision = reproducibility (random error lowers it); accuracy = closeness to the truth (systematic error lowers it).",
       "highYield": [
