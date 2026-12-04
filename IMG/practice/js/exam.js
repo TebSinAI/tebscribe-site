@@ -1120,6 +1120,8 @@
     // tebIQ Academy card (js/signup.js): below the score and the area tables, at most once per finished test
     var academy = TBQ.signup && typeof TBQ.signup.academyCard === "function" ? TBQ.signup.academyCard(sid) : null;
     if (academy) page.appendChild(academy);
+    // "Tell us what you need" (js/feedback.js): one quiet line, on every results page
+    if (TBQ.feedback && typeof TBQ.feedback.line === "function") page.appendChild(TBQ.feedback.line("Free, with no sign-up. All we ask is honest feedback on what works and what you need next.", "results"));
     // time
     var target = (set.secondsPerQuestion || 90) * ((ses.timer && ses.timer.multiplier) || 1);
     function stat(label, value, sub) { return el("div.tbq-stat", null, el("div.tbq-stat__label", null, label), el("div.tbq-stat__value", null, value), sub ? el("div.tbq-stat__sub", null, sub) : null); }

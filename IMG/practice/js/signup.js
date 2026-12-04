@@ -17,7 +17,9 @@
  *   academyHide: true           "Hide these suggestions" on the results card
  *   academySeen: [sid, ...]     finished tests whose results already showed the Academy card (last 50)
  *
- *   TBQ.signup.homeCard()          -> Element | null   compact card for Home (null once subscribed or dismissed)
+ *   TBQ.signup.homeCard()          -> Element | null   compact card for Home (null until the learner has finished a first
+ *                                                      test, and null once subscribed or dismissed: no sign-up prompt before
+ *                                                      someone has practised)
  *   TBQ.signup.settingsBlock()     -> Element          line + reveal button for Settings > Your data
  *   TBQ.signup.academyCard(sid)    -> Element | null   the results card (null if hidden for good or shown before)
  *   TBQ.signup.form(placement, o)  -> Element          the form itself (placement: home | settings | results)
@@ -123,10 +125,15 @@
     return f;
   }
 
-  /* Home: a compact card. Hidden for good once the learner subscribes or chooses "Not now". */
+  /* a finished test on this device (store session list) */
+  function hasFinished() {
+    try { return T.store.listSessions().some(function (x) { return x && x.status === "finished"; }); } catch (e) { return false; }
+  }
+
+  /* Home: a compact card, only after the first finished test. Hidden for good once the learner subscribes or chooses "Not now". */
   function homeCard() {
     var pr = prefs();
-    if (pr.signupDone || pr.signupHome === "dismissed") return null;
+    if (pr.signupDone || pr.signupHome === "dismissed" || !hasFinished()) return null;
     var id = "tbqs-h" + (++uid), c;
     var later = h("button.tbq-btn.tbq-btn--quiet.tbq-btn--sm", { type: "button" }, "Not now");
     later.addEventListener("click", function () {

@@ -27,23 +27,28 @@
  *   (+ practice_highyield_view). report-ui.js calls TBQ.track for practice_report_open / practice_report_fallback.
  * - signup.js calls TBQ.track for practice_signup { placement, result }, practice_academy_click { link, placement } and
  *   GA's recommended generate_lead { form: "practice_app" } (a new email subscriber). The email address is never passed.
+ * - feedback.js calls TBQ.track for practice_feedback { exam, needs, action } (Send by email / Copy feedback): category ids
+ *   only. needs must be a comma-separated list of lower-case ids; the written answers are never passed.
  */
 (function (root) {
   "use strict";
 
   const EVENTS = ["practice_view", "practice_test_start", "practice_question_answered", "practice_test_finish",
     "practice_report_open", "practice_report_submit", "practice_report_fallback", "practice_report_result",
-    "practice_highyield_view", "practice_backup", "practice_flag", "practice_signup", "practice_academy_click", "generate_lead"];
+    "practice_highyield_view", "practice_backup", "practice_flag", "practice_signup", "practice_academy_click", "generate_lead",
+    "practice_feedback"];
   const PARAMS = ["view", "step", "mode", "timed", "question_count", "pool", "source", "file", "day", "blocks",
     "question_id", "system", "discipline", "correct", "first_attempt", "confidence", "seconds",
     "answered", "unanswered", "percent_correct", "minutes", "kind", "route", "keep_out", "action", "outcome",
-    "on", "group", "merge", "ok", "placement", "result", "link", "form", "transport_type", "page_location"];
+    "on", "group", "merge", "ok", "placement", "result", "link", "form", "exam", "needs", "transport_type", "page_location"];
   const VIEWS = ["home", "build", "exam", "results", "review", "question", "stats", "plan", "browse", "settings", "help",
-    "messages", "highyield", "start", "exam_page"];
+    "messages", "highyield", "start", "exam_page", "feedback"];
   const SAFE = /^[A-Za-z0-9_.:\- ]{1,100}$/;
   const URL_RE = /^https?:\/\/[^\s?#]{1,95}$/;
+  // practice_feedback "needs": a comma-separated list of checkbox ids (feedback.js NEEDS), nothing else.
+  const LIST_RE = /^[a-z_]{1,20}(?:,[a-z_]{1,20}){0,11}$/;
   const MAX_NUM = 1e7;
-  const BEACON = { practice_question_answered: 1, practice_test_finish: 1, practice_report_fallback: 1, practice_academy_click: 1 };
+  const BEACON = { practice_question_answered: 1, practice_test_finish: 1, practice_report_fallback: 1, practice_academy_click: 1, practice_feedback: 1 };
 
   function isObj(v) { return v !== null && typeof v === "object" && !Array.isArray(v); }
 
@@ -74,6 +79,7 @@
       else if (typeof v === "number") { if (isFinite(v)) out[k] = Math.max(-MAX_NUM, Math.min(MAX_NUM, Math.round(v))); else continue; }
       else if (typeof v === "string") {
         if (k === "page_location") { if (URL_RE.test(v)) out[k] = v; else continue; }
+        else if (k === "needs") { if (v.length <= 100 && LIST_RE.test(v)) out[k] = v; else continue; }
         else if (SAFE.test(v)) out[k] = v; else continue;
       } else continue;
       n++;

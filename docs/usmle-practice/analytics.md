@@ -7,10 +7,12 @@ what to register in GA4 so you can see them, and how to answer three questions:
 - (a) How are the question pages used?
 - (b) How many questions are used?
 - (c) Did learners have problems with questions?
+- (d) What do learners ask for? (the feedback page)
 
 Code: `IMG/practice/js/analytics.js` (the allowlist and the consent gate; most events), `js/report-ui.js` (report
 dialog opened, email fallback), `js/exam-page.js` (the three exam landing pages), `js/signup.js` (email sign-up and the
-tebIQ Academy card). Tests: `tests/analytics.test.mjs` and `tests/signup.test.mjs`, run by `node tests/check-qbank.mjs`.
+tebIQ Academy card), `js/feedback.js` (the "Tell us what you need" page, `#/feedback`). Tests: `tests/analytics.test.mjs`,
+`tests/signup.test.mjs` and `tests/feedback.test.mjs`, run by `node tests/check-qbank.mjs`.
 
 ## Read this first: what GA can and cannot show
 
@@ -23,8 +25,8 @@ tebIQ Academy card). Tests: `tests/analytics.test.mjs` and `tests/signup.test.mj
 - **Custom dimensions only apply from the moment you register them.** Events sent earlier still count in Events
   reports, but their parameters cannot be broken down retroactively. Register the dimensions below first.
 - Standard GA reports can take 24 to 48 hours to fill. Realtime and DebugView are immediate.
-- What is never sent: note text, report text, answer text, the install id, report tokens or ids, test (session) ids,
-  emails or names. Questions from a set a learner imported are sent as `question_id = custom`. The page address is
+- What is never sent: note text, report text, answer text, anything written on the feedback page, the install id,
+  report tokens or ids, test (session) ids, emails or names. Questions from a set a learner imported are sent as `question_id = custom`. The page address is
   sent as `https://tebscribe.com/IMG/practice/` only (no `#/exam/...` part).
 
 ## Events and parameters
@@ -33,7 +35,7 @@ Every event also carries `page_location` (origin and path only).
 
 | Event | When | Parameters |
 |---|---|---|
-| `practice_view` | Every screen change in the app; once per open of an exam landing page | `view`: home, build, exam, results, review, question, stats, plan, browse, settings, help, messages, highyield, start, `exam_page` (the landing pages step-1/, step-2-ck/, step-3/) or other. `step` when known (step1, step2ck, step3) |
+| `practice_view` | Every screen change in the app; once per open of an exam landing page | `view`: home, build, exam, results, review, question, stats, plan, browse, settings, help, messages, highyield, start, feedback, `exam_page` (the landing pages step-1/, step-2-ck/, step-3/) or other. `step` when known (step1, step2ck, step3) |
 | `practice_test_start` | A test is created | `step`, `mode`, `timed`, `question_count`, `pool`, `source`, `file` (only when a whole question file was started, e.g. `step2ck-block1`), `day` (Step 3 simulation: day1 or day2), `blocks` (exam simulation) |
 | `practice_question_answered` | Once per question, when the answer becomes final: on Submit in tutor mode; when the test ends for end-of-test and exam simulations (one event per answered question) | `question_id`, `step`, `system`, `discipline`, `correct` (true/false), `first_attempt` (true = the learner's first ever try at this question), `mode`, `timed`, `confidence` (1 guessing, 2 fairly sure, 3 certain, or `none`), `seconds` (time on the question, rounded) |
 | `practice_test_finish` | A test ends (finished, ended early, or time ran out) | `step`, `mode`, `timed`, `question_count`, `answered`, `unanswered`, `correct`, `percent_correct` (0 to 100, of all questions in the test), `minutes` (rounded), `day` (Step 3 simulation) |
@@ -47,6 +49,7 @@ Every event also carries `page_location` (origin and path only).
 | `practice_signup` | The learner pressed Subscribe on the optional "Get updates by email" form and the mailing-list service answered (or could not be reached) | `placement` (`home`, `settings`, `results`), `result` (`ok` = subscribed or already on the list, `error`). Never the email address |
 | `generate_lead` | GA's recommended lead event, sent with `practice_signup` when the reply is 201 (a new subscriber) | `form` = `practice_app` (the /IMG/ page sends `img_roadmap`, the early-access page `img_spots`) |
 | `practice_academy_click` | A link on the tebIQ Academy card under a test's results | `link` (`spots` = "Join the early-access list", `email` = "Get updates by email" opened the form), `placement` = `results` |
+| `practice_feedback` | The learner pressed "Send by email" or "Copy feedback" on the feedback page (`#/feedback`). The message itself goes by the learner's own email app to support@tebscribe.com; GA only sees the ticked choices | `exam` (`step1`, `step2ck`, `step3`, `several` = more than one, `other`; absent if not answered), `needs` (the ticked boxes as a comma-separated list, in this order: `more_questions`, `explanations`, `images`, `full_exams`, `ccs`, `interview`, `notes`, `residency`, `other`; absent if none), `action` (`email` or `copy`). Never the written answers |
 
 Values used above:
 
@@ -80,10 +83,12 @@ GA4 > **Admin** (gear, bottom left) > under *Property*, **Data display** > **Cus
 | route | route |
 | view | view |
 | source | source |
+| exam | exam |
+| needs | needs |
 
 Optional, if you want them too: `correct`, `first_attempt`, `confidence`, `timed`, `pool`, `action`, `day`.
 (`correct` is the one most worth adding: it lets you split answers into right and wrong. Event-scoped custom
-dimensions are limited to 50 per property; this uses 10 to 17.)
+dimensions are limited to 50 per property; this uses 12 to 19.)
 
 Optional custom **metrics** (same page, **Custom metrics** tab, Scope = Event, Unit of measurement = Standard), with
 the same name as the *Event parameter*: `seconds`, `question_count`, `answered`, `unanswered`, `percent_correct`,
@@ -153,6 +158,26 @@ Admin > **DebugView** after installing Google's "Tag Assistant" browser extensio
    record of every report and reply; GA only shows the counts of consenting visitors.
 5. **Indirect signs:** in (b) step 3, questions with very low first-attempt accuracy or long times, and flagged
    questions (`practice_flag` with `on = true`, by `question_id`), are candidates for a review even without a report.
+
+## (d) What do learners ask for?
+
+The feedback page (`#/feedback`, "Tell us what you need") has no server: the full answers, including what learners write,
+arrive only as emails in the support@tebscribe.com inbox (subject "USMLE practice feedback"). GA counts the ticked
+choices of consenting visitors, which is enough to see what is asked for most. Register `exam` and `needs` first
+(Step 1 above).
+
+1. **How often feedback is sent:** Reports > Engagement > Events > `practice_feedback`. Split by `action`: `email` means
+   the learner opened their email app (not that they pressed Send there), `copy` means they copied the text. Compare
+   with the number of emails that actually arrived.
+2. **What learners ask for (the main report):** Explore > Free form. Rows = `needs`, Values = `Event count`,
+   Filter = `Event name` exactly matches `practice_feedback`. Each row is one combination of ticked boxes, for example
+   `more_questions,images`.
+3. **Per item:** because `needs` holds a list, count one item at a time with a second filter, `needs` contains `images`
+   (or `ccs`, `interview`, ...), and read the total. Or Download the table from step 2 (top right) and split the column
+   on commas in a sheet. The nine ids are listed in the events table above.
+4. **By exam:** add Columns = `exam` to the table in step 2 to see, for example, whether Step 3 learners ask for `ccs`.
+5. A learner who presses both buttons, or presses one twice, is counted each time. `Total users` next to `Event count`
+   shows how many different people sent feedback.
 
 ## Limits to keep in mind
 

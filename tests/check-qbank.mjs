@@ -2,7 +2,7 @@
 // docs/usmle-practice/AUTHORING.md, checks ids are unique, the manifest lists exactly the files on disk,
 // and reports the answer-letter spread. Then runs the store unit tests if tests/qbank-store.test.mjs exists, and the
 // report/review-flow tests if tests/report.test.mjs exists, and the usage-analytics tests if tests/analytics.test.mjs exists,
-// and the email sign-up tests if tests/signup.test.mjs exists.
+// and the email sign-up tests if tests/signup.test.mjs exists, and the feedback-page tests if tests/feedback.test.mjs exists.
 // Usage: node tests/check-qbank.mjs [file.json ...]   (no args = whole bank + manifest)
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join, basename } from "node:path";
@@ -157,6 +157,11 @@ if (process.argv[1] && process.argv[1].endsWith("check-qbank.mjs")) {
   const su = join(ROOT, "tests", "signup.test.mjs");
   if (process.argv.length <= 2 && existsSync(su)) {
     const r = await import(su);
+    if (typeof r.default === "function") code += await r.default();
+  }
+  const fb = join(ROOT, "tests", "feedback.test.mjs");
+  if (process.argv.length <= 2 && existsSync(fb)) {
+    const r = await import(fb);
     if (typeof r.default === "function") code += await r.default();
   }
   process.exit(code ? 1 : 0);

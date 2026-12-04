@@ -23,7 +23,9 @@
   // The one sentence about usage counts (js/analytics.js), used in Settings and Help. Keep it in step with index.html and the exam pages.
   // The one sentence about the optional email sign-up (js/signup.js), used in Settings and Help.
   var SIGNUP_NOTE = "If you choose to sign up for updates, your email address is sent to TebScribe's mailing list; nothing else from the app is attached to it.";
-  var USAGE_NOTE = "Only if you accepted analytics on the site's cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions), with no notes, written text or personal details.";
+  var USAGE_NOTE = "Only if you accepted analytics on the site's cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions, and the choices ticked on the feedback form), with no notes, written text or personal details.";
+  // "Tell us what you need" (js/feedback.js, #/feedback): a quiet one-line link, or nothing if that script did not load.
+  function fbLine(lead, placement) { return T.feedback && typeof T.feedback.line === "function" ? T.feedback.line(lead, placement) : null; }
   if (!ui || !S) return;
   var h = ui.el, uid = 0, MIN_N = 8, PAGE = 25;
   var CAVEAT = "Per USMLE announcements; confirm at usmle.org.";
@@ -277,15 +279,19 @@
       var lede = body.querySelector(".tbq-lede");
       if (lede && lede.parentNode === body) body.insertBefore(cta, lede.nextSibling); else body.appendChild(cta);
       if (ctx.intro) root.appendChild(ctx.intro); else body.insertBefore(h("h1.tbq-h1", null, "Free USMLE practice questions for IMGs"), body.firstChild);
-      /* optional email updates (js/signup.js): at the end of the intro, hidden for good after Subscribe or "Not now" */
+      /* the static intro carries the "All we ask" line with the feedback link; without it, add one */
+      var fb0 = ctx.intro && ctx.intro.querySelector('a[href="#/feedback"]') ? null : fbLine("Free, with no sign-up. All we ask is honest feedback.", "home");
+      if (fb0) body.appendChild(fb0);
+      /* optional email updates (js/signup.js): homeCard() is null until a first test is finished, so not on a first visit */
       var mail0 = T.signup ? T.signup.homeCard() : null;
       if (mail0) body.appendChild(mail0);
-      return function () { cta.remove(); if (mail0) mail0.remove(); };
+      return function () { cta.remove(); if (fb0) fb0.remove(); if (mail0) mail0.remove(); };
     }
 
     /* returning learner */
     var pg = page(root), ps = S.planStatus(), active = S.activeSession(), sb = storageBanner();
-    pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Your practice"), p("Everything here is saved on this device only.", "tbq-muted")));
+    pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Your practice"), p("Everything here is saved on this device only.", "tbq-muted"),
+      fbLine("Free, with no sign-up. All we ask is honest feedback: what works, what doesn't and what you need next.", "home")));
     if (sb) pg.appendChild(sb);
     if (active) {
       var answered = Object.keys(active.items || {}).filter(function (k) { return active.items[k] && active.items[k].selected; }).length;
@@ -349,7 +355,7 @@
       }
     } else recent.appendChild(p("No tests yet. Pick a quick start above.", "tbq-muted"));
     pg.appendChild(recent);
-    /* optional email updates (js/signup.js): last on the page, hidden for good after Subscribe or "Not now" */
+    /* optional email updates (js/signup.js): last on the page, only after a first finished test, hidden for good after Subscribe or "Not now" */
     var mail = T.signup ? T.signup.homeCard() : null;
     if (mail) pg.appendChild(mail);
   }
@@ -1250,8 +1256,9 @@
       h("p", null, h("strong", null, "Not official. "), "This tool is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. The questions are original and are not taken from any examination. The tool does not predict a score or a chance of passing."),
       h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. " + USAGE_NOTE + " " + SIGNUP_NOTE + " The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
       h("p", null, h("strong", null, "Reporting a question. "), "Apart from those counts and an email address you choose to sign up with, the one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), "."),
+      h("p", null, h("strong", null, "Feedback. "), "The tool is free, with no sign-up. All we ask is honest feedback: tell us what works, what doesn't and what you need next. It goes by email from your own email app; nothing is sent automatically."),
       h("p", null, "For study practice only. Not medical advice."),
-      h("div.tbq-row", null, link("Help", "#/help", "secondary", "help"), link("IMG roadmap", "/IMG/", "quiet"))
+      h("div.tbq-row", null, link("Tell us what you need", "#/feedback", "secondary", "note"), link("Help", "#/help", "secondary", "help"), link("IMG roadmap", "/IMG/", "quiet"))
     ]));
   }
 
@@ -1274,7 +1281,8 @@
   }
   function renderHelp(root, params, ctx) {
     var pg = page(root, "narrow"), set = S.getSettings(), toc = h("ul.tbqv-toc"), secsBox = h("div.tbq-stack--lg"), want = params.query && params.query.s, target = null;
-    pg.appendChild(h("header.tbq-stack--sm", null, h("p.tbq-crumb", null, h("a", { href: "/IMG/" }, "← IMG roadmap")), h("h1.tbq-h1", null, "Help"), p("Short answers about how this practice tool works.", "tbq-muted")));
+    pg.appendChild(h("header.tbq-stack--sm", null, h("p.tbq-crumb", null, h("a", { href: "/IMG/" }, "← IMG roadmap")), h("h1.tbq-h1", null, "Help"), p("Short answers about how this practice tool works.", "tbq-muted"),
+      fbLine("Something missing, unclear or wrong?", "help")));
     pg.appendChild(h("nav", { "aria-label": "On this page" }, toc));
     pg.appendChild(secsBox);
     function sec(id, title, kids) {
@@ -1355,6 +1363,11 @@
       p("Reports are checked by Claude Sonnet, an AI model made by Anthropic, usually within minutes. If the question is flawed, it is corrected, a second independent check confirms the correction, and the question comes back to the bank with a note saying what changed. If the question is right, you get a message explaining why. When the AI cannot reach a safe decision, the report waits for the physician who runs this site. The physician can see every report, every AI decision and every reply, and can undo any correction."),
       p("What is sent: the question ID, the answer you chose, what you pick and write in the form, and a random number that identifies this browser so replies reach you. No name, email or account. Replies appear on the Messages page. While your report is open, the question is left out of your new tests unless you untick that box. Past tests and reviews still show it."),
       p("Questions in sets you imported yourself cannot be sent; for those, and whenever the review service is not available, the form offers an email to " + "support@tebscribe.com" + " instead.")]);
+
+    sec("feedback", "Feedback: tell us what you need", [
+      p("The tool is free and needs no sign-up. All we ask is honest feedback: what works, what doesn't and what you need next, for example more questions for your exam, images, full-length exams, or practice for U.S. patient interviews and notes."),
+      p("The feedback page asks a few optional questions and builds an email for you. Your own email app sends it to support@tebscribe.com, so nothing is sent automatically, and we read every message. For a problem with one question, \"Report a problem\" under its explanation is quicker."),
+      h("div.tbq-row", null, link("Tell us what you need", "#/feedback", "secondary", "note"))]);
 
     sec("question-format", "Question format for your own sets", [
       p("A question file is a JSON array of questions (or an object with a name and a questions array). Text is plain text; HTML is rejected. Each question needs these fields:"),
