@@ -1117,6 +1117,9 @@
     page.appendChild(TBQ.learn ? TBQ.learn.resultsAreas(sid, res) : el("section.tbq-stack", { "aria-labelledby": "tbx-r-area" }, el("h2.tbq-h2#tbx-r-area", null, "By area"),
       el("div.tbq-grid.tbq-grid--2", null, breakdown("By system", res.bySystem), breakdown("By discipline", res.byDiscipline)),
       el("p.tbq-small.tbq-muted", null, "Areas with only a few questions say little on their own. The Performance page adds up all your tests.")));
+    // tebIQ Academy card (js/signup.js): below the score and the area tables, at most once per finished test
+    var academy = TBQ.signup && typeof TBQ.signup.academyCard === "function" ? TBQ.signup.academyCard(sid) : null;
+    if (academy) page.appendChild(academy);
     // time
     var target = (set.secondsPerQuestion || 90) * ((ses.timer && ses.timer.multiplier) || 1);
     function stat(label, value, sub) { return el("div.tbq-stat", null, el("div.tbq-stat__label", null, label), el("div.tbq-stat__value", null, value), sub ? el("div.tbq-stat__sub", null, sub) : null); }

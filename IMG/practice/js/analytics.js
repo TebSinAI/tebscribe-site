@@ -25,17 +25,19 @@
  * - Wraps report.submit -> practice_report_submit; report.onChange (reply/status) -> practice_report_result.
  * - Listens for the "tbq:route" window event that app.js dispatches on each render -> practice_view
  *   (+ practice_highyield_view). report-ui.js calls TBQ.track for practice_report_open / practice_report_fallback.
+ * - signup.js calls TBQ.track for practice_signup { placement, result }, practice_academy_click { link, placement } and
+ *   GA's recommended generate_lead { form: "practice_app" } (a new email subscriber). The email address is never passed.
  */
 (function (root) {
   "use strict";
 
   const EVENTS = ["practice_view", "practice_test_start", "practice_question_answered", "practice_test_finish",
     "practice_report_open", "practice_report_submit", "practice_report_fallback", "practice_report_result",
-    "practice_highyield_view", "practice_backup", "practice_flag"];
+    "practice_highyield_view", "practice_backup", "practice_flag", "practice_signup", "practice_academy_click", "generate_lead"];
   const PARAMS = ["view", "step", "mode", "timed", "question_count", "pool", "source", "file", "day", "blocks",
     "question_id", "system", "discipline", "correct", "first_attempt", "confidence", "seconds",
     "answered", "unanswered", "percent_correct", "minutes", "kind", "route", "keep_out", "action", "outcome",
-    "on", "group", "merge", "ok", "transport_type", "page_location"];
+    "on", "group", "merge", "ok", "placement", "result", "link", "form", "transport_type", "page_location"];
   const VIEWS = ["home", "build", "exam", "results", "review", "question", "stats", "plan", "browse", "settings", "help",
     "messages", "highyield", "start", "exam_page"];
   const SAFE = /^[A-Za-z0-9_.:\- ]{1,100}$/;

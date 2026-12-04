@@ -21,6 +21,8 @@
   "use strict";
   var T = (window.TBQ = window.TBQ || {}), ui = T.ui, S = T.store;
   // The one sentence about usage counts (js/analytics.js), used in Settings and Help. Keep it in step with index.html and the exam pages.
+  // The one sentence about the optional email sign-up (js/signup.js), used in Settings and Help.
+  var SIGNUP_NOTE = "If you choose to sign up for updates, your email address is sent to TebScribe's mailing list; nothing else from the app is attached to it.";
   var USAGE_NOTE = "Only if you accepted analytics on the site's cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions), with no notes, written text or personal details.";
   if (!ui || !S) return;
   var h = ui.el, uid = 0, MIN_N = 8, PAGE = 25;
@@ -275,7 +277,10 @@
       var lede = body.querySelector(".tbq-lede");
       if (lede && lede.parentNode === body) body.insertBefore(cta, lede.nextSibling); else body.appendChild(cta);
       if (ctx.intro) root.appendChild(ctx.intro); else body.insertBefore(h("h1.tbq-h1", null, "Free USMLE practice questions for IMGs"), body.firstChild);
-      return function () { cta.remove(); };
+      /* optional email updates (js/signup.js): at the end of the intro, hidden for good after Subscribe or "Not now" */
+      var mail0 = T.signup ? T.signup.homeCard() : null;
+      if (mail0) body.appendChild(mail0);
+      return function () { cta.remove(); if (mail0) mail0.remove(); };
     }
 
     /* returning learner */
@@ -344,6 +349,9 @@
       }
     } else recent.appendChild(p("No tests yet. Pick a quick start above.", "tbq-muted"));
     pg.appendChild(recent);
+    /* optional email updates (js/signup.js): last on the page, hidden for good after Subscribe or "Not now" */
+    var mail = T.signup ? T.signup.homeCard() : null;
+    if (mail) pg.appendChild(mail);
   }
 
   /* ───────────── build (new test) ───────────── */
@@ -1197,7 +1205,8 @@
         download("tebscribe-usmle-practice-" + today() + ".json", JSON.stringify(S.exportAll()));
         ui.toast("Backup file saved to your downloads. Keep it somewhere safe.", { kind: "success" });
       }, "download"), filePicker("Import a backup…", "secondary", doImport)),
-      importMsg, h("hr.tbqv-hr"), resetBox, h("hr.tbqv-hr"), eraseBox
+      importMsg, h("hr.tbqv-hr"), resetBox, h("hr.tbqv-hr"), eraseBox,
+      T.signup ? h("hr.tbqv-hr") : null, T.signup ? T.signup.settingsBlock() : null
     ]));
 
     /* custom sets */
@@ -1239,8 +1248,8 @@
       examLinks("A page about each exam:"),
       h("p", null, h("strong", null, "Question status. "), reviewed + " of " + total.total + " questions have been reviewed by a physician. The rest are drafts and are marked \"Draft\". Drafts can contain mistakes. Check anything that looks wrong against a current reference."),
       h("p", null, h("strong", null, "Not official. "), "This tool is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. The questions are original and are not taken from any examination. The tool does not predict a score or a chance of passing."),
-      h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. " + USAGE_NOTE + " The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
-      h("p", null, h("strong", null, "Reporting a question. "), "Apart from those counts, the one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), "."),
+      h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. " + USAGE_NOTE + " " + SIGNUP_NOTE + " The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
+      h("p", null, h("strong", null, "Reporting a question. "), "Apart from those counts and an email address you choose to sign up with, the one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), "."),
       h("p", null, "For study practice only. Not medical advice."),
       h("div.tbq-row", null, link("Help", "#/help", "secondary", "help"), link("IMG roadmap", "/IMG/", "quiet"))
     ]));
@@ -1325,7 +1334,8 @@
     sec("privacy", "Privacy: what stays on this device", [
       p("Your answers, notes, flags, plan and settings are saved in this browser only and are never sent to us. There is no account."),
       p(USAGE_NOTE + " These counts follow the choice you made in the cookie banner; you can change it at any time, and Do Not Track or Global Privacy Control turns them off."),
-      h("p", null, h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), ". A report you choose to send about a question is the one other thing that leaves this device; see \"Reporting a problem with a question\" below.")]);
+      p(SIGNUP_NOTE + " Signing up is optional; the form is in Settings, under Your data."),
+      h("p", null, h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), ". Apart from that, a report you choose to send about a question is the one other thing that leaves this device; see \"Reporting a problem with a question\" below.")]);
 
     sec("offline", "Using it offline, and adding it to your home screen", [
       p("After the first full load, the app and the questions are kept on your device, so you can practise without a connection. When you see the message \"Ready to use offline\", it is done. This also saves mobile data: later visits download very little."),

@@ -260,6 +260,30 @@ test("reports: submit (sent / queued), result outcomes once each, no text or tok
   assertClean(w, ["secret-token", "srv-1", "key is C", "physician", "right"]);
 });
 
+test("sign-up and Academy events: allowlisted, consent-gated, and never carry an email address", () => {
+  const w = fakeWin(), a = A.create({ win: w });
+  for (const name of ["practice_signup", "practice_academy_click", "generate_lead"]) assert.ok(A.EVENTS.includes(name), name);
+  for (const k of ["placement", "result", "link", "form"]) assert.ok(A.PARAMS.includes(k), k);
+  a.track("practice_signup", { placement: "home", result: "ok", email: "doc@example.com" });
+  a.track("practice_signup", { placement: "settings", result: "error" });
+  a.track("generate_lead", { form: "practice_app", email: "doc@example.com", value: 1, currency: "USD" });
+  a.track("practice_academy_click", { link: "spots", placement: "results" });
+  a.track("practice_academy_click", { link: "email", placement: "results" });
+  // even an email address passed under an allowed name is dropped (SAFE has no "@")
+  a.track("practice_signup", { placement: "doc@example.com", result: "ok" });
+  assert.deepEqual(events(w, "practice_signup").map((p) => [p.placement, p.result]), [["home", "ok"], ["settings", "error"], [undefined, "ok"]]);
+  assert.deepEqual(events(w, "generate_lead").map((p) => Object.keys(p).sort()), [["form", "page_location"]]);
+  assert.equal(events(w, "generate_lead")[0].form, "practice_app");
+  assert.deepEqual(events(w, "practice_academy_click").map((p) => [p.link, p.placement]), [["spots", "results"], ["email", "results"]]);
+  assertClean(w, ["@", "example.com", "doc"]);
+  // declined: nothing at all
+  const d = fakeWin({ consent: DECLINED }), b = A.create({ win: d });
+  b.track("practice_signup", { placement: "home", result: "ok" });
+  b.track("generate_lead", { form: "practice_app" });
+  b.track("practice_academy_click", { link: "spots", placement: "results" });
+  assert.equal(d.calls.length, 0);
+});
+
 export default async function runAll() {
   let failed = 0;
   for (const [name, fn] of tests) {

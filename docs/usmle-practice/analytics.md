@@ -8,9 +8,9 @@ what to register in GA4 so you can see them, and how to answer three questions:
 - (b) How many questions are used?
 - (c) Did learners have problems with questions?
 
-Code: `IMG/practice/js/analytics.js` (all events except two), `js/report-ui.js` (report dialog opened, email
-fallback), `js/exam-page.js` (the three exam landing pages). Tests: `tests/analytics.test.mjs`, run by
-`node tests/check-qbank.mjs`.
+Code: `IMG/practice/js/analytics.js` (the allowlist and the consent gate; most events), `js/report-ui.js` (report
+dialog opened, email fallback), `js/exam-page.js` (the three exam landing pages), `js/signup.js` (email sign-up and the
+tebIQ Academy card). Tests: `tests/analytics.test.mjs` and `tests/signup.test.mjs`, run by `node tests/check-qbank.mjs`.
 
 ## Read this first: what GA can and cannot show
 
@@ -44,6 +44,9 @@ Every event also carries `page_location` (origin and path only).
 | `practice_highyield_view` | The High-yield review screen opens | `step`, `group` (`system` or `subject`) |
 | `practice_flag` | A question is flagged or unflagged | `question_id`, `on` (true/false), `step` |
 | `practice_backup` | A backup file is exported or imported | `action` (`export`, `import`), `merge`, `ok` (import only) |
+| `practice_signup` | The learner pressed Subscribe on the optional "Get updates by email" form and the mailing-list service answered (or could not be reached) | `placement` (`home`, `settings`, `results`), `result` (`ok` = subscribed or already on the list, `error`). Never the email address |
+| `generate_lead` | GA's recommended lead event, sent with `practice_signup` when the reply is 201 (a new subscriber) | `form` = `practice_app` (the /IMG/ page sends `img_roadmap`, the early-access page `img_spots`) |
+| `practice_academy_click` | A link on the tebIQ Academy card under a test's results | `link` (`spots` = "Join the early-access list", `email` = "Get updates by email" opened the form), `placement` = `results` |
 
 Values used above:
 
