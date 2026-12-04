@@ -23,6 +23,8 @@
  *   finishSession -> practice_question_answered for each answer not yet sent + practice_test_finish,
  *   setFlag / setQuestionFlag -> practice_flag, exportAll / importAll -> practice_backup.
  * - Wraps report.submit -> practice_report_submit; report.onChange (reply/status) -> practice_report_result.
+ *   practice_test_start.source: the chooser passes createSession({ source }) = simulation | system | subject | weakest |
+ *   missed (SOURCES); otherwise retry / file / start_link / builder / quickstart / plan / other from the options and route.
  * - Listens for the "tbq:route" window event that app.js dispatches on each render -> practice_view
  *   (+ practice_highyield_view). report-ui.js calls TBQ.track for practice_report_open / practice_report_fallback.
  * - signup.js calls TBQ.track for practice_signup { placement, result }, practice_academy_click { link, placement } and
@@ -42,7 +44,10 @@
     "answered", "unanswered", "percent_correct", "minutes", "kind", "route", "keep_out", "action", "outcome",
     "on", "group", "merge", "ok", "placement", "result", "link", "form", "exam", "needs", "transport_type", "page_location"];
   const VIEWS = ["home", "build", "exam", "results", "review", "question", "stats", "plan", "browse", "settings", "help",
-    "messages", "highyield", "start", "exam_page", "feedback"];
+    "messages", "highyield", "start", "exam_page", "feedback", "memorize"];
+  // practice_test_start "source" values a caller may name itself (createSession opts.source), from the "How do you want to
+  // practise?" chooser on Home and in the builder. Anything else falls back to the route-based source.
+  const SOURCES = ["simulation", "system", "subject", "weakest", "missed"];
   const SAFE = /^[A-Za-z0-9_.:\- ]{1,100}$/;
   const URL_RE = /^https?:\/\/[^\s?#]{1,95}$/;
   // practice_feedback "needs": a comma-separated list of checkbox ids (feedback.js NEEDS), nothing else.
@@ -137,6 +142,7 @@
     let source = "other", file = null;
     if (Array.isArray(opts.qids)) source = "retry";
     else if (typeof opts.fileId === "string" && opts.fileId) { source = "file"; file = opts.fileId.indexOf("custom:") === 0 ? "custom" : opts.fileId.replace(/\.json$/, ""); }
+    else if (SOURCES.indexOf(opts.source) > -1) source = opts.source;
     else if (routeName === "start") source = "start_link";
     else if (routeName === "build") source = "builder";
     else if (routeName === "home") source = "quickstart";

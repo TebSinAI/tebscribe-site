@@ -139,6 +139,7 @@ test("practice_view: route name and step only, never ids", () => {
   assert.deepEqual(events(w, "practice_view").map((p) => [p.view, p.step]), [["exam", "step3"], ["question", "step1"], ["stats", undefined], ["other", undefined], ["highyield", "step2ck"]]);
   assert.deepEqual(events(w, "practice_highyield_view").map((p) => [p.step, p.group]), [["step2ck", "subject"]]);
   assertClean(w, ["s-1", "q1\""]);
+  assert.equal(A.viewParams({ name: "memorize", args: [], query: {} }, store).view, "memorize", "the How to memorize guide is its own view");
 });
 
 test("timed test: start, one answered event per answered question at the end, finish with the unanswered count", async () => {
@@ -219,6 +220,11 @@ test("finishEvents: pure, skips already-sent and unanswered questions; Step 3 da
   assert.equal(A.startParams({ qids: [] }, { fileId: "step2ck-block1.json" }, "home").file, "step2ck-block1");
   assert.equal(A.startParams({ qids: [] }, { fileId: "custom:abc" }, "home").file, "custom");
   assert.equal(A.startParams({ qids: [] }, { step: "step1" }, "start").source, "start_link");
+  // the "How do you want to practise?" chooser names its own source; unknown values fall back to the route
+  for (const src of ["simulation", "system", "subject", "weakest", "missed"]) assert.equal(A.startParams({ qids: [] }, { source: src }, "home").source, src);
+  assert.equal(A.startParams({ qids: [] }, { source: "evil<script>" }, "build").source, "builder");
+  assert.equal(A.startParams({ qids: [] }, { source: "weakest", qids: ["a"] }, "home").source, "retry", "a fixed list of ids is still a retry");
+  assert.equal(A.startParams({ qids: [] }, { pool: "missed", source: "missed" }, "build").pool, "missed");
 });
 
 test("imported questions are sent as question_id \"custom\"", () => {

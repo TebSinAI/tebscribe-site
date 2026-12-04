@@ -189,6 +189,70 @@
     return "Every question here is a draft until a physician has reviewed it. Reviewed questions are marked. If something looks wrong, check it against a current reference.";
   }
 
+  /* ───────────── "How do you want to practise?" (Home and the builder) ─────────────
+     Five ways in, with live counts for one exam. Each returns { id, title, n (badge), sub, off (reason when it cannot
+     be used), alt: { label, id } (a secondary choice), weak (store.weakestFilter result) }. The caller decides what a
+     pick does: Home opens the builder preset (#/build?preset=<id>) or starts directly; the builder applies the preset. */
+  var WAYS = ["simulation", "system", "subject", "weakest", "missed"];
+  function areaIds(step, kind) { var list = kind === "systems" ? S.taxonomy().systems : S.taxonomy().disciplines; return list.filter(function (x) { var f = { step: step }; f[kind] = [x.id]; return S.counts(f).total > 0; }); }
+  function simBlocks(step, ex, total) { return ex ? Math.max(1, Math.min(ex.blocks, Math.ceil(total / ex.blockSize))) : 0; }
+  function weakOf(step) { return typeof S.weakestFilter === "function" ? S.weakestFilter(step, { areas: 3, minN: MIN_N }) : { enough: false, minN: MIN_N, message: "", areas: [] }; }
+  function lastChoices() {
+    var b = prefs().build || {}, mode = b.mode === "timed" ? "timed" : "tutor";
+    return { mode: mode, timer: typeof b.timer === "boolean" ? b.timer : mode === "timed" };
+  }
+  function choiceWords(c) { return (c.mode === "timed" ? "explanations at the end" : "explanations after each question") + ", " + (c.timer ? "timer on" : "no timer"); }
+  function waysData(step) {
+    var all = S.counts({ step: step }), ex = examCfg(step, ""), name = S.label("step", step), none = all.total ? null : noQs(step);
+    var sys = areaIds(step, "systems"), sub = areaIds(step, "disciplines"), weak = weakOf(step), last = lastChoices();
+    var blocks = simBlocks(step, ex, all.total), nq = ex ? Math.min(all.total, blocks * ex.blockSize) : 0, out = [];
+    out.push({ id: "simulation", title: "Full simulated exam", n: ex && all.total ? plural(blocks, "block") : "",
+      sub: !ex ? "" : blocks >= ex.blocks ? plural(blocks, "timed block") + " of up to " + ex.blockSize + " questions, " + mins(ex.blockSeconds) + " each, with break time. Like test day."
+        : plural(blocks, "timed block") + " (" + plural(nq, "question") + "), " + mins(ex.blockSeconds) + " each, with break time. The real exam has " + ex.blocks + "; the bank has enough " + name + " questions for " + blocks + " so far.",
+      off: none || (ex ? null : "Exam simulation is not set up for " + name + " yet.") });
+    out.push({ id: "system", title: "By body system", n: plural(sys.length, "system"),
+      sub: "Choose one or more, such as " + listWords(sys.slice(0, 2).map(function (x) { return x.label; })) + ". As practice, or as a timed simulation.", off: none });
+    out.push({ id: "subject", title: "By subject", n: plural(sub.length, "subject"),
+      sub: "Choose one or more, such as " + listWords(sub.slice(0, 2).map(function (x) { return x.label; })) + ". As practice, or as a timed simulation.", off: none });
+    out.push({ id: "weakest", title: "My weakest areas", n: weak.enough ? plural(weak.count, "question") : "", weak: weak,
+      sub: weak.enough ? listWords(weak.areas.map(function (a) { return a.label + " (" + pct(a.accuracy) + ")"; })) + ". " + plural(Math.min(20, weak.count), "question") + " in one tap, new and missed ones first; " + choiceWords(last) + "." : "",
+      off: none || (weak.enough ? null : "Answer at least " + weak.minN + " questions in an area to find your weakest."),
+      alt: !none && !weak.enough ? { id: "mixed", label: "Start a mixed test instead" } : null });
+    out.push({ id: "missed", title: "Everything I got wrong", n: all.missed ? plural(all.missed, "question") : "",
+      sub: "Every " + name + " question you have answered wrong at least once, even if you got it right later.",
+      off: none || (all.missed ? null : "Nothing answered wrong yet. Questions you miss collect here."),
+      alt: all.incorrect ? { id: "incorrect", label: "Only wrong on my last try (" + all.incorrect + ")" } : null });
+    return out;
+  }
+  /* the chooser itself; onPick(id) for a usable choice, onPick(alt.id) for a secondary one; pressed = selected id (builder) */
+  function waysBox(step, onPick, o) {
+    o = o || {};
+    var box = h("div.tbqv-ways" + (o.compact ? ".tbqv-ways--compact" : ""), { role: "group", "aria-label": "How do you want to practise?" });
+    waysData(step).forEach(function (w) {
+      var off = !!w.off, main = h("button.tbqv-way__main", { type: "button", "data-way": w.id, "aria-disabled": off ? "true" : null, "aria-pressed": o.pressable ? String(o.pressed === w.id) : null },
+        h("span.tbqv-way__head", null, h("span.tbqv-way__title", null, w.title), w.n && !off ? h("span.tbqv-way__n", null, w.n) : null),
+        h("span.tbqv-way__sub", null, off ? w.off : w.sub));
+      main.addEventListener("click", function () { if (off) { if (o.announce) o.announce(w.off); return; } onPick(w.id, w); });
+      var alt = w.alt ? h("button.tbq-btn.tbq-btn--quiet.tbq-btn--sm.tbqv-way__alt", { type: "button", "data-way-alt": w.alt.id }, w.alt.label) : null;
+      if (alt) alt.addEventListener("click", function () { onPick(w.alt.id, w); });
+      box.appendChild(h("div.tbqv-way" + (off ? ".tbqv-way--off" : ""), { "data-way-card": w.id }, main, alt));
+    });
+    return box;
+  }
+  /* Home: what a pick does. Simulation, system, subject and "everything wrong" open the builder preset; weakest starts at once. */
+  function homePick(ctx, step) {
+    return function (id, w) {
+      if (id === "weakest") {
+        var wk = w.weak, last = lastChoices();
+        startTest(ctx, Object.assign({}, wk.filter, { mode: last.mode, timer: last.timer, count: Math.min(20, wk.count), prefer: "missed", label: wk.label, source: "weakest" }));
+      } else if (id === "mixed") {
+        var l2 = lastChoices(), n = Math.min(20, S.counts({ step: step }).total);
+        startTest(ctx, { step: step, mode: l2.mode, timer: l2.timer, count: n, label: S.label("step", step) + " mixed test" });
+      } else if (id === "incorrect") ctx.go(buildHref({ step: step, preset: "missed", pool: "incorrect" }).slice(1));
+      else ctx.go(buildHref({ step: step, preset: id }).slice(1));
+    };
+  }
+
   /* ───────────── home ───────────── */
   function quickStarts(ctx, step, set, timerPref) {
     var all = S.counts({ step: step }), img = S.counts({ step: step, tags: ["img-focus"] }), box = h("div.tbq-grid.tbqv-quick");
