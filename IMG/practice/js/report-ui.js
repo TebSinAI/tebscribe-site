@@ -62,6 +62,9 @@
     if (o.sid) { var s = S.getSession(o.sid), it = s && s.items && s.items[q.id]; return (it && it.selected) || null; }
     return null;
   }
+  // Usage event (js/analytics.js; sent only with analytics consent, never with any text the learner wrote).
+  function track(name, params) { try { if (typeof T.track === "function") T.track(name, params); } catch (e) {} }
+  function routeOf(can) { return can.ok ? "service" : can.reason === "offline" ? "queued_offline" : can.reason === "custom" ? "custom_set" : "email_fallback"; }
   function announce(msg) { var st = doc.getElementById("tbq-status"); if (st) { st.textContent = ""; setTimeout(function () { st.textContent = msg; }, 60); } }
 
   /* ───────────── corrected-question note ───────────── */
@@ -109,14 +112,17 @@
       h("p", null, why),
       h("p.tbr-id", null, "Question ID: ", h("code", null, q.id)),
       h("div.tbq-row", null,
-        h("a.tbq-btn.tbq-btn--secondary.tbq-btn--sm", { href: "mailto:" + CONTACT + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body) }, "Email " + CONTACT),
+        h("a.tbq-btn.tbq-btn--secondary.tbq-btn--sm", { href: "mailto:" + CONTACT + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body),
+          onclick: function () { track("practice_report_fallback", { question_id: q.id, step: q.step, action: "email", route: routeOf({ ok: false, reason: reason }) }); } }, "Email " + CONTACT),
         h("button.tbq-btn.tbq-btn--quiet.tbq-btn--sm", { type: "button", onclick: function () {
+          track("practice_report_fallback", { question_id: q.id, step: q.step, action: "copy_id", route: routeOf({ ok: false, reason: reason }) });
           copyText(q.id).then(function () { copied.textContent = "Question ID copied."; }, function () { copied.textContent = "Could not copy. Select the ID above instead."; });
         } }, "Copy question ID"), copied));
   }
 
   function open(q, o) {
     var can = R.canReport(q.id);
+    track("practice_report_open", { question_id: q.id, step: q.step, route: routeOf(can) });
     if (!can.ok && !can.canQueue) {
       ui.modal({ title: "Report a problem with this question", body: fallbackBody(q, can.reason), actions: [{ label: "Close", kind: "primary" }] });
       return;

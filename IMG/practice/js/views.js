@@ -20,6 +20,8 @@
 (function () {
   "use strict";
   var T = (window.TBQ = window.TBQ || {}), ui = T.ui, S = T.store;
+  // The one sentence about usage counts (js/analytics.js), used in Settings and Help. Keep it in step with index.html and the exam pages.
+  var USAGE_NOTE = "Only if you accepted analytics on the site's cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions), with no notes, written text or personal details.";
   if (!ui || !S) return;
   var h = ui.el, uid = 0, MIN_N = 8, PAGE = 25;
   var CAVEAT = "Per USMLE announcements; confirm at usmle.org.";
@@ -1188,7 +1190,8 @@
         });
       })));
     pg.appendChild(card("Your data", [
-      p("Your answers, notes and plan are stored in this browser on this device. Nothing is sent to a server, so there is no account that can lose your progress, and also no automatic copy. Export a backup now and then, and before you clear your browser data."),
+      p("Your answers, notes and plan are stored in this browser on this device. They are not sent to a server, so there is no account that can lose your progress, and also no automatic copy. Export a backup now and then, and before you clear your browser data."),
+      p(USAGE_NOTE, "tbq-muted"),
       small("On this device now: history for " + plural(used.used, "answered question") + ", " + plural(nTests, "test") + (info.usedBytes != null ? ", about " + Math.max(1, Math.round(info.usedBytes / 1024)) + " KB" : "") + "." + (info.persistent ? "" : " This browser is not saving to disk, so it will be lost when the tab closes.")),
       h("div.tbq-row", null, btn("Export a backup file", "primary", function () {
         download("tebscribe-usmle-practice-" + today() + ".json", JSON.stringify(S.exportAll()));
@@ -1236,8 +1239,8 @@
       examLinks("A page about each exam:"),
       h("p", null, h("strong", null, "Question status. "), reviewed + " of " + total.total + " questions have been reviewed by a physician. The rest are drafts and are marked \"Draft\". Drafts can contain mistakes. Check anything that looks wrong against a current reference."),
       h("p", null, h("strong", null, "Not official. "), "This tool is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. The questions are original and are not taken from any examination. The tool does not predict a score or a chance of passing."),
-      h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
-      h("p", null, h("strong", null, "Reporting a question. "), "The one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), "."),
+      h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. " + USAGE_NOTE + " The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
+      h("p", null, h("strong", null, "Reporting a question. "), "Apart from those counts, the one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), "."),
       h("p", null, "For study practice only. Not medical advice."),
       h("div.tbq-row", null, link("Help", "#/help", "secondary", "help"), link("IMG roadmap", "/IMG/", "quiet"))
     ]));
@@ -1318,6 +1321,11 @@
       h("ol", null, h("li", null, "On the old device, open Settings and choose \"Export a backup file\"."), h("li", null, "Send the file to the new device (email it to yourself, or use a cloud drive or a cable)."), h("li", null, "On the new device, open Settings and choose \"Import a backup\". \"Add to this device\" keeps what is already there.")),
       p("There is no account and no automatic sync. Clearing your browser data, or using a private window, removes your progress. Export a backup from time to time."),
       h("div.tbq-row", null, link("Open Settings", "#/settings", "secondary", "settings"))]);
+
+    sec("privacy", "Privacy: what stays on this device", [
+      p("Your answers, notes, flags, plan and settings are saved in this browser only and are never sent to us. There is no account."),
+      p(USAGE_NOTE + " These counts follow the choice you made in the cookie banner; you can change it at any time, and Do Not Track or Global Privacy Control turns them off."),
+      h("p", null, h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), ". A report you choose to send about a question is the one other thing that leaves this device; see \"Reporting a problem with a question\" below.")]);
 
     sec("offline", "Using it offline, and adding it to your home screen", [
       p("After the first full load, the app and the questions are kept on your device, so you can practise without a connection. When you see the message \"Ready to use offline\", it is done. This also saves mobile data: later visits download very little."),
