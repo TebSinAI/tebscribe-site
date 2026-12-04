@@ -205,7 +205,7 @@
     "answer": "E",
     "explanation": {
       "summary": "A head-to-head trial in which the comparator is given below its standard effective dose is biased in favor of the new drug, so a superiority claim from it is not credible.",
-      "correct": "The standard dose of omeprazole for healing erosive esophagitis is 20 mg or more daily; 10 mg is a low maintenance-range dose. Comparing the new drug at its full dose with the old drug at half its usual healing dose guarantees an advantage that tells you nothing about how the two drugs compare when each is used properly. A fair comparison gives each arm its optimal, guideline-recommended regimen. Everything else about the trial (randomization, blinding, objective endoscopic outcome, large size) is sound, which is exactly why the comparator dose is the single feature that most undermines the claim.",
+      "correct": "The U.S.-labeled dose of omeprazole for healing erosive esophagitis is 20 mg once daily; 10 mg is half that dose and is used in some countries only for maintenance or mild symptoms. Comparing the new drug at its full dose with the old drug at half its usual healing dose guarantees an advantage that tells you nothing about how the two drugs compare when each is used properly. A fair comparison gives each arm its optimal, guideline-recommended regimen. Everything else about the trial (randomization, blinding, objective endoscopic outcome, large size) is sound, which is exactly why the comparator dose is the single feature that most undermines the claim.",
       "distractors": {
         "A": "Eight weeks is the usual time point for judging healing of erosive esophagitis, so the outcome timing is appropriate. Long-term data would matter for a claim about maintenance of remission or long-term safety.",
         "B": "With 1,200 patients and a 15-percentage-point difference, the trial has ample power and a very small p value. Sample size would be a concern if the difference were small and nonsignificant.",
@@ -305,7 +305,7 @@
       "correct": "The trial was designed and powered around one primary end point, and its hazard ratio of 0.89 has a 95% CI of 0.78 to 1.02, which includes 1.0: the trial did not show that Cardiovex works. The advertisement instead leads with a secondary end point. Testing several secondary end points after a failed primary raises the chance that at least one is significant by chance alone (multiple comparisons), and the usual hierarchical testing rule says secondary end points are formally tested only if the primary is positive. So the 18% reduction (hazard ratio 0.82) is a hint worth testing in a new trial, not proof of benefit. Note also that the absolute difference is only 2 percentage points (11.0% to 9.0%).",
       "distractors": {
         "A": "Taken alone, a CI of 0.70 to 0.96 excludes 1.0, but the result is one of several secondary analyses performed after the primary analysis failed. The nominal CI does not account for multiple testing. It would be a valid claim if the primary end point had been significant and the secondary was tested in a prespecified order.",
-        "C": "Cardiovascular death was not reported separately and the composite primary end point was not significant. Subtracting the counts (about 130 versus 120 patients whose first event was death) gives no suggestion of a mortality benefit.",
+        "C": "Cardiovascular death was not reported separately and the composite primary end point was not significant. Subtracting the hospitalization counts from the composite (130 versus 120 patients who died of cardiovascular causes without a prior heart failure hospitalization) gives no suggestion of a mortality benefit.",
         "D": "The primary composite was the outcome on which the trial was judged, and it was not significant. Including deaths does not hide a benefit here; the composite result is simply the main answer of the trial.",
         "E": "A nonsignificant primary result may reflect inadequate power or a true lack of effect; the table alone cannot prove which. The point estimate (0.89) and CI are compatible with a modest benefit or none."
       },
@@ -499,7 +499,7 @@
     "answer": "E",
     "explanation": {
       "summary": "Trials stopped early for benefit, especially with few events, tend to overestimate the treatment effect, because stopping is triggered when random fluctuation makes the effect look unusually large.",
-      "correct": "Treatment effects fluctuate by chance as events accumulate. A monitoring board stops a trial for benefit at the moment the observed effect crosses a strict boundary, so stopping selects a time when the estimate is at a random high. With only 90 of the 600 planned events, the estimate is imprecise (95% CI 0.36 to 0.85) and the 45% relative reduction is probably an overestimate; the true effect is more likely closer to the upper end of the interval. The benefit may still be real, since the CI excludes 1.0, but clinicians should expect a smaller effect in practice and in later trials, and longer-term harms have had little time to appear.",
+      "correct": "Treatment effects fluctuate by chance as events accumulate. A monitoring board stops a trial for benefit at the moment the observed effect crosses a strict boundary, so stopping selects a time when the estimate is at a random high. With only 90 of the 600 planned events, the estimate is imprecise (95% CI 0.36 to 0.85) and the 45% relative reduction is probably an overestimate; the true hazard ratio is probably closer to 1.0 than the reported 0.55. The benefit may still be real, since the CI excludes 1.0, but clinicians should expect a smaller effect in practice and in later trials, and longer-term harms have had little time to appear.",
       "distractors": {
         "A": "Randomization protects against confounding, but it does not protect against the selection of a stopping time. Truncation is a source of bias that arises after randomization, from the decision of when to look and stop.",
         "B": "A type II error is a false-negative result, failing to detect a real effect. This trial reported a significant benefit, so the relevant error would be type I (false positive) or overestimation, not type II.",
@@ -673,7 +673,7 @@
       "highYield": [
         "Risk ratio = risk in exposed / risk in unexposed = 0.40 / 0.20 = 2.0.",
         "Odds ratio = (a/b) / (c/d) = (400/600) / (200/800) = 2.67.",
-        "The odds ratio is always further from 1 than the risk ratio, and the gap grows as the outcome becomes more common.",
+        "Unless both equal 1, the odds ratio is further from 1 than the risk ratio, and the gap grows as the outcome becomes more common.",
         "Rare disease assumption: OR approximates RR when outcome incidence is under about 10%.",
         "Case-control studies yield odds ratios; cohort studies and trials can report risk ratios directly."
       ],
@@ -803,7 +803,7 @@
     "answer": "E",
     "explanation": {
       "summary": "Propensity score methods balance only the variables that are measured and included; they cannot remove confounding by unmeasured factors, which only randomization addresses.",
-      "correct": "A propensity score is each patient's predicted probability of receiving the treatment given the recorded variables. Matching on it balances those variables between groups, and here all 40 are well balanced. But the score cannot include what claims data do not contain. In very old adults, physicians tend to withhold anticoagulants from those who are frail, cognitively impaired, at high risk of falls or functionally dependent, and these same traits strongly predict death. Healthier, more robust patients are therefore more likely to be treated, which by itself would produce a lower mortality among users. A hazard ratio of 0.75 for all-cause mortality is larger than would be expected from stroke prevention alone, which is a further hint of residual confounding.",
+      "correct": "A propensity score is each patient's predicted probability of receiving the treatment given the recorded variables. Matching on it balances those variables between groups, and here all 40 are well balanced. But the score cannot include what claims data do not contain. In very old adults, physicians tend to withhold anticoagulants from those who are frail, cognitively impaired, at high risk of falls or functionally dependent, and these same traits strongly predict death. Healthier, more robust patients are therefore more likely to be treated, which by itself would produce a lower mortality among users. Because these traits could not enter the score, the lower mortality among users cannot be credited to the drug with confidence.",
       "distractors": {
         "A": "The abstract states that all 40 measured variables were well balanced after matching, so these variables are unlikely to explain the difference. Balancing measured confounders is exactly what propensity matching achieves.",
         "B": "The effect may differ between men and women, but effect modification describes a real difference in effect across subgroups, not a bias that invalidates the overall estimate. It would matter if the question were whom to treat.",
@@ -816,7 +816,7 @@
         "Propensity score = probability of receiving treatment given measured covariates; used to match, weight or adjust.",
         "It balances measured confounders only; residual confounding by unmeasured factors remains.",
         "Frailty and functional status are classic unmeasured confounders in claims data, favoring the treated (healthier) group.",
-        "An implausibly large benefit on all-cause mortality is a clue to residual confounding.",
+        "Withholding a drug from the frailest patients makes users look healthier, so the drug looks protective.",
         "Effect modification is a real difference in effect by subgroup, not a bias."
       ],
       "mnemonic": {
@@ -1715,11 +1715,11 @@
     "choices": [
       {
         "id": "A",
-        "text": "If the drug had no effect, a difference this large or larger would occur in about 3% of trials"
+        "text": "If the drug had no effect, a difference at least this large would occur in 3% of trials"
       },
       {
         "id": "B",
-        "text": "There is a 3% probability that the drug truly has no effect on migraine frequency"
+        "text": "There is a 3% probability that the drug truly has no effect on monthly migraine frequency"
       },
       {
         "id": "C",

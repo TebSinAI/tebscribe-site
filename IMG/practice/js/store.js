@@ -141,7 +141,7 @@
  *     Selection: seeded shuffle, never-answered questions first, then least recently answered. Choices are
  *     never shuffled. shortfall = requested - delivered when the pool is smaller than count.
  *     Exam mode: blockSize / blockSeconds / breakSeconds / blocks come ONLY from manifest.exam[step]
- *     ("no-exam-config" if absent). A short block gets proportional time (blockSeconds * n / blockSize), all
+ *     ("no-exam-config" if absent). Blocks hold blockSize items, the last one fewer; a full day form with a published item count spreads its items evenly (232 = 4 x 20 + 8 x 19). A block within 5% of blockSize gets the full blockSeconds, a shorter block proportional time (blockSeconds * n / blockSize), all
  *     block times are multiplied by settings.timeMultiplier, and a partial exam gets a proportional share of
  *     the break pool (breakSeconds * blocksInSession / blocks). Only the current block can be answered or
  *     navigated; nextBlock() locks the block for good.
@@ -1223,7 +1223,11 @@
       const xday = ex && ex.day ? ex.day : null;
       let requested = Number.isInteger(opts.count) && opts.count > 0 ? opts.count : null;
       if (requested === null) {
-        if (mode === "exam") requested = (Number.isInteger(opts.blocks) && opts.blocks > 0 ? Math.min(opts.blocks, ex.blocks) : ex.blocks) * ex.blockSize;
+        if (mode === "exam") {
+          requested = (Number.isInteger(opts.blocks) && opts.blocks > 0 ? Math.min(opts.blocks, ex.blocks) : ex.blocks) * ex.blockSize;
+          // a day with a published item count (Step 3 Day 1: 232 in 12 blocks) never asks for more than that
+          if (xday && xday.items) requested = Math.min(requested, xday.items);
+        }
         else requested = f.fileId || explicit ? cands.length : 20;
       }
       requested = Math.min(requested, 2000);
@@ -1277,9 +1281,16 @@
       if (timed && mode !== "exam") s.timer.limitMs = s.timer.remainingMs = Math.round(n * set.secondsPerQuestion * mult * 1000);
       if (mode === "exam") {
         const blocks = [];
-        for (let start = 0; start < n; start += ex.blockSize) {
-          const end = Math.min(n, start + ex.blockSize);
-          blocks.push({ start: start, end: end, limitMs: Math.round(ex.blockSeconds * 1000 * mult * (end - start) / ex.blockSize), status: start === 0 ? "active" : "pending" });
+        // Blocks of blockSize, the last one shorter. A full day form with a published item count (Step 3 Day 1:
+        // 232 in 12 blocks) instead spreads the items evenly, larger blocks first (4 x 20 + 8 x 19), as on the real
+        // exam. A block within 5% of full size gets the full block time; a shorter one gets proportional time.
+        const nb = Math.ceil(n / ex.blockSize), even = !!(xday && xday.items && n === xday.items && nb === ex.blocks);
+        const small = even ? Math.floor(n / nb) : ex.blockSize, extra = even ? n - small * nb : 0, slack = Math.floor(ex.blockSize * 0.05);
+        for (let b = 0, start = 0; b < nb; b++) {
+          const size = Math.min(n - start, small + (b < extra ? 1 : 0)), end = start + size;
+          const share = size >= ex.blockSize - slack ? 1 : size / ex.blockSize;
+          blocks.push({ start: start, end: end, limitMs: Math.round(ex.blockSeconds * 1000 * mult * share), status: start === 0 ? "active" : "pending" });
+          start = end;
         }
         const brk = Math.round((isNum(ex.breakSeconds) ? ex.breakSeconds : 0) * 1000 * Math.min(1, blocks.length / ex.blocks));
         s.exam = { blockSize: ex.blockSize, blockSeconds: ex.blockSeconds, blockIndex: 0, onBreak: false, breakTotalMs: brk, breakRemainingMs: brk, blocks: blocks };

@@ -1252,9 +1252,19 @@ test("shipped data: manifest exam config and blueprint, labs table, real bank en
     assert.equal(s3.ok, true, JSON.stringify(s3));
     assert.equal(s3.session.qids.length, Math.min(20, have3));
     assert.equal(s3.session.exam.day.id, d.id);
-    assert.equal(s3.session.exam.breakTotalMs, Math.round(3300000 / d.blocks));
+    assert.equal(s3.session.exam.breakTotalMs, Math.round((d.id === "day2" ? 2700000 : 3300000) / d.blocks));
     assert.ok(s3.session.qids.every((id) => store.getQuestion(id).step === "step3"));
     store.deleteSession(s3.session.id);
+  }
+  // a full Day 1 form stops at the published 232 items, spread 4 x 20 + 8 x 19, every block a full 30 minutes
+  const d1 = e3.days.find((d) => d.id === "day1");
+  if (d1 && d1.items && store.counts({ step: "step3", tags: [d1.tag] }).total >= d1.items) {
+    const f1 = store.createSession({ step: "step3", mode: "exam", day: "day1" }).session;
+    assert.equal(f1.qids.length, d1.items);
+    assert.ok(f1.qids.every((id) => store.getQuestion(id).tags.includes(d1.tag)));
+    assert.deepEqual(f1.exam.blocks.map((b) => b.end - b.start), [20, 20, 20, 20, 19, 19, 19, 19, 19, 19, 19, 19]);
+    assert.ok(f1.exam.blocks.every((b) => b.limitMs === 1800000));
+    store.deleteSession(f1.id);
   }
   for (const step of ["step1", "step2ck"]) {
     const have = store.counts({ step }).total;

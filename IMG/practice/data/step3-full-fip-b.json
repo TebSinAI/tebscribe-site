@@ -400,7 +400,7 @@
       "distractors": {
         "B": "The state medical board licenses physicians and investigates professional misconduct. A known vaccine reaction that was managed appropriately is not misconduct.",
         "C": "The National Practitioner Data Bank records malpractice payments and adverse actions against clinicians' licenses or privileges, not drug or vaccine reactions.",
-        "D": "The National Vaccine Injury Compensation Program accepts claims filed by the injured person or her representative. The physician's duty is to report the event and to tell her about the program; filing a claim is her decision.",
+        "D": "The National Vaccine Injury Compensation Program accepts claims filed by the injured person or her representative. The physician's role is to report the event and make sure she knows the program exists; filing a claim is her decision.",
         "E": "Manufacturers do receive reports and must forward them to VAERS, but telling a sales representative does not meet the provider's reporting obligation."
       },
       "pearl": "Vaccine reactions go to VAERS (CDC and FDA); reactions to drugs, biologics other than vaccines, and devices go to FDA MedWatch.",
@@ -638,12 +638,12 @@
         "source": "classic",
         "text": "ABCD",
         "meaning": [
-          "A: hospital (inpatient), skilled nursing, hospice",
-          "B: physicians and outpatient care",
-          "C: Medicare Advantage (private plans)",
-          "D: drugs"
+          "Admitted: inpatient hospital, skilled nursing facility and hospice care",
+          "Basic: physician and outpatient services, including observation",
+          "Combination: Medicare Advantage private plans that bundle A and B",
+          "Drugs: outpatient prescriptions"
         ],
-        "note": "Observation is outpatient, so it falls under B, not A."
+        "note": "Observation is outpatient, so it falls under B, not A, and does not count toward the 3 inpatient days."
       }
     },
     "glossary": [
@@ -791,7 +791,7 @@
         "HIPAA allows disclosure without authorization for treatment, payment and health care operations.",
         "Sharing information with another clinician treating the patient is a treatment disclosure.",
         "Verify the identity of an unknown caller before releasing information.",
-        "Authorization is required for disclosures to employers, life insurers, lawyers or marketers."
+        "Authorization is generally required for disclosures to employers, life insurers, lawyers or marketers."
       ],
       "mnemonic": {
         "type": "acronym",
@@ -960,7 +960,7 @@
       },
       {
         "term": "POLST",
-        "plain": "Physician (or Provider) Orders for Life-Sustaining Treatment: a signed form of medical orders about resuscitation and other treatment that travels with the patient."
+        "plain": "Originally Physician (or Provider) Orders for Life-Sustaining Treatment; the national form is now titled Portable Medical Orders. A signed form of medical orders about resuscitation and other treatment that travels with the patient."
       },
       {
         "term": "health care agent",
@@ -1482,7 +1482,7 @@
       "professionalism",
       "communication"
     ],
-    "stem": "A 52-year-old woman transfers her care to a new primary care physician in an internal medicine office. Records from her previous practice show that a chest CT 2 years ago, done for a cough, reported an 8-mm solid lung nodule and recommended a follow-up CT in 3 months; there is no evidence that the result was communicated or the follow-up ordered. Last week a CT ordered by the new physician showed a 2.6-cm spiculated mass at the same site. Reviewing the reports with him, she asks, \"Should this have been found earlier?\"",
+    "stem": "A 52-year-old woman transfers her care to a new primary care physician in an internal medicine office. Records from her previous practice show that a chest CT 2 years ago, done for a cough, reported a 9-mm solid lung nodule and recommended a follow-up CT in 3 months; there is no evidence that the result was communicated or the follow-up ordered. Last week a CT ordered by the new physician showed a 2.6-cm spiculated mass at the same site. Reviewing the reports with him, she asks, \"Should this have been found earlier?\"",
     "lead": "Which of the following is the most appropriate response?",
     "choices": [
       {
@@ -1514,7 +1514,7 @@
         "A": "Declaring negligence is a legal and clinical judgment he cannot make from incomplete records; there may be information he does not have, such as unanswered calls or a declined referral.",
         "C": "Refusing to discuss the records is evasive and damages trust. Physicians have a duty to be honest with patients about facts in their records, including other clinicians' lapses.",
         "D": "Whether to seek legal advice is her decision. Steering her to an attorney replaces honest communication and care with a legal referral.",
-        "E": "An 8-mm solid nodule that grew to a 2.6-cm spiculated mass may well have been diagnosed at an earlier stage. Offering false reassurance is dishonest."
+        "E": "A 9-mm solid nodule that grew to a 2.6-cm spiculated mass may well have been diagnosed at an earlier stage. Offering false reassurance is dishonest."
       },
       "pearl": "Another physician's possible error: give facts, not verdicts. Say what the records show, avoid blame and speculation, and focus on the patient's next steps.",
       "highYield": [
@@ -1616,7 +1616,7 @@
       "resource-allocation",
       "justice"
     ],
-    "stem": "During a severe influenza season, the ED physician at a community hospital has one remaining ICU bed and no ability to transfer patients for several hours. Two patients need a decision. A 72-year-old retired teacher with septic shock from pyelonephritis needs a norepinephrine infusion and has a good baseline functional status. A 40-year-old state senator with mild diabetic ketoacidosis has a normal mental status, a pH of 7.28, and a bicarbonate of 16 mEq/L; the hospital's step-down unit can manage an insulin infusion.",
+    "stem": "During a severe influenza season, the ED physician at a community hospital has one remaining ICU bed and no ability to transfer patients for several hours. Two patients need a decision. A 72-year-old woman, a retired teacher, with septic shock from pyelonephritis needs a norepinephrine infusion and has a good baseline functional status. A 40-year-old state senator with mild diabetic ketoacidosis has a normal mental status, a pH of 7.28, and a bicarbonate of 16 mEq/L; the hospital's step-down unit can manage an insulin infusion.",
     "lead": "Which of the following principles should guide the allocation of the ICU bed?",
     "choices": [
       {
@@ -1881,10 +1881,10 @@
         "E": "The primary care physician can and should lead this discussion; referral is for an abnormal result or a diagnosis."
       },
       "pearl": "PSA at 55 to 69: talk before you test. Benefits are small, harms are real, and the patient's values decide (USPSTF 2018).",
-      "imgNote": "Screening recommendations differ between countries and between U.S. organizations; exam questions usually follow the U.S. Preventive Services Task Force. Shared decision-making, in which the physician explains options and the patient's values guide the choice, is strongly emphasized in U.S. practice.",
+      "imgNote": "Screening recommendations differ between countries and between U.S. organizations; exam questions usually follow the U.S. Preventive Services Task Force. Shared decision-making, in which the physician explains options and the patient's values guide the choice, is strongly emphasized in U.S. practice. The USPSTF has been updating its 2018 prostate cancer recommendation, so check the current version.",
       "highYield": [
         "PSA screening at age 55 to 69 years is an individual decision after discussion (USPSTF 2018, grade C).",
-        "USPSTF recommends against PSA screening at age 70 years or older.",
+        "USPSTF (2018) recommends against PSA screening at age 70 years or older.",
         "Harms: false positives, biopsy complications, overdiagnosis, incontinence and erectile dysfunction from treatment.",
         "Shared decision-making: present options and trade-offs, elicit values, decide together; decision aids help."
       ],
