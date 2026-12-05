@@ -19,7 +19,7 @@
  *
  *   TBQ.signup.homeCard()          -> Element | null   compact card for Home (null until the learner has finished a first
  *                                                      test, and null once subscribed or dismissed: no sign-up prompt before
- *                                                      someone has practised)
+ *                                                      someone has practiced)
  *   TBQ.signup.settingsBlock()     -> Element          line + reveal button for Settings > Your data
  *   TBQ.signup.academyCard(sid)    -> Element | null   the results card (null if hidden for good or shown before)
  *   TBQ.signup.form(placement, o)  -> Element          the form itself (placement: home | settings | results)
@@ -203,7 +203,8 @@
     });
     c = h("section.tbq-card.tbq-card--flat.tbq-stack.tbqs-card.tbqs-academy", { "aria-labelledby": id, "data-tbqs": "academy" },
       h("h2.tbq-card__title#" + id, null, "Next: the skills the exam does not test"),
-      h("p", null, "tebIQ Academy for IMGs is in early build. It will teach U.S.-style patient interviews, note writing and residency interviews, with feedback from AI and from a U.S. physician."),
+      h("p", null, "tebIQ Academy for IMGs is not open yet. In it you will practice taking a patient history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. Joining the early-access list is free."),
+      h("p.tbq-small", null, "Preparing for residency interviews? That is a separate service: a ", h("a", { href: "/IMG/interview/" }, "live mock interview with Dr. C"), "."),
       h("div.tbq-row", null, spots, mail),
       box,
       h("div.tbq-row.tbq-row--end", null, hide));

@@ -1,7 +1,7 @@
 /* IMG roadmap page: interface strings for 11 languages.
    The ten parts of the guide stay in English. Only the page chrome, hero, part titles and the
    newsletter form are translated here.
-   Translations are AI-drafted (2026-10-21; prac_* keys 2026-12-02; prac_desc reworded 2026-12-04; start_link 2026-12-04); native review owed for every language except English.
+   Translations are AI-drafted (2026-10-21; prac_* keys 2026-12-02; prac_desc reworded 2026-12-04; start_link 2026-12-04; spots_*, canada_line, iv_line, foot_*, privacy, en_tag 2026-12-05); native review owed for every language except English.
    English is the source and the fallback for any missing key. */
 (function () {
   "use strict";
@@ -37,10 +37,15 @@
     m_bad: "Please check the email address.", m_fail: "Could not subscribe. Please try again later.",
     closing_h: "Save this guide. Send it to another doctor who needs it.",
     share: "Share with another doctor", share_done: "Link copied",
-    foot_a: "Practicing for the interview?", foot_b: "is in early build.",
+    foot_a: "Preparing for residency interviews?", foot_iv: "Live mock interview with Dr. C", foot_b: "(history-taking and U.S.-style notes practice) is in development.",
     foot_products: "Products", top: "Back to top",
     prac_btn: "Free USMLE practice questions", prac_or: "or",
     start_link: "Start here: get a plan for your stage",
+    spots_btn: "Early access: tebIQ Academy",
+    spots_line: "tebIQ Academy (in development): practice taking a patient history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. Join the early-access list.",
+    canada_line: "Applying in Canada? Province-by-province CaRMS requirements for IMGs",
+    iv_line: "Live mock residency interview with Dr. C: 20 minutes, rated, recorded and analyzed ($99)",
+    privacy: "Your Privacy Choices", en_tag: "in English",
     prac_desc: ": original questions with full explanations, timed blocks and a study plan. Start now: no sign-up, no account, no cost. It works offline after the first visit. All we ask is honest feedback on what you need next. Choose your exam:",
     parts: ["Where Do I Start?", "ECFMG Certification", "U.S. Clinical Experience", "Finding Residency", "If You Don't Match", "Practicing Without Repeating Residency", "Visas for Doctors", "Physician Immigration Lawyers", "Bookmark These Websites", "The Master Checklist"]
   };
@@ -75,10 +80,15 @@
     m_bad: "Revisa el correo electrónico.", m_fail: "No se pudo suscribir. Inténtalo más tarde.",
     closing_h: "Guárdala. Envíasela a otro médico que la necesite.",
     share: "Compartir con otro médico", share_done: "Enlace copiado",
-    foot_a: "¿Practicas para la entrevista?", foot_b: "está en construcción inicial.",
+    foot_a: "¿Te preparas para las entrevistas de residencia?", foot_iv: "Entrevista simulada en vivo con el Dr. C", foot_b: "(práctica de historia clínica y notas al estilo de EE. UU.) está en desarrollo.",
     foot_products: "Productos", top: "Volver arriba",
     prac_btn: "Preguntas de práctica USMLE gratis", prac_or: "o",
     start_link: "Empieza aquí: un plan para tu etapa",
+    spots_btn: "Acceso anticipado: tebIQ Academy",
+    spots_line: "tebIQ Academy (en desarrollo): practica cómo tomar la historia clínica y redactar notas clínicas al estilo de EE. UU. con casos simulados, con comentarios docentes. Únete a la lista de acceso anticipado.",
+    canada_line: "¿Postulas en Canadá? Requisitos de CaRMS para IMG, provincia por provincia",
+    iv_line: "Entrevista simulada de residencia en vivo con el Dr. C: 20 minutos, con calificación, grabación y análisis (99 USD)",
+    privacy: "Tus opciones de privacidad", en_tag: "en inglés",
     prac_desc: ": preguntas originales con explicaciones completas, bloques cronometrados y un plan de estudio. Empieza ya: sin registro, sin cuenta, sin costo. Funciona sin conexión después de la primera visita. Solo te pedimos tu opinión sincera sobre lo que necesitas a continuación. Elige tu examen:",
     parts: ["¿Por dónde empiezo?", "Certificación ECFMG", "Experiencia clínica en EE. UU.", "Cómo encontrar residencia", "Si no haces Match", "Ejercer sin repetir la residencia", "Visas para médicos", "Abogados de inmigración para médicos", "Sitios web para guardar", "La lista maestra"]
   };
@@ -113,10 +123,15 @@
     m_bad: "Vérifiez l'adresse e-mail.", m_fail: "Abonnement impossible. Réessayez plus tard.",
     closing_h: "Gardez ce guide. Envoyez-le à un autre médecin qui en a besoin.",
     share: "Partager avec un autre médecin", share_done: "Lien copié",
-    foot_a: "Vous préparez l'entretien ?", foot_b: "est en phase de construction.",
+    foot_a: "Vous préparez vos entretiens de résidence ?", foot_iv: "Entretien simulé en direct avec le Dr C", foot_b: "(entraînement à l'anamnèse et aux notes à l'américaine) est en développement.",
     foot_products: "Produits", top: "Haut de page",
     prac_btn: "Questions d’entraînement USMLE gratuites", prac_or: "ou",
     start_link: "Commencez ici : un plan adapté à votre étape",
+    spots_btn: "Accès anticipé : tebIQ Academy",
+    spots_line: "tebIQ Academy (en développement) : entraînez-vous à mener l'anamnèse et à rédiger des notes cliniques à l'américaine sur des cas simulés, avec un retour pédagogique. Inscrivez-vous à la liste d'accès anticipé.",
+    canada_line: "Vous postulez au Canada ? Exigences CaRMS pour les DIM, province par province",
+    iv_line: "Entretien de résidence simulé en direct avec le Dr C : 20 minutes, noté, enregistré et analysé (99 $ US)",
+    privacy: "Vos choix de confidentialité", en_tag: "en anglais",
     prac_desc: " : des questions originales avec des explications complètes, des blocs chronométrés et un plan d’étude. Commencez tout de suite : sans inscription, sans compte, sans frais. Fonctionne hors ligne après la première visite. Nous vous demandons seulement un avis honnête sur ce dont vous avez besoin ensuite. Choisissez votre examen :",
     parts: ["Par où commencer ?", "Certification ECFMG", "Expérience clinique aux États-Unis", "Trouver une résidence", "Si vous n'êtes pas apparié", "Exercer sans refaire la résidence", "Visas pour médecins", "Avocats en immigration pour médecins", "Sites à garder en favoris", "La liste de contrôle complète"]
   };
@@ -151,10 +166,15 @@
     m_bad: "Confira o endereço de e-mail.", m_fail: "Não foi possível inscrever. Tente novamente mais tarde.",
     closing_h: "Salve este guia. Envie para outro médico que precisa.",
     share: "Compartilhar com outro médico", share_done: "Link copiado",
-    foot_a: "Treinando para a entrevista?", foot_b: "está em fase inicial de construção.",
+    foot_a: "Preparando-se para as entrevistas de residência?", foot_iv: "Entrevista simulada ao vivo com o Dr. C", foot_b: "(prática de anamnese e notas no padrão dos EUA) está em desenvolvimento.",
     foot_products: "Produtos", top: "Voltar ao topo",
     prac_btn: "Questões de prática USMLE grátis", prac_or: "ou",
     start_link: "Comece aqui: um plano para a sua etapa",
+    spots_btn: "Acesso antecipado: tebIQ Academy",
+    spots_line: "tebIQ Academy (em desenvolvimento): pratique a anamnese e a redação de notas clínicas no padrão dos EUA em casos simulados, com feedback didático. Entre na lista de acesso antecipado.",
+    canada_line: "Vai se candidatar no Canadá? Requisitos do CaRMS para IMGs, província por província",
+    iv_line: "Entrevista simulada de residência ao vivo com o Dr. C: 20 minutos, com nota, gravação e análise (US$ 99)",
+    privacy: "Suas opções de privacidade", en_tag: "em inglês",
     prac_desc: ": questões originais com explicações completas, blocos cronometrados e um plano de estudo. Comece agora: sem cadastro, sem conta, sem custo. Funciona offline depois da primeira visita. Só pedimos sua opinião sincera sobre o que você precisa a seguir. Escolha seu exame:",
     parts: ["Por onde começo?", "Certificação ECFMG", "Experiência clínica nos EUA", "Como encontrar residência", "Se você não der Match", "Exercer sem repetir a residência", "Vistos para médicos", "Advogados de imigração para médicos", "Sites para guardar", "A lista de verificação completa"]
   };
@@ -189,10 +209,15 @@
     m_bad: "Проверьте адрес электронной почты.", m_fail: "Не удалось подписаться. Повторите позже.",
     closing_h: "Сохраните это руководство. Отправьте другому врачу, которому оно нужно.",
     share: "Поделиться с другим врачом", share_done: "Ссылка скопирована",
-    foot_a: "Готовитесь к собеседованию?", foot_b: "находится на ранней стадии разработки.",
+    foot_a: "Готовитесь к собеседованиям в резидентуру?", foot_iv: "Пробное собеседование с Dr. C в прямом эфире", foot_b: "(тренировка сбора анамнеза и записей в американском формате) в разработке.",
     foot_products: "Продукты", top: "Наверх",
     prac_btn: "Бесплатные тренировочные вопросы USMLE", prac_or: "или",
     start_link: "Начните здесь: план для вашего этапа",
+    spots_btn: "Ранний доступ: tebIQ Academy",
+    spots_line: "tebIQ Academy (в разработке): тренируйте сбор анамнеза и написание клинических записей в американском формате на симулированных случаях, с обучающей обратной связью. Запишитесь в список раннего доступа.",
+    canada_line: "Подаёте документы в Канаде? Требования CaRMS для IMG по провинциям",
+    iv_line: "Пробное собеседование в резидентуру с Dr. C в прямом эфире: 20 минут, с оценкой, записью и разбором (99 долларов США)",
+    privacy: "Ваши настройки конфиденциальности", en_tag: "на английском",
     prac_desc: ": оригинальные вопросы с подробными объяснениями, блоки на время и план подготовки. Начните сразу: без регистрации, без аккаунта, бесплатно. После первого посещения работает без интернета. Мы просим только честный отзыв о том, что вам нужно дальше. Выберите экзамен:",
     parts: ["С чего начать?", "Сертификация ECFMG", "Клинический опыт в США", "Поиск резидентуры", "Если вы не прошли Match", "Практика без повторной резидентуры", "Визы для врачей", "Иммиграционные юристы для врачей", "Сайты для закладок", "Главный чек-лист"]
   };
@@ -227,10 +252,15 @@
     m_bad: "请检查电子邮件地址。", m_fail: "无法订阅，请稍后再试。",
     closing_h: "收藏这份指南，转给另一位需要的医生。",
     share: "分享给另一位医生", share_done: "链接已复制",
-    foot_a: "正在准备面试？", foot_b: "处于早期开发阶段。",
+    foot_a: "正在准备住院医师面试？", foot_iv: "与 Dr. C 进行实时模拟面试", foot_b: "（练习病史采集和美式病历）正在开发中。",
     foot_products: "产品", top: "回到顶部",
     prac_btn: "免费 USMLE 练习题", prac_or: "或",
     start_link: "从这里开始：获取适合你所处阶段的计划",
+    spots_btn: "抢先体验：tebIQ Academy",
+    spots_line: "tebIQ Academy（开发中）：通过模拟病例练习采集病史和撰写美式临床病历，并获得教学反馈。加入抢先体验名单。",
+    canada_line: "在加拿大申请？各省 CaRMS 对 IMG 的要求",
+    iv_line: "与 Dr. C 进行实时住院医师模拟面试：20 分钟，评分、录像并分析（99 美元）",
+    privacy: "您的隐私选择", en_tag: "英文",
     prac_desc: "：原创题目，附完整解析、计时题组和学习计划。现在就开始：无需注册、无需账户、完全免费。首次访问后可离线使用。我们只希望你诚实反馈接下来需要什么。选择你的考试：",
     parts: ["从哪里开始？", "ECFMG 认证", "美国临床经历", "寻找住院医师培训", "如果没有匹配上", "不重读住院医师培训而行医", "医生签证", "医生移民律师", "值得收藏的网站", "总清单"]
   };
@@ -265,10 +295,15 @@
     m_bad: "تحقق من البريد الإلكتروني.", m_fail: "تعذّر الاشتراك. حاول لاحقاً.",
     closing_h: "احفظ هذا الدليل وأرسله إلى طبيب آخر يحتاجه.",
     share: "شارك مع طبيب آخر", share_done: "تم نسخ الرابط",
-    foot_a: "تتدرّب للمقابلة؟", foot_b: "قيد البناء في مرحلة مبكرة.",
+    foot_a: "تستعد لمقابلات الإقامة؟", foot_iv: "مقابلة تجريبية مباشرة مع د. سي", foot_b: "(للتدرّب على أخذ التاريخ المرضي وكتابة الملاحظات بالأسلوب الأمريكي) قيد التطوير.",
     foot_products: "المنتجات", top: "إلى الأعلى",
     prac_btn: "أسئلة تدريبية مجانية لـ USMLE", prac_or: "أو",
     start_link: "ابدأ من هنا: خطة تناسب مرحلتك",
+    spots_btn: "الوصول المبكر: tebIQ Academy",
+    spots_line: "tebIQ Academy (قيد التطوير): تدرّب على أخذ التاريخ المرضي وكتابة الملاحظات السريرية بالأسلوب الأمريكي على حالات محاكاة، مع ملاحظات تعليمية. انضم إلى قائمة الوصول المبكر.",
+    canada_line: "تتقدّم في كندا؟ متطلبات CaRMS للأطباء خريجي الخارج حسب كل مقاطعة",
+    iv_line: "مقابلة إقامة تجريبية مباشرة مع د. سي: 20 دقيقة، مع تقييم وتسجيل وتحليل (99 دولارًا أمريكيًا)",
+    privacy: "خيارات الخصوصية", en_tag: "بالإنجليزية",
     prac_desc: ": أسئلة أصلية مع شروح كاملة، وكتل موقوتة، وخطة دراسة. ابدأ الآن: دون تسجيل، ودون حساب، ودون أي تكلفة. يعمل دون اتصال بعد الزيارة الأولى. كل ما نطلبه رأيك الصادق فيما تحتاجه بعد ذلك. اختر امتحانك:",
     parts: ["من أين أبدأ؟", "شهادة ECFMG", "الخبرة السريرية في أمريكا", "البحث عن إقامة", "إذا لم تحصل على مطابقة", "الممارسة دون إعادة الإقامة", "تأشيرات الأطباء", "محامو هجرة الأطباء", "مواقع احفظها", "قائمة التحقق الشاملة"]
   };
@@ -303,10 +338,15 @@
     m_bad: "نشانی ایمیل را بررسی کنید.", m_fail: "اشتراک انجام نشد. بعداً دوباره امتحان کنید.",
     closing_h: "این راهنما را نگه دارید و برای پزشک دیگری که نیاز دارد بفرستید.",
     share: "ارسال برای پزشک دیگر", share_done: "پیوند کپی شد",
-    foot_a: "برای مصاحبه تمرین می‌کنید؟", foot_b: "در مرحله اولیه ساخت است.",
+    foot_a: "برای مصاحبه‌های رزیدنسی آماده می‌شوید؟", foot_iv: "مصاحبه آزمایشی زنده با دکتر سی", foot_b: "(تمرین شرح حال و یادداشت به سبک آمریکا) در حال ساخت است.",
     foot_products: "محصولات", top: "بازگشت به بالا",
     prac_btn: "سؤالات تمرینی رایگان USMLE", prac_or: "یا",
     start_link: "از اینجا شروع کنید: برنامه‌ای برای مرحله‌ای که در آن هستید",
+    spots_btn: "دسترسی زودهنگام: tebIQ Academy",
+    spots_line: "tebIQ Academy (در حال ساخت): گرفتن شرح حال و نوشتن یادداشت‌های بالینی به سبک آمریکا را روی موارد شبیه‌سازی‌شده تمرین کنید، همراه با بازخورد آموزشی. به فهرست دسترسی زودهنگام بپیوندید.",
+    canada_line: "در کانادا اقدام می‌کنید؟ شرایط CaRMS برای IMGها به تفکیک استان",
+    iv_line: "مصاحبه آزمایشی رزیدنسی به‌صورت زنده با دکتر سی: ۲۰ دقیقه، با نمره، ضبط و تحلیل (۹۹ دلار آمریکا)",
+    privacy: "انتخاب‌های حریم خصوصی شما", en_tag: "به انگلیسی",
     prac_desc: ": سؤالات اصلی با توضیح کامل، بلوک‌های زمان‌دار و برنامه مطالعه. همین حالا شروع کنید: بدون ثبت‌نام، بدون حساب کاربری، بدون هزینه. پس از اولین بازدید بدون اینترنت هم کار می‌کند. تنها خواهش ما بازخورد صادقانه درباره چیزی است که بعداً نیاز دارید. آزمون خود را انتخاب کنید:",
     parts: ["از کجا شروع کنم؟", "گواهی ECFMG", "تجربه بالینی در آمریکا", "یافتن رزیدنتی", "اگر Match نشدید", "طبابت بدون تکرار رزیدنتی", "ویزا برای پزشکان", "وکلای مهاجرت پزشکان", "وب‌سایت‌هایی که باید نشانک کنید", "فهرست جامع"]
   };
@@ -318,14 +358,14 @@
     h1: "غیر ملکی ڈاکٹر ← امریکی ڈاکٹر: مکمل روڈ میپ",
     sub: "10 حصوں پر مشتمل مرحلہ وار گائیڈ، ان بین الاقوامی میڈیکل گریجویٹس کے لیے جو امریکہ میں پریکٹس کرنا چاہتے ہیں۔ ایمرجنسی فزیشن ڈاکٹر Mohammad Chelehmalzadeh نے USMLE123 کمیونٹی کے لیے لکھی۔",
     cta1: "حصہ 1 سے شروع کریں", cta2: "نئے حصے ای میل پر حاصل کریں",
-    free: "پڑھنا مفت ہے۔ اکائنٹ کی ضرورت نہیں۔",
+    free: "پڑھنا مفت ہے۔ اکاؤنٹ کی ضرورت نہیں۔",
     langlabel: "زبان",
     mt: "تراجم مشینی مسودے ہیں؛ انگریزی متن ہی معتبر ہے۔",
     guide_en: "نیچے مکمل گائیڈ انگریزی میں ہے۔ تلاش بھی انگریزی متن پر چلتی ہے۔",
     upd_short: "تقاضے بدلتے رہتے ہیں۔ کوئی قدم اٹھانے سے پہلے سرکاری ادارے (ECFMG، USMLE، OET، NRMP، USCIS) سے موجودہ تقاضے کی تصدیق کریں۔ یہ عمومی معلومات ہیں، قانونی یا امیگریشن مشورہ نہیں۔",
     where_h: "آپ اس وقت کہاں ہیں؟",
     where_s: "قریب ترین انتخاب چنیں، آپ کو موزوں چیک لسٹ تک لے جائے گا۔",
-    w1_t: "ابھی میڈیکل اسکول میں ہوں", w1_d: "اپنا اسکول چیک کریں، الیکٹو کی منصوبہ بندی کریں، ECFMG اکائنٹ کھولیں۔",
+    w1_t: "ابھی میڈیکل اسکول میں ہوں", w1_d: "اپنا اسکول چیک کریں، الیکٹو کی منصوبہ بندی کریں، ECFMG اکاؤنٹ کھولیں۔",
     w2_t: "گریجویٹ ہو چکا/چکی ہوں", w2_d: "امتحانات، پاتھ وے (Pathway)، امریکہ میں کلینکل تجربہ، پھر ERAS اور Match۔",
     w3_t: "بیرونِ ملک تجربہ کار ڈاکٹر", w3_d: "تربیت دہرانے کا فیصلہ کرنے سے پہلے ریاستوں کے نئے راستے دیکھیں۔",
     srch_ph: "تلاش کریں: ECFMG, Step 2 CK, observership, visa, Match…",
@@ -341,10 +381,15 @@
     m_bad: "ای میل پتہ چیک کریں۔", m_fail: "سبسکرائب نہیں ہو سکا۔ بعد میں دوبارہ کوشش کریں۔",
     closing_h: "یہ گائیڈ محفوظ کریں اور کسی ایسے ڈاکٹر کو بھیجیں جسے اس کی ضرورت ہے۔",
     share: "کسی اور ڈاکٹر کو بھیجیں", share_done: "لنک کاپی ہو گیا",
-    foot_a: "انٹرویو کی مشق کر رہے ہیں؟", foot_b: "ابتدائی تعمیر کے مرحلے میں ہے۔",
+    foot_a: "ریزیڈنسی انٹرویوز کی تیاری کر رہے ہیں؟", foot_iv: "ڈاکٹر سی کے ساتھ لائیو فرضی انٹرویو", foot_b: "(ہسٹری لینے اور امریکی طرز کے نوٹس کی مشق) زیرِ تیاری ہے۔",
     foot_products: "مصنوعات", top: "اوپر جائیں",
     prac_btn: "USMLE کے مفت مشقی سوالات", prac_or: "یا",
     start_link: "یہاں سے شروع کریں: اپنے مرحلے کے لیے منصوبہ",
+    spots_btn: "ابتدائی رسائی: tebIQ Academy",
+    spots_line: "tebIQ Academy (زیرِ تیاری): فرضی کیسز پر مریض کی ہسٹری لینے اور امریکی طرز کے کلینیکل نوٹس لکھنے کی مشق کریں، تدریسی فیڈبیک کے ساتھ۔ ابتدائی رسائی کی فہرست میں شامل ہوں۔",
+    canada_line: "کینیڈا میں اپلائی کر رہے ہیں؟ ہر صوبے کے لیے IMGs کی CaRMS شرائط",
+    iv_line: "ڈاکٹر سی کے ساتھ لائیو فرضی ریزیڈنسی انٹرویو: 20 منٹ، ریٹنگ، ریکارڈنگ اور تجزیہ (99 امریکی ڈالر)",
+    privacy: "آپ کے پرائیویسی انتخاب", en_tag: "انگریزی میں",
     prac_desc: ": اصل سوالات، مکمل وضاحت کے ساتھ، وقت والے بلاک اور مطالعے کا منصوبہ۔ ابھی شروع کریں: نہ سائن اپ، نہ اکاؤنٹ، نہ کوئی خرچ۔ پہلی بار کھولنے کے بعد انٹرنیٹ کے بغیر بھی چلتا ہے۔ ہماری بس اتنی گزارش ہے کہ ایمانداری سے بتائیں آپ کو آگے کیا چاہیے۔ اپنا امتحان چنیں:",
     parts: ["کہاں سے شروع کروں؟", "ECFMG سرٹیفکیشن", "امریکہ میں کلینکل تجربہ", "ریزیڈنسی تلاش کرنا", "اگر Match نہ ہو", "ریزیڈنسی دہرائے بغیر پریکٹس", "ڈاکٹروں کے ویزے", "ڈاکٹروں کے امیگریشن وکلا", "بُک مارک کرنے والی ویب سائٹس", "مکمل چیک لسٹ"]
   };
@@ -379,10 +424,15 @@
     m_bad: "कृपया ईमेल पता जाँचें।", m_fail: "सब्सक्राइब नहीं हो सका। कृपया बाद में कोशिश करें।",
     closing_h: "यह गाइड सहेजें और किसी ऐसे डॉक्टर को भेजें जिसे इसकी ज़रूरत है।",
     share: "किसी और डॉक्टर को भेजें", share_done: "लिंक कॉपी हुआ",
-    foot_a: "इंटरव्यू की तैयारी कर रहे हैं?", foot_b: "शुरुआती निर्माण में है।",
+    foot_a: "रेज़िडेंसी इंटरव्यू की तैयारी कर रहे हैं?", foot_iv: "डॉ. सी के साथ लाइव मॉक इंटरव्यू", foot_b: "(हिस्ट्री लेने और अमेरिकी शैली के नोट्स का अभ्यास) अभी बन रहा है।",
     foot_products: "उत्पाद", top: "ऊपर जाएँ",
     prac_btn: "मुफ़्त USMLE अभ्यास प्रश्न", prac_or: "या",
     start_link: "यहाँ से शुरू करें: अपने चरण के लिए योजना पाएँ",
+    spots_btn: "अर्ली एक्सेस: tebIQ Academy",
+    spots_line: "tebIQ Academy (अभी बन रहा है): सिम्युलेटेड केस पर मरीज़ की हिस्ट्री लेने और अमेरिकी शैली के क्लिनिकल नोट्स लिखने का अभ्यास करें, सिखाने वाले फ़ीडबैक के साथ। अर्ली एक्सेस सूची में जुड़ें।",
+    canada_line: "कनाडा में आवेदन कर रहे हैं? IMG के लिए प्रांत-दर-प्रांत CaRMS आवश्यकताएँ",
+    iv_line: "डॉ. सी के साथ लाइव मॉक रेज़िडेंसी इंटरव्यू: 20 मिनट, रेटिंग, रिकॉर्डिंग और विश्लेषण (99 अमेरिकी डॉलर)",
+    privacy: "आपकी गोपनीयता पसंद", en_tag: "अंग्रेज़ी में",
     prac_desc: ": मूल प्रश्न, पूरी व्याख्या, समयबद्ध ब्लॉक और अध्ययन योजना के साथ। अभी शुरू करें: न साइन-अप, न खाता, न कोई शुल्क। पहली बार खोलने के बाद बिना इंटरनेट भी चलता है। हम बस इतना चाहते हैं कि आप ईमानदारी से बताएँ कि आगे आपको क्या चाहिए। अपनी परीक्षा चुनें:",
     parts: ["शुरुआत कहाँ से करूँ?", "ECFMG प्रमाणन", "अमेरिका में क्लिनिकल अनुभव", "रेज़िडेंसी खोजना", "अगर Match न हो", "रेज़िडेंसी दोहराए बिना प्रैक्टिस", "डॉक्टरों के लिए वीज़ा", "डॉक्टरों के आप्रवासन वकील", "बुकमार्क करने लायक वेबसाइटें", "मास्टर चेकलिस्ट"]
   };
@@ -417,10 +467,15 @@
     m_bad: "ইমেইল ঠিকানা দেখে নিন।", m_fail: "সাবস্ক্রাইব করা যায়নি। পরে আবার চেষ্টা করুন।",
     closing_h: "এই গাইড সংরক্ষণ করুন এবং যে ডাক্তারের দরকার তাঁকে পাঠান।",
     share: "আরেকজন ডাক্তারকে পাঠান", share_done: "লিঙ্ক কপি হয়েছে",
-    foot_a: "ইন্টারভিউয়ের প্রস্তুতি নিচ্ছেন?", foot_b: "প্রাথমিক নির্মাণ পর্যায়ে আছে।",
+    foot_a: "রেসিডেন্সি ইন্টারভিউয়ের প্রস্তুতি নিচ্ছেন?", foot_iv: "ডা. সি-র সঙ্গে লাইভ মক ইন্টারভিউ", foot_b: "(হিস্ট্রি নেওয়া ও মার্কিন ধাঁচের নোট লেখার অনুশীলন) তৈরি হচ্ছে।",
     foot_products: "পণ্য", top: "ওপরে যান",
     prac_btn: "বিনামূল্যে USMLE অনুশীলনের প্রশ্ন", prac_or: "অথবা",
     start_link: "এখান থেকে শুরু করুন: আপনার ধাপের জন্য পরিকল্পনা",
+    spots_btn: "আগাম অ্যাক্সেস: tebIQ Academy",
+    spots_line: "tebIQ Academy (তৈরি হচ্ছে): সিমুলেটেড কেসে রোগীর হিস্ট্রি নেওয়া ও মার্কিন ধাঁচের ক্লিনিক্যাল নোট লেখার অনুশীলন করুন, শেখানোর মতো ফিডব্যাকসহ। আগাম অ্যাক্সেসের তালিকায় যোগ দিন।",
+    canada_line: "কানাডায় আবেদন করছেন? প্রদেশভিত্তিক IMG-দের CaRMS শর্ত",
+    iv_line: "ডা. সি-র সঙ্গে লাইভ মক রেসিডেন্সি ইন্টারভিউ: ২০ মিনিট, রেটিং, রেকর্ডিং ও বিশ্লেষণসহ (৯৯ মার্কিন ডলার)",
+    privacy: "আপনার গোপনীয়তার পছন্দ", en_tag: "ইংরেজিতে",
     prac_desc: ": মৌলিক প্রশ্ন, পূর্ণ ব্যাখ্যা, সময় ধরা ব্লক ও পড়ার পরিকল্পনাসহ। এখনই শুরু করুন: সাইন-আপ নেই, অ্যাকাউন্ট নেই, কোনো খরচ নেই। প্রথমবার খোলার পর ইন্টারনেট ছাড়াও চলে। আমাদের একটাই অনুরোধ: সামনে আপনার কী দরকার, তা সৎভাবে জানান। আপনার পরীক্ষা বেছে নিন:",
     parts: ["কোথা থেকে শুরু করব?", "ECFMG সার্টিফিকেশন", "যুক্তরাষ্ট্রে ক্লিনিক্যাল অভিজ্ঞতা", "রেসিডেন্সি খোঁজা", "Match না হলে", "রেসিডেন্সি আবার না করে প্র্যাকটিস", "ডাক্তারদের ভিসা", "ডাক্তারদের অভিবাসন আইনজীবী", "বুকমার্ক করার ওয়েবসাইট", "মাস্টার চেকলিস্ট"]
   };

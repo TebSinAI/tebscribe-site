@@ -95,6 +95,11 @@
 @media (max-width:859px){:root{--tbq-bottom:calc(58px + env(safe-area-inset-bottom,0px))}}
 html.tbq-chrome-none{--tbq-top:0px;--tbq-bottom:0px}
 html{--tbq-viewbar:0px;--tbq-dock:calc(var(--tbq-bottom) + var(--tbq-viewbar))}
+/* Keyboard focus never lands under the sticky app header or the fixed phone tab bar (WCAG 2.4.11), also at 150-200 % zoom.
+   The test builder's sticky Start bar (views.css .tbqv-startbar) adds to the bottom. */
+html{scroll-padding-top:calc(var(--tbq-top,0px) + 4.5rem);scroll-padding-bottom:calc(var(--tbq-dock) + 12px)}
+html:has(.tbqv-startbar){scroll-padding-bottom:calc(var(--tbq-dock) + 6.5rem)}
+html.tbq-chrome-none{scroll-padding-top:8px}
 
 /* ---------- base ---------- */
 *,*::before,*::after{box-sizing:border-box}

@@ -183,13 +183,13 @@ test("tutor test: answered on submit, not again at the end; retry source; flags 
   let ans = events(win, "practice_question_answered");
   assert.equal(ans.length, 1);
   assert.deepEqual([ans[0].question_id, ans[0].correct, ans[0].first_attempt, ans[0].confidence, ans[0].seconds, ans[0].mode], ["aq-001", true, true, 2, 30, "tutor"]);
-  store.recordAnswer(s.id, "aq-002", { selected: "A", elapsedMs: 5000 });  // selected, never submitted: counted at the end
+  store.recordAnswer(s.id, "aq-002", { selected: "A", elapsedMs: 5000 });  // selected, never submitted: not scored, stays unused
   store.setFlag(s.id, "aq-003", true);
   store.finishSession(s.id);
   ans = events(win, "practice_question_answered");
-  assert.deepEqual(ans.map((p) => p.question_id), ["aq-001", "aq-002"]);
+  assert.deepEqual(ans.map((p) => p.question_id), ["aq-001"]);
   const [fin] = events(win, "practice_test_finish");
-  assert.deepEqual([fin.answered, fin.unanswered, fin.correct, fin.percent_correct], [2, 1, 1, 33]);
+  assert.deepEqual([fin.answered, fin.unanswered, fin.correct, fin.percent_correct], [1, 2, 1, 33]);
   assert.deepEqual(events(win, "practice_flag").map((p) => [p.question_id, p.on, p.step]), [["aq-003", true, "step2ck"]]);
   store.exportAll();
   store.importAll({ bad: true }, { merge: true });

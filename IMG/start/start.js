@@ -83,18 +83,24 @@
       if (!paths[k]) return;
       ev.preventDefault();
       setOpen(k, true);
-      var h = paths[k].querySelector("h2");
-      paths[k].scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      // data-target names a part inside the path (e.g. "path-graduate-canada", the Canada steps).
+      var sub = a.getAttribute("data-target") && document.getElementById(a.getAttribute("data-target"));
+      var dest = sub && paths[k].contains(sub) ? sub : paths[k];
+      var h = dest.querySelector(sub ? "h3" : "h2");
+      dest.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
       if (h) h.focus({ preventScroll: true });
+      if (sub) { try { history.replaceState(null, "", "#" + sub.id); } catch (e) {} }
     });
   });
 
-  // Start: a #path-... link wins, then the remembered choice, else every path open.
-  var m = /^#path-(premed|student|graduate|doctor)$/.exec(location.hash || "");
+  // Start: a #path-... link wins (also a part inside a path, e.g. #path-graduate-canada), then the
+  // remembered choice, else every path open.
+  var m = /^#path-(premed|student|graduate|doctor)(-[a-z-]+)?$/.exec(location.hash || "");
   var start = m ? m[1] : saved();
   if (start) { store(start); render(start); } else render("");
   if (m) {
-    // Re-anchor after reordering so a shared link lands on its path.
-    paths[start].scrollIntoView({ block: "start" });
+    // Re-anchor after reordering so a shared link lands on its path (or the part inside it).
+    var part = m[2] && document.getElementById(location.hash.slice(1));
+    (part && paths[start].contains(part) ? part : paths[start]).scrollIntoView({ block: "start" });
   }
 })();

@@ -1221,7 +1221,8 @@ test("shipped data: manifest exam config and blueprint, labs table, real bank en
   for (const [step, blocks] of [["step1", 14], ["step2ck", 16]]) {
     const e = m.exam[step];
     assert.deepEqual({ blocks: e.blocks, blockSize: e.blockSize, blockSeconds: e.blockSeconds, breakSeconds: e.breakSeconds }, { blocks, blockSize: 20, blockSeconds: 1800, breakSeconds: 3300 });
-    assert.match(e.note, /could not/i);
+    // the format is stated plainly, citing usmle.org with the date it was checked (no "could not confirm" wording)
+    assert.match(e.note, /usmle\.org/i); assert.match(e.note, /checked December 5, 2026/); assert.doesNotMatch(e.note, /could not|reported/i);
     const bp = m.blueprint[step], ids = new Set(TBQ.taxonomy().systems.map((s) => s.id));
     assert.equal(bp.approximate, true); assert.match(bp.source, /^https:\/\/www\.usmle\.org\//);
     const used = bp.areas.flatMap((a) => a.systems);
@@ -1521,6 +1522,69 @@ test("high-yield points and memory aids: the store validator agrees with tests/c
   assert.deepEqual(store.getQuestion("my-hy-001").explanation.mnemonic.meaning, acr.meaning);
   const no = store.importQuestions([{ ...bad }]);
   assert.equal(no.ok, false); assert.match(no.errors.join(" "), /first letters/);
+});
+
+test("tutor mode: a picked but never submitted answer is not scored and stays unused (matches the End-test dialog)", async () => {
+  const ctx = await fresh(), { store } = ctx;
+  const before = store.counts().unused;
+  const s = store.createSession({ count: 5, mode: "tutor", seed: 3 }).session, q = s.qids.map((id) => store.getQuestion(id));
+  // Q1 submitted (right); Q2-Q4 picked but never submitted (one right, two wrong); Q5 untouched
+  store.recordAnswer(s.id, q[0].id, { selected: q[0].answer }); assert.equal(store.submitQuestion(s.id, q[0].id).ok, true);
+  store.recordAnswer(s.id, q[1].id, { selected: q[1].answer });
+  store.recordAnswer(s.id, q[2].id, { selected: wrongChoice(q[2]) });
+  store.recordAnswer(s.id, q[3].id, { selected: wrongChoice(q[3]) });
+  assert.equal(store.listSessions().find((x) => x.id === s.id).answered, 1, "the resume card counts submitted answers only");
+  const f = store.finishSession(s.id);
+  assert.equal(f.ok, true);
+  assert.deepEqual({ answered: f.results.answered, omitted: f.results.omitted, correct: f.results.correct, total: f.results.total }, { answered: 1, omitted: 4, correct: 1, total: 5 });
+  assert.equal(f.results.items[1].selected, null, "an unsubmitted pick is shown as not answered");
+  assert.equal(f.results.items[1].correct, false);
+  [1, 2, 3, 4].forEach((i) => assert.equal(store.getHistory(q[i].id), null, "no history for unsubmitted questions"));
+  assert.equal(store.questionStatus(q[1].id).status, "unused");
+  assert.equal(store.counts().unused, before - 1, "only the submitted question left the Unused pool");
+  assert.equal(store.stats().today.answered, 1, "Home counts the same one answer");
+  assert.equal(store.stats().firstAttempt.n, 1, "Performance counts the same one answer");
+  assert.equal(store.listSessions().find((x) => x.id === s.id).answered, 1);
+  // timed (end-of-test) mode is unchanged: a selected answer is the answer
+  const t = store.createSession({ count: 2, mode: "timed", seed: 5 }).session, tq = store.getQuestion(t.qids[0]);
+  store.recordAnswer(t.id, tq.id, { selected: tq.answer });
+  assert.equal(store.finishSession(t.id).results.answered, 1);
+});
+test("exam mode: answers in a closed block count at once, even if the simulation is never finished", async () => {
+  const ctx = await fresh(), { store } = ctx;
+  // a partial simulation is never labelled "full simulation" (the fixture's Step 1 exam has 3 blocks)
+  const part = store.createSession({ step: "step1", mode: "exam", blocks: 1, label: "Step 1 full simulation" }).session;
+  assert.equal(part.label, "Step 1 simulation, 1 block"); store.deleteSession(part.id);
+  const whole = store.createSession({ step: "step1", mode: "exam", label: "Step 1 full simulation" }).session;
+  assert.equal(whole.label, "Step 1 full simulation"); store.deleteSession(whole.id);
+  const unused0 = store.counts({ step: "step1" }).unused;
+  const s = store.createSession({ step: "step1", mode: "exam", count: 12, seed: 2 }).session;
+  const q = (i) => store.getQuestion(s.qids[i]);
+  store.recordAnswer(s.id, s.qids[0], { selected: q(0).answer, elapsedMs: 30000 });
+  store.recordAnswer(s.id, s.qids[1], { selected: wrongChoice(q(1)), elapsedMs: 40000 });
+  assert.equal(store.getHistory(s.qids[0]), null, "nothing is recorded while the block is still open");
+  const n = store.nextBlock(s.id);
+  assert.equal(n.ok, true); assert.equal(n.recorded, 2);
+  // the unfinished simulation now counts everywhere
+  const again = (await reopen(ctx)).store;
+  assert.equal(again.getHistory(s.qids[0]).firstAttemptCorrect, true);
+  assert.equal(again.getHistory(s.qids[1]).firstAttemptCorrect, false);
+  assert.equal(again.counts({ step: "step1" }).unused, unused0 - 2);
+  assert.equal(again.stats().today.answered, 2);
+  assert.equal(again.stats().firstAttempt.n, 2);
+  assert.equal(again.activeSession().id, s.id, "the simulation can still be resumed");
+  // a new test from the Unused pool does not serve them again
+  const other = again.createSession({ step: "step1", pool: "unused", count: 50, mode: "tutor" }).session;
+  assert.equal(other.qids.includes(s.qids[0]), false); assert.equal(other.qids.includes(s.qids[1]), false);
+  again.deleteSession(other.id);
+  // block 2 answer, then finish: block-1 answers are not recorded twice
+  again.recordAnswer(s.id, s.qids[5], { selected: q(5).answer });
+  again.nextBlock(s.id);
+  const f = again.finishSession(s.id);
+  assert.equal(f.results.answered, 3); assert.equal(f.results.correct, 2);
+  assert.equal(f.results.firstAttempt.n, 3, "the block-1 answers are still first attempts in the results");
+  assert.equal(again.getHistory(s.qids[0]).n, 1);
+  assert.equal(again.stats().today.answered, 3);
 });
 
 // ---------- runner ----------

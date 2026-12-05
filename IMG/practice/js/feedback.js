@@ -24,7 +24,7 @@
   var CONTACT = "support@tebscribe.com";
   var SUBJECT = "USMLE practice feedback";
   // Keep in step with SHELL in ../sw.js (tests/feedback.test.mjs checks it).
-  var APP_VERSION = "tbq-shell-v10";
+  var APP_VERSION = "tbq-shell-v11";
   var MAX = 1500;
   var EXAMS = [["step1", "Step 1"], ["step2ck", "Step 2 CK"], ["step3", "Step 3"], ["several", "More than one"], ["other", "Other"]];
   var NEEDS = [
@@ -162,7 +162,10 @@
       var id = "tbqf-t" + (++n), hid = id + "-hint";
       var ta = h("textarea.tbq-textarea", { id: id, rows: "4", maxlength: String(MAX), "aria-describedby": hid });
       ta.value = clip(value);
-      return { el: h("div.tbq-field", null, h("label.tbq-label", { for: id }, label), ta, h("span.tbq-hint", { id: hid }, hint)), input: ta };
+      var count = h("span.tbq-hint", { "aria-live": "polite" });
+      function upd() { var left = MAX - ta.value.length; count.textContent = left + " characters left"; }
+      ta.addEventListener("input", upd); upd();
+      return { el: h("div.tbq-field", null, h("label.tbq-label", { for: id }, label), ta, h("span.tbq-hint", { id: hid }, hint), count), input: ta };
     }
 
     var exam = radios("tbqf-exam", Q.exam, EXAMS, d.exam);

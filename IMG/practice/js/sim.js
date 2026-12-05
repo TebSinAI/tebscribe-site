@@ -30,7 +30,7 @@
  * Data: everything goes through TBQ.store exactly as in the other modes (answer, elapsedMs, struck, highlights, flag,
  * note, position, tick every 5 s and on visibilitychange / pagehide, nextBlock, setBreak, finishSession). The display
  * preferences of this screen (text size, theme, strikeout buttons, SI column) are a per-device convenience kept in
- * localStorage "tbq.v1.ui.sim" ({ text, theme, strike, si }); losing them changes nothing else.
+ * localStorage "tbq.v1.ui.sim" ({ text, theme, strike, si }; theme missing = follow the app theme); losing them changes nothing else.
  * Keyboard (TBQ.sim.keys, shown in the in-exam Help): Tab / Shift+Tab, Enter / Space, arrow keys within the answers,
  * letter keys answer, Esc closes a pop-up or menu, Page Up / Page Down scroll the item. No Alt shortcuts.
  * TBQ.sim.config { idleMs, idleWarnMs, autoBreakMs } exists so tests can shorten the timers.
@@ -51,7 +51,8 @@
     ["Space", "Tick or untick a checkbox, or select a radio button"],
     ["A, B, C …", "Select that answer option"],
     ["Enter or Space on \"ab\"", "Strike the option out, or bring it back"],
-    ["Esc", "Close a pop-up, panel or menu"],
+    ["Esc", "Close a pop-up, panel or menu (a note you typed is kept)"],
+    ["Enter in the Calculator", "Equals (digits and + − × ÷ can be typed)"],
     ["Page Up / Page Down", "Scroll the item"],
     ["Ctrl + / Ctrl − (Mac: Cmd)", "Make everything bigger or smaller (browser zoom)"]
   ];
@@ -88,7 +89,15 @@
     var v = {};
     try { v = JSON.parse(localStorage.getItem(PREF_KEY)) || {}; } catch (e) { v = {}; }
     if (!v || typeof v !== "object") v = {};
-    return { text: SIZES.indexOf(v.text) > -1 ? v.text : 1, theme: v.theme === "dark" ? "dark" : "default", strike: v.strike !== false, si: v.si === true };
+    // theme: "dark" | "default" when chosen in the screen's Settings; null = follow the app's theme (Settings > Theme),
+    // which itself follows the device when set to automatic.
+    return { text: SIZES.indexOf(v.text) > -1 ? v.text : 1, theme: v.theme === "dark" || v.theme === "default" ? v.theme : null, strike: v.strike !== false, si: v.si === true };
+  }
+  function appTheme() {
+    var t = document.documentElement.getAttribute("data-theme");
+    if (t === "dark") return "dark";
+    if (t === "light") return "default";
+    try { return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "default"; } catch (e) { return "default"; }
   }
   function lsSave(p) { try { localStorage.setItem(PREF_KEY, JSON.stringify(p)); } catch (e) { /* per-device convenience only */ } }
 
@@ -146,14 +155,20 @@
       var m = modal(ui.modal({ title: title, body: body, actions: actions, wide: true }));
       var back = m.el.parentNode;
       back.classList.add("tbs-dlgwrap");
-      if (pref.theme === "dark") back.classList.add("tbs-dlgwrap--dark");
+      if (theme() === "dark") back.classList.add("tbs-dlgwrap--dark");
       m.el.classList.add("tbs-dlg", "tbs-dlg--" + (tone || "blue"));
       if (extra) m.el.classList.add(extra);
       return m;
     }
 
     /* ── frame ── */
-    var shell = el("div.tbs", { dataset: { state: "item", theme: pref.theme } });
+    function theme() { return pref.theme || appTheme(); }
+    var shell = el("div.tbs", { dataset: { state: "item", theme: theme() } });
+    // While no theme is chosen in this screen, follow the device / app theme as it changes.
+    var mqDark = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+    function followTheme() { if (!pref.theme) shell.dataset.theme = appTheme(); }
+    if (mqDark) { if (mqDark.addEventListener) mqDark.addEventListener("change", followTheme); else if (mqDark.addListener) mqDark.addListener(followTheme); }
+    cleanups.push(function () { if (mqDark) { if (mqDark.removeEventListener) mqDark.removeEventListener("change", followTheme); else if (mqDark.removeListener) mqDark.removeListener(followTheme); } });
     shell.style.setProperty("--tbs-text", String(pref.text));
     shell.classList.toggle("tbs--nostrike", !pref.strike);
 
@@ -212,7 +227,8 @@
 
     /* ── clock ── */
     var lastT = Date.now(), lastSave = Date.now(), shown = "";
-    function running() { return !ended && doc.visibilityState !== "hidden" && ses.status !== "finished"; }
+    var holdClock = 0;   // > 0 while the "Leave this simulation?" question is open: the clock waits
+    function running() { return !ended && !holdClock && doc.visibilityState !== "hidden" && ses.status !== "finished"; }
     function catchUp() {
       var now = Date.now(), dt = Math.max(0, Math.min(now - lastT, 1500));
       if (!running() || (state !== "item" && state !== "locked") || !dt) return;
@@ -539,19 +555,23 @@
     }
 
     /* ── Notes pop-up (per item) ── */
-    var notesOpen = false, notesBox = null, notesTa = null, notesFor = null;
+    var notesOpen = false, notesBox = null, notesTa = null, notesFor = null, notesStatus = null, notesLater = null;
     function buildNotes() {
       notesTa = el("textarea.tbs-notes__ta", { id: "tbs-note", maxlength: "4000", rows: "5" });
+      // Autosave: the note is written half a second after typing stops, so Esc or closing never loses it.
+      notesLater = ui.debounce(function () { if (notesOpen && notesTa.value !== noteOf(notesFor)) { writeNote(notesTa.value); if (notesStatus) notesStatus.textContent = "Saved."; } }, 500);
+      notesTa.addEventListener("input", function () { if (notesStatus) notesStatus.textContent = "Saving…"; notesLater(); });
       notesBox = el("section.tbs-pop.tbs-notes", { role: "dialog", "aria-label": "Notes", hidden: true },
-        el("div.tbs-pop__head", null, el("h2.tbs-pop__title", null, "Notes"), el("button.tbs-x", { type: "button", "aria-label": "Close Notes without saving", onclick: function () { closeNotes(false); } }, sicon("x", 16))),
+        el("div.tbs-pop__head", null, el("h2.tbs-pop__title", null, "Notes"), el("button.tbs-x", { type: "button", "aria-label": "Close Notes (your note is kept)", onclick: function () { closeNotes(true); } }, sicon("x", 16))),
         el("label.tbq-vh", { for: "tbs-note" }, "Note for this item"), notesTa,
+        notesStatus = el("p.tbs-notes__status", { role: "status" }, "Saved on this device as you type."),
         el("div.tbs-pop__row", null,
           el("button.tbs-pbtn.tbs-pbtn--blue", { type: "button", onclick: function () { closeNotes(true); } }, "Save and Close"),
           el("button.tbs-pbtn", { type: "button", onclick: deleteNote }, "Delete Note")));
       pops.appendChild(notesBox);
     }
-    function fillNotes() { notesFor = qid(); notesTa.value = noteOf(notesFor); }
-    function toggleNotes() { if (notesOpen) closeNotes(false); else openNotes(); }
+    function fillNotes() { notesFor = qid(); notesTa.value = noteOf(notesFor); if (notesStatus) notesStatus.textContent = "Saved on this device as you type."; }
+    function toggleNotes() { if (notesOpen) closeNotes(true); else openNotes(); }
     function openNotes() {
       if (state !== "item") return;
       if (!notesBox) buildNotes();
@@ -565,15 +585,16 @@
       if (!r.ok && r.persisted !== false) ui.toast(r.message || "The note could not be saved.", { kind: "warning" });
       drawNav();
     }
-    function saveNoteIfOpen() { if (notesOpen && notesTa.value !== noteOf(notesFor)) writeNote(notesTa.value); }
+    function saveNoteIfOpen() { if (notesLater) notesLater.cancel(); if (notesOpen && notesTa.value !== noteOf(notesFor)) writeNote(notesTa.value); }
     function closeNotes(doSave) {
       if (!notesOpen) return;
-      if (doSave) { writeNote(notesTa.value); say(notesTa.value.trim() ? "Note saved." : "Note removed."); }
+      if (notesLater) notesLater.cancel();
+      if (doSave && notesTa.value !== noteOf(notesFor)) { writeNote(notesTa.value); say(notesTa.value.trim() ? "Note saved." : "Note removed."); }
       notesOpen = false; notesBox.hidden = true;
       notesBtn.setAttribute("aria-expanded", "false"); notesBtn.classList.remove("is-active");
       K.focus(notesBtn);
     }
-    function deleteNote() { notesTa.value = ""; writeNote(""); say("Note deleted."); closeNotes(false); }
+    function deleteNote() { if (notesLater) notesLater.cancel(); notesTa.value = ""; writeNote(""); say("Note deleted."); closeNotes(false); }
 
     /* ── Calculator pop-up ── */
     var calcOpen = false, calcBox = null, calcScreen = null, calc = { cur: "0", acc: null, op: null, fresh: true, mem: 0 };
@@ -598,7 +619,7 @@
       calcScreen.textContent = c.cur;
     }
     function buildCalc() {
-      calcScreen = el("output.tbs-calc__screen", { "aria-live": "polite", "aria-atomic": "true", "aria-label": "Calculator display" }, "0");
+      calcScreen = el("output.tbs-calc__screen", { tabindex: "0", "aria-live": "polite", "aria-atomic": "true", "aria-label": "Calculator display" }, "0");
       var KEYS2 = [["M+", "M+", "Add to memory", "mem"], ["MR", "MR", "Recall memory", "mem"], ["MC", "MC", "Clear memory", "mem"], ["C", "C", "Clear", "clr"],
         ["neg", "±", "Change sign", "op"], ["sqrt", "√", "Square root", "op"], ["inv", "1/x", "Reciprocal", "op"], ["/", "÷", "Divide", "op"],
         ["7"], ["8"], ["9"], ["*", "×", "Multiply", "op"], ["4"], ["5"], ["6"], ["-", "−", "Subtract", "op"],
@@ -609,16 +630,20 @@
       calcBox = el("section.tbs-pop.tbs-calc", { role: "dialog", "aria-label": "Calculator", hidden: true },
         el("div.tbs-pop__head", null, el("h2.tbs-pop__title", null, "Calculator"), el("button.tbs-x", { type: "button", "aria-label": "Close Calculator", onclick: function () { toggleCalc(); } }, sicon("x", 16))),
         calcScreen, pad);
+      // Typing on the keyboard moves the focus to the display, so Enter then means "equals" (not the button that
+      // happened to have focus, such as C). Enter on a button still presses that button.
       calcBox.addEventListener("keydown", function (e) {
         if (e.ctrlKey || e.metaKey || e.altKey) return;
         var k = e.key, onBtn = e.target && e.target.tagName === "BUTTON";
-        if (/^\d$/.test(k) || k === "." || k === "+" || k === "-" || k === "*" || k === "/") press(k);
+        if (/^\d$/.test(k) || k === "." || k === "+" || k === "-" || k === "*" || k === "/" || k === "x" || k === "X") press(k === "x" || k === "X" ? "*" : k);
         else if (k === ",") press(".");
         else if (k === "=" || (k === "Enter" && !onBtn)) press("=");
         else if (k === "Backspace") press("back");
         else if (k === "c" || k === "C" || k === "Delete") press("C");
+        else if (k === "(" || k === ")") { say("This calculator has no brackets. Work out the part in brackets first, then use the result."); }
         else return;
         e.preventDefault(); e.stopPropagation();
+        if (onBtn && k !== "Enter") K.focus(calcScreen);
       });
       pops.appendChild(calcBox);
     }
@@ -628,7 +653,7 @@
       calcOpen = !calcOpen;
       calcBox.hidden = !calcOpen;
       calcBtn.setAttribute("aria-expanded", calcOpen ? "true" : "false"); calcBtn.classList.toggle("is-active", calcOpen);
-      if (calcOpen) { popOrder(calcBox); K.focus(calcBox.querySelector(".tbs-calc__key--clr")); } else K.focus(calcBtn);
+      if (calcOpen) { popOrder(calcBox); K.focus(calcScreen); } else K.focus(calcBtn);
     }
     var popStack = [];
     function popOrder(n) { popStack = popStack.filter(function (p) { return p !== n; }); popStack.push(n); }
@@ -653,6 +678,7 @@
         return menuItem(Math.round(s * 100) + "%" + (s === 1 ? " (default)" : ""), "menuitemradio", function () { setText(s); }, { checked: pref.text === s });
       })));
       menu.appendChild(sub("Color Theme", [
+        menuItem("Same as the app (" + (appTheme() === "dark" ? "dark" : "light") + ")", "menuitemradio", function () { setTheme(null); }, { checked: !pref.theme }),
         menuItem("Default", "menuitemradio", function () { setTheme("default"); }, { checked: pref.theme === "default" }),
         menuItem("Dark Theme", "menuitemradio", function () { setTheme("dark"); }, { checked: pref.theme === "dark" })]));
       menu.appendChild(menuItem("Show/Hide Strikeout", "menuitemcheckbox", function () { pref.strike = !pref.strike; lsSave(pref); shell.classList.toggle("tbs--nostrike", !pref.strike); closeMenu(true); say(pref.strike ? "Strikeout buttons shown." : "Strikeout buttons hidden. Right-click still strikes out."); }, { checked: pref.strike }));
@@ -691,8 +717,8 @@
       closeMenu(true); say("Text size " + Math.round(s * 100) + " percent.");
     }
     function setTheme(t) {
-      pref.theme = t; lsSave(pref); shell.dataset.theme = t;
-      closeMenu(true); say(t === "dark" ? "Dark theme." : "Default theme.");
+      pref.theme = t; lsSave(pref); shell.dataset.theme = theme();
+      closeMenu(true); say(!t ? "Theme follows the app: " + (theme() === "dark" ? "dark." : "light.") : t === "dark" ? "Dark theme." : "Default theme.");
     }
 
     /* ── information pop-ups ── */
@@ -781,7 +807,7 @@
     }
     function closeAll() {
       closeMenu(false);
-      if (notesOpen) closeNotes(false);
+      if (notesOpen) closeNotes(true);
       if (calcOpen) toggleCalc();
       if (labOpen) toggleLabs();
     }
@@ -889,6 +915,7 @@
         var c = cur.rows[i];
         if (!c) return false;
         select(c.id); K.focus(c.input);
+        try { c.row.scrollIntoView({ block: "nearest" }); } catch (e) { /* old browser */ }
       };
     });
     map.PageDown = function () { if (state === "item" && cur && cur.passage && cur.passage.contains(doc.activeElement)) return false; content.scrollBy(0, content.clientHeight * 0.85); };
@@ -902,7 +929,7 @@
       var target = inPop || (labOpen && labs.contains(doc.activeElement) ? labs : null) || popStack.filter(function (p) { return !p.hidden; }).slice(-1)[0] || (labOpen ? labs : null);
       if (!target) return;
       e.preventDefault();
-      if (target === notesBox) closeNotes(false); else if (target === calcBox) toggleCalc(); else if (target === labs) toggleLabs();
+      if (target === notesBox) closeNotes(true); else if (target === calcBox) toggleCalc(); else if (target === labs) toggleLabs();
     }
     doc.addEventListener("keydown", onEsc);
     cleanups.push(function () { doc.removeEventListener("keydown", onEsc); });
@@ -911,7 +938,10 @@
     ctx.beforeLeave = function () {
       if (ended) return true;
       saveNoteIfOpen(); flush(); closeModals(); closeMenu(false);
-      return ui.confirm("Your answers and the time left are saved on this device. You can continue this simulation later from Home. The block clock does not run while you are away.", { title: "Leave this simulation?", okLabel: "Leave", cancelLabel: "Stay" });
+      holdClock++;
+      var release = function (v) { holdClock = Math.max(0, holdClock - 1); lastT = Date.now(); return v; };
+      return ui.confirm("Your answers and the time left are saved on this device. You can continue this simulation later from Home. The block clock does not run while you are away.", { title: "Leave this simulation?", okLabel: "Leave", cancelLabel: "Stay", focusCancel: true })
+        .then(release, function () { release(); return true; });
     };
 
     /* ── first paint ── */

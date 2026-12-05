@@ -23,7 +23,7 @@ const files = walk(ROOT);
 for (const f of files) {
   const s = readFileSync(f, "utf8");
   const gtag = count(s, /<script[^>]*src=["'][^"']*googletagmanager\.com\/gtag\/js/g);
-  const inc = count(s, /<script[^>]*src=["']\/tb-consent\.js["']/g);
+  const inc = count(s, /<script[^>]*src=["']\/tb-consent\.js(\?v=\d+)?["']/g);
   const link = count(s, /data-tb-consent-open/g);
   if (gtag !== 0 || inc !== 1 || link !== 1) {
     bad++;

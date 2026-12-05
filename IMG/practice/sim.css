@@ -1,7 +1,8 @@
 /* sim.css — the exam-simulation screen (js/sim.js, class prefix tbs-). Loads after exam.css.
  * Reproduces the layout of the computer-based exam screen (dark blue top and bottom bars with white icon-over-label
  * buttons, a white content area, a Question Status column on the left) in the app's own colours and icons.
- * Two themes chosen inside the screen (Settings > Color Theme): default (white) and dark (black, light cyan).
+ * Two themes: default (white) and dark (black, light cyan). The screen follows the app / device theme until one is
+ * chosen inside the screen (Settings > Color Theme).
  * The app tokens (--tbq-*) are redefined inside the screen and its dialogs so shared components (tables, banners)
  * follow the simulation's colours, whatever the app theme is.
  */
@@ -98,7 +99,7 @@ html.tbs-on,html.tbs-on body{overflow:hidden}
 
 /* content + lab panel */
 .tbs-body{position:relative;flex:1 1 auto;min-height:0;display:flex}
-.tbs-content{position:relative;flex:1 1 auto;min-width:0;overflow:auto;padding:18px 28px 40px;background:var(--s-bg)}
+.tbs-content{position:relative;flex:1 1 auto;min-width:0;overflow:auto;padding:18px 28px 40px;background:var(--s-bg);scroll-padding-block:12px}
 .tbs-content:focus{outline:none}
 .tbs-content .tbx-savewarn{max-width:56em;margin:0 0 14px}
 
@@ -175,6 +176,7 @@ html.tbs-on,html.tbs-on body{overflow:hidden}
 .tbs-pop__title{margin:0;font-size:13px;font-weight:700}
 .tbs-pop__row{display:flex;gap:8px;margin-block-start:8px}
 .tbs-notes{width:min(375px,calc(100vw - 32px))}
+.tbs-notes__status{margin:4px 0 0;font-size:12px;color:var(--s-fg2)}
 .tbs-notes__ta{display:block;width:100%;min-height:110px;padding:6px 8px;border:1px solid var(--s-line2);border-radius:2px;background:var(--s-bg);color:var(--s-fg);font:inherit;font-size:14px;resize:vertical}
 .tbs-pbtn{min-height:34px;padding:5px 14px;border:1px solid var(--s-line2);border-radius:3px;background:var(--s-bg);color:var(--s-fg);font-size:14px;font-weight:600;cursor:pointer}
 .tbs-pbtn:hover{filter:brightness(.96)}

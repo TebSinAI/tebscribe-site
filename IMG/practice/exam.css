@@ -42,6 +42,14 @@
 .tbx:not([data-state=question]) .tbx-bottom{display:none}
 .tbx:not([data-state=question]) .tbx-block{display:inline}
 
+/* Text size buttons in the wide-screen tool group (narrow screens: Tools sheet, or the + / − keys) */
+.tbx-textsz{min-width:44px}
+.tbx-textsz__g{font-size:.95rem;font-weight:750;line-height:1;color:var(--tbq-fg)}
+/* Keyboard focus and a chosen answer scroll into view between the sticky top and bottom bars (WCAG 2.4.11), also at
+   high zoom: exam.js measures the bars into --tbq-viewtop / --tbq-viewbar. */
+html:has(.tbx){scroll-padding-top:calc(var(--tbq-viewtop,64px) + 8px);scroll-padding-bottom:calc(var(--tbq-viewbar,64px) + 8px)}
+.tbx-pane{scroll-padding-block:12px}
+
 .tbx-warnslot{padding-inline:var(--tbq-gutter)}
 .tbx-savewarn{max-width:46rem;margin:.7rem auto 0}
 .tbx-main{flex:1 0 auto;padding:1rem var(--tbq-gutter) 1.75rem}
@@ -234,6 +242,7 @@
 
 /* ---------- results ---------- */
 .tbx-score{display:grid;gap:.8rem}
+.tbx-score__left{margin:0;font-weight:600;color:var(--tbq-fg2)}
 .tbx-score__big{font-size:var(--tbq-fs-xl);line-height:1.25}
 .tbx-score__big strong{font-size:var(--tbq-fs-2xl);font-weight:750;font-variant-numeric:tabular-nums}
 .tbx-score__pct{color:var(--tbq-fg2);font-variant-numeric:tabular-nums}

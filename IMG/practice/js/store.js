@@ -188,13 +188,17 @@
  * pause(sid, {force}) -> { ok }   resume(sid) -> { ok }
  *     status "paused" <-> "active". Exam mode refuses with "exam-no-pause" unless {force:true}.
  * setBreak(sid, on) -> { ok }      exam only: remembers that the learner is on a break between blocks
- * nextBlock(sid) -> { ok, done, blockIndex }      exam only
- *     Locks the current block. done:true means that was the last block: call finishSession next. Otherwise
+ * nextBlock(sid) -> { ok, done, blockIndex, recorded }      exam only
+ *     Locks the current block and writes its answered questions to history at once (recorded = how many), so an
+ *     unfinished multi-block simulation still counts in statistics and those questions are no longer "unused".
+ *     done:true means that was the last block: call finishSession next. Otherwise
  *     the next block is active, timer is reset to its limit and position is its first question.
  * finishSession(sid) -> { ok, results }
  *     Scores the session, writes every not-yet-recorded answer to history, updates the review schedule and
  *     today's activity, stores the session compact. Unanswered questions count as incorrect in the session
- *     score but are NOT written to history (they stay "unused"). Calling it twice is harmless.
+ *     score but are NOT written to history (they stay "unused"). Tutor mode: an answer that was picked but never
+ *     submitted counts as unanswered (not scored, not in history, the question stays unused), exactly as the
+ *     End-test dialog says; listSessions().answered counts only submitted tutor answers too. Calling it twice is harmless.
  *     results: { sessionId, mode, timed, total, answered, omitted, correct, incorrect, accuracy (of total),
  *       accuracyAnswered, interval, firstAttempt: {n, correct, accuracy}, repeat: {n, correct, accuracy},
  *       totalMs, meanSeconds, confidentWrong, changes: {wrongToRight, rightToWrong, wrongToWrong},
@@ -1295,6 +1299,8 @@
         const brk = Math.round((isNum(ex.breakSeconds) ? ex.breakSeconds : 0) * 1000 * Math.min(1, blocks.length / ex.blocks));
         s.exam = { blockSize: ex.blockSize, blockSeconds: ex.blockSeconds, blockIndex: 0, onBreak: false, breakTotalMs: brk, breakRemainingMs: brk, blocks: blocks };
         if (xday) s.exam.day = dayInfo || { id: xday.id, label: xday.label, short: xday.short, tag: xday.tag, fromTag: null, filled: null };
+        // A partial simulation is never called a "full simulation", whatever label the caller sent.
+        if (blocks.length < ex.blocks && /\bfull simulation\b/i.test(s.label)) s.label = s.label.replace(/\bfull simulation\b/i, "simulation, " + blocks.length + (blocks.length === 1 ? " block" : " blocks"));
         s.timer.limitMs = s.timer.remainingMs = blocks[0].limitMs;
       }
       if (!S.sessions) S.sessions = Object.create(null);
@@ -1304,11 +1310,17 @@
       return done({ session: clone(s), requested: requested, shortfall: Math.max(0, requested - n) }, r1, r2);
     }
     function getSession(id) { const s = loadSession(id); return s ? clone(s) : null; }
+    // Does this item count as answered? Tutor mode: only once submitted (an answer picked but never submitted is not
+    // scored and stays unused, as the End-test dialog says). Other modes: any selected choice.
+    function isScored(s, it) {
+      if (!it || it.selected === null || it.selected === undefined) return false;
+      return s.mode === "tutor" ? !!(it.submitted || it.recorded) : true;
+    }
     function listSessions() {
       return index().list.slice().sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0)).map((e) => {
         const o = { id: e.id, label: e.label, mode: e.mode, timed: typeof e.timed === "boolean" ? e.timed : e.mode !== "tutor", step: e.step || null, status: e.status, createdAt: e.createdAt, finishedAt: e.finishedAt || null, count: e.count, answered: 0, correct: null, accuracy: null };
         if (e.status === "finished") { o.answered = e.answered || 0; o.correct = e.correct || 0; o.accuracy = ratio(o.correct, e.count); }
-        else { const s = loadSession(e.id); if (s) o.answered = s.qids.reduce((n, q) => n + (s.items[q] && s.items[q].selected != null ? 1 : 0), 0); }
+        else { const s = loadSession(e.id); if (s) o.answered = s.qids.reduce((n, q) => n + (isScored(s, s.items[q]) ? 1 : 0), 0); }
         return o;
       });
     }
@@ -1417,16 +1429,31 @@
       const o = openSession(sid); if (o.err) return o.err;
       const s = o.s, x = s.exam;
       if (!x) return fail("not-exam");
-      x.blocks[x.blockIndex].status = "done";
+      const closing = x.blocks[x.blockIndex];
+      closing.status = "done";
       x.onBreak = false;
-      if (x.blockIndex >= x.blocks.length - 1) { s.timer.remainingMs = 0; return done({ done: true, blockIndex: x.blockIndex }, saveSession(s)); }
+      // A closed block can never change again, so its answers go into history now: an unfinished multi-block
+      // simulation then counts in statistics and its answered questions stop being served as unused.
+      // finishSession does not record them a second time (it.blockRecorded; a different flag from the tutor-submit
+      // `recorded`, because js/analytics.js still reports these answers when the simulation is finished).
+      let rec = 0;
+      for (let i = closing.start; i < closing.end; i++) {
+        const qid = s.qids[i], it = s.items[qid];
+        if (!isScored(s, it) || it.recorded || it.blockRecorded) continue;
+        const ok = it.selected === s.key[qid];
+        it.firstTime = recordAttempt(qid, { at: now(), selected: it.selected, correct: ok, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, timed: !!s.timed, change: classifyChange(it, s.key[qid]) }).firstTime;
+        it.blockRecorded = true; rec++;
+      }
+      const rh = rec ? saveHist() : null, ra = rec ? saveActivity() : null;
+      if (rec) emit("history");
+      if (x.blockIndex >= x.blocks.length - 1) { s.timer.remainingMs = 0; return done({ done: true, blockIndex: x.blockIndex, recorded: rec }, saveSession(s), rh, ra); }
       x.blockIndex++;
       const b = x.blocks[x.blockIndex];
       b.status = "active";
       s.timer.limitMs = s.timer.remainingMs = b.limitMs;
       s.timer.savedAt = now();
       s.position = b.start;
-      return done({ done: false, blockIndex: x.blockIndex }, saveSession(s));
+      return done({ done: false, blockIndex: x.blockIndex, recorded: rec }, saveSession(s), rh, ra);
     }
     function buildResults(s) {
       const res = clone(s.result);
@@ -1448,7 +1475,7 @@
       const bump = (map, id, ok) => { const a = map[id] || (map[id] = { n: 0, correct: 0 }); a.n++; if (ok) a.correct++; };
       const correctAt = [];
       s.qids.forEach((qid, i) => {
-        const it = s.items[qid], q = getQuestion(qid), answered = !!it && it.selected !== null && it.selected !== undefined;
+        const it = s.items[qid], q = getQuestion(qid), answered = isScored(s, it);
         const ok = answered && it.selected === s.key[qid];
         correctAt[i] = answered ? ok : null;
         bump(sys, q ? q.system : "unknown", ok); bump(disc, q ? q.discipline : "unknown", ok);
@@ -1466,7 +1493,7 @@
         }
         const change = classifyChange(it, s.key[qid]);
         let firstTime = !!it.firstTime;
-        if (!it.recorded) firstTime = recordAttempt(qid, { at: at, selected: it.selected, correct: ok, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, timed: !!s.timed, change: change }).firstTime;
+        if (!it.recorded && !it.blockRecorded) firstTime = recordAttempt(qid, { at: at, selected: it.selected, correct: ok, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, timed: !!s.timed, change: change }).firstTime;
         res.answered++; if (ok) res.correct++;
         const bucket = firstTime ? res.firstAttempt : res.repeat;
         bucket.n++; if (ok) bucket.correct++;

@@ -23,19 +23,19 @@
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>tebIQ Academy Early Access for IMGs: Limited Spots | TebScribe</title>
-<meta name="description" content="Sign up for early access to tebIQ Academy for international medical graduates. Spots are limited. Invitations go out in the order people sign up." />
+<title>tebIQ Academy Early Access for IMGs | TebScribe</title>
+<meta name="description" content="tebIQ Academy, in development: practice history taking and U.S.-style clinical notes on simulated cases. Invitations go out in sign-up order." />
 <link rel="canonical" href="https://tebscribe.com/IMG/spots/" />
-<meta property="og:title" content="tebIQ Academy Early Access for IMGs: Limited Spots" />
-<meta property="og:description" content="Sign up for early access. Spots are limited and invitations go out first come, first served. Built by a practicing U.S. emergency physician." />
+<meta property="og:title" content="tebIQ Academy Early Access for IMGs" />
+<meta property="og:description" content="tebIQ Academy is in development: practice taking a patient history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. Join the list; invitations go out in sign-up order." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://tebscribe.com/IMG/spots/" />
 <meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#06070C" />
 <meta name="color-scheme" content="dark light" />
-<script src="/tb-nav.js?v=1"></script>
-<script defer src="/tb-consent.js" data-ga="G-1XZK7XBL67"></script>
+<script src="/tb-nav.js?v=2"></script>
+<script defer src="/tb-consent.js?v=2" data-ga="G-1XZK7XBL67"></script>
 <script defer src="/tb-beacon.js" data-property="tebscribe"></script>
 <style>
 :root{--tbn-h:64px;--bg:#060A14;--panel:#0D1830;--fg:#F3F6FC;--fg2:#AAB4CA;--blue:#4DA3FF;--amber:#FFC457;--ok:#3DDC97;--hair:rgba(255,255,255,.13);--shadow:0 18px 50px rgba(0,0,0,.45)}
@@ -60,6 +60,17 @@ button[disabled]{opacity:.6;cursor:default}
 .fine{margin:14px 0 0;color:var(--fg2);font-size:.85rem;line-height:1.5;text-align:center}
 .msg{margin:14px 0 0;font-weight:600}
 .msg.err{color:#FF8A8A}
+@media (prefers-color-scheme:light){.msg.err{color:#B42318}}
+.msg:empty{display:none}
+.retry{display:none;margin-top:10px}
+.retry.show{display:block}
+.retry button{margin-top:0;min-height:48px;background:transparent;color:var(--fg);border:1px solid var(--hair);font-size:1rem}
+.retry button:hover{border-color:var(--blue)}
+.ferr{display:block;margin-top:6px;color:#FF8A8A;font-weight:600;font-size:.92rem}
+@media (prefers-color-scheme:light){.ferr{color:#B42318}}
+.ferr:empty{display:none}
+input[aria-invalid=true]{border-color:#FF8A8A;border-width:2px}
+.note{margin:22px 0 0;color:var(--fg2);font-size:.95rem}
 .done{text-align:center;padding:8px 0}
 .done strong{display:block;font-size:1.6rem;margin:6px 0}
 .done.ok strong{color:var(--ok)}
@@ -74,102 +85,170 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
 </head>
 <body>
 <main>
- <span class="eyebrow" id="eyebrow">Limited spots · first come, first served</span>
+ <span class="eyebrow" id="eyebrow">In development · invitations go out in sign-up order</span>
  <h1>Early access to tebIQ Academy for IMGs</h1>
- <p class="lede">Practice taking a history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. Built by a practicing U.S. emergency physician. Sign up now to be invited. Spots are limited, and invitations go out in the order people signed up.</p>
+ <p class="lede">Practice taking a patient history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. tebIQ Academy is in development: there is no price yet and nothing to pay. Join the list and we will invite people in the order they signed up. Built by <a href="/products-by-dr-c/">Dr. Mohammad Chelehmalzadeh (Dr. C)</a>, an emergency physician.</p>
 
  <div class="card" id="card">
   <form id="spotform" novalidate>
-   <label>Email <input type="email" id="email" required autocomplete="email" placeholder="you@email.com" /></label>
-   <label>Name <small>(optional)</small> <input id="name" autocomplete="name" maxlength="120" /></label>
-   <label>Country <small>(optional)</small> <input id="country" autocomplete="country-name" maxlength="80" /></label>
-   <label>Where are you now? <small>(optional)</small>
-    <select id="stage">
-     <option value="">Select your stage</option>
-     <option value="pre-step-1">Before Step 1</option>
-     <option value="step-1-done">Step 1 done</option>
-     <option value="step-2-done">Step 2 done</option>
-     <option value="ecfmg-certified">ECFMG certified</option>
-     <option value="matched">Matched</option>
-     <option value="other">Other</option>
-    </select>
-   </label>
+   <label for="email">Email</label>
+   <input type="email" id="email" required autocomplete="email" placeholder="you@email.com" aria-describedby="email-err" />
+   <span class="ferr" id="email-err"></span>
+   <label for="name">Name <small>(optional)</small></label>
+   <input id="name" autocomplete="name" maxlength="120" />
+   <label for="country">Country <small>(optional)</small></label>
+   <input id="country" autocomplete="country-name" maxlength="80" />
+   <label for="stage">Where are you now? <small>(optional)</small></label>
+   <select id="stage">
+    <option value="">Select your stage</option>
+    <option value="premed">High school or college (pre-med)</option>
+    <option value="med-student">Medical student</option>
+    <option value="pre-step-1">Graduated, before Step 1</option>
+    <option value="step-1-done">Step 1 done</option>
+    <option value="step-2-done">Step 2 done</option>
+    <option value="ecfmg-certified">ECFMG certified</option>
+    <option value="matched">Matched</option>
+    <option value="resident-us-ca">Resident in the U.S. or Canada</option>
+    <option value="physician-abroad">Practicing physician abroad</option>
+    <option value="canada">Applying in Canada</option>
+    <option value="other">Other</option>
+   </select>
    <div class="hp" aria-hidden="true"><label>Website <input id="website" tabindex="-1" autocomplete="off" /></label></div>
-   <button type="submit" id="go" disabled>Sign up for early access</button>
-   <p class="msg" id="msg" role="status"></p>
+   <button type="submit" id="go">Join the early-access list</button>
+   <p class="msg" id="msg" role="status" aria-live="polite"></p>
+   <div class="retry" id="retry"><button type="button" id="retrybtn">Try again</button></div>
    <p class="fine">We use your email only to invite you and tell you about tebIQ Academy. To be removed, email <a href="mailto:support@tebscribe.com?subject=Remove%20me%20from%20IMG%20spots">support@tebscribe.com</a>. tebIQ Academy is an education product in development, not medical advice.</p>
   </form>
  </div>
 
  <ul class="what">
-  <li><b>Simulated cases</b>Work through realistic patient encounters and take the history yourself.</li>
-  <li><b>Graded notes</b>Write your note and get feedback against the templates U.S. physicians use.</li>
-  <li><b>Teaching mode</b>See why the workup makes sense and what an attending will ask.</li>
+  <li><b>Simulated cases</b>Meet a simulated patient and take the history yourself.</li>
+  <li><b>U.S.-style clinical notes</b>Write the note the way it is written in U.S. hospitals and clinics.</li>
+  <li><b>Teaching feedback</b>Feedback on your history and your note that explains what to improve.</li>
  </ul>
+ <p class="note">Residency interview practice is not part of tebIQ Academy. It is a separate live mock interview with Dr. C: <a href="/IMG/interview/">mock residency interview ($99)</a>.</p>
 
  <p class="wait"><b>While you wait, practice for free</b>Original USMLE practice questions with explanations for Step 1, Step 2 CK and Step 3. Start now: no sign-up, no account, no cost. All we ask is honest feedback on what works and what you need next. <a href="/IMG/practice/">Open the free USMLE practice questions</a></p>
- <p class="wait"><b>Interview coming up?</b>Get grilled first in a 20-minute mock residency interview with Dr. C, recorded and analyzed for you. <a href="/IMG/interview/">Book a mock interview ($99)</a></p>
+ <p class="wait"><b>Interview coming up?</b>Practice in a 20-minute live mock residency interview with Dr. C, recorded and analyzed for you. <a href="/IMG/interview/">Request a mock interview ($99)</a></p>
 </main>
-<footer><p>Free guide first: <a href="/IMG/">the 10-part IMG roadmap</a>, and <a href="/IMG/practice/">free USMLE practice questions</a>. More on <a href="https://tebiq.com/img?utm_source=tebscribe&amp;utm_medium=spots&amp;utm_campaign=img&amp;utm_content=tebiq">tebIQ Academy</a>. <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+<footer><p>Free guide first: <a href="/IMG/">the 10-part IMG roadmap</a>, <a href="/IMG/start/">the getting-started guide</a> and <a href="/IMG/practice/">free USMLE practice questions</a>. <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
 
 <script>
 (function () {
   "use strict";
   var API = "https://tebiq.com/api/public/img-spots";
+  // Stages added in December 2026. If the sign-up server does not know one yet, the request is
+  // sent again once with stage "other" so the person still gets on the list.
+  var NEW_STAGES = { "premed": 1, "med-student": 1, "resident-us-ca": 1, "physician-abroad": 1, "canada": 1 };
+  var FAIL = "We couldn't reach the sign-up server, so you are not on the list yet. Please try again, or email support@tebscribe.com and we'll add you.";
   var $ = function (id) { return document.getElementById(id); };
-  var form = $("spotform"), go = $("go"), msg = $("msg");
-  
+  var form = $("spotform"), go = $("go"), msg = $("msg"), retry = $("retry"), email = $("email"), emailErr = $("email-err");
+  var busy = false;
+
   // The server's count and capacity are not shown: the page only needs open or closed.
   function show(s) {
-    if (!s.open) {
+    if (s && s.open === false) {
       go.disabled = true; go.textContent = "Opening soon";
+      msg.className = "msg";
       msg.innerHTML = 'Not open yet. Get the <a href="/IMG/#signup">roadmap emails</a> to hear when it opens.';
       return;
     }
-    go.disabled = false; go.textContent = "Sign up for early access";
+    go.disabled = false;
   }
 
+  // The button works from the start; a slow or failed status check never blocks sign-up.
   function load() {
     fetch(API, { headers: { "Accept": "application/json" } })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (r) { if (!r.ok) throw new Error("status"); return r.json(); })
       .then(show)
-      .catch(function () { go.disabled = false; });
+      .catch(function () { /* keep the form usable; the sign-up itself reports any problem */ });
   }
 
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var email = $("email").value.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = "msg err"; msg.textContent = "Please enter a valid email."; return; }
-    go.disabled = true; msg.className = "msg"; msg.textContent = "Saving your place…";
-    var body = { email: email, name: $("name").value.trim(), country: $("country").value.trim(),
-                 stage: $("stage").value, website: $("website").value, utm: window.tbUtm || {} };
-    fetch(API + "/signup", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
+  function fieldError(text) {
+    emailErr.textContent = text;
+    if (text) { email.setAttribute("aria-invalid", "true"); email.focus(); }
+    else email.removeAttribute("aria-invalid");
+  }
+
+  function fail(text) {
+    busy = false; go.disabled = false;
+    var t = text || FAIL, at = t.indexOf("support@tebscribe.com");
+    msg.className = "msg err"; msg.textContent = "";
+    if (at < 0) msg.textContent = t;
+    else {
+      var a = document.createElement("a");
+      a.href = "mailto:support@tebscribe.com?subject=" + encodeURIComponent("Add me to tebIQ Academy early access") +
+        "&body=" + encodeURIComponent("Email: " + email.value.trim() + "\nName: " + $("name").value.trim() +
+        "\nCountry: " + $("country").value.trim() + "\nStage: " + ($("stage").selectedOptions[0] ? $("stage").selectedOptions[0].text : "") + "\n");
+      a.textContent = "support@tebscribe.com";
+      msg.appendChild(document.createTextNode(t.slice(0, at)));
+      msg.appendChild(a);
+      msg.appendChild(document.createTextNode(t.slice(at + a.textContent.length)));
+    }
+    retry.classList.add("show");
+  }
+
+  function post(body) {
+    return fetch(API + "/signup", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
       .then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (d) { return { r: r, d: d }; });
+      });
+  }
+
+  function done(x) {
+    var r = x.r, d = x.d || {};
+    var box = document.createElement("div");
+    box.className = "done ok"; box.setAttribute("tabindex", "-1");
+    box.innerHTML = "You're on the list." +
+      "<strong>We'll email you when it's your turn</strong>" +
+      "<span>Invitations go out in the order people signed up." +
+      (r.status === 200 ? " (You had already signed up with this email.)" : "") + "</span>" +
+      '<p>While you wait: <a href="/IMG/practice/">free USMLE practice questions</a>, no sign-up needed.</p>';
+    var card = $("card"); card.innerHTML = ""; card.appendChild(box);
+    try { box.focus({ preventScroll: true }); } catch (e) { box.focus(); }
+    // A new signup is a lead for GA4; gtag exists only if the visitor accepted analytics cookies.
+    if (r.status === 201 && typeof window.gtag === "function") {
+      var t = window.tbUtm || {};
+      window.gtag("event", "generate_lead", { form: "img_spots", spot_status: d.status,
+        campaign_source: String(t.utm_source || "").slice(0, 40),
+        campaign_name: String(t.utm_campaign || "").slice(0, 40) });
+    }
+  }
+
+  function submit() {
+    if (busy) return;
+    var e = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)) {
+      fieldError(e ? "Please check your email address. It should look like name@example.com." : "Please enter your email address.");
+      return;
+    }
+    fieldError("");
+    retry.classList.remove("show");
+    busy = true; go.disabled = true; msg.className = "msg"; msg.textContent = "Saving your place…";
+    var body = { email: e, name: $("name").value.trim(), country: $("country").value.trim(),
+                 stage: $("stage").value, website: $("website").value, utm: window.tbUtm || {} };
+    post(body)
+      .then(function (x) {
+        if ((x.r.status === 400 || x.r.status === 422) && NEW_STAGES[body.stage]) {
+          body.stage = "other";
+          return post(body);
+        }
+        return x;
       })
       .then(function (x) {
-        var r = x.r, d = x.d;
-        if (r.status === 409) { show({ open: false }); return; }
-        if (r.status === 429) { throw new Error("Too many tries from this connection. Please wait a minute."); }
-        if (!r.ok) { throw new Error((d && d.detail) || "Something went wrong. Please try again."); }
-        $("card").innerHTML = '<div class="done ok">You\'re on the list.' +
-          "<strong>We'll email you when it's your turn</strong>" +
-          "<span>Spots are limited. Invitations go out in the order people signed up." +
-          (r.status === 200 ? " (You'd already signed up with this email.)" : "") + "</span>" +
-          '<p>While you wait: <a href="/IMG/practice/">free USMLE practice questions</a>, no sign-up needed.</p></div>';
-        // A new signup is a lead for GA4; gtag exists only if the visitor accepted analytics cookies.
-        if (r.status === 201 && typeof window.gtag === "function") {
-          var t = window.tbUtm || {};
-          window.gtag("event", "generate_lead", { form: "img_spots", spot_status: d.status,
-            campaign_source: String(t.utm_source || "").slice(0, 40),
-            campaign_name: String(t.utm_campaign || "").slice(0, 40) });
-        }
+        var r = x.r;
+        if (r.status === 409) { busy = false; show({ open: false }); return; }
+        if (r.status === 429) { fail("Too many tries from this connection, so you are not on the list yet. Please wait a minute and try again, or email support@tebscribe.com and we'll add you."); return; }
+        if (!r.ok) { fail(); return; }
+        busy = false;
+        done(x);
       })
-      .catch(function (err) {
-        go.disabled = false; msg.className = "msg err";
-        msg.textContent = (err && err.message && !/^\d+$/.test(err.message)) ? err.message : "Couldn't reach the server. Please try again.";
-      });
-  });
+      .catch(function () { fail(); }); // network failure: never show the raw browser error
+  }
+
+  form.addEventListener("submit", function (ev) { ev.preventDefault(); submit(); });
+  $("retrybtn").addEventListener("click", submit);
+  email.addEventListener("input", function () { if (emailErr.textContent) fieldError(""); });
 
   load();
 })();

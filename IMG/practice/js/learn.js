@@ -83,7 +83,20 @@
     return h("section.tbq-stack", { "aria-labelledby": "tbl-r-area" }, h("h2.tbq-h2#tbl-r-area", null, "By subject and by system"),
       h("p.tbq-small.tbq-muted", null, "Weakest areas first. Select an area to see its questions, review your answers or try the missed ones again."),
       h("div.tbq-grid.tbq-grid--2.tbl-areas", null, a, b),
-      h("p.tbq-small.tbq-muted", null, (a.anyFew || b.anyFew ? "An area with fewer than " + FEW + " questions in one test says very little on its own. " : "") + "The Performance page adds up all your tests."));
+      h("p.tbq-small.tbq-muted", null, (a.anyFew || b.anyFew ? "An area with fewer than " + FEW + " questions in one test says very little on its own. " : "") + "The Performance page adds up all your tests."),
+      ccsNote(sid));
+  }
+  /* After a Step 3 Day 2 simulation: the real Day 2 goes on with CCS cases, which this tool does not have */
+  var CCS_URL = "https://www.usmle.org/exam-resources/step-3-materials/step-3-formats-questions";
+  function ccsNote(sid) {
+    var ses = null;
+    try { ses = S().getSession(sid); } catch (e) { ses = null; }
+    if (!ses || ses.mode !== "exam" || ses.step !== "step3" || !ses.exam || !ses.exam.day || ses.exam.day.id !== "day2") return null;
+    return h("div.tbq-banner.tbq-banner--info.tbl-ccs", { role: "note" },
+      h("p", null, h("strong", null, "On the real Day 2, the exam is not over yet. "),
+        "After the multiple-choice blocks come 13 to 14 CCS cases, which this tool does not include. CCS (computer-based case simulations) are cases in which you manage a patient over simulated time: you write orders, follow the results and decide what to do next."),
+      h("p", null, "Practice them with the official software and sample cases on usmle.org: ",
+        h("a", { href: CCS_URL, rel: "noopener" }, "Step 3 question formats and CCS practice cases"), "."));
   }
 
   function verdict(it) {
@@ -110,24 +123,24 @@
     var actions = h("div.tbq-row.tbl-actions");
     if (missed.length) {
       actions.appendChild(btn("Try these again (" + missed.length + ")", "primary", function () { tryAgain(ctx, missed.map(function (it) { return it.qid; }), { label: area.label + " · try again" }); }, "play"));
-      actions.appendChild(link("Review my answers", "#/review/" + sid + "/" + missed[0].index + "?area=" + key + "&f=wrong", "secondary"));
-      actions.appendChild(link("Review all in this area", "#/review/" + sid + "/" + items[0].index + "?area=" + key, "quiet"));
+      actions.appendChild(link("Review my answers", "#/review/" + sid + "/" + (missed[0].index + 1) + "?area=" + key + "&f=wrong", "secondary"));
+      actions.appendChild(link("Review all in this area", "#/review/" + sid + "/" + (items[0].index + 1) + "?area=" + key, "quiet"));
     } else {
       pg.appendChild(ui.banner("success", "You answered every " + area.label + " question in this test correctly."));
-      actions.appendChild(link("Review all in this area", "#/review/" + sid + "/" + items[0].index + "?area=" + key, "primary"));
+      actions.appendChild(link("Review all in this area", "#/review/" + sid + "/" + (items[0].index + 1) + "?area=" + key, "primary"));
     }
     pg.appendChild(actions);
     if (missed.length) {
       pg.appendChild(h("section.tbq-stack--sm", { "aria-labelledby": "tbl-miss" }, h("h2.tbq-h2#tbl-miss", null, "Missed and not answered (" + missed.length + ")"),
         h("ul.tbl-qlist", null, missed.map(function (it) {
-          return qRow("#/review/" + sid + "/" + it.index + "?area=" + key + "&f=wrong", topicOf(S().getQuestion(it.qid)),
+          return qRow("#/review/" + sid + "/" + (it.index + 1) + "?area=" + key + "&f=wrong", topicOf(S().getQuestion(it.qid)),
             (it.selected == null ? "No answer" : "Your answer: " + it.selected) + " · Correct answer: " + it.answer, verdict(it));
         }))));
     }
     if (right.length) {
       pg.appendChild(h("details.tbl-details", missed.length ? null : { open: true }, h("summary", null, "Correct (" + right.length + ")"),
         h("ul.tbl-qlist", null, right.map(function (it) {
-          return qRow("#/review/" + sid + "/" + it.index + "?area=" + key, topicOf(S().getQuestion(it.qid)), "Your answer: " + it.selected + " · Correct", verdict(it));
+          return qRow("#/review/" + sid + "/" + (it.index + 1) + "?area=" + key, topicOf(S().getQuestion(it.qid)), "Your answer: " + it.selected + " · Correct", verdict(it));
         }))));
     }
     pg.appendChild(h("div.tbq-row", null, link("Back to results", "#/results/" + sid, "secondary")));
@@ -170,7 +183,7 @@
       pg.appendChild(ui.banner("success", "No missed " + area.label + " questions right now: your most recent answer to each one was correct."));
       actions.appendChild(link("Review all in this area", "#/question/" + enc(answeredIds(f)[0]) + "?from=stats&f=all" + qs, "primary"));
     } else pg.appendChild(h("p.tbq-muted", null, "You have not answered any " + area.label + " questions yet."));
-    if (c.unused) actions.appendChild(link("Practise this area", buildHref(startQ), missed.length || c.used ? "quiet" : "primary"));
+    if (c.unused) actions.appendChild(link("Practice this area", buildHref(startQ), missed.length || c.used ? "quiet" : "primary"));
     if (missed.length && c.used > missed.length) actions.appendChild(link("Review all in this area", "#/question/" + enc(answeredIds(f)[0]) + "?from=stats&f=all" + qs, "quiet"));
     pg.appendChild(actions);
     function row(id, fq) {

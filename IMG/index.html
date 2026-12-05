@@ -34,12 +34,12 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#06070C" />
 <meta name="color-scheme" content="dark light" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Foreign Doctor to U.S. Doctor: The IMG Roadmap","author":{"@type":"Person","name":"Mohammad Chelehmalzadeh","jobTitle":"Emergency physician"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"},"dateModified":"2026-10-21","mainEntityOfPage":"https://tebscribe.com/IMG/"}</script>
-<script src="/tb-nav.js?v=1"></script>
-<script defer src="/tb-consent.js" data-ga="G-1XZK7XBL67"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Foreign Doctor to U.S. Doctor: The IMG Roadmap","author":{"@type":"Person","name":"Mohammad Chelehmalzadeh","jobTitle":"Emergency physician"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"},"dateModified":"2026-12-05","mainEntityOfPage":"https://tebscribe.com/IMG/"}</script>
+<script src="/tb-nav.js?v=2"></script>
+<script defer src="/tb-consent.js?v=2" data-ga="G-1XZK7XBL67"></script>
 <script defer src="/tb-beacon.js" data-property="tebscribe"></script>
-<script defer src="/IMG/img-i18n.js?v=4"></script>
-<script defer src="/IMG/img.js?v=3"></script>
+<script defer src="/IMG/img-i18n.js?v=5"></script>
+<script defer src="/IMG/img.js?v=4"></script>
 <style>
 :root{--tbn-h:64px;--bg:#060A14;--bg2:#0A1222;--panel:#0D1830;--panel2:#12214A;--fg:#F3F6FC;--fg2:#AAB4CA;--blue:#4DA3FF;--amber:#FFC457;--amber-t:#FFD27A;--hair:rgba(255,255,255,.13);--shadow:0 18px 50px rgba(0,0,0,.45);--sm:calc(var(--tbn-h) + 96px)}
 @media (max-width:1180px){:root{--tbn-h:56px}}
@@ -181,6 +181,9 @@ mark{background:#ffd54a;color:#000;border-radius:3px;padding:0 2px}
 .part::before{content:attr(data-n);position:absolute;inset-inline-end:0;top:.55em;font:800 6.5rem/1 Georgia,serif;color:var(--fg);opacity:.045;pointer-events:none}
 .guide h2{margin-top:2.4em;border-top:1px solid var(--hair);padding-top:1em;font-size:1.7rem;line-height:1.25}
 .guide h3{font-size:1rem;letter-spacing:.03em;margin:1.6em 0 .2em}
+.guide h4{font-size:1rem;margin:1.4em 0 .2em}
+.guide li{margin:.25em 0}
+.entag{display:inline-block;margin-inline-start:6px;padding:1px 7px;border-radius:999px;border:1px solid currentColor;font-size:.72em;font-weight:600;line-height:1.5;opacity:.85;white-space:nowrap}
 .kick{margin:.5em 0 0;color:var(--amber-t);font-weight:650}
 .upd{color:var(--fg2);font-size:.9rem}
 ul{padding-inline-start:1.2em}
@@ -245,7 +248,7 @@ footer a.top{font-size:.9rem}
     <a class="btn primary" href="#part-1"><span data-t="cta1">Start at Part 1</span> <span class="arr" aria-hidden="true">→</span></a>
     <a class="btn ghost" href="#signup" data-t="cta2">Get new parts by email</a>
     <a class="btn ghost" href="/IMG/practice/" data-t="prac_btn">Free USMLE practice questions</a>
-    <a class="btn ghost" href="/IMG/spots/">Sign up for early access</a>
+    <a class="btn ghost" href="/IMG/spots/" data-t="spots_btn">Early access: tebIQ Academy</a>
    </div>
    <p class="fine" data-t="free">Free to read. No account needed.</p>
    <p class="mtnote mtonly" hidden><span data-t="mt">Translations are machine-drafted; the English text is authoritative.</span><span data-t="guide_en">The full guide below is in English. Search also works on the English text.</span></p>
@@ -285,17 +288,16 @@ footer a.top{font-size:.9rem}
 <form id="subform"><input type="email" id="subemail" required placeholder="you@email.com" data-t-ph="email_ph" aria-label="Email address" data-t-aria="email_aria" /> <button type="submit" data-t="sub_btn">Subscribe</button></form>
 <p class="m" data-t="sub_fine">Occasional emails with new parts of the IMG roadmap and tebIQ IMG practice news. Unsubscribe anytime.</p>
 <p class="m" id="submsg" role="status"></p>
-<p class="m"><a href="/IMG/spots/">Sign up for early access to tebIQ Academy. Spots are limited, first come, first served</a></p>
-<p class="m"><a href="/IMG/canada/">Applying in Canada? Province-by-province CaRMS requirements for IMGs</a></p>
-<p class="m"><a href="/IMG/interview/">Mock residency interview with Dr. C: 20 minutes live, rated, recorded and analyzed ($99)</a></p></div>
+<p class="m"><a href="/IMG/spots/" data-t="spots_line">tebIQ Academy (in development): practice taking a patient history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. Join the early-access list.</a></p>
+<p class="m"><a href="/IMG/canada/" data-t="canada_line">Applying in Canada? Province-by-province CaRMS requirements for IMGs</a></p>
+<p class="m"><a href="/IMG/interview/" data-t="iv_line">Live mock residency interview with Dr. C: 20 minutes, rated, recorded and analyzed ($99)</a></p></div>
 
   <p class="note-t mtonly" data-t="upd_short" hidden></p>
   <p class="enbanner mtonly" hidden><span data-t="mt">Translations are machine-drafted; the English text is authoritative.</span><span data-t="guide_en">The full guide below is in English. Search also works on the English text.</span></p>
   <div class="guide" id="guide" lang="en" dir="ltr">
-<p class="note">Updated October 2026. Requirements change. Always confirm current requirements with the official agency (ECFMG, USMLE, OET, NRMP, USCIS) before acting. This is general information, not legal or immigration advice. Names of firms or services mentioned are a resource list, not an endorsement.</p>
+<p class="note">Last reviewed October 2026. The NRMP rules quoted in Part 4 and Part 7 were checked on nrmp.org on December 5, 2026. Requirements change. Always confirm current requirements with the official agency (ECFMG, USMLE, OET, NRMP, USCIS) before acting. This is general information, not legal or immigration advice. Names of firms or services mentioned are a resource list, not an endorsement.</p>
 <section class="part" id="part-1" data-title="Where Do I Start?"><h2>Part 1: Where Do I Start?</h2>
-<p>I am putting together a step-by-step guide for international medical graduates who want to practice medicine in the United States.</p>
-<p>Save these posts. I will take you from your foreign medical school all the way to practicing medicine in America.</p>
+<p>This is a step-by-step guide for international medical graduates who want to practice medicine in the United States. It takes you from your foreign medical school all the way to practicing medicine in America.</p>
 <p>First, understand something important:</p>
 <p>There is no longer only one route.</p>
 <p>The traditional pathway is:</p>
@@ -317,7 +319,7 @@ footer a.top{font-size:.9rem}
 <p>You will establish your identity and begin the ECFMG certification process.</p>
 <p>Your medical education credentials ultimately need to be verified.</p>
 <p>Do this early. Credential verification can take time.</p>
-<h3 id="part-1-s3">WHO SHOULD FOLLOW THIS SERIES?</h3>
+<h3 id="part-1-s3">WHO IS THIS GUIDE FOR?</h3>
 <p>This applies to:</p>
 <p>International medical students who want U.S. residency</p>
 <p>Recent foreign medical graduates</p>
@@ -327,10 +329,8 @@ footer a.top{font-size:.9rem}
 <p>Doctors who previously applied and did not Match</p>
 <p>Doctors who need a U.S. visa</p>
 <p>Doctors wondering whether they really need to repeat residency</p>
-<p>In the next post:</p>
-<p>USMLE Step 1, Step 2 CK, OET and exactly what you need for ECFMG Certification.</p>
-<p>Save this series and send it to another IMG who needs it.</p>
-<p class="upd">Updated October 2026. Requirements change. Always confirm current requirements with the official agency.</p>
+<p><a href="#part-2">Part 2</a> covers USMLE Step 1, Step 2 CK, OET and what you need for ECFMG Certification.</p>
+<p class="upd">Requirements change. Always confirm current requirements with the official agency.</p>
 </section>
 <section class="part" id="part-2" data-title="ECFMG Certification"><h2>Part 2: ECFMG Certification</h2>
 <p>ECFMG Certification is one of the main gateways for international medical graduates entering U.S. residency. Here it is in plain English.</p>
@@ -347,16 +347,13 @@ footer a.top{font-size:.9rem}
 <h3 id="part-2-s4">4. PASS USMLE STEP 2 CK</h3>
 <p>Step 2 CK gives a numerical score and matters a lot in residency selection.</p>
 <p data-t-lang><a href="/IMG/practice/" data-t="prac_btn">Free USMLE practice questions</a><span data-t="prac_desc">: original questions with full explanations, timed blocks and a study plan. Start now: no sign-up, no account, no cost. It works offline after the first visit. All we ask is honest feedback on what you need next. Choose your exam:</span> <a href="/IMG/practice/step-1/">Step 1</a>, <a href="/IMG/practice/step-2-ck/">Step 2 CK</a> <span data-t="prac_or">or</span> <a href="/IMG/practice/step-3/">Step 3</a>.</p>
-<p>5. COMPLETE A PATHWAY (this replaced Step 2 CS)</p>
-<p>Step 2 CS no longer exists. For 2027 there are six Pathways. They cover your clinical skills and communication skills.</p>
-<p>Pathway 1: you hold, or recently held, a license to practice medicine without supervision in another country. If you qualify for Pathway 1, you must use it.</p>
-<p>Pathway 2: your medical school gives an OSCE that is required for licensure in your country.</p>
-<p>Pathways 3, 4, 5: your school is accredited by a WFME-recognized agency, an NCFMEA-comparable agency, or issues a joint degree with a U.S. LCME school.</p>
-<p>Pathway 6: for everyone who does not qualify for 1 to 5. Licensed physicians evaluate your clinical skills with the Mini-CEX.</p>
-<p>If you failed Step 2 CS in the past, you must use Pathway 6.</p>
-<p>Details: <a href="https://www.ecfmg.org/certification-pathways/" rel="noopener" target="_blank">https://www.ecfmg.org/certification-pathways/</a></p>
+<h3 id="part-2-pathways">5. COMPLETE A PATHWAY (THIS REPLACED STEP 2 CS)</h3>
+<p>Step 2 CS no longer exists. ECFMG now uses Pathways to check your clinical skills and communication skills.</p>
+<p>In recent years, the Pathways have been based on things like: a license to practice medicine in another country; a required clinical skills exam (OSCE) at your medical school; your school&#x27;s accreditation; or, for everyone else, a check of your clinical skills by licensed physicians (the Mini-CEX). Special rules apply if you failed Step 2 CS in the past.</p>
+<p>The number of Pathways, who qualifies for each one, and the order you must use them in can change every year. Read the current ECFMG Pathways page for your application year before you apply. Do not rely on this summary or on social media posts.</p>
+<p>Current Pathways: <a href="https://www.ecfmg.org/certification-pathways/" rel="noopener" target="_blank">https://www.ecfmg.org/certification-pathways/</a></p>
 <h3 id="part-2-s5">6. PASS OET MEDICINE</h3>
-<p>Every Pathways applicant must get a satisfactory OET Medicine score. No exceptions, regardless of native language or where you studied.</p>
+<p>ECFMG uses the OET Medicine test to check English communication skills. In recent years every Pathways applicant has needed a satisfactory score, whatever their native language or where they studied. Check the current ECFMG page for the score and date rules.</p>
 <p><a href="https://oet.com/" rel="noopener" target="_blank">https://oet.com/</a></p>
 <h3 id="part-2-s6">7. SUBMIT YOUR PATHWAY APPLICATION</h3>
 <p>A good OET score alone is not enough. ECFMG must review and approve your Pathway application.</p>
@@ -367,8 +364,8 @@ footer a.top{font-size:.9rem}
 <li>For the Match, all exam requirements must be done by the NRMP Rank Order List certification deadline.</li>
 <li>ECFMG Certification is NOT a medical license.</li>
 </ul>
-<p>Next: PART 3, how to get U.S. clinical experience (electives, externships, observerships).</p>
-<p class="upd">Updated October 2026. Requirements change. Confirm everything at ecfmg.org before acting.</p>
+<p><a href="#part-3">Part 3</a> explains how to get U.S. clinical experience (electives, externships, observerships).</p>
+<p class="upd">Requirements change. Confirm everything at ecfmg.org before acting.</p>
 </section>
 <section class="part" id="part-3" data-title="U.S. Clinical Experience"><h2>Part 3: U.S. Clinical Experience</h2>
 <p>One of the most confusing subjects for IMGs is &quot;USCE.&quot;</p>
@@ -435,7 +432,6 @@ footer a.top{font-size:.9rem}
 <p>&quot;[specialty] observership IMG [city]&quot;</p>
 <p>And contact faculty and departments directly.</p>
 <p>Sometimes a physician sponsor can help establish an observership even when there isn&#x27;t a big &quot;APPLY HERE&quot; page.</p>
-<p>Next:</p>
 </section>
 <section class="part" id="part-4" data-title="Finding Residency"><h2>Part 4: Finding Residency</h2>
 <p>Do not blindly apply to 200 residency programs.</p>
@@ -458,8 +454,7 @@ footer a.top{font-size:.9rem}
 <p>Step 2 expectations?</p>
 <p>USCE requirements?</p>
 <p>J-1 sponsorship?</p>
-<p>H-1B sponsorship?</p>
-<p>Step 3 requirement for H-1B?</p>
+<p>H-1B sponsorship? (An H-1B for residency requires that you have passed Step 3. See <a href="#part-7-h1b">Part 7</a>.)</p>
 <p>Specialty-specific requirements?</p>
 <h3 id="part-4-s4">BUILD YOUR APPLICATION</h3>
 <p>A competitive IMG application may include:</p>
@@ -469,7 +464,7 @@ footer a.top{font-size:.9rem}
 <p>✓ Meaningful USCE</p>
 <p>✓ Strong U.S. LORs</p>
 <p>✓ Personal Statement</p>
-<h3 id="part-4-s5">✓ MSPE</h3>
+<p>✓ MSPE</p>
 <p>✓ Medical school transcript</p>
 <p>✓ Research/publications where relevant</p>
 <p>✓ Clear explanation for significant gaps</p>
@@ -482,7 +477,62 @@ footer a.top{font-size:.9rem}
 <p><a href="https://www.nrmp.org/" rel="noopener" target="_blank">https://www.nrmp.org/</a></p>
 <p>For the current 2027 Match cycle, the application season is already underway.</p>
 <p>Do not wait until the last minute to understand the process.</p>
-<p>Next:</p>
+<h3 id="part-4-interviews">INTERVIEW SEASON</h3>
+<p>An interview invitation means the program already thinks you could do the job. The interview checks how you communicate, how you think, and whether you would fit the team.</p>
+<h4 id="part-4-iv-how">How U.S. residency interviews work</h4>
+<ul>
+<li>Most interviews are now virtual (Zoom, Webex, Thalamus or a similar platform). Some programs also offer an optional in-person visit.</li>
+<li>Invitations usually arrive by email or through a scheduling platform, mostly between October and January. Interview dates fill fast, so reply within hours, not days.</li>
+<li>A typical day has a short program overview, two to five interviews with faculty, the program director or residents, and an informal session with residents. The informal session counts too.</li>
+<li>Most programs mix standard questions (&quot;Tell me about yourself&quot;) with behavioral questions (&quot;Tell me about a time when&hellip;&quot;).</li>
+</ul>
+<h4 id="part-4-iv-q">Common questions</h4>
+<ul>
+<li>Tell me about yourself. (About 90 seconds: where you trained, what you have done since, why this specialty, why now.)</li>
+<li>Why this specialty? Why our program?</li>
+<li>Tell me about a difficult patient or a disagreement with a colleague. What did you do?</li>
+<li>Tell me about a mistake and what you learned from it.</li>
+<li>What did you do during your U.S. clinical experience?</li>
+<li>Where do you see yourself in five years?</li>
+<li>Do you have any questions for us? (Always have two or three real questions ready.)</li>
+</ul>
+<p>For behavioral questions, use a simple order: the situation, what you did, the result, and what you learned. Keep most answers to one or two minutes.</p>
+<h4 id="part-4-iv-hard">Gaps, exam attempts and visas: honest and brief</h4>
+<ul>
+<li><strong>A gap since graduation:</strong> say what you did (work, exams, research, family, observerships) in one or two sentences. Then say what you do now to stay clinically current. Do not apologize at length.</li>
+<li><strong>A failed attempt or a low score:</strong> state it plainly, give the reason in one sentence without blaming anyone, then show what changed (your next result, your new study method). The program already has the facts. It wants to see honesty and growth.</li>
+<li><strong>The visa question:</strong> give a short, accurate answer, for example &quot;I will need a J-1 visa sponsored by ECFMG&quot; or &quot;I am applying for an H-1B and I have passed Step 3.&quot; Never guess or overstate your status. The NRMP agreement requires you to give programs accurate information about your visa status.</li>
+</ul>
+<h4 id="part-4-iv-voice">Accent and pace</h4>
+<ul>
+<li>Having an accent is normal. Being hard to follow is the real problem. Speak a little slower than feels natural and pause between ideas.</li>
+<li>Use short sentences. Say the main point first, then the detail.</li>
+<li>If you did not understand a question, say &quot;Could you repeat that, please?&quot; That is much better than answering the wrong question.</li>
+<li>Practice out loud and record yourself. Listen for speed, filler words and word endings that get lost.</li>
+</ul>
+<h4 id="part-4-iv-setup">Virtual setup checklist</h4>
+<ul>
+<li>Test the platform on the same device one day before.</li>
+<li>Use wired internet if you can. Keep a phone hotspot ready as a backup. Keep the laptop plugged in.</li>
+<li>Camera at eye level, light in front of you, a plain and quiet background.</li>
+<li>Professional clothes, top to bottom.</li>
+<li>Use your full name as your screen name. Turn off notifications.</li>
+<li>Check the interview time zone twice. Join 10 minutes early.</li>
+<li>Have the program coordinator&#x27;s phone number or email in case your connection fails.</li>
+<li>A short note with your questions for the program is fine. Do not read your answers from a script.</li>
+</ul>
+<h4 id="part-4-iv-after">After the interview: thank-you notes and NRMP rules</h4>
+<ul>
+<li>A short thank-you email within a day or two is polite. If a program says it does not want them, follow its instructions. A note is unlikely to change your rank, so keep it short and specific.</li>
+<li>Under the NRMP Match Participation Agreement for the 2027 Match, programs may not ask how you will rank them, which other programs you applied to or interviewed with, or where you sent signals. You do not have to answer these questions.</li>
+<li>You may tell a program that you are interested. Programs may not ask you to promise to rank them, and you may not ask a program to promise to rank you.</li>
+<li>If you tell a program it is your first choice, it must be true, so say it to one program only. A program saying it will rank you &quot;highly&quot; is not a promise.</li>
+<li>If you need a visa, confirm that the program will sponsor your visa type before you certify your rank order list. This is also in the NRMP agreement.</li>
+</ul>
+<p>Source: <a href="https://www.nrmp.org/policy/2027-match-participation-agreement-for-applicants/" rel="noopener" target="_blank">NRMP 2027 Match Participation Agreement for Applicants</a> (checked December 5, 2026).</p>
+<h4 id="part-4-iv-signals">ERAS signals and geographic preferences</h4>
+<p>In ERAS, many specialties let you send a limited number of program signals to show strong interest, and you can state geographic preferences. Use signals on programs that interview IMGs and fit your profile. The rules change each season and differ by specialty, so read the current AAMC guidance: <a href="https://students-residents.aamc.org/applying-residencies-eras/applying-residencies-eras" rel="noopener" target="_blank">AAMC ERAS</a>.</p>
+<p><strong>Practice out loud with a physician:</strong> <a href="/IMG/interview/">live mock residency interview with Dr. C</a>: 20 minutes, rated, recorded and analyzed ($99).</p>
 </section>
 <section class="part" id="part-5" data-title="If You Don&#x27;t Match"><h2>Part 5: If You Don&#x27;t Match</h2>
 <p>First:</p>
@@ -522,33 +572,14 @@ footer a.top{font-size:.9rem}
 <p>Improve interview preparation</p>
 <p>And if you are already an experienced physician overseas:</p>
 <p>Investigate the new state pathways for internationally trained physicians before automatically deciding that another Match cycle is your only option.</p>
-<p>That is what Part 6 is about.</p>
-<p>Next:</p>
-<p>🔥 PART 6: The new state laws that may allow some experienced foreign-trained doctors to practice without repeating an entire U.S. residency.</p>
+<p>That is what <a href="#part-6">Part 6</a> is about: the new state laws that may allow some experienced foreign-trained doctors to practice without repeating an entire U.S. residency.</p>
 </section>
 <section class="part" id="part-6" data-title="Practicing Without Repeating Residency"><h2>Part 6: Practicing Without Repeating Residency</h2>
 <p>This answer is changing.</p>
 <p>For decades, an experienced foreign physician could have completed residency, specialty training and years of independent practice overseas and still face repeating U.S. postgraduate training.</p>
 <p>Several states have now created additional pathways for internationally trained physicians.</p>
-<p>As of the 2026 FSMB analysis, 18 states had enacted additional IMG/internationally trained physician pathways:</p>
-<p>Arkansas</p>
-<p>Florida</p>
-<p>Idaho</p>
-<p>Illinois</p>
-<p>Indiana</p>
-<p>Iowa</p>
-<p>Louisiana</p>
-<p>Massachusetts</p>
-<p>Minnesota</p>
-<p>Nevada</p>
-<p>North Carolina</p>
-<p>Oklahoma</p>
-<p>Oregon</p>
-<p>Rhode Island</p>
-<p>Tennessee</p>
-<p>Texas</p>
-<p>Virginia</p>
-<p>Wisconsin</p>
+<p>A growing number of states have passed laws that create these pathways, and new bills appear every year. We do not print a list of states here, because the laws, start dates and conditions change quickly, and some states have passed a law but do not accept applications yet.</p>
+<p>For the current picture, start with the Federation of State Medical Boards (FSMB), which tracks these laws, then confirm with the state medical board itself (links below). Check the date on any list you find. A list that is more than a few months old may be out of date.</p>
 <p>This does NOT mean you can simply move to one of these states and start practicing.</p>
 <p>Every state has different requirements.</p>
 <p>Depending upon the state, requirements can include:</p>
@@ -581,13 +612,12 @@ footer a.top{font-size:.9rem}
 <p>8. Contact the state medical board directly.</p>
 <p>9. Determine whether an employer must sponsor you.</p>
 <p>10. Separately determine your immigration/work-authorization route.</p>
-<h3 id="part-6-s2">FSMB:</h3>
+<h3 id="part-6-s2">OFFICIAL SOURCES: FSMB AND STATE BOARDS</h3>
 <p><a href="https://www.fsmb.org/" rel="noopener" target="_blank">https://www.fsmb.org/</a></p>
 <p>Find individual state medical boards:</p>
 <p><a href="https://www.fsmb.org/contact-a-state-medical-board/" rel="noopener" target="_blank">https://www.fsmb.org/contact-a-state-medical-board/</a></p>
 <p>Licensing and immigration are separate problems.</p>
 <p>Being eligible for a state medical license does not automatically give you permission to work in America.</p>
-<p>Next:</p>
 <p>State laws are changing rapidly. Verify everything with the individual state medical board before making financial or career decisions.</p>
 </section>
 <section class="part" id="part-7" data-title="Visas for Doctors"><h2>Part 7: Visas for Doctors</h2>
@@ -596,7 +626,7 @@ footer a.top{font-size:.9rem}
 <p>ECFMG Certification does not give you permission to work.</p>
 <p>Even medical-license eligibility does not automatically provide work authorization.</p>
 <p>Here are the major routes you should understand.</p>
-<p>B-1/B-2</p>
+<h3 id="part-7-b1b2">B-1/B-2 VISITOR</h3>
 <p>May be appropriate for certain short observational activities, depending upon exactly what you will be doing.</p>
 <p>Do NOT assume visitor status permits clinical employment or hands-on medical practice.</p>
 <h3 id="part-7-s1">J-1 PHYSICIAN</h3>
@@ -612,12 +642,13 @@ footer a.top{font-size:.9rem}
 <p>A qualifying position generally involves full-time service for at least three years.</p>
 <p>Official waiver information:</p>
 <p><a href="https://travel.state.gov/content/travel/en/us-visas/study/exchange/waiver-of-the-exchange-visitor.html" rel="noopener" target="_blank">https://travel.state.gov/content/travel/en/us-visas/study/exchange/waiver-of-the-exchange-visitor.html</a></p>
-<p>H-1B</p>
-<p>Some residency programs and physician employers sponsor H-1B status.</p>
-<p>Not all do.</p>
-<p>For physicians, USMLE Step 3 can become particularly important for H-1B eligibility.</p>
-<p>If you require H-1B sponsorship, investigate this BEFORE applying/ranking programs.</p>
-<p>O-1A</p>
+<h3 id="part-7-h1b">H-1B</h3>
+<p>Some residency programs and physician employers sponsor H-1B status. Many do not.</p>
+<p>To get an H-1B for residency, you must have passed all USMLE Steps, including Step 3. This is a requirement, not a bonus.</p>
+<p>So if you want an H-1B residency position, plan to take and pass Step 3 before rank order lists are due. Programs usually need to know you have passed it before they rank you, and the NRMP agreement says you must confirm the program will sponsor your visa type before you certify your rank order list.</p>
+<p>The J-1 does not require Step 3.</p>
+<p>If you need H-1B sponsorship, check each program&#x27;s visa policy BEFORE you apply and rank. Ask an immigration lawyer about your own case (see <a href="#part-8">Part 8</a>).</p>
+<h3 id="part-7-o1a">O-1A</h3>
 <p>Potential route for physicians meeting the legal standard for extraordinary ability.</p>
 <p>Particularly relevant to some highly accomplished clinicians, researchers and academics.</p>
 <h3 id="part-7-s3">PERMANENT RESIDENCE / GREEN CARD</h3>
@@ -628,14 +659,13 @@ footer a.top{font-size:.9rem}
 <p>PERM/employer-sponsored immigration</p>
 <p>family-based immigration where independently eligible</p>
 <p>A physician NIW has special rules involving qualifying medical service.</p>
-<h3 id="part-7-s4">USCIS:</h3>
+<h3 id="part-7-s4">OFFICIAL SOURCES</h3>
+<p>USCIS:</p>
 <p><a href="https://www.uscis.gov/" rel="noopener" target="_blank">https://www.uscis.gov/</a></p>
 <p>Department of State visas:</p>
 <p><a href="https://travel.state.gov/content/travel/en/us-visas.html" rel="noopener" target="_blank">https://travel.state.gov/content/travel/en/us-visas.html</a></p>
-<h3 id="part-7-s5">IMPORTANT</h3>
-<p>Your best medical pathway and your best immigration pathway need to be designed together.</p>
+<p><strong>Important:</strong> your best medical pathway and your best immigration pathway need to be designed together.</p>
 <p>Don&#x27;t wait until the end of residency to discover that an immigration decision you made years earlier affects what you can do next.</p>
-<p>Next:</p>
 </section>
 <section class="part" id="part-8" data-title="Physician Immigration Lawyers"><h2>Part 8: Physician Immigration Lawyers</h2>
 <p>Immigration law is not the place to rely on Facebook advice.</p>
@@ -682,10 +712,9 @@ footer a.top{font-size:.9rem}
 <p>research/publications</p>
 <p>job/residency offers</p>
 <p>That gives the attorney enough information to identify realistic options.</p>
-<p>Next:</p>
 </section>
 <section class="part" id="part-9" data-title="Bookmark These Websites"><h2>Part 9: Bookmark These Websites</h2>
-<p>If you&#x27;re serious about becoming a doctor in America, save this post.</p>
+<p>If you&#x27;re serious about becoming a doctor in America, bookmark this page.</p>
 <p>You should not have to depend on rumors in WhatsApp, Telegram or Facebook groups.</p>
 <p>Go to the source.</p>
 <h3 id="part-9-s1">🌎 IS MY MEDICAL SCHOOL ELIGIBLE?</h3>
@@ -709,7 +738,7 @@ footer a.top{font-size:.9rem}
 <h3 id="part-9-s9">📨 ERAS RESIDENCY APPLICATION</h3>
 <p><a href="https://students-residents.aamc.org/applying-residencies-eras/applying-residencies-eras" rel="noopener" target="_blank">https://students-residents.aamc.org/applying-residencies-eras/applying-residencies-eras</a></p>
 <h3 id="part-9-s10">🔎 FIND RESIDENCY PROGRAMS</h3>
-<h3 id="part-9-s11">FREIDA:</h3>
+<p>FREIDA:</p>
 <p><a href="https://freida.ama-assn.org/" rel="noopener" target="_blank">https://freida.ama-assn.org/</a></p>
 <h3 id="part-9-s12">📊 COMPARE RESIDENCY PROGRAMS</h3>
 <p>Residency Explorer:</p>
@@ -717,7 +746,7 @@ footer a.top{font-size:.9rem}
 <h3 id="part-9-s13">🎯 THE MATCH</h3>
 <p><a href="https://www.nrmp.org/" rel="noopener" target="_blank">https://www.nrmp.org/</a></p>
 <h3 id="part-9-s14">🗺 STATE MEDICAL LICENSING</h3>
-<h3 id="part-9-s15">FSMB:</h3>
+<p>FSMB:</p>
 <p><a href="https://www.fsmb.org/" rel="noopener" target="_blank">https://www.fsmb.org/</a></p>
 <p>State medical boards:</p>
 <p><a href="https://www.fsmb.org/contact-a-state-medical-board/" rel="noopener" target="_blank">https://www.fsmb.org/contact-a-state-medical-board/</a></p>
@@ -735,10 +764,8 @@ footer a.top{font-size:.9rem}
 <p>&quot;You can work on this visa...&quot;</p>
 <p>Ask them for the official source.</p>
 <p>Then read it yourself.</p>
-<p>Next:</p>
 </section>
 <section class="part" id="part-10" data-title="The Master Checklist"><h2>Part 10: The Master Checklist</h2>
-<p>Save this one.</p>
 <h3 id="part-10-s1">IF YOU ARE STILL A MEDICAL STUDENT</h3>
 <p>☐ Check your medical school in WDOMS</p>
 <p>☐ Confirm the applicable ECFMG Sponsor Note</p>
@@ -750,15 +777,16 @@ footer a.top{font-size:.9rem}
 <p>☐ OET Medicine</p>
 <p>☐ Complete appropriate ECFMG Pathway</p>
 <p>☐ Complete credential verification</p>
-<h3 id="part-10-s2">☐ ERAS</h3>
+<p>☐ ERAS</p>
 <p>☐ Apply strategically</p>
 <p>☐ Register separately with NRMP</p>
-<p>☐ Interview</p>
+<p>☐ If you need an H-1B: pass Step 3 before rank order lists are due</p>
+<p>☐ Interview (see <a href="#part-4-interviews">Interview season</a>)</p>
 <p>☐ Submit Rank Order List</p>
 <p>☐ Match</p>
 <p>☐ Complete immigration/J-1/H-1B requirements</p>
 <p>☐ Start residency</p>
-<p>☐ Step 3</p>
+<p>☐ Step 3 (if not done already)</p>
 <p>☐ Complete residency</p>
 <p>☐ Obtain state license</p>
 <p>☐ Board certification/eligibility as applicable</p>
@@ -773,13 +801,14 @@ footer a.top{font-size:.9rem}
 <p>☐ Credential verification</p>
 <p>☐ USCE/observerships where useful</p>
 <p>☐ Strong LORs</p>
-<h3 id="part-10-s4">☐ ERAS</h3>
-<h3 id="part-10-s5">☐ NRMP</h3>
-<p>☐ Interviews</p>
+<p>☐ ERAS</p>
+<p>☐ NRMP</p>
+<p>☐ If you need an H-1B: pass Step 3 before rank order lists are due</p>
+<p>☐ Interviews (see <a href="#part-4-interviews">Interview season</a>)</p>
 <p>☐ Match</p>
 <p>☐ Visa</p>
 <p>☐ Residency</p>
-<p>☐ Step 3</p>
+<p>☐ Step 3 (if not done already)</p>
 <p>☐ State licensure</p>
 <p>☐ Practice</p>
 <h3 id="part-10-s6">IF YOU ARE ALREADY AN EXPERIENCED PHYSICIAN OVERSEAS</h3>
@@ -805,11 +834,11 @@ footer a.top{font-size:.9rem}
 <p>The pathway is complicated, but when you divide it into individual problems it becomes manageable:</p>
 <p>Eligibility</p>
 <p>↓</p>
-<h3 id="part-10-s8">USMLE</h3>
+<p>USMLE</p>
 <p>↓</p>
-<h3 id="part-10-s9">ECFMG</h3>
+<p>ECFMG</p>
 <p>↓</p>
-<h3 id="part-10-s10">USCE</h3>
+<p>USCE</p>
 <p>↓</p>
 <p>Residency OR qualifying alternative state pathway</p>
 <p>↓</p>
@@ -817,10 +846,10 @@ footer a.top{font-size:.9rem}
 <p>↓</p>
 <p>State medical license</p>
 <p>↓</p>
-<h3 id="part-10-s11">🇺🇸 PRACTICE MEDICINE IN THE UNITED STATES</h3>
-<p>I created this 10-part series so that an international medical student or physician can start at Part 1 and know where to go next.</p>
+<p><strong>🇺🇸 Practice medicine in the United States</strong></p>
+<p>I wrote this 10-part guide so that an international medical student or physician can start at Part 1 and know where to go next.</p>
 <p>Share it with another doctor who needs it.</p>
-<p class="upd">Updated October 2026. Medical licensing, ECFMG and immigration requirements change. Always verify current requirements through the official agencies before acting.</p>
+<p class="upd">Medical licensing, ECFMG and immigration requirements change. Always verify current requirements through the official agencies before acting.</p>
 </section>
 
   </div>
@@ -831,13 +860,13 @@ footer a.top{font-size:.9rem}
     <button type="button" class="btn primary" id="share" data-t="share">Share with another doctor</button>
     <a class="btn ghost" href="#signup" data-t="cta2">Get new parts by email</a>
     <a class="btn ghost" href="/IMG/practice/" data-t="prac_btn">Free USMLE practice questions</a>
-    <a class="btn ghost" href="/IMG/spots/">Sign up for early access</a>
+    <a class="btn ghost" href="/IMG/spots/" data-t="spots_btn">Early access: tebIQ Academy</a>
    </div>
    <p id="sharemsg" role="status"></p>
   </section>
  </div>
 </main>
 
-<footer><p><span data-t="foot_a">Practicing for the interview?</span> <a href="https://tebiq.com/img?utm_source=tebscribe&amp;utm_medium=footer&amp;utm_campaign=img&amp;utm_content=tebiq">tebIQ Academy for IMGs</a> <span data-t="foot_b">is in early build.</span> <a href="/">TebScribe</a> · <a href="/products.html" data-t="foot_products">Products</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a> · <a href="#top" class="top" data-t="top">Back to top</a></p></footer>
+<footer><p><span data-t="foot_a">Preparing for residency interviews?</span> <a href="/IMG/interview/" data-t="foot_iv">Live mock interview with Dr. C</a>. <a href="/IMG/spots/">tebIQ Academy</a> <span data-t="foot_b">(history-taking and U.S.-style notes practice) is in development.</span> <a href="/">TebScribe</a> · <a href="/products-by-dr-c/" data-t="foot_products">Products</a> · <a href="#" data-tb-consent-open data-t="privacy">Your Privacy Choices</a> · <a href="#top" class="top" data-t="top">Back to top</a></p></footer>
 </body>
 </html>

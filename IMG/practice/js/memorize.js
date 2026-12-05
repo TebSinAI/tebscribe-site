@@ -33,7 +33,7 @@
     }],
     ["recall", "1. Test yourself before you reread (active recall)", function () {
       return [
-        p("Rereading notes and highlighting feel productive, because the page looks familiar. But recognising a page is not the same as recalling a fact in an exam room. Pulling an answer out of your own memory, even when it is hard and even when you get it wrong, makes that memory stronger. Learning researchers call this retrieval practice, or the testing effect, and it is one of the best-supported study methods."),
+        p("Rereading notes and highlighting feel productive, because the page looks familiar. But recognizing a page is not the same as recalling a fact in an exam room. Pulling an answer out of your own memory, even when it is hard and even when you get it wrong, makes that memory stronger. Learning researchers call this retrieval practice, or the testing effect, and it is one of the best-supported study methods."),
         p("How to do it:"),
         ul(["Do questions before you read about a topic, not only after. A wrong answer followed by a good explanation is a strong lesson.",
           "Before you open the explanation, say your answer and your reason in one sentence.",
@@ -53,7 +53,7 @@
     }],
     ["mixing", "3. Mix topics", function () {
       return [
-        p("Studying one topic at a time (all of cardiology, then all of renal) feels smooth. Mixing topics feels slower. But the exam is mixed, and in a mixed block you must first decide what kind of problem you are looking at. Practising that decision is the point. Research on mixing (often called interleaving) supports it, especially for telling apart things that look alike: two murmurs, two rashes, two drugs with similar names."),
+        p("Studying one topic at a time (all of cardiology, then all of renal) feels smooth. Mixing topics feels slower. But the exam is mixed, and in a mixed block you must first decide what kind of problem you are looking at. Practicing that decision is the point. Research on mixing (often called interleaving) supports it, especially for telling apart things that look alike: two murmurs, two rashes, two drugs with similar names."),
         p("Use single-topic tests when a topic is brand new or when you want to fix one weak area, then go back to mixed blocks."),
         inApp([["Tests are ", strong("Mixed"), " by default: the order avoids several questions from one system in a row."],
           ["\"By body system\" and \"My weakest areas\" are there for focused work. Do them between mixed blocks, not instead of them."]])

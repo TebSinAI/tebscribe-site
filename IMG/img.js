@@ -113,6 +113,37 @@
     b.setAttribute("aria-expanded", open ? "true" : "false");
   });
 
+  /* ---------- links to English-only pages (/IMG/start, canada, interview, spots, practice) ----------
+     With another language chosen, these links say "(in English)" and carry ?lang=en, so the shared
+     site bar (tb-nav.js, which reads ?lang= before localStorage) opens those pages in English and
+     left-to-right instead of a mirrored header over English text. Crawlers and English readers see
+     the plain links. */
+  var EN_ONLY = /^\/IMG\/(start|canada|interview|spots|practice)(\/|$)/;
+  var guideEl = $("#guide");
+  var enLinks = $$("a[href]").filter(function (a) {
+    try { var u = new URL(a.getAttribute("href"), location.href); return u.origin === location.origin && EN_ONLY.test(u.pathname); }
+    catch (e) { return false; }
+  });
+  enLinks.forEach(function (a) { a._href = a.getAttribute("href"); });
+  function markEnLinks(d) {
+    enLinks.forEach(function (a) {
+      var old = a.querySelector(".entag");
+      if (old) a.removeChild(old);
+      if (lang === "en") { a.setAttribute("href", a._href); a.removeAttribute("hreflang"); return; }
+      try {
+        var u = new URL(a._href, location.href);
+        u.searchParams.set("lang", "en");
+        a.setAttribute("href", u.pathname + u.search + u.hash);
+      } catch (e) {}
+      a.setAttribute("hreflang", "en");
+      if (guideEl && guideEl.contains(a)) return;   // the guide is English already
+      var tag = document.createElement("span");
+      tag.className = "entag"; tag.lang = lang; tag.dir = d.dir || "ltr";
+      tag.textContent = t("en_tag");
+      a.appendChild(tag);
+    });
+  }
+
   /* ---------- apply language ---------- */
   function apply(code) {
     lang = D[code] ? code : "en";
@@ -121,6 +152,7 @@
     $$("[data-t]").forEach(function (el) { el.textContent = t(el.getAttribute("data-t")); });
     $$("[data-t-ph]").forEach(function (el) { el.setAttribute("placeholder", t(el.getAttribute("data-t-ph"))); });
     $$("[data-t-aria]").forEach(function (el) { el.setAttribute("aria-label", t(el.getAttribute("data-t-aria"))); });
+    markEnLinks(d);
     // A translated line inside the English guide (data-t-lang) takes the page language and direction.
     $$("[data-t-lang]").forEach(function (el) { el.lang = lang; el.dir = d.dir || "ltr"; });
     $("#chips").setAttribute("aria-label", t("langlabel"));
@@ -153,7 +185,7 @@
     if (v.length < 2) return;
     var n = 0;
     secs.forEach(function (s) {
-      $$("h2,h3,p,li", s).forEach(function (el) {
+      $$("h2,h3,h4,p,li", s).forEach(function (el) {
         if (el.classList.contains("kick")) return;
         var tx = el.textContent, i = tx.toLowerCase().indexOf(v);
         if (i < 0 || n >= 30) return;

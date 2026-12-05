@@ -20,7 +20,10 @@
  *   ctx     { route (= params), bank, store, ui, go, intro,
  *             setTitle(str), setChrome("none" | "full"), announce(str), isCurrent(),
  *             beforeLeave }      // set ctx.beforeLeave = function (nextParams) -> bool | Promise<bool>;
- *                                // false keeps the user on this view (hash navigation only).
+ *                                // false keeps the user on this view (hash navigation only). While a
+ *                                // returned Promise is pending the address stays on this view (Back /
+ *                                // Forward are stepped back), only one question is open at a time, and
+ *                                // going Back / Forward onto this view answers it with "stay".
  *           ctx.intro is the static intro <section> from index.html (it contains an <h1>).
  *   return  nothing, a cleanup function, or a Promise of either. Cleanup runs once, before the
  *           next view renders. If the user leaves while an async render is pending, its cleanup
@@ -404,8 +407,8 @@
       title: opts.title || "Please confirm",
       body: typeof msg === "string" ? msg : msg,
       actions: [
-        { label: opts.cancelLabel || "Cancel", value: false, kind: "secondary", autofocus: !!opts.danger },
-        { label: opts.okLabel || "OK", value: true, kind: opts.danger ? "danger" : "primary", autofocus: !opts.danger }
+        { label: opts.cancelLabel || "Cancel", value: false, kind: "secondary", autofocus: !!(opts.danger || opts.focusCancel) },
+        { label: opts.okLabel || "OK", value: true, kind: opts.danger ? "danger" : "primary", autofocus: !(opts.danger || opts.focusCancel) }
       ]
     }).then(function (v) { return v === true; });
   }
@@ -510,6 +513,8 @@
     html.classList.toggle("tbq-chrome-none", none);
     if (!none && chromeWaiters.length) { var w = chromeWaiters; chromeWaiters = []; w.forEach(function (fn) { try { fn(); } catch (e) {} }); }
   }
+  var homeWaiters = [];
+  function whenHome(fn) { if (cur && cur.name === "home" && !html.classList.contains("tbq-chrome-none")) fn(); else homeWaiters.push(fn); }
   function whenChromeFull(fn) { if (html.classList.contains("tbq-chrome-none")) chromeWaiters.push(fn); else fn(); }
   function setNav(id) {
     Object.keys(navLinks).forEach(function (k) {
@@ -566,7 +571,7 @@
     var token = ++seq, def = ROUTES[route.name], view = def ? registry[route.name] : null;
     if (view && typeof view.render !== "function") view = null;
     var body = el("div.tbq-view__body");
-    var entry = { route: route, name: route.name, hash: toHash(route.path), token: token, placeholder: !view, cleanup: null, ctx: null };
+    var entry = { route: route, name: route.name, hash: toHash(route.path), idx: histIdx, token: token, placeholder: !view, cleanup: null, ctx: null };
     var ctx = entry.ctx = {
       route: route, bank: TBQ.bank, store: TBQ.store, ui: TBQ.ui, go: go, intro: introEl, beforeLeave: null,
       setTitle: function (t) { if (token === seq) setTitle(t); },
@@ -609,31 +614,87 @@
       entry.cleanup = typeof out === "function" ? out : null;
       focusView(body, title);
     }
+    if (route.name === "home" && homeWaiters.length) { var hw = homeWaiters; homeWaiters = []; setTimeout(function () { if (cur === entry) hw.forEach(function (fn) { try { fn(); } catch (e) {} }); else homeWaiters = homeWaiters.concat(hw); }, 600); }
   }
 
-  var suppress = 0;
+  /* History entries are stamped with their position (history.state.tbq), so when a view guards leaving
+     (ctx.beforeLeave) the router knows whether Back, Forward or a link changed the address, and can put the address
+     back on the guarded view while the question is open. Only one leave question is shown at a time: more Back /
+     Forward presses while it is open just move its target; going Back or Forward onto the guarded view itself
+     answers it with "stay". The address changes to the new screen only after the user chooses to leave. */
+  var suppress = 0, histIdx = 0, replacing = false, leave = null;
+  function stamp() {
+    var st = history.state, n = st && typeof st.tbq === "number" ? st.tbq : null;
+    if (n === null) {
+      n = replacing ? histIdx : histIdx + 1;
+      try { history.replaceState(Object.assign({}, st && typeof st === "object" ? st : {}, { tbq: n }), ""); } catch (e) { /* no history API */ }
+    }
+    replacing = false;
+    histIdx = n;
+    return n;
+  }
+  function stateIdx() { var st = history.state; return st && typeof st.tbq === "number" ? st.tbq : null; }
+  function restoreAddress() {
+    if (!leave) return;
+    var n = stateIdx();
+    leave.restoreAt = Date.now();
+    try {
+      if (leave.replaced || n === leave.idx) { leave.restoreAt = 0; suppress++; replacing = true; location.replace(leave.from.hash); }
+      else if (n !== null) history.go(leave.idx - n);   // Back or Forward: step back onto the guarded view
+      else history.back();                               // a link added an entry: step back onto the guarded view
+    } catch (e) { leave.restoreAt = 0; }
+  }
   function onHash() {
-    if (suppress) { suppress--; return; }
+    if (suppress) { suppress--; stamp(); return; }
     var h = location.hash;
     if (h && h !== "#" && h.indexOf("#/") !== 0) return; // an in-page anchor, not a route
-    var next = parse(h);
+    var next = parse(h), wasReplace = replacing;
+    if (leave) {
+      if (h === leave.from.hash || (!h && leave.from.hash === "#/home")) {
+        stamp();
+        if (leave.restoreAt && Date.now() - leave.restoreAt < 2000) { leave.restoreAt = 0; return; }  // our own step back
+        if (leave.cancel) leave.cancel();   // the user went Back / Forward onto the guarded view: that means "stay"
+        return;
+      }
+      leave.target = next; leave.targetIdx = stateIdx(); leave.replaced = wasReplace;   // one question, newest target
+      restoreAddress();
+      return;
+    }
+    if (cur && h === cur.hash) { stamp(); return; }   // a late step back onto the screen that is already showing
     var guard = cur && cur.ctx && cur.ctx.beforeLeave;
-    if (typeof guard !== "function") { render(next); return; }
-    var from = cur;
-    var verdict;
+    if (typeof guard !== "function") { stamp(); render(next); return; }
+    var from = cur, verdict;
     try { verdict = guard(next); } catch (e) { verdict = true; }
-    Promise.resolve(verdict).then(function (ok) {
-      if (cur !== from) return;
-      if (ok === false) {
-        if (location.hash !== from.hash) { suppress++; location.replace(from.hash); }
-      } else render(next);
-    }, function () { if (cur === from) render(next); });
+    if (!verdict || typeof verdict.then !== "function") {   // answered at once
+      if (verdict === false) { if (location.hash !== from.hash) { suppress++; replacing = true; location.replace(from.hash); } }
+      else { stamp(); render(next); }
+      return;
+    }
+    // A question is open: put the address back on the guarded view until it is answered.
+    leave = { from: from, idx: from.idx, target: next, targetIdx: stateIdx(), replaced: wasReplace, restoreAt: 0,
+      cancel: typeof verdict.close === "function" ? function () { verdict.close(false); } : closeTopModal };
+    replacing = false;
+    restoreAddress();
+    verdict.then(function (ok) { finishLeave(from, ok !== false); }, function () { finishLeave(from, true); });
   }
+  function finishLeave(from, ok) {
+    var L = leave; leave = null;
+    if (cur !== from || !L) return;
+    if (!ok) { if (location.hash !== from.hash && !L.restoreAt) { suppress++; replacing = true; location.replace(from.hash); } return; }
+    from.ctx.beforeLeave = null;   // the user chose to leave: no second question
+    var target = toHash(L.target.path), here = stateIdx();
+    if (location.hash === target) { stamp(); render(L.target); return; }
+    if (L.targetIdx !== null && here !== null && L.targetIdx !== here && !L.replaced) {
+      try { history.go(L.targetIdx - here); return; } catch (e) { /* fall through */ }
+    }
+    if (L.replaced) { replacing = true; location.replace(target); } else location.hash = target;   // hashchange renders it
+  }
+  function closeTopModal() { var m = modals[modals.length - 1]; if (m) m.close(false); }
   function go(path, opts) {
     var hash = toHash(path);
     if (!started) { if (location.hash !== hash) location.hash = hash; return; }
     if (location.hash === hash || (!location.hash && hash === "#/home")) { render(parse(hash)); return; }
-    if (opts && opts.replace) location.replace(hash); else location.hash = hash;
+    if (opts && opts.replace) { replacing = true; location.replace(hash); } else location.hash = hash;
   }
   TBQ.go = go;
   TBQ.route = function () { return cur ? cur.route : null; };
@@ -727,6 +788,7 @@
     html.classList.remove("tbq-booting");
     viewEl.removeAttribute("aria-busy");
     window.addEventListener("hashchange", onHash);
+    stamp();
     var h = location.hash;
     render(parse(h && h.indexOf("#/") === 0 ? h : ""));
   }
@@ -752,7 +814,8 @@
       try {
         performance.getEntriesByType("resource").forEach(function (r) { if (/\/data\/[^/?#]+\.json(?:[?#]|$)/.test(r.name)) urls.push(r.name); });
       } catch (e) {}
-      var done = function () { if (!quiet) whenChromeFull(function () { toast("Ready to use offline.", { kind: "success" }); }); };
+      // Shown only on Home, briefly: never over a test's answer choices or the test builder.
+      var done = function () { if (!quiet) whenHome(function () { toast("Ready to use offline.", { kind: "success", timeout: 3000 }); }); };
       try {
         var ch = new MessageChannel();
         ch.port1.onmessage = done;
