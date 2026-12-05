@@ -136,7 +136,8 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
     if (!$("rec").checked) { msg.textContent = "The interview is recorded for your analysis. Please tick the box to agree."; return; }
     msg.className = "msg";
     if (typeof window.gtag === "function") window.gtag("event", "generate_lead", { form: "img_interview", value: 99, currency: "USD" });
-    if (BOOK_URL) { location.href = BOOK_URL; return; }
+    // Stripe payment links accept ?prefilled_email= so the checkout starts with the address typed here.
+    if (BOOK_URL) { location.href = BOOK_URL + (BOOK_URL.indexOf("?") < 0 ? "?" : "&") + "prefilled_email=" + encodeURIComponent(v("email")); return; }
     var body = "Mock residency interview request ($99)\n\nName: " + v("name") + "\nEmail: " + v("email") +
       "\nCountry and time zone: " + v("tz") + "\nSpecialty: " + v("spec") + "\nStage: " + v("stage") +
       "\nWhat worries me most: " + (v("worry") || "-") + "\nRecording consent: yes\n";
