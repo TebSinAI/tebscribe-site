@@ -44,7 +44,7 @@
     spots_btn: "Early access: tebIQ Academy",
     spots_line: "tebIQ Academy (in development): practice taking a patient history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. Join the early-access list.",
     canada_line: "Applying in Canada? Province-by-province CaRMS requirements for IMGs",
-    iv_line: "Live mock residency interview with Dr. C: 20 minutes, rated, recorded and analyzed ($99)",
+    iv_line: "Live mock residency interview with Dr. C: 20 minutes, rated, recorded and analyzed ($149)",
     privacy: "Your Privacy Choices", en_tag: "in English",
     prac_desc: ": original questions with full explanations, timed blocks and a study plan. Start now: no sign-up, no account, no cost. It works offline after the first visit. All we ask is honest feedback on what you need next. Choose your exam:",
     parts: ["Where Do I Start?", "ECFMG Certification", "U.S. Clinical Experience", "Finding Residency", "If You Don't Match", "Practicing Without Repeating Residency", "Visas for Doctors", "Physician Immigration Lawyers", "Bookmark These Websites", "The Master Checklist"]
