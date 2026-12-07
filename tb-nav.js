@@ -23,6 +23,8 @@
     { k: "tools", href: "/free-medical-tools/", on: function (p) { return p.indexOf("/free-medical-tools/") === 0; } },
     { k: "img", href: "/IMG/", hl: 1, on: function (p) { p = p.toLowerCase(); return p.indexOf("/img/") === 0 && !isPrac(p); },
       sub: { k: "prac", kl: "prac_l", href: "/IMG/practice/", on: function (p) { return isPrac(p.toLowerCase()); } } },
+    // Founder 2026-12-06: the tebIQ comparison page belongs in the bar. Outbound, so it carries UTMs.
+    { k: "cmp", href: "https://tebiq.com/compare?utm_source=tebscribe&amp;utm_medium=nav&amp;utm_campaign=nav_compare&amp;utm_content=compare", ext: 1 },
     { k: "why", href: "/#principles" },
     { k: "vision", href: "/#vision" }
   ];
@@ -31,17 +33,17 @@
   function isPrac(p) { return p === "/img/practice" || p.indexOf("/img/practice/") === 0; }
 
   var L = {
-    en: { apps_c: "Apps by Dr. C", apps: "All apps", dict: "Free dictation", tools: "Free medical tools", img: "For IMGs", prac: "USMLE practice", prac_l: "Free USMLE practice questions", why: "Why we're different", vision: "Vision", cta: "Try tebIQ", menu: "Menu", close: "Close menu", home: "tebScribe home", label: "Main menu" },
-    es: { apps_c: "Apps del Dr. C", apps: "Todas las apps", dict: "Dictado gratis", tools: "Herramientas médicas gratis", img: "Para IMG", prac: "Práctica USMLE", prac_l: "Preguntas de práctica USMLE gratis", why: "Por qué somos distintos", vision: "Visión", cta: "Probar tebIQ", menu: "Menú", close: "Cerrar menú", home: "Inicio de tebScribe", label: "Menú principal" },
-    fr: { apps_c: "Apps du Dr C", apps: "Toutes les apps", dict: "Dictée gratuite", tools: "Outils médicaux gratuits", img: "Pour les IMG", prac: "Entraînement USMLE", prac_l: "Questions d’entraînement USMLE gratuites", why: "Notre différence", vision: "Vision", cta: "Essayer tebIQ", menu: "Menu", close: "Fermer le menu", home: "Accueil tebScribe", label: "Menu principal" },
-    pt: { apps_c: "Apps do Dr. C", apps: "Todos os apps", dict: "Ditado grátis", tools: "Ferramentas médicas grátis", img: "Para IMGs", prac: "Prática USMLE", prac_l: "Questões de prática USMLE grátis", why: "O que nos diferencia", vision: "Visão", cta: "Experimente o tebIQ", menu: "Menu", close: "Fechar menu", home: "Início tebScribe", label: "Menu principal" },
-    ru: { apps_c: "Приложения Dr. C", apps: "Все приложения", dict: "Бесплатная диктовка", tools: "Бесплатные мед. инструменты", img: "Для IMG", prac: "Практика USMLE", prac_l: "Бесплатные тренировочные вопросы USMLE", why: "Чем мы отличаемся", vision: "Видение", cta: "Попробовать tebIQ", menu: "Меню", close: "Закрыть меню", home: "tebScribe, главная", label: "Главное меню" },
-    zh: { apps_c: "Dr. C 的应用", apps: "全部应用", dict: "免费语音听写", tools: "免费医学工具", img: "国际医学毕业生", prac: "USMLE 练习", prac_l: "免费 USMLE 练习题", why: "我们的不同", vision: "愿景", cta: "试用 tebIQ", menu: "菜单", close: "关闭菜单", home: "tebScribe 首页", label: "主菜单" },
-    ar: { apps_c: "تطبيقات د. سي", apps: "كل التطبيقات", dict: "إملاء مجاني", tools: "أدوات طبية مجانية", img: "للأطباء خريجي الخارج", prac: "تدريب USMLE", prac_l: "أسئلة تدريبية مجانية لـ USMLE", why: "ما الذي يميزنا", vision: "الرؤية", cta: "جرّب tebIQ", menu: "القائمة", close: "إغلاق القائمة", home: "الصفحة الرئيسية لـ tebScribe", label: "القائمة الرئيسية" },
-    fa: { apps_c: "برنامه‌های دکتر سی", apps: "همه برنامه‌ها", dict: "دیکته رایگان", tools: "ابزارهای پزشکی رایگان", img: "ویژه IMG", prac: "تمرین USMLE", prac_l: "سؤالات تمرینی رایگان USMLE", why: "چرا متفاوتیم", vision: "چشم‌انداز", cta: "tebIQ را امتحان کنید", menu: "منو", close: "بستن منو", home: "صفحه اصلی tebScribe", label: "منوی اصلی" },
-    ur: { apps_c: "ڈاکٹر سی کی ایپس", apps: "تمام ایپس", dict: "مفت ڈکٹیشن", tools: "مفت طبی ٹولز", img: "IMG ڈاکٹروں کے لیے", prac: "USMLE کی مشق", prac_l: "USMLE کے مفت مشقی سوالات", why: "ہم مختلف کیوں ہیں", vision: "ویژن", cta: "tebIQ آزمائیں", menu: "مینو", close: "مینو بند کریں", home: "tebScribe ہوم", label: "مرکزی مینو" },
-    hi: { apps_c: "डॉ. सी के ऐप्स", apps: "सभी ऐप्स", dict: "मुफ़्त डिक्टेशन", tools: "मुफ़्त मेडिकल टूल्स", img: "IMG डॉक्टरों के लिए", prac: "USMLE अभ्यास", prac_l: "मुफ़्त USMLE अभ्यास प्रश्न", why: "हम अलग क्यों हैं", vision: "विज़न", cta: "tebIQ आज़माएँ", menu: "मेन्यू", close: "मेन्यू बंद करें", home: "tebScribe होम", label: "मुख्य मेन्यू" },
-    bn: { apps_c: "ডা. সি-র অ্যাপ", apps: "সব অ্যাপ", dict: "বিনামূল্যে ডিক্টেশন", tools: "বিনামূল্যে মেডিকেল টুল", img: "IMG চিকিৎসকদের জন্য", prac: "USMLE অনুশীলন", prac_l: "বিনামূল্যে USMLE অনুশীলনের প্রশ্ন", why: "আমরা কেন আলাদা", vision: "ভিশন", cta: "tebIQ চেষ্টা করুন", menu: "মেনু", close: "মেনু বন্ধ করুন", home: "tebScribe হোম", label: "প্রধান মেনু" }
+    en: { cmp: "Compare AI scribes", apps_c: "Apps by Dr. C", apps: "All apps", dict: "Free dictation", tools: "Free medical tools", img: "For IMGs", prac: "USMLE practice", prac_l: "Free USMLE practice questions", why: "Why we're different", vision: "Vision", cta: "Try tebIQ", menu: "Menu", close: "Close menu", home: "tebScribe home", label: "Main menu" },
+    es: { cmp: "Comparar escribas de IA", apps_c: "Apps del Dr. C", apps: "Todas las apps", dict: "Dictado gratis", tools: "Herramientas médicas gratis", img: "Para IMG", prac: "Práctica USMLE", prac_l: "Preguntas de práctica USMLE gratis", why: "Por qué somos distintos", vision: "Visión", cta: "Probar tebIQ", menu: "Menú", close: "Cerrar menú", home: "Inicio de tebScribe", label: "Menú principal" },
+    fr: { cmp: "Comparer les scribes IA", apps_c: "Apps du Dr C", apps: "Toutes les apps", dict: "Dictée gratuite", tools: "Outils médicaux gratuits", img: "Pour les IMG", prac: "Entraînement USMLE", prac_l: "Questions d’entraînement USMLE gratuites", why: "Notre différence", vision: "Vision", cta: "Essayer tebIQ", menu: "Menu", close: "Fermer le menu", home: "Accueil tebScribe", label: "Menu principal" },
+    pt: { cmp: "Comparar escribas de IA", apps_c: "Apps do Dr. C", apps: "Todos os apps", dict: "Ditado grátis", tools: "Ferramentas médicas grátis", img: "Para IMGs", prac: "Prática USMLE", prac_l: "Questões de prática USMLE grátis", why: "O que nos diferencia", vision: "Visão", cta: "Experimente o tebIQ", menu: "Menu", close: "Fechar menu", home: "Início tebScribe", label: "Menu principal" },
+    ru: { cmp: "Сравнить ИИ-скрайбы", apps_c: "Приложения Dr. C", apps: "Все приложения", dict: "Бесплатная диктовка", tools: "Бесплатные мед. инструменты", img: "Для IMG", prac: "Практика USMLE", prac_l: "Бесплатные тренировочные вопросы USMLE", why: "Чем мы отличаемся", vision: "Видение", cta: "Попробовать tebIQ", menu: "Меню", close: "Закрыть меню", home: "tebScribe, главная", label: "Главное меню" },
+    zh: { cmp: "AI 病历助手对比", apps_c: "Dr. C 的应用", apps: "全部应用", dict: "免费语音听写", tools: "免费医学工具", img: "国际医学毕业生", prac: "USMLE 练习", prac_l: "免费 USMLE 练习题", why: "我们的不同", vision: "愿景", cta: "试用 tebIQ", menu: "菜单", close: "关闭菜单", home: "tebScribe 首页", label: "主菜单" },
+    ar: { cmp: "قارن كتبة الذكاء الاصطناعي", apps_c: "تطبيقات د. سي", apps: "كل التطبيقات", dict: "إملاء مجاني", tools: "أدوات طبية مجانية", img: "للأطباء خريجي الخارج", prac: "تدريب USMLE", prac_l: "أسئلة تدريبية مجانية لـ USMLE", why: "ما الذي يميزنا", vision: "الرؤية", cta: "جرّب tebIQ", menu: "القائمة", close: "إغلاق القائمة", home: "الصفحة الرئيسية لـ tebScribe", label: "القائمة الرئيسية" },
+    fa: { cmp: "مقایسه دستیارهای هوش مصنوعی", apps_c: "برنامه‌های دکتر سی", apps: "همه برنامه‌ها", dict: "دیکته رایگان", tools: "ابزارهای پزشکی رایگان", img: "ویژه IMG", prac: "تمرین USMLE", prac_l: "سؤالات تمرینی رایگان USMLE", why: "چرا متفاوتیم", vision: "چشم‌انداز", cta: "tebIQ را امتحان کنید", menu: "منو", close: "بستن منو", home: "صفحه اصلی tebScribe", label: "منوی اصلی" },
+    ur: { cmp: "اے آئی اسکرائب کا موازنہ", apps_c: "ڈاکٹر سی کی ایپس", apps: "تمام ایپس", dict: "مفت ڈکٹیشن", tools: "مفت طبی ٹولز", img: "IMG ڈاکٹروں کے لیے", prac: "USMLE کی مشق", prac_l: "USMLE کے مفت مشقی سوالات", why: "ہم مختلف کیوں ہیں", vision: "ویژن", cta: "tebIQ آزمائیں", menu: "مینو", close: "مینو بند کریں", home: "tebScribe ہوم", label: "مرکزی مینو" },
+    hi: { cmp: "AI स्क्राइब की तुलना", apps_c: "डॉ. सी के ऐप्स", apps: "सभी ऐप्स", dict: "मुफ़्त डिक्टेशन", tools: "मुफ़्त मेडिकल टूल्स", img: "IMG डॉक्टरों के लिए", prac: "USMLE अभ्यास", prac_l: "मुफ़्त USMLE अभ्यास प्रश्न", why: "हम अलग क्यों हैं", vision: "विज़न", cta: "tebIQ आज़माएँ", menu: "मेन्यू", close: "मेन्यू बंद करें", home: "tebScribe होम", label: "मुख्य मेन्यू" },
+    bn: { cmp: "AI স্ক্রাইব তুলনা", apps_c: "ডা. সি-র অ্যাপ", apps: "সব অ্যাপ", dict: "বিনামূল্যে ডিক্টেশন", tools: "বিনামূল্যে মেডিকেল টুল", img: "IMG চিকিৎসকদের জন্য", prac: "USMLE অনুশীলন", prac_l: "বিনামূল্যে USMLE অনুশীলনের প্রশ্ন", why: "আমরা কেন আলাদা", vision: "ভিশন", cta: "tebIQ চেষ্টা করুন", menu: "মেনু", close: "মেনু বন্ধ করুন", home: "tebScribe হোম", label: "প্রধান মেনু" }
   };
   var RTL = { ar: 1, fa: 1, ur: 1 };
 
@@ -171,14 +173,14 @@
     });
     // Desktop: an item with a sub-link is one capsule, the item on top and the sub-link as a smaller second line.
     var desk = items.map(function (x) {
-      var a = '<a href="' + x.it.href + '"' + x.cur + (x.it.hl ? ' class="hl"' : "") + ">" + x.txt + "</a>";
+      var a = '<a href="' + x.it.href + '"' + (x.it.ext ? ' target="_blank" rel="noopener"' : "") + x.cur + (x.it.hl ? ' class="hl"' : "") + ">" + x.txt + "</a>";
       if (!x.sub) return a;
       return '<span class="grp' + (x.cur || x.sub.cur ? " on" : "") + '"><a class="top" href="' + x.it.href + '"' + x.cur + ">" + x.txt + "</a>" +
         '<a class="sub" href="' + x.sub.it.href + '"' + x.sub.cur + ' title="' + x.sub.long + '">' + x.sub.txt + "</a></span>";
     }).join("");
     // Mobile panel: the sub-link is its own indented row under its item, with the longer label.
     var mob = items.map(function (x) {
-      var a = '<a class="i' + (x.it.hl ? " hl" : "") + '" href="' + x.it.href + '"' + x.cur + ">" + x.txt + "</a>";
+      var a = '<a class="i' + (x.it.hl ? " hl" : "") + '" href="' + x.it.href + '"' + (x.it.ext ? ' target="_blank" rel="noopener"' : "") + x.cur + ">" + x.txt + "</a>";
       if (x.sub) a += '<a class="i sub' + (x.it.hl ? " hl" : "") + '" href="' + x.sub.it.href + '"' + x.sub.cur + ">" + x.sub.long + "</a>";
       return a;
     }).join("");
