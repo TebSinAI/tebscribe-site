@@ -182,7 +182,8 @@
       h("h2.tbq-h2#tbqg-m1", null, "Available now"),
       h("ul.tbqg-apps", null,
         appRow({ href: "/apps/tebiq.html", badge: "IQ", tone: "ink", name: "tebIQ", desc: "AI medical scribe that turns the patient visit into a structured clinical note. iPhone, Apple Watch, Android and web." }),
-        appRow({ href: "/apps/tebdictate.html", badge: "Mic", tone: "ok", name: "tebDictate", desc: "Your phone is the microphone; the words appear on any computer. Free, end-to-end encrypted." }))));
+        appRow({ href: "/apps/tebdictate.html", badge: "Mic", tone: "ok", name: "tebDictate", desc: "Your phone is the microphone; the words appear on any computer. Free, end-to-end encrypted." }),
+        appRow({ href: "/bellody/", badge: "Fam", tone: "ok", name: "Bellody", desc: "Private family organizer for iPhone: schedules, school, chores and caregiver info. No account, no ads." }))));
     pg.appendChild(h("section.tbq-stack", { "aria-labelledby": "tbqg-m2" },
       h("h2.tbq-h2#tbqg-m2", null, "For international medical graduates"),
       h("ul.tbqg-apps", null,
@@ -192,10 +193,9 @@
         appRow({ href: "/IMG/canada/", badge: "Free", tone: "ok", name: "Canada residency guide", desc: "CaRMS requirements for IMGs, province by province." }),
         appRow({ href: "/IMG/spots/", badge: "Soon", tone: "info", name: "tebIQ Academy", desc: "U.S. clinical note practice for IMGs. In development. Join the early list." }))));
     pg.appendChild(h("section.tbq-stack", { "aria-labelledby": "tbqg-m3" },
-      h("h2.tbq-h2#tbqg-m3", null, "In pilot and coming soon"),
+      h("h2.tbq-h2#tbqg-m3", null, "Coming soon"),
       h("ul.tbqg-apps", null,
-        appRow({ href: "/apps/tebrounds.html", badge: "Pilot", tone: "info", name: "tebRounds", desc: "The hospitalist view of tebIQ: a rounding board and discharge summaries for a physician to review and sign." }),
-        appRow({ href: "/apps/tebchart.html", badge: "Chart", tone: "info", name: "tebChart", desc: "Your health records, organized from your discharge papers and kept on your own iPhone." }),
+        appRow({ href: "/apps/tebchart.html", badge: "Soon", tone: "info", name: "tebChart", desc: "Your health records, organized from your discharge papers and kept on your own iPhone." }),
         appRow({ href: "/apps/tebintake.html", badge: "Soon", tone: "info", name: "tebIntake", desc: "Multilingual front-desk intake that works offline, with a summary for staff to review." }),
         appRow({ href: "/apps/tebcapture.html", badge: "Soon", tone: "info", name: "tebCapture", desc: "Your phone is an encrypted camera: video straight to one paired computer." })),
       h("p.tbq-small", null, h("a", { href: "/apps.html" }, "See every app on one page"))));
