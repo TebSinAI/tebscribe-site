@@ -111,7 +111,7 @@
     start: { title: "Starting a test" },
     save: { title: "Save your progress", nav: "settings" },
     install: { title: "Add to home screen", nav: "settings" },
-    more: { title: "More from Dr. C", nav: "more" }
+    more: { title: "Apps by Dr. C", nav: "more" }
   };
   var NAV = [
     { id: "home", label: "Home", icon: "home" },
