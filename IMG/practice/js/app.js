@@ -108,7 +108,10 @@
     feedback: { title: "Tell us what you need", nav: "feedback" },
     highyield: { title: "High-yield review", nav: "stats" },
     memorize: { title: "How to memorize for the USMLE", nav: "help" },
-    start: { title: "Starting a test" }
+    start: { title: "Starting a test" },
+    save: { title: "Save your progress", nav: "settings" },
+    install: { title: "Add to home screen", nav: "settings" },
+    more: { title: "More from Dr. C", nav: "more" }
   };
   var NAV = [
     { id: "home", label: "Home", icon: "home" },
@@ -441,16 +444,17 @@
   /* ───────────────────────────── settings ───────────────────────────── */
   function applySettings(s) {
     s = s && typeof s === "object" ? s : {};
-    var theme = s.theme === "light" || s.theme === "dark" ? s.theme : "auto";
+    var theme = s.theme === "light" || s.theme === "dark" || s.theme === "contrast" ? s.theme : "auto";
     if (theme === "auto") html.removeAttribute("data-theme"); else html.setAttribute("data-theme", theme);
     var scale = Number(s.fontScale);
     if (isFinite(scale) && scale > 0) html.style.setProperty("--tbq-font-scale", String(Math.min(1.5, Math.max(0.85, scale))));
     else html.style.removeProperty("--tbq-font-scale");
     if (s.reducedMotion === true || s.reducedMotion === "on") html.setAttribute("data-tbq-motion", "reduce"); else html.removeAttribute("data-tbq-motion");
+    if (s.easyRead === true) html.setAttribute("data-tbq-read", "easy"); else html.removeAttribute("data-tbq-read");
     var meta = doc.querySelector('meta[name="theme-color"]');
     if (meta) {
       var light = theme === "light" || (theme === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches);
-      meta.setAttribute("content", light ? "#E9F0FB" : "#06070C");
+      meta.setAttribute("content", theme === "contrast" ? "#000000" : light ? "#E9F0FB" : "#06070C");
     }
   }
   function loadSettings() {
@@ -715,10 +719,12 @@
     // visible "Feedback" (short, so the header keeps one row at 1280 px); the accessible name contains it
     var fb = el("a.tbq-head__fb", { href: "#/feedback", "data-tbq-feedback": "", "aria-label": "Give feedback", title: "Give feedback: tell us what you need" }, "Feedback");
     navLinks.feedback = fb;
+    var more = el("a.tbq-head__more", { href: "#/more" }, "Apps by Dr. C");
+    navLinks.more = more;
     var head = el("header.tbq-head", null,
       el("a.tbq-brand", { href: "#/home" }, "USMLE Practice", el("span.tbq-tag", { title: "Questions are drafts until a physician has reviewed them" }, "Beta")),
       el("nav.tbq-nav", { "aria-label": "Practice app" }, list),
-      el("div.tbq-head__links", null, el("a.tbq-head__exams", { href: "#/help?s=format" }, "Exams"), fb, help, msgs, el("a", { href: "/IMG/" }, "IMG roadmap")));
+      el("div.tbq-head__links", null, el("a.tbq-head__exams", { href: "#/help?s=format" }, "Exams"), fb, help, msgs, more, el("a", { href: "/IMG/" }, "IMG roadmap")));
     viewEl = el("div.tbq-view#tbq-view", { tabindex: "-1" });
     if (introEl && introEl.parentNode) introEl.parentNode.removeChild(introEl);
     appEl.textContent = "";

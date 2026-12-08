@@ -17,7 +17,7 @@
  * "Update available". Bump DATA only if the question-file format changes incompatibly.
  */
 "use strict";
-var SHELL = "tbq-shell-v11";
+var SHELL = "tbq-shell-v12";
 var DATA = "tbq-data-v1";
 var SCOPE = new URL("./", self.location.href);
 var INDEX = SCOPE.href;
@@ -35,7 +35,7 @@ function isApp(u) { return u.pathname === SCOPE.pathname || u.pathname === SCOPE
 function isSubPage(u) { return inScope(u) && !isApp(u) && /^(?:[a-z0-9-]+\/)+(?:index\.html)?$/.test(u.pathname.slice(SCOPE.pathname.length)); }
 function pageKey(u) { return u.origin + u.pathname.replace(/index\.html$/, ""); }
 function assetUrls(html, base, into) {
-  var m, re = /<(?:script|link)\b[^>]*?\b(?:src|href)=["']([^"']+\.(?:js|css)(?:\?[^"']*)?)["']/gi;
+  var m, re = /<(?:script|link)\b[^>]*?\b(?:src|href)=["']([^"']+\.(?:js|css|webmanifest|png)(?:\?[^"']*)?)["']/gi;
   while ((m = re.exec(html))) {
     try { var u = new URL(m[1], base); if (allowed(u)) into[u.href] = 1; } catch (err) {}
   }
@@ -53,6 +53,8 @@ self.addEventListener("install", function (e) {
       return res.clone().text().then(function (html) {
         var urls = {}, pages = {}, m, link = /<a\b[^>]*?\bhref=["']([^"'#?]+)["']/gi;
         assetUrls(html, INDEX, urls);
+        // Home-screen icons named only inside the manifest
+        ["icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png"].forEach(function (f) { urls[new URL(f, INDEX).href] = 1; });
         while ((m = link.exec(html))) {
           try { var u = new URL(m[1], INDEX); if (isSubPage(u)) pages[pageKey(u)] = 1; } catch (err) {}
         }
@@ -154,5 +156,5 @@ self.addEventListener("fetch", function (event) {
   }
   if (url.pathname === SCOPE.pathname + "sw.js" || isConfig(url)) return;
   if (isData(url)) { event.respondWith(staleWhileRevalidate(event, DATA, url)); return; }
-  if (/\.(?:js|css)$/.test(url.pathname)) event.respondWith(staleWhileRevalidate(event, SHELL, url));
+  if (/\.(?:js|css|webmanifest|png)$/.test(url.pathname)) event.respondWith(staleWhileRevalidate(event, SHELL, url));
 });

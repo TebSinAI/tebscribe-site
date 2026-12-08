@@ -79,7 +79,7 @@
   function announce(text) { var st = root.document.getElementById("tbq-status"); if (!st) return; st.textContent = ""; setTimeout(function () { st.textContent = text; }, 60); }
   function track(name, params) { try { if (typeof T.track === "function") T.track(name, params); } catch (e) {} }
 
-  var TEXT = "Occasional emails about new practice questions, the IMG roadmap and tebIQ Academy for IMGs. Unsubscribe anytime.";
+  var TEXT = "Sign up free to be first when sync across devices opens, and to hear about new TebScribe products and features for IMGs. No ads. We never sell your data. Unsubscribe anytime.";
   var NOTE = "Your email address goes to TebScribe's mailing list, separately from your practice progress, which stays on this device.";
 
   /* the form: label, email field, Subscribe, a live status line. o.onDone(outcome) after a 2xx. */
@@ -87,13 +87,13 @@
     o = o || {};
     var id = "tbqs-" + (++uid), busy = false;
     var input = h("input.tbq-input.tbqs-email#" + id + "-email", { type: "email", name: "email", autocomplete: "email", inputmode: "email", required: true, spellcheck: "false", autocapitalize: "off", "aria-describedby": id + "-note " + id + "-msg" });
-    var go = h("button.tbq-btn.tbq-btn--primary", { type: "submit" }, "Subscribe");
+    var go = h("button.tbq-btn.tbq-btn--primary", { type: "submit" }, o.submitLabel || "Subscribe");
     var msg = h("p.tbq-small.tbqs-msg#" + id + "-msg", { role: "status", "aria-live": "polite", tabindex: "-1" });
     function say(text, kind) { msg.textContent = text; msg.className = "tbq-small tbqs-msg" + (kind ? " tbqs-msg--" + kind : ""); }
     var f = h("form.tbqs-form", { novalidate: true, "data-placement": placement },
       h("label.tbq-label", { for: id + "-email" }, "Email address"),
       h("div.tbqs-row", null, input, go),
-      h("p.tbq-small.tbq-muted#" + id + "-note", null, NOTE),
+      h("p.tbq-small.tbq-muted#" + id + "-note", null, o.note || NOTE),
       msg);
     f.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -155,7 +155,7 @@
   /* Settings > Your data: one line and a button that reveals the form in place. */
   function settingsBlock() {
     var id = "tbqs-s" + (++uid), box = h("div.tbqs-reveal#" + id, { hidden: true });
-    var openBtn = h("button.tbq-btn.tbq-btn--secondary", { type: "button", "aria-expanded": "false", "aria-controls": id }, "Get updates by email");
+    var openBtn = h("button.tbq-btn.tbq-btn--secondary", { type: "button", "aria-expanded": "false", "aria-controls": id }, "Sign up free");
     openBtn.addEventListener("click", function () {
       var open = box.hidden;
       if (open && !box.firstChild) box.appendChild(form("settings"));
@@ -164,7 +164,7 @@
       if (open) box.firstChild.focusField();
     });
     return h("div.tbq-stack.tbq-stack--sm.tbqs-settings", { "data-tbqs": "settings" },
-      h("p", null, h("strong", null, "Updates by email (optional). "), TEXT + (prefs().signupDone ? " You signed up from this device." : "")),
+      h("p", null, h("strong", null, "Save your progress (optional). "), TEXT + (prefs().signupDone ? " You signed up from this device." : "")),
       h("div.tbq-row", null, openBtn), box);
   }
 
@@ -180,19 +180,6 @@
     var spots = h("a.tbq-btn.tbq-btn--secondary", { href: SPOTS }, "Join the early-access list");
     spots.addEventListener("click", function () { track("practice_academy_click", { link: "spots", placement: "results" }); });
     var mail = null;
-    if (!pr.signupDone) {
-      mail = h("button.tbq-btn.tbq-btn--quiet", { type: "button", "aria-expanded": "false", "aria-controls": id + "-form" }, "Get updates by email");
-      mail.addEventListener("click", function () {
-        var open = box.hidden;
-        if (open && !box.firstChild) {
-          box.appendChild(form("results"));
-          track("practice_academy_click", { link: "email", placement: "results" });
-        }
-        box.hidden = !open;
-        mail.setAttribute("aria-expanded", open ? "true" : "false");
-        if (open) box.firstChild.focusField();
-      });
-    }
     var hide = h("button.tbq-btn.tbq-btn--quiet.tbq-btn--sm", { type: "button" }, "Hide these suggestions");
     hide.addEventListener("click", function () {
       savePrefs({ academyHide: true });
@@ -202,6 +189,10 @@
       try { if (next) { if (!next.hasAttribute("tabindex") && !/^(A|BUTTON|INPUT|SELECT|TEXTAREA)$/.test(next.tagName)) next.setAttribute("tabindex", "-1"); next.focus(); } } catch (e) {}
     });
     c = h("section.tbq-card.tbq-card--flat.tbq-stack.tbqs-card.tbqs-academy", { "aria-labelledby": id, "data-tbqs": "academy" },
+      pr.signupDone ? null : h("div.tbq-stack--sm.tbqs-keep", null,
+        h("h2.tbq-card__title", null, "Keep this score, even if you change phones"),
+        h("p", null, "Your results are saved only on this device. Sign up free and be first to sync them to every phone and computer. No ads. We never sell your data."),
+        h("div.tbq-row", null, h("a.tbq-btn.tbq-btn--primary", { href: "#/save" }, "Save my results free"))),
       h("h2.tbq-card__title#" + id, null, "Next: the skills the exam does not test"),
       h("p", null, "tebIQ Academy for IMGs is not open yet. In it you will practice taking a patient history and writing U.S.-style clinical notes on simulated cases, with teaching feedback. Joining the early-access list is free."),
       h("p.tbq-small", null, "Preparing for residency interviews? That is a separate service: a ", h("a", { href: "/IMG/interview/" }, "live mock interview with Dr. C"), "."),

@@ -392,9 +392,12 @@
       var fb0 = ctx.intro && ctx.intro.querySelector('a[href="#/feedback"]') ? null : fbLine("Free, with no sign-up. All we ask is honest feedback.", "home");
       if (fb0) body.appendChild(fb0);
       /* optional email updates (js/signup.js): homeCard() is null until a first test is finished, so not on a first visit */
-      var mail0 = T.signup ? T.signup.homeCard() : null;
+      /* "Save your progress" and "Add to home screen" (js/grow.js); older builds fall back to the email card */
+      var mail0 = T.grow ? T.grow.saveCard({ compact: true }) : T.signup ? T.signup.homeCard() : null;
+      var inst0 = T.grow ? T.grow.installCard() : null;
       if (mail0) body.appendChild(mail0);
-      return function () { cta.remove(); if (fb0) fb0.remove(); if (mail0) mail0.remove(); };
+      if (inst0) body.appendChild(inst0);
+      return function () { cta.remove(); if (fb0) fb0.remove(); if (mail0) mail0.remove(); if (inst0) inst0.remove(); };
     }
 
     /* returning learner */
@@ -431,6 +434,10 @@
     todayCard.appendChild(h("p.tbq-small.tbq-muted", null, plural(ps.dueToday, "review") + " due today" + dueWhere + ". " + (ps.message || "")));
     todayCard.appendChild(actRow);
     pg.appendChild(todayCard);
+    /* "Save your progress" and "Add to home screen" (js/grow.js), right under Today */
+    var save1 = T.grow ? T.grow.saveCard() : null, inst1 = T.grow ? T.grow.installCard() : null;
+    if (save1) pg.appendChild(save1);
+    if (inst1) pg.appendChild(inst1);
 
     /* how do you want to practice? (the five ways in) + quick starts, both for the exam chosen here */
     var waysEl = h("div"), quickBox = h("div"), quick = h("section.tbq-stack", null, h("h2.tbq-h2", null, "Quick start"));
@@ -470,8 +477,9 @@
     } else recent.appendChild(p("No tests yet. Pick a quick start above.", "tbq-muted"));
     pg.appendChild(recent);
     /* optional email updates (js/signup.js): last on the page, only after a first finished test, hidden for good after Subscribe or "Not now" */
-    var mail = T.signup ? T.signup.homeCard() : null;
+    var mail = !T.grow && T.signup ? T.signup.homeCard() : null;
     if (mail) pg.appendChild(mail);
+    pg.appendChild(h("p.tbq-small.tbqv-more", null, h("a", { href: "#/more" }, "More free tools from Dr. C"), " · ", h("a", { href: "#/install" }, "Add to home screen")));
   }
 
   /* ───────────── build (new test) ───────────── */
@@ -1399,9 +1407,17 @@
     pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Settings"), p("Changes are saved on this device as soon as you make them.", "tbq-muted")));
 
     pg.appendChild(card("Appearance", [
-      seg("Theme", [{ id: "auto", label: "Match my device" }, { id: "light", label: "Light" }, { id: "dark", label: "Dark" }], set.theme, function (v) { put({ theme: v }, "Theme changed."); }),
+      seg("Theme", [{ id: "auto", label: "Match my device" }, { id: "light", label: "Light" }, { id: "dark", label: "Dark" }, { id: "contrast", label: "High contrast" }], set.theme, function (v) { put({ theme: v }, "Theme changed."); }),
       seg("Text size", [{ id: 0.9, label: "Small" }, { id: 1, label: "Standard" }, { id: 1.15, label: "Large" }, { id: 1.3, label: "Larger" }, { id: 1.5, label: "Largest" }], set.fontScale, function (v) { put({ fontScale: v }, "Text size changed."); }, "Applies to the whole app, including questions and explanations."),
-      seg("Motion", [{ id: "auto", label: "Match my device" }, { id: "on", label: "Reduce motion" }, { id: "off", label: "Allow motion" }], set.reducedMotion, function (v) { put({ reducedMotion: v }, "Motion setting changed."); })
+      seg("Motion", [{ id: "auto", label: "Match my device" }, { id: "on", label: "Reduce motion" }, { id: "off", label: "Allow motion" }], set.reducedMotion, function (v) { put({ reducedMotion: v }, "Motion setting changed."); }),
+      h("fieldset.tbq-field", null, h("legend", null, "Reading"), h("div.tbq-choices", null,
+        check("Easier reading: more space between letters, words and lines", set.easyRead === true, function (v) { put({ easyRead: v }, v ? "Easier reading spacing is on." : "Easier reading spacing is off."); })),
+        h("span.tbq-hint", null, "Helps with dyslexia and with reading long questions in a second language."))
+    ]));
+    /* the phone app: install, save, more (js/grow.js) */
+    if (T.grow) pg.appendChild(card("App and account", [
+      p(T.grow.installed() ? "You are using the installed app." : "Add USMLE Practice to your home screen: one tap to open, works offline."),
+      h("div.tbq-row", null, T.grow.installed() ? null : link("Add to home screen", "#/install", "secondary", "download"), link("Save your progress free", "#/save", "secondary"), link("More from Dr. C", "#/more", "quiet"))
     ]));
 
     var plan = S.getPlan();
