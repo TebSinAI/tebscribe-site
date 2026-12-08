@@ -54,7 +54,13 @@
         "NSTEMI with elevated troponin whose pain has settled -> early invasive strategy, angiography within about 24 hours.",
         "Fibrinolysis is only for STEMI when primary PCI cannot be done in time; in NSTE-ACS it adds bleeding without benefit.",
         "Stress testing is contraindicated during ongoing rest pain; it is for low-risk, troponin-negative, symptom-free patients."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Very high risk: 2 hours, not 24",
+        "meaning": "NSTEMI with refractory pain, shock, acute heart failure, sustained ventricular arrhythmia or new mitral regurgitation goes to the catheterization laboratory within about 2 hours. A high-risk patient whose pain has settled goes within 24 hours."
+      }
     },
     "glossary": [
       {
@@ -121,7 +127,13 @@
         "Back or flank pain, hypotension and falling hemoglobin after a high femoral puncture -> retroperitoneal hematoma; get noncontrast CT.",
         "Large or symptomatic pseudoaneurysm -> ultrasound-guided thrombin injection; small ones often thrombose and can be followed with ultrasound.",
         "Never incise a pulsatile mass over an artery: risk of uncontrolled bleeding."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Pulsatile, continuous or back pain",
+        "meaning": "After femoral puncture: a pulsatile mass with a systolic bruit is a pseudoaneurysm (duplex ultrasound); a continuous bruit is an arteriovenous fistula; back or flank pain with hypotension and a falling hemoglobin is a retroperitoneal bleed (noncontrast CT)."
+      }
     },
     "refs": [
       "Review: vascular access complications of cardiac catheterization (hematoma, pseudoaneurysm, arteriovenous fistula, retroperitoneal hemorrhage)"
@@ -250,7 +262,13 @@
         "Old MI scar with low ejection fraction is the substrate for ventricular tachycardia; consider EP study or an ICD.",
         "Vasovagal pattern: a trigger, warmth and nausea beforehand, upright posture; a low-risk patient can go home.",
         "Tilt-table testing is for recurrent suspected reflex syncope without heart disease; head CT has very low yield without head injury or focal signs."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Fainting with no warning is the heart until proven otherwise",
+        "meaning": "Syncope without a prodrome, while seated or supine, during exertion, or in a patient with structural heart disease or a low ejection fraction suggests an arrhythmia and needs admission with monitoring."
+      }
     },
     "refs": [
       "Review: high-risk features in syncope and indications for admission"
@@ -267,7 +285,7 @@
     "tags": [
       "step3-acm",
       "bradycardia",
-      "adverse-drug-effect",
+      "adverse-drug-effects",
       "disposition"
     ],
     "stem": "A 79-year-old woman is in the emergency department 2 hours after presenting with lightheadedness and near-fainting. She has hypertension and paroxysmal atrial fibrillation and has taken metoprolol succinate for years. Five days ago another clinician added extended-release diltiazem for palpitations.\n\nOn arrival her pulse was 34/min and blood pressure was 84/50 mm Hg. After intravenous atropine and fluids, her pulse is 54/min and blood pressure is 112/66 mm Hg, and she is alert and comfortable. ECG now shows sinus bradycardia with a PR interval of 220 ms and a narrow QRS complex. Serum potassium, creatinine, thyroid-stimulating hormone and troponin are normal.",
@@ -312,7 +330,13 @@
         "Extended-release drugs can cause bradycardia to return for a day or more, so monitored observation is needed rather than discharge.",
         "Temporary transvenous pacing: bradycardia with ongoing hemodynamic compromise despite atropine or chronotropic infusions.",
         "Permanent pacemaker: symptomatic sinus node dysfunction or high-grade AV block without a reversible cause."
-      ]
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "Stop the drugs before the pacemaker",
+        "meaning": "A woman on a beta blocker starts diltiazem, and days later her pulse falls to the 30s. After atropine, the doctor stops both drugs and watches her on telemetry overnight instead of calling for a pacemaker, and her heart rate recovers as the drugs wear off."
+      }
     },
     "refs": [
       "Review: reversible causes of bradycardia and indications for permanent pacing"
@@ -362,7 +386,7 @@
       "correct": "She is normotensive, not tachycardic, not hypoxemic, has no cancer or cardiopulmonary disease, and has a normal right ventricle on CT and a normal troponin. Her simplified Pulmonary Embolism Severity Index is 0 (no points for age over 80, cancer, chronic cardiopulmonary disease, pulse 110/min or more, systolic pressure below 100 mm Hg, or saturation below 90%), which predicts a very low 30-day mortality. She has no bleeding risk, normal kidney function, controlled pain, support at home and access to the drug. The CHEST and European Society of Cardiology (2019) guidelines support early discharge and home treatment for such patients. Apixaban and rivaroxaban need no parenteral lead-in, so she can start in the emergency department and go home with prompt follow-up to confirm adherence and plan the duration of therapy (at least 3 months for a provoked embolus).",
       "distractors": {
         "A": "Admission with monitoring is appropriate for intermediate-risk embolism (right ventricular dilation or elevated troponin), hypoxemia, high bleeding risk, or patients without a safe home setting. Unfractionated heparin is preferred when thrombolysis or a procedure may be needed or in severe kidney failure.",
-        "C": "Aspirin does not treat acute venous thromboembolism, and routine repeat imaging to document clot resolution is not part of management.",
+        "C": "Aspirin does not treat acute venous thromboembolism, and routine repeat imaging to document clot resolution is not part of management. Aspirin is an option for extended prevention of recurrence only after a full course of anticoagulation, in a patient who will not continue an anticoagulant.",
         "D": "A vena cava filter is for acute proximal venous thromboembolism with an absolute contraindication to anticoagulation, such as active major bleeding. She has none.",
         "E": "Catheter-directed or systemic thrombolysis is considered for high-risk embolism with hypotension, or for intermediate-risk patients who deteriorate on anticoagulation."
       },
@@ -374,7 +398,13 @@
         "Apixaban and rivaroxaban need no parenteral lead-in; dabigatran and edoxaban are started after at least 5 days of heparin.",
         "RV dilation or elevated troponin -> intermediate risk, admit; hypotension -> high risk, consider thrombolysis.",
         "IVC filter only for acute proximal VTE with an absolute contraindication to anticoagulation, such as active major bleeding."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Three normals and a safe home",
+        "meaning": "After diagnosing pulmonary embolism, check blood pressure, right ventricle and troponin. All three normal, a low risk score, low bleeding risk and a safe home mean discharge on a direct oral anticoagulant with early follow-up."
+      }
     },
     "glossary": [
       {
@@ -515,7 +545,13 @@
         "Also start or step up an inhaled corticosteroid controller, check technique, give a written action plan and arrange follow-up within about a week.",
         "Poor response (peak flow below 40%) or persistent hypoxemia -> admit. Incomplete response (40% to 69%) -> individual decision; prior intubation lowers the threshold to admit.",
         "Blood gas only for severe or worsening asthma: a normal or rising PaCO2 warns of fatigue and impending respiratory failure."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Steroid tablets for now, steroid inhaler for later",
+        "meaning": "At discharge after an asthma exacerbation, give a short course of oral prednisone to prevent early relapse and an inhaled corticosteroid controller to treat the ongoing airway inflammation, plus an action plan and follow-up."
+      }
     },
     "refs": [
       "Review: emergency department management of asthma exacerbations, response categories and discharge planning"
@@ -577,7 +613,13 @@
         "Add a second antipseudomonal drug of a different class for IV antibiotics in the past 90 days or high risk of death (septic shock, ventilation).",
         "Ceftriaxone plus azithromycin is for community-acquired pneumonia; ceftriaxone does not cover Pseudomonas.",
         "Narrow therapy when cultures return; a 7-day course is usual."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "20 and 90 add MRSA cover",
+        "meaning": "Hospital-acquired pneumonia: always cover Pseudomonas and S. aureus. Add vancomycin or linezolid when more than 20% of S. aureus on the unit is methicillin-resistant (or unknown), when intravenous antibiotics were given in the past 90 days, or when the risk of death is high."
+      }
     },
     "refs": [
       "Review: hospital-acquired and ventilator-associated pneumonia, risk factors for multidrug-resistant organisms and empiric regimens"
@@ -773,7 +815,13 @@
         "Clues to a brisk upper GI source: hematemesis, instability, high BUN-to-creatinine ratio -> upper endoscopy first.",
         "Painless hematochezia in older adults: usually diverticular bleeding or angiodysplasia; colorectal cancer must be excluded.",
         "CT angiography and tagged red cell scans need active bleeding; capsule endoscopy is for a small-bowel source after negative upper and lower endoscopy."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Settled: scope. Still bleeding: scan",
+        "meaning": "Lower gastrointestinal bleeding that has stopped in a stable patient is evaluated with colonoscopy after a full bowel preparation. Ongoing bleeding with instability is evaluated with CT angiography, which shows a source only during active bleeding."
+      }
     },
     "refs": [
       "Review: evaluation of acute lower gastrointestinal bleeding by hemodynamic status"
@@ -824,7 +872,7 @@
       "distractors": {
         "A": "Colonoscopic decompression is used for acute colonic pseudo-obstruction (Ogilvie syndrome) with marked cecal dilation that fails conservative therapy and neostigmine. Passing an endoscope across a 3-day-old colonic anastomosis is hazardous.",
         "B": "Reoperation is for mechanical obstruction with strangulation, an anastomotic leak or peritonitis: fever, tachycardia, leukocytosis, localized or rebound tenderness. Suspected early obstruction (return of bowel function followed by its loss, colicky pain, a transition point) is first evaluated with CT.",
-        "C": "Erythromycin, a motilin agonist, accelerates gastric emptying but has not been shown to shorten postoperative ileus.",
+        "C": "Erythromycin, a motilin agonist, accelerates gastric emptying but has not been shown to shorten postoperative ileus. It is used for gastroparesis and, before endoscopy, to clear blood from the stomach in upper gastrointestinal bleeding.",
         "D": "Neostigmine is given for acute colonic pseudo-obstruction with massive colonic dilation after mechanical obstruction is excluded. It causes bradycardia and forceful contraction, which is undesirable with a fresh anastomosis."
       },
       "pearl": "Postoperative ileus: gas everywhere including the rectum, quiet abdomen, no fever. Fix potassium and magnesium, cut opioids, get the patient walking.",
@@ -834,7 +882,18 @@
         "The colon is the last to recover motility, around day 3 to 5 after open surgery.",
         "Fever, tachycardia, leukocytosis or focal or rebound tenderness -> suspect anastomotic leak or strangulation, not simple ileus.",
         "Neostigmine and colonoscopic decompression are for Ogilvie syndrome (marked colonic dilation), not routine ileus."
-      ]
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "original",
+        "text": "MOP",
+        "meaning": [
+          "Magnesium low",
+          "Opioids",
+          "Potassium low"
+        ],
+        "note": "Three modifiable contributors to postoperative ileus: replete, cut opioids, and get the patient walking."
+      }
     },
     "glossary": [
       {
@@ -1112,7 +1171,13 @@
         "Treat rhabdomyolysis with IV fluids for a high urine output (around 200 to 300 mL/h) until CK has clearly fallen.",
         "Monitor potassium, calcium, phosphate and creatinine; hyperkalemia is the most dangerous early complication.",
         "Dialysis is for established kidney failure with refractory hyperkalemia, acidosis or volume overload."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Low early, high late: leave the calcium alone",
+        "meaning": "In rhabdomyolysis calcium falls early as it is deposited in injured muscle and returns to the blood during recovery. Give calcium only for symptoms, a prolonged QT interval or dangerous hyperkalemia; extra calcium now can cause rebound hypercalcemia later."
+      }
     },
     "refs": [
       "Review: electrolyte disturbances in rhabdomyolysis and goals of fluid therapy"
@@ -1174,7 +1239,13 @@
         "Usual inpatient aim: most glucose values at or below 180 mg/dL while avoiding hypoglycemia.",
         "Sulfonylureas cause hypoglycemia when hospital meals are delayed or missed; oral agents are usually resumed near discharge.",
         "IV insulin infusion is for critically ill patients, diabetic ketoacidosis and hyperosmolar hyperglycemic state."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Floor, furniture and repairs",
+        "meaning": "Picture insulin in hospital as a house: basal insulin is the floor, mealtime insulin is the furniture, and correction insulin is the small repair. Sliding-scale insulin alone is all repairs and no floor: it only reacts after glucose is already high, so glucose stays high."
+      }
     },
     "glossary": [
       {
@@ -1597,7 +1668,14 @@
         "S. aureus bacteremia workup: repeat blood cultures every 24 to 48 hours until negative, echocardiography, search for metastatic infection.",
         "Treat at least 14 days IV, counted from the first negative culture, longer if complicated; cefazolin for methicillin-susceptible strains.",
         "Never call S. aureus in a blood culture a contaminant; guidewire exchange and antibiotic lock therapy are not acceptable for it."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "S. aureus in the blood, line out of the body",
+        "meaning": "S. aureus bacteremia with a central catheter: remove the catheter, repeat blood cultures until negative, image the heart, and treat for at least 14 days from the first negative culture.",
+        "note": "The same rule applies to Candida."
+      }
     },
     "refs": [
       "Review: catheter-related bloodstream infection, organisms that mandate removal, and the work-up of S. aureus bacteremia"
@@ -1658,7 +1736,14 @@
         "Graduated compression stockings do not prevent DVT in stroke patients and cause skin breakdown.",
         "Hematoma expansion is most likely in the first 24 hours.",
         "An IVC filter is not primary prevention; it is for acute proximal DVT or PE when anticoagulation is contraindicated."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Pumps on day 1, heparin when the bleed is stable",
+        "meaning": "After intracerebral hemorrhage, start intermittent pneumatic compression on the day of admission. Add low-dose heparin or low-molecular-weight heparin after about 24 to 48 hours, once repeat imaging shows a stable hematoma.",
+        "note": "Graduated compression stockings do not work for this."
+      }
     },
     "glossary": [
       {
@@ -1726,7 +1811,13 @@
         "IM epinephrine is the first-line treatment; antihistamines and steroids do not treat airway obstruction or shock.",
         "Observe about 1 hour after a mild reaction that resolves quickly and longer (often 4 to 6 hours or more) after a severe one.",
         "Observe longer or admit if more than one epinephrine dose was needed, the reaction was protracted, asthma is poorly controlled, or the patient lives alone or far from care."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Two pens and an allergist",
+        "meaning": "After anaphylaxis, every patient leaves with two epinephrine autoinjectors, training in when and how to use them, and an allergy referral; after insect-sting anaphylaxis that referral can lead to venom immunotherapy."
+      }
     },
     "glossary": [
       {

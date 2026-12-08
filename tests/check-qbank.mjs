@@ -1,7 +1,8 @@
 // Question-bank guard for /IMG/practice/. Validates every data/*.json question file against the schema in
 // docs/usmle-practice/AUTHORING.md, checks ids are unique, the manifest lists exactly the files on disk,
 // and reports the answer-letter spread. Then runs the store unit tests if tests/qbank-store.test.mjs exists, and the
-// report/review-flow tests if tests/report.test.mjs exists, and the usage-analytics tests if tests/analytics.test.mjs exists.
+// report/review-flow tests if tests/report.test.mjs exists, and the usage-analytics tests if tests/analytics.test.mjs exists,
+// and the email sign-up tests if tests/signup.test.mjs exists, and the feedback-page tests if tests/feedback.test.mjs exists.
 // Usage: node tests/check-qbank.mjs [file.json ...]   (no args = whole bank + manifest)
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join, basename } from "node:path";
@@ -63,7 +64,7 @@ export function validateQuestion(q, where, fail) {
         const mn = ex.mnemonic;
         if (!mn || typeof mn !== "object") fail(`${w}: explanation.mnemonic must be an object`);
         else {
-          if (!["acronym", "phrase", "image"].includes(mn.type)) fail(`${w}: explanation.mnemonic.type must be acronym, phrase or image`);
+          if (!["acronym", "phrase", "image", "story", "rule", "contrast"].includes(mn.type)) fail(`${w}: explanation.mnemonic.type must be acronym, phrase, image, story, rule or contrast`);
           if (!["classic", "original"].includes(mn.source)) fail(`${w}: explanation.mnemonic.source must be classic or original`);
           if (!isStr(mn.text, 2) || mn.text.length > 90) fail(`${w}: explanation.mnemonic.text must be 2-90 characters`);
           if (mn.type === "acronym") {
@@ -151,6 +152,16 @@ if (process.argv[1] && process.argv[1].endsWith("check-qbank.mjs")) {
   const at = join(ROOT, "tests", "analytics.test.mjs");
   if (process.argv.length <= 2 && existsSync(at)) {
     const r = await import(at);
+    if (typeof r.default === "function") code += await r.default();
+  }
+  const su = join(ROOT, "tests", "signup.test.mjs");
+  if (process.argv.length <= 2 && existsSync(su)) {
+    const r = await import(su);
+    if (typeof r.default === "function") code += await r.default();
+  }
+  const fb = join(ROOT, "tests", "feedback.test.mjs");
+  if (process.argv.length <= 2 && existsSync(fb)) {
+    const r = await import(fb);
     if (typeof r.default === "function") code += await r.default();
   }
   process.exit(code ? 1 : 0);

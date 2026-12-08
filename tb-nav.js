@@ -52,10 +52,17 @@
     try { v = new URLSearchParams(location.search).get("lang"); } catch (e) {}
     var h = document.documentElement.lang || "";
     if (!v && h && h.toLowerCase().indexOf("en") !== 0) v = h;
-    if (!v) { try { v = localStorage.getItem("teb.lang"); } catch (e) {} }
+    // The saved site language is used only on a page that offers a language chooser. English-only
+    // pages (e.g. /IMG/start/, /IMG/practice/) keep an English, left-to-right bar even after a visitor
+    // picked Arabic on /IMG/, so the header is never mirrored over English content.
+    if (!v && hasChooser()) { try { v = localStorage.getItem("teb.lang"); } catch (e) {} }
     if (!v) v = "en";
     v = String(v).toLowerCase().split("-")[0];
     return L[v] ? v : "en";
+  }
+
+  function hasChooser() {
+    return !!document.querySelector("select.j3d-lang, select.tb-lang, [data-tb-lang-chooser]");
   }
 
   // Hide the page's old menu as early as the parser sees it (no flash), keep it as no-JS fallback.
@@ -255,7 +262,10 @@
     host.id = "tb-nav";
     root = host.attachShadow({ mode: "open" });
     render(pickLang());
-    document.body.insertBefore(host, document.body.firstChild);
+    // After a leading skip link and the cookie banner (tb-consent.js), so those stay first in tab order.
+    var ref = document.body.firstElementChild;
+    while (ref && (ref.id === "tb-consent" || (ref.tagName === "A" && /skip/i.test((ref.className || "") + " " + (ref.id || "")) && (ref.getAttribute("href") || "").charAt(0) === "#"))) ref = ref.nextElementSibling;
+    document.body.insertBefore(host, ref);
     adoptLang();
     window.addEventListener("load", adoptLang);
     window.addEventListener("load", measure);

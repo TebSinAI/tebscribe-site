@@ -8,8 +8,7 @@
     "difficulty": 2,
     "tags": [
       "stemi",
-      "acute-coronary-syndrome",
-      "owner-block-1"
+      "acute-coronary-syndrome"
     ],
     "stem": "A 61-year-old man presents with 90 minutes of severe substernal chest pain radiating to the jaw. His blood pressure is 84/56 mm Hg, heart rate 48/min, and his jugular venous pressure is elevated; his lungs are clear to auscultation. ECG shows ST-segment elevation in leads II, III, and aVF with ST depression in aVL.",
     "lead": "What is the most appropriate next step?",
@@ -75,8 +74,7 @@
     "difficulty": 2,
     "tags": [
       "murmurs",
-      "syncope",
-      "owner-block-1"
+      "syncope"
     ],
     "stem": "A 19-year-old college soccer player is evaluated after a syncopal episode during a match. He has a harsh crescendo-decrescendo systolic murmur at the right upper sternal border. The murmur becomes louder when he stands up and during the Valsalva maneuver, and softer when he squats. His father died suddenly at age 38.",
     "lead": "What is the most likely diagnosis?",
@@ -147,8 +145,7 @@
     "difficulty": 1,
     "tags": [
       "arrhythmia",
-      "atrial-fibrillation",
-      "owner-block-1"
+      "atrial-fibrillation"
     ],
     "stem": "A 74-year-old woman presents with palpitations and lightheadedness. Her pulse is 148/min and irregularly irregular, blood pressure 118/76 mm Hg. ECG shows atrial fibrillation with a rapid ventricular response and no ischemic changes. She is alert and has no chest pain or dyspnea.",
     "lead": "What is the most appropriate next step?",
@@ -191,7 +188,13 @@
         "Adenosine is for regular narrow-complex reentrant tachycardias (AVNRT, AVRT), not for irregularly irregular AF.",
         "Avoid diltiazem and verapamil in decompensated HFrEF, and avoid AV nodal blockers in AF with Wolff-Parkinson-White.",
         "After rate control, assess stroke risk with the CHA2DS2-VASc score to decide on anticoagulation."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Unstable AF gets electricity; stable AF gets the brakes",
+        "meaning": "Unstable atrial fibrillation (low blood pressure, ischemic chest pain, acute heart failure, confusion) gets synchronized cardioversion. Stable atrial fibrillation gets the AV node slowed with IV diltiazem or a beta blocker. Adenosine is for regular rhythms only."
+      }
     },
     "refs": [
       "Review: acute management of atrial fibrillation, rate control versus cardioversion"
@@ -207,8 +210,7 @@
     "difficulty": 2,
     "tags": [
       "heart-failure",
-      "pharmacotherapy",
-      "owner-block-1"
+      "pharmacotherapy"
     ],
     "stem": "A 66-year-old man with heart failure with reduced ejection fraction (EF 30%) is already taking lisinopril and carvedilol at optimized doses. He remains symptomatic with NYHA class III symptoms. Potassium is 4.4 mEq/L and creatinine is 1.1 mg/dL.",
     "lead": "Which additional medication is most likely to reduce his mortality?",
@@ -280,8 +282,7 @@
     "difficulty": 1,
     "tags": [
       "pulmonary-embolism",
-      "venous-thromboembolism",
-      "owner-block-1"
+      "venous-thromboembolism"
     ],
     "stem": "A 45-year-old woman presents 6 days after a total abdominal hysterectomy with sudden dyspnea and pleuritic chest pain. Heart rate is 118/min, oxygen saturation 91% on room air. She has left calf swelling. D-dimer is elevated. She is hemodynamically stable.",
     "lead": "What is the best test to confirm the most likely diagnosis?",
@@ -324,7 +325,13 @@
         "V/Q scan is the alternative when IV contrast is unsafe (severe kidney disease, contrast allergy).",
         "Chest radiograph is often normal in PE; it helps find other causes of dyspnea but cannot confirm PE.",
         "An unstable patient with suspected PE gets bedside echocardiography instead of a trip to CT; a dilated, failing right ventricle supports PE and justifies systemic thrombolysis."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "High probability skips the D-dimer",
+        "meaning": "D-dimer can only rule PE out, and only when clinical probability is low ('PE unlikely'). High probability and stable: CT pulmonary angiography. Contrast unsafe: V/Q scan. Unstable: bedside echocardiography."
+      }
     },
     "refs": [
       "Review: diagnostic approach to pulmonary embolism, pretest probability, D-dimer, and imaging"
@@ -339,8 +346,7 @@
     "topic": "Obstructive sleep apnea diagnosis",
     "difficulty": 1,
     "tags": [
-      "sleep-apnea",
-      "owner-block-1"
+      "sleep-apnea"
     ],
     "stem": "A 52-year-old obese man reports loud snoring, witnessed apneas, and excessive daytime sleepiness with morning headaches. His wife notes he stops breathing during sleep. Examination shows a crowded oropharynx and a neck circumference of 44 cm.",
     "lead": "Which test confirms the most likely diagnosis?",
@@ -415,8 +421,7 @@
     "difficulty": 2,
     "tags": [
       "pneumonia",
-      "antibiotics",
-      "owner-block-1"
+      "antibiotics"
     ],
     "stem": "A 28-year-old woman with no medical problems presents with 3 days of fever, productive cough, and focal crackles over the right lower lobe. Chest radiograph shows a right lower lobe infiltrate. She is not hypoxic and has no drug allergies or recent antibiotic use. She will be treated as an outpatient.",
     "lead": "What is the most appropriate antibiotic?",
@@ -459,7 +464,13 @@
         "Outpatients with comorbidities -> amoxicillin-clavulanate or a cephalosporin plus a macrolide or doxycycline, or a respiratory fluoroquinolone alone.",
         "Respiratory fluoroquinolones are levofloxacin and moxifloxacin; ciprofloxacin is not one because its pneumococcal coverage is poor.",
         "A macrolide alone is used only where local pneumococcal macrolide resistance is low."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Healthy lungs, simple drugs",
+        "meaning": "A previously healthy outpatient with pneumonia gets a simple drug that covers pneumococcus: high-dose amoxicillin or doxycycline. Comorbidities upgrade the choice to combination therapy or a respiratory fluoroquinolone (levofloxacin or moxifloxacin, never ciprofloxacin)."
+      }
     },
     "refs": [
       "Review: ATS/IDSA 2019 community-acquired pneumonia guideline, outpatient empiric therapy"
@@ -475,8 +486,7 @@
     "difficulty": 2,
     "tags": [
       "biliary",
-      "pancreatitis",
-      "owner-block-1"
+      "pancreatitis"
     ],
     "stem": "A 58-year-old woman with acute gallstone pancreatitis develops fever of 39.2°C, right upper quadrant pain, jaundice, and hypotension that responds to fluids. Total bilirubin is 4.8 mg/dL and rising, and ultrasound shows a dilated common bile duct.",
     "lead": "What is the most appropriate next step?",
@@ -520,7 +530,13 @@
         "Antibiotics alone are not enough: an infected, obstructed bile duct needs drainage (source control).",
         "MRCP is for a suspected duct stone when the patient is not septic; it does not treat anything.",
         "After gallstone pancreatitis or cholangitis, cholecystectomy is done during the same admission once the patient has recovered."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A blocked, infected drainpipe",
+        "meaning": "Picture a drainpipe blocked by a stone and filled with dirty water. Cleaning products (antibiotics) alone cannot fix it; someone must open the pipe (ERCP with stone extraction). The source of the stones, the gallbladder, is removed later in the same admission."
+      }
     },
     "refs": [
       "Review: acute cholangitis, Charcot triad and Reynolds pentad, timing of ERCP in gallstone pancreatitis"
@@ -535,8 +551,7 @@
     "topic": "Acute tubular necrosis",
     "difficulty": 1,
     "tags": [
-      "acute-kidney-injury",
-      "owner-block-1"
+      "acute-kidney-injury"
     ],
     "stem": "A 55-year-old woman develops acute kidney injury three days after an episode of prolonged intraoperative hypotension. Creatinine has risen from 0.8 to 3.2 mg/dL. Urinalysis shows muddy brown granular casts, and fractional excretion of sodium is 2.8%.",
     "lead": "What is the most likely diagnosis?",
@@ -601,8 +616,7 @@
     "topic": "Minimal change disease",
     "difficulty": 1,
     "tags": [
-      "nephrotic-syndrome",
-      "owner-block-1"
+      "nephrotic-syndrome"
     ],
     "stem": "A 4-year-old boy is brought in with periorbital and lower-extremity edema that developed over one week. Urinalysis shows 4+ protein without blood. Serum albumin is 1.8 g/dL and complement levels are normal.",
     "lead": "What is the most likely diagnosis?",
@@ -645,7 +659,13 @@
         "Nephrotic syndrome = heavy proteinuria, low albumin, edema and hyperlipidemia; nephritic syndrome = hematuria with RBC casts, hypertension and AKI.",
         "Electron microscopy in minimal change disease shows podocyte foot process effacement; light microscopy looks normal.",
         "Steroid-resistant nephrotic syndrome in a child raises suspicion of FSGS; membranous nephropathy is the classic adult cause."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Young child, minimal change, steroids first",
+        "meaning": "In a young child with pure nephrotic syndrome (no blood in the urine, normal complement), the kidney looks normal on light microscopy and steroids usually work, so treat with steroids without a biopsy. Biopsy is for steroid failure, which raises concern for FSGS."
+      }
     },
     "refs": [
       "Review: pediatric nephrotic syndrome and nephritic versus nephrotic presentations"
@@ -661,8 +681,7 @@
     "difficulty": 2,
     "tags": [
       "dka",
-      "electrolytes",
-      "owner-block-1"
+      "electrolytes"
     ],
     "stem": "A 34-year-old woman with type 1 diabetes presents with vomiting, abdominal pain, and rapid breathing. Glucose is 486 mg/dL, pH 7.18, bicarbonate 9 mEq/L, and ketones are strongly positive. She has received 2 liters of normal saline. Serum potassium is 3.1 mEq/L.",
     "lead": "What is the most appropriate next step?",
@@ -706,7 +725,13 @@
         "Total-body potassium is depleted in DKA even when the serum level is normal or high, so potassium is added to fluids as the level falls.",
         "Sodium bicarbonate is reserved for very severe acidemia (pH below about 6.9 to 7.0); it also lowers potassium.",
         "Add dextrose to the fluids when glucose falls to about 200 to 250 mg/dL, and continue the insulin infusion until the anion gap closes."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Low potassium, no insulin yet",
+        "meaning": "In DKA, give fluids first and check potassium. If potassium is below 3.3 mEq/L (3.5 in the 2024 adult consensus), replace it and hold insulin, because insulin moves potassium into cells and can cause a dangerous arrhythmia. Order: fluids, potassium, insulin."
+      }
     },
     "refs": [
       "Review: DKA management sequence, fluids, potassium thresholds, insulin, and bicarbonate"
@@ -722,8 +747,7 @@
     "difficulty": 2,
     "tags": [
       "adrenal",
-      "perioperative",
-      "owner-block-1"
+      "perioperative"
     ],
     "stem": "A 42-year-old man has episodic headaches, palpitations, diaphoresis, and a blood pressure of 212/118 mm Hg during spells. Plasma free metanephrines are markedly elevated, and imaging shows a 4.5 cm adrenal mass consistent with pheochromocytoma. Surgery is scheduled in 10 days.",
     "lead": "What is the most appropriate preoperative management?",
@@ -788,8 +812,7 @@
     "difficulty": 2,
     "tags": [
       "hyponatremia",
-      "electrolytes",
-      "owner-block-1"
+      "electrolytes"
     ],
     "stem": "A 67-year-old man recovering from pneumonia is found to have a serum sodium of 124 mEq/L. He appears euvolemic. Urine osmolality is 420 mOsm/kg, urine sodium is 58 mEq/L, and thyroid and adrenal function are normal.",
     "lead": "What is the most likely diagnosis?",
@@ -832,7 +855,13 @@
         "Dilute urine (osmolality below 100) with hyponatremia -> primary polydipsia or very low solute intake, not SIADH.",
         "Hypovolemia on examination points to diuretics, vomiting or cerebral salt wasting rather than SIADH.",
         "First-line treatment for mild SIADH is fluid restriction; correct chronic hyponatremia slowly to avoid osmotic demyelination."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Above 100 and above 40",
+        "meaning": "Euvolemic hyponatremia with urine osmolality above 100 mOsm/kg (urine not maximally dilute) and urine sodium above 40 mEq/L is SIADH, once thyroid and adrenal disease are excluded. Urine osmolality below 100 points instead to primary polydipsia or low solute intake."
+      }
     },
     "refs": [
       "Review: approach to hyponatremia by volume status, urine osmolality, and urine sodium"
@@ -848,8 +877,7 @@
     "difficulty": 2,
     "tags": [
       "meningitis",
-      "antibiotics",
-      "owner-block-1"
+      "antibiotics"
     ],
     "stem": "A 68-year-old man presents with fever, severe headache, neck stiffness, and confusion. Lumbar puncture shows turbid CSF with 1,800 WBCs (92% neutrophils), glucose 28 mg/dL, and protein 240 mg/dL. Empiric antibiotics must be started immediately.",
     "lead": "Which regimen is most appropriate?",
@@ -914,8 +942,7 @@
     "difficulty": 1,
     "tags": [
       "endocarditis",
-      "injection-drug-use",
-      "owner-block-1"
+      "injection-drug-use"
     ],
     "stem": "A 32-year-old man who injects heroin presents with fever, a new holosystolic murmur at the left lower sternal border that increases with inspiration, and multiple peripheral pulmonary infiltrates on chest imaging. Blood cultures are pending.",
     "lead": "Which organism is most likely responsible?",
@@ -958,7 +985,13 @@
         "Viridans streptococci -> subacute endocarditis on damaged native left-sided valves, classically after dental work.",
         "Staphylococcus epidermidis -> prosthetic valves and intravascular devices; Enterococcus -> genitourinary or GI sources.",
         "Draw blood cultures before antibiotics and start empiric vancomycin when S. aureus endocarditis is suspected."
-      ]
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "From the skin to the tricuspid to the lungs",
+        "meaning": "A man injects drugs through skin that has not been cleaned. Skin bacteria, mainly Staphylococcus aureus, travel up the vein to the first valve they meet, the tricuspid valve. Pieces of the infected vegetation break off and lodge in the lungs as septic emboli."
+      }
     },
     "refs": [
       "Review: infective endocarditis, organisms by clinical setting"
@@ -974,8 +1007,7 @@
     "difficulty": 2,
     "tags": [
       "hiv",
-      "prophylaxis",
-      "owner-block-1"
+      "prophylaxis"
     ],
     "stem": "A 38-year-old man is newly diagnosed with HIV infection. His CD4 count is 180 cells/µL and viral load is 240,000 copies/mL. Antiretroviral therapy is being started.",
     "lead": "In addition to ART, which prophylactic medication should be started now?",
@@ -1048,8 +1080,7 @@
     "difficulty": 1,
     "tags": [
       "anemia",
-      "macrocytosis",
-      "owner-block-1"
+      "macrocytosis"
     ],
     "stem": "A 74-year-old woman reports fatigue, a sore tongue, and tingling in her fingers and toes. Hemoglobin is 9.4 g/dL with MCV 118 fL. The peripheral smear shows hypersegmented neutrophils. Neurologic examination reveals diminished vibration sense in the feet.",
     "lead": "What is the most likely cause of her anemia?",
@@ -1093,7 +1124,13 @@
         "Methylmalonic acid and homocysteine are both high in B12 deficiency; only homocysteine is high in folate deficiency.",
         "B12 deficiency damages the dorsal columns and peripheral nerves (subacute combined degeneration).",
         "Causes of B12 deficiency include pernicious anemia, a strict vegan diet, metformin, long-term acid suppression and ileal disease or resection."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "B12 versus folate: only B12 hurts the nerves",
+        "meaning": "Both cause macrocytic, megaloblastic anemia with hypersegmented neutrophils. B12 deficiency adds neurologic signs (paresthesias, loss of vibration sense) and a high methylmalonic acid; folate deficiency leaves the nerves and methylmalonic acid normal."
+      }
     },
     "refs": [
       "Review: macrocytic anemias, B12 versus folate deficiency"
@@ -1109,8 +1146,7 @@
     "difficulty": 2,
     "tags": [
       "thrombocytopenia",
-      "anticoagulation",
-      "owner-block-1"
+      "anticoagulation"
     ],
     "stem": "A 60-year-old man receiving a heparin infusion for a pulmonary embolism has a platelet count fall from 240,000/µL to 95,000/µL on hospital day 6. He develops a new painful, swollen left leg, and ultrasound confirms a new deep vein thrombosis.",
     "lead": "What is the most appropriate next step?",
@@ -1153,7 +1189,13 @@
         "HIT is prothrombotic despite the low platelet count; platelet transfusion is avoided unless there is serious bleeding.",
         "Do not start warfarin until platelets have recovered, and then overlap it with the non-heparin anticoagulant; early warfarin can cause skin necrosis and limb gangrene.",
         "HIT is caused by antibodies against the heparin-platelet factor 4 complex; IVIG is a treatment for immune thrombocytopenia, not standard HIT therapy."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Day 5 to 10, platelets down by half",
+        "meaning": "Platelets that fall by more than 50% 5 to 10 days after heparin starts suggest HIT. Stop every heparin, including flushes and low-molecular-weight heparin, and start a non-heparin anticoagulant such as argatroban; no early warfarin and no routine platelet transfusion."
+      }
     },
     "refs": [
       "Review: heparin-induced thrombocytopenia, timing, 4T score, and management"
@@ -1170,8 +1212,7 @@
     "tags": [
       "screening",
       "lung-cancer",
-      "img-focus",
-      "owner-block-1"
+      "img-focus"
     ],
     "stem": "A 58-year-old man has a 35 pack-year smoking history. He quit smoking 5 years ago and has no respiratory symptoms. He is seen for a routine health maintenance visit.",
     "lead": "Which screening strategy is recommended for him?",
@@ -1215,7 +1256,13 @@
         "Chest radiograph and sputum cytology do not reduce lung cancer mortality and are not used for screening.",
         "Stop screening once the person has not smoked for 15 years or has a health problem that limits life expectancy or the ability to have surgery.",
         "Pack-years = packs smoked per day x years smoked."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "50 to 80, 20 pack-years, 15 years",
+        "meaning": "Lung cancer screening (USPSTF 2021): age 50 to 80, 20 or more pack-years, and currently smoking or quit within the past 15 years. The test is annual low-dose chest CT; chest radiograph and sputum cytology do not lower mortality."
+      }
     },
     "glossary": [
       {
@@ -1237,8 +1284,7 @@
     "difficulty": 2,
     "tags": [
       "gout",
-      "crystal-arthritis",
-      "owner-block-1"
+      "crystal-arthritis"
     ],
     "stem": "A 59-year-old man with stage 4 chronic kidney disease presents with an acutely painful, swollen, erythematous first metatarsophalangeal joint. Joint aspiration shows needle-shaped, negatively birefringent crystals.",
     "lead": "Which treatment is most appropriate for this acute flare?",
@@ -1281,7 +1327,13 @@
         "Allopurinol and probenecid lower urate for long-term prevention; they do not relieve the pain and swelling of a flare.",
         "Probenecid works by increasing urate excretion in the urine, so it does not work well when kidney function is poor.",
         "Needle-shaped, negatively birefringent crystals -> gout; rhomboid, positively birefringent crystals -> pseudogout (calcium pyrophosphate)."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Gout flare with normal kidneys versus weak kidneys",
+        "meaning": "With normal kidneys, an NSAID, colchicine or a glucocorticoid can treat a gout flare. With advanced kidney disease, NSAIDs harm the kidney and colchicine accumulates, so a glucocorticoid is the safest choice. Allopurinol and probenecid prevent future flares; they do not treat today's."
+      }
     },
     "refs": [
       "Review: gout, synovial fluid crystals, acute flare treatment, and urate-lowering therapy"
@@ -1297,8 +1349,7 @@
     "difficulty": 1,
     "tags": [
       "rheumatoid-arthritis",
-      "dmard",
-      "owner-block-1"
+      "dmard"
     ],
     "stem": "A 44-year-old woman reports 4 months of symmetric pain and swelling of the metacarpophalangeal and proximal interphalangeal joints with morning stiffness lasting 90 minutes. Rheumatoid factor and anti-CCP antibodies are positive, and CRP is elevated.",
     "lead": "What is the most appropriate initial long-term therapy?",
@@ -1341,7 +1392,13 @@
         "NSAIDs and glucocorticoids relieve symptoms or bridge until the DMARD works; they do not prevent joint destruction long term.",
         "Before methotrexate, check CBC, liver tests, kidney function and hepatitis B and C; give folic acid to reduce side effects.",
         "Biologics such as TNF inhibitors are added after an inadequate response to methotrexate; screen for latent tuberculosis first."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Methotrexate is the anchor",
+        "meaning": "Picture rheumatoid arthritis treatment as a ship held in place by its anchor, methotrexate, dropped at diagnosis. Biologics such as TNF inhibitors are extra ropes added if the anchor is not enough. NSAIDs and steroids are temporary supports that do not stop joint damage."
+      }
     },
     "refs": [
       "Review: rheumatoid arthritis, diagnosis and stepwise DMARD therapy"
@@ -1357,8 +1414,7 @@
     "difficulty": 2,
     "tags": [
       "stroke",
-      "thrombolysis",
-      "owner-block-1"
+      "thrombolysis"
     ],
     "stem": "A 71-year-old man presents 90 minutes after the sudden onset of right-sided weakness and expressive aphasia. Blood pressure is 172/94 mm Hg and glucose is 132 mg/dL. Noncontrast head CT shows no hemorrhage.",
     "lead": "What is the most appropriate next step?",
@@ -1402,7 +1458,13 @@
         "Do not normalize blood pressure in acute stroke; low pressure reduces blood flow to the ischemic penumbra.",
         "Give no aspirin or other antithrombotic for 24 hours after thrombolysis; heparin has no role in acute ischemic stroke.",
         "Large-vessel occlusion -> also consider mechanical thrombectomy, which can be done in selected patients up to 24 hours after onset."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "4.5 hours and 185/110",
+        "meaning": "IV thrombolysis for acute ischemic stroke: within 4.5 hours of onset, no hemorrhage on CT, and blood pressure below 185/110 mm Hg before the drug (then below 180/105 for 24 hours). Do not push the pressure lower than needed, because the penumbra needs flow."
+      }
     },
     "refs": [
       "Review: acute ischemic stroke, thrombolysis eligibility, and blood pressure management"
@@ -1417,8 +1479,7 @@
     "topic": "Cluster headache prevention",
     "difficulty": 2,
     "tags": [
-      "headache",
-      "owner-block-1"
+      "headache"
     ],
     "stem": "A 36-year-old man describes recurrent attacks of severe unilateral periorbital pain lasting about 45 minutes, occurring several times daily for 3 weeks, with ipsilateral tearing and nasal congestion. He is restless during attacks.",
     "lead": "Which medication is most appropriate to prevent future attacks?",
@@ -1461,7 +1522,13 @@
         "Abort an attack with 100% high-flow oxygen or subcutaneous sumatriptan; triptans are not used for daily prevention.",
         "Migraine lasts hours and patients lie still in the dark; propranolol and amitriptyline are migraine preventives.",
         "Seconds-long electric facial pain triggered by touch -> trigeminal neuralgia, treated with carbamazepine."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Oxygen stops the attack; verapamil stops the next one",
+        "meaning": "High-flow 100% oxygen or subcutaneous sumatriptan ends a single cluster headache attack. Verapamil, taken daily during the cluster period, is the first-line drug to prevent further attacks."
+      }
     },
     "refs": [
       "Review: primary headache disorders, cluster versus migraine versus trigeminal neuralgia"
@@ -1477,8 +1544,7 @@
     "difficulty": 1,
     "tags": [
       "weakness",
-      "neuropathy",
-      "owner-block-1"
+      "neuropathy"
     ],
     "stem": "A 29-year-old woman develops progressive symmetric weakness beginning in the legs and ascending to the arms over 10 days, two weeks after a diarrheal illness. Reflexes are absent throughout, and she has mild distal paresthesias.",
     "lead": "What is the most likely diagnosis?",
@@ -1521,7 +1587,13 @@
         "CSF shows high protein with a normal cell count (albuminocytologic dissociation).",
         "Monitor breathing with serial forced vital capacity or negative inspiratory force; respiratory failure is the main cause of death.",
         "Treat with IVIG or plasmapheresis; glucocorticoids are not effective."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Weakness climbing a ladder",
+        "meaning": "Picture weakness climbing a ladder from the feet toward the chest, starting 1 to 3 weeks after a diarrheal illness (often Campylobacter). The reflexes disappear on the way up. When it reaches the breathing muscles, ventilation fails, so measure vital capacity often."
+      }
     },
     "refs": [
       "Review: acute flaccid weakness, Guillain-Barré syndrome and its mimics"
@@ -1537,8 +1609,7 @@
     "difficulty": 1,
     "tags": [
       "biliary",
-      "imaging",
-      "owner-block-1"
+      "imaging"
     ],
     "stem": "A 47-year-old woman presents with 12 hours of right upper quadrant pain radiating to the right shoulder, fever of 38.6°C, and nausea. She has a positive Murphy sign. Leukocyte count is 14,200/µL.",
     "lead": "What is the best initial diagnostic test?",
@@ -1581,7 +1652,13 @@
         "HIDA scan is used when ultrasound is equivocal; a gallbladder that does not fill confirms acute cholecystitis.",
         "Jaundice, fever and RUQ pain with a dilated common bile duct suggest cholangitis, which needs ERCP rather than a cholecystectomy first.",
         "Most gallstones are not seen on plain radiographs."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Ultrasound versus HIDA: first test versus tie-breaker",
+        "meaning": "Right upper quadrant ultrasound is the first test for suspected cholecystitis: fast, cheap, no radiation, and it shows stones, wall thickening and fluid. HIDA is the most accurate test but is used only when ultrasound is unclear; a gallbladder that does not fill confirms the diagnosis."
+      }
     },
     "refs": [
       "Review: biliary disease, imaging choice for cholecystitis, choledocholithiasis, and cholangitis"
@@ -1597,8 +1674,7 @@
     "difficulty": 1,
     "tags": [
       "vascular-surgery",
-      "shock",
-      "owner-block-1"
+      "shock"
     ],
     "stem": "A 72-year-old man presents with sudden severe lower back and abdominal pain and syncope. Blood pressure is 78/46 mm Hg. Examination reveals a pulsatile, expansile abdominal mass.",
     "lead": "What is the most appropriate next step?",
@@ -1641,7 +1717,13 @@
         "Use limited fluid resuscitation (permissive hypotension) before the aorta is controlled; large fluid volumes can increase bleeding.",
         "Rupture of an AAA usually bleeds into the retroperitoneum.",
         "AAA screening: a one-time abdominal ultrasound for men aged 65 to 75 who have ever smoked."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Unstable goes to the operating room, not the scanner",
+        "meaning": "Hypotension, back or abdominal pain and a pulsatile mass mean a ruptured AAA. Only control of the aorta stops the bleeding, so the unstable patient goes straight to surgery, with limited fluids (permissive hypotension) on the way."
+      }
     },
     "refs": [
       "Review: abdominal aortic aneurysm, rupture presentation and emergency management"
@@ -1657,8 +1739,7 @@
     "difficulty": 2,
     "tags": [
       "pulmonary-embolism",
-      "postoperative-complications",
-      "owner-block-1"
+      "postoperative-complications"
     ],
     "stem": "A 68-year-old woman is on postoperative day 3 after a total hip replacement. She develops sudden dyspnea, pleuritic chest pain, tachycardia of 122/min, and oxygen saturation of 89% on room air.",
     "lead": "What is the most likely diagnosis?",
@@ -1701,7 +1782,13 @@
         "Fat embolism syndrome classically follows long-bone or pelvic fractures and causes hypoxemia, confusion and a petechial rash, usually 1 to 3 days after the injury.",
         "Atelectasis is a common cause of low-grade fever soon after surgery, but it does not cause sudden pleuritic pain with marked hypoxemia.",
         "Urinary and wound infections cause fever with local signs, not abrupt hypoxemia."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Sudden versus gradual after joint surgery",
+        "meaning": "Sudden dyspnea, pleuritic pain and hypoxemia after hip or knee replacement suggest pulmonary embolism. Urinary and wound infections come on gradually with fever and local signs, and fat embolism follows fractures with confusion and petechiae."
+      }
     },
     "refs": [
       "Review: postoperative complications by timing; venous thromboembolism after orthopedic surgery"
@@ -1717,8 +1804,7 @@
     "difficulty": 2,
     "tags": [
       "hypertension-in-pregnancy",
-      "obstetrics",
-      "owner-block-1"
+      "obstetrics"
     ],
     "stem": "A 26-year-old primigravida at 34 weeks presents with a severe headache and right upper quadrant pain. Blood pressure is 168/112 mm Hg on two readings. Platelet count is 88,000/µL, AST is 3 times the upper limit of normal, and urine protein is markedly elevated.",
     "lead": "What is the most appropriate next step?",
@@ -1762,7 +1848,13 @@
         "Treat severe-range blood pressure with IV labetalol, IV hydralazine or oral immediate-release nifedipine.",
         "Magnesium toxicity: loss of deep tendon reflexes comes first, then respiratory depression; the antidote is calcium gluconate.",
         "Hemolysis, elevated liver enzymes and low platelets in this setting -> HELLP syndrome, which also requires delivery."
-      ]
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "Magnesium protects, delivery cures",
+        "meaning": "A woman at 34 weeks arrives with a severe headache and a blood pressure of 168/112. The team starts magnesium to protect her brain from seizures and checks her knee reflexes often: if they disappear, the magnesium is too high and calcium gluconate is the rescue. Then the baby is delivered, because delivery is the only cure."
+      }
     },
     "refs": [
       "Review: hypertensive disorders of pregnancy, severe features, HELLP syndrome, and timing of delivery (ACOG)"
@@ -1778,8 +1870,7 @@
     "difficulty": 1,
     "tags": [
       "vasculitis",
-      "pediatric-fever",
-      "owner-block-1"
+      "pediatric-fever"
     ],
     "stem": "A 5-year-old girl has had fever for 6 days with bilateral non-exudative conjunctivitis, a strawberry tongue, a polymorphous rash, swelling of the hands, and a 1.8 cm cervical lymph node. Echocardiography is being arranged.",
     "lead": "Which treatment should be given now to reduce the risk of coronary artery aneurysms?",
@@ -1824,17 +1915,10 @@
         "Kawasaki disease is one of the few situations in which children receive aspirin despite the risk of Reye syndrome."
       ],
       "mnemonic": {
-        "type": "acronym",
-        "source": "classic",
-        "text": "CRASH",
-        "meaning": [
-          "Conjunctivitis (bilateral, non-exudative)",
-          "Rash (polymorphous)",
-          "Adenopathy (cervical, usually one node of 1.5 cm or more)",
-          "Strawberry tongue and other mucosal changes (red, cracked lips)",
-          "Hands and feet: swelling, redness, later peeling"
-        ],
-        "note": "Usually said as \"CRASH and Burn\": Burn is the fever lasting 5 or more days."
+        "type": "image",
+        "source": "original",
+        "text": "A child with fever, red in four places, and one big neck node",
+        "meaning": "Picture a child with fever for 5 or more days who is red in four places: red eyes without pus, red cracked lips and strawberry tongue, a red rash, and red swollen hands and feet that later peel. Add one large neck node. Fever plus 4 of these 5 features means IVIG and aspirin to protect the coronary arteries."
       }
     },
     "refs": [
@@ -1851,8 +1935,7 @@
     "difficulty": 1,
     "tags": [
       "pediatric-abdomen",
-      "bowel-obstruction",
-      "owner-block-1"
+      "bowel-obstruction"
     ],
     "stem": "A 9-month-old boy has intermittent episodes of inconsolable crying with drawing up of the legs, vomiting, and one stool mixed with blood and mucus described as \"currant jelly.\" Examination reveals a sausage-shaped mass in the right upper quadrant, and ultrasound shows a target sign.",
     "lead": "What is the most appropriate next step?",
@@ -1895,7 +1978,13 @@
         "Surgery is for failed enema reduction, peritonitis, perforation or shock.",
         "Most cases occur between 6 months and 3 years and are ileocolic; ultrasound is the best initial imaging test.",
         "In an older child, look for a lead point such as Meckel diverticulum, a polyp, lymphoma or IgA vasculitis (Henoch-Schönlein purpura)."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Push the telescope back with air",
+        "meaning": "Picture bowel sliding into the next bowel like a closing telescope; on ultrasound it looks like a target. Air pushed in from the rectum pushes the telescope back open, so the air enema is both the test and the treatment. Surgery is for a failed enema, perforation or peritonitis."
+      }
     },
     "glossary": [
       {
@@ -1917,8 +2006,7 @@
     "difficulty": 2,
     "tags": [
       "antipsychotics",
-      "drug-reactions",
-      "owner-block-1"
+      "drug-reactions"
     ],
     "stem": "A 33-year-old man taking haloperidol for schizophrenia presents with a temperature of 39.8°C, generalized \"lead-pipe\" rigidity, confusion, and labile blood pressure. Creatine kinase is 18,000 U/L.",
     "lead": "What is the most appropriate management?",
@@ -1963,17 +2051,10 @@
         "Do not start any dopamine antagonist, including clozapine, during NMS."
       ],
       "mnemonic": {
-        "type": "acronym",
-        "source": "classic",
-        "text": "FEVER",
-        "meaning": [
-          "Fever",
-          "Encephalopathy (confusion)",
-          "Vital signs unstable",
-          "Elevated enzymes (creatine kinase)",
-          "Rigidity (lead-pipe)"
-        ],
-        "note": "Often taught as \"malignant FEVER\" for neuroleptic malignant syndrome."
+        "type": "contrast",
+        "source": "original",
+        "text": "NMS versus serotonin syndrome: slow and stiff versus fast and jerky",
+        "meaning": "Neuroleptic malignant syndrome develops over days after a dopamine blocker, with lead-pipe rigidity, slow reflexes, high fever, confusion, unstable vital signs and very high CK; stop the antipsychotic. Serotonin syndrome develops within hours after serotonergic drugs, with clonus and hyperreflexia."
       }
     },
     "glossary": [
@@ -1996,8 +2077,7 @@
     "difficulty": 1,
     "tags": [
       "lithium",
-      "drug-interactions",
-      "owner-block-1"
+      "drug-interactions"
     ],
     "stem": "A 56-year-old woman with bipolar disorder, stable for years on lithium, presents with coarse tremor, confusion, ataxia, and diarrhea. Two weeks ago she was started on hydrochlorothiazide for hypertension. Serum lithium is 2.6 mEq/L.",
     "lead": "What is the most likely diagnosis?",
@@ -2067,8 +2147,7 @@
     "difficulty": 1,
     "tags": [
       "anaphylaxis",
-      "shock",
-      "owner-block-1"
+      "shock"
     ],
     "stem": "A 22-year-old man is stung by a bee and within minutes develops generalized urticaria, wheezing, stridor, and a blood pressure of 82/50 mm Hg.",
     "lead": "What is the most appropriate first treatment?",
@@ -2112,7 +2191,13 @@
         "Antihistamines and glucocorticoids are adjuncts; they act too slowly to treat shock or airway swelling.",
         "Hypotension also needs IV fluids, and an IV epinephrine infusion if it persists after repeated IM doses.",
         "Discharge with an epinephrine auto-injector and refer for venom allergy testing and immunotherapy."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Thigh, muscle, now",
+        "meaning": "Anaphylaxis: epinephrine 1 mg/mL, 0.01 mg/kg into the anterolateral thigh muscle (adult 0.3 to 0.5 mg), repeated every 5 to 15 minutes if needed. Antihistamines, steroids and albuterol come only after epinephrine."
+      }
     },
     "refs": [
       "Review: anaphylaxis, recognition and emergency treatment"
@@ -2129,8 +2214,7 @@
     "tags": [
       "predictive-values",
       "screening",
-      "img-focus",
-      "owner-block-1"
+      "img-focus"
     ],
     "stem": "A new blood test for a rare cancer has 99% sensitivity and 99% specificity. It is used to screen a general population in which the cancer's prevalence is 0.1%. A patient's test result is positive.",
     "lead": "Which statement is correct?",

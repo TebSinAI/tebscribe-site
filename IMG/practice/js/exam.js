@@ -13,6 +13,12 @@
  *   and removed) and tbq.v1.ui.marks ({ sessionId: { qid: { s, h } } }, a read-only fallback for tests
  *   finished before the store kept the marks).
  * - TBQ.examShortcuts is the one list of keyboard shortcuts: the in-test help and the Help view render it.
+ * - Exam simulations (mode "exam") are drawn by js/sim.js (TBQ.sim.render), which reuses the helpers in TBQ.examKit.
+ * - Practice tests on screens >= 1100 px wide (exam.css): a full-height two-pane screen with no page scroll. Left pane:
+ *   the question (.tbx-pane--q); right pane: the answer and explanation (.tbx-pane--x), or a placeholder until the
+ *   tutor-mode answer is submitted. During an end-of-test test the right pane is hidden. A splitter between the panes
+ *   (drag, arrow keys, double-click for 50/50, 60/40, 40/60) is remembered per device in localStorage
+ *   "tbq.v1.ui.split" (left share in %, 30..70; a display convenience only). The review screen uses the same split.
  */
 (function () {
   "use strict";
@@ -53,9 +59,8 @@
     { keys: "A to H, or 1 to 8", action: "Choose an answer (press again to clear it)", scope: "test" },
     { keys: "Shift + letter", action: "Strike an answer out (press again to undo)", scope: "test" },
     { keys: "S", action: "Strike mode on or off", scope: "test" },
-    { keys: "Enter", action: "Submit the answer, then go to the next question", scope: "test", mode: "tutor" },
-    { keys: "Enter", action: "Next question", scope: "test", mode: "timed" },
-    { keys: "1 to 3", action: "Answer the confidence question, when it is shown", scope: "test", mode: "tutor" },
+    { keys: "Enter", action: "Submit the answer and see the explanation; press again for the next question (on the last question: End test)", scope: "test", mode: "tutor" },
+    { keys: "Enter", action: "Next question (on the last question: End test)", scope: "test", mode: "timed" },
     { keys: "N / P", action: "Next / previous question", scope: "test" },
     { keys: "F or Alt + F", action: "Flag the question (F alone works only when F is not an answer choice)", scope: "test" },
     { keys: "G or Alt + G", action: "Question navigator (G alone works only when G is not an answer choice)", scope: "test" },
@@ -63,6 +68,7 @@
     { keys: "T", action: "Note", scope: "test" },
     { keys: "L", action: "Lab values", scope: "test" },
     { keys: "K or Alt + C", action: "Calculator", scope: "test" },
+    { keys: "+ / −", action: "Larger or smaller text", scope: "test" },
     { keys: "?", action: "Help", scope: "test" },
     { keys: "Esc", action: "Close a panel, or leave strike mode", scope: "test" },
     { keys: "N or →", action: "Next question", scope: "review" },
@@ -99,6 +105,15 @@
   function link(cls, href, label) { return el("a." + cls.split(" ").join("."), { href: href }, label); }
   function secs(ms) { var s = Math.round(ms / 1000); return s < 100 ? s + " s" : ui.fmtTime(ms); }
   function countdown(ms) { return ui.fmtTime(Math.ceil(Math.max(0, ms) / 1000) * 1000); }
+  // Review addresses are 1-based (#/review/<sid>/1 is the first question). "0", from links made before that change,
+  // still opens the first question. Returns the 0-based index (NaN when missing or not a number).
+  function reviewIndex(arg) { var n = parseInt(arg, 10); return n === 0 ? 0 : n - 1; }
+  // 95% Wilson interval for c of n (the same formula as the store's).
+  function wilson95(c, n) {
+    if (!n) return null;
+    var z = 1.96, p = c / n, d = 1 + z * z / n, mid = (p + z * z / (2 * n)) / d, half = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d;
+    return [Math.max(0, mid - half), Math.min(1, mid + half)];
+  }
   function plural(n, one, many) { return n + " " + (n === 1 ? one : many || one + "s"); }
   function lab(kind, id) { try { return S.label(kind, id); } catch (e) { return id; } }
   function modeName(mode, timed) { try { return S.modeLabel ? S.modeLabel(mode, timed) : lab("mode", mode); } catch (e) { return lab("mode", mode); } }
@@ -119,6 +134,49 @@
     }
     try { if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(str).catch(fallback); } catch (e) { /* fall through */ }
     return fallback();
+  }
+
+  /* ───────────────────────── two-pane splitter (wide screens) ───────────────────────── */
+  var SPLIT_KEY = "tbq.v1.ui.split", SPLIT_PRESETS = [50, 60, 40], splitBoxes = [];
+  function splitGet() { var v = 50; try { v = Number(localStorage.getItem(SPLIT_KEY)) || 50; } catch (e) { /* default */ } return Math.min(70, Math.max(30, v)); }
+  function splitSet(v) {
+    v = Math.round(Math.min(70, Math.max(30, v)));
+    try { localStorage.setItem(SPLIT_KEY, String(v)); } catch (e) { /* display convenience only */ }
+    splitBoxes = splitBoxes.filter(function (b) { return doc.contains(b); });
+    splitBoxes.forEach(applySplit);
+    return v;
+  }
+  function applySplit(box) {
+    var v = splitGet();
+    box.style.setProperty("--tbx-l", String(v));
+    if (splitBoxes.indexOf(box) < 0) splitBoxes.push(box);
+    var sep = box.querySelector(":scope > .tbx-splitter");
+    if (sep) { sep.setAttribute("aria-valuenow", String(v)); sep.setAttribute("aria-valuetext", "Question " + v + " percent, explanation " + (100 - v) + " percent"); }
+  }
+  function splitter() {
+    var sep = el("div.tbx-splitter", { role: "separator", tabindex: "0", "aria-orientation": "vertical", "aria-valuemin": "30", "aria-valuemax": "70", "aria-label": "Resize the question and explanation panes",
+      title: "Drag to resize. Double-click to switch between 50/50, 60/40 and 40/60." }, el("span.tbx-splitter__grip", { "aria-hidden": "true" }));
+    function cycle() { var i = SPLIT_PRESETS.indexOf(splitGet()); splitSet(SPLIT_PRESETS[(i + 1) % SPLIT_PRESETS.length]); }
+    sep.addEventListener("pointerdown", function (e) {
+      if (e.button !== 0) return;
+      e.preventDefault();
+      var box = sep.parentNode, r = box.getBoundingClientRect();
+      sep.classList.add("is-drag");
+      try { sep.setPointerCapture(e.pointerId); } catch (err) { /* old browser */ }
+      function move(ev) { splitSet((ev.clientX - r.left) / r.width * 100); }
+      function up() { sep.classList.remove("is-drag"); sep.removeEventListener("pointermove", move); sep.removeEventListener("pointerup", up); sep.removeEventListener("pointercancel", up); }
+      sep.addEventListener("pointermove", move); sep.addEventListener("pointerup", up); sep.addEventListener("pointercancel", up);
+    });
+    sep.addEventListener("dblclick", cycle);
+    sep.addEventListener("keydown", function (e) {
+      var v = splitGet(), k = e.key;
+      if (k === "ArrowLeft") splitSet(v - 2); else if (k === "ArrowRight") splitSet(v + 2);
+      else if (k === "Home") splitSet(30); else if (k === "End") splitSet(70);
+      else if (k === "Enter" || k === " ") cycle();
+      else return;
+      e.preventDefault(); e.stopPropagation();
+    });
+    return sep;
   }
 
   /* ───────────────────────── highlights ───────────────────────── */
@@ -169,7 +227,7 @@
   /* ───────────────────────── question + explanation rendering ───────────────────────── */
   function statusChip(q) {
     return q.status === "draft-ai"
-      ? el("span.tbq-chip.tbq-chip--draft", null, "Draft: awaiting physician review")
+      ? el("a.tbq-chip.tbq-chip--draft", { href: "#/help?s=quality", target: "_blank", rel: "noopener", title: "How these questions are written and checked (opens in a new tab)" }, "Draft: awaiting physician review")
       : el("span.tbq-chip.tbq-chip--ok", null, "Physician reviewed");
   }
   function tableNode(t) {
@@ -269,7 +327,7 @@
     return el("div.tbx-exp__part.tbx-hy", null, el((headTag || "h3") + ".tbx-exp__h", null, "High-yield points"),
       el("ul.tbx-hy__list", null, list.map(function (t) { return el("li", null, icon("check", { size: 18 }), el("span", null, String(t))); })));
   }
-  function memoryNode(mn, headTag) {
+  function memoryNode(mn, headTag, newTab) {
     if (!mn || typeof mn !== "object" || typeof mn.text !== "string" || !mn.text.trim()) return null;
     var body = el("div.tbx-mn__body");
     body.appendChild(el("p.tbx-mn__text", { lang: "en" }, mn.text));
@@ -283,7 +341,9 @@
     } else if (typeof mn.meaning === "string") body.appendChild(el("p.tbx-mn__meaning", null, mn.meaning));
     if (typeof mn.note === "string" && mn.note.trim()) body.appendChild(el("p.tbx-mn__note", null, mn.note));
     return el("div.tbx-exp__part.tbx-mn", null,
-      el("div.tbx-mn__head", null, el((headTag || "h3") + ".tbx-exp__h.tbx-mn__src", null, mn.source === "classic" ? "Classic mnemonic" : "Memory aid")),
+      el("div.tbx-mn__head", null, el((headTag || "h3") + ".tbx-exp__h.tbx-mn__src", null, mn.source === "classic" ? "Classic mnemonic" : "Memory aid"),
+        newTab ? el("a.tbx-mn__how", { href: "#/memorize?s=mnemonics", target: "_blank", rel: "noopener" }, "How to use memory aids", el("span.tbq-vh", null, " (opens in a new tab)"))
+          : el("a.tbx-mn__how", { href: "#/memorize?s=mnemonics" }, "How to use memory aids")),
       body);
   }
   TBQ.explainParts = { highYield: highYieldNode, memoryAid: memoryNode };
@@ -291,7 +351,8 @@
   // The explanation, laid out for learning. `selected` is the learner's choice (or null).
   // Order: (verdict, drawn by the caller) bottom line, high-yield points, memory aid, why the answer is right, why each
   // other answer is wrong (the learner's own wrong choice first), then the IMG note, terms and what to review.
-  function buildExplanation(q, selected) {
+  // o.inTest: drawn inside a running test, so in-app links open in a new tab instead of leaving the test.
+  function buildExplanation(q, selected, o) {
     var ex = q.explanation || {}, d = ex.distractors || {}, box = el("section.tbx-exp", { "aria-label": "Explanation" });
     function part(title, body, cls) { if (!body) return; box.appendChild(el("div.tbx-exp__part" + (cls ? "." + cls : ""), null, el("h3.tbx-exp__h", null, title), typeof body === "string" ? ui.text(body) : body)); }
     function choiceText(id) { var c = q.choices.filter(function (x) { return x.id === id; })[0]; return c ? c.text : ""; }
@@ -302,7 +363,7 @@
       el("span.tbq-chip", null, lab("system", q.system)), el("span.tbq-chip", null, lab("discipline", q.discipline))));
     part("Bottom line", ex.pearl, "tbx-exp__pearl");
     var hy = highYieldNode(ex.highYield); if (hy) box.appendChild(hy);
-    var mn = memoryNode(ex.mnemonic); if (mn) box.appendChild(mn);
+    var mn = memoryNode(ex.mnemonic, null, !!(o && o.inTest)); if (mn) box.appendChild(mn);
     var why = el("div");
     if (ex.summary) why.appendChild(el("p.tbx-exp__goal", null, el("strong", null, "What this question tests: "), ex.summary));
     if (ex.correct) why.appendChild(ui.text(ex.correct));
@@ -491,11 +552,13 @@
     var sid = params.args[0], ses = sid ? S.getSession(sid) : null;
     if (!ses) { notFound(root, ctx, "This test is not on this device", "It may have been deleted, or started in another browser. Tests are saved only in the browser where you take them."); return; }
     if (ses.status === "finished") { ctx.go("/results/" + sid, { replace: true }); return; }
+    if (ses.mode === "exam" && ses.exam && TBQ.sim) return TBQ.sim.render(root, params, ctx, ses, TBQ.examKit);
 
     var set = settings(), tutor = ses.mode === "tutor", isExam = ses.mode === "exam" && !!ses.exam;
     var items = ses.items, pos = ses.position, remaining = ses.timer.remainingMs, limit = ses.timer.limitMs, elapsed = ses.timer.elapsedMs || 0;
     var breakLeft = isExam ? ses.exam.breakRemainingMs : 0;
-    var ended = false, state = "question", strikeMode = false, pendingSel = null, confOpen = false, qv = null, qst = null, warned = {};
+    var ended = false, state = "question", strikeMode = false, pendingSel = null, qv = null, qst = null, warned = {};
+    var holdClock = 0, chooseToast = null;   // holdClock > 0: a leave / end / submit dialog is open, so the clock waits
     var opened = [], cleanups = [];
     migratePrefs(); set = settings();
     var hideTimer = set.showTimer === false, hidePace = set.showPace === false;
@@ -533,11 +596,17 @@
       el("div.tbx-tools", { role: "group", "aria-label": "Tools" },
         tool("highlight", "Highlight", highlightSel, { title: "Highlight the selected text" }), strikeBtn,
         tool("note", "Note", function () { modal(openNote(qid())); }), tool("flask", "Labs", function () { modal(openLabs()); }),
-        tool("calculator", "Calc", function () { modal(openCalc()); }), pauseBtn),
-      btn("tbx-tool tbx-more", [icon("settings"), el("span", null, "Tools")], openSheet, { "aria-haspopup": "dialog" }));
+        tool("calculator", "Calc", function () { modal(openCalc()); }), pauseBtn,
+        btn("tbx-tool tbx-textsz", el("span.tbx-textsz__g", { "aria-hidden": "true" }, "A−"), function () { fontStep(-0.1); }, { "aria-label": "Smaller text", title: "Smaller text (−)" }),
+        btn("tbx-tool tbx-textsz", el("span.tbx-textsz__g", { "aria-hidden": "true" }, "A+"), function () { fontStep(0.1); }, { "aria-label": "Larger text", title: "Larger text (+)" })),
+      btn("tbx-tool tbx-more", [icon("settings"), el("span", null, "Tools")], openSheet, { "aria-haspopup": "dialog", "aria-label": "Tools and text size", title: "Tools and text size" }));
     var warn = saveBanner();
     cleanups.push(warn.off);
     var main = el("div.tbx-main");
+    var qpane = el("section.tbx-pane.tbx-pane--q", { "aria-label": "Question" });
+    var xpane = el("section.tbx-pane.tbx-pane--x", { "aria-label": tutor ? "Answer and explanation" : "Explanations at the end" });
+    var split = el("div.tbx-split", null, qpane, splitter(), xpane);
+    applySplit(split);
     var hlBtn = btn("tbq-btn tbq-btn--primary tbq-btn--sm tbx-hlpill", [icon("highlight", { size: 18 }), "Highlight selection"], highlightSel, { hidden: true });
     hlBtn.addEventListener("mousedown", function (e) { e.preventDefault(); });
     var prevBtn = btn("tbq-btn tbq-btn--secondary tbx-navbtn", [icon("chevron-left"), el("span", null, "Previous")], function () { go(pos - 1); }, { "aria-label": "Previous question" });
@@ -545,21 +614,43 @@
     var submitBtn = btn("tbq-btn tbq-btn--primary", "Submit", submit, { hidden: !tutor });
     var endBtn = btn("tbq-btn tbq-btn--secondary tbx-end", isExam ? "End block" : "End test", openEnd);
     var bottom = el("footer.tbx-bottom", null, prevBtn, endBtn, el("span.tbx-top__gap"), submitBtn, nextBtn);
-    var shell = el("div.tbx", { dataset: { state: "question", mode: ses.mode } }, top, el("div.tbx-warnslot", null, warn.el), main, hlBtn, bottom);
+    var shell = el("div.tbx", { dataset: { state: "question", mode: ses.mode, layout: tutor ? "two" : "one" } }, top, el("div.tbx-warnslot", null, warn.el), main, hlBtn, bottom);
     root.appendChild(shell);
     // Tell the shell how tall the pinned bottom bar is, so toasts and the consent banner sit above it.
     (function () {
       var html = doc.documentElement, ro = null, last = -1;
-      function measure() { var h = Math.ceil(bottom.getBoundingClientRect().height) || 0; if (h !== last) { last = h; html.style.setProperty("--tbq-viewbar", h + "px"); } }
+      // The top bar's height too: keyboard focus and a chosen answer scroll into view between the two bars (exam.css scroll-padding).
+      var lastTop = -1;
+      function measure() {
+        var h = Math.ceil(bottom.getBoundingClientRect().height) || 0, t = Math.ceil(top.getBoundingClientRect().height) || 0;
+        if (h !== last) { last = h; html.style.setProperty("--tbq-viewbar", h + "px"); }
+        if (t !== lastTop) { lastTop = t; html.style.setProperty("--tbq-viewtop", t + "px"); }
+      }
       measure();
-      if (window.ResizeObserver) { ro = new ResizeObserver(measure); ro.observe(bottom); }
+      if (window.ResizeObserver) { ro = new ResizeObserver(measure); ro.observe(bottom); ro.observe(top); }
       window.addEventListener("resize", measure);
-      cleanups.push(function () { if (ro) ro.disconnect(); window.removeEventListener("resize", measure); html.style.removeProperty("--tbq-viewbar"); });
+      cleanups.push(function () { if (ro) ro.disconnect(); window.removeEventListener("resize", measure); html.style.removeProperty("--tbq-viewbar"); html.style.removeProperty("--tbq-viewtop"); });
     })();
+
+    // Wide screens: while a tool drawer (labs, calculator, note) is open the page behind it is inert, so the mouse wheel
+    // over a pane would scroll nothing. Scroll the pane under the pointer instead.
+    function onWheel(e) {
+      if (!modalOpen() || !doc.querySelector(".tbx-drawer")) return;
+      [qpane, xpane].forEach(function (p) {
+        var r = p.getBoundingClientRect();
+        if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom || getComputedStyle(p).overflowY !== "auto") return;
+        p.scrollBy(0, e.deltaMode === 1 ? e.deltaY * 32 : e.deltaY);
+        e.preventDefault();
+      });
+    }
+    doc.addEventListener("wheel", onWheel, { passive: false });
+    cleanups.push(function () { doc.removeEventListener("wheel", onWheel, { passive: false }); });
 
     /* ── clock ── */
     var lastT = Date.now(), lastSave = Date.now(), shownTime = "", shownPace = "";
-    function running() { return !ended && doc.visibilityState !== "hidden" && ses.status === "active"; }
+    function running() { return !ended && !holdClock && doc.visibilityState !== "hidden" && ses.status === "active"; }
+    // Stops the clock while a "leave / end / submit?" dialog waits for an answer; the promise is returned unchanged.
+    function held(p) { holdClock++; flush(); var done = function (v) { holdClock = Math.max(0, holdClock - 1); lastT = Date.now(); return v; }; return p.then(done, function (e) { done(); throw e; }); }
     function paceInfo() {
       var b = blk(), n = b.end - b.start, answered = 0, used = 0, per, i;
       for (i = b.start; i < b.end; i++) { if (done(ses.qids[i])) answered++; used += (items[ses.qids[i]] || {}).elapsedMs || 0; }
@@ -582,8 +673,18 @@
       timerBtn.setAttribute("aria-label", state === "break" ? "Break time left" : hideTimer ? "Show the timer" : (limit != null ? "Time left. " : "Time used. ") + "Press to hide the timer");
       timerBtn.title = hideTimer ? "Show the timer" : "Hide the timer";
     }
+    // charge the time since the last clock step (up to 250 ms) before saving, so a quick answer still records its time
+    function catchUp() {
+      var now = Date.now(), dt = Math.max(0, Math.min(now - lastT, 1500));
+      if (!running() || state !== "question" || !dt) return;
+      lastT = now; elapsed += dt;
+      var cid = qid();
+      if (!locked(cid)) { var ci = item(cid); ci.elapsedMs = (ci.elapsedMs || 0) + dt; ci._dirty = 1; }
+      if (limit != null) remaining = Math.max(0, remaining - dt);
+    }
     function flush() {
       if (ended) return;
+      catchUp();
       var id = qid(), it = items[id];
       if (state === "question" && it && it._dirty && !locked(id)) { delete it._dirty; var r = track(S.recordAnswer(sid, id, { elapsedMs: it.elapsedMs })); if (r.item) items[id] = r.item; }
       var t = { elapsedMs: elapsed };
@@ -661,11 +762,15 @@
     var afterBox = null, confChips = null, headEl = null;
     function drawQuestion(moveFocus) {
       var id = qid(), q = curQ(), it = items[id] || {}, b = blk();
-      state = "question"; shell.dataset.state = "question"; confOpen = false;
-      main.textContent = ""; setPending(null);
+      state = "question"; shell.dataset.state = "question";
+      if (chooseToast) { chooseToast.close(); chooseToast = null; }
+      main.textContent = ""; qpane.textContent = ""; xpane.textContent = ""; setPending(null);
+      main.appendChild(split);
       headEl = el("h1.tbx-qhead", { tabindex: "-1", "data-tbq-focus": "" }, (isExam ? "Block " + (ses.exam.blockIndex + 1) + " of " + ses.exam.blocks.length + " · " : "") + "Question " + (pos - b.start + 1) + " of " + (b.end - b.start));
       var col = el("article.tbx-col", null, headEl);
-      main.appendChild(col);
+      qpane.appendChild(col);
+      afterBox = el("div.tbx-after");
+      xpane.appendChild(el("div.tbx-col.tbx-col--x", null, afterBox));
       if (!q) {
         col.appendChild(ui.banner("warning", "This question is no longer in the question bank on this device. Go to the next question."));
         qv = null;
@@ -674,18 +779,19 @@
         qv = buildQuestion(q, qst, { onSelect: select, onStrike: strike, onMark: unmark });
         col.appendChild(qv.el);
         confChips = null;
-        if (!tutor && set.confidencePrompt !== false) {
+        // Optional, never a step of its own: in tutor mode it is asked here, before Submit, and Submit shows the
+        // explanation at once whether or not it was answered. Hidden once the answer is submitted (it can no longer change).
+        if (set.confidencePrompt !== false && !(tutor && locked(id))) {
           confChips = el("div.tbx-conf", { role: "group", "aria-label": "How sure are you? Optional" }, el("span.tbx-conf__label", null, "How sure are you? (optional)"),
             CONF.map(function (c) { return btn("tbq-chip", c[1], function () { setConf(it0().confidence === c[0] ? null : c[0]); }, { "aria-pressed": "false", dataset: { c: c[0] } }); }));
           col.appendChild(confChips);
           syncConf();
         }
-        afterBox = el("div.tbx-after");
-        col.appendChild(afterBox);
         if (locked(id)) drawReveal(false);
+        else if (tutor) afterBox.appendChild(el("div.tbx-xph", null, icon("book", { size: 28 }), el("p", null, "Choose an answer and press Submit to see the explanation here.")));
       }
       drawTop(); drawBottom(); drawClock(); labelTimer();
-      if (moveFocus) { window.scrollTo(0, 0); focus(headEl); }
+      if (moveFocus) { window.scrollTo(0, 0); qpane.scrollTop = 0; xpane.scrollTop = 0; focus(headEl); }
     }
     function it0() { return item(qid()); }
     function syncConf() {
@@ -700,6 +806,7 @@
       if (id && qst.struck.indexOf(id) > -1) { qst.struck = qst.struck.filter(function (x) { return x !== id; }); patch.struck = qst.struck; }
       save(patch);
       qst.selected = id; qv.sync(); drawClock();
+      if (id && chooseToast) { chooseToast.close(); chooseToast = null; }
       say(id ? "Choice " + id + " selected." : "Answer cleared.");
     }
     function strike(id) {
@@ -748,9 +855,11 @@
       drawTop();
       say(on ? "Question flagged." : "Flag removed.");
     }
-    function go(i) {
+    function go(i, force) {
       var b = blk();
       if (state !== "question" || i < b.start || i >= b.end || i === pos) return;
+      // Tutor mode: an answer that is chosen but not submitted is not scored. Ask before moving on.
+      if (!force && tutor && has(qid()) && !locked(qid())) { askSubmit(i); return; }
       flush();
       var r = track(S.setPosition(sid, i));
       if (!r.ok && r.persisted !== false) { ui.toast(r.message || "That question cannot be opened.", { kind: "warning" }); return; }
@@ -763,37 +872,35 @@
     function submit() {
       var id = qid();
       if (!tutor || state !== "question" || locked(id)) return;
-      if (!has(id)) { ui.toast("Choose an answer first."); return; }
-      if (set.confidencePrompt !== false && item(id).confidence == null && !confOpen) { askConf(); return; }
+      if (!has(id)) { if (chooseToast) chooseToast.close(); chooseToast = ui.toast("Choose an answer first."); return; }
       reveal();
     }
-    function askConf() {
-      confOpen = true;
-      afterBox.textContent = "";
-      var first = null;
-      var box = el("div.tbx-confask", { role: "group", "aria-labelledby": "tbx-confq" },
-        el("h2.tbx-confask__q#tbx-confq", null, "Before you see the answer: how sure are you?"),
-        el("div.tbq-row", null, CONF.map(function (c, i) {
-          var b = btn("tbq-btn tbq-btn--secondary", [el("kbd.tbx-kbd", { "aria-hidden": "true" }, String(c[0])), c[1]], function () { save({ confidence: c[0] }); reveal(); });
-          if (!i) first = b;
-          return b;
-        }), btn("tbq-btn tbq-btn--quiet", "Skip", reveal)),
-        el("p.tbq-hint", null, "This shows later whether your confidence matches your results. You can turn the question off in Settings."));
-      afterBox.appendChild(box);
-      focus(first);
-      box.scrollIntoView({ block: "nearest" });
-      say("How sure are you? Guessing, fairly sure, or certain. You can skip.");
+    var asking = false;
+    function askSubmit(target) {
+      if (asking) return;
+      asking = true;
+      var sel = (items[qid()] || {}).selected;
+      var m = modal(ui.modal({ title: "Submit your answer?", body: el("div.tbq-stack.tbq-stack--sm", null,
+        el("p", null, "You chose " + sel + " but did not submit it."),
+        el("p", null, "Submit to see whether it is right and read the explanation. If you skip, this answer is not scored and the question stays unused.")),
+        actions: [{ label: "Skip this question", value: "skip", kind: "secondary" }, { label: "Submit", value: "submit", kind: "primary", autofocus: true }] }));
+      held(m).then(function (v) {
+        asking = false;
+        if (!ctx.isCurrent() || ended || state !== "question") return;
+        if (v === "submit") submit();
+        else if (v === "skip") go(target, true);
+      });
     }
     function reveal() {
       var id = qid();
-      confOpen = false;
       flush();
       var r = track(S.submitQuestion(sid, id));
-      if (!r.ok && r.persisted !== false) { afterBox.textContent = ""; ui.toast(r.message || "That could not be submitted.", { kind: "warning" }); return; }
+      if (!r.ok && r.persisted !== false) { ui.toast(r.message || "That could not be submitted.", { kind: "warning" }); return; }
       var it = item(id);
       it.submitted = true; it.correct = !!r.correct;
       qst.locked = true; qst.reveal = true; qst.answer = ses.key[id];
       qv.sync(); qv.drawText(); setPending(null);
+      if (confChips && confChips.parentNode) { confChips.parentNode.removeChild(confChips); confChips = null; }
       drawReveal(true); drawBottom(); drawClock();
     }
     function drawReveal(announce) {
@@ -802,12 +909,12 @@
       var head = el("h2.tbx-verdict" + (ok ? ".is-ok" : ".is-bad"), { tabindex: "-1" }, icon(ok ? "check" : "x"), ok ? "Correct" : "Incorrect. The correct answer is " + ses.key[id] + ".");
       afterBox.appendChild(head);
       if (!ok) afterBox.appendChild(causeChips(id));
-      afterBox.appendChild(buildExplanation(q, it.selected));
+      afterBox.appendChild(buildExplanation(q, it.selected, { inTest: true }));
       afterBox.appendChild(el("div.tbq-row.tbx-afterrow", null,
         last ? btn("tbq-btn tbq-btn--primary", "Finish test", openEnd) : btn("tbq-btn tbq-btn--primary", ["Next question", icon("chevron-right")], function () { go(pos + 1); }),
         btn("tbq-btn tbq-btn--secondary", [icon("note", { size: 18 }), "Note"], function () { modal(openNote(id)); })));
       afterBox.appendChild(reportBox(q, { selected: it.selected }));
-      if (announce) { focus(head); head.scrollIntoView({ block: "nearest" }); say(ok ? "Correct." : "Incorrect. The correct answer is " + ses.key[id] + "."); }
+      if (announce) { xpane.scrollTop = 0; focus(head); head.scrollIntoView({ block: "nearest" }); say(ok ? "Correct." : "Incorrect. The correct answer is " + ses.key[id] + "."); }
     }
 
     /* ── navigator, end-of-block review, tools sheet, help ── */
@@ -846,11 +953,11 @@
         open.length || flagged.length ? el("p.tbq-small.tbq-muted", null, "Choose a number to go back to that question.") : null,
         ui.banner(isExam ? "warning" : "info", isExam
           ? "After you end this block you cannot return to it." + (open.length ? " Unanswered questions will count as incorrect." : "")
-          : (open.length ? (tutor ? "Questions you did not submit" : "Unanswered questions") + " count as incorrect in this test's score, but stay unused in your question bank. " : "") + "You will see your results and every explanation next."));
+          : (open.length ? (tutor ? "Questions you did not submit (even if you chose an answer)" : "Unanswered questions") + " are not scored: they count as not answered in this test's results and stay unused in your question bank. " : "") + "You will see your results and every explanation next."));
       m = modal(ui.modal({ title: "End this " + what + "?", body: body, wide: true, actions: [
         { label: "Return to the " + what, value: null, kind: "secondary" },
         { label: isExam ? (lastBlock ? "End block and finish" : "End block") : "End test and see results", value: "end", kind: "primary" }] }));
-      m.then(function (v) { if (v === "end") endNow(false); });
+      held(m).then(function (v) { if (v === "end") endNow(false); });
     }
     function fontStep(d) {
       var cur = Number(settings().fontScale) || 1, next = Math.round(Math.min(1.5, Math.max(0.9, cur + d)) * 10) / 10;
@@ -938,7 +1045,7 @@
       panel([h,
         timedOut ? ui.banner("info", "Time ran out for block " + k + ". Your answers were saved.") : null,
         el("p", null, "Block " + k + " of " + x.blocks.length + " is finished and closed. It cannot be reopened."),
-        el("p.tbq-muted", null, "Your break time is one shared pool for the whole test. It counts down only while this screen is open. USMLE announcements say that on the real exam a break that runs past the pool is taken from your test time; confirm at usmle.org."),
+        el("p.tbq-muted", null, "Your break time is one shared pool for the whole test. It counts down only while this screen is open."),
         el("div.tbq-row", null, startBtn),
         el("div.tbq-table-wrap", null, el("table.tbq-table", null, el("caption", null, "Blocks in this test"),
           el("thead", null, el("tr", null, el("th", { scope: "col" }, "Block"), el("th", { scope: "col" }, "Questions"), el("th", { scope: "col" }, "Time"), el("th", { scope: "col" }, "Status"))),
@@ -996,25 +1103,27 @@
       if (!q || i >= q.choices.length || locked(qid())) return null;
       var id = q.choices[i].id;
       if (e.shiftKey || strikeMode) strike(id); else select(qst.selected === id ? null : id);
+      // keep the choice in view above the bottom bar (exam.css scroll-padding), also at high zoom
+      var row = qv && qv.group.querySelector('.tbx-choice[data-id="' + id + '"]');
+      if (row) { try { row.scrollIntoView({ block: "nearest" }); } catch (err) { /* old browser */ } }
       return true;
     }
     var map = {};
     LETTERS.split("").forEach(function (L, i) {
-      map[L.toLowerCase()] = function (e) { if (confOpen) return false; if (choiceKey(i, e)) return; return toolKey(L.toLowerCase()); };
-      map[String(i + 1)] = function (e) {
-        if (confOpen && i < 3) { save({ confidence: i + 1 }); reveal(); return; }
-        if (confOpen) return false;
-        return choiceKey(i, e) ? undefined : false;
-      };
+      map[L.toLowerCase()] = function (e) { if (choiceKey(i, e)) return; return toolKey(L.toLowerCase()); };
+      map[String(i + 1)] = function (e) { return choiceKey(i, e) ? undefined : false; };
     });
     ["n", "p", "s", "l", "t", "k", "?"].forEach(function (k) { map[k] = function () { return toolKey(k); }; });
     ["c", "f", "g"].forEach(function (k) { map["alt+" + k] = function () { return toolKey(k); }; });
     map.Enter = function (e) {
       if (typingOnButton(e) || state !== "question") return false;
-      if (tutor && !locked(qid())) submit(); else go(pos + 1);
+      if (tutor && !locked(qid())) submit();
+      else if (pos >= blk().end - 1) openEnd();
+      else go(pos + 1);
     };
+    map["+"] = map["="] = function () { fontStep(0.1); };
+    map["-"] = function () { fontStep(-0.1); };
     map.Escape = function () {
-      if (confOpen) { confOpen = false; afterBox.textContent = ""; focus(submitBtn); return; }
       if (strikeMode) { toggleStrikeMode(); return; }
       return false;
     };
@@ -1026,8 +1135,17 @@
       if (ended) return true;
       flush();
       closeModals();
-      return ui.confirm("Your answers and your time are saved on this device. You can continue this test later from Home.", { title: "Leave this test?", okLabel: "Leave", cancelLabel: "Stay" });
+      // Stay has the focus; the clock waits while the question is open (app.js keeps the address on this test meanwhile).
+      return held(ui.confirm("Your answers and your time are saved on this device. You can continue this test later from Home.", { title: "Leave this test?", okLabel: "Leave", cancelLabel: "Stay", focusCancel: true }));
     };
+    // In-app links inside the explanation (for example "How to use memory aids") open in a new tab: the test stays open.
+    function onPaneClick(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href^="#/"]') : null;
+      if (!a || e.defaultPrevented || e.button > 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      try { window.open(a.getAttribute("href"), "_blank", "noopener"); } catch (err) { /* pop-up blocked: stay in the test */ }
+    }
+    main.addEventListener("click", onPaneClick);
 
     /* ── first paint ── */
     try { loadLabs().catch(function () { /* fetched again when the panel opens */ }); } catch (e) { /* no fetch */ }
@@ -1094,29 +1212,41 @@
       el("h1.tbq-h1", null, "Results"),
       el("p.tbq-muted", null, (ses.label || modeName(res.mode, res.timed)) + (ses.step && String(ses.label || "").indexOf(lab("step", ses.step)) < 0 ? " · " + lab("step", ses.step) : "") + (res.finishedAt ? " · " + new Date(res.finishedAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : ""))));
 
-    // score
+    // score. When questions were left without an answer (a test ended early), the headline is the score on the questions
+    // answered, with the number left; the strict score (unanswered counted as wrong) follows in a smaller line.
+    var partial = res.omitted > 0;
+    if (partial) { pct = res.answered ? ui.fmtPct(res.accuracyAnswered) : "–"; iv = res.answered ? wilson95(res.correct, res.answered) : null; }
     var score = el("section.tbq-card.tbx-score", { "aria-label": "Score" },
-      el("p.tbx-score__big", null, el("strong", null, res.correct + " of " + res.total), " correct ", el("span.tbx-score__pct", null, "(" + pct + ")")));
+      partial
+        ? el("p.tbx-score__big", null, el("strong", null, res.correct + " of " + res.answered), " answered correctly ", el("span.tbx-score__pct", null, "(" + pct + ")"))
+        : el("p.tbx-score__big", null, el("strong", null, res.correct + " of " + res.total), " correct ", el("span.tbx-score__pct", null, "(" + pct + ")")));
+    if (partial) score.appendChild(el("p.tbx-score__left", null, plural(res.omitted, "question") + " of " + res.total + (res.omitted === 1 ? " was" : " were") + " not answered" + (res.mode === "tutor" ? " (or not submitted)" : "") + "."));
+    var nScored = partial ? res.answered : res.total, accNow = partial ? res.accuracyAnswered : res.accuracy;
     if (iv) {
       var lo = Math.round(iv[0] * 100), hi = Math.round(iv[1] * 100);
       score.appendChild(el("div.tbq-meter", { role: "img", "aria-label": "Likely range " + lo + " to " + hi + " percent; this test " + pct, style: { "--tbq-lo": lo + "%", "--tbq-hi": hi + "%" } },
-        el("span.tbq-meter__band"), el("span.tbq-meter__mark", { style: { "--tbq-at": Math.round(res.accuracy * 100) + "%" } })));
-      score.appendChild(el("p", null, "A test of " + plural(res.total, "question") + " is a small sample. If you took many tests like this one, your accuracy would most likely fall between ",
-        el("strong", null, lo + "% and " + hi + "%"), " (95% interval). " + (res.total < 40 ? "Short tests are noisy: one or two questions move the number a lot." : "")));
+        el("span.tbq-meter__band"), el("span.tbq-meter__mark", { style: { "--tbq-at": Math.round((accNow || 0) * 100) + "%" } })));
+      score.appendChild(el("p", null, plural(nScored, "question") + (partial ? " answered" : "") + " is a small sample. If you took many tests like this one, your accuracy would most likely fall between ",
+        el("strong", null, lo + "% and " + hi + "%"), " (95% interval). " + (nScored < 40 ? "Short tests are noisy: one or two questions move the number a lot." : "")));
     }
     score.appendChild(el("p.tbq-small.tbq-muted", null, "This is your result on these practice questions. It is not a predicted USMLE score or a pass estimate."));
-    if (res.omitted) score.appendChild(el("p.tbq-small", null, plural(res.omitted, "question") + " had no answer and " + (res.omitted === 1 ? "counts" : "count") + " as incorrect here. Of the " + res.answered + " you answered, " + ui.fmtPct(res.accuracyAnswered) + " were correct."));
+    if (partial) score.appendChild(el("p.tbq-small", null, "If the unanswered " + (res.omitted === 1 ? "question counts" : "questions count") + " as wrong, as on a real exam: " + res.correct + " of " + res.total + " (" + ui.fmtPct(res.accuracy) + "). Unanswered questions stay unused in your question bank."));
     page.appendChild(score);
 
     page.appendChild(el("div.tbq-row", null,
-      link("tbq-btn tbq-btn--primary", "#/review/" + sid + "/0", "Review all"),
-      res.incorrect ? link("tbq-btn tbq-btn--secondary", "#/review/" + sid + "/" + (res.items.filter(function (it) { return !it.correct; })[0] || { index: 0 }).index + "?f=incorrect", "Review incorrect (" + res.incorrect + ")") : null,
+      link("tbq-btn tbq-btn--primary", "#/review/" + sid + "/1", "Review all"),
+      res.incorrect ? link("tbq-btn tbq-btn--secondary", "#/review/" + sid + "/" + ((res.items.filter(function (it) { return !it.correct; })[0] || { index: 0 }).index + 1) + "?f=incorrect", "Review incorrect (" + res.incorrect + ")") : null,
       wrongN ? btn("tbq-btn tbq-btn--secondary", "Retake incorrect as a new test", function () { retakeIncorrect(res, ctx); }) : null,
       link("tbq-btn tbq-btn--secondary", "#/build", "New test"), link("tbq-btn tbq-btn--quiet", "#/home", "Home")));
 
     page.appendChild(TBQ.learn ? TBQ.learn.resultsAreas(sid, res) : el("section.tbq-stack", { "aria-labelledby": "tbx-r-area" }, el("h2.tbq-h2#tbx-r-area", null, "By area"),
       el("div.tbq-grid.tbq-grid--2", null, breakdown("By system", res.bySystem), breakdown("By discipline", res.byDiscipline)),
       el("p.tbq-small.tbq-muted", null, "Areas with only a few questions say little on their own. The Performance page adds up all your tests.")));
+    // tebIQ Academy card (js/signup.js): below the score and the area tables, at most once per finished test
+    var academy = TBQ.signup && typeof TBQ.signup.academyCard === "function" ? TBQ.signup.academyCard(sid) : null;
+    if (academy) page.appendChild(academy);
+    // "Tell us what you need" (js/feedback.js): one quiet line, on every results page
+    if (TBQ.feedback && typeof TBQ.feedback.line === "function") page.appendChild(TBQ.feedback.line("Free, with no sign-up. All we ask is honest feedback on what works and what you need next.", "results"));
     // time
     var target = (set.secondsPerQuestion || 90) * ((ses.timer && ses.timer.multiplier) || 1);
     function stat(label, value, sub) { return el("div.tbq-stat", null, el("div.tbq-stat__label", null, label), el("div.tbq-stat__value", null, value), sub ? el("div.tbq-stat__sub", null, sub) : null); }
@@ -1156,7 +1286,7 @@
       conf.appendChild(el("h3.tbq-h3", null, "Certain but wrong (" + cw.length + ")"));
       conf.appendChild(cw.length
         ? el("div.tbq-stack.tbq-stack--sm", null, el("p.tbq-small.tbq-muted", null, "Start your review here. These are the ideas you believe but have wrong."), qList(cw, "all"))
-        : el("p.tbq-muted", null, "None. When you were certain, you were right."));
+        : el("p.tbq-muted", null, rated.some(function (it) { return it.confidence === 3; }) ? "None. When you were certain, you were right." : "You did not mark any question as certain in this test."));
     }
     page.appendChild(conf);
 
@@ -1165,7 +1295,7 @@
     function qList(list, f) {
       return el("ul.tbx-qlist", null, list.map(function (it) {
         var q = S.getQuestion(it.qid);
-        return el("li", null, el("a.tbx-qrow", { href: "#/review/" + sid + "/" + it.index + (f !== "all" ? "?f=" + f : "") },
+        return el("li", null, el("a.tbx-qrow", { href: "#/review/" + sid + "/" + (it.index + 1) + (f !== "all" ? "?f=" + f : "") },
           el("span.tbx-qrow__n", null, String(it.index + 1)),
           el("span.tbx-qrow__t", null, el("span", null, q ? q.topic || lab("system", q.system) : "Question no longer in the bank"),
             el("span.tbq-small.tbq-muted", null, (it.selected == null ? "No answer" : "You: " + it.selected) + " · Correct: " + it.answer + (it.ms ? " · " + secs(it.ms) : ""))),
@@ -1223,7 +1353,7 @@
     var fq = params.query.f === "wrong" ? "incorrect" : params.query.f;
     var filter = FILTERS.some(function (f) { return f[0] === fq; }) ? fq : "all";
     var area = params.query.area && TBQ.learn ? TBQ.learn.parseArea(params.query.area) : null;
-    var idx = parseInt(params.args[1], 10);
+    var idx = reviewIndex(params.args[1]);
     if (!(idx >= 0 && idx < res.items.length)) idx = 0;
     var it = res.items[idx], q = S.getQuestion(it.qid), set = settings();
     var list = res.items.filter(function (x) { return matchFilter(x, filter) && (!area || TBQ.learn.inArea(S.getQuestion(x.qid), area)); }).map(function (x) { return x.index; });
@@ -1236,7 +1366,7 @@
       if (filter !== "all") parts.push("f=" + (params.query.f === "wrong" ? "wrong" : filter));
       return parts.length ? "?" + parts.join("&") : "";
     }
-    function href(n) { return "#/review/" + sid + "/" + n + query(); }
+    function href(n) { return "#/review/" + sid + "/" + (n + 1) + query(); }
     var posText = area ? (at > -1 ? (at + 1) + " of " + list.length : String(list.length))
       : filter === "all" ? (idx + 1) + " of " + res.items.length : (at > -1 ? (at + 1) + " of " + list.length : list.length) + " " + filter;
     function navRow(cls) {
@@ -1246,7 +1376,9 @@
         next === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, "Next", icon("chevron-right")) : el("a.tbq-btn.tbq-btn--primary", { href: href(next) }, "Next", icon("chevron-right")));
     }
     var warn = saveBanner(), backHref = "#/results/" + sid + (area ? "?area=" + encodeURIComponent(area.key) : filter !== "all" ? "?f=" + filter : "");
-    var page = el("div.tbq-page.tbq-page--narrow.tbq-stack", null, warn.el,
+    var qside = el("div.tbx-revpane.tbx-revpane--q"), xside = el("div.tbx-revpane.tbx-revpane--x"), revsplit = el("div.tbx-revsplit", null, qside, xside);
+    applySplit(revsplit);
+    var page = el("div.tbq-page.tbq-page--narrow.tbq-stack.tbx-rev", null, warn.el,
       el("p.tbq-crumb", null, el("a", { href: backHref }, area ? "← Back to results: " + area.label : "← Back to results")),
       el("div.tbq-row.tbq-row--between", null, el("h1.tbq-h1", null, "Question " + (idx + 1) + " of " + res.items.length),
         el("div.tbq-row", null, verdictChip(it), it.flag ? el("span.tbq-chip.tbq-chip--accent", null, "Flagged in the test") : null)),
@@ -1255,25 +1387,34 @@
     if (!q) page.appendChild(ui.banner("warning", "This question is no longer in the question bank on this device, so it cannot be shown."));
     else {
       var m = marksFor(S.getSession(sid), sid, q.id);
-      page.appendChild(buildQuestion(q, { selected: it.selected, struck: m.s, highlights: m.h, locked: true, reveal: true, answer: it.answer, glossary: false }).el);
+      qside.appendChild(buildQuestion(q, { selected: it.selected, struck: m.s, highlights: m.h, locked: true, reveal: true, answer: it.answer, glossary: false }).el);
       var meta = [];
       if (it.selected == null) meta.push("You did not answer this question.");
       if (it.ms) meta.push("Time: " + secs(it.ms));
       if (it.confidence) meta.push("You said: " + lab("confidence", it.confidence).toLowerCase());
       if (it.changes) meta.push("Answer changed " + (it.changes === 1 ? "once" : it.changes + " times"));
-      if (meta.length) page.appendChild(el("p.tbq-small.tbq-muted", null, meta.join(" · ")));
-      page.appendChild(el("h2.tbq-vh", null, "Explanation"));   // keeps the heading order h1 > h2 > h3 for screen readers
-      page.appendChild(buildExplanation(q, it.selected));
-      page.appendChild(sideTools(q, { cause: it.selected != null && !it.correct, selected: it.selected }));
+      if (meta.length) qside.appendChild(el("p.tbq-small.tbq-muted", null, meta.join(" · ")));
+      xside.appendChild(el("h2.tbq-vh", null, "Explanation"));   // keeps the heading order h1 > h2 > h3 for screen readers
+      xside.appendChild(buildExplanation(q, it.selected));
+      xside.appendChild(sideTools(q, { cause: it.selected != null && !it.correct, selected: it.selected }));
+      page.appendChild(revsplit);
     }
     page.appendChild(navRow(".tbx-revnav--end"));
     if (area) page.appendChild(el("div.tbq-row", null, link("tbq-btn tbq-btn--secondary", backHref, "Back to results")));
     root.appendChild(page);
+    // Wide screens: the review fills the screen (no site chrome) with the question and the explanation side by side.
+    var mq = window.matchMedia ? window.matchMedia("(min-width: 1100px)") : null;
+    function fitScreen() { var on = !!(mq && mq.matches && q); page.classList.toggle("tbx-rev--full", on); ctx.setChrome(on ? "none" : "full"); }
+    fitScreen();
+    if (mq) { if (mq.addEventListener) mq.addEventListener("change", fitScreen); else if (mq.addListener) mq.addListener(fitScreen); }
     var off = set.keyboardShortcuts !== false ? ui.onKey({
       n: function () { if (next === null) return false; ctx.go(href(next)); }, ArrowRight: function () { if (next === null) return false; ctx.go(href(next)); },
       p: function () { if (prev === null) return false; ctx.go(href(prev)); }, ArrowLeft: function () { if (prev === null) return false; ctx.go(href(prev)); }
     }) : null;
-    return function () { warn.off(); if (off) off(); };
+    return function () {
+      warn.off(); if (off) off();
+      if (mq) { if (mq.removeEventListener) mq.removeEventListener("change", fitScreen); else if (mq.removeListener) mq.removeListener(fitScreen); }
+    };
   }
 
   function renderQuestionView(root, params, ctx) {
@@ -1353,9 +1494,13 @@
     }) : undefined;
   }
 
+  /* Helpers shared with js/sim.js (the exam-simulation screen). */
+  TBQ.examKit = { splitParas: splitParas, mergeHl: mergeHl, paraNode: paraNode, captureSelection: captureSelection, tableNode: tableNode,
+    track: track, saveBanner: saveBanner, loadLabs: loadLabs, focus: focus, modalOpen: modalOpen, settings: settings };
+
   /* ───────────────────────── registration ───────────────────────── */
   TBQ.views.exam = { title: "Test", chrome: "none", render: renderExam };
   TBQ.views.results = { title: "Results", render: renderResults };
-  TBQ.views.review = { title: function (p) { return "Review question " + ((parseInt(p.args[1], 10) || 0) + 1); }, render: renderReview };
+  TBQ.views.review = { title: function (p) { return "Review question " + (reviewIndex(p.args[1]) + 1); }, render: renderReview };
   TBQ.views.question = { title: "Question", nav: "browse", render: renderQuestionView };
 })();

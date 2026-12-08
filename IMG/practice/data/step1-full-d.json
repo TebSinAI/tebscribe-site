@@ -1,0 +1,1605 @@
+[
+  {
+    "id": "s1f-d-001",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "pharmacology",
+    "topic": "Allopurinol-azathioprine interaction: myelosuppression",
+    "difficulty": 3,
+    "tags": [
+      "gout",
+      "drug-interactions",
+      "xanthine-oxidase"
+    ],
+    "stem": "A 46-year-old man comes to the office because of fever, sore throat and easy bruising for 5 days. He has autoimmune hepatitis that has been well controlled on azathioprine for 3 years. He also has recurrent gout, and allopurinol was started 4 weeks ago. He takes no other medications.\n\nTemperature is 38.4°C (101.1°F). There are white exudates on the tonsils and scattered petechiae on the legs. There is no rash, lymphadenopathy or hepatosplenomegaly.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Hemoglobin",
+          "8.9 g/dL (89 g/L)"
+        ],
+        [
+          "Leukocyte count",
+          "1,800/mm3"
+        ],
+        [
+          "Absolute neutrophil count",
+          "400/mm3"
+        ],
+        [
+          "Platelet count",
+          "42,000/mm3"
+        ],
+        [
+          "Eosinophils",
+          "1%"
+        ],
+        [
+          "Serum aminotransferases",
+          "Normal"
+        ]
+      ]
+    },
+    "lead": "Which of the following best explains this patient's laboratory findings?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Displacement of azathioprine from plasma albumin"
+      },
+      {
+        "id": "B",
+        "text": "Folate antagonism causing megaloblastic marrow arrest"
+      },
+      {
+        "id": "C",
+        "text": "Xanthine oxidase inhibition raising thiopurine levels"
+      },
+      {
+        "id": "D",
+        "text": "Inhibition of thiopurine methyltransferase activity"
+      },
+      {
+        "id": "E",
+        "text": "Drug hypersensitivity with immune destruction of marrow"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Recognize that allopurinol (a xanthine oxidase inhibitor) blocks the breakdown of azathioprine and 6-mercaptopurine, causing dangerous myelosuppression.",
+      "correct": "Azathioprine is converted to 6-mercaptopurine (6-MP). 6-MP is inactivated by two enzymes: xanthine oxidase (to 6-thiouric acid) and thiopurine methyltransferase (TPMT); what escapes them is converted to active thioguanine nucleotides that are incorporated into DNA and suppress the marrow. This patient was stable on azathioprine for years and developed pancytopenia (anemia, neutropenia with pharyngitis and fever, thrombocytopenia with petechiae) 4 weeks after allopurinol was added. Allopurinol inhibits xanthine oxidase, so more 6-MP is shunted into thioguanine nucleotides. If the combination cannot be avoided, the thiopurine dose must be greatly reduced and blood counts watched closely. Febuxostat, also a xanthine oxidase inhibitor, has the same interaction.",
+      "distractors": {
+        "A": "Protein-binding displacement is a classic explanation for warfarin interactions, but azathioprine is not highly protein bound and displacement rarely causes lasting toxicity because the free drug is cleared faster. The interaction here is metabolic.",
+        "B": "Folate antagonism causing megaloblastic changes and pancytopenia is a mechanism of methotrexate and trimethoprim, not allopurinol. A raised mean corpuscular volume would point to it.",
+        "D": "Reduced TPMT activity does cause thiopurine myelotoxicity, but the cause is an inherited low-activity TPMT variant (the reason TPMT genotype or activity is checked before starting therapy). Allopurinol does not inhibit TPMT; this patient tolerated azathioprine for years, so his TPMT activity is adequate.",
+        "E": "Allopurinol hypersensitivity syndrome (DRESS) causes fever, rash, eosinophilia, hepatitis and kidney injury, more often with HLA-B*58:01. This patient has no rash, normal eosinophils and normal aminotransferases, so a direct metabolic interaction is far more likely."
+      },
+      "pearl": "Allopurinol or febuxostat plus azathioprine or 6-mercaptopurine: xanthine oxidase blockade lets thiopurines build up and can wipe out the marrow.",
+      "highYield": [
+        "Allopurinol and febuxostat inhibit xanthine oxidase -> 6-mercaptopurine is not inactivated -> thiopurine myelosuppression.",
+        "6-MP is cleared by xanthine oxidase and TPMT; low TPMT activity (genetic) also causes severe toxicity, so TPMT is checked before therapy.",
+        "Allopurinol hypersensitivity (DRESS, SJS/TEN) is linked to HLA-B*58:01: rash, eosinophilia, hepatitis and kidney injury.",
+        "Allopurinol is a hypoxanthine analog; it and its metabolite oxypurinol inhibit xanthine oxidase, lowering uric acid production.",
+        "Methotrexate and trimethoprim, not allopurinol, cause pancytopenia by folate antagonism (high MCV)."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Xanthine oxidase is the garbage truck",
+        "meaning": "Picture xanthine oxidase as the truck that hauls 6-mercaptopurine away. Allopurinol parks the truck, the thiopurine piles up, and the pile buries the bone marrow."
+      }
+    },
+    "refs": [
+      "Review: azathioprine and 6-mercaptopurine metabolism (xanthine oxidase, TPMT) and the allopurinol interaction"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-002",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "pharmacology",
+    "topic": "Methotrexate in rheumatoid arthritis: dihydrofolate reductase",
+    "difficulty": 1,
+    "tags": [
+      "rheumatoid-arthritis",
+      "dmard",
+      "antimetabolites"
+    ],
+    "stem": "A 52-year-old woman comes to the office because of pain and stiffness in both hands for 4 months. The stiffness lasts about 90 minutes each morning. She has fatigue but no rash or fever.\n\nThe metacarpophalangeal and proximal interphalangeal joints of both hands are swollen, warm and tender; the distal interphalangeal joints are normal. Serum rheumatoid factor and anti-cyclic citrullinated peptide antibodies are positive. Radiographs of the hands show periarticular osteopenia and early marginal erosions. She is started on the standard first-line disease-modifying drug, taken once weekly by mouth, together with daily folic acid to reduce mouth sores and other adverse effects.",
+    "lead": "The disease-modifying drug most likely prescribed inhibits which of the following enzymes?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Dihydrofolate reductase"
+      },
+      {
+        "id": "B",
+        "text": "Dihydroorotate dehydrogenase"
+      },
+      {
+        "id": "C",
+        "text": "Inosine monophosphate dehydrogenase"
+      },
+      {
+        "id": "D",
+        "text": "Calcineurin"
+      },
+      {
+        "id": "E",
+        "text": "Thymidylate synthase"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Identify methotrexate as the first-line disease-modifying drug for rheumatoid arthritis and know that it inhibits dihydrofolate reductase.",
+      "correct": "Symmetric small-joint polyarthritis of the hands sparing the distal interphalangeal joints, prolonged morning stiffness, rheumatoid factor, anti-CCP antibodies and marginal erosions establish rheumatoid arthritis. The anchor drug is methotrexate, given once weekly with folic acid supplementation. Methotrexate is a folate analog that inhibits dihydrofolate reductase, so dihydrofolate cannot be recycled to tetrahydrofolate, and purine and thymidylate synthesis fall. At the low weekly doses used in rheumatoid arthritis, part of its anti-inflammatory effect also comes from adenosine release, but dihydrofolate reductase inhibition is its defining mechanism. Folic acid reduces mucositis, cytopenias and liver enzyme elevation without removing the benefit.",
+      "distractors": {
+        "B": "Dihydroorotate dehydrogenase is inhibited by leflunomide, an alternative disease-modifying drug for rheumatoid arthritis that blocks pyrimidine synthesis in activated lymphocytes. It is taken daily and is not paired with folic acid.",
+        "C": "Inosine monophosphate dehydrogenase is inhibited by mycophenolate, which blocks guanine synthesis in lymphocytes. It is used for transplant rejection and lupus nephritis, not as first-line therapy for rheumatoid arthritis.",
+        "D": "Calcineurin is inhibited by cyclosporine and tacrolimus, which block IL-2 transcription in T cells. They are mainly transplant drugs and are not first-line for rheumatoid arthritis.",
+        "E": "Thymidylate synthase is inhibited by 5-fluorouracil (through its metabolite 5-FdUMP), a chemotherapy drug for gastrointestinal cancers. Its toxicity is worsened, not prevented, by leucovorin."
+      },
+      "pearl": "Methotrexate inhibits dihydrofolate reductase; in rheumatoid arthritis it is given once weekly with folic acid to limit adverse effects.",
+      "highYield": [
+        "Methotrexate is a folate analog that inhibits dihydrofolate reductase -> less tetrahydrofolate -> less purine and thymidine synthesis.",
+        "Methotrexate is the first-line disease-modifying drug in rheumatoid arthritis, taken once weekly; daily dosing errors cause severe toxicity.",
+        "Methotrexate toxicities: mucositis, cytopenias, liver fibrosis, pneumonitis and teratogenicity; folic acid or leucovorin reduces them.",
+        "Leflunomide inhibits dihydroorotate dehydrogenase (pyrimidine synthesis); mycophenolate inhibits IMP dehydrogenase (guanine synthesis).",
+        "Rheumatoid arthritis spares the DIP joints; anti-CCP antibodies are more specific than rheumatoid factor."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Methotrexate recycles folate; leflunomide builds pyrimidines",
+        "meaning": "Methotrexate jams folate recycling (dihydrofolate reductase), so both purines and thymidine fall. Leflunomide jams an early step of pyrimidine building (dihydroorotate dehydrogenase). Same goal, slowing lymphocytes, at different factory stations."
+      }
+    },
+    "refs": [
+      "Review: disease-modifying antirheumatic drugs and their target enzymes"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-003",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "pathology",
+    "topic": "Ankylosing spondylitis: acute anterior uveitis",
+    "difficulty": 2,
+    "tags": [
+      "spondyloarthritis",
+      "hla-b27",
+      "extra-articular"
+    ],
+    "stem": "A 24-year-old man comes to the office because of low back pain and stiffness for 8 months. The pain began gradually, wakes him in the second half of the night, and is worst on waking, when stiffness lasts more than an hour. It improves with exercise and a hot shower but not with rest. Ibuprofen helps.\n\nThere is tenderness over both sacroiliac joints. Forward flexion of the lumbar spine is reduced on the Schober test, and chest expansion is mildly reduced. Radiographs of the pelvis show erosions and sclerosis of both sacroiliac joints.",
+    "lead": "This patient is at greatest risk of developing which of the following extra-articular conditions?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Avascular necrosis of the femoral head"
+      },
+      {
+        "id": "B",
+        "text": "Immune complex glomerulonephritis"
+      },
+      {
+        "id": "C",
+        "text": "Optic neuritis"
+      },
+      {
+        "id": "D",
+        "text": "Keratoconjunctivitis sicca"
+      },
+      {
+        "id": "E",
+        "text": "Acute anterior uveitis"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Recognize inflammatory back pain with bilateral sacroiliitis as ankylosing spondylitis and know that acute anterior uveitis is its most common extra-articular feature.",
+      "correct": "A young man with insidious low back pain that is worse at night and in the morning, improves with exercise and not with rest, responds to an NSAID, and comes with reduced spinal flexion, reduced chest expansion and bilateral sacroiliitis on radiographs has ankylosing spondylitis, an HLA-B27-associated seronegative spondyloarthritis. Inflammation centers on entheses (where tendons and ligaments attach to bone). Its most common extra-articular manifestation is acute anterior uveitis, which affects roughly a quarter to a third of patients and presents as a painful red eye with photophobia, usually in one eye at a time. Other associations are aortic root inflammation with aortic regurgitation, apical pulmonary fibrosis, restricted chest wall movement and inflammatory bowel disease.",
+      "distractors": {
+        "A": "Avascular necrosis of the femoral head occurs with glucocorticoid therapy, alcohol use, sickle cell disease, lupus and hip trauma. Ankylosing spondylitis can involve the hips, but as an inflammatory arthritis, not osteonecrosis.",
+        "B": "Immune complex glomerulonephritis is typical of systemic lupus erythematosus, post-streptococcal disease and cryoglobulinemia. Spondyloarthritis is not an immune complex disease and rarely affects the glomerulus.",
+        "C": "Optic neuritis (painful monocular visual loss with a relative afferent pupillary defect) is a common first sign of multiple sclerosis, not of HLA-B27 disease.",
+        "D": "Keratoconjunctivitis sicca (dry eyes) is the ocular hallmark of Sjogren syndrome, which also complicates rheumatoid arthritis. It is not a feature of ankylosing spondylitis."
+      },
+      "pearl": "Painful red eye with photophobia in a young person with inflammatory back pain is HLA-B27-associated acute anterior uveitis.",
+      "highYield": [
+        "Ankylosing spondylitis -> acute anterior uveitis is the most common extra-articular manifestation.",
+        "Inflammatory back pain: young onset, insidious, morning stiffness over 30 minutes, better with exercise, worse with rest, night pain.",
+        "Other ankylosing spondylitis associations: aortic regurgitation, apical lung fibrosis, reduced chest expansion, inflammatory bowel disease.",
+        "Late spine: syndesmophytes and fusion -> 'bamboo spine'; fragile spine fractures after minor trauma.",
+        "Keratoconjunctivitis sicca -> Sjogren syndrome; optic neuritis -> multiple sclerosis."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "PAIR",
+        "meaning": [
+          "Psoriatic arthritis",
+          "Ankylosing spondylitis",
+          "Inflammatory bowel disease-associated arthritis",
+          "Reactive arthritis"
+        ],
+        "note": "The seronegative spondyloarthritides; all are associated with HLA-B27 and can cause sacroiliitis, enthesitis and anterior uveitis."
+      }
+    },
+    "refs": [
+      "Review: seronegative spondyloarthritides and their extra-articular features"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-004",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "microbiology",
+    "topic": "Reactive arthritis after chlamydial urethritis",
+    "difficulty": 1,
+    "tags": [
+      "reactive-arthritis",
+      "sti",
+      "spondyloarthritis"
+    ],
+    "stem": "A 27-year-old man comes to the office because of a painful, swollen right knee and left ankle for 1 week. He also has burning on urination and red, gritty eyes. Four weeks ago he had unprotected intercourse with a new partner. He has had no diarrhea.\n\nTemperature is 37.6°C (99.7°F). There is bilateral conjunctival injection. The right knee has a moderate effusion, the left ankle is swollen, and the left Achilles tendon insertion is tender. There are no skin pustules or tenosynovitis of the hands. Synovial fluid shows 14,000 leukocytes/mm3 with a negative Gram stain, no crystals and a sterile culture.",
+    "lead": "Infection with which of the following organisms most likely triggered this condition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Borrelia burgdorferi"
+      },
+      {
+        "id": "B",
+        "text": "Chlamydia trachomatis"
+      },
+      {
+        "id": "C",
+        "text": "Neisseria gonorrhoeae"
+      },
+      {
+        "id": "D",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "E",
+        "text": "Treponema pallidum"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Recognize reactive arthritis (asymmetric lower-limb arthritis, conjunctivitis, urethritis and enthesitis) after a genitourinary infection, most often Chlamydia trachomatis.",
+      "correct": "Reactive arthritis is a sterile, HLA-B27-associated inflammatory arthritis that begins one to four weeks after a genitourinary or enteric infection. This patient has the classic triad of arthritis, conjunctivitis and urethritis, plus Achilles enthesitis, beginning weeks after a sexual exposure. The arthritis is asymmetric and oligoarticular in the legs, and the joint fluid is inflammatory but sterile because the joint is not infected; the immune response to the earlier infection drives it. With no diarrhea, the trigger is a sexually transmitted infection, and Chlamydia trachomatis is the most common one. Enteric triggers are Shigella, Salmonella, Yersinia and Campylobacter.",
+      "distractors": {
+        "A": "Borrelia burgdorferi (Lyme disease) causes a large-joint, often knee, monoarthritis or oligoarthritis months after erythema migrans in a tick-exposed person. It does not cause urethritis and conjunctivitis with enthesitis after sexual exposure.",
+        "C": "Disseminated gonococcal infection causes either migratory polyarthralgia with tenosynovitis and pustular skin lesions or a purulent septic arthritis. This patient has no pustules or tenosynovitis, and conjunctivitis with enthesitis points to reactive arthritis. Gonococcal arthritis is a true joint infection, not a postinfectious reaction.",
+        "D": "Staphylococcus aureus is the most common cause of septic arthritis, usually a single hot joint with very high synovial leukocyte counts (often above 50,000/mm3) and a positive Gram stain or culture.",
+        "E": "Treponema pallidum causes syphilis; secondary syphilis can cause arthralgia with a rash on the palms and soles, but not this triad of sterile arthritis, conjunctivitis and enthesitis."
+      },
+      "pearl": "Sterile asymmetric leg arthritis with conjunctivitis and urethritis weeks after an STI or diarrhea is reactive arthritis; Chlamydia is the leading sexually transmitted trigger.",
+      "highYield": [
+        "Reactive arthritis: arthritis + conjunctivitis + urethritis 1-4 weeks after Chlamydia or an enteric infection.",
+        "Enteric triggers: Shigella, Salmonella, Yersinia, Campylobacter; the joint fluid is sterile.",
+        "Reactive arthritis is HLA-B27-associated: enthesitis (Achilles), dactylitis, sacroiliitis and anterior uveitis can occur.",
+        "Disseminated gonococcal infection: tenosynovitis, pustular skin lesions, migratory polyarthralgia, or purulent monoarthritis.",
+        "Synovial leukocytes above about 50,000/mm3 with organisms on Gram stain -> septic arthritis."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "classic",
+        "text": "Can't see, can't pee, can't climb a tree",
+        "meaning": "Conjunctivitis (can't see), urethritis (can't pee) and arthritis of the legs (can't climb a tree): the classic triad of reactive arthritis.",
+        "note": "Most patients do not have all three; enthesitis is a strong extra clue."
+      }
+    },
+    "refs": [
+      "Review: reactive arthritis versus disseminated gonococcal infection"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-005",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "immunology",
+    "topic": "Neonatal lupus: anti-Ro/SSA congenital heart block",
+    "difficulty": 2,
+    "tags": [
+      "autoantibodies",
+      "congenital-heart-block",
+      "pregnancy"
+    ],
+    "stem": "A 1-day-old girl is evaluated in the newborn nursery because of a slow heart rate. Fetal bradycardia was first noted at a prenatal visit at 22 weeks' gestation. She was born at term by cesarean delivery. Her 31-year-old mother has had dry eyes and a dry mouth for 2 years and recurrent parotid swelling, but has never been diagnosed with a disease.\n\nThe infant's pulse is 52/min and blood pressure is 64/38 mm Hg. She is pink and feeding well. An ECG shows regular P waves at 140/min with no relationship to the regular QRS complexes at 52/min. Echocardiography shows a structurally normal heart.",
+    "lead": "Transplacental passage of maternal antibodies against which of the following most likely caused this infant's condition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Centromere proteins"
+      },
+      {
+        "id": "B",
+        "text": "Double-stranded DNA"
+      },
+      {
+        "id": "C",
+        "text": "Histone proteins"
+      },
+      {
+        "id": "D",
+        "text": "Ro (SSA) ribonucleoprotein"
+      },
+      {
+        "id": "E",
+        "text": "U1 ribonucleoprotein"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Recognize congenital complete heart block in a structurally normal heart as neonatal lupus caused by maternal IgG anti-Ro/SSA (and often anti-La/SSB) antibodies.",
+      "correct": "The ECG shows complete (third-degree) heart block: P waves and QRS complexes march independently. Congenital complete heart block in a structurally normal heart is usually neonatal lupus. Maternal IgG anti-Ro/SSA antibodies (often with anti-La/SSB) cross the placenta from about 16 weeks' gestation and bind to fetal cardiac conduction tissue, causing inflammation and fibrosis of the atrioventricular node. The block is usually permanent and many infants eventually need a pacemaker. The mother's dry eyes, dry mouth and parotid swelling suggest undiagnosed Sjogren syndrome; many mothers have Sjogren syndrome, lupus, or no symptoms at all. Neonatal lupus can also cause a transient annular rash, cytopenias and hepatitis that resolve as maternal antibody is cleared.",
+      "distractors": {
+        "A": "Anti-centromere antibodies mark limited cutaneous systemic sclerosis (CREST syndrome). They are not associated with fetal heart block.",
+        "B": "Anti-double-stranded DNA antibodies are specific for systemic lupus erythematosus and track with lupus nephritis, but they are not the antibodies that damage the fetal conduction system.",
+        "C": "Anti-histone antibodies are typical of drug-induced lupus (hydralazine, procainamide, isoniazid) and do not cause neonatal heart block.",
+        "E": "Anti-U1 ribonucleoprotein antibodies define mixed connective tissue disease, which combines features of lupus, scleroderma and myositis. They are not the cause of congenital heart block."
+      },
+      "pearl": "Congenital complete heart block with a normal heart means maternal anti-Ro/SSA antibodies until proven otherwise; the mother may have Sjogren syndrome, lupus or no symptoms.",
+      "highYield": [
+        "Maternal anti-Ro/SSA (with or without anti-La/SSB) IgG crosses the placenta -> fibrosis of the fetal AV node -> permanent complete heart block.",
+        "Neonatal lupus also causes a transient annular facial rash, cytopenias and hepatitis that fade as maternal IgG is cleared.",
+        "Anti-Ro and anti-La are typical of Sjogren syndrome and are also found in lupus.",
+        "Only IgG crosses the placenta (via the neonatal Fc receptor), so only IgG autoantibodies cause neonatal autoimmune disease.",
+        "Anti-dsDNA -> lupus nephritis; anti-histone -> drug-induced lupus; anti-U1 RNP -> mixed connective tissue disease."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Ro gives the newborn a Rash and a Rhythm problem",
+        "meaning": "Anti-Ro antibodies from the mother cause the two signature findings of neonatal lupus: an annular rash that fades and a heart rhythm problem (complete heart block) that stays."
+      }
+    },
+    "refs": [
+      "Review: neonatal lupus and autoantibodies that cross the placenta"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-006",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "immunology",
+    "topic": "Limited cutaneous systemic sclerosis: anti-centromere",
+    "difficulty": 2,
+    "tags": [
+      "scleroderma",
+      "autoantibodies",
+      "raynaud"
+    ],
+    "stem": "A 54-year-old woman comes to the office because of difficulty swallowing solid food and heartburn for 6 months. For 7 years her fingers have turned white, then blue, then red when exposed to cold.\n\nThe skin of the fingers is thickened and tight, and she cannot fully straighten them. Skin thickening does not extend above the wrists, and the trunk, arms and legs are spared. There are small mat-like telangiectasias on the lips and palms, and firm white nodules are palpable at several fingertips. Radiographs of the hands show subcutaneous calcium deposits. Esophageal manometry shows absent peristalsis in the lower esophagus with a weak lower esophageal sphincter.",
+    "lead": "Which of the following autoantibodies is most likely to be present?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Anti-centromere"
+      },
+      {
+        "id": "B",
+        "text": "Anti-histone"
+      },
+      {
+        "id": "C",
+        "text": "Anti-Jo-1"
+      },
+      {
+        "id": "D",
+        "text": "Anti-Smith"
+      },
+      {
+        "id": "E",
+        "text": "Anti-topoisomerase I"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Recognize limited cutaneous systemic sclerosis (CREST syndrome) and its characteristic anti-centromere antibody.",
+      "correct": "This patient has calcinosis (fingertip nodules and calcium deposits), Raynaud phenomenon, esophageal dysmotility (dysphagia, reflux, absent distal peristalsis with a weak lower sphincter), sclerodactyly and telangiectasias: CREST syndrome. Skin thickening confined to the fingers, hands and distal limbs, with the trunk spared, defines limited cutaneous systemic sclerosis. Its characteristic antibody is anti-centromere. Limited disease progresses slowly, but pulmonary arterial hypertension is a major late cause of death, so these patients are screened for it.",
+      "distractors": {
+        "B": "Anti-histone antibodies are characteristic of drug-induced lupus (procainamide, hydralazine, isoniazid), which causes arthralgia, serositis and fever, not sclerodactyly and calcinosis.",
+        "C": "Anti-Jo-1 (anti-histidyl-tRNA synthetase) antibodies are found in polymyositis and dermatomyositis, especially with interstitial lung disease and 'mechanic's hands'. This patient has no muscle weakness.",
+        "D": "Anti-Smith antibodies are highly specific for systemic lupus erythematosus, which causes photosensitive rashes, arthritis, serositis and nephritis rather than skin thickening.",
+        "E": "Anti-topoisomerase I (anti-Scl-70) antibodies are typical of diffuse cutaneous systemic sclerosis, with rapid skin thickening of the trunk and proximal limbs, early interstitial lung disease and risk of scleroderma renal crisis. Her skin changes stop at the wrists."
+      },
+      "pearl": "Limited scleroderma (CREST) goes with anti-centromere and late pulmonary arterial hypertension; diffuse scleroderma goes with anti-topoisomerase I, interstitial lung disease and renal crisis.",
+      "highYield": [
+        "Limited cutaneous systemic sclerosis (CREST) -> anti-centromere antibody.",
+        "Diffuse systemic sclerosis -> anti-topoisomerase I (Scl-70) or anti-RNA polymerase III; truncal skin, interstitial lung disease, renal crisis.",
+        "Limited disease: skin changes distal to elbows and knees (face can be involved); main late killer is pulmonary arterial hypertension.",
+        "Scleroderma esophagus: smooth muscle atrophy and fibrosis -> absent distal peristalsis and low lower esophageal sphincter pressure -> reflux.",
+        "Scleroderma renal crisis (malignant hypertension, kidney injury) is treated with an ACE inhibitor."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "CREST",
+        "meaning": [
+          "Calcinosis",
+          "Raynaud phenomenon",
+          "Esophageal dysmotility",
+          "Sclerodactyly",
+          "Telangiectasia"
+        ],
+        "note": "Link the C of CREST to the C of anti-Centromere."
+      }
+    },
+    "refs": [
+      "Review: limited versus diffuse cutaneous systemic sclerosis and their autoantibodies"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-007",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "pathology",
+    "topic": "Dermatomyositis: perifascicular atrophy on biopsy",
+    "difficulty": 3,
+    "tags": [
+      "inflammatory-myopathy",
+      "muscle-biopsy",
+      "paraneoplastic"
+    ],
+    "stem": "A 58-year-old woman comes to the office because of progressive difficulty climbing stairs, rising from a chair and combing her hair for 2 months. She has also noticed a rash on her face and hands. She takes no medications.\n\nThere is violet discoloration with swelling of both upper eyelids. Flat-topped, scaly red papules are present over the knuckles of the metacarpophalangeal and interphalangeal joints. Strength is 4/5 in the neck flexors, shoulders and hips and 5/5 distally. Sensation and deep tendon reflexes are normal. Serum creatine kinase is 3,400 U/L (normal under 170).",
+    "lead": "A biopsy of the deltoid muscle is most likely to show which of the following?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "CD8+ T cells invading intact fibers within the endomysium"
+      },
+      {
+        "id": "B",
+        "text": "Scattered necrotic fibers with very little inflammation"
+      },
+      {
+        "id": "C",
+        "text": "Perifascicular atrophy with perivascular inflammation"
+      },
+      {
+        "id": "D",
+        "text": "Rimmed vacuoles and inclusions in atrophic fibers"
+      },
+      {
+        "id": "E",
+        "text": "Fiber size variation with fibrofatty tissue replacement"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Recognize dermatomyositis and its characteristic muscle biopsy: perifascicular atrophy caused by complement-mediated injury to small vessels.",
+      "correct": "Symmetric proximal weakness with a high creatine kinase, a heliotrope rash (violet, swollen upper eyelids) and Gottron papules over the knuckles is dermatomyositis. It is a microangiopathy: antibodies and complement (membrane attack complex) injure endomysial capillaries, with CD4+ T cells, B cells and plasmacytoid dendritic cells gathered around vessels in the perimysium. The fibers at the edge of each fascicle, farthest from the blood supply, are starved and shrink, producing perifascicular atrophy, the hallmark finding. Dermatomyositis in adults is associated with internal cancer (notably ovarian, lung and gastrointestinal), so age-appropriate cancer screening is part of the workup.",
+      "distractors": {
+        "A": "Endomysial CD8+ T cells invading non-necrotic fibers is the pattern classically described for polymyositis, a cell-mediated disease with the same proximal weakness but no skin findings. This patient's heliotrope rash and Gottron papules define dermatomyositis.",
+        "B": "Necrotic fibers with little inflammation describe immune-mediated necrotizing myopathy, for example with anti-HMG-CoA reductase antibodies after statin use, or toxic myopathy. It has no characteristic rash, and she takes no statin.",
+        "D": "Rimmed vacuoles with inclusions are the hallmark of inclusion body myositis, a slowly progressive myopathy of older adults with early weakness of finger flexors and quadriceps, often asymmetric, and no rash.",
+        "E": "Fiber size variation with fibrofatty replacement and absent dystrophin describes a muscular dystrophy such as Duchenne, which begins in childhood and is not inflammatory."
+      },
+      "pearl": "Dermatomyositis is a disease of the small vessels: perifascicular atrophy on biopsy, heliotrope rash and Gottron papules on the skin, and a search for occult cancer.",
+      "highYield": [
+        "Dermatomyositis biopsy -> perifascicular atrophy with perimysial, perivascular CD4+ T cells and B cells (complement-mediated capillary injury).",
+        "Polymyositis -> endomysial CD8+ T cells invading fibers; inclusion body myositis -> rimmed vacuoles, finger flexor and quadriceps weakness.",
+        "Dermatomyositis skin: heliotrope rash, Gottron papules, shawl sign; adult cases warrant cancer screening (ovary, lung, GI).",
+        "Myositis antibodies: anti-Jo-1 (with interstitial lung disease, mechanic's hands), anti-Mi-2 (classic dermatomyositis skin disease).",
+        "Inflammatory myopathy: proximal weakness, normal reflexes and sensation; first-line therapy is glucocorticoids."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Dermato = the edge; poly = the inside",
+        "meaning": "In dermatomyositis the attack is on vessels, so damage shows at the edge of each fascicle (perifascicular atrophy). In polymyositis CD8+ T cells go inside the fascicle and attack fibers directly (endomysial)."
+      }
+    },
+    "refs": [
+      "Review: inflammatory myopathies and their muscle biopsy patterns"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-008",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "biochem-genetics",
+    "topic": "Duchenne muscular dystrophy: frameshift deletion",
+    "difficulty": 2,
+    "tags": [
+      "muscular-dystrophy",
+      "x-linked",
+      "mutations"
+    ],
+    "stem": "A 5-year-old boy is brought to the office because he falls often, has trouble climbing stairs and cannot keep up with other children when running. He walked at 18 months. His mother's brother used a wheelchair from age 11 and died at 19 years of age.\n\nHe has a waddling gait and enlarged, firm calves. To stand up from the floor he rolls onto his hands and knees and pushes on his thighs with his hands. Serum creatine kinase is 18,000 U/L (normal under 200). Genetic testing confirms a deletion in the DMD gene on the X chromosome.",
+    "lead": "Which of the following best describes this patient's mutation and its effect?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "In-frame deletion producing a shorter, partly functional protein"
+      },
+      {
+        "id": "B",
+        "text": "Frameshift deletion producing an early stop and absent protein"
+      },
+      {
+        "id": "C",
+        "text": "Trinucleotide repeat expansion in an untranslated region"
+      },
+      {
+        "id": "D",
+        "text": "Missense mutation producing a gain of channel function"
+      },
+      {
+        "id": "E",
+        "text": "Homozygous deletion of the survival motor neuron gene"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Know that Duchenne muscular dystrophy usually results from frameshift deletions in the dystrophin gene that abolish dystrophin, whereas in-frame deletions cause the milder Becker form.",
+      "correct": "Early childhood onset of proximal weakness, a Gowers sign (pushing on the thighs to stand), calf pseudohypertrophy, a very high creatine kinase, an affected maternal uncle (X-linked recessive inheritance) and death of the uncle by about age 20 indicate Duchenne muscular dystrophy. The dystrophin gene is the largest human gene, so deletions are common. In Duchenne, the deletion removes a number of nucleotides that is not a multiple of three, shifting the reading frame and creating a premature stop codon; the transcript is degraded and essentially no dystrophin is made. Without dystrophin, the link between the actin cytoskeleton and the extracellular matrix fails, the sarcolemma tears with contraction, and fibers die and are replaced by fat and fibrous tissue.",
+      "distractors": {
+        "A": "An in-frame deletion keeps the reading frame, so a shorter, partly functional dystrophin is made. This causes Becker muscular dystrophy, which begins later (often in adolescence) and progresses more slowly; affected men often walk into adulthood.",
+        "C": "A trinucleotide (CTG) repeat expansion in the untranslated region of DMPK causes myotonic dystrophy type 1, with myotonia, distal weakness, cataracts, frontal balding and cardiac conduction disease, not calf pseudohypertrophy in a young boy.",
+        "D": "Gain-of-function channel mutations cause channelopathies such as malignant hyperthermia susceptibility (RYR1) or periodic paralysis. They cause episodic symptoms, not progressive childhood weakness with a very high creatine kinase.",
+        "E": "Homozygous deletion of SMN1 causes spinal muscular atrophy, a disease of anterior horn cells with hypotonia, absent reflexes and tongue fasciculations. It is autosomal recessive, and creatine kinase is normal or only mildly raised."
+      },
+      "pearl": "Duchenne = frameshift, no dystrophin, wheelchair by early adolescence; Becker = in-frame, some dystrophin, later and milder course.",
+      "highYield": [
+        "Duchenne muscular dystrophy: frameshift deletion in dystrophin -> premature stop -> no dystrophin.",
+        "Becker muscular dystrophy: in-frame deletion -> shortened, partly functional dystrophin -> later onset, slower course.",
+        "Both are X-linked recessive; signs include Gowers sign, calf pseudohypertrophy and very high creatine kinase.",
+        "Dystrophin anchors actin to the dystroglycan complex and extracellular matrix; without it the sarcolemma tears.",
+        "Leading causes of death in Duchenne: dilated cardiomyopathy and respiratory failure."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Becker is Better; Duchenne Destroys the frame",
+        "meaning": "Becker keeps the reading frame, so some dystrophin is made and the disease is better (milder, later). Duchenne destroys the reading frame, so dystrophin is absent and disease is early and severe."
+      }
+    },
+    "refs": [
+      "Review: dystrophin mutations, the reading frame rule and Duchenne versus Becker muscular dystrophy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-009",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "pharmacology",
+    "topic": "Teriparatide: intermittent PTH receptor activation",
+    "difficulty": 3,
+    "tags": [
+      "osteoporosis",
+      "bone-anabolic",
+      "parathyroid-hormone"
+    ],
+    "stem": "A 71-year-old woman comes to the office for follow-up of osteoporosis. She has taken alendronate for 5 years but sustained two new vertebral compression fractures in the past year. Dual-energy x-ray absorptiometry shows a T-score of -3.4 at the lumbar spine. Serum calcium, alkaline phosphatase, 25-hydroxyvitamin D and creatinine are normal.\n\nAlendronate is stopped. She is taught to give herself a subcutaneous injection once daily of a drug that builds new bone, which will be continued for up to 2 years and then followed by an antiresorptive drug.",
+    "lead": "The new drug most likely increases bone mass by which of the following mechanisms?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Binding RANK ligand to prevent osteoclast formation"
+      },
+      {
+        "id": "B",
+        "text": "Activation of calcitonin receptors on osteoclasts"
+      },
+      {
+        "id": "C",
+        "text": "Inhibition of farnesyl pyrophosphate synthase in osteoclasts"
+      },
+      {
+        "id": "D",
+        "text": "Estrogen receptor agonism in bone with antagonism in breast"
+      },
+      {
+        "id": "E",
+        "text": "Intermittent activation of parathyroid hormone receptors"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Identify teriparatide (a recombinant PTH fragment) as a daily subcutaneous bone-forming drug that works through intermittent PTH receptor stimulation of osteoblasts.",
+      "correct": "This patient has severe osteoporosis with fractures despite a bisphosphonate, a typical indication for an anabolic (bone-forming) drug. A once-daily self-injected subcutaneous drug used for a limited course and then followed by an antiresorptive is teriparatide, recombinant PTH 1-34 (abaloparatide, a PTHrP analog acting on the same PTH1 receptor, is used the same way). Continuous high PTH, as in hyperparathyroidism, increases osteoclast activity through RANK ligand and causes net bone loss. A brief daily pulse of PTH receptor activation instead stimulates osteoblast differentiation and survival more than it stimulates resorption, so bone formation exceeds resorption and bone mass and strength increase. It is avoided in patients at increased risk of osteosarcoma, such as those with Paget disease of bone, prior skeletal radiation or open epiphyses, because high doses caused osteosarcoma in rats.",
+      "distractors": {
+        "A": "Binding RANK ligand describes denosumab, a monoclonal antibody given subcutaneously every 6 months. It is a potent antiresorptive, not a bone-forming drug, and is not injected daily.",
+        "B": "Calcitonin acts on calcitonin receptors to inhibit osteoclasts briefly. It is a weak antiresorptive given by nasal spray or injection, sometimes used for pain from acute vertebral fractures, and does not build bone.",
+        "C": "Inhibition of farnesyl pyrophosphate synthase is how nitrogen-containing bisphosphonates (alendronate, zoledronic acid) inhibit osteoclasts. She has just stopped one because it failed, and they are antiresorptive, not anabolic.",
+        "D": "Estrogen agonism in bone with antagonism in breast describes raloxifene, a selective estrogen receptor modulator taken by mouth. It reduces vertebral fractures modestly by slowing resorption and raises the risk of venous thromboembolism."
+      },
+      "pearl": "PTH pulses build bone, continuous PTH destroys it: daily teriparatide or abaloparatide is anabolic, whereas hyperparathyroidism causes bone loss.",
+      "highYield": [
+        "Teriparatide (PTH 1-34) and abaloparatide (PTHrP analog): daily subcutaneous, intermittent PTH1 receptor activation -> more osteoblast activity -> bone formation.",
+        "Anabolic drugs are used for a limited course in very high fracture risk and are followed by an antiresorptive to keep the gain.",
+        "Avoid teriparatide with Paget disease, prior skeletal radiation, open epiphyses or unexplained high alkaline phosphatase (osteosarcoma concern).",
+        "Antiresorptives: bisphosphonates (farnesyl pyrophosphate synthase), denosumab (anti-RANKL), raloxifene (SERM), calcitonin.",
+        "Romosozumab, a monthly anti-sclerostin antibody, is another anabolic drug; it both increases formation and decreases resorption."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Pulse builds, flood breaks",
+        "meaning": "A short daily pulse of PTH receptor activation (teriparatide) builds bone. A constant flood of PTH (hyperparathyroidism) breaks bone down through osteoclasts."
+      }
+    },
+    "glossary": [
+      {
+        "term": "Dual-energy x-ray absorptiometry",
+        "plain": "DXA scan: the standard low-dose x-ray test that measures bone mineral density."
+      }
+    ],
+    "refs": [
+      "Review: anabolic versus antiresorptive drugs for osteoporosis"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-010",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "pathology",
+    "topic": "Paget disease of bone: mosaic lamellar bone",
+    "difficulty": 2,
+    "tags": [
+      "metabolic-bone-disease",
+      "bone-histology"
+    ],
+    "stem": "A 68-year-old man comes to the office because of a deep, aching pain in his right thigh for 1 year. The pain is worse at night. He has also noticed that his hats have become tight and that his hearing has worsened over the past 2 years.\n\nThe right femur is bowed laterally, and the skin over the thigh is warm. Hearing is reduced on both sides.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Calcium",
+          "9.4 mg/dL (2.35 mmol/L)"
+        ],
+        [
+          "Phosphorus",
+          "3.6 mg/dL"
+        ],
+        [
+          "Alkaline phosphatase",
+          "610 U/L (normal 40-120)"
+        ],
+        [
+          "Parathyroid hormone",
+          "Normal"
+        ]
+      ]
+    },
+    "lead": "A biopsy of the affected femur is most likely to show which of the following?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Curved trabeculae of woven bone within fibrous tissue"
+      },
+      {
+        "id": "B",
+        "text": "Wide, unmineralized osteoid seams covering trabeculae"
+      },
+      {
+        "id": "C",
+        "text": "Thin, sparse trabeculae that are normally mineralized"
+      },
+      {
+        "id": "D",
+        "text": "Mosaic lamellar bone with irregular cement lines"
+      },
+      {
+        "id": "E",
+        "text": "Retained cores of calcified cartilage within trabeculae"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Recognize Paget disease of bone and its histologic hallmark, a mosaic pattern of lamellar bone produced by chaotic remodeling.",
+      "correct": "An older man with bone pain, a bowed and warm femur, an enlarging skull (hats too tight) and hearing loss, with a markedly raised alkaline phosphatase but normal calcium, phosphorus and PTH, has Paget disease of bone (osteitis deformans). It begins with excessive resorption by abnormally large osteoclasts, followed by disorganized, rapid new bone formation, and finally a burned-out sclerotic phase. Repeated cycles of resorption and formation leave patches of lamellar bone separated by prominent, irregular cement lines, like a jigsaw puzzle: the mosaic pattern. The new bone is thick but weak, so it bows and fractures. Increased vascularity makes the skin warm and, when extensive, can cause high-output heart failure; enlarged skull bones compress cranial nerve VIII; and osteosarcoma is a rare late complication.",
+      "distractors": {
+        "A": "Curved trabeculae of woven bone within fibrous tissue (likened to Chinese letters) are the pattern of fibrous dysplasia, which usually begins in childhood or young adulthood and may occur with cafe-au-lait spots and precocious puberty in McCune-Albright syndrome.",
+        "B": "Wide unmineralized osteoid seams are the hallmark of osteomalacia, caused by vitamin D deficiency or low phosphate. Calcium and phosphorus would be low or low-normal and PTH high.",
+        "C": "Thin, sparse but normally mineralized trabeculae describe osteoporosis. Osteoporosis does not raise the alkaline phosphatase, enlarge the skull or bow long bones.",
+        "E": "Retained cores of calcified cartilage within bone are found in osteopetrosis, where defective osteoclasts (for example, carbonic anhydrase II deficiency) cannot resorb bone. It presents in childhood with dense, brittle bones and marrow failure."
+      },
+      "pearl": "Isolated very high alkaline phosphatase with normal calcium and phosphorus in an older adult with bone pain, bowing or skull enlargement is Paget disease; biopsy shows mosaic lamellar bone.",
+      "highYield": [
+        "Paget disease of bone -> mosaic pattern of lamellar bone with irregular cement lines.",
+        "Labs: isolated high alkaline phosphatase; calcium, phosphorus and PTH normal.",
+        "Phases: osteoclastic (lytic) -> mixed -> osteoblastic (sclerotic), with very large multinucleated osteoclasts early.",
+        "Complications: hearing loss, high-output heart failure, fractures, secondary osteoarthritis and rare osteosarcoma.",
+        "Treatment of symptomatic disease is a bisphosphonate, which suppresses the overactive osteoclasts."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A jigsaw puzzle glued with crooked cement",
+        "meaning": "Picture the bone as a jigsaw puzzle pieced together in a hurry: many small pieces of lamellar bone held by thick, crooked lines of cement. That is the mosaic pattern of Paget disease."
+      }
+    },
+    "refs": [
+      "Review: Paget disease of bone and the histology of metabolic bone diseases"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-011",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "biochem-genetics",
+    "topic": "Osteogenesis imperfecta: type I collagen defect",
+    "difficulty": 1,
+    "tags": [
+      "collagen",
+      "connective-tissue",
+      "fractures"
+    ],
+    "stem": "A 4-year-old boy is brought to the emergency department after he fell from a standing height while playing and now has pain and deformity of his left forearm. Radiographs show a midshaft fracture of the radius and ulna and evidence of two older, healed fractures of the right tibia. His father had several fractures in childhood and began to lose his hearing at age 30.\n\nThe boy's sclerae are distinctly blue-gray. His teeth are grayish-brown and translucent, and his joints are hypermobile. The parents' account is consistent and the child interacts comfortably with them.",
+    "lead": "A mutation in a gene encoding which of the following proteins most likely explains this patient's condition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Type I collagen"
+      },
+      {
+        "id": "B",
+        "text": "Type III collagen"
+      },
+      {
+        "id": "C",
+        "text": "Type IV collagen"
+      },
+      {
+        "id": "D",
+        "text": "Fibrillin-1"
+      },
+      {
+        "id": "E",
+        "text": "Elastin"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Recognize osteogenesis imperfecta (fractures with minimal trauma, blue sclerae, dentinogenesis imperfecta, hearing loss) as a defect of type I collagen.",
+      "correct": "Repeated fractures from minor falls, blue sclerae, abnormal translucent teeth (dentinogenesis imperfecta), joint laxity and a father with childhood fractures and early hearing loss point to osteogenesis imperfecta. Most cases are autosomal dominant mutations in COL1A1 or COL1A2, the genes for the two chains of type I collagen, the main collagen of bone, sclera, dentin, tendon and the ossicles. Some mutations reduce the amount of normal collagen; others substitute glycine (which must occupy every third position of the triple helix) and act as dominant negatives by disrupting helices that include normal chains. The thin sclera lets the underlying choroid show through as blue.",
+      "distractors": {
+        "B": "Type III collagen defects (COL3A1) cause vascular Ehlers-Danlos syndrome, with thin translucent skin, easy bruising and rupture of arteries, bowel or uterus, not repeated fractures and blue sclerae.",
+        "C": "Type IV collagen forms basement membranes. Its defects cause Alport syndrome (hematuria, sensorineural hearing loss and eye lens abnormalities), and autoantibodies to it cause anti-GBM disease. Bones are not fragile.",
+        "D": "Fibrillin-1 mutations cause Marfan syndrome: tall stature, long limbs, lens dislocation upward and aortic root dilation. Bones are not fragile in the way described here.",
+        "E": "Elastin gene deletion occurs in Williams syndrome (supravalvular aortic stenosis, elfin facies, hypercalcemia), and elastin is broken down in emphysema. Neither causes fractures with blue sclerae."
+      },
+      "pearl": "Fractures with minor trauma plus blue sclerae, abnormal teeth or early hearing loss suggests osteogenesis imperfecta (type I collagen); always also evaluate carefully for child abuse.",
+      "highYield": [
+        "Osteogenesis imperfecta: COL1A1 or COL1A2 mutation -> defective or reduced type I collagen; usually autosomal dominant.",
+        "Features: fragile bones, blue sclerae, dentinogenesis imperfecta, hearing loss from early adulthood (often conductive, from abnormal ossicles), joint laxity.",
+        "Glycine is every third residue of the collagen helix; glycine substitutions disrupt the triple helix and act as dominant negatives.",
+        "Differential of multiple fractures of different ages in a child: child abuse; distinguish by the history, sclerae, teeth and family history.",
+        "Type III collagen -> vascular Ehlers-Danlos; type IV -> Alport syndrome; fibrillin-1 -> Marfan syndrome."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Osteogenesis Imperfecta = collagen type I",
+        "meaning": "The letter I in osteogenesis Imperfecta points to collagen type I, the collagen of bone, sclera, teeth and the middle-ear bones: the four structures that fail in this disease."
+      }
+    },
+    "refs": [
+      "Review: collagen types, collagen synthesis and the diseases of each type"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-012",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "anatomy",
+    "topic": "Common fibular nerve injury at the fibular neck",
+    "difficulty": 1,
+    "tags": [
+      "lower-limb",
+      "peripheral-nerve",
+      "foot-drop"
+    ],
+    "stem": "A 29-year-old woman comes to the emergency department after a car bumper struck the outside of her right knee while she was crossing a parking lot. She cannot lift the front of her right foot, and her toes catch on the ground when she walks.\n\nThere is bruising over the lateral aspect of the knee. Dorsiflexion of the right ankle and toes and eversion of the foot are weak. Plantar flexion and inversion with the foot plantar flexed are normal. Sensation is decreased over the lateral leg and the dorsum of the foot, including the web space between the first and second toes. The ankle reflex is normal. Radiographs show a fracture of the neck of the fibula.",
+    "lead": "Which of the following nerves is most likely injured?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Deep fibular nerve"
+      },
+      {
+        "id": "B",
+        "text": "Femoral nerve"
+      },
+      {
+        "id": "C",
+        "text": "Common fibular nerve"
+      },
+      {
+        "id": "D",
+        "text": "Superficial fibular nerve"
+      },
+      {
+        "id": "E",
+        "text": "Tibial nerve"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Localize foot drop with weak eversion and sensory loss over the lateral leg and dorsum of the foot to the common fibular (peroneal) nerve at the fibular neck.",
+      "correct": "The common fibular nerve winds around the neck of the fibula just under the skin, where it is easily injured by a blow, a fibular neck fracture, a tight cast or prolonged leg crossing. It divides into the deep fibular nerve (anterior compartment: dorsiflexors of the ankle and toes; sensation to the first web space) and the superficial fibular nerve (lateral compartment: evertors; sensation to the lower lateral leg and most of the dorsum of the foot). This patient has loss of both branches: foot drop with a high-stepping or slapping gait, weak eversion, and sensory loss over the lateral leg, the dorsum of the foot and the first web space. The normal plantar flexion, inversion and ankle reflex show that the tibial nerve is intact.",
+      "distractors": {
+        "A": "Injury to the deep fibular nerve alone causes foot drop with sensory loss limited to the first web space. Eversion and sensation over the lateral leg and most of the dorsum of the foot would be preserved.",
+        "B": "The femoral nerve supplies the quadriceps and gives the patellar reflex and sensation to the anterior thigh and medial leg (saphenous nerve). It does not control the ankle.",
+        "D": "Injury to the superficial fibular nerve alone weakens eversion and causes numbness of the lateral leg and dorsum of the foot, but dorsiflexion would be preserved, so there would be no foot drop.",
+        "E": "The tibial nerve supplies the plantar flexors and invertors of the foot and sensation to the sole and gives the ankle reflex. Injury causes inability to stand on the toes, not foot drop."
+      },
+      "pearl": "Foot drop plus weak eversion and numbness of the lateral leg and dorsum of the foot localizes to the common fibular nerve at the fibular neck.",
+      "highYield": [
+        "Common fibular (peroneal) nerve injury at the fibular neck -> foot drop, weak eversion, numb lateral leg and dorsum of foot.",
+        "Deep fibular nerve -> dorsiflexion and first web space sensation; superficial fibular nerve -> eversion and dorsum of foot sensation.",
+        "Tibial nerve -> plantar flexion, inversion, sole sensation and the ankle reflex.",
+        "Common causes: fibular neck fracture, lateral knee blow, tight cast, prolonged leg crossing or squatting.",
+        "L5 radiculopathy also causes foot drop but weakens inversion and hip abduction as well, because those muscles share the L5 root."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Fibular lifts and turns out; tibial points and turns in",
+        "meaning": "The fibular nerves lift the foot (dorsiflexion) and turn it out (eversion), so injury gives foot drop. The tibial nerve points the foot down (plantar flexion) and turns it in (inversion), so injury takes away standing on tiptoe."
+      }
+    },
+    "refs": [
+      "Review: nerves of the leg and foot drop localization"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-013",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "anatomy",
+    "topic": "Radial nerve injury in the spiral groove",
+    "difficulty": 2,
+    "tags": [
+      "upper-limb",
+      "peripheral-nerve",
+      "humerus-fracture"
+    ],
+    "stem": "A 42-year-old man comes to the emergency department after falling from a ladder onto his outstretched right arm. Radiographs show a displaced spiral fracture of the middle third of the right humeral shaft.\n\nHe cannot extend his right wrist or the metacarpophalangeal joints of his fingers, and his wrist hangs in flexion when the forearm is held horizontal and palm down. Elbow extension against resistance is strong. The interphalangeal joints extend when the metacarpophalangeal joints are held straight. Sensation is decreased over a small area of the back of the hand between the thumb and index finger.",
+    "lead": "At which of the following sites is the injured nerve most likely damaged?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Axilla, near the lower border of the posterior axillary wall"
+      },
+      {
+        "id": "B",
+        "text": "Spiral groove on the posterior surface of the humerus"
+      },
+      {
+        "id": "C",
+        "text": "Supinator canal, just distal to the lateral epicondyle"
+      },
+      {
+        "id": "D",
+        "text": "Groove behind the medial epicondyle of the humerus"
+      },
+      {
+        "id": "E",
+        "text": "Carpal tunnel beneath the flexor retinaculum"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Localize wrist drop with spared triceps and dorsal hand sensory loss to the radial nerve in the spiral groove, the classic injury with a midshaft humeral fracture.",
+      "correct": "Wrist drop with inability to extend the fingers at the metacarpophalangeal joints and numbness over the first dorsal web space is radial nerve palsy. The radial nerve runs in the spiral (radial) groove on the back of the middle humerus, directly against the bone, so a midshaft or spiral humeral fracture can stretch or trap it. The branches to the triceps usually leave the nerve before it enters the groove, so elbow extension is spared, as here. Interphalangeal extension is preserved because it is mainly done by the interossei and lumbricals (ulnar and median nerves). Most radial nerve palsies from closed humeral fractures recover on their own.",
+      "distractors": {
+        "A": "Injury in the axilla, for example from improperly used crutches, damages the radial nerve before the triceps branches leave it, so elbow extension would also be weak.",
+        "C": "Compression in the supinator canal injures the posterior interosseous nerve, a purely motor branch. It causes finger drop, but wrist extension is partly preserved with radial deviation (extensor carpi radialis longus is spared), and there is no sensory loss.",
+        "D": "Injury behind the medial epicondyle affects the ulnar nerve: weakness of the intrinsic hand muscles, a claw-like hand and numbness of the little finger and the ulnar half of the ring finger. Wrist extension is normal.",
+        "E": "Compression in the carpal tunnel affects the median nerve: numbness of the thumb, index and middle fingers on the palm side and thenar weakness. It does not cause wrist drop."
+      },
+      "pearl": "Midshaft humeral fracture with wrist drop, spared triceps and a numb first dorsal web space is radial nerve injury in the spiral groove.",
+      "highYield": [
+        "Midshaft humeral fracture -> radial nerve in the spiral groove -> wrist drop, triceps usually spared.",
+        "Axillary radial injury (crutches) also weakens the triceps; posterior interosseous nerve injury spares sensation and partly spares wrist extension.",
+        "Radial nerve sensory territory: back of the hand over the first dorsal web space and back of the thumb.",
+        "Supracondylar humeral fracture -> median nerve (anterior interosseous) and brachial artery; medial epicondyle fracture -> ulnar nerve.",
+        "Surgical neck fracture of the humerus -> axillary nerve (deltoid and the 'regimental badge' patch of skin)."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Higher lesion, more lost",
+        "meaning": "Move up the radial nerve: posterior interosseous nerve (finger drop, no numbness) -> spiral groove (wrist drop plus numbness, triceps spared) -> axilla (all of that plus a weak triceps). Each higher site adds one more loss."
+      }
+    },
+    "refs": [
+      "Review: course of the radial nerve and nerve injuries with humeral fractures"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-014",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "anatomy",
+    "topic": "Long thoracic nerve injury: winged scapula",
+    "difficulty": 1,
+    "tags": [
+      "upper-limb",
+      "peripheral-nerve",
+      "surgical-complication"
+    ],
+    "stem": "A 47-year-old woman comes to the office because of difficulty reaching to a high shelf with her right arm for 3 weeks. Four weeks ago she had a right modified radical mastectomy with axillary lymph node dissection for breast cancer. Her surgical wound has healed well.\n\nWhen she pushes with both hands against a wall, the medial border and inferior angle of the right scapula lift away from the chest wall. She has difficulty raising the right arm above the horizontal. Strength of shoulder abduction to 90 degrees, elbow flexion and grip is normal. Sensation is normal except for numbness of the skin of the upper inner arm.",
+    "lead": "Weakness of which of the following muscles most likely explains this patient's scapular finding?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Latissimus dorsi"
+      },
+      {
+        "id": "B",
+        "text": "Rhomboid major"
+      },
+      {
+        "id": "C",
+        "text": "Teres major"
+      },
+      {
+        "id": "D",
+        "text": "Trapezius"
+      },
+      {
+        "id": "E",
+        "text": "Serratus anterior"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Recognize medial winging of the scapula after axillary surgery as paralysis of the serratus anterior from injury to the long thoracic nerve.",
+      "correct": "The long thoracic nerve (C5-C7) runs down the outer surface of the serratus anterior on the medial wall of the axilla, where it can be injured during axillary lymph node dissection. The serratus anterior holds the scapula against the chest wall and rotates it upward. When it is paralyzed, pushing against a wall makes the medial border and inferior angle of the scapula stick out (medial winging), and the arm cannot be raised above the horizontal because the scapula no longer rotates upward. The numbness of the upper inner arm is from the intercostobrachial nerve, which is often cut in the same operation.",
+      "distractors": {
+        "A": "The latissimus dorsi (thoracodorsal nerve) can also be injured in axillary dissection, causing weak extension, adduction and internal rotation of the arm. It does not cause winging of the scapula.",
+        "B": "The rhomboids (dorsal scapular nerve) retract the scapula; their paralysis causes only mild winging and weak scapular retraction. The dorsal scapular nerve lies far from the axillary dissection field.",
+        "C": "The teres major (lower subscapular nerve) adducts and internally rotates the arm. Its weakness does not lift the scapula off the chest wall.",
+        "D": "Trapezius weakness (spinal accessory nerve, often after posterior triangle neck surgery) causes a drooping shoulder, weak shoulder shrug and lateral winging that is most obvious on arm abduction, not on pushing against a wall."
+      },
+      "pearl": "Medial scapular winging on wall push after mastectomy with axillary dissection means long thoracic nerve injury and a paralyzed serratus anterior.",
+      "highYield": [
+        "Long thoracic nerve (C5-C7) -> serratus anterior -> medial winging of the scapula and difficulty raising the arm above horizontal.",
+        "Classic causes: axillary lymph node dissection, chest tube placement, heavy backpacks, blunt trauma to the lateral chest.",
+        "Spinal accessory nerve injury -> trapezius weakness -> shoulder droop, weak shrug and lateral winging.",
+        "Arm abduction: supraspinatus (first 15 degrees), deltoid (15-90 degrees), trapezius and serratus anterior (above 90 degrees).",
+        "Thoracodorsal nerve -> latissimus dorsi; intercostobrachial nerve injury -> numb upper medial arm after axillary surgery."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The boxer loses his punch",
+        "meaning": "Serratus anterior is the muscle that pushes the scapula forward when you throw a punch. Without it, a push against a wall drives the scapula backward so it sticks out like a wing."
+      }
+    },
+    "refs": [
+      "Review: nerves at risk in axillary surgery and causes of scapular winging"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-015",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "pharmacology",
+    "topic": "Metastatic melanoma: BRAF V600E and the MAP kinase pathway",
+    "difficulty": 2,
+    "tags": [
+      "melanoma",
+      "targeted-therapy",
+      "kinase-inhibitors"
+    ],
+    "stem": "A 38-year-old man comes to the office because a mole on his upper back has grown and darkened over 6 months. It is a 1.4-cm asymmetric lesion with irregular, notched borders and areas of black, brown and pink. Excisional biopsy shows invasive malignant melanoma. CT scan shows multiple metastases in the liver.\n\nSequencing of the tumor shows a substitution of glutamic acid for valine at codon 600 of a serine/threonine kinase. He is started on two oral drugs: an inhibitor of the mutant kinase and an inhibitor of the kinase it normally activates.",
+    "lead": "These drugs inhibit kinases in which of the following signaling pathways?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "RAS-RAF-MEK-ERK pathway"
+      },
+      {
+        "id": "B",
+        "text": "JAK-STAT pathway"
+      },
+      {
+        "id": "C",
+        "text": "PI3K-AKT-mTOR pathway"
+      },
+      {
+        "id": "D",
+        "text": "Wnt-beta-catenin pathway"
+      },
+      {
+        "id": "E",
+        "text": "Hedgehog-Smoothened pathway"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Know that BRAF V600E, present in about half of cutaneous melanomas, activates the MAP kinase pathway and is treated with a combination of BRAF and MEK inhibitors.",
+      "correct": "The lesion shows the warning signs of melanoma (asymmetry, irregular border, varied color, diameter over 6 mm and recent change), and the patient has liver metastases. The mutation described, valine to glutamic acid at codon 600 (V600E), is in BRAF, a serine/threonine kinase. BRAF is a RAF kinase in the RAS-RAF-MEK-ERK (mitogen-activated protein kinase) pathway; V600E makes it constantly active, driving ERK signaling and cell proliferation without growth factor input. BRAF inhibitors (vemurafenib, dabrafenib, encorafenib) are combined with MEK inhibitors (trametinib, cobimetinib, binimetinib) because blocking two steps of the same pathway gives longer responses and reduces the cutaneous squamous cell cancers that BRAF inhibitors alone can cause through paradoxical pathway activation in wild-type cells.",
+      "distractors": {
+        "B": "The JAK-STAT pathway carries signals from cytokine and growth hormone receptors. JAK2 V617F drives myeloproliferative neoplasms and is targeted by ruxolitinib; it is not the melanoma driver described here.",
+        "C": "The PI3K-AKT-mTOR pathway is activated by PTEN loss and PIK3CA mutations and is targeted by drugs such as everolimus. BRAF is not part of this pathway.",
+        "D": "The Wnt-beta-catenin pathway is driven by APC loss in colorectal cancer and by beta-catenin mutations in some liver and other tumors. It contains no serine/threonine kinase mutated at codon 600.",
+        "E": "The Hedgehog pathway (PTCH1 loss, SMO activation) drives basal cell carcinoma and medulloblastoma and is targeted by Smoothened inhibitors such as vismodegib."
+      },
+      "pearl": "BRAF V600E melanoma: block BRAF and MEK together, two steps of the same MAP kinase pathway.",
+      "highYield": [
+        "BRAF V600E -> constant activation of RAS-RAF-MEK-ERK (MAP kinase) signaling; found in about half of cutaneous melanomas.",
+        "Treatment pairs a BRAF inhibitor (vemurafenib, dabrafenib) with a MEK inhibitor (trametinib, cobimetinib).",
+        "BRAF inhibitors alone can cause cutaneous squamous cell carcinomas by paradoxical MAP kinase activation in wild-type cells.",
+        "Immune checkpoint inhibitors (anti-PD-1, anti-CTLA-4) are the other main treatment for metastatic melanoma.",
+        "Most important prognostic factor in localized melanoma: Breslow thickness (depth of invasion)."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "ABCDE",
+        "meaning": [
+          "Asymmetry",
+          "Border irregularity",
+          "Color variation",
+          "Diameter over 6 mm",
+          "Evolution (change over time)"
+        ],
+        "note": "Warning signs of melanoma in a pigmented lesion; this patient's lesion shows all five."
+      }
+    },
+    "refs": [
+      "Review: melanoma warning signs, BRAF mutation and targeted therapy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-016",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "pathology",
+    "topic": "Basal cell carcinoma: peripheral palisading",
+    "difficulty": 1,
+    "tags": [
+      "skin-cancer",
+      "dermatopathology",
+      "uv-exposure"
+    ],
+    "stem": "A 66-year-old man comes to the office because of a slowly growing bump on the side of his nose for 8 months. It occasionally bleeds when he dries his face. He has worked outdoors as a landscaper for 40 years and rarely used sunscreen.\n\nThere is a 7-mm pink, pearly papule with a rolled border, fine branching blood vessels on its surface and a small central crust on the left side of the nose above the ala. There is no cervical or preauricular lymphadenopathy.",
+    "lead": "A biopsy of this lesion is most likely to show which of the following?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Atypical melanocytes in nests with upward spread in the epidermis"
+      },
+      {
+        "id": "B",
+        "text": "Invasive nests of atypical keratinocytes with keratin pearls"
+      },
+      {
+        "id": "C",
+        "text": "Basaloid cells with horn cysts in a plaque raised above the skin"
+      },
+      {
+        "id": "D",
+        "text": "Basaloid nests with peripheral palisading and retraction clefts"
+      },
+      {
+        "id": "E",
+        "text": "Atypical keratinocytes limited to the lower epidermis with parakeratosis"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Recognize basal cell carcinoma (pearly papule with rolled border and telangiectasias on sun-exposed skin) and its histology of basaloid nests with peripheral palisading.",
+      "correct": "A slowly growing, pearly, pink papule with a rolled border, branching surface vessels (telangiectasias) and a central crust or ulcer that bleeds easily, on the nose of a person with decades of sun exposure, is basal cell carcinoma, the most common cancer in humans. Biopsy shows nests of uniform basaloid cells (small, dark, with scant cytoplasm) growing down into the dermis. The cells at the edge of each nest line up in a row like fence posts (peripheral palisading), and the stroma often pulls away from the nests, leaving retraction clefts. Basal cell carcinoma invades locally and can destroy tissue but almost never metastasizes; it is treated by excision, often Mohs surgery on the face. Activating changes of the Hedgehog pathway (most often PTCH1 loss) drive it.",
+      "distractors": {
+        "A": "Atypical melanocytes in nests at the dermal-epidermal junction with upward (pagetoid) spread are the features of melanoma, which is usually a pigmented, irregular lesion rather than a pearly papule.",
+        "B": "Invasive nests of atypical keratinocytes with keratin pearls describe squamous cell carcinoma, which typically appears as a scaly, keratotic or ulcerated nodule, often on the lower lip, ears or backs of the hands, and can metastasize.",
+        "C": "Basaloid cells with horn cysts in a raised, 'stuck-on' plaque describe seborrheic keratosis, a benign, waxy, 'stuck-on' brown plaque in older adults that does not bleed or have a rolled pearly border.",
+        "E": "Atypical keratinocytes confined to the lower epidermis with overlying parakeratosis describe actinic keratosis, a rough, scaly precancerous patch on sun-exposed skin that can progress to squamous cell carcinoma."
+      },
+      "pearl": "Pearly papule with rolled border and telangiectasias on sun-exposed skin is basal cell carcinoma; biopsy shows basaloid nests with peripheral palisading; it rarely metastasizes.",
+      "highYield": [
+        "Basal cell carcinoma histology: basaloid cell nests with peripheral palisading and stromal retraction clefts.",
+        "Clinical: pearly papule, rolled border, telangiectasias, central ulcer ('rodent ulcer'); usually on the upper face.",
+        "Basal cell carcinoma invades locally and almost never metastasizes; Hedgehog pathway (PTCH1) activation drives it.",
+        "Squamous cell carcinoma: keratin pearls, often lower lip and hands, precursor actinic keratosis, can metastasize.",
+        "Advanced basal cell carcinoma can be treated with Smoothened inhibitors such as vismodegib."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A pearl with a picket fence",
+        "meaning": "Outside, the lesion looks like a pearl with a rolled edge. Under the microscope, the cells at the edge of each tumor nest stand in a row like a picket fence: peripheral palisading of basal cell carcinoma."
+      }
+    },
+    "refs": [
+      "Review: clinical and histologic features of basal cell carcinoma, squamous cell carcinoma and their mimics"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-017",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "biochem-genetics",
+    "topic": "Xeroderma pigmentosum: nucleotide excision repair",
+    "difficulty": 2,
+    "tags": [
+      "dna-repair",
+      "skin-cancer",
+      "autosomal-recessive"
+    ],
+    "stem": "A 7-year-old girl is brought to the office because of a nonhealing sore on her lower lip for 2 months. Since infancy she has developed severe, blistering sunburns after only a few minutes outdoors. Her parents are first cousins and are both healthy.\n\nShe has many dark freckles and patches of dry, thin skin on her face, neck and forearms, sparing skin that is usually covered by clothing. Both conjunctivae are red, and she avoids bright light. There is a 6-mm ulcerated, crusted nodule on the lower lip. Biopsy of the nodule shows invasive squamous cell carcinoma.",
+    "lead": "This patient's condition is most likely caused by a defect in which of the following DNA repair mechanisms?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Mismatch repair"
+      },
+      {
+        "id": "B",
+        "text": "Homologous recombination"
+      },
+      {
+        "id": "C",
+        "text": "Nucleotide excision repair"
+      },
+      {
+        "id": "D",
+        "text": "Base excision repair"
+      },
+      {
+        "id": "E",
+        "text": "Nonhomologous end joining"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Recognize xeroderma pigmentosum (extreme sun sensitivity, freckling and skin cancer in childhood) as an autosomal recessive defect in nucleotide excision repair of UV-induced pyrimidine dimers.",
+      "correct": "Ultraviolet B light causes covalent bonds between adjacent pyrimidines on the same DNA strand, mainly thymine dimers. These bulky lesions distort the helix and are removed by nucleotide excision repair: proteins recognize the distortion, an endonuclease cuts the damaged strand on both sides of the dimer, the short oligonucleotide is removed, DNA polymerase fills the gap and DNA ligase seals it. In xeroderma pigmentosum, autosomal recessive mutations (here suggested by consanguineous parents) in one of the XP genes disable this pathway. Children develop severe sunburn, freckling and dry atrophic skin on sun-exposed areas, eye damage with photophobia, and basal cell carcinoma, squamous cell carcinoma and melanoma decades earlier than usual, as in this 7-year-old with a lip squamous cell carcinoma. Strict sun protection is the mainstay.",
+      "distractors": {
+        "A": "Defective mismatch repair (MLH1, MSH2 and related genes) causes Lynch syndrome, with colorectal, endometrial and other cancers in adults and microsatellite instability. It does not cause sun sensitivity.",
+        "B": "Defective homologous recombination (BRCA1, BRCA2) repairs double-strand breaks without error. Its loss causes hereditary breast, ovarian, prostate and pancreatic cancers, not childhood photosensitivity.",
+        "D": "Base excision repair removes single damaged bases (for example, deaminated cytosine) using glycosylases and AP endonuclease. Defects in MUTYH cause a polyposis syndrome of the colon, not xeroderma pigmentosum.",
+        "E": "Nonhomologous end joining joins broken DNA ends without a template. Its defects (for example, in Artemis or DNA ligase IV) cause immunodeficiency with radiation sensitivity, because the same machinery is used in V(D)J recombination."
+      },
+      "pearl": "UV light makes pyrimidine dimers; nucleotide excision repair removes them. Defective nucleotide excision repair (xeroderma pigmentosum) causes skin cancers in childhood.",
+      "highYield": [
+        "Xeroderma pigmentosum: autosomal recessive defect in nucleotide excision repair -> UV-induced thymine dimers persist -> skin cancer in childhood.",
+        "Nucleotide excision repair: endonuclease cuts on both sides of a bulky lesion, then polymerase fills the gap and ligase seals it.",
+        "Mismatch repair defect -> Lynch syndrome (microsatellite instability, colorectal and endometrial cancer).",
+        "Homologous recombination defect -> BRCA1, BRCA2 (and Fanconi anemia); nonhomologous end joining defect -> immunodeficiency.",
+        "Base excision repair uses glycosylases and AP endonuclease for single damaged bases; MUTYH defects cause colonic polyposis."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "XP = eXcision Problem",
+        "meaning": "In xeroderma pigmentosum the cell cannot cut out (excise) the bulky thymine dimers that sunlight creates, so mutations pile up in sun-exposed skin."
+      }
+    },
+    "refs": [
+      "Review: DNA repair pathways and the diseases caused by their defects"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-018",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "biochem-genetics",
+    "topic": "Oculocutaneous albinism: tyrosinase deficiency",
+    "difficulty": 2,
+    "tags": [
+      "pigment-disorders",
+      "melanin",
+      "autosomal-recessive"
+    ],
+    "stem": "A 9-month-old boy is brought to the office for a well-child examination. His parents have darkly pigmented skin and black hair, as do his two older sisters. He was born at term and has grown and developed normally. He has had no serious infections.\n\nHe has very pale pink skin all over his body, white hair and eyelashes, and pale gray-blue irises through which light shines when a penlight is held against the eye. He has a fine, rapid horizontal nystagmus. The rest of the examination is normal. A complete blood count with differential is normal.",
+    "lead": "Compared with normal skin, a skin biopsy from this patient is most likely to show which of the following?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Absence of melanocytes in the basal layer"
+      },
+      {
+        "id": "B",
+        "text": "Normal number of melanocytes with scant melanin"
+      },
+      {
+        "id": "C",
+        "text": "Increased number of melanocytes along the basal layer"
+      },
+      {
+        "id": "D",
+        "text": "Normal number of melanocytes with excess melanin"
+      },
+      {
+        "id": "E",
+        "text": "Giant melanin granules clumped within melanocytes"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Know that in oculocutaneous albinism melanocytes are present in normal numbers but cannot make melanin, most often because of tyrosinase deficiency.",
+      "correct": "Generalized absence of pigment in the skin, hair and eyes from birth, with translucent irises, nystagmus and normal health in an infant of pigmented parents, is oculocutaneous albinism, usually autosomal recessive. In the classic form (type 1), tyrosinase, the copper-containing enzyme that converts tyrosine to DOPA and DOPA to dopaquinone, is absent or defective. Melanocytes migrate from the neural crest normally and are present in normal numbers in the basal layer, but their melanosomes contain little or no melanin. Without melanin, the skin is very sensitive to UV light (high risk of squamous and basal cell carcinoma), and abnormal development of the retina and optic pathways causes reduced vision and nystagmus.",
+      "distractors": {
+        "A": "Absence of melanocytes is seen in vitiligo, in which autoimmune destruction causes well-demarcated depigmented patches in a previously normal person, and in piebaldism (a white forelock and patches from failed melanocyte migration). Neither causes uniform depigmentation of all skin, hair and eyes from birth.",
+        "C": "An increased number of melanocytes along the basal layer is the pattern of a lentigo (for example, a solar lentigo or 'age spot'), a small dark macule.",
+        "D": "Normal melanocyte numbers with increased melanin is the pattern of freckles (ephelides) and melasma, which cause localized darkening, not loss of pigment.",
+        "E": "Giant melanin granules are seen in Chediak-Higashi syndrome (LYST defect), which causes partial albinism with recurrent pyogenic infections, giant granules in neutrophils and peripheral neuropathy. This infant has had no serious infections and a normal blood count."
+      },
+      "pearl": "Albinism: melanocytes present in normal numbers but no melanin (tyrosinase defect). Vitiligo: melanocytes destroyed.",
+      "highYield": [
+        "Oculocutaneous albinism type 1: tyrosinase deficiency -> normal melanocyte number, little or no melanin.",
+        "Tyrosinase (copper-dependent) converts tyrosine to DOPA and on to dopaquinone, the start of melanin synthesis.",
+        "Vitiligo: autoimmune loss of melanocytes; piebaldism: failed migration of melanocytes (white forelock).",
+        "Albinism: high risk of skin cancer, nystagmus and reduced vision from abnormal retinal and optic pathway development.",
+        "Phenylketonuria causes lighter skin and hair because excess phenylalanine inhibits tyrosinase and tyrosine is low."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Albinism: workers present, factory closed",
+        "meaning": "In albinism the melanocytes (the workers) are all at their posts, but the tyrosinase machine is broken, so no melanin is made. In vitiligo the workers themselves are gone."
+      }
+    },
+    "refs": [
+      "Review: melanin synthesis and disorders of pigmentation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-019",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "immunology",
+    "topic": "Pemphigus vulgaris: anti-desmoglein 3",
+    "difficulty": 1,
+    "tags": [
+      "blistering-disease",
+      "autoantibodies",
+      "type-ii-hypersensitivity"
+    ],
+    "stem": "A 45-year-old woman comes to the office because of painful sores in her mouth for 2 months and blisters on her chest and back for 3 weeks. The blisters break easily and leave raw, painful areas that are slow to heal. Eating has become difficult.\n\nThere are multiple erosions on the buccal mucosa and palate. On the chest and back there are a few flaccid blisters and several large, crusted erosions. Gentle sliding pressure on normal-appearing skin next to a lesion causes the top layer of skin to separate.",
+    "lead": "This patient's condition is most likely caused by autoantibodies against which of the following?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "BP180 (type XVII collagen) in hemidesmosomes"
+      },
+      {
+        "id": "B",
+        "text": "Type VII collagen in anchoring fibrils"
+      },
+      {
+        "id": "C",
+        "text": "Epidermal transglutaminase"
+      },
+      {
+        "id": "D",
+        "text": "Laminin-332 in the basement membrane"
+      },
+      {
+        "id": "E",
+        "text": "Desmoglein 3 in desmosomes"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Recognize pemphigus vulgaris (oral erosions, flaccid blisters, positive Nikolsky sign) as IgG autoantibody against desmoglein 3, a desmosomal adhesion protein.",
+      "correct": "Painful oral erosions that come first, followed by flaccid blisters that rupture easily to leave erosions, and a positive Nikolsky sign (the epidermis slides off with lateral pressure) describe pemphigus vulgaris. IgG autoantibodies against desmoglein 3, a cadherin in the desmosomes that hold keratinocytes together, cause loss of cell-to-cell adhesion (acantholysis) just above the basal layer. The basal cells stay attached to the basement membrane like a row of tombstones. Because the split is within the epidermis, the blister roof is thin and flaccid. Direct immunofluorescence shows IgG in a net-like pattern around keratinocytes. It is a type II hypersensitivity reaction and is treated with glucocorticoids and rituximab.",
+      "distractors": {
+        "A": "Antibodies against BP180 (and BP230) in hemidesmosomes cause bullous pemphigoid: tense blisters in older adults, usually sparing the mouth, with a negative Nikolsky sign and linear IgG and C3 along the basement membrane.",
+        "B": "Antibodies against type VII collagen in anchoring fibrils cause epidermolysis bullosa acquisita, with tense blisters at sites of trauma that heal with scarring and milia.",
+        "C": "Antibodies against epidermal transglutaminase (IgA) cause dermatitis herpetiformis, with intensely itchy grouped vesicles on the elbows, knees and buttocks in patients with celiac disease, not oral erosions.",
+        "D": "Antibodies against laminin-332 cause a form of mucous membrane pemphigoid, a subepidermal blistering disease that scars the mucosa of the eyes and mouth. Blisters are tense and the Nikolsky sign on normal skin is not typical."
+      },
+      "pearl": "Mouth erosions first, flaccid blisters and a positive Nikolsky sign: pemphigus vulgaris, IgG against desmoglein 3, with suprabasal acantholysis.",
+      "highYield": [
+        "Pemphigus vulgaris: IgG to desmoglein 3 (often also desmoglein 1) -> suprabasal acantholysis; type II hypersensitivity.",
+        "Clinical: oral erosions often first, flaccid blisters, positive Nikolsky sign; direct immunofluorescence shows a net-like pattern.",
+        "Bullous pemphigoid: BP180 and BP230 in hemidesmosomes -> subepidermal split, tense blisters, mouth usually spared, linear immunofluorescence.",
+        "Dermatitis herpetiformis: IgA to epidermal transglutaminase, granular IgA in dermal papillae, associated with celiac disease.",
+        "Treatment of pemphigus vulgaris: systemic glucocorticoids plus rituximab (anti-CD20)."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Pemphigus splits high; pemphigoid splits deep",
+        "meaning": "Pemphigus vulgaris splits high, inside the epidermis (desmosomes), so the blister roof is thin, breaks easily, and the mouth is involved. Bullous pemphigoid splits deep, below the epidermis (hemidesmosomes), so blisters are tense and the mouth is usually spared."
+      }
+    },
+    "refs": [
+      "Review: autoimmune blistering diseases, their target antigens and immunofluorescence patterns"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-020",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "microbiology",
+    "topic": "Staphylococcal scalded skin syndrome: exfoliative toxin",
+    "difficulty": 2,
+    "tags": [
+      "staphylococcus-aureus",
+      "toxins",
+      "pediatric-dermatology"
+    ],
+    "stem": "A 3-year-old girl is brought to the emergency department because of fever and a painful red rash for 2 days. Five days ago she had a crusted sore at the edge of her nostril. She cries when she is picked up.\n\nTemperature is 38.6°C (101.5°F). There is diffuse, tender redness of the skin that is most intense around the mouth and in the neck, armpit and groin folds. Large, thin-walled, flaccid blisters are present on the trunk, and the skin peels off in sheets with gentle rubbing, leaving moist red areas. The lips have radial crusting, but the inside of the mouth and the conjunctivae are normal. Blood culture is negative.",
+    "lead": "This patient's skin findings are most likely caused by a toxin that cleaves which of the following?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Desmoglein 1"
+      },
+      {
+        "id": "B",
+        "text": "Desmoglein 3"
+      },
+      {
+        "id": "C",
+        "text": "SNARE proteins"
+      },
+      {
+        "id": "D",
+        "text": "Elongation factor 2"
+      },
+      {
+        "id": "E",
+        "text": "28S ribosomal RNA"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Recognize staphylococcal scalded skin syndrome and know that its exfoliative toxins are proteases that cleave desmoglein 1 in the granular layer of the epidermis.",
+      "correct": "A young child with fever, tender redness that starts around the mouth and in skin folds, flaccid blisters, sheet-like peeling with a positive Nikolsky sign and normal mucous membranes, after a localized Staphylococcus aureus infection (here at the nostril), has staphylococcal scalded skin syndrome. Some strains of S. aureus release exfoliative toxins A and B, serine proteases that spread through the blood and cleave desmoglein 1. Desmoglein 1 is the main adhesion protein in the upper epidermis (granular layer) and there is little of it in mucosa, which relies on desmoglein 3, so the split is very superficial and the mouth and eyes are spared. The blisters are sterile, and blood cultures are usually negative in children. Young children are most affected because their immature kidneys clear the toxin slowly.",
+      "distractors": {
+        "B": "Desmoglein 3 is the target of autoantibodies in pemphigus vulgaris, which involves the mouth. Because the toxin spares desmoglein 3, mucosal surfaces stay intact in scalded skin syndrome.",
+        "C": "SNARE proteins are cleaved by botulinum and tetanus toxins, which block release of neurotransmitters and cause flaccid or spastic paralysis, not blistering.",
+        "D": "Elongation factor 2 is inactivated (by ADP-ribosylation, not cleavage) by diphtheria toxin and Pseudomonas exotoxin A, which stop protein synthesis.",
+        "E": "The 28S rRNA of the 60S ribosomal subunit is cleaved by Shiga toxin and Shiga-like toxin, which cause bloody diarrhea and hemolytic uremic syndrome."
+      },
+      "pearl": "Scalded skin syndrome: S. aureus exfoliative toxin cleaves desmoglein 1, so the split is high in the epidermis and the mucosa is spared; toxic epidermal necrolysis involves mucosa and full-thickness necrosis.",
+      "highYield": [
+        "Staphylococcal scalded skin syndrome: exfoliative toxins (serine proteases) cleave desmoglein 1 -> split in the granular layer.",
+        "Mucosa spared (it relies on desmoglein 3); mostly affects infants and young children; blisters are sterile.",
+        "Toxic epidermal necrolysis: usually drug-induced, full-thickness epidermal necrosis, mucosal involvement, mostly adults.",
+        "Bullous impetigo is a localized form of the same exfoliative toxin effect.",
+        "Pemphigus foliaceus: autoantibodies to desmoglein 1 -> same superficial split, no mucosal disease."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Desmoglein 1 rules the skin top; desmoglein 3 rules the mouth",
+        "meaning": "Desmoglein 1 sits high in the epidermis and dominates skin; desmoglein 3 sits low and dominates mucosa. Attack desmoglein 1 alone (scalded skin, pemphigus foliaceus) and the mouth is spared; attack desmoglein 3 (pemphigus vulgaris) and the mouth is involved."
+      }
+    },
+    "refs": [
+      "Review: staphylococcal toxins and blistering disorders with a positive Nikolsky sign"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-021",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "microbiology",
+    "topic": "Sporotrichosis: lymphocutaneous dimorphic fungus",
+    "difficulty": 2,
+    "tags": [
+      "dimorphic-fungi",
+      "skin-infection",
+      "lymphangitic-spread"
+    ],
+    "stem": "A 43-year-old woman comes to the office because of sores on her right hand and arm for 4 weeks. She is an enthusiastic gardener and spends weekends pruning her rose bushes and spreading sphagnum moss. The first lesion was a painless bump on her index finger that slowly ulcerated. Over the next 2 weeks, new painless nodules appeared one after another in a line up the forearm.\n\nShe is afebrile. There is a 1.5-cm ulcerated nodule on the right index finger and four firm, red nodules in a line along the forearm. A biopsy is taken. Culture at 25°C (77°F) grows a mold with thin hyphae; at 37°C (98.6°F), it grows oval and cigar-shaped budding yeasts.",
+    "lead": "Which of the following is the most likely causal organism?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Blastomyces dermatitidis"
+      },
+      {
+        "id": "B",
+        "text": "Histoplasma capsulatum"
+      },
+      {
+        "id": "C",
+        "text": "Mycobacterium marinum"
+      },
+      {
+        "id": "D",
+        "text": "Sporothrix schenckii"
+      },
+      {
+        "id": "E",
+        "text": "Trichophyton rubrum"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Recognize sporotrichosis: a dimorphic fungus inoculated by a thorn or plant matter that spreads along lymphatics and appears as cigar-shaped yeasts at body temperature.",
+      "correct": "Sporothrix schenckii lives on plant material such as rose thorns, sphagnum moss and hay. It enters through a puncture wound and causes a painless papule that ulcerates, followed by a chain of nodules along the draining lymphatic vessels (lymphocutaneous or 'sporotrichoid' spread), usually without fever or systemic illness. It is dimorphic, as the culture shows: a mold with hyphae at room temperature and oval to cigar-shaped budding yeasts at body temperature. Itraconazole is the usual treatment; potassium iodide is an older, inexpensive alternative. Disseminated disease occurs mainly in immunocompromised patients or people with alcohol use disorder.",
+      "distractors": {
+        "A": "Blastomyces dermatitidis is also dimorphic and can cause verrucous skin lesions, usually after lung infection, in the Ohio and Mississippi river valleys and Great Lakes region. Its yeast is large with a thick, doubly refractile wall and a single broad-based bud, not cigar-shaped.",
+        "B": "Histoplasma capsulatum is dimorphic, but it causes lung infection after inhaling spores from bird or bat droppings. Its tiny yeasts live inside macrophages; it does not cause a lymphangitic chain of nodules after a thorn injury.",
+        "C": "Mycobacterium marinum also causes nodules that spread along lymphatics, but after hand injuries in fish tanks or swimming pools. It is an acid-fast bacillus that grows best at about 30°C (86°F) and does not form hyphae or yeasts.",
+        "E": "Trichophyton rubrum is a dermatophyte that causes tinea pedis, tinea corporis and onychomycosis. It grows only in keratin (skin, hair and nails), forms hyphae but not yeasts, and does not spread along lymphatics."
+      },
+      "pearl": "Thorn or moss injury, then a line of painless nodules up the arm, and cigar-shaped yeasts at 37°C: Sporothrix schenckii; treat with itraconazole.",
+      "highYield": [
+        "Sporothrix schenckii: dimorphic fungus from rose thorns, sphagnum moss or hay -> ulcer at the inoculation site plus nodules along lymphatics.",
+        "Sporothrix yeast form: oval or cigar-shaped budding cells at 37°C; mold with hyphae at 25°C.",
+        "Treatment: itraconazole (potassium iodide is an older alternative); amphotericin B for disseminated disease.",
+        "Other causes of lymphocutaneous nodules: Mycobacterium marinum (fish tank), Nocardia brasiliensis, Leishmania.",
+        "Blastomyces: broad-based budding thick-walled yeast; Histoplasma: tiny yeasts inside macrophages."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The rose vine climbing the arm",
+        "meaning": "Picture a rose thorn planting a seed in the finger, and a rose vine of nodules climbing up the forearm along the lymphatics, as a gardener smokes a cigar (cigar-shaped yeasts): sporotrichosis."
+      }
+    },
+    "refs": [
+      "Review: dimorphic fungi and lymphocutaneous (sporotrichoid) infections"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-022",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "immunology",
+    "topic": "Psoriasis biologics: IL-17A blockade and candidiasis",
+    "difficulty": 3,
+    "tags": [
+      "psoriasis",
+      "biologics",
+      "th17"
+    ],
+    "stem": "A 34-year-old man comes to the office because of a sore, white coating in his mouth for 1 week. He has had chronic plaque psoriasis for 10 years. Because topical therapy failed, he was started 3 months ago on a monoclonal antibody given by subcutaneous injection, and his skin is now nearly clear. A tuberculosis test before treatment was negative. He has no diabetes, uses no inhalers and has not taken antibiotics.\n\nThere are white plaques on the tongue and buccal mucosa that scrape off to leave red, raw areas. A potassium hydroxide preparation of the scrapings shows budding yeasts and pseudohyphae. A few faded pink patches remain on the elbows and knees, and several fingernails are pitted.",
+    "lead": "The monoclonal antibody most likely neutralizes which of the following cytokines?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Interferon-gamma"
+      },
+      {
+        "id": "B",
+        "text": "Interleukin-17A"
+      },
+      {
+        "id": "C",
+        "text": "Interleukin-4"
+      },
+      {
+        "id": "D",
+        "text": "Interleukin-5"
+      },
+      {
+        "id": "E",
+        "text": "Tumor necrosis factor-alpha"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Know that IL-17 drives psoriasis and also defends skin and mucosa against Candida, so IL-17A-blocking antibodies clear psoriasis but cause mucocutaneous candidiasis.",
+      "correct": "Psoriasis is driven by the IL-23/Th17 axis: dendritic cells release IL-23, which maintains Th17 cells that secrete IL-17A, causing keratinocyte proliferation and neutrophil recruitment into the epidermis. Antibodies that neutralize IL-17A (secukinumab, ixekizumab) or block its receptor (brodalumab) clear plaques very effectively. IL-17 is also the key signal for antifungal defense at the skin and mucosal surfaces: it induces antimicrobial peptides and recruits neutrophils. Blocking it therefore makes oral and esophageal candidiasis a characteristic adverse effect, as in this patient with nearly clear skin and new thrush while having no other risk factor. People with inherited defects in the IL-17 pathway, or in Th17 development (such as STAT3-deficient hyper-IgE syndrome), have chronic mucocutaneous candidiasis for the same reason. IL-17 inhibitors can also worsen inflammatory bowel disease.",
+      "distractors": {
+        "A": "Interferon-gamma activates macrophages against intracellular organisms such as mycobacteria. It is not a target of approved psoriasis biologics, and its blockade would be expected to predispose to mycobacterial rather than candidal infection.",
+        "C": "Blocking IL-4 signaling (dupilumab, which binds the IL-4 receptor alpha chain shared with IL-13) treats atopic dermatitis and asthma. Its typical adverse effect is conjunctivitis, and it is not a psoriasis treatment.",
+        "D": "Interleukin-5 is blocked by mepolizumab to treat eosinophilic asthma. It is not used for psoriasis and does not cause candidiasis.",
+        "E": "TNF-alpha inhibitors (adalimumab, etanercept, infliximab) also treat psoriasis, but their signature infection risk is reactivation of tuberculosis and other granulomatous infections such as histoplasmosis. Mucocutaneous candidiasis is far more characteristic of IL-17 blockade."
+      },
+      "pearl": "IL-17 inhibitors clear psoriasis but cause mucocutaneous candidiasis and can worsen inflammatory bowel disease; TNF inhibitors reactivate tuberculosis.",
+      "highYield": [
+        "IL-17A blockade (secukinumab, ixekizumab) or IL-17 receptor blockade (brodalumab) -> oral and esophageal candidiasis.",
+        "Psoriasis is driven by IL-23 -> Th17 -> IL-17; ustekinumab blocks IL-12/IL-23 p40; guselkumab and risankizumab block IL-23 p19.",
+        "Th17 or IL-17 pathway defects (STAT3 hyper-IgE syndrome; AIRE deficiency with autoantibodies to IL-17F and IL-22) -> chronic mucocutaneous candidiasis.",
+        "TNF-alpha inhibitors -> screen for latent tuberculosis before starting; risk of granulomatous infections.",
+        "IL-17 inhibitors can cause or worsen inflammatory bowel disease, so they are avoided in Crohn disease."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "IL-17 guards the surfaces",
+        "meaning": "IL-17 is the guard of the skin and mucosal surfaces against Candida. Remove the guard to calm psoriasis, and Candida walks in, causing thrush."
+      },
+      "imgNote": "In the United States, screening for latent tuberculosis (tuberculin skin test or interferon-gamma release assay) is standard before any biologic for psoriasis, even though the infection signal differs between drug classes."
+    },
+    "refs": [
+      "Review: cytokine targets of psoriasis biologics and their characteristic adverse effects"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s1f-d-023",
+    "step": "step1",
+    "system": "msk-skin",
+    "discipline": "physiology",
+    "topic": "Osteomalacia from vitamin D malabsorption: serum profile",
+    "difficulty": 2,
+    "tags": [
+      "vitamin-d",
+      "calcium-phosphate",
+      "metabolic-bone-disease"
+    ],
+    "stem": "A 52-year-old woman comes to the office because of aching pain in her hips, ribs and lower back and difficulty rising from a chair for 6 months. She has Crohn disease and had resection of 100 cm of terminal ileum 8 years ago; since then she has had frequent loose, greasy, foul-smelling stools. She takes no supplements.\n\nThere is tenderness over the pubic rami and ribs. Strength is 4/5 in the hip flexors. She has a waddling gait. Radiographs of the pelvis show narrow, symmetric lucent bands running across the cortex of both pubic rami and the medial femoral necks.",
+    "lead": "Which of the following sets of serum findings is most likely in this patient?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "High calcium, low phosphate, high PTH, high alkaline phosphatase"
+      },
+      {
+        "id": "B",
+        "text": "Low calcium, high phosphate, low PTH, normal alkaline phosphatase"
+      },
+      {
+        "id": "C",
+        "text": "Low-normal calcium, low phosphate, high PTH, high alkaline phosphatase"
+      },
+      {
+        "id": "D",
+        "text": "Normal calcium, normal phosphate, normal PTH, high alkaline phosphatase"
+      },
+      {
+        "id": "E",
+        "text": "Normal calcium, normal phosphate, normal PTH, normal alkaline phosphatase"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Predict the serum pattern of osteomalacia from vitamin D deficiency: low or low-normal calcium, low phosphate, secondary hyperparathyroidism and raised alkaline phosphatase.",
+      "correct": "Loss of the terminal ileum interrupts the recycling of bile acids, so fat is poorly absorbed (greasy, foul-smelling stools), and with it the fat-soluble vitamin D. Diffuse bone pain, proximal weakness with a waddling gait and pseudofractures (Looser zones: lucent bands across the cortex) indicate osteomalacia, defective mineralization of osteoid in adults. Low vitamin D reduces intestinal absorption of calcium and phosphate. The fall in calcium triggers secondary hyperparathyroidism; PTH pulls calcium from bone and increases renal calcium reabsorption, keeping serum calcium low-normal, but it also increases renal phosphate excretion, so phosphate falls further. Without enough calcium and phosphate, osteoid cannot mineralize, and osteoblasts working hard on unmineralized bone release more alkaline phosphatase.",
+      "distractors": {
+        "A": "High calcium, low phosphate and high PTH describe primary hyperparathyroidism, in which PTH is inappropriately high despite hypercalcemia. In vitamin D deficiency the PTH rise is a response to low calcium, so calcium is not high.",
+        "B": "Low calcium with high phosphate and low PTH is hypoparathyroidism (for example after thyroid surgery). Without PTH the kidney cannot excrete phosphate, so phosphate rises.",
+        "D": "An isolated high alkaline phosphatase with normal calcium, phosphate and PTH suggests Paget disease of bone in an older adult, not osteomalacia with malabsorption.",
+        "E": "Entirely normal values are typical of osteoporosis, which causes low bone mass but normal mineralization and does not cause pseudofractures, bone pain without fracture or proximal weakness."
+      },
+      "pearl": "Vitamin D deficiency: calcium low or low-normal, phosphate low, PTH high, alkaline phosphatase high; pseudofractures on radiographs mean osteomalacia.",
+      "highYield": [
+        "Vitamin D deficiency -> secondary hyperparathyroidism -> low-normal calcium, low phosphate, high PTH, high alkaline phosphatase.",
+        "PTH raises serum calcium (bone, kidney, active vitamin D) but lowers serum phosphate by blocking proximal tubule reabsorption.",
+        "Osteomalacia (adults) and rickets (children): unmineralized osteoid; Looser zones (pseudofractures) are characteristic.",
+        "Extensive terminal ileal resection (roughly 100 cm or more) -> bile acid pool depleted -> fat and fat-soluble vitamin (A, D, E, K) malabsorption; also vitamin B12 deficiency.",
+        "Primary hyperparathyroidism: high calcium, low phosphate, high PTH; hypoparathyroidism: low calcium, high phosphate, low PTH."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Two go down, two go up",
+        "meaning": "In vitamin D deficiency, the minerals go down (calcium low or low-normal, phosphate low) and the responders go up (PTH rises to defend calcium, and alkaline phosphatase rises as osteoblasts struggle to mineralize bone)."
+      }
+    },
+    "refs": [
+      "Review: calcium and phosphate regulation and serum patterns in metabolic bone disease"
+    ],
+    "status": "draft-ai"
+  }
+]

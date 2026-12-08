@@ -1,0 +1,2331 @@
+[
+  {
+    "id": "s3f-b-001",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Just culture: at-risk behavior and a common workaround",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "patient-safety",
+      "just-culture",
+      "medication-error"
+    ],
+    "stem": "A physician who chairs the patient-safety committee of a community hospital reviews an event from the inpatient medical ward. A nurse with 12 years of experience gave an intravenous metoprolol dose to the wrong patient without scanning the patient's wristband. The patient had brief, asymptomatic hypotension and recovered fully. Interviews show that the ward's barcode scanners have failed intermittently for 6 weeks and that most nurses on the unit now skip scanning to avoid delays. The nurse did not intend harm, was not impaired, and reported the event herself.",
+    "lead": "Under a just-culture approach, which of the following is the most appropriate response regarding the nurse?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Console her and take no further action"
+      },
+      {
+        "id": "B",
+        "text": "Report her to the state board of nursing"
+      },
+      {
+        "id": "C",
+        "text": "Coach her on the risk and repair the scanners"
+      },
+      {
+        "id": "D",
+        "text": "Suspend her while the event is investigated"
+      },
+      {
+        "id": "E",
+        "text": "Dismiss her for violating the scanning policy"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "A just culture sorts behavior into human error (console), at-risk behavior (coach) and reckless behavior (sanction), and always fixes the system that made the unsafe choice look normal.",
+      "correct": "Skipping the scan was a choice, so this is not a pure slip, but it was not reckless either. The nurse did not consciously accept a substantial, unjustifiable risk: the scanners had been failing for weeks and skipping them had become the unit's normal practice, so the risk had stopped looking like a risk. That is the definition of at-risk behavior, also called drift. The just-culture response to at-risk behavior is coaching: help her see the risk she no longer noticed and remove the incentive for the shortcut. Because the whole unit drifted, the system cause (unreliable scanners) must be fixed at the same time; otherwise the next nurse will do the same thing. Her self-report should be thanked, not punished, or reporting will stop.",
+      "distractors": {
+        "A": "Consoling alone fits pure human error, such as a slip or lapse while following the correct process. Here she chose to bypass a safety step, so coaching is needed, and the broken scanners also need repair.",
+        "B": "A report to the licensing board is for reckless conduct, impairment, a pattern of unsafe practice or misconduct. A single at-risk choice shared by the whole unit does not meet that threshold, and punishing it discourages reporting.",
+        "D": "Suspension during an investigation is used when a clinician may pose an ongoing danger, such as suspected impairment or reckless behavior. Nothing suggests either here.",
+        "E": "Dismissal is a sanction reserved for reckless behavior or repeated at-risk behavior despite coaching. Firing one nurse for a unit-wide workaround leaves the faulty scanners in place and teaches staff to hide errors."
+      },
+      "pearl": "Human error: console. At-risk behavior (drift, normalized shortcut): coach. Reckless behavior (conscious disregard of a substantial risk): sanction. In every case, fix the system.",
+      "highYield": [
+        "Just culture judges the behavior, not the outcome: the same choice deserves the same response whether or not harm occurred.",
+        "At-risk behavior = a choice whose risk is not recognized or is believed justified, often a shortcut the whole unit uses -> coach.",
+        "Reckless behavior = conscious disregard of a substantial, unjustifiable risk -> disciplinary action is appropriate.",
+        "Workarounds signal a system problem (broken equipment, time pressure) that must be fixed, or the drift returns.",
+        "Punishing self-reported errors suppresses reporting, the main source of safety data."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Slip, drift, reckless",
+        "meaning": "Slip (human error) gets a hand on the shoulder; drift (at-risk choice that became normal) gets a coach; reckless (knowing disregard of serious risk) gets a sanction. The system gets fixed in all three."
+      }
+    },
+    "glossary": [
+      {
+        "term": "barcode scanners",
+        "plain": "Handheld devices that read the patient's wristband and the drug label to confirm the right drug for the right patient before a dose is given."
+      }
+    ],
+    "refs": [
+      "Review: just culture, human error versus at-risk and reckless behavior, workarounds and system fixes"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-002",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Latent conditions versus active errors in a root cause analysis",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "patient-safety",
+      "root-cause-analysis",
+      "swiss-cheese-model"
+    ],
+    "stem": "A hospitalist joins a root cause analysis after a 71-year-old man on the inpatient medical ward received an overdose of intravenous potassium chloride and developed ventricular tachycardia; he was resuscitated and recovered. The team lists the findings: the night nurse misread the concentration on the vial; she overrode the infusion pump's drug-library alert; the resident had entered the order on the wrong patient's chart before correcting it; the pharmacist verified the corrected order; and concentrated potassium vials were stocked in the ward's unlocked floor supply.",
+    "lead": "Which of the following findings is a latent condition rather than an active error?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Concentrated potassium stocked in the ward floor supply"
+      },
+      {
+        "id": "B",
+        "text": "Misreading of the vial concentration by the nurse"
+      },
+      {
+        "id": "C",
+        "text": "Override of the pump's drug-library alert by the nurse"
+      },
+      {
+        "id": "D",
+        "text": "Order entered first on the wrong patient's chart"
+      },
+      {
+        "id": "E",
+        "text": "Verification of the corrected order by the pharmacist"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Active errors are unsafe acts by people at the sharp end, with immediate effect; latent conditions are hidden weaknesses built into the system by design, management or policy that lie dormant until an active error lines up with them.",
+      "correct": "Stocking concentrated potassium chloride on the ward is a decision about how the system is set up. It was in place long before this patient arrived and would have stayed in place after him, waiting for someone to pick up the wrong vial. That makes it a latent condition, one of the holes in the slices of the Swiss cheese model. Removing high-alert concentrated electrolytes from patient-care areas so that only premixed bags from pharmacy are available is a strong, system-level fix because it removes the hazard instead of relying on vigilance. Root cause analysis looks for exactly these conditions, because correcting them prevents many future errors by many different people.",
+      "distractors": {
+        "B": "Misreading a label is an active error: an unsafe act by the person closest to the patient, with an immediate effect. Latent factors (look-alike vials, poor lighting, fatigue) may have contributed, but the misreading itself is active.",
+        "C": "Overriding an alert is an active act at the sharp end. Frequent unnecessary alerts that cause alert fatigue would be a latent condition, but the override is the active error.",
+        "D": "Entering an order on the wrong chart is an active error (a slip in a wrong-patient selection), even though it was caught and corrected; it would be a near miss on its own.",
+        "E": "The pharmacist correctly verified the corrected order, so this is not an error at all. Had the pharmacist approved an unsafe order, that would be an active error, not a latent condition."
+      },
+      "pearl": "Active error = a person's unsafe act at the bedside, effect is immediate. Latent condition = a built-in system weakness (stocking, staffing, design, policy) that waits for an active error. RCA aims at the latent conditions.",
+      "highYield": [
+        "Active errors occur at the sharp end (the clinician at the bedside) and have immediate effects.",
+        "Latent conditions are system weaknesses created by design, policy or management and are present long before the event.",
+        "Swiss cheese model: harm occurs when holes in several defensive layers line up.",
+        "Removing concentrated potassium from ward stock is a strong fix because it eliminates the hazard rather than relying on memory.",
+        "RCA asks what happened, why it happened and how to prevent it, focusing on systems rather than blame."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Holes wait, hands act",
+        "meaning": "Picture slices of Swiss cheese: the holes (latent conditions such as risky stock or poor design) sit there quietly for months. The hand that pushes the wrong vial through all the holes at once is the active error."
+      }
+    },
+    "refs": [
+      "Review: root cause analysis, active errors and latent conditions, the Swiss cheese model, high-alert medications"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-003",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Patient identification with two identifiers before transfusion",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "patient-safety",
+      "patient-identification",
+      "transfusion"
+    ],
+    "stem": "A 58-year-old man on the surgical ward of a teaching hospital has a hemoglobin concentration of 6.8 g/dL (68 g/L) on the second day after a hip replacement, and the surgeon orders 1 unit of packed red blood cells. The patient is drowsy after an opioid dose but opens his eyes and nods when spoken to. The nurse and the intern are at the bedside with the unit. The name on the door of his single room matches the name on the order.",
+    "lead": "Which of the following is the most appropriate way to confirm the patient's identity before the transfusion begins?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Ask him whether he is the patient named on the order"
+      },
+      {
+        "id": "B",
+        "text": "Compare the name on the room door with the unit label"
+      },
+      {
+        "id": "C",
+        "text": "Confirm the room and bed number with the charge nurse"
+      },
+      {
+        "id": "D",
+        "text": "Rely on the intern's recognition of him from rounds"
+      },
+      {
+        "id": "E",
+        "text": "Match his wristband name and date of birth to the unit"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Patients are identified with at least two person-specific identifiers (such as full name and date of birth or medical record number) checked against the order or product, never by room or bed number; transfusion is a high-risk point for wrong-patient errors.",
+      "correct": "Wrong-patient transfusion can cause a fatal ABO-incompatible hemolytic reaction, and most cases result from identification errors at the bedside. The standard is to use at least two identifiers that belong to the person, not the location: typically full name and date of birth or medical record number. Because he is drowsy and cannot reliably state his own details, the team checks the identifiers on his wristband against the blood unit label and the order. Most hospitals require two qualified staff to perform this bedside check together for blood products. When a patient is alert, asking him to state his name and date of birth (an open question) adds a further check.",
+      "distractors": {
+        "A": "A yes-or-no question invites a confused or drowsy patient to agree with whatever name he hears. If the patient is alert, he should be asked to state his name and date of birth in his own words.",
+        "B": "The name on a door identifies a room, not a person; patients are moved and doors are not updated. A location is never an acceptable identifier.",
+        "C": "Room and bed numbers are not person-specific identifiers, and asking another staff member about a location does not verify who is in the bed.",
+        "D": "Visual recognition is unreliable, especially with similar-looking patients or after a shift change, and is not an accepted identifier."
+      },
+      "pearl": "Two person-specific identifiers (name plus date of birth or record number), checked against the product at the bedside. Never a room or bed number, never a yes-or-no question.",
+      "highYield": [
+        "Use at least two person-specific identifiers (name, date of birth, medical record number) before tests, drugs or blood.",
+        "Room number, bed number and location are never identifiers.",
+        "Ask an alert patient to state his name and date of birth; do not ask \"Are you Mr. X?\"",
+        "ABO-incompatible transfusion is usually caused by identification error at the bedside or at specimen collection."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Two whos, never a where",
+        "meaning": "Identify the patient by two facts about who he is (name and date of birth or record number), never by where he is (room, bed, ward)."
+      }
+    },
+    "refs": [
+      "Review: patient identification standards, wrong-patient errors, bedside transfusion verification"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-004",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Do-not-use abbreviations: leading and trailing zeros",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "patient-safety",
+      "medication-error",
+      "abbreviations"
+    ],
+    "stem": "A physician who visits a skilled nursing facility once a week finds that the facility still uses handwritten paper orders. A nurse shows him an order he wrote last week for an 84-year-old woman with heart failure and atrial fibrillation: \"Digoxin .125 mg QD.\" She explains that a newly hired nurse nearly gave the wrong amount because the decimal point was faint, and that another nurse had read the frequency as four times daily. The physician rewrites the order.",
+    "lead": "Which of the following is the safest way to write this order?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Digoxin .125 mg daily"
+      },
+      {
+        "id": "B",
+        "text": "Digoxin 0.125 mg daily"
+      },
+      {
+        "id": "C",
+        "text": "Digoxin 0.1250 mg QD"
+      },
+      {
+        "id": "D",
+        "text": "Digoxin .1250 mg q.d."
+      },
+      {
+        "id": "E",
+        "text": "Digoxin 0.125 mg QD"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Error-prone notation is avoided in orders: always use a leading zero before a decimal point, never a trailing zero after it, and write \"daily\" instead of QD.",
+      "correct": "A missing leading zero (\".125\") lets a faint or overlooked decimal point turn the dose into 125 mg, a 1000-fold error. A trailing zero (\"1.0\" or \"0.1250\") causes the opposite problem, because \"1.0\" misread as \"10\" is a 10-fold overdose. \"QD\" can be misread as QID (four times daily) or as \"QOD\" and is on The Joint Commission's official \"Do Not Use\" list, along with QOD, U for units, IU, trailing zeros, missing leading zeros and ambiguous abbreviations for morphine and magnesium sulfate. \"Digoxin 0.125 mg daily\" removes all three hazards in the original order.",
+      "distractors": {
+        "A": "Writing \"daily\" fixes the frequency, but the missing leading zero remains; if the decimal point is missed, \".125 mg\" is read as 125 mg.",
+        "C": "The leading zero is correct, but the trailing zero (0.1250) is prohibited, and QD is still on the do-not-use list.",
+        "D": "This keeps both the missing leading zero and a trailing zero, and q.d. with periods is the same prohibited abbreviation.",
+        "E": "The dose is written correctly, but QD remains and can be misread as four times daily, the very error the nurse described."
+      },
+      "pearl": "Always a leading zero (0.5 mg), never a trailing zero (5 mg, not 5.0 mg), and write out \"daily,\" \"every other day\" and \"units.\"",
+      "imgNote": "The Joint Commission, which accredits most U.S. hospitals, requires every accredited organization to keep and enforce a minimum \"Do Not Use\" list of abbreviations in orders and medication documentation. Electronic order entry has reduced, but not removed, these errors, so the list still applies to free-text and handwritten orders.",
+      "highYield": [
+        "Leading zero always (0.125 mg); trailing zero never (5 mg, not 5.0 mg).",
+        "Do-not-use list includes U, IU, QD, QOD, trailing zero, missing leading zero, MS, MSO4 and MgSO4.",
+        "A lost decimal point without a leading zero causes a 10-fold or larger overdose.",
+        "Write \"units\" in full: \"U\" can be read as 0 or 4, causing large insulin or heparin overdoses."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Always lead, never trail",
+        "meaning": "A zero always leads a decimal point (0.5) and never trails one (5, not 5.0), so a faint or missed decimal point can never multiply the dose."
+      }
+    },
+    "glossary": [
+      {
+        "term": "skilled nursing facility",
+        "plain": "A nursing home that provides daily nursing and rehabilitation care after or instead of a hospital stay."
+      }
+    ],
+    "refs": [
+      "Review: The Joint Commission do-not-use abbreviations, decimal-point and abbreviation errors in medication orders"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-005",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Tests pending at discharge: who must follow up",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "patient-safety",
+      "transitions-of-care",
+      "test-result-follow-up"
+    ],
+    "stem": "A hospitalist discharged a 67-year-old woman from the inpatient medical ward after treatment for community-acquired pneumonia. Because of a mildly elevated total protein level and normocytic anemia, he had ordered a serum protein electrophoresis, which was still pending at discharge; the discharge summary lists it as \"pending\" without naming who will follow up. Three days later, the result appears in the hospitalist's inbox showing a monoclonal protein of 3.4 g/dL. Her appointment with her primary care physician is in 4 weeks.",
+    "lead": "Which of the following is the most appropriate action by the hospitalist?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Assume the primary care physician will review it at the visit"
+      },
+      {
+        "id": "B",
+        "text": "Mail a copy of the result to the patient without comment"
+      },
+      {
+        "id": "C",
+        "text": "File the result because she has been discharged"
+      },
+      {
+        "id": "D",
+        "text": "Call the patient and her primary care physician about it"
+      },
+      {
+        "id": "E",
+        "text": "Ask the laboratory to send the result to her physician"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "The physician who orders a test is responsible for following up its result unless responsibility has been explicitly handed to a named clinician who accepted it; results pending at discharge are a well-known source of missed diagnoses.",
+      "correct": "The hospitalist ordered the test and never transferred responsibility for it: the discharge summary only says \"pending.\" He therefore still owns the result. A monoclonal protein above 3 g/dL with anemia suggests multiple myeloma or another plasma cell disorder and should not wait 4 weeks for a routine visit, and many primary care physicians never see results ordered by inpatient teams. He should call the patient to explain the finding and the need for further evaluation, speak directly with the primary care physician to hand off the follow-up (and agree who orders the next tests), and document both conversations. Systems fixes include listing each pending test in the discharge summary with the name of the responsible clinician.",
+      "distractors": {
+        "A": "Assuming someone else will see a result is the classic way pending tests fall through the cracks. The primary care physician may not receive it, and a 4-week wait is too long for a possible myeloma.",
+        "B": "Sending an abnormal result without explanation or a plan leaves the patient frightened or unaware of its importance, and no clinician has taken responsibility for the next step.",
+        "C": "Discharge does not end the ordering physician's responsibility for a result he ordered. Filing it unacted is a serious lapse.",
+        "E": "Routing the report through the laboratory is passive; it does not confirm that anyone received it, understood its urgency or will act, and the patient is still not informed."
+      },
+      "pearl": "You order it, you own it, until a named clinician explicitly accepts it. List every pending result in the discharge summary with the person responsible.",
+      "highYield": [
+        "The ordering physician is responsible for following up a test result, including after discharge.",
+        "Responsibility transfers only by explicit handoff to a named clinician who accepts it.",
+        "Results pending at discharge are common and often missed by both the inpatient and outpatient teams.",
+        "A clinically important abnormal result requires direct communication with the patient and documentation of the plan."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Order it, own it",
+        "meaning": "Whoever orders a test owns its result until a named clinician explicitly takes it over; discharge does not hand it off by itself."
+      }
+    },
+    "glossary": [
+      {
+        "term": "hospitalist",
+        "plain": "A physician who cares only for hospitalized patients and hands them back to their own primary care physician at discharge."
+      }
+    ],
+    "refs": [
+      "Review: transitions of care, results pending at discharge, responsibility for test-result follow-up"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-006",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Reporting anaphylaxis after vaccination to VAERS",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "vaccine-safety",
+      "reporting",
+      "pharmacovigilance"
+    ],
+    "stem": "A 35-year-old woman receives an inactivated influenza vaccine in a family medicine office. Ten minutes later she develops generalized urticaria, wheezing and a blood pressure of 84/50 mm Hg. She is treated with intramuscular epinephrine, oxygen and intravenous fluids, transferred to the ED by ambulance, observed for 6 hours and discharged well. The next day the physician documents the event in her record, lists the reaction in her allergy list, and considers what further steps are needed.",
+    "lead": "Which of the following is the most appropriate additional step?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Report the event to the Vaccine Adverse Event Reporting System"
+      },
+      {
+        "id": "B",
+        "text": "Report the event to the state board of medicine"
+      },
+      {
+        "id": "C",
+        "text": "Report the event to the National Practitioner Data Bank"
+      },
+      {
+        "id": "D",
+        "text": "File a compensation claim on her behalf with the federal program"
+      },
+      {
+        "id": "E",
+        "text": "Notify the vaccine manufacturer only, through its sales representative"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Clinically significant adverse events after vaccination are reported to the Vaccine Adverse Event Reporting System (VAERS), run jointly by the CDC and FDA; reporting events listed in its reportable-events table, such as anaphylaxis, is required of health care providers by federal law.",
+      "correct": "Anaphylaxis shortly after a vaccine is a serious adverse event. VAERS is the national passive surveillance system that detects safety signals for vaccines. Under the National Childhood Vaccine Injury Act, health care providers are required to report events listed in the VAERS Table of Reportable Events (which includes anaphylaxis) after covered vaccines, and they are encouraged to report any clinically significant event, whether or not they think the vaccine caused it. Anyone, including the patient, may also report. She should be referred to an allergist before any future influenza vaccination.",
+      "distractors": {
+        "B": "The state medical board licenses physicians and investigates professional misconduct. A known vaccine reaction that was managed appropriately is not misconduct.",
+        "C": "The National Practitioner Data Bank records malpractice payments and adverse actions against clinicians' licenses or privileges, not drug or vaccine reactions.",
+        "D": "The National Vaccine Injury Compensation Program accepts claims filed by the injured person or her representative. The physician's role is to report the event and make sure she knows the program exists; filing a claim is her decision.",
+        "E": "Manufacturers do receive reports and must forward them to VAERS, but telling a sales representative does not meet the provider's reporting obligation."
+      },
+      "pearl": "Vaccine reactions go to VAERS (CDC and FDA); reactions to drugs, biologics other than vaccines, and devices go to FDA MedWatch.",
+      "imgNote": "In the U.S., vaccine injuries covered by the federal Vaccine Injury Compensation Program are handled by a no-fault program rather than ordinary lawsuits, and every vaccine recipient receives a Vaccine Information Statement before vaccination. Many other countries use different surveillance and compensation systems.",
+      "highYield": [
+        "VAERS is the national passive reporting system for adverse events after vaccination, run by the CDC and FDA.",
+        "Providers must report events in the VAERS reportable-events table (such as anaphylaxis) and should report any significant event.",
+        "Report even if causation is uncertain; VAERS detects signals, it does not prove causation.",
+        "Drug and device adverse events go to FDA MedWatch; malpractice payments go to the National Practitioner Data Bank."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "VAERS for vaccines, MedWatch for medicines",
+        "meaning": "The V in VAERS stands for vaccine: reactions to vaccines go there. Reactions to other medicines and to devices go to FDA MedWatch."
+      }
+    },
+    "glossary": [
+      {
+        "term": "ED",
+        "plain": "Emergency department (the hospital's emergency room)."
+      }
+    ],
+    "refs": [
+      "Review: vaccine safety surveillance, VAERS reporting requirements, the Vaccine Injury Compensation Program"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-007",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Elements of a malpractice claim: no damages",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "malpractice",
+      "medical-law"
+    ],
+    "stem": "A 26-year-old man is seen in the ED of a suburban hospital after falling on his outstretched right hand. The ED physician reads the wrist radiograph as normal and discharges him with a wrist splint. The next morning, the radiologist reports a nondisplaced scaphoid waist fracture; the ED physician does not see the report for 3 days because of a lapse in the result-routing system. He then calls the patient, who is placed in a thumb spica cast. The fracture heals normally with full function. The patient files a malpractice lawsuit for the delay.",
+    "lead": "The claim is most likely to fail because which of the following elements is missing?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "A duty owed to the patient"
+      },
+      {
+        "id": "B",
+        "text": "A breach of the standard of care"
+      },
+      {
+        "id": "C",
+        "text": "Damages resulting from the delay"
+      },
+      {
+        "id": "D",
+        "text": "Intent to cause harm"
+      },
+      {
+        "id": "E",
+        "text": "Gross negligence"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "A malpractice (negligence) claim requires duty, breach of that duty, harm (damages), and a direct causal link between the breach and the harm; without harm, there is no claim.",
+      "correct": "The physician clearly had a duty, because he treated the patient in the ED. The 3-day delay in acting on the radiologist's report may well be a breach of the standard of care. But the patient was protected by a splint in the meantime, was then casted, and healed normally with full function, so he suffered no injury from the delay. Negligence law compensates harm; an error that causes no harm is not malpractice, even though it should still be disclosed to the patient and reviewed as a near miss within the hospital's safety system. Had the delay led to nonunion or avascular necrosis, damages (and causation) would be present.",
+      "distractors": {
+        "A": "A duty arises as soon as a physician-patient relationship exists. Treating him in the ED established it.",
+        "B": "Failing to act on a reported fracture for 3 days may be a breach of the standard of care, which is why the hospital should review the routing lapse; but breach alone, without harm, does not make a claim succeed.",
+        "D": "Malpractice is a form of negligence: intent to harm is not required. Intentional harm would be a different wrong, such as battery.",
+        "E": "Ordinary negligence is enough for a malpractice claim; gross negligence matters mainly for punitive damages or certain immunities, which vary by state."
+      },
+      "pearl": "No harm, no malpractice claim, but still disclose the error and report it as a near miss.",
+      "imgNote": "Malpractice law in the U.S. is state law, so details such as damage caps, filing deadlines and expert-witness rules vary by state; the four basic elements are the same everywhere.",
+      "highYield": [
+        "Malpractice requires all four: duty, breach (dereliction), direct causation and damages.",
+        "An error without harm is not malpractice, but it is still disclosed and reported as a near miss.",
+        "Intent is not required; negligence is judged against the standard of a reasonable physician in similar circumstances.",
+        "Causation fails when the harm would have occurred even without the breach."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "classic",
+        "text": "The 4 Ds of malpractice",
+        "meaning": "Duty, Dereliction (breach) of that duty, Direct cause, and Damages: all four must be proved. This patient had no damages, so the claim fails.",
+        "note": "Each element is necessary; none is enough alone."
+      }
+    },
+    "glossary": [
+      {
+        "term": "ED",
+        "plain": "Emergency department (the hospital's emergency room)."
+      }
+    ],
+    "refs": [
+      "Review: elements of medical malpractice, negligence, disclosure of errors without harm"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-008",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Correcting the medical record after an adverse event",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "documentation",
+      "medical-law",
+      "professionalism"
+    ],
+    "stem": "On the inpatient medical ward of a community hospital, an 83-year-old woman fell overnight and fractured her hip. The next morning her attending physician reviews the chart and realizes that his admission note did not mention that he had examined her gait, judged her at high risk for falls, and asked the nurses to keep her bed alarm on. The nursing notes confirm the bed alarm order. The hospital's risk manager has told him that the family is considering legal action.",
+    "lead": "Which of the following is the most appropriate way to handle his documentation?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Rewrite the admission note to include the missing details"
+      },
+      {
+        "id": "B",
+        "text": "Ask the night nurse to record his assessment in her note"
+      },
+      {
+        "id": "C",
+        "text": "Insert the details into the admission note at its original time"
+      },
+      {
+        "id": "D",
+        "text": "Make no entry and describe the omission only to the risk manager"
+      },
+      {
+        "id": "E",
+        "text": "Add a new entry, dated today and labeled as a late entry"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "The medical record is never altered, backdated or rewritten after the fact; missing information is added as a clearly labeled late entry carrying the current date and time.",
+      "correct": "His assessment really happened, so it may be documented, but only in a way that is transparent about when it was written. A late entry (or addendum) states the current date and time, identifies itself as a late entry, refers to the date of care it describes, and records only what he actually did and observed. The original note stays unchanged; electronic records keep an audit trail that shows every edit and its timing anyway. Altering or backdating a record after an adverse event, especially when litigation is anticipated, destroys the physician's credibility, can be treated as spoliation of evidence or fraud, and can turn a defensible case into an indefensible one.",
+      "distractors": {
+        "A": "Rewriting the original note changes the legal record after an adverse event. The audit trail will show the change, and it will look like concealment.",
+        "B": "Each clinician documents only what he or she personally did or observed. Asking a nurse to record the physician's assessment is false documentation.",
+        "C": "Inserting text so that it appears to have been written at the original time is backdating, which is falsification of the record.",
+        "D": "Leaving the record incomplete is not dishonest, but it loses accurate information about her care. A clearly labeled late entry is the proper way to add what he actually did."
+      },
+      "pearl": "Add, date and label; never erase, rewrite or backdate. Late entries are honest; altered records are indefensible.",
+      "highYield": [
+        "Never alter, delete or backdate a medical record, especially after an adverse event.",
+        "Add missing information as a late entry with the current date and time, labeled as such.",
+        "Document only what you personally did or observed.",
+        "Electronic records keep an audit trail that shows when every entry and edit was made."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Add, date, never erase",
+        "meaning": "New information is added in a new entry with today's date and a \"late entry\" label; nothing already in the chart is erased, rewritten or backdated."
+      }
+    },
+    "glossary": [
+      {
+        "term": "risk manager",
+        "plain": "The hospital staff member who handles potential lawsuits, incident reports and legal risk."
+      }
+    ],
+    "refs": [
+      "Review: medical record documentation, late entries and addenda, record alteration and litigation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-009",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Observation status and Medicare skilled nursing coverage",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "health-systems",
+      "medicare",
+      "transitions-of-care"
+    ],
+    "stem": "An 81-year-old woman with traditional Medicare (Parts A and B) is brought to the hospital after a fall and is found to have a nondisplaced pelvic ramus fracture. She is placed on the ward in observation status and stays 3 nights for pain control and physical therapy; she is never formally admitted as an inpatient. The physical therapist recommends a short stay in a skilled nursing facility for rehabilitation. On the morning of discharge, her daughter asks the hospitalist whether Medicare will pay for the skilled nursing stay.",
+    "lead": "Which of the following is the most accurate answer?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Medicare Part A will pay, because she spent 3 nights in the hospital"
+      },
+      {
+        "id": "B",
+        "text": "Medicare Part A will not pay, as observation is outpatient care"
+      },
+      {
+        "id": "C",
+        "text": "Medicaid will pay automatically, because she is older than 65 years"
+      },
+      {
+        "id": "D",
+        "text": "Medicare Part D will pay, because the rehabilitation is prescribed"
+      },
+      {
+        "id": "E",
+        "text": "Medicare Part B will pay in full for up to 100 days of the stay"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Under traditional Medicare, Part A covers skilled nursing facility care only after a qualifying inpatient stay of at least 3 consecutive days; time spent in observation status is outpatient care under Part B and does not count toward the 3 days.",
+      "correct": "Observation status is an outpatient classification even when the patient sleeps in a hospital bed on a ward for several nights. Traditional Medicare's skilled nursing benefit (Part A) requires a medically necessary inpatient stay of at least 3 consecutive days, counting the day of admission but not the day of discharge. Because she was never admitted as an inpatient, her 3 nights do not qualify, and unless an exception applies she would pay for the skilled nursing stay herself. Hospitals must give Medicare patients in observation for more than 24 hours a written notice explaining their outpatient status and its consequences. Some Medicare Advantage plans and certain payment programs waive the 3-day rule, so the family should check her exact coverage.",
+      "distractors": {
+        "A": "The number of nights is not what counts; the stay must be inpatient. Three nights in observation status do not meet the Part A requirement.",
+        "C": "Medicaid is a separate, means-tested program run by each state; age alone does not qualify anyone. Some low-income Medicare patients are also eligible for Medicaid, which may cover nursing home care.",
+        "D": "Part D covers outpatient prescription drugs, not rehabilitation or facility stays.",
+        "E": "Part B covers physician services, outpatient care (including observation) and outpatient therapy, but not skilled nursing facility stays. The up-to-100-day skilled nursing benefit belongs to Part A, with full coverage only for the first 20 days."
+      },
+      "pearl": "Three inpatient days, not three hospital nights: observation is outpatient (Part B) and does not qualify a patient for Part A skilled nursing coverage.",
+      "imgNote": "Medicare is the federal insurance program for people aged 65 or older and some younger people with disabilities or end-stage kidney disease. Part A covers inpatient hospital, skilled nursing and hospice care; Part B covers physician and outpatient services; Part C (Medicare Advantage) is private-plan coverage; Part D covers outpatient drugs. Medicaid is a separate program for people with low income, run by each state within federal rules.",
+      "highYield": [
+        "Traditional Medicare Part A covers skilled nursing care only after at least 3 consecutive inpatient days.",
+        "Observation status is outpatient care billed under Part B, even if the patient stays on a ward for several nights.",
+        "Part A = hospital, skilled nursing, hospice; Part B = physicians and outpatient; Part C = Medicare Advantage; Part D = drugs.",
+        "Hospitals must give written notice to Medicare patients kept in observation for more than 24 hours.",
+        "Some Medicare Advantage plans and special programs waive the 3-day rule."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "ABCD",
+        "meaning": [
+          "Admitted: inpatient hospital, skilled nursing facility and hospice care",
+          "Basic: physician and outpatient services, including observation",
+          "Combination: Medicare Advantage private plans that bundle A and B",
+          "Drugs: outpatient prescriptions"
+        ],
+        "note": "Observation is outpatient, so it falls under B, not A, and does not count toward the 3 inpatient days."
+      }
+    },
+    "glossary": [
+      {
+        "term": "Medicare",
+        "plain": "The U.S. federal health insurance program for people aged 65 years or older and some younger people with disabilities."
+      },
+      {
+        "term": "observation status",
+        "plain": "An outpatient billing category for a patient who stays in the hospital while the team decides whether admission is needed."
+      },
+      {
+        "term": "skilled nursing facility",
+        "plain": "A nursing home that provides daily nursing and rehabilitation care after or instead of a hospital stay."
+      }
+    ],
+    "refs": [
+      "Review: Medicare Parts A to D, observation status, skilled nursing facility coverage rules"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-010",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Payment incentives under global capitation",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "health-systems",
+      "payment-models"
+    ],
+    "stem": "The medical director of a primary care group in a mid-sized city reviews a new contract with a large insurer. Until now the group was paid fee-for-service. Under the new contract the group will receive a fixed payment per enrolled patient per month, regardless of how many services each patient uses, and the group bears the full cost of all of its patients' care, including laboratory tests, imaging, specialist referrals and hospital stays. The director asks the group's quality committee which risk to monitor most closely.",
+    "lead": "Under this payment model, which of the following physician behaviors is the greatest concern?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Ordering imaging studies that are not needed"
+      },
+      {
+        "id": "B",
+        "text": "Scheduling more follow-up visits than needed"
+      },
+      {
+        "id": "C",
+        "text": "Billing visits at higher complexity codes"
+      },
+      {
+        "id": "D",
+        "text": "Providing fewer services than patients need"
+      },
+      {
+        "id": "E",
+        "text": "Referring more patients to specialists"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Each payment model creates its own incentive: fee-for-service rewards volume and risks overuse, whereas capitation pays a fixed amount per patient and risks underuse of needed care and avoidance of sicker patients.",
+      "correct": "With a fixed payment per patient per month, every service the group provides is a cost that reduces its margin, and the group is at risk for all downstream costs. The financial incentive therefore runs toward doing less: fewer tests, fewer referrals and fewer admissions, which is good when the care avoided was unnecessary but harmful when it was needed. Capitation can also encourage selecting healthier patients. Capitated systems therefore monitor quality and access measures (screening rates, control of chronic disease, delayed diagnoses, patient complaints) and often adjust payments for patient risk to protect against underuse.",
+      "distractors": {
+        "A": "Unnecessary imaging is the typical overuse problem of fee-for-service, where each study generates revenue. Under global capitation it is a cost to the group.",
+        "B": "Extra visits generate revenue under fee-for-service; under capitation they add work without added payment, so they are discouraged rather than encouraged.",
+        "C": "Upcoding increases payment in fee-for-service billing. In capitation the payment does not depend on the code billed (unless payments are risk-adjusted from coded diagnoses, where inflating diagnoses can be a separate concern).",
+        "E": "When primary care is capitated but specialist costs are paid by the insurer, there is an incentive to refer out. Here the group pays for referrals itself, so the incentive is to refer less, not more."
+      },
+      "pearl": "Fee-for-service pays per service, so the risk is overuse; capitation pays per person, so the risk is underuse.",
+      "imgNote": "U.S. physicians are paid by a mix of models: fee-for-service, capitation, bundled payments for an episode of care, salaried employment and value-based contracts such as accountable care organizations. Questions often ask which behavior a given model encourages.",
+      "highYield": [
+        "Fee-for-service rewards volume and risks overuse of tests, visits and procedures.",
+        "Capitation (fixed payment per patient per period) risks underuse of needed services and selection of healthier patients.",
+        "Bundled payment covers one episode of care (for example, a joint replacement and 90 days after it) and rewards efficiency within the episode.",
+        "Quality measures and risk adjustment are used to protect patients from underuse under capitation."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Paid per service vs paid per head",
+        "meaning": "Paid per service, the incentive is to do more (overuse). Paid per head, the incentive is to do less (underuse). Look for the opposite risk to the payment unit."
+      }
+    },
+    "glossary": [
+      {
+        "term": "fee-for-service",
+        "plain": "A payment model in which the physician is paid separately for each visit, test or procedure."
+      }
+    ],
+    "refs": [
+      "Review: physician payment models, fee-for-service, capitation, bundled payments and their incentives"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-011",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "HIPAA: disclosing information to another treating physician",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "hipaa",
+      "confidentiality"
+    ],
+    "stem": "An endocrinologist in a private office receives a telephone call from an emergency physician at a hospital in another city. Her 44-year-old patient with type 1 diabetes was brought to that ED unresponsive with a blood glucose of 32 mg/dL (1.8 mmol/L); he has responded only partly to treatment. The caller asks for the patient's insulin regimen, recent hemoglobin A1c and any history of adrenal insufficiency. The office manager says that the practice's policy requires a signed authorization from the patient before any records are released.",
+    "lead": "Which of the following is the most appropriate response?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Give the requested information after verifying the caller"
+      },
+      {
+        "id": "B",
+        "text": "Require a signed authorization from the patient first"
+      },
+      {
+        "id": "C",
+        "text": "Ask the patient's spouse for permission before sharing"
+      },
+      {
+        "id": "D",
+        "text": "Wait until the patient can agree to the disclosure"
+      },
+      {
+        "id": "E",
+        "text": "Refer the caller to the practice's privacy officer"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "HIPAA permits a physician to share protected health information with another health care provider for the patient's treatment without the patient's written authorization.",
+      "correct": "The HIPAA Privacy Rule allows disclosures for treatment, payment and health care operations without a signed authorization. Giving another clinician who is treating the patient the information needed for that care is the clearest example, and here the information is urgently relevant to recurrent hypoglycemia. The endocrinologist should take reasonable steps to confirm that the caller is who he says he is (for example, by calling back through the hospital's main number) and then share what is needed. Delaying care to obtain a form would harm the patient and is not required by law. The office's policy is more restrictive than HIPAA, and in an emergency the patient's welfare comes first.",
+      "distractors": {
+        "B": "Written authorization is needed for disclosures outside treatment, payment and operations, such as to an employer, an insurer for underwriting or a lawyer. It is not needed to inform another treating clinician.",
+        "C": "A spouse's permission is legally irrelevant here. Surrogates make decisions for incapacitated patients, but this disclosure needs no one's permission.",
+        "D": "Waiting for an unresponsive patient to recover delays urgent care for no legal reason. Disclosure for treatment does not require consent even when the patient is awake.",
+        "E": "The privacy officer handles complex questions and breaches. Routing an emergency request for clinical information through an administrator only delays care that the law already permits."
+      },
+      "pearl": "Treatment, payment and operations (TPO) disclosures need no signed authorization. Share what another treating clinician needs, after reasonable verification.",
+      "imgNote": "HIPAA is the federal law that protects health information in the U.S. Many IMGs over-apply it: it does not block communication among clinicians treating the same patient. Some categories (psychotherapy notes, certain substance use treatment records and some state-protected records) have extra protections.",
+      "highYield": [
+        "HIPAA allows disclosure without authorization for treatment, payment and health care operations.",
+        "Sharing information with another clinician treating the patient is a treatment disclosure.",
+        "Verify the identity of an unknown caller before releasing information.",
+        "Authorization is generally required for disclosures to employers, life insurers, lawyers or marketers."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "TPO",
+        "meaning": [
+          "Treatment",
+          "Payment",
+          "Operations"
+        ],
+        "note": "The three purposes for which HIPAA allows disclosure without a signed authorization."
+      }
+    },
+    "glossary": [
+      {
+        "term": "ED",
+        "plain": "Emergency department (the hospital's emergency room)."
+      }
+    ],
+    "refs": [
+      "Review: HIPAA Privacy Rule, disclosures for treatment, payment and operations, authorization requirements"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-012",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "HIPAA: viewing the record of a colleague who is not your patient",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "hipaa",
+      "confidentiality",
+      "professionalism"
+    ],
+    "stem": "A second-year internal medicine resident working on the inpatient wards of a university hospital learns that a nurse from her own unit was admitted overnight to the surgical service with abdominal pain. The resident is not involved in the nurse's care. She is worried about her colleague and, because her electronic health record login gives her access to every inpatient's chart, she considers opening the record to see the diagnosis and whether surgery is planned.",
+    "lead": "Which of the following is the most appropriate action?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Open the record, because she is a hospital employee with access"
+      },
+      {
+        "id": "B",
+        "text": "Open only the vital signs and laboratory results"
+      },
+      {
+        "id": "C",
+        "text": "Do not open the record and contact the colleague personally"
+      },
+      {
+        "id": "D",
+        "text": "Ask the surgical team for an update on her colleague"
+      },
+      {
+        "id": "E",
+        "text": "Open the record but keep what she learns confidential"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Access to a patient's record is permitted only for a job-related purpose, such as providing care; looking at the chart of a colleague, friend or relative out of personal interest is a privacy violation even if nothing is disclosed.",
+      "correct": "Having the technical ability to open a chart is not permission to do so. Under HIPAA and hospital policy, a clinician may access only the information needed to do her job for that patient. The resident has no treatment role, so any look at the record, however well-meant and however little she reads, is an unauthorized access. Hospitals audit access logs and routinely discipline staff for \"snooping,\" particularly in the records of employees and well-known people. If she wants to know how her colleague is, the right way is to ask the colleague herself, who can decide what to share.",
+      "distractors": {
+        "A": "Employment and a working login do not create a right to view records. Access must be needed for a treatment, payment or operational task involving that patient.",
+        "B": "Viewing any part of the chart without a job-related reason is a violation; limiting it to vital signs or laboratory results does not make it permissible.",
+        "D": "The surgical team may not share their patient's information with a coworker who is not involved in her care unless the patient agrees, so asking puts them in a difficult position.",
+        "E": "The violation is the access itself, not only later disclosure. Keeping the information secret does not undo unauthorized viewing."
+      },
+      "pearl": "Access follows your role in the patient's care, not your password. No role, no look, even out of kindness.",
+      "highYield": [
+        "View only the records you need for your job; curiosity or concern is not a job-related reason.",
+        "Unauthorized access is a violation even if nothing is disclosed.",
+        "Hospitals audit electronic access logs and discipline staff for snooping.",
+        "Ask the colleague, friend or relative directly; the patient controls what she shares."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "No role, no look",
+        "meaning": "If you have no role in this patient's care, you have no reason to open the chart, however easy the login makes it."
+      }
+    },
+    "glossary": [
+      {
+        "term": "electronic health record",
+        "plain": "The hospital's computerized patient chart (often abbreviated EHR)."
+      }
+    ],
+    "refs": [
+      "Review: HIPAA minimum necessary access, unauthorized record access, employee privacy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-013",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Following a POLST form in the emergency department",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "advance-directives",
+      "end-of-life-care",
+      "polst"
+    ],
+    "stem": "An 86-year-old woman with advanced dementia is brought by ambulance from her nursing home to the ED with fever, cough and confusion. Her respiratory rate is 32/min and oxygen saturation is 84% on room air. She cannot follow commands. The paramedics hand over a POLST form signed 4 months ago by her physician and her daughter, who is her health care agent. It orders: do not attempt resuscitation; selective treatment, including antibiotics, intravenous fluids and noninvasive oxygen, but no intubation. The daughter cannot be reached for at least an hour.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Intubate her until her daughter can be reached"
+      },
+      {
+        "id": "B",
+        "text": "Give antibiotics and oxygen and do not intubate"
+      },
+      {
+        "id": "C",
+        "text": "Provide comfort care only and return her to the home"
+      },
+      {
+        "id": "D",
+        "text": "Delay treatment until an ethics consultation is complete"
+      },
+      {
+        "id": "E",
+        "text": "Request an emergency court order before treating her"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "A POLST is a set of current medical orders, completed by a clinician with the patient or her surrogate, that EMS and hospital staff follow directly; it specifies both the treatments to give and the ones to withhold.",
+      "correct": "The POLST was completed recently by her physician with her legally authorized agent and directly addresses this situation. It is not a statement of general wishes that needs interpretation: it is a set of signed medical orders that travel with her. She should receive the treatments it allows (antibiotics, fluids, and oxygen by mask or another noninvasive method) and should not be intubated or resuscitated. The team should keep trying to reach the daughter to update her and confirm that the goals are unchanged, and the agent may revise the orders if her mother's condition or wishes have changed. Nothing about the situation justifies overriding a valid, applicable order.",
+      "distractors": {
+        "A": "Intubation is explicitly declined in a valid, applicable order. The emergency exception to consent applies only when the patient's wishes are unknown.",
+        "C": "\"Selective treatment\" is not \"comfort measures only.\" The POLST asks for antibiotics, fluids and noninvasive oxygen, so withholding them ignores the order as much as intubating her would.",
+        "D": "Ethics consultation helps when wishes are unclear or there is conflict. Here the order is clear and current, and delaying antibiotics and oxygen in a hypoxic, septic patient would cause harm.",
+        "E": "Courts are needed only for unresolvable disputes or when no lawful decision-maker exists. She has an agent and a valid order; no court is involved."
+      },
+      "pearl": "A POLST is a medical order, not just a wish: follow both what it allows and what it declines, then update the surrogate.",
+      "imgNote": "The form goes by different names in different states (POLST, MOLST, MOST, POST), and the rules for who may sign it vary by state, but it works the same way everywhere: it is a portable medical order intended for seriously ill or frail patients, and it is honored by EMS, nursing homes and hospitals. A living will, by contrast, is a document written by the patient that describes wishes and is not an order.",
+      "highYield": [
+        "A POLST is a portable set of medical orders signed by a clinician, for seriously ill or frail patients.",
+        "It is followed directly by EMS and the ED; it covers resuscitation and the level of other treatment.",
+        "\"Selective treatment\" usually means antibiotics, fluids and noninvasive support, without intubation or ICU-level care.",
+        "The patient (or her agent) can revise it when goals or condition change.",
+        "A living will states wishes; a POLST turns them into orders."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Living will speaks, POLST orders",
+        "meaning": "A living will speaks about the patient's wishes and must be interpreted. A POLST is an order sheet that EMS and the ED follow tonight, including what to give, not just what to withhold."
+      }
+    },
+    "glossary": [
+      {
+        "term": "ED",
+        "plain": "Emergency department (the hospital's emergency room)."
+      },
+      {
+        "term": "POLST",
+        "plain": "Originally Physician (or Provider) Orders for Life-Sustaining Treatment; the national form is now titled Portable Medical Orders. A signed form of medical orders about resuscitation and other treatment that travels with the patient."
+      },
+      {
+        "term": "health care agent",
+        "plain": "The person a patient has legally named to make medical decisions if she cannot (also called a health care proxy or durable power of attorney for health care)."
+      }
+    ],
+    "refs": [
+      "Review: POLST and other portable medical orders, advance directives, surrogate decision-making"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-014",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Surrogate insisting on CPR that the team judges inappropriate",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "end-of-life-care",
+      "ethics-consultation",
+      "medical-futility"
+    ],
+    "stem": "A 79-year-old man with metastatic pancreatic cancer is in the ICU of a community hospital with septic shock and multiorgan failure. He is on three vasopressors, mechanical ventilation and continuous dialysis, and his condition has worsened daily for a week. The intensivist and oncologist agree that CPR would not restore him to any state he valued and would only prolong dying. His son, the legal surrogate, insists that \"everything\" be done, including CPR. Three family meetings with palliative care and the chaplain have not resolved the disagreement.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Enter a do-not-resuscitate order without telling the son"
+      },
+      {
+        "id": "B",
+        "text": "Agree to full CPR and stop discussing the issue"
+      },
+      {
+        "id": "C",
+        "text": "Arrange immediate transfer to another hospital"
+      },
+      {
+        "id": "D",
+        "text": "Plan a limited, slow resuscitation if he arrests"
+      },
+      {
+        "id": "E",
+        "text": "Use the hospital's conflict process, with ethics consultation"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "When a surrogate and the medical team remain in conflict over a treatment the team believes is medically inappropriate, the next step after good communication is the institution's fair, transparent dispute-resolution process, which usually begins with ethics consultation.",
+      "correct": "The team has already done what should come first: repeated, honest family meetings with palliative care and spiritual support. When conflict persists, neither side should act alone. Most hospitals have a stepwise policy: ethics consultation, a second medical opinion, review by an ethics committee, an offer to transfer to a willing physician or facility, and, in some institutions and states, a final decision that a nonbeneficial treatment will not be provided. The process protects the patient, gives the son a fair hearing and supports the clinicians. Meanwhile, the team continues full communication and excellent symptom care.",
+      "distractors": {
+        "A": "A secret do-not-resuscitate order is deceptive and violates the surrogate's right to know and challenge decisions. Some policies permit a DNR order over objection, but only after a transparent process and with the family informed.",
+        "B": "Giving in and ending the discussion abandons both the patient's interests and the clinicians' professional judgment; it is not the next step while the institutional process has not been used.",
+        "C": "Transfer to a willing provider is one step of the process if another team agrees to accept him, but an unstable patient on three vasopressors cannot simply be moved, and transfer is not arranged before the process is used.",
+        "D": "A \"slow code\" is a deliberately ineffective resuscitation that pretends to comply. It is deceptive and unethical; the team either performs CPR properly or does not attempt it under a legitimate order."
+      },
+      "pearl": "Persistent conflict over nonbeneficial treatment goes to the institution's fair process (ethics consultation first). Never a secret DNR order, never a slow code.",
+      "imgNote": "Whether and how a physician may withhold CPR over a surrogate's objection varies by state law and by hospital policy; a few states set out a formal review process in statute. All approaches agree on transparency and a fair process rather than unilateral or secret action.",
+      "highYield": [
+        "First step in a dispute: repeated, honest communication with palliative care support.",
+        "If conflict persists: the hospital's dispute-resolution process, starting with ethics consultation.",
+        "The process may include a second opinion, ethics committee review and an offer of transfer to a willing provider.",
+        "Secret DNR orders and slow codes are deceptive and never acceptable.",
+        "Rules on withholding treatment over surrogate objection vary by state and institution."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "No secret orders, no slow codes",
+        "meaning": "When talking has not resolved a dispute, the next move is a transparent institutional process. Never act in secret (hidden DNR) or pretend (slow code)."
+      }
+    },
+    "glossary": [
+      {
+        "term": "ICU",
+        "plain": "Intensive care unit."
+      }
+    ],
+    "refs": [
+      "Review: medically nonbeneficial treatment, surrogate conflict, ethics consultation and institutional dispute policies"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-015",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Informed refusal of cancer screening",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "informed-refusal",
+      "autonomy",
+      "documentation"
+    ],
+    "stem": "A 55-year-old man comes to the office of his family physician for an annual examination. He has never had colorectal cancer screening. The physician explains the reasons for screening and the options, including colonoscopy and stool-based tests that can be done at home. The man understands that colorectal cancer can be found early and that skipping screening increases his risk of dying from it, and he can explain this back in his own words. He declines every option, saying that he prefers not to think about cancer at this point in his life.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Refer him to a psychiatrist to assess his capacity"
+      },
+      {
+        "id": "B",
+        "text": "Ask him to sign a form releasing the physician from liability"
+      },
+      {
+        "id": "C",
+        "text": "Order a stool-based test and have it mailed to his home"
+      },
+      {
+        "id": "D",
+        "text": "Document his informed refusal and revisit it at later visits"
+      },
+      {
+        "id": "E",
+        "text": "End the physician-patient relationship in writing"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "A capable, informed adult may decline recommended screening; the physician documents the discussion and the informed refusal, respects the decision and offers screening again at future visits.",
+      "correct": "He shows every element of decision-making capacity: he understands the information, appreciates how it applies to him, reasons about it and states a clear, consistent choice. A choice the physician disagrees with is not evidence of incapacity. The physician should respect it, document what was discussed (the recommendation, the options, the risks of declining and his reason), keep the door open by telling him he can change his mind at any time, and raise screening again at future visits, since his priorities may change. Exploring his reluctance gently is reasonable, but pressure is not.",
+      "distractors": {
+        "A": "A capacity evaluation is needed only when there is a reason to doubt capacity, such as confusion or inability to explain the decision. Disagreeing with medical advice is not such a reason, and any physician can assess capacity.",
+        "B": "Asking a patient to sign a release of liability puts the physician's interests first and does not legally protect against negligence. Careful documentation of the informed refusal is what is needed.",
+        "C": "Sending a test he has declined disregards his decision. Ordering tests without consent violates his autonomy.",
+        "E": "Declining a recommendation is not a reason to end a relationship; continued care gives him the best chance of accepting screening later."
+      },
+      "pearl": "Informed refusal is an informed decision: confirm capacity, explain the risks of declining, document, respect it and offer again later.",
+      "highYield": [
+        "A capable adult may refuse any test or treatment, including recommended screening.",
+        "Disagreement with the physician is not evidence of incapacity.",
+        "Document informed refusal: the recommendation, the risks of declining, the alternatives and the patient's reason.",
+        "Offer screening again at later visits; the patient may change his mind."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "A no today is not a no forever",
+        "meaning": "Respect and document an informed refusal, but keep offering: priorities change, and the next visit is another chance."
+      }
+    },
+    "refs": [
+      "Review: informed refusal, decision-making capacity, documentation of declined screening"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-016",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Mandated reporting of suspected child abuse",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "child-abuse",
+      "mandated-reporting",
+      "pediatrics"
+    ],
+    "stem": "A 7-month-old boy is brought to the ED of a community hospital by his mother because he has cried whenever his right leg is moved since yesterday. She says he rolled off a couch onto a carpeted floor. He sits with support but does not crawl or pull to stand. Examination shows swelling of the right thigh and small bruises on both ears. Radiographs show a spiral fracture of the right femoral shaft. The orthopedic surgeon is consulted, and a skeletal survey is ordered.",
+    "lead": "In addition to treating the fracture, which of the following is the most appropriate next step?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Obtain the mother's consent before making any report"
+      },
+      {
+        "id": "B",
+        "text": "Report suspected abuse to child protective services"
+      },
+      {
+        "id": "C",
+        "text": "Wait for the skeletal survey to confirm abuse before reporting"
+      },
+      {
+        "id": "D",
+        "text": "Discharge him with orthopedic follow-up in 1 week"
+      },
+      {
+        "id": "E",
+        "text": "Ask the hospital's attorney whether reporting is needed"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Physicians in every U.S. state are mandated reporters: a reasonable suspicion of child abuse must be reported promptly to child protective services; proof is not required and parental consent is not needed.",
+      "correct": "A femoral fracture in a child who is not yet walking, with a history (a short fall onto carpet) that does not explain a spiral femur fracture, together with bruising of the ears (a protected area rarely bruised by accident), raises a reasonable suspicion of physical abuse. That suspicion is the legal threshold for reporting. The physician reports to child protective services (and, in some states, also to law enforcement) without waiting for the skeletal survey or other workup, and does not need the parent's permission. Reporters acting in good faith are protected from liability in every state. The infant should be kept in a safe setting, usually admitted, while the evaluation continues, and siblings may also need assessment.",
+      "distractors": {
+        "A": "Reporting is a legal duty that does not depend on the parent's consent. The family should usually be told that a report is being made, in a nonaccusatory way, but they cannot veto it.",
+        "C": "The threshold is reasonable suspicion, not confirmation. The skeletal survey is part of the evaluation, but the report should not be delayed for it.",
+        "D": "Discharging an infant to a possibly unsafe home before child protective services has assessed safety could expose him to further, potentially fatal, injury.",
+        "E": "The duty to report is personal to the physician and well established; consulting an attorney only delays a report the law already requires."
+      },
+      "pearl": "Suspicion, not proof, triggers the report. No parental consent needed; good-faith reporters are protected.",
+      "imgNote": "All U.S. states make physicians mandated reporters of suspected child abuse and neglect, and failure to report can lead to criminal penalties and loss of license. The exact agency, timeline and whether law enforcement must also be notified vary by state.",
+      "highYield": [
+        "Physicians must report reasonable suspicion of child abuse; proof is not required.",
+        "Parental consent is not needed, and good-faith reporters are immune from liability.",
+        "Red flags: fractures in a nonambulatory infant, a history that does not match the injury, bruises on the ears, neck or torso.",
+        "A skeletal survey is part of the workup for suspected abuse in children younger than 2 years."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Suspicion is the threshold",
+        "meaning": "The moment the injury and the story do not fit, the report is due. Do not wait for proof, a parent's permission or a lawyer's opinion."
+      }
+    },
+    "glossary": [
+      {
+        "term": "ED",
+        "plain": "Emergency department (the hospital's emergency room)."
+      }
+    ],
+    "refs": [
+      "Review: mandated reporting of child abuse, red flags for nonaccidental trauma, skeletal survey"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-017",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Payment per referral: the federal Anti-Kickback Statute",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "health-systems",
+      "conflict-of-interest",
+      "fraud-and-abuse"
+    ],
+    "stem": "A family physician in a rural office is visited by a representative of a newly opened home health agency. The representative explains that the agency provides skilled nursing and therapy at home and offers the physician a \"marketing fee\" of $100 for each of his Medicare patients he refers to the agency for home health services. The agency has good quality ratings, and the physician regularly refers patients for home health care after hospital discharge.",
+    "lead": "Which of the following is the most appropriate response?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Decline, because paying for these referrals is illegal"
+      },
+      {
+        "id": "B",
+        "text": "Accept, provided that he tells each patient about the fee"
+      },
+      {
+        "id": "C",
+        "text": "Accept, provided that the agency gives high-quality care"
+      },
+      {
+        "id": "D",
+        "text": "Accept, provided that he donates the payments to charity"
+      },
+      {
+        "id": "E",
+        "text": "Accept, but only for patients who have private insurance"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "The federal Anti-Kickback Statute makes it a crime to offer, pay, solicit or receive anything of value in exchange for referrals of patients whose care is paid by federal health programs such as Medicare and Medicaid; payment per referral is also unethical fee-splitting.",
+      "correct": "A payment that rises with each referred Medicare patient is a textbook kickback, whatever it is called. The Anti-Kickback Statute applies to anyone who knowingly and willfully offers or receives remuneration to induce referrals for services paid by a federal health care program; violations can bring criminal penalties, civil fines and exclusion from Medicare and Medicaid. Ethically, referral decisions must be based only on the patient's needs and the quality of the service. The physician should decline, may continue to refer to this agency when it is the best choice for a patient, and may report the offer to his practice's compliance office.",
+      "distractors": {
+        "B": "Disclosure does not make a kickback legal. The statute prohibits the payment itself, regardless of whether patients are told.",
+        "C": "The quality of the agency's care is irrelevant to the legality of paying for referrals; the payment can still distort the physician's choices.",
+        "D": "Receiving the payment is the offense; what he does with the money afterward does not change that.",
+        "E": "The federal statute covers federal program patients, but paying for referrals of privately insured patients is still unethical fee-splitting and is prohibited by many state laws."
+      },
+      "pearl": "Refer for the patient's need, never for a fee. Any payment tied to referrals of Medicare or Medicaid patients is a federal crime under the Anti-Kickback Statute.",
+      "imgNote": "Two federal laws are often confused: the Anti-Kickback Statute (no payment of any kind in exchange for referrals of federal program patients, applies to everyone) and the Stark Law (physicians may not refer Medicare or Medicaid patients for certain services to entities in which they or family members have a financial interest, with specific exceptions). State laws add further rules.",
+      "highYield": [
+        "Anti-Kickback Statute: offering or receiving anything of value for referrals of federal program patients is a crime.",
+        "Disclosure, high quality or donating the money does not make a kickback legal.",
+        "Stark Law: physician self-referral of Medicare or Medicaid patients to entities in which the physician has a financial interest, with exceptions.",
+        "Fee-splitting (payment for referrals) is unethical for any patient, whatever the insurer."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Kickback = cash for referral; Stark = stake in the business",
+        "meaning": "The Anti-Kickback Statute is about payment in exchange for referrals, by anyone. The Stark Law is about a physician referring to a business in which he or his family has a financial stake."
+      }
+    },
+    "glossary": [
+      {
+        "term": "home health agency",
+        "plain": "A company that sends nurses and therapists to care for patients in their homes."
+      },
+      {
+        "term": "Medicare",
+        "plain": "The U.S. federal health insurance program for people aged 65 years or older and some younger people with disabilities."
+      }
+    ],
+    "refs": [
+      "Review: Anti-Kickback Statute, Stark Law, fee-splitting and conflicts of interest in referrals"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-018",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Social media friend request from a patient's parent",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "professionalism",
+      "boundaries",
+      "social-media"
+    ],
+    "stem": "A pediatrician in a busy suburban office has cared for a 6-year-old girl with asthma since birth. The girl's mother, who is friendly and grateful, sends the pediatrician a friend request on a social media site where the pediatrician posts personal photographs of her family and vacations. The next day, the mother also sends a private message through the same site asking whether her daughter can skip her controller inhaler while on vacation.",
+    "lead": "Which of the following is the most appropriate response?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Accept the request to strengthen the relationship"
+      },
+      {
+        "id": "B",
+        "text": "Accept the request and limit what the mother can see"
+      },
+      {
+        "id": "C",
+        "text": "Decline and redirect her to the practice's patient portal"
+      },
+      {
+        "id": "D",
+        "text": "Accept and answer clinical questions by private message"
+      },
+      {
+        "id": "E",
+        "text": "Report the mother to the practice manager for misconduct"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Physicians keep personal and professional online lives separate: they generally decline personal social media connections with patients or their families and direct clinical communication to secure, documented channels.",
+      "correct": "A personal social media connection blurs the line between friendship and the professional relationship, exposes the physician's private life and the family's information, and makes it unclear when the pediatrician is speaking as a doctor. Clinical advice by private message is also a privacy and documentation problem: it is not secure, not part of the medical record, and may not be seen promptly. The kind response is to decline politely, explain that she keeps personal accounts separate from her practice, and answer the inhaler question through the practice's secure patient portal or by telephone so the advice is documented.",
+      "distractors": {
+        "A": "Accepting creates a dual relationship that can undermine objectivity and confidentiality. Rapport is built in the clinical relationship, not on a personal account.",
+        "B": "Restricting what the mother can see still creates a personal connection on a platform not designed for patient care, and does not solve the problem of clinical questions sent there.",
+        "D": "Answering clinical questions on a social media site is not secure, is not documented in the record and invites urgent messages that may be missed.",
+        "E": "A friend request from a grateful parent is not misconduct. It calls for a polite boundary, not a complaint."
+      },
+      "pearl": "Keep personal and professional online lives separate: decline personal connections kindly and move clinical questions to secure, documented channels.",
+      "highYield": [
+        "Physicians generally decline personal social media connections with current patients and their families.",
+        "Clinical advice belongs in secure, documented channels (patient portal, telephone, visit), not social media.",
+        "Separate personal and professional online profiles if a professional presence is desired.",
+        "Never post patient information or images online without explicit consent, even if the patient seems unidentifiable."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Two doors",
+        "meaning": "Picture two doors: the clinic door, through which patients and parents enter for care, and the front door of your home for friends. A friend request asks a parent to walk through the wrong door; kindly point to the clinic door."
+      }
+    },
+    "refs": [
+      "Review: professionalism and social media, boundaries, secure electronic communication with patients"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-019",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Patient asks her physician on a date",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "professionalism",
+      "boundaries"
+    ],
+    "stem": "A 34-year-old internist in a group practice in a small town has treated a 31-year-old woman for moderate persistent asthma for 2 years. At the end of an office visit today, after her inhaler technique is reviewed, she says that she has enjoyed getting to know him and asks whether he would like to have dinner with her this weekend. Neither is married. She has no other medical problems.",
+    "lead": "Which of the following is the most appropriate response by the physician?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Accept, because she initiated the invitation"
+      },
+      {
+        "id": "B",
+        "text": "Accept, but avoid discussing her health on the date"
+      },
+      {
+        "id": "C",
+        "text": "Refer her to a colleague without explaining why"
+      },
+      {
+        "id": "D",
+        "text": "Accept and document that she made the invitation"
+      },
+      {
+        "id": "E",
+        "text": "Decline and keep the relationship professional"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "A romantic or sexual relationship with a current patient is unethical regardless of who initiates it, because the physician's power and the patient's trust make true equality impossible; the physician kindly declines and maintains professional boundaries.",
+      "correct": "The physician is responsible for the boundary, not the patient. Dating a current patient exploits the trust, emotional closeness and personal knowledge that come from the clinical relationship and threatens his objectivity in her care. The appropriate response is a clear, respectful refusal that does not shame her (for example, thanking her and explaining that he does not date patients) and continuing to provide her usual care. If he believed the relationship had become uncomfortable for either of them, he could help her transfer care with an explanation, but a hasty referral is not required.",
+      "distractors": {
+        "A": "Who initiates is irrelevant: the physician holds the power in the relationship and the duty to keep the boundary.",
+        "B": "Avoiding health topics on a date does not change the fact that she is his current patient; the relationship itself is the violation.",
+        "C": "Sending her away without explanation feels like punishment and abandonment, and is unnecessary if he declines respectfully and continues to treat her professionally.",
+        "D": "Documenting who initiated the invitation does not make a relationship with a current patient acceptable."
+      },
+      "pearl": "The patient may ask; the physician must decline. A romantic relationship with a current patient is never acceptable, whoever starts it.",
+      "imgNote": "In the U.S., a sexual relationship with a current patient is grounds for discipline by state medical boards. Rules on relationships with former patients vary, and are strictest for psychiatrists, for whom a relationship with a former patient is considered unethical.",
+      "highYield": [
+        "Romantic or sexual relationships with current patients are unethical, whoever initiates them.",
+        "The physician, not the patient, is responsible for maintaining the boundary.",
+        "Decline kindly and continue professional care; avoid shaming the patient.",
+        "For psychiatrists, a romantic relationship with a former patient is also considered unethical."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "She may ask; he must hold the line",
+        "meaning": "A patient is free to ask; the physician is the one who must hold the professional line, because the power in the relationship is his."
+      }
+    },
+    "refs": [
+      "Review: professional boundaries, romantic relationships with patients, boundary violations"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-020",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Offering a chaperone for a sensitive examination",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "professionalism",
+      "chaperone",
+      "sensitive-examination"
+    ],
+    "stem": "A 19-year-old woman comes to a university student health clinic because of vaginal discharge and pelvic pain for 4 days. She has one male sexual partner. Her temperature is 37.9 C (100.2 F). The physician, a 45-year-old man, decides that a pelvic examination is needed to evaluate for pelvic inflammatory disease. Her roommate has come with her and is sitting in the waiting area.",
+    "lead": "Which of the following is the most appropriate approach to the examination?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Proceed alone, because she is an adult"
+      },
+      {
+        "id": "B",
+        "text": "Ask her roommate to act as the chaperone"
+      },
+      {
+        "id": "C",
+        "text": "Ask her to sign a waiver before proceeding"
+      },
+      {
+        "id": "D",
+        "text": "Offer a trained chaperone for the examination"
+      },
+      {
+        "id": "E",
+        "text": "Defer the examination to a female physician"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "For breast, genital and rectal examinations, a trained chaperone from the staff should be offered (and in many institutions is required), regardless of the sexes of the physician and patient; a friend or relative is not a substitute.",
+      "correct": "A chaperone protects the patient's comfort and dignity, provides reassurance, can assist with the examination and protects both the patient and the physician against misunderstanding. Professional guidance is that a trained member of the staff (such as a nurse or medical assistant) be offered for intimate examinations and that the patient's preference be respected; many institutions and some states require a chaperone for these examinations. The physician should explain why the examination is needed and what it involves, obtain her consent, and keep any discussion of sensitive history (sexual activity, possible pregnancy) private, with the chaperone out of the room if she prefers.",
+      "distractors": {
+        "A": "Being an adult does not remove the need to offer a chaperone; chaperones are recommended for intimate examinations of adults.",
+        "B": "A friend or relative may stay for support if the patient wishes, but is not a trained, neutral chaperone and may make the patient less willing to share sensitive history.",
+        "C": "A waiver is not standard practice and does not replace offering a chaperone and obtaining informed consent for the examination itself.",
+        "E": "A female physician may be offered if the patient asks, but the examination is needed now, and the sex of the physician does not change the need for a chaperone."
+      },
+      "pearl": "Intimate examination: explain, obtain consent and offer a trained staff chaperone, whatever the sexes involved. Family and friends are not chaperones.",
+      "imgNote": "In the U.S., chaperone policies are set by institutions and professional bodies, and a few states have laws on chaperones for intimate examinations. Document whether a chaperone was offered and present, and the chaperone's name.",
+      "highYield": [
+        "Offer a trained staff chaperone for breast, genital and rectal examinations.",
+        "This applies regardless of the sexes of the physician and the patient.",
+        "A friend or relative is not a substitute for a trained chaperone.",
+        "Take sensitive history privately, and document the chaperone's presence and name."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Intimate exam, staff chaperone, every time",
+        "meaning": "Whenever the examination includes the breasts, genitals or rectum, offer a trained staff member as chaperone, no matter who the patient and physician are."
+      }
+    },
+    "refs": [
+      "Review: chaperones for sensitive examinations, consent for intimate examinations"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-021",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Discovering a previous physician's error",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "disclosure",
+      "professionalism",
+      "communication"
+    ],
+    "stem": "A 52-year-old woman transfers her care to a new primary care physician in an internal medicine office. Records from her previous practice show that a chest CT 2 years ago, done for a cough, reported a 9-mm solid lung nodule and recommended a follow-up CT in 3 months; there is no evidence that the result was communicated or the follow-up ordered. Last week a CT ordered by the new physician showed a 2.6-cm spiculated mass at the same site. Reviewing the reports with him, she asks, \"Should this have been found earlier?\"",
+    "lead": "Which of the following is the most appropriate response?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Tell her the previous physician was negligent"
+      },
+      {
+        "id": "B",
+        "text": "Explain what the records show and plan the next steps"
+      },
+      {
+        "id": "C",
+        "text": "Say that he cannot comment on another doctor's care"
+      },
+      {
+        "id": "D",
+        "text": "Advise her to consult a malpractice attorney"
+      },
+      {
+        "id": "E",
+        "text": "Reassure her that earlier detection would not have mattered"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "When a physician discovers what appears to be another clinician's error, he gives the patient honest, factual information about what the records show without speculating or assigning blame, focuses on her care, and may discuss the matter with the other clinician.",
+      "correct": "She asked a direct question and is entitled to an honest answer. The facts are clear from the records: a nodule was found, follow-up imaging was recommended, and it was not done. He can say exactly that, acknowledge that it is upsetting, and explain that he does not know the full circumstances (for example, whether she was contacted). He should not declare negligence or predict what would have happened, because he lacks the whole picture. He then moves to what matters most now: prompt tissue diagnosis, staging and referral. It is also appropriate to contact the previous physician so that practice can review its system and take part in disclosure.",
+      "distractors": {
+        "A": "Declaring negligence is a legal and clinical judgment he cannot make from incomplete records; there may be information he does not have, such as unanswered calls or a declined referral.",
+        "C": "Refusing to discuss the records is evasive and damages trust. Physicians have a duty to be honest with patients about facts in their records, including other clinicians' lapses.",
+        "D": "Whether to seek legal advice is her decision. Steering her to an attorney replaces honest communication and care with a legal referral.",
+        "E": "A 9-mm solid nodule that grew to a 2.6-cm spiculated mass may well have been diagnosed at an earlier stage. Offering false reassurance is dishonest."
+      },
+      "pearl": "Another physician's possible error: give facts, not verdicts. Say what the records show, avoid blame and speculation, and focus on the patient's next steps.",
+      "highYield": [
+        "Patients are entitled to honest, factual answers about their records, including other clinicians' lapses.",
+        "State facts; do not label care as negligent or speculate about outcomes without the full picture.",
+        "Focus on the patient's current care and next steps.",
+        "It is appropriate to discuss the event with the other clinician so it can be reviewed and disclosed."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Facts, not verdicts",
+        "meaning": "Say what the records show (facts) and what happens next. Leave judgments about negligence (verdicts) to the review process and the courts."
+      }
+    },
+    "refs": [
+      "Review: disclosure of errors by other clinicians, honesty with patients, follow-up of incidental pulmonary nodules"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-022",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "HIV diagnosis and a patient who will not tell his partner",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "confidentiality",
+      "hiv",
+      "public-health"
+    ],
+    "stem": "A 29-year-old man comes to an urban primary care clinic to discuss test results. His HIV antibody-antigen test is positive and confirmed, with a high viral load. He has had sexual intercourse without condoms with his female partner of 1 year, who is not aware of the result. After counseling about the importance of protecting her and an offer to help him tell her, he refuses to inform her and asks the physician not to tell anyone. He agrees to start antiretroviral therapy.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Report the case and use health department partner services"
+      },
+      {
+        "id": "B",
+        "text": "Telephone the partner today to tell her of his diagnosis"
+      },
+      {
+        "id": "C",
+        "text": "Keep the information confidential and take no further action"
+      },
+      {
+        "id": "D",
+        "text": "Notify the police that he is exposing his partner to HIV"
+      },
+      {
+        "id": "E",
+        "text": "Send the partner a letter advising her to have an HIV test"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "HIV infection is reportable to public health authorities in every U.S. state, and health department partner services notify exposed partners confidentially without naming the index patient; this is the preferred route when a patient refuses to tell an at-risk partner.",
+      "correct": "The partner is at ongoing, identifiable risk, but the first steps are persuasion and the public health system, not a direct breach. All states require named reporting of HIV diagnoses to the health department, so the report is required anyway, and he should be told this. Health department partner services contact exposed partners, offer testing, prevention (including preexposure prophylaxis) and treatment, and do not reveal who the index patient is. The physician keeps counseling him, explains that effective treatment with an undetectable viral load prevents sexual transmission, and documents the discussion. Whether a physician may, or must, notify a partner directly varies by state; many states permit it as a last resort after partner services, but it is not the first step.",
+      "distractors": {
+        "B": "Direct notification by the physician is permitted only in some states and generally as a last resort; it breaks confidentiality more than necessary while partner services offer an anonymous route.",
+        "C": "Doing nothing leaves an identifiable partner at continuing risk and ignores the legal duty to report HIV to the health department.",
+        "D": "Police notification is not part of medical management. Criminal laws on HIV exposure vary by state, and reporting to police would violate confidentiality without protecting the partner.",
+        "E": "A letter from the physician still effectively discloses that she was exposed through him and bypasses the trained partner-services process; it is a direct notification under another name."
+      },
+      "pearl": "Patient will not tell an at-risk partner: keep counseling, report as required, and use health department partner services, which notify partners without naming the patient. Direct physician notification varies by state and is a last resort.",
+      "imgNote": "In the U.S., confidentiality exceptions and partner-notification rules are largely state law. Name-based HIV reporting to public health authorities is required in all states; whether a physician is permitted to warn a partner directly varies by state.",
+      "highYield": [
+        "HIV is reportable by name to the health department in every U.S. state.",
+        "Health department partner services notify exposed partners without revealing the index patient's identity.",
+        "Direct physician notification of a partner is permitted in some states, usually only as a last resort.",
+        "Undetectable viral load on treatment prevents sexual transmission; offer the partner testing and preexposure prophylaxis."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Persuade, report, partner services",
+        "meaning": "Three steps in order: keep persuading the patient to tell his partner, make the required report, and let health department partner services notify the partner anonymously."
+      }
+    },
+    "refs": [
+      "Review: HIV reporting and partner notification, confidentiality and its exceptions, partner services"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-023",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Allocating the last intensive care bed",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "resource-allocation",
+      "justice"
+    ],
+    "stem": "During a severe influenza season, the ED physician at a community hospital has one remaining ICU bed and no ability to transfer patients for several hours. Two patients need a decision. A 72-year-old woman, a retired teacher, with septic shock from pyelonephritis needs a norepinephrine infusion and has a good baseline functional status. A 40-year-old state senator with mild diabetic ketoacidosis has a normal mental status, a pH of 7.28, and a bicarbonate of 16 mEq/L; the hospital's step-down unit can manage an insulin infusion.",
+    "lead": "Which of the following principles should guide the allocation of the ICU bed?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The order in which the patients arrived"
+      },
+      {
+        "id": "B",
+        "text": "The patients' prominence in the community"
+      },
+      {
+        "id": "C",
+        "text": "Medical need and likelihood of benefit"
+      },
+      {
+        "id": "D",
+        "text": "Priority for the younger patient"
+      },
+      {
+        "id": "E",
+        "text": "Ability to pay for intensive care"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Scarce critical care resources are allocated by medical criteria, chiefly urgency of need and likelihood of benefit, not by social worth, wealth, fame or age alone.",
+      "correct": "The 72-year-old woman needs vasopressor support, which requires intensive care, and her good baseline makes it likely that she will benefit and survive. The senator's mild ketoacidosis can be safely treated in the step-down unit. Allocating by medical need and expected benefit is fair, transparent and consistent with the principle of justice. Characteristics unrelated to medical need, such as social position, ability to pay, or age by itself, are not acceptable criteria; age matters only to the extent that it affects the likelihood of benefit. Decisions should be documented and, when shortages are sustained, guided by an institutional triage policy rather than by the bedside clinician alone.",
+      "distractors": {
+        "A": "First come, first served is a reasonable tie-breaker when needs and expected benefit are equal, but not when one patient clearly needs the bed more.",
+        "B": "Social prominence is a social-worth criterion and is never an acceptable reason to give or deny care.",
+        "D": "Age alone is not a fair criterion; age matters only when it affects the likelihood of benefit. Here the older patient needs intensive care and is likely to benefit.",
+        "E": "Ability to pay may not determine emergency or critical care allocation; it violates justice and, in the ED, federal law requiring stabilization regardless of payment."
+      },
+      "pearl": "Allocate scarce care by medical need and likelihood of benefit. Never by wealth, fame or social worth; age only as it affects benefit; arrival order only as a tie-breaker.",
+      "highYield": [
+        "Scarce resources are allocated by medical need and likelihood of benefit (justice).",
+        "Social worth, wealth, fame and insurance status are never acceptable criteria.",
+        "Age alone is not a criterion; it matters only through its effect on expected benefit.",
+        "In sustained shortages, use a transparent institutional triage policy, not individual bedside judgment alone."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Need and benefit, not status",
+        "meaning": "The bed goes to the patient who needs it most and is likely to benefit, never to the one with the most status, money or influence."
+      }
+    },
+    "glossary": [
+      {
+        "term": "ED",
+        "plain": "Emergency department (the hospital's emergency room)."
+      },
+      {
+        "term": "ICU",
+        "plain": "Intensive care unit."
+      },
+      {
+        "term": "step-down unit",
+        "plain": "A hospital unit with more nursing and monitoring than a regular ward but less than an ICU."
+      }
+    ],
+    "refs": [
+      "Review: allocation of scarce resources, justice, critical care triage"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-024",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Therapeutic misconception during consent for a phase 1 trial",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-ethics",
+      "informed-consent",
+      "clinical-trials"
+    ],
+    "stem": "A 64-year-old man with metastatic colon cancer that has progressed after three lines of chemotherapy is being enrolled in a phase 1 dose-escalation trial of a new drug at an academic cancer center. The investigator has reviewed the consent form with him. When asked to describe the study in his own words, he says, \"This drug is going to shrink my tumor. That's why they're giving it to me, and I'll get the dose that works best for me.\" He has decision-making capacity and is eager to sign.",
+    "lead": "Which of the following is the most appropriate response by the investigator?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Enroll him, because he is eager and has signed"
+      },
+      {
+        "id": "B",
+        "text": "Exclude him, because he does not understand the study"
+      },
+      {
+        "id": "C",
+        "text": "Tell him that a good response is likely"
+      },
+      {
+        "id": "D",
+        "text": "Ask his family to explain the study to him later"
+      },
+      {
+        "id": "E",
+        "text": "Explain that the trial's main aim is safe dosing and reassess"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Therapeutic misconception is a research participant's belief that the study is designed mainly for his personal benefit; the investigator must correct it before enrollment so that consent is truly informed.",
+      "correct": "His words show three misunderstandings: that the drug will work, that the study exists to treat him, and that his dose will be individually chosen for benefit. A phase 1 trial's primary purpose is to establish safety and a tolerable dose; doses are assigned by protocol (by cohort), and the chance of personal benefit is uncertain and usually small. Consent is not valid if he agrees under a false belief, so the investigator must explain the purpose, the uncertain benefit, the risks and the alternatives (including palliative care alone), and then ask him again to describe the study in his own words. If he then understands and still wants to take part, enrollment is appropriate; hope for benefit is acceptable as long as it rests on accurate information.",
+      "distractors": {
+        "A": "A signature is not informed consent. His explanation shows he has not understood the study's purpose, so enrolling him now would not be ethical.",
+        "B": "He has capacity; a misunderstanding should be corrected, not used to exclude him. After a clear explanation, he may well understand and choose to participate.",
+        "C": "Telling him a response is likely reinforces the misconception and is inaccurate for a phase 1 dose-escalation study.",
+        "D": "The investigator, not the family, is responsible for informed consent, and enrollment cannot proceed until he understands."
+      },
+      "pearl": "Therapeutic misconception: the participant thinks research is personalized treatment. Correct it (purpose, assignment by protocol, uncertain benefit) and confirm understanding with teach-back before enrolling.",
+      "highYield": [
+        "Therapeutic misconception = believing a research study is designed mainly to benefit the individual participant.",
+        "Phase 1 trials aim to find a safe dose; personal benefit is uncertain and usually small.",
+        "Valid consent requires understanding the purpose, risks, uncertain benefit, alternatives and the right to withdraw.",
+        "Confirm understanding by asking the participant to explain the study in his own words."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Treatment aims to help you; research aims to learn",
+        "meaning": "In treatment, everything is chosen for your benefit. In research, the protocol is designed to answer a question; benefit to you is possible but not the purpose and not promised."
+      }
+    },
+    "refs": [
+      "Review: research ethics, informed consent for clinical trials, therapeutic misconception, trial phases"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-025",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "EMTALA: a tertiary center's duty to accept a transfer",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "emtala",
+      "health-systems",
+      "interfacility-transfer"
+    ],
+    "stem": "A cardiothoracic surgeon on call at a tertiary hospital receives a call from the ED physician at a rural hospital 60 miles away. A 54-year-old man has an acute type A aortic dissection confirmed by CT; his blood pressure has been controlled with intravenous esmolol and he is hemodynamically stable. The rural hospital has no cardiac surgeon. The tertiary hospital has an open ICU bed and an available operating room. The surgeon is told that the patient has no health insurance.",
+    "lead": "Which of the following is the most appropriate response by the surgeon?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Decline the transfer because the patient is uninsured"
+      },
+      {
+        "id": "B",
+        "text": "Accept only after the hospital's financial office approves"
+      },
+      {
+        "id": "C",
+        "text": "Advise the rural hospital to admit him to its ICU"
+      },
+      {
+        "id": "D",
+        "text": "Accept, since the center has the capability and capacity"
+      },
+      {
+        "id": "E",
+        "text": "Accept only if the rural hospital guarantees payment"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Under EMTALA, a Medicare-participating hospital with specialized capabilities that has the capacity to treat a patient with an emergency medical condition may not refuse an appropriate transfer from a hospital that lacks those capabilities, regardless of the patient's insurance or ability to pay.",
+      "correct": "EMTALA applies to the receiving hospital as well as the sending one. A type A dissection is an emergency condition that the rural hospital cannot stabilize, because stabilization requires surgery it cannot provide. The tertiary hospital has the specialized capability (cardiac surgery) and the capacity (an ICU bed and operating room), so it must accept the transfer. Asking about insurance or delaying for financial approval is prohibited. The surgeon should accept, give advice on management during transport, and the sending physician arranges an appropriate transfer with qualified personnel and copies of records.",
+      "distractors": {
+        "A": "Refusing an appropriate transfer because of insurance status violates EMTALA's nondiscrimination provision and exposes the hospital and physician to penalties.",
+        "B": "Delaying acceptance for financial screening is prohibited; questions about payment must not delay screening, stabilization or an appropriate transfer.",
+        "C": "The rural hospital cannot stabilize a type A dissection, which needs emergency surgery; keeping him there would not meet the stabilization requirement.",
+        "E": "Making acceptance conditional on payment is a refusal based on ability to pay and is prohibited."
+      },
+      "pearl": "EMTALA binds both ends of a transfer: a hospital with the specialized capability and capacity must accept an appropriate transfer, whatever the patient's insurance.",
+      "imgNote": "EMTALA is a federal law that applies to every hospital that participates in Medicare (almost all U.S. hospitals). It requires a medical screening examination and stabilization of emergency conditions for anyone who comes to the ED, regardless of ability to pay, and it governs transfers between hospitals.",
+      "highYield": [
+        "EMTALA: screening and stabilization of emergency conditions for every ED patient, regardless of ability to pay.",
+        "A hospital with specialized capability and capacity may not refuse an appropriate transfer.",
+        "Insurance or payment questions must not delay screening, stabilization or transfer.",
+        "An appropriate transfer requires acceptance by the receiving hospital, qualified transport, and transfer of records."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Capability plus capacity = must accept",
+        "meaning": "If your hospital can do what the sending hospital cannot (capability) and has a bed and team available (capacity), EMTALA requires you to accept the transfer."
+      }
+    },
+    "glossary": [
+      {
+        "term": "ED",
+        "plain": "Emergency department (the hospital's emergency room)."
+      },
+      {
+        "term": "ICU",
+        "plain": "Intensive care unit."
+      },
+      {
+        "term": "tertiary hospital",
+        "plain": "A large referral hospital with specialized services such as cardiac surgery."
+      }
+    ],
+    "refs": [
+      "Review: EMTALA obligations of sending and receiving hospitals, interfacility transfer"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-026",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Shared decision-making for prostate cancer screening",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "shared-decision-making",
+      "screening",
+      "communication"
+    ],
+    "stem": "A 60-year-old man comes to the office of his primary care physician for a routine visit. A friend was recently diagnosed with prostate cancer, and he asks whether he should have a PSA blood test. He has no urinary symptoms and no family history of prostate cancer, and he is in good health. He says he wants to understand his options before deciding.",
+    "lead": "Which of the following is the most appropriate approach?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Order a PSA test, because screening is recommended at his age"
+      },
+      {
+        "id": "B",
+        "text": "Discuss benefits and harms and decide together on testing"
+      },
+      {
+        "id": "C",
+        "text": "Advise him that PSA testing is not recommended for anyone"
+      },
+      {
+        "id": "D",
+        "text": "Order a PSA test and a prostate MRI at the same time"
+      },
+      {
+        "id": "E",
+        "text": "Refer him to a urologist to make the decision"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "For men aged 55 to 69 years, PSA screening is an individual decision: the physician explains the small potential benefit and the potential harms and decides with the patient according to his values (USPSTF 2018, grade C).",
+      "correct": "The U.S. Preventive Services Task Force (2018) recommends that for men aged 55 to 69 years the decision to have PSA screening be made individually after discussion of benefits and harms. Screening may slightly reduce the chance of dying of prostate cancer, but it carries risks of false-positive results, biopsies and their complications, overdiagnosis of cancers that would never have caused harm, and treatment complications such as incontinence and erectile dysfunction. This is the classic setting for shared decision-making: present the options and their trade-offs in plain language (a decision aid helps), elicit his values and preferences, and reach a decision together. He has asked for exactly this.",
+      "distractors": {
+        "A": "Routine PSA screening without discussion is not recommended for his age group; it ignores the harms and his values.",
+        "C": "The USPSTF recommends against PSA screening for men aged 70 years and older, not for men aged 55 to 69 years, for whom it is an individual choice.",
+        "D": "MRI is used after an elevated PSA to decide on biopsy; it is not a first-line screening test for average-risk men.",
+        "E": "The primary care physician can and should lead this discussion; referral is for an abnormal result or a diagnosis."
+      },
+      "pearl": "PSA at 55 to 69: talk before you test. Benefits are small, harms are real, and the patient's values decide (USPSTF 2018).",
+      "imgNote": "Screening recommendations differ between countries and between U.S. organizations; exam questions usually follow the U.S. Preventive Services Task Force. Shared decision-making, in which the physician explains options and the patient's values guide the choice, is strongly emphasized in U.S. practice. The USPSTF has been updating its 2018 prostate cancer recommendation, so check the current version.",
+      "highYield": [
+        "PSA screening at age 55 to 69 years is an individual decision after discussion (USPSTF 2018, grade C).",
+        "USPSTF (2018) recommends against PSA screening at age 70 years or older.",
+        "Harms: false positives, biopsy complications, overdiagnosis, incontinence and erectile dysfunction from treatment.",
+        "Shared decision-making: present options and trade-offs, elicit values, decide together; decision aids help."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "55 to 69: talk, then test",
+        "meaning": "Between ages 55 and 69, PSA testing follows a conversation about benefits and harms; at 70 or older, routine screening is not recommended."
+      }
+    },
+    "glossary": [
+      {
+        "term": "PSA",
+        "plain": "Prostate-specific antigen, a blood test used in prostate cancer screening."
+      }
+    ],
+    "refs": [
+      "Review: shared decision-making, USPSTF prostate cancer screening recommendation, harms of screening"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-027",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Patient using a traditional herbal remedy with prescribed therapy",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "cultural-humility",
+      "communication",
+      "complementary-medicine"
+    ],
+    "stem": "A 68-year-old woman with type 2 diabetes comes to a community health center for follow-up. She takes metformin, and her hemoglobin A1c is 6.8%. Somewhat hesitantly, she says she also drinks a cinnamon tea prepared by a traditional healer in her community, as her mother did, and asks whether the physician disapproves. She has no symptoms, and her kidney function and liver enzymes are normal.",
+    "lead": "Which of the following is the most appropriate response?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Ask about the tea, check its safety and support its use"
+      },
+      {
+        "id": "B",
+        "text": "Advise her to stop all herbal remedies because they are unproven"
+      },
+      {
+        "id": "C",
+        "text": "Tell her she may stop metformin because the tea is working"
+      },
+      {
+        "id": "D",
+        "text": "Note the tea in the chart without discussing it further"
+      },
+      {
+        "id": "E",
+        "text": "Refer her to a dietitian to replace the tea with diet changes"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "When a patient uses a traditional or complementary remedy, the physician asks about it respectfully and without judgment, checks for interactions and harms, and supports its continued use alongside evidence-based treatment when it is safe.",
+      "correct": "She has taken a risk by disclosing the remedy and is watching for judgment. Responding with curiosity (what is in it, how much, how often, what it means to her) builds trust and keeps her disclosing in the future. Cinnamon tea in usual dietary amounts is unlikely to be harmful, her disease is well controlled on metformin, and her organ function is normal, so there is no medical reason to forbid it. The physician confirms that she continues metformin, asks her to mention any new remedies, and integrates her cultural practice into the care plan. This respects her autonomy and beliefs while keeping her safe.",
+      "distractors": {
+        "B": "A blanket prohibition of a harmless remedy is disrespectful, damages trust, and makes patients less likely to disclose other remedies that may matter.",
+        "C": "Her good control is attributable to metformin; stopping effective therapy on the basis of an unproven remedy would risk worsening diabetes.",
+        "D": "Documenting it is necessary, but she asked a direct question; ignoring it misses the chance to check safety and to build trust.",
+        "E": "She does not need the tea replaced. A dietitian may help with diabetes nutrition generally, but this is not a reason to refer."
+      },
+      "pearl": "Traditional remedy: ask with curiosity, check for harm and interactions, and integrate it if safe. Judgment drives disclosure underground.",
+      "highYield": [
+        "Ask about complementary and traditional remedies openly and without judgment.",
+        "Check each remedy for interactions and toxicity (for example, liver or kidney injury, anticoagulant effects).",
+        "Support harmless practices alongside evidence-based therapy; this builds trust and adherence.",
+        "Advise against a remedy only when it is harmful or replaces effective treatment."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Ask, check, include",
+        "meaning": "Ask about the remedy with curiosity, check it for harm and interactions, and include it in the plan if it is safe."
+      }
+    },
+    "glossary": [
+      {
+        "term": "community health center",
+        "plain": "A federally supported clinic that provides primary care to patients regardless of their ability to pay."
+      }
+    ],
+    "refs": [
+      "Review: cultural humility, complementary and traditional medicine, patient-centered communication"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-028",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Palliative care alongside cancer-directed treatment",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "palliative-care",
+      "end-of-life-care"
+    ],
+    "stem": "A 58-year-old man is seen in an outpatient oncology clinic 2 weeks after a diagnosis of metastatic non-small cell lung cancer with bone metastases. He is about to start combined chemotherapy and immunotherapy and wants every treatment that may help him live longer. He reports hip pain that limits his walking, shortness of breath on exertion, poor sleep and anxiety about his family's future. His performance status is good.",
+    "lead": "Which of the following is the most appropriate recommendation regarding palliative care?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Wait until cancer-directed treatment has stopped"
+      },
+      {
+        "id": "B",
+        "text": "Refer him to hospice instead of starting chemotherapy"
+      },
+      {
+        "id": "C",
+        "text": "Refer him to palliative care now, alongside his treatment"
+      },
+      {
+        "id": "D",
+        "text": "Avoid palliative care, because he wants all treatment"
+      },
+      {
+        "id": "E",
+        "text": "Wait until his expected survival is less than 6 months"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Palliative care focuses on symptoms, quality of life and support for patients and families at any stage of serious illness and can be provided together with curative or life-prolonging treatment; hospice is a specific form of palliative care for the last months of life, generally instead of disease-directed treatment.",
+      "correct": "He has a serious illness with significant symptom burden (bone pain, dyspnea, insomnia, anxiety) and is starting life-prolonging treatment. Palliative care is not \"giving up\": it is added to his oncologic care to control symptoms, support coping and help with communication and advance care planning. In metastatic non-small cell lung cancer, early palliative care alongside standard oncologic care improved quality of life and mood in a well-known randomized trial, without reducing survival. Referral should therefore happen now, at diagnosis.",
+      "distractors": {
+        "A": "Palliative care does not require stopping treatment; waiting leaves his symptoms and distress under-treated during the period he is receiving chemotherapy.",
+        "B": "Hospice is for patients with a prognosis of about 6 months or less who choose to forgo disease-directed treatment; he wants treatment and is a good candidate for it.",
+        "D": "Wanting all treatment is compatible with palliative care, which is provided alongside life-prolonging therapy.",
+        "E": "The 6-month prognosis requirement applies to hospice eligibility under Medicare, not to palliative care."
+      },
+      "pearl": "Palliative care: any stage, any prognosis, alongside treatment. Hospice: prognosis of about 6 months or less, usually in place of disease-directed treatment.",
+      "highYield": [
+        "Palliative care is appropriate at any stage of serious illness, together with curative or life-prolonging treatment.",
+        "Hospice requires a prognosis of 6 months or less if the illness runs its usual course and generally replaces disease-directed treatment.",
+        "Early palliative care in metastatic lung cancer improves quality of life and mood.",
+        "Palliative care covers symptoms, psychosocial and spiritual support, communication and advance care planning."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Palliative: with treatment; hospice: instead of it",
+        "meaning": "Palliative care can start on the day of diagnosis and run with chemotherapy. Hospice begins when the prognosis is about 6 months or less and the patient chooses comfort over disease-directed treatment."
+      }
+    },
+    "refs": [
+      "Review: palliative care versus hospice, early palliative care in advanced cancer"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-029",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "ethics-communication",
+    "topic": "Time-limited trial of mechanical ventilation",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "end-of-life-care",
+      "surrogate-decision-making",
+      "withdrawing-treatment"
+    ],
+    "stem": "A 76-year-old man with severe COPD is in the ED of a regional hospital with pneumonia and worsening hypercapnic respiratory failure despite noninvasive ventilation. He is now too drowsy to take part in decisions, and the intensivist recommends intubation. His wife, his health care agent, says that he would accept a short period on a ventilator if there were a reasonable chance of going home, but would never want to live on one long term. She is afraid that once the breathing tube is placed it can never be removed.",
+    "lead": "Which of the following is the most appropriate response?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Advise against intubation because it cannot be withdrawn later"
+      },
+      {
+        "id": "B",
+        "text": "Offer a time-limited trial of ventilation with agreed goals"
+      },
+      {
+        "id": "C",
+        "text": "Intubate and plan an early tracheostomy for long-term support"
+      },
+      {
+        "id": "D",
+        "text": "Explain that withdrawing ventilation later would need a court order"
+      },
+      {
+        "id": "E",
+        "text": "Obtain an ethics consultation before deciding on intubation"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Withholding and withdrawing life-sustaining treatment are ethically and legally equivalent; when the outcome of a treatment is uncertain, a time-limited trial with agreed goals and a set time for reassessment honors the patient's values.",
+      "correct": "Her fear rests on a common misconception. There is no ethical or legal difference between not starting a treatment and stopping it once it no longer serves the patient's goals. A time-limited trial fits his wishes exactly: intubate and treat the pneumonia for an agreed period (for example, several days), define in advance what improvement would look like, and meet again at that point. If he is improving toward a return home, treatment continues; if not, the ventilator is withdrawn and the focus moves to comfort. This also prevents the opposite harm of declining a treatment that could have worked out of fear of being trapped by it.",
+      "distractors": {
+        "A": "Ventilation can be withdrawn when it no longer meets the patient's goals. Withholding a potentially helpful treatment because of this misconception would deny him a reasonable chance of recovery he would accept.",
+        "C": "Planning long-term support directly contradicts what he would want. Tracheostomy is considered only if prolonged ventilation is consistent with his goals.",
+        "D": "No court order is needed to withdraw a treatment at the request of an authorized surrogate acting on the patient's known wishes.",
+        "E": "There is no conflict or uncertainty about his values, and delaying a decision in worsening respiratory failure is dangerous. Ethics consultation is for disagreement or unclear situations."
+      },
+      "pearl": "Withholding = withdrawing. When the outcome is uncertain, offer a time-limited trial with clear goals and a set date to reassess.",
+      "highYield": [
+        "Withholding and withdrawing life-sustaining treatment are ethically and legally equivalent.",
+        "A time-limited trial sets goals, a duration and a reassessment point before treatment begins.",
+        "Surrogates use substituted judgment: what the patient would want, based on his known values.",
+        "Withdrawing ventilation at an authorized surrogate's request does not require a court order."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "If you may withhold it, you may withdraw it",
+        "meaning": "Any treatment a patient or surrogate could decline at the start can also be stopped later; this makes a time-limited trial a safe way to try it."
+      }
+    },
+    "glossary": [
+      {
+        "term": "ED",
+        "plain": "Emergency department (the hospital's emergency room)."
+      },
+      {
+        "term": "health care agent",
+        "plain": "The person a patient has legally named to make medical decisions if he cannot (also called a health care proxy)."
+      }
+    ],
+    "refs": [
+      "Review: withholding versus withdrawing treatment, time-limited trials, substituted judgment"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-030",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Reducing catheter-associated urinary tract infections",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "quality-improvement",
+      "hospital-acquired-infection",
+      "patient-safety"
+    ],
+    "stem": "The quality committee of a 300-bed hospital reviews its catheter-associated urinary tract infection rate, which is well above the national benchmark. An audit of inpatient wards shows that most catheters were placed appropriately, but that one-third remained in place for 2 or more days after the original indication had ended. Nurses report that they often notice that a catheter is no longer needed but must wait for a physician's removal order, which is frequently delayed.",
+    "lead": "Which of the following interventions is most likely to reduce this hospital's infection rate?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Daily urine cultures from every catheterized patient"
+      },
+      {
+        "id": "B",
+        "text": "Antibiotic prophylaxis for catheterized patients"
+      },
+      {
+        "id": "C",
+        "text": "Routine replacement of catheters every 3 days"
+      },
+      {
+        "id": "D",
+        "text": "A single educational lecture for attending physicians"
+      },
+      {
+        "id": "E",
+        "text": "A nurse-driven protocol for removing unneeded catheters"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "The risk of catheter-associated urinary tract infection rises with each day a catheter remains; the most effective intervention is to remove catheters promptly once they are no longer indicated, and nurse-driven removal protocols do this reliably.",
+      "correct": "The audit identifies the problem precisely: catheters stay in after they are no longer needed because removal depends on a physician's order. A protocol that authorizes nurses to remove a catheter when criteria show that it is no longer indicated (with exceptions defined in advance) removes that bottleneck and shortens catheter duration, which is the strongest modifiable risk factor. It is a system change that works without relying on anyone's memory, unlike education alone. Hospitals often add automatic reminders or stop orders in the electronic record. Catheter-associated urinary tract infection is also one of the hospital-acquired conditions for which Medicare does not pay the extra cost of care.",
+      "distractors": {
+        "A": "Routine cultures detect asymptomatic bacteriuria, which is nearly universal with long-term catheters and should not be treated; this leads to overtreatment without preventing infection.",
+        "B": "Prophylactic antibiotics do not prevent catheter-associated infection in a sustained way and promote resistant organisms and Clostridioides difficile infection.",
+        "C": "Routine scheduled catheter changes are not recommended; catheters are changed for obstruction, infection or malfunction, not on a fixed schedule.",
+        "D": "Education alone is a weak intervention whose effect fades quickly; it does not remove the system barrier the audit found."
+      },
+      "pearl": "The best catheter is the one that has been removed: nurse-driven removal protocols and stop orders cut catheter days and infections.",
+      "imgNote": "Medicare does not pay hospitals for the added cost of certain preventable hospital-acquired conditions, including catheter-associated urinary tract infection, central line-associated bloodstream infection and falls with injury, and public reporting of these rates is common in the U.S.",
+      "highYield": [
+        "Catheter duration is the strongest modifiable risk factor for catheter-associated urinary tract infection.",
+        "Nurse-driven removal protocols and automatic stop orders reduce catheter days and infections.",
+        "Do not screen for or treat asymptomatic bacteriuria in catheterized patients (except before urologic procedures and in pregnancy).",
+        "Education alone is a weak intervention; forcing functions and protocols are stronger."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Every catheter day is a risk day",
+        "meaning": "Infection risk grows with each day the catheter stays in, so the strongest prevention is a system that takes it out the day it is no longer needed."
+      }
+    },
+    "refs": [
+      "Review: prevention of catheter-associated urinary tract infection, nurse-driven protocols, hospital-acquired conditions"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-031",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Risk adjustment before comparing surgeons' outcomes",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "quality-measurement",
+      "risk-adjustment"
+    ],
+    "stem": "A hospital's quality department reports 30-day mortality after coronary artery bypass grafting for each cardiac surgeon over 2 years. One surgeon's mortality is 4.6% (6 of 130 patients), compared with 2.1% for the department as a whole. The department chair, a physician on the quality committee, notes that this surgeon accepts most of the emergency operations, repeat sternotomies and transfers of very high-risk patients from other hospitals. The committee must decide how to interpret the report.",
+    "lead": "Before concluding that this surgeon's performance is worse, which of the following is most important?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Collect 2 more years of data before reviewing the results"
+      },
+      {
+        "id": "B",
+        "text": "Compare his unadjusted mortality with the national average"
+      },
+      {
+        "id": "C",
+        "text": "Restrict his privileges until a review is completed"
+      },
+      {
+        "id": "D",
+        "text": "Adjust each surgeon's mortality for patient risk"
+      },
+      {
+        "id": "E",
+        "text": "Remove all emergency cases from his data only"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Outcome measures such as mortality must be risk-adjusted for differences in patient case mix before providers are compared; otherwise clinicians who treat the sickest patients appear to perform worst.",
+      "correct": "Thirty-day mortality depends heavily on how sick the patients were before surgery: age, ejection fraction, emergency status, previous cardiac surgery, kidney function and other factors. This surgeon operates on a much higher-risk population, so a crude comparison is confounded by case mix. Risk adjustment uses a validated model to calculate the expected mortality for each surgeon's patients and compares observed with expected deaths (an observed-to-expected ratio). Only if his observed mortality clearly exceeds the risk-adjusted expectation should the committee consider a performance concern, followed by peer review of the individual cases.",
+      "distractors": {
+        "A": "More data narrows the uncertainty of small numbers, but it does not fix the bias from case mix; 2 more years of unadjusted data would still mislead.",
+        "B": "The national average is also a crude comparison; his high-risk case mix would still make him look worse.",
+        "C": "Restricting privileges on the basis of an unadjusted, confounded measure would be unfair and could discourage surgeons from accepting high-risk patients.",
+        "E": "Removing only his emergency cases distorts the comparison in a different way and still ignores other risk factors such as repeat surgery; all surgeons' data should be adjusted by the same validated model."
+      },
+      "pearl": "Compare like with like: outcome measures must be risk-adjusted (observed versus expected) before judging a clinician or hospital.",
+      "highYield": [
+        "Outcome comparisons between clinicians or hospitals are confounded by case mix unless risk-adjusted.",
+        "Risk adjustment compares observed outcomes with those expected for each provider's patients (observed-to-expected ratio).",
+        "Unadjusted outcome reporting can lead clinicians to avoid high-risk patients.",
+        "Donabedian framework: structure, process and outcome measures; outcome measures need the most risk adjustment."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Compare like with like",
+        "meaning": "Before comparing outcomes, make the patients comparable: adjust for how sick each clinician's patients were, so that taking the hardest cases is not mistaken for poor care."
+      }
+    },
+    "refs": [
+      "Review: quality measurement, outcome measures, risk adjustment and case mix, observed-to-expected ratios"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-b-032",
+    "step": "step3",
+    "system": "ethics",
+    "discipline": "patient-safety",
+    "topic": "Control chart: shift signaling special-cause variation",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "quality-improvement",
+      "statistical-process-control"
+    ],
+    "stem": "A primary care clinic tracks the monthly percentage of its patients with diabetes who had a hemoglobin A1c measured in the previous 6 months. A quality-improvement team plotted 24 months of data on a control chart. During the first 12 months, the center line was 72% and the upper and lower control limits were 80% and 64%, and all points fell randomly around the center line. After the team introduced standing orders and pre-visit reminders in month 12, each of the next 10 monthly values was above the center line, ranging from 74% to 79%.",
+    "lead": "Which of the following is the most appropriate interpretation?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Special-cause variation suggesting a real improvement"
+      },
+      {
+        "id": "B",
+        "text": "Common-cause variation showing no real change"
+      },
+      {
+        "id": "C",
+        "text": "No signal, because no point exceeded the upper control limit"
+      },
+      {
+        "id": "D",
+        "text": "An unreliable chart, because the limits are too wide"
+      },
+      {
+        "id": "E",
+        "text": "A process that has become out of control in a harmful way"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "On a control chart, a run of many consecutive points on one side of the center line (a shift) signals special-cause variation even when every point lies within the control limits; after an intentional change, it suggests that the change produced a real effect.",
+      "correct": "Points that fall randomly around the center line within the limits represent common-cause variation, the normal noise of a stable process. Special-cause variation is signaled by points outside the control limits, but also by nonrandom patterns within them. The most widely used pattern is a shift: a run of consecutive points on the same side of the center line, with commonly used rules setting the threshold at 8 or 9 points. Ten consecutive points above the center line meet any of these rules. Because the shift began right after the intervention, the most reasonable interpretation is that the change improved the process. The team should recalculate the center line and limits from the new data to confirm the new level is sustained.",
+      "distractors": {
+        "B": "Common-cause variation means points scatter randomly around the center line. Ten consecutive points on one side are very unlikely to occur by chance in a stable process.",
+        "C": "Exceeding a control limit is only one of several signals of special-cause variation; shifts and trends within the limits are also signals.",
+        "D": "Control limits are calculated from the process's own variation (about 3 standard deviations from the center line), so they are not \"too wide\" by choice, and the pattern within them is still interpretable.",
+        "E": "The shift is in the desirable direction (more patients tested) and began right after an intended improvement, so it is a favorable special cause, not a harmful one."
+      },
+      "pearl": "A long run on one side of the center line is a signal, even inside the control limits. After an intervention, a sustained favorable shift suggests real improvement.",
+      "highYield": [
+        "Common-cause variation = random noise of a stable process; special-cause variation = a nonrandom signal.",
+        "Signals include a point outside the control limits and a shift (8 or 9 consecutive points on one side of the center line, by common rules).",
+        "Control limits are set at about 3 standard deviations from the center line, calculated from the process data.",
+        "After a sustained shift from an intervention, recalculate the center line and limits for the new process."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "A long run on one side is a signal",
+        "meaning": "You do not need to break a control limit to show change: a long run of points all on one side of the center line (8 or 9 in a row by common rules) means something real has shifted."
+      }
+    },
+    "glossary": [
+      {
+        "term": "standing orders",
+        "plain": "Pre-approved protocols that let nurses or medical assistants order routine tests or vaccines without a separate physician order each time."
+      }
+    ],
+    "refs": [
+      "Review: statistical process control, control charts and run charts, common-cause versus special-cause variation"
+    ],
+    "status": "draft-ai"
+  }
+]

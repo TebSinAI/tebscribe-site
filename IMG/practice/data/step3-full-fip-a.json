@@ -1,0 +1,2107 @@
+[
+  {
+    "id": "s3f-a-001",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Drug advertisement: causal claim from observational data",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "drug-advertisement",
+      "confounding",
+      "study-design"
+    ],
+    "stem": "A primary care physician in the office reviews a journal advertisement for a cholesterol-lowering drug. It reads:\n\n\"CORVASTIN (fictional drug). PROTECT YOUR PATIENTS' MEMORY. Adults taking Corvastin had 40% less dementia (hazard ratio 0.60, 95% CI 0.50 to 0.72).\"\n\nThe small print states that the result comes from a registry of 60,000 adults aged 65 years and older followed for 8 years. Participants who chose to fill Corvastin prescriptions were compared with those who did not; the analysis adjusted for age and sex. No randomized trial of Corvastin for dementia is cited.",
+    "lead": "Which of the following is the most important reason the advertisement's claim of protection is not established?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The confidence interval is too wide to exclude no effect"
+      },
+      {
+        "id": "B",
+        "text": "The follow-up period is too short to detect dementia"
+      },
+      {
+        "id": "C",
+        "text": "The hazard ratio cannot be converted into an absolute risk for a patient"
+      },
+      {
+        "id": "D",
+        "text": "Drug users probably differed in other ways that affect dementia risk"
+      },
+      {
+        "id": "E",
+        "text": "The sample is too small to detect a modest effect"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "An association from an observational cohort, adjusted only for age and sex, cannot establish that a drug causes a benefit, because people who take a preventive drug differ systematically from those who do not (confounding, including the healthy user effect).",
+      "correct": "The data come from a registry in which participants chose whether to take the drug, so the comparison is observational. People who fill and keep taking a preventive drug tend to be healthier, better educated, more physically active and more engaged with health care than people who do not (the healthy user or healthy adherer effect), and each of these traits lowers dementia risk on its own. Adjustment for age and sex removes only two of many possible confounders. The association is precise and statistically significant, but precision does not remove bias. Only random assignment balances measured and unmeasured confounders, so a randomized trial with dementia as an outcome is needed before the advertisement's word \"protect\" can be accepted.",
+      "distractors": {
+        "A": "The 95% CI of 0.50 to 0.72 lies entirely below 1.0, so chance is an unlikely explanation. A CI that crossed 1.0 would be the main problem in a different advertisement, but here the estimate is precise and still possibly biased.",
+        "B": "Eight years of follow-up in adults aged 65 and older is long enough to observe many incident dementia cases. Short follow-up would matter for an outcome with a long latent period studied over months, not years.",
+        "C": "A hazard ratio can be combined with the baseline rate of dementia in the comparison group to estimate an absolute difference. The missing absolute figures limit how large the benefit looks, but the more basic problem is whether there is any causal benefit at all.",
+        "E": "With 60,000 participants and many outcome events the study has ample power; its narrow CI shows that. Small samples cause imprecision (random error); this study's problem is systematic error from confounding."
+      },
+      "pearl": "Observational data show association; only randomization supports a causal claim. Ask of every advertisement: was the drug assigned by chance or chosen by the patient?",
+      "imgNote": "U.S. drug advertisements to physicians must be consistent with the approved labeling, but readers still see secondary claims drawn from registries and observational studies. Step 3 expects you to spot when a causal word such as \"protects\" or \"prevents\" rests on non-randomized data.",
+      "highYield": [
+        "Observational studies show association, not causation; confounding can create or hide an effect.",
+        "Healthy user effect: people who take preventive drugs are healthier in many unmeasured ways, so the drug looks protective.",
+        "Adjustment only removes confounders that were measured; randomization balances measured and unmeasured confounders.",
+        "A narrow CI excludes chance, not bias; large registries give precise but possibly biased estimates."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Chosen versus assigned",
+        "meaning": "When patients choose the drug, their other habits come with it (confounding). When chance assigns the drug, those habits are spread evenly between groups, so any difference can be credited to the drug."
+      }
+    },
+    "glossary": [
+      {
+        "term": "registry",
+        "plain": "A database that records information about a large group of patients over time, without assigning any treatment."
+      }
+    ],
+    "refs": [
+      "Review: confounding, healthy user effect, observational versus randomized evidence in drug promotion"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-002",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Drug advertisement: non-inferiority margin not met",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "drug-advertisement",
+      "non-inferiority",
+      "confidence-interval"
+    ],
+    "stem": "A hospitalist on the inpatient ward is given an advertisement for a new oral anticoagulant. The headline reads: \"THROMBANEX (fictional drug): AS EFFECTIVE AS WARFARIN for preventing stroke in atrial fibrillation.\"\n\nThe supporting trial randomly assigned 9,000 patients with atrial fibrillation to Thrombanex or dose-adjusted warfarin for 2 years. Before the trial began, the investigators stated that Thrombanex would be considered non-inferior if the upper limit of the 95% CI for the hazard ratio of stroke or systemic embolism was below 1.30. The results are shown.",
+    "table": {
+      "caption": "Primary outcome at 2 years",
+      "headers": [
+        "Outcome",
+        "Thrombanex (n = 4,500)",
+        "Warfarin (n = 4,500)",
+        "Hazard ratio (95% CI)"
+      ],
+      "rows": [
+        [
+          "Stroke or systemic embolism",
+          "99 (2.2%)",
+          "90 (2.0%)",
+          "1.10 (0.85 to 1.42)"
+        ]
+      ]
+    },
+    "lead": "Which of the following conclusions is best supported by these results?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Non-inferiority of Thrombanex to warfarin has not been shown"
+      },
+      {
+        "id": "B",
+        "text": "Thrombanex has been shown to be therapeutically equivalent to warfarin"
+      },
+      {
+        "id": "C",
+        "text": "Thrombanex has been shown to be inferior to warfarin"
+      },
+      {
+        "id": "D",
+        "text": "Thrombanex has been shown to be non-inferior to warfarin"
+      },
+      {
+        "id": "E",
+        "text": "Thrombanex has been shown to be superior to warfarin"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "In a non-inferiority trial the new drug is declared non-inferior only if the whole confidence interval lies on the favorable side of the prespecified margin; an upper limit beyond the margin means non-inferiority is not shown, even though inferiority is not proven either.",
+      "correct": "The prespecified margin is a hazard ratio of 1.30: the trial can call Thrombanex non-inferior only if the upper limit of the 95% CI is below 1.30. The observed upper limit is 1.42, so the data are compatible with Thrombanex being up to 42% worse than warfarin, more than the investigators said they would accept. Non-inferiority has therefore not been demonstrated, and the headline \"as effective as warfarin\" is not supported. At the same time the CI includes 1.0 (its lower limit is 0.85), so the trial also has not proved that Thrombanex is worse. The honest summary is that the result is inconclusive with respect to the margin.",
+      "distractors": {
+        "B": "Equivalence requires the whole CI to lie within margins on both sides of 1.0 (for example 0.77 to 1.30). The upper limit of 1.42 falls outside, so equivalence is not shown. Equivalence would be supported by a CI such as 0.90 to 1.20.",
+        "C": "Inferiority would be shown if the entire CI lay above 1.0 (lower limit greater than 1.0). Here the lower limit is 0.85, so the data are also compatible with no difference or a small benefit.",
+        "D": "This is the advertisement's claim. It would be correct only if the upper limit of the CI were below 1.30, for example a CI of 0.85 to 1.25.",
+        "E": "Superiority requires the whole CI to lie below 1.0. The point estimate (1.10) is on the unfavorable side and the CI spans 1.0, so there is no evidence of superiority."
+      },
+      "pearl": "Non-inferiority: look only at the end of the CI nearest the margin. Upper limit below the margin means non-inferior; above it means not shown, which is not the same as inferior.",
+      "highYield": [
+        "Non-inferiority is shown when the whole CI lies on the favorable side of the prespecified margin (here upper limit below 1.30).",
+        "Upper limit beyond the margin with a CI that includes 1.0 -> non-inferiority not shown and inferiority not proven: inconclusive.",
+        "Inferiority requires the entire CI on the unfavorable side of 1.0; superiority requires the entire CI on the favorable side.",
+        "Equivalence requires the CI to lie inside margins on both sides of 1.0.",
+        "The margin must be set before the trial; choosing it afterward invites a misleading claim."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The CI must clear the fence",
+        "meaning": "Picture the non-inferiority margin as a fence at 1.30. The new drug is non-inferior only if its whole confidence interval stays on the safe side of the fence; any part poking over the fence (1.42 here) means the claim fails."
+      }
+    },
+    "glossary": [
+      {
+        "term": "hospitalist",
+        "plain": "A physician whose practice is caring for patients admitted to the hospital."
+      }
+    ],
+    "refs": [
+      "Review: non-inferiority, equivalence and superiority trials; interpreting margins and confidence intervals"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-003",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Drug advertisement: comparator given at a low dose",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "drug-advertisement",
+      "comparator",
+      "trial-design"
+    ],
+    "stem": "A gastroenterologist in an outpatient clinic reviews an advertisement left by a pharmaceutical representative. It reads:\n\n\"GASTROZEN (fictional proton pump inhibitor). SUPERIOR HEALING OF EROSIVE ESOPHAGITIS. 90% healed at 8 weeks versus 75% with omeprazole (p < 0.001).\"\n\nThe small print describes a randomized, double-blind trial in 1,200 adults with endoscopically confirmed erosive esophagitis. Patients received Gastrozen at its full recommended dose or omeprazole 10 mg once daily for 8 weeks; healing was judged at repeat endoscopy by endoscopists unaware of treatment. The trial was funded by the manufacturer of Gastrozen.",
+    "lead": "Which of the following features most undermines the claim that Gastrozen is superior to omeprazole?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Healing was measured at 8 weeks rather than at 1 year"
+      },
+      {
+        "id": "B",
+        "text": "The sample size was too small to compare two active drugs reliably"
+      },
+      {
+        "id": "C",
+        "text": "The study was double-blind"
+      },
+      {
+        "id": "D",
+        "text": "The trial was funded by the manufacturer"
+      },
+      {
+        "id": "E",
+        "text": "The omeprazole dose was lower than the standard healing dose"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "A head-to-head trial in which the comparator is given below its standard effective dose is biased in favor of the new drug, so a superiority claim from it is not credible.",
+      "correct": "The U.S.-labeled dose of omeprazole for healing erosive esophagitis is 20 mg once daily; 10 mg is half that dose and is used in some countries only for maintenance or mild symptoms. Comparing the new drug at its full dose with the old drug at half its usual healing dose guarantees an advantage that tells you nothing about how the two drugs compare when each is used properly. A fair comparison gives each arm its optimal, guideline-recommended regimen. Everything else about the trial (randomization, blinding, objective endoscopic outcome, large size) is sound, which is exactly why the comparator dose is the single feature that most undermines the claim.",
+      "distractors": {
+        "A": "Eight weeks is the usual time point for judging healing of erosive esophagitis, so the outcome timing is appropriate. Long-term data would matter for a claim about maintenance of remission or long-term safety.",
+        "B": "With 1,200 patients and a 15-percentage-point difference, the trial has ample power and a very small p value. Sample size would be a concern if the difference were small and nonsignificant.",
+        "C": "Double blinding, together with endoscopists who were unaware of treatment, protects against biased outcome assessment and is a strength. Lack of blinding would be a weakness, especially for a subjective outcome.",
+        "D": "Industry funding is common and is a reason to read the methods carefully, but funding does not by itself invalidate a well-designed trial. It becomes the key concern when it shows up as a design choice such as an underdosed comparator, which is the actual flaw here."
+      },
+      "pearl": "In any head-to-head claim, check the comparator's dose, formulation and schedule: an underdosed or poorly chosen competitor makes any new drug look superior.",
+      "imgNote": "Pharmaceutical representatives commonly visit U.S. offices and leave promotional material. Step 3 drug-advertisement items often hide the flaw in the small print, such as the comparator's dose.",
+      "highYield": [
+        "A comparator given below its standard effective dose biases a head-to-head trial in favor of the new drug.",
+        "Fair comparison: each arm receives its optimal, recommended regimen.",
+        "Blinding and an objective outcome are strengths; they cannot fix an unfair comparator.",
+        "Industry funding is a reason for scrutiny, not proof of bias; look for the design choice that tilts the result."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A race against a runner in sandals",
+        "meaning": "Winning a race against a rival forced to run in sandals proves nothing about speed. An underdosed comparator is the rival in sandals: the new drug's \"win\" reflects the handicap, not true superiority."
+      }
+    },
+    "glossary": [
+      {
+        "term": "pharmaceutical representative",
+        "plain": "A salesperson employed by a drug company who visits offices and hospitals to promote its products to physicians."
+      }
+    ],
+    "refs": [
+      "Review: head-to-head trials, choice and dose of comparator, critical reading of drug advertisements"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-004",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Drug advertisement: secondary end point after a negative primary",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "drug-advertisement",
+      "secondary-end-point",
+      "multiple-comparisons"
+    ],
+    "stem": "A cardiologist in the office reads an advertisement for a new heart failure drug. The headline reads: \"CARDIOVEX (fictional drug). 18% FEWER HEART FAILURE HOSPITALIZATIONS.\"\n\nThe small print cites a double-blind trial in which 6,000 outpatients with chronic heart failure were randomly assigned to Cardiovex or placebo, added to standard therapy, for 2 years. The protocol named a single primary end point and several secondary end points. The results are shown.",
+    "table": {
+      "caption": "Outcomes at 2 years",
+      "headers": [
+        "Outcome",
+        "Cardiovex (n = 3,000)",
+        "Placebo (n = 3,000)",
+        "Hazard ratio (95% CI)"
+      ],
+      "rows": [
+        [
+          "Primary: cardiovascular death or heart failure hospitalization",
+          "400 (13.3%)",
+          "450 (15.0%)",
+          "0.89 (0.78 to 1.02)"
+        ],
+        [
+          "Secondary: heart failure hospitalization",
+          "270 (9.0%)",
+          "330 (11.0%)",
+          "0.82 (0.70 to 0.96)"
+        ]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate interpretation of the advertisement's headline?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "It is a valid claim because its 95% CI excludes 1.0"
+      },
+      {
+        "id": "B",
+        "text": "It is hypothesis-generating because the primary end point was not significant"
+      },
+      {
+        "id": "C",
+        "text": "It shows that Cardiovex reduces cardiovascular death"
+      },
+      {
+        "id": "D",
+        "text": "It understates the true benefit because the primary end point also includes deaths"
+      },
+      {
+        "id": "E",
+        "text": "It proves that the trial was underpowered for the primary end point"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "When a trial's prespecified primary end point is not statistically significant, a significant secondary end point does not establish benefit; it is hypothesis-generating, not confirmatory.",
+      "correct": "The trial was designed and powered around one primary end point, and its hazard ratio of 0.89 has a 95% CI of 0.78 to 1.02, which includes 1.0: the trial did not show that Cardiovex works. The advertisement instead leads with a secondary end point. Testing several secondary end points after a failed primary raises the chance that at least one is significant by chance alone (multiple comparisons), and the usual hierarchical testing rule says secondary end points are formally tested only if the primary is positive. So the 18% reduction (hazard ratio 0.82) is a hint worth testing in a new trial, not proof of benefit. Note also that the absolute difference is only 2 percentage points (11.0% to 9.0%).",
+      "distractors": {
+        "A": "Taken alone, a CI of 0.70 to 0.96 excludes 1.0, but the result is one of several secondary analyses performed after the primary analysis failed. The nominal CI does not account for multiple testing. It would be a valid claim if the primary end point had been significant and the secondary was tested in a prespecified order.",
+        "C": "Cardiovascular death was not reported separately and the composite primary end point was not significant. Subtracting the hospitalization counts from the composite (130 versus 120 patients who died of cardiovascular causes without a prior heart failure hospitalization) gives no suggestion of a mortality benefit.",
+        "D": "The primary composite was the outcome on which the trial was judged, and it was not significant. Including deaths does not hide a benefit here; the composite result is simply the main answer of the trial.",
+        "E": "A nonsignificant primary result may reflect inadequate power or a true lack of effect; the table alone cannot prove which. The point estimate (0.89) and CI are compatible with a modest benefit or none."
+      },
+      "pearl": "The primary end point decides a trial. A significant secondary end point after a failed primary is a lead for the next study, not a claim for an advertisement.",
+      "highYield": [
+        "If the primary end point is not significant, secondary end points are hypothesis-generating, not confirmatory.",
+        "Many secondary analyses raise the chance of a false-positive result (multiple comparisons).",
+        "Hierarchical (gatekeeping) testing: secondary end points are formally tested only after the primary is positive.",
+        "Advertisements that headline a secondary outcome should prompt a look at the primary result in the small print.",
+        "Here ARR for hospitalization is 2 percentage points (11.0% to 9.0%), NNT 50 over 2 years, even if the effect were real."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Primary fails, the rest are tales",
+        "meaning": "Once the prespecified primary end point misses significance, every secondary result is a story to be tested later, not evidence of benefit."
+      }
+    },
+    "refs": [
+      "Review: primary and secondary end points, multiplicity, hierarchical testing in randomized trials"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-005",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Drug advertisement: truncated axis exaggerates a difference",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "drug-advertisement",
+      "graph-interpretation",
+      "relative-risk"
+    ],
+    "stem": "A dermatologist in the office reviews an advertisement for a new topical drug for moderate plaque psoriasis. A large bar graph shows two bars labeled \"Clear or almost clear at 12 weeks.\" The bar for Psorinel (fictional drug) is more than twice as tall as the bar for the established comparator cream. The vertical axis begins at 50% and ends at 65%.\n\nThe small print reports a randomized, double-blind trial of 4,000 adults: 63% of patients using Psorinel and 56% using the comparator were clear or almost clear (p = 0.001).",
+    "lead": "What is the actual ratio of the response rate with Psorinel to the response rate with the comparator?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0.89"
+      },
+      {
+        "id": "B",
+        "text": "1.07"
+      },
+      {
+        "id": "C",
+        "text": "1.13"
+      },
+      {
+        "id": "D",
+        "text": "2.17"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "A bar graph whose vertical axis does not start at zero visually exaggerates differences; the true relative effect must be calculated from the reported percentages.",
+      "correct": "The response rates are 63% and 56%. The ratio is 63 divided by 56 = 1.125, about 1.13: patients using Psorinel were about 13% more likely (in relative terms) to respond, and the absolute difference is 7 percentage points (number needed to treat 1 divided by 0.07, about 15). The graph looks far more dramatic because the axis starts at 50%: the visible parts of the bars are 13 units (63 minus 50) and 6 units (56 minus 50), so the Psorinel bar appears about 2.2 times as tall. The difference is statistically significant and may be clinically worthwhile, but it is modest, not the doubling the picture suggests.",
+      "distractors": {
+        "A": "0.89 is 56 divided by 63, the ratio inverted (comparator over Psorinel). It would be the right answer to the question \"how likely is response with the comparator relative to Psorinel?\"",
+        "B": "1.07 treats the 7-percentage-point absolute difference as if it were a ratio. The absolute difference (0.07) and the relative ratio (1.13) are different measures and must not be mixed.",
+        "D": "2.17 is the ratio of the visible bar heights (13 divided by 6) on an axis that starts at 50%. This is the misleading visual impression the advertisement creates, not a property of the data."
+      },
+      "pearl": "Before trusting a bar graph in an advertisement, check where the vertical axis starts; then compute the ratio and the absolute difference from the printed numbers.",
+      "highYield": [
+        "A vertical axis that starts above zero exaggerates differences between bars.",
+        "Ratio of response rates: 63% / 56% = 1.13; absolute difference 7 percentage points; NNT about 15.",
+        "Visible bar heights on an axis starting at 50% (13 versus 6) suggest a false doubling.",
+        "Do not confuse an absolute difference (percentage points) with a relative ratio."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Find the floor before you compare",
+        "meaning": "Look at where the graph's vertical axis begins. If the floor is not zero, the bars' heights are cut off and the eye overestimates the gap; trust the printed numbers instead."
+      }
+    },
+    "refs": [
+      "Review: misleading graphics, relative versus absolute differences in promotional material"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-006",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Research abstract: active run-in period and tolerability",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-abstract",
+      "run-in",
+      "generalizability"
+    ],
+    "stem": "An internist in the office reads an abstract while deciding whether to prescribe a new drug for chronic heart failure.\n\nMethods: 6,000 eligible outpatients first took the study drug in a 6-week single-blind active run-in period. Patients who had symptomatic hypotension, hyperkalemia or a rise in creatinine, or who took fewer than 80% of doses, were excluded (1,500 patients). The remaining 4,500 were randomly assigned to the drug or placebo and followed for 3 years with intention-to-treat analysis. Results: Death or hospitalization was reduced (hazard ratio 0.80, 95% CI 0.71 to 0.90). Discontinuation for adverse effects was 5% with the drug and 4% with placebo. Conclusion: The drug is effective and well tolerated.",
+    "lead": "Which of the following is most limited by the run-in design?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Balance of baseline characteristics between the randomized groups"
+      },
+      {
+        "id": "B",
+        "text": "Applicability of the tolerability results to patients in practice"
+      },
+      {
+        "id": "C",
+        "text": "Statistical power to detect a difference in death or hospitalization"
+      },
+      {
+        "id": "D",
+        "text": "The ability to perform an intention-to-treat analysis"
+      },
+      {
+        "id": "E",
+        "text": "Validity of the hazard ratio as a comparison of the randomized groups"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "An active run-in period that excludes patients who do not tolerate or adhere to the drug before randomization inflates the apparent tolerability (and often the efficacy) of the drug and limits generalizability to unselected patients.",
+      "correct": "One in four eligible patients (1,500 of 6,000) was removed before randomization because they had adverse effects or did not take the drug. The randomized comparison that follows is internally valid, but it is a comparison among patients already known to tolerate the drug. The reported 5% versus 4% discontinuation rate therefore greatly understates what will happen when an unselected patient starts the drug in the office, where the patients who would have failed run-in are not screened out. The conclusion \"well tolerated\" applies only to pre-selected tolerators, and the absolute benefit seen in practice may also be smaller because fewer patients will stay on the drug.",
+      "distractors": {
+        "A": "Randomization occurred after the run-in, so the two randomized groups are balanced on known and unknown characteristics. A run-in changes who is randomized, not the balance between the arms.",
+        "C": "Removing nonadherent patients usually increases power, because more of the randomized patients actually take their assigned treatment. Power would be reduced by a small sample or few events, neither of which applies.",
+        "D": "Intention-to-treat analysis is applied to everyone randomized, and the abstract states it was used. The run-in occurs before randomization, so it does not prevent this analysis.",
+        "E": "The hazard ratio compares groups formed by randomization and is a valid estimate for the population that was randomized. The problem is external validity (to whom it applies), not internal validity."
+      },
+      "pearl": "An active run-in hides the patients who could not tolerate the drug before the trial counts anything: internal validity is preserved, but tolerability and generalizability are overstated.",
+      "highYield": [
+        "Active run-in excludes intolerant or nonadherent patients before randomization.",
+        "Effect: overstated tolerability and adherence, sometimes overstated efficacy; limits generalizability (external validity).",
+        "Randomization after the run-in keeps the comparison between arms internally valid.",
+        "Check how many eligible patients were excluded during run-in; here 25% never reached randomization."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Tryouts before the team photo",
+        "meaning": "The run-in is a tryout: only players who can already handle the drug make the team. The team photo (the trial result) then looks healthy, but it does not show the players who were cut."
+      }
+    },
+    "refs": [
+      "Review: run-in periods, internal versus external validity of randomized trials"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-007",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Research abstract: trial stopped early for benefit",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-abstract",
+      "interim-analysis",
+      "truncated-trial"
+    ],
+    "stem": "A pulmonologist in an outpatient clinic reads the following abstract.\n\nMethods: A double-blind trial planned to randomly assign 5,000 adults with chronic obstructive pulmonary disease to a new inhaled drug or placebo and to continue for 5 years until about 600 primary events (death or hospitalization for respiratory failure) had occurred. Results: At the first interim analysis, after 1.5 years and 90 events (32 with drug, 58 with placebo), the data and safety monitoring board stopped the trial for benefit. Hazard ratio 0.55 (95% CI 0.36 to 0.85). Conclusion: The drug reduces the risk of death or respiratory failure by 45%.",
+    "lead": "Which of the following best describes the most likely relation between the reported result and the drug's true effect?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The reported estimate is unbiased because the trial was randomized"
+      },
+      {
+        "id": "B",
+        "text": "The reported result is probably a type II error"
+      },
+      {
+        "id": "C",
+        "text": "The true benefit is probably larger than reported"
+      },
+      {
+        "id": "D",
+        "text": "The true effect is probably harmful"
+      },
+      {
+        "id": "E",
+        "text": "The true benefit is probably smaller than reported"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Trials stopped early for benefit, especially with few events, tend to overestimate the treatment effect, because stopping is triggered when random fluctuation makes the effect look unusually large.",
+      "correct": "Treatment effects fluctuate by chance as events accumulate. A monitoring board stops a trial for benefit at the moment the observed effect crosses a strict boundary, so stopping selects a time when the estimate is at a random high. With only 90 of the 600 planned events, the estimate is imprecise (95% CI 0.36 to 0.85) and the 45% relative reduction is probably an overestimate; the true hazard ratio is probably closer to 1.0 than the reported 0.55. The benefit may still be real, since the CI excludes 1.0, but clinicians should expect a smaller effect in practice and in later trials, and longer-term harms have had little time to appear.",
+      "distractors": {
+        "A": "Randomization protects against confounding, but it does not protect against the selection of a stopping time. Truncation is a source of bias that arises after randomization, from the decision of when to look and stop.",
+        "B": "A type II error is a false-negative result, failing to detect a real effect. This trial reported a significant benefit, so the relevant error would be type I (false positive) or overestimation, not type II.",
+        "C": "Early stopping is triggered by an unusually large apparent effect, so the bias runs toward exaggeration, not underestimation. A larger true benefit than reported would be unexpected.",
+        "D": "The CI of 0.36 to 0.85 lies entirely below 1.0, so the data do not suggest harm on the primary outcome. Harm on other outcomes cannot be excluded because follow-up was short, but that is a different question."
+      },
+      "pearl": "Stopped early for benefit with few events: believe the direction, discount the size.",
+      "highYield": [
+        "Trials stopped early for benefit tend to overestimate the effect, especially when few events have occurred.",
+        "Stopping is triggered when random fluctuation makes the effect look largest (a random high).",
+        "Early stopping also leaves less information on long-term harms and secondary outcomes.",
+        "Randomization prevents confounding but not bias from the choice of stopping time."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Selling a stock at its peak day",
+        "meaning": "If you report a stock's value only on the day it spikes, you overstate its worth. Stopping a trial at the moment the benefit looks largest does the same to the treatment effect."
+      }
+    },
+    "glossary": [
+      {
+        "term": "data and safety monitoring board",
+        "plain": "An independent committee that reviews accumulating trial results and can stop a trial early for benefit, harm or futility."
+      }
+    ],
+    "refs": [
+      "Review: interim analyses, stopping rules, bias in truncated randomized trials"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-008",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Open-label trial: blinding outcome assessors",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-abstract",
+      "blinding",
+      "observer-bias"
+    ],
+    "stem": "An orthopedic surgeon at a community hospital is planning a trial comparing arthroscopic surgery with physical therapy for degenerative knee pain in adults aged 50 to 70 years. Patients will be randomly assigned in a 1:1 ratio, with concealed allocation. Because the treatments are so different, patients and treating clinicians cannot be blinded. The primary outcome is improvement in knee function at 12 months, judged by the treating surgeon or physical therapist at a clinic visit using a structured examination and rating scale.",
+    "lead": "Which of the following changes to the design would most reduce bias in measuring the primary outcome?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Having the outcome assessed by examiners unaware of treatment assignment"
+      },
+      {
+        "id": "B",
+        "text": "Increasing the sample size"
+      },
+      {
+        "id": "C",
+        "text": "Stratifying randomization by age"
+      },
+      {
+        "id": "D",
+        "text": "Using a per-protocol analysis restricted to patients who completed treatment"
+      },
+      {
+        "id": "E",
+        "text": "Extending follow-up to 24 months"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "When patients and clinicians cannot be blinded, bias in a subjective outcome is reduced by having the outcome measured by assessors who do not know the treatment assignment (blinded outcome assessment).",
+      "correct": "The outcome is a rating made by the very clinicians who delivered each treatment and who know which treatment the patient received. Their expectations can shift their scoring (observer or ascertainment bias), and this bias would favor whichever treatment each believes in. Even when patients and treating clinicians cannot be blinded, the person who measures the outcome usually can be: an independent examiner who does not know the allocation, ideally using a standardized scale. That change directly targets the source of measurement bias in this design.",
+      "distractors": {
+        "B": "A larger sample reduces random error and narrows the CI, but it does not remove systematic error. A biased measurement repeated in more patients simply gives a precise biased answer.",
+        "C": "Stratified randomization improves balance on age between groups, which matters most in small trials. It does nothing to the way the outcome is judged.",
+        "D": "A per-protocol analysis drops patients who did not receive their assigned treatment, which can introduce bias rather than reduce it. Intention-to-treat analysis is the primary approach for a superiority trial.",
+        "E": "Longer follow-up answers a different question (durability of benefit) and does not change who judges the outcome or how."
+      },
+      "pearl": "When you cannot blind the patient or the surgeon, blind the person holding the measuring scale.",
+      "highYield": [
+        "Unblinded assessors of subjective outcomes produce observer (ascertainment) bias.",
+        "Blinded outcome assessment is possible even when patients and treating clinicians cannot be blinded.",
+        "Larger samples reduce random error, not systematic error (bias).",
+        "Allocation concealment protects enrollment; blinding protects measurement and care after randomization."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Concealment versus blinding",
+        "meaning": "Allocation concealment hides the next assignment before a patient is enrolled (prevents selection bias). Blinding hides the assignment after enrollment from patients, clinicians or assessors (prevents performance and observer bias)."
+      }
+    },
+    "refs": [
+      "Review: blinding, observer bias and allocation concealment in randomized trials"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-009",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Odds ratio versus risk ratio when the outcome is common",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-abstract",
+      "odds-ratio",
+      "relative-risk"
+    ],
+    "stem": "A geriatrician on an inpatient orthopedic service reads a study of adults aged 75 years and older undergoing hip fracture surgery. In a retrospective cohort at one hospital, 1,000 patients who received a strongly anticholinergic medication around the time of surgery were compared with 1,000 who did not. The abstract reports: \"Exposed patients had 2.67 times the odds of postoperative delirium (odds ratio 2.67).\" A hospital newsletter summarized this as \"anticholinergic drugs nearly triple the risk of delirium.\"",
+    "table": {
+      "caption": "Postoperative delirium",
+      "headers": [
+        "Group",
+        "Delirium",
+        "No delirium",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Anticholinergic medication",
+          "400",
+          "600",
+          "1,000"
+        ],
+        [
+          "No anticholinergic medication",
+          "200",
+          "800",
+          "1,000"
+        ]
+      ]
+    },
+    "lead": "What is the risk ratio of delirium for exposed compared with unexposed patients?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0.20"
+      },
+      {
+        "id": "B",
+        "text": "0.50"
+      },
+      {
+        "id": "C",
+        "text": "1.33"
+      },
+      {
+        "id": "D",
+        "text": "2.00"
+      },
+      {
+        "id": "E",
+        "text": "2.67"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "When an outcome is common (more than about 10%), the odds ratio exaggerates the risk ratio; in a cohort study the risk ratio can be calculated directly and is the measure readers understand as \"times the risk.\"",
+      "correct": "Risk in the exposed = 400 / 1,000 = 0.40. Risk in the unexposed = 200 / 1,000 = 0.20. Risk ratio = 0.40 / 0.20 = 2.00, so exposed patients had twice the risk, not nearly triple. The odds ratio is (400 / 600) / (200 / 800) = 0.667 / 0.25 = 2.67. Because delirium is common here (20% to 40%), the odds and the risks differ substantially, and the odds ratio lies further from 1 than the risk ratio. The odds ratio approximates the risk ratio only when the outcome is rare (the rare disease assumption). In a cohort study, where risks can be measured directly, the risk ratio is the natural measure; the newsletter misread an odds ratio as a risk ratio.",
+      "distractors": {
+        "A": "0.20 is the risk difference (0.40 minus 0.20), an absolute measure: 20 extra cases of delirium per 100 exposed patients. It is a useful number (number needed to harm = 5) but not a ratio.",
+        "B": "0.50 is the risk ratio inverted (unexposed over exposed). It would answer the question \"what is the risk in unexposed relative to exposed patients?\"",
+        "C": "1.33 is the ratio of the risks of not developing delirium (0.80 in unexposed divided by 0.60 in exposed), a ratio of the complementary outcome rather than of delirium itself.",
+        "E": "2.67 is the odds ratio. It overstates the risk ratio because the outcome is common; the two converge only when the outcome occurs in fewer than about 10% of patients."
+      },
+      "pearl": "Common outcome, odds ratio exaggerates: an odds ratio of 2.67 here is a risk ratio of 2.0. Odds approximate risk only when the outcome is rare.",
+      "highYield": [
+        "Risk ratio = risk in exposed / risk in unexposed = 0.40 / 0.20 = 2.0.",
+        "Odds ratio = (a/b) / (c/d) = (400/600) / (200/800) = 2.67.",
+        "Unless both equal 1, the odds ratio is further from 1 than the risk ratio, and the gap grows as the outcome becomes more common.",
+        "Rare disease assumption: OR approximates RR when outcome incidence is under about 10%.",
+        "Case-control studies yield odds ratios; cohort studies and trials can report risk ratios directly."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Rare: OR equals RR; common: OR exaggerates",
+        "meaning": "When few people get the outcome, odds and risk are almost the same number. When the outcome is common, odds grow faster than risk, so the odds ratio overstates the risk ratio."
+      }
+    },
+    "refs": [
+      "Review: risk ratio, odds ratio and the rare disease assumption"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-010",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Confounding by indication in an observational study",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "confounding",
+      "observational-study",
+      "bias"
+    ],
+    "stem": "A hospital's antimicrobial stewardship committee reviews records of 3,000 adults admitted with community-acquired pneumonia during 4 years. Patients started on a broad-spectrum intravenous antibiotic regimen had a 30-day mortality of 14%, compared with 5% among those started on a narrow-spectrum regimen. A committee member proposes restricting the broad-spectrum regimen because it \"increases mortality.\" Chart review shows that the broad-spectrum regimen was chosen mainly for patients admitted to the intensive care unit or with recent hospitalization.",
+    "lead": "Which of the following most likely explains the higher mortality with the broad-spectrum regimen?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Berkson bias"
+      },
+      {
+        "id": "B",
+        "text": "Lead-time bias"
+      },
+      {
+        "id": "C",
+        "text": "Confounding by indication"
+      },
+      {
+        "id": "D",
+        "text": "Recall bias"
+      },
+      {
+        "id": "E",
+        "text": "Differential loss to follow-up"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Confounding by indication occurs when the reason a treatment is chosen (here, more severe illness) is itself linked to the outcome, so treated patients do worse because they were sicker, not because of the treatment.",
+      "correct": "Physicians chose the broad-spectrum regimen for the sickest patients, those in the intensive care unit or with recent hospitalization and a higher risk of resistant organisms. Severity of illness is associated with the treatment choice and independently causes death, so it confounds the comparison. The higher mortality reflects who received the drug, not what the drug did. Adjustment for severity (for example a validated pneumonia severity score), stratification, or ideally a randomized comparison would be needed before concluding that the regimen is harmful.",
+      "distractors": {
+        "A": "Berkson bias is a selection bias that arises when cases and controls are both drawn from hospitalized patients, distorting the association between two conditions that each raise the chance of admission. Here all patients are hospitalized, but the distortion comes from how treatment was chosen.",
+        "B": "Lead-time bias affects survival comparisons between screen-detected and symptom-detected disease, because earlier diagnosis starts the survival clock earlier. It is not relevant to choosing between two antibiotic regimens at admission.",
+        "D": "Recall bias affects case-control studies that rely on participants remembering exposures. This study uses recorded treatment and mortality data, so memory plays no role.",
+        "E": "Differential loss to follow-up biases a cohort when patients drop out at different rates depending on exposure and outcome. Thirty-day mortality from hospital records is usually nearly complete, and chart review already points to a stronger explanation: the sickest patients received the broad-spectrum regimen."
+      },
+      "pearl": "In observational treatment comparisons, ask why each patient got the drug: if sicker patients get it, the drug will look harmful (confounding by indication).",
+      "highYield": [
+        "Confounding by indication: the reason for treatment (disease severity) also predicts the outcome.",
+        "Makes treatments given to sicker patients look harmful, or less beneficial than they are.",
+        "Remedies: adjust or stratify for severity, propensity scores, or best, randomization.",
+        "Healthy user effect is the mirror image: healthier people choose the treatment, so it looks protective."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Sickest get the strongest, and die more",
+        "meaning": "Doctors give the strongest treatments to the sickest patients, so those treatments are linked with more deaths even if they help. The illness, not the drug, explains the excess."
+      }
+    },
+    "glossary": [
+      {
+        "term": "antimicrobial stewardship committee",
+        "plain": "A hospital group that monitors and guides antibiotic use to improve outcomes and limit resistance."
+      }
+    ],
+    "refs": [
+      "Review: confounding by indication, observational comparisons of treatments"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-011",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Propensity score matching: residual unmeasured confounding",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-abstract",
+      "propensity-score",
+      "confounding"
+    ],
+    "stem": "A cardiologist in the office reads an abstract of an observational study using national insurance claims data.\n\nMethods: Adults aged 80 years and older with atrial fibrillation who started an oral anticoagulant were compared with those who did not. Patients were matched on a propensity score built from 40 recorded variables, including age, sex, diagnoses, prior bleeding and medications; after matching, all 40 variables were well balanced. Frailty, cognitive function, risk of falls and functional status are not recorded in claims data. Results: Among 24,000 matched patients, anticoagulant use was associated with lower all-cause mortality (hazard ratio 0.75, 95% CI 0.69 to 0.81).",
+    "lead": "Which of the following is the most important remaining threat to the conclusion that anticoagulants lower mortality in this population?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Confounding by the 40 matched variables"
+      },
+      {
+        "id": "B",
+        "text": "Effect modification by sex"
+      },
+      {
+        "id": "C",
+        "text": "Imprecision of the hazard ratio"
+      },
+      {
+        "id": "D",
+        "text": "Loss of statistical power caused by the matching process"
+      },
+      {
+        "id": "E",
+        "text": "Confounding by variables that were not recorded"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Propensity score methods balance only the variables that are measured and included; they cannot remove confounding by unmeasured factors, which only randomization addresses.",
+      "correct": "A propensity score is each patient's predicted probability of receiving the treatment given the recorded variables. Matching on it balances those variables between groups, and here all 40 are well balanced. But the score cannot include what claims data do not contain. In very old adults, physicians tend to withhold anticoagulants from those who are frail, cognitively impaired, at high risk of falls or functionally dependent, and these same traits strongly predict death. Healthier, more robust patients are therefore more likely to be treated, which by itself would produce a lower mortality among users. Because these traits could not enter the score, the lower mortality among users cannot be credited to the drug with confidence.",
+      "distractors": {
+        "A": "The abstract states that all 40 measured variables were well balanced after matching, so these variables are unlikely to explain the difference. Balancing measured confounders is exactly what propensity matching achieves.",
+        "B": "The effect may differ between men and women, but effect modification describes a real difference in effect across subgroups, not a bias that invalidates the overall estimate. It would matter if the question were whom to treat.",
+        "C": "With 24,000 patients the CI (0.69 to 0.81) is narrow and excludes 1.0, so random error is not the problem. A precise estimate can still be biased.",
+        "D": "Matching can discard unmatched patients and reduce sample size, but power is clearly adequate here, as the narrow CI shows. Loss of power would matter if the result were nonsignificant."
+      },
+      "pearl": "Propensity scores balance only what was measured; unmeasured confounders such as frailty stay unbalanced. Only randomization balances the unknown.",
+      "imgNote": "Large U.S. insurance claims databases (for example from Medicare) are widely used for drug-effect studies. They are rich in diagnosis and prescription codes but poor in clinical details such as frailty, smoking or functional status.",
+      "highYield": [
+        "Propensity score = probability of receiving treatment given measured covariates; used to match, weight or adjust.",
+        "It balances measured confounders only; residual confounding by unmeasured factors remains.",
+        "Frailty and functional status are classic unmeasured confounders in claims data, favoring the treated (healthier) group.",
+        "Withholding a drug from the frailest patients makes users look healthier, so the drug looks protective.",
+        "Effect modification is a real difference in effect by subgroup, not a bias."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "You can only balance what you can weigh",
+        "meaning": "A propensity score works like a scale that balances groups on recorded variables. Anything never recorded (frailty, cognition) cannot be put on the scale, so it stays unbalanced."
+      }
+    },
+    "refs": [
+      "Review: propensity score methods, residual and unmeasured confounding in observational studies"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-012",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Interpreting the area under an ROC curve",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-abstract",
+      "roc-curve",
+      "diagnostic-test"
+    ],
+    "stem": "An emergency physician in the emergency department reads a study comparing two blood biomarkers for identifying bacterial infection in 900 adults with fever. Each patient's final diagnosis was established by an expert panel blinded to biomarker results. Receiver operating characteristic curves were drawn for each test, and the areas under the curves are shown.",
+    "table": {
+      "caption": "Discrimination of bacterial infection",
+      "headers": [
+        "Biomarker",
+        "Area under ROC curve (95% CI)"
+      ],
+      "rows": [
+        [
+          "Biomarker A",
+          "0.88 (0.85 to 0.91)"
+        ],
+        [
+          "Biomarker B",
+          "0.71 (0.67 to 0.75)"
+        ]
+      ]
+    },
+    "lead": "Which of the following is the best interpretation of the area under the curve for biomarker A?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "88% of patients with a positive result at the chosen cutoff truly have a bacterial infection"
+      },
+      {
+        "id": "B",
+        "text": "A random infected patient has an 88% chance of a higher value than a random uninfected one"
+      },
+      {
+        "id": "C",
+        "text": "At its best cutoff, biomarker A detects 88% of the patients who have bacterial infection"
+      },
+      {
+        "id": "D",
+        "text": "Biomarker A correctly classifies 88% of all patients tested at its optimal cutoff"
+      },
+      {
+        "id": "E",
+        "text": "Biomarker A performs 88% better than chance at detecting bacterial infection"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "The area under the ROC curve measures overall discrimination across all cutoffs: it equals the probability that a randomly selected diseased patient has a more abnormal test value than a randomly selected nondiseased patient.",
+      "correct": "An ROC curve plots sensitivity against 1 minus specificity for every possible cutoff. The area under it summarizes discrimination over all cutoffs and has a direct probabilistic meaning: if you pick one patient with bacterial infection and one without at random, the area is the probability that the infected patient has the higher biomarker value. An area of 0.5 means no discrimination (a coin toss) and 1.0 means perfect separation. Biomarker A (0.88) discriminates considerably better than biomarker B (0.71), and their CIs do not overlap.",
+      "distractors": {
+        "A": "This describes positive predictive value, which depends on a chosen cutoff and on the prevalence of infection in the population tested. The area under the curve is independent of prevalence.",
+        "C": "Sensitivity is defined at one specific cutoff; the area under the curve summarizes performance across all cutoffs. A test with an area of 0.88 could have many different sensitivity and specificity pairs depending on the threshold.",
+        "D": "Overall accuracy (true positives plus true negatives divided by all tested) is a single-cutoff measure that also depends on prevalence. It is not what the area under the curve represents.",
+        "E": "Chance corresponds to an area of 0.50, not 0. The area cannot be read as a percentage improvement over chance; 0.88 is a probability of correct ranking."
+      },
+      "pearl": "Area under the ROC curve = the chance the test ranks a random diseased patient above a random healthy one; 0.5 is a coin toss, 1.0 is perfect.",
+      "highYield": [
+        "ROC curve: sensitivity (y-axis) versus 1 - specificity (x-axis) across all cutoffs.",
+        "AUC = probability that a random diseased patient has a more abnormal value than a random nondiseased patient.",
+        "AUC 0.5 = no discrimination (diagonal line); 1.0 = perfect; higher AUC = better overall discrimination.",
+        "AUC is independent of prevalence and of any single cutoff; predictive values and accuracy are not.",
+        "The cutoff nearest the upper left corner balances sensitivity and specificity."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Two patients, one test, who scores higher?",
+        "meaning": "Imagine drawing one sick and one well patient from a hat over and over. The AUC is the fraction of draws in which the test gives the sick patient the higher value."
+      }
+    },
+    "glossary": [
+      {
+        "term": "receiver operating characteristic",
+        "plain": "A graph (ROC curve) showing a test's sensitivity against its false-positive rate at every possible cutoff."
+      }
+    ],
+    "refs": [
+      "Review: ROC curves, area under the curve, cutoffs and diagnostic accuracy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-013",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Serial testing: combined sensitivity and specificity",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "diagnostic-test",
+      "serial-testing",
+      "calculation"
+    ],
+    "stem": "A physician directing a public health screening program at a refugee health clinic must choose a strategy for detecting a parasitic infection. Two rapid tests are available. Test 1 has a sensitivity of 90% and a specificity of 80%. Test 2 has a sensitivity of 80% and a specificity of 90%. The program will perform test 1 on everyone and test 2 only on those with a positive test 1; a person will be called positive only if both tests are positive. Assume the two tests' errors are independent.",
+    "lead": "What are the sensitivity and specificity of this combined strategy?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Sensitivity 72%, specificity 72%"
+      },
+      {
+        "id": "B",
+        "text": "Sensitivity 80%, specificity 90%"
+      },
+      {
+        "id": "C",
+        "text": "Sensitivity 85%, specificity 85%"
+      },
+      {
+        "id": "D",
+        "text": "Sensitivity 72%, specificity 98%"
+      },
+      {
+        "id": "E",
+        "text": "Sensitivity 98%, specificity 72%"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Serial (sequential) testing, in which a person is positive only if both tests are positive, lowers sensitivity and raises specificity; with independent tests, combined sensitivity is the product of the sensitivities and the combined false-positive rate is the product of the false-positive rates.",
+      "correct": "Sensitivity: an infected person is called positive only if both tests detect the infection, so combined sensitivity = 0.90 x 0.80 = 0.72 (72%). Specificity: an uninfected person is wrongly called positive only if both tests give false-positive results. The false-positive rates are 1 - 0.80 = 0.20 and 1 - 0.90 = 0.10, so the combined false-positive rate is 0.20 x 0.10 = 0.02, and combined specificity = 1 - 0.02 = 0.98 (98%). Serial testing trades sensitivity for specificity: it misses more infections but produces far fewer false positives, raising positive predictive value. It is used when false positives are costly, for example before an invasive or toxic treatment.",
+      "distractors": {
+        "A": "72% is correct for sensitivity, but specificity is not the product of the two specificities in a both-positive strategy. Multiplying specificities (0.80 x 0.90) would apply to an either-positive (parallel) strategy, in which a person is negative only if both tests are negative.",
+        "B": "These are simply test 2's own values. Adding test 1 in front changes both numbers: the strategy can only be as sensitive as the product of the two tests and is more specific than either.",
+        "C": "Averaging the two tests' values has no statistical basis. Combined performance is calculated from probabilities of both tests being right or wrong, not from means.",
+        "E": "This pattern (high sensitivity, lower specificity) is produced by parallel testing, where a positive result on either test counts as positive: sensitivity = 1 - (0.10 x 0.20) = 0.98 and specificity = 0.80 x 0.90 = 0.72."
+      },
+      "pearl": "Serial testing (both must be positive) raises specificity and lowers sensitivity; parallel testing (either positive) raises sensitivity and lowers specificity.",
+      "highYield": [
+        "Serial (both positive): sensitivity = Se1 x Se2; specificity = 1 - (1 - Sp1)(1 - Sp2).",
+        "Parallel (either positive): sensitivity = 1 - (1 - Se1)(1 - Se2); specificity = Sp1 x Sp2.",
+        "Here: serial 72% sensitivity, 98% specificity; parallel would give 98% sensitivity, 72% specificity.",
+        "Serial testing raises PPV and is used to confirm before costly or risky treatment.",
+        "The formulas assume the two tests' errors are independent; correlated tests gain less."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Serial for Specificity, Parallel for Picking up",
+        "meaning": "Serial testing (both tests must be positive) boosts specificity; parallel testing (either test positive) boosts sensitivity so fewer cases are missed."
+      }
+    },
+    "refs": [
+      "Review: serial and parallel testing, combined sensitivity and specificity"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-014",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Spectrum bias in a diagnostic accuracy study",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "diagnostic-test",
+      "spectrum-bias",
+      "research-abstract"
+    ],
+    "stem": "An emergency physician in the emergency department reads about a new point-of-care assay for acute myocardial infarction. In the study, the assay was tested in 200 patients with large, confirmed myocardial infarctions in a coronary care unit and in 200 healthy blood donors; sensitivity and specificity were each 99%. After the assay is introduced in her emergency department for patients with undifferentiated chest pain, many patients with small infarctions test negative, and many with renal failure or myocarditis test positive.",
+    "lead": "Which of the following best explains the difference between the study's results and the assay's performance in practice?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Spectrum bias"
+      },
+      {
+        "id": "B",
+        "text": "Lead-time bias"
+      },
+      {
+        "id": "C",
+        "text": "Length-time bias"
+      },
+      {
+        "id": "D",
+        "text": "Recall bias"
+      },
+      {
+        "id": "E",
+        "text": "Verification bias"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Spectrum bias occurs when a diagnostic test is evaluated in patients with clear-cut, severe disease and in healthy controls, rather than in the full range of patients in whom the test will be used; sensitivity and specificity are then overestimated.",
+      "correct": "The study compared the easiest possible groups to tell apart: patients with large, established infarctions (easy to detect, so sensitivity looks high) and healthy blood donors (with none of the conditions that can raise the marker, so specificity looks high). Emergency department patients with chest pain include small or early infarctions, which the test misses, and conditions such as renal failure and myocarditis, which produce false positives. Because the study population did not reflect the spectrum of patients in whom the test is used, both sensitivity and specificity were overestimated. A valid accuracy study enrolls consecutive patients in whom the diagnosis is genuinely uncertain.",
+      "distractors": {
+        "B": "Lead-time bias arises in screening studies, when earlier diagnosis lengthens measured survival without changing the time of death. It does not affect a test's measured sensitivity or specificity.",
+        "C": "Length-time bias also belongs to screening: periodic screening preferentially detects slow-growing disease with a better prognosis. It does not explain false positives in patients with myocarditis.",
+        "D": "Recall bias occurs when participants remember past exposures differently by outcome, a problem of case-control questionnaires, not of laboratory test evaluation.",
+        "E": "Verification (work-up) bias occurs when only some patients, usually those with positive results, receive the reference-standard test. In this study every patient's status was known in advance, so the problem is who was enrolled, not who was verified."
+      },
+      "pearl": "Test a test in the patients who will actually get it: \"sickest versus healthiest\" designs inflate both sensitivity and specificity.",
+      "highYield": [
+        "Spectrum bias: testing in severe cases and healthy controls inflates sensitivity and specificity.",
+        "A valid diagnostic study enrolls consecutive patients with diagnostic uncertainty, like those seen in practice.",
+        "Mild or early disease lowers real-world sensitivity; mimicking conditions lower real-world specificity.",
+        "Verification bias, by contrast, comes from applying the reference standard only to some patients."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Telling elephants from mice",
+        "meaning": "Any test can separate elephants from mice. The real job is telling a large dog from a small pony: comparing obvious disease with healthy volunteers makes a test look better than it is with the in-between patients of daily practice."
+      }
+    },
+    "refs": [
+      "Review: spectrum bias and study design for diagnostic accuracy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-015",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Verification (work-up) bias in a diagnostic study",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "diagnostic-test",
+      "verification-bias",
+      "research-abstract"
+    ],
+    "stem": "A cardiologist at a regional hospital reads a study of exercise stress testing for coronary artery disease. Over 3 years, 2,000 outpatients with chest pain underwent stress testing. Coronary angiography, the reference standard, was performed in 85% of patients with a positive stress test but in only 8% of patients with a negative stress test, at the discretion of the treating physician. Sensitivity and specificity were calculated using only the patients who underwent angiography. The study reported a sensitivity of 92% and a specificity of 45%.",
+    "lead": "Which of the following best describes how the reported values most likely differ from the test's true sensitivity and specificity?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Both values are accurate because angiography is the reference standard"
+      },
+      {
+        "id": "B",
+        "text": "Sensitivity is underestimated and specificity is overestimated"
+      },
+      {
+        "id": "C",
+        "text": "Sensitivity is overestimated and specificity is underestimated"
+      },
+      {
+        "id": "D",
+        "text": "Both sensitivity and specificity are overestimated"
+      },
+      {
+        "id": "E",
+        "text": "Both sensitivity and specificity are underestimated"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Verification (work-up) bias occurs when the result of the test under study determines who gets the reference standard; when mainly test-positive patients are verified, sensitivity is overestimated and specificity is underestimated.",
+      "correct": "Angiography was done mostly in patients with a positive stress test. Consider the cells of the 2 x 2 table. Diseased patients with a negative stress test (false negatives) were rarely sent for angiography, so most of them are missing from the analysis; with false negatives undercounted, sensitivity (true positives divided by true positives plus false negatives) looks too high. Nondiseased patients with a negative stress test (true negatives) were also rarely verified, so true negatives are undercounted while false positives, who were usually verified, are fully counted; specificity (true negatives divided by true negatives plus false positives) therefore looks too low. The fix is to apply the reference standard to all patients, or a random sample of test-negatives with statistical correction.",
+      "distractors": {
+        "A": "A good reference standard only gives valid results if it is applied to everyone, or to a representative sample, regardless of the index test result. Here its use depended on the stress test result, which biases the estimates.",
+        "B": "This is the reverse of the actual effect. Under-verification of test-negative patients removes false negatives (raising sensitivity) and true negatives (lowering specificity).",
+        "D": "Overestimation of both values is the typical effect of spectrum bias, in which severe cases and healthy controls are studied. Verification bias pushes sensitivity and specificity in opposite directions.",
+        "E": "Underestimation of both values could occur with an imperfect reference standard whose errors are unrelated to the index test. It is not the pattern produced by selectively verifying test-positive patients."
+      },
+      "pearl": "If mostly test-positives get the gold standard, sensitivity rises and specificity falls (verification bias).",
+      "highYield": [
+        "Verification (work-up) bias: the index test result decides who receives the reference standard.",
+        "Verifying mainly test-positives -> sensitivity overestimated, specificity underestimated.",
+        "Missing false negatives inflate sensitivity; missing true negatives deflate specificity.",
+        "Prevent it by verifying all patients, or a random sample of test-negatives with correction.",
+        "Spectrum bias, by contrast, overestimates both sensitivity and specificity."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Check only positives: Sensitivity soars, Specificity sinks",
+        "meaning": "When only (or mostly) positive tests are checked against the reference standard, the missed negatives disappear from the table: sensitivity looks better and specificity looks worse than they really are."
+      }
+    },
+    "refs": [
+      "Review: verification (work-up) bias, design of diagnostic accuracy studies"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-016",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Interobserver agreement: calculating kappa",
+    "difficulty": 3,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "kappa",
+      "reliability",
+      "calculation"
+    ],
+    "stem": "As part of a quality review in a hospital radiology department, two radiologists independently read the same 200 chest radiographs from the emergency department and classify each as showing or not showing pneumonia. The results are shown.",
+    "table": {
+      "caption": "Classification by two radiologists (n = 200)",
+      "headers": [
+        "",
+        "Radiologist 2: pneumonia",
+        "Radiologist 2: no pneumonia",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Radiologist 1: pneumonia",
+          "40",
+          "20",
+          "60"
+        ],
+        [
+          "Radiologist 1: no pneumonia",
+          "20",
+          "120",
+          "140"
+        ],
+        [
+          "Total",
+          "60",
+          "140",
+          "200"
+        ]
+      ]
+    },
+    "lead": "Which of the following is closest to the kappa statistic for agreement between the two radiologists?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0.22"
+      },
+      {
+        "id": "B",
+        "text": "0.52"
+      },
+      {
+        "id": "C",
+        "text": "0.58"
+      },
+      {
+        "id": "D",
+        "text": "0.67"
+      },
+      {
+        "id": "E",
+        "text": "0.80"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "The kappa statistic measures agreement between observers beyond that expected by chance: kappa = (observed agreement - expected agreement) / (1 - expected agreement).",
+      "correct": "Observed agreement = (40 + 120) / 200 = 0.80. Expected (chance) agreement uses the marginal totals: both say pneumonia by chance = (60/200) x (60/200) = 0.30 x 0.30 = 0.09; both say no pneumonia by chance = (140/200) x (140/200) = 0.70 x 0.70 = 0.49; expected agreement = 0.09 + 0.49 = 0.58. Kappa = (0.80 - 0.58) / (1 - 0.58) = 0.22 / 0.42 = 0.52. Although the radiologists agree on 80% of films, much of that agreement would occur by chance because most films are negative. A kappa of about 0.5 is commonly described as moderate agreement.",
+      "distractors": {
+        "A": "0.22 is the numerator only (observed minus expected agreement). It must be divided by the maximum possible agreement beyond chance (1 - 0.58 = 0.42).",
+        "C": "0.58 is the agreement expected by chance alone, calculated from the row and column totals. It is a step in the calculation, not the kappa statistic.",
+        "D": "0.67 is the proportion of positive agreement: 2 x 40 / (60 + 60). It describes agreement on positive readings only and does not correct for chance.",
+        "E": "0.80 is the raw observed agreement. It overstates reliability because it includes agreement that would occur by chance, which is high when one category (no pneumonia) dominates."
+      },
+      "pearl": "Kappa = (observed - expected) / (1 - expected). High raw agreement can hide modest kappa when most cases fall in one category.",
+      "highYield": [
+        "Kappa measures interobserver (or intraobserver) agreement corrected for chance.",
+        "Kappa = (Po - Pe) / (1 - Pe); Pe from the products of the marginal proportions.",
+        "Here Po = 0.80, Pe = 0.58, kappa = 0.22 / 0.42 = 0.52 (moderate).",
+        "Kappa 0 = agreement no better than chance; 1 = perfect agreement; negative = worse than chance.",
+        "Kappa measures reliability (precision), not validity (accuracy)."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Beyond chance, out of what is possible beyond chance",
+        "meaning": "The numerator is the agreement achieved beyond chance (observed minus expected); the denominator is the most agreement that could have been achieved beyond chance (1 minus expected)."
+      }
+    },
+    "refs": [
+      "Review: reliability, interobserver agreement and the kappa statistic"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-017",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Foodborne outbreak: identifying the vehicle from attack rates",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "outbreak",
+      "attack-rate",
+      "public-health"
+    ],
+    "stem": "A physician working for the county health department investigates an outbreak of vomiting and abdominal cramps that began 2 to 6 hours after a church picnic. All 100 attendees are interviewed; 51 became ill. The food histories are shown.",
+    "table": {
+      "caption": "Illness by food eaten",
+      "headers": [
+        "Food",
+        "Ate: ill / total",
+        "Did not eat: ill / total"
+      ],
+      "rows": [
+        [
+          "Deviled eggs",
+          "24 / 40",
+          "27 / 60"
+        ],
+        [
+          "Mixed green salad",
+          "28 / 50",
+          "23 / 50"
+        ],
+        [
+          "Ice cream",
+          "47 / 90",
+          "4 / 10"
+        ],
+        [
+          "Lemonade",
+          "38 / 70",
+          "13 / 30"
+        ],
+        [
+          "Chicken salad",
+          "45 / 60",
+          "6 / 40"
+        ]
+      ]
+    },
+    "lead": "Which of the following foods is the most likely source of the outbreak?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Deviled eggs"
+      },
+      {
+        "id": "B",
+        "text": "Mixed green salad"
+      },
+      {
+        "id": "C",
+        "text": "Ice cream"
+      },
+      {
+        "id": "D",
+        "text": "Lemonade"
+      },
+      {
+        "id": "E",
+        "text": "Chicken salad"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "In a foodborne outbreak, the likely vehicle is the food with a high attack rate among those who ate it, a low attack rate among those who did not, and therefore the largest relative risk (attack rate ratio), with most cases explained by exposure.",
+      "correct": "Calculate the attack rate in eaters and non-eaters for each food and their ratio. Chicken salad: 45/60 = 75% versus 6/40 = 15%, ratio 5.0. Deviled eggs: 60% versus 45%, ratio 1.33. Green salad: 56% versus 46%, ratio 1.22. Ice cream: 52% versus 40%, ratio 1.31. Lemonade: 54% versus 43%, ratio 1.25. Chicken salad has by far the largest difference and accounts for 45 of the 51 cases; the few ill people who did not eat it may have misremembered, tasted it, or had unrelated illness. Short incubation with vomiting suggests a preformed toxin (for example Staphylococcus aureus), commonly associated with handled foods such as chicken or egg salads left unrefrigerated.",
+      "distractors": {
+        "A": "Deviled eggs are a classic vehicle, but here the attack rate is only modestly higher in eaters (60%) than in non-eaters (45%), a ratio of about 1.3, and most eaters of eggs also ate other foods.",
+        "B": "Mixed green salad shows a small difference (56% versus 46%, ratio about 1.2), consistent with no real association once the true vehicle is considered.",
+        "C": "Ice cream was eaten by 47 of the 51 ill people, but it was also eaten by 90% of all attendees, so the attack rate in eaters (52%) is barely higher than in non-eaters (40%). Counting how many cases ate a food is misleading when nearly everyone ate it.",
+        "D": "Lemonade shows only a modest difference (54% versus 43%, ratio about 1.3). Beverages are vehicles in some outbreaks, but these data do not single it out."
+      },
+      "pearl": "The outbreak vehicle has a high attack rate in eaters, a low one in non-eaters and the largest ratio; do not simply pick the food most cases ate.",
+      "highYield": [
+        "Attack rate = ill / exposed during an outbreak; compare eaters with non-eaters for each food.",
+        "Vehicle = largest attack rate ratio (relative risk) with most cases exposed: chicken salad 75% vs 15%, ratio 5.0.",
+        "A food eaten by almost everyone will be eaten by most cases even if innocent.",
+        "Onset 1 to 6 hours with prominent vomiting suggests a preformed toxin (S. aureus, B. cereus emetic type).",
+        "Outbreak data from interviews form a retrospective cohort when the whole exposed group is surveyed."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Compare eaters with non-eaters, not cases with cases",
+        "meaning": "For each food, set the attack rate among those who ate it beside the rate among those who did not. The guilty food shows the biggest gap; a food everyone ate shows almost none."
+      }
+    },
+    "glossary": [
+      {
+        "term": "county health department",
+        "plain": "The local government public health agency responsible for disease reporting and outbreak investigation in a U.S. county."
+      }
+    ],
+    "refs": [
+      "Review: outbreak investigation, attack rates and relative risk"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-018",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Comparing death rates of populations with different age structures",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "age-adjustment",
+      "mortality-rates",
+      "public-health"
+    ],
+    "stem": "A physician serving on a state health department advisory board is asked why County A, a retirement community, has a crude death rate of 11.5 per 1,000 per year, compared with 6.75 per 1,000 in County B, a younger suburban county. A local newspaper has concluded that health care in County A is worse. Age-specific data are shown.",
+    "table": {
+      "caption": "Population and deaths per 1,000 per year by age",
+      "headers": [
+        "Age group",
+        "County A: % of population",
+        "County A: death rate",
+        "County B: % of population",
+        "County B: death rate"
+      ],
+      "rows": [
+        [
+          "Younger than 65 years",
+          "75%",
+          "2.0",
+          "90%",
+          "2.5"
+        ],
+        [
+          "65 years and older",
+          "25%",
+          "40",
+          "10%",
+          "45"
+        ]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate method for comparing overall mortality in the two counties?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Age-standardize the rates to a common standard population"
+      },
+      {
+        "id": "B",
+        "text": "Compare the counties' case-fatality rates for common diseases"
+      },
+      {
+        "id": "C",
+        "text": "Compare the counties' crude death rates"
+      },
+      {
+        "id": "D",
+        "text": "Compare the counties' proportionate mortality ratios"
+      },
+      {
+        "id": "E",
+        "text": "Compare the number of deaths in each county"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "When populations differ in age structure, crude death rates are confounded by age; direct age standardization applies each population's age-specific rates to a common standard population to give comparable age-adjusted rates.",
+      "correct": "In both age groups County A has the lower death rate (2.0 versus 2.5 and 40 versus 45 per 1,000), yet its crude rate is higher because a quarter of its residents are 65 or older, compared with a tenth in County B (crude A = 0.75 x 2.0 + 0.25 x 40 = 11.5; crude B = 0.90 x 2.5 + 0.10 x 45 = 6.75). Age is a confounder. Direct standardization removes it: choose one standard population (for example, an equal mix, or the state's age distribution) and apply each county's age-specific rates to it. With a standard of 50% in each group, County A = 0.5 x 2.0 + 0.5 x 40 = 21.0 and County B = 0.5 x 2.5 + 0.5 x 45 = 23.75 per 1,000. After adjustment County A has lower mortality, the opposite of the newspaper's conclusion.",
+      "distractors": {
+        "B": "Case-fatality rates describe the proportion of people with a given disease who die from it. They answer a different question (severity or quality of care for one condition) and do not provide an overall mortality comparison adjusted for age.",
+        "C": "The crude rates are what produced the misleading conclusion. They reflect age structure as much as health, because older populations have more deaths even with excellent care.",
+        "D": "A proportionate mortality ratio describes the share of all deaths due to one cause. It does not measure overall death rates and is itself distorted by differences in other causes of death.",
+        "E": "Raw counts of deaths depend on population size as well as age structure and are the least comparable measure of all."
+      },
+      "pearl": "Crude rates mix health with demography. Compare populations with different age structures using age-adjusted (standardized) rates.",
+      "highYield": [
+        "Crude death rates are confounded by age when populations differ in age structure.",
+        "Direct standardization: apply each population's age-specific rates to one standard population.",
+        "Indirect standardization (standardized mortality ratio) is used when age-specific rates are unstable or unknown.",
+        "A population can have lower rates in every age group yet a higher crude rate (here County A).",
+        "Age-adjusted rates are for comparison only; they are not the actual rates in either population."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Same audience, two shows",
+        "meaning": "Direct standardization seats one identical audience (the standard population) in front of each county's age-specific death rates, so any difference in the result comes from the rates, not from who was sitting in the seats."
+      }
+    },
+    "refs": [
+      "Review: crude versus age-adjusted rates, direct and indirect standardization"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-019",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Ecological study and the ecological fallacy",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "ecological-study",
+      "study-design",
+      "bias"
+    ],
+    "stem": "A family physician in the office is asked by a 52-year-old man whether he should take a fiber supplement to prevent colon cancer. He shows her a news report of a study using national data from 40 countries: countries with higher average dietary fiber intake per person had lower colon cancer incidence (correlation coefficient -0.70). No information on individual people's diets or cancer diagnoses was collected.",
+    "lead": "Which of the following is the most important limitation in applying this finding to the patient?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Lead-time bias"
+      },
+      {
+        "id": "B",
+        "text": "Recall bias"
+      },
+      {
+        "id": "C",
+        "text": "Selection bias from hospital controls"
+      },
+      {
+        "id": "D",
+        "text": "Ecological fallacy"
+      },
+      {
+        "id": "E",
+        "text": "Observer bias"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "An ecological study compares groups (here countries), not individuals; inferring that the group-level association holds for individuals is the ecological fallacy.",
+      "correct": "The data are population averages: each country contributes one value for mean fiber intake and one for colon cancer incidence. The study cannot show that the individuals who ate more fiber were the ones who avoided cancer. Countries with high fiber intake may also differ in physical activity, obesity, red meat intake, screening programs, life expectancy and many other factors. Assuming that a correlation between group averages applies to a person is the ecological fallacy. Ecological studies are cheap and useful for generating hypotheses, which must then be tested with individual-level cohort studies or trials.",
+      "distractors": {
+        "A": "Lead-time bias occurs in screening, when earlier detection lengthens measured survival without delaying death. It does not apply to a cross-national comparison of incidence and diet.",
+        "B": "Recall bias arises when individuals with and without a disease remember exposures differently, as in case-control interviews. No individual was questioned in this study.",
+        "C": "Bias from hospital controls (Berkson bias) affects case-control studies that select controls from hospitalized patients. This study used national aggregate data, with no cases or controls.",
+        "E": "Observer bias occurs when the person measuring an outcome knows the exposure and records it differently. National cancer statistics are not affected by an individual observer's expectations."
+      },
+      "pearl": "Ecological studies describe populations, not persons: group correlations do not prove individual risk.",
+      "highYield": [
+        "Ecological study: unit of analysis is a group (country, county, school), not an individual.",
+        "Ecological fallacy: assuming a group-level association holds for individuals.",
+        "Ecological studies are useful for generating hypotheses and are prone to confounding by other group differences.",
+        "Individual-level cohort studies and trials are needed to test the hypothesis."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Country averages versus a person's plate",
+        "meaning": "An ecological study knows the average plate of a country, not what is on any one person's plate. It can show that high-fiber countries have less cancer, not that high-fiber people do."
+      }
+    },
+    "refs": [
+      "Review: ecological studies and the ecological fallacy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-020",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Secondary attack rate in household contacts",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "attack-rate",
+      "public-health",
+      "calculation"
+    ],
+    "stem": "A physician at the city health department investigates hepatitis A in 12 households. Each household has one index case, and the households contain 48 other members. At the time each index case was diagnosed, 8 of the household members had antibodies showing immunity from prior infection or vaccination. Over the next 50 days, 10 household members develop hepatitis A; none of them had been immune.",
+    "lead": "What is the secondary attack rate of hepatitis A among household contacts?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "17%"
+      },
+      {
+        "id": "B",
+        "text": "21%"
+      },
+      {
+        "id": "C",
+        "text": "25%"
+      },
+      {
+        "id": "D",
+        "text": "37%"
+      },
+      {
+        "id": "E",
+        "text": "46%"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "The secondary attack rate is the number of new cases among contacts within one incubation period divided by the number of susceptible contacts; index cases and immune contacts are excluded from the denominator.",
+      "correct": "Secondary attack rate = secondary cases / susceptible contacts. The numerator is the 10 contacts who developed hepatitis A within one incubation period (50 days covers the incubation period of hepatitis A). The denominator excludes the 12 index cases (they are the source, not people at risk) and the 8 immune contacts (they could not become cases): 48 - 8 = 40 susceptible contacts. Secondary attack rate = 10 / 40 = 25%. This measures how readily the infection spreads from a case to close contacts and helps guide postexposure prophylaxis.",
+      "distractors": {
+        "A": "17% is 10 / 60, using everyone in the households, including the 12 index cases and the immune members, as the denominator. Index cases cannot be secondary cases and immune contacts are not at risk.",
+        "B": "21% is 10 / 48, which correctly excludes the index cases but wrongly keeps the 8 immune contacts in the denominator.",
+        "D": "37% is 22 / 60, counting the index cases as cases and dividing by everyone in the households. That is an overall attack rate in the households, not a secondary attack rate.",
+        "E": "46% is 22 / 48, adding the index cases to the numerator. The index cases started the household outbreak and are not secondary cases."
+      },
+      "pearl": "Secondary attack rate = new cases among contacts / susceptible contacts (exclude the index case and anyone already immune).",
+      "highYield": [
+        "Secondary attack rate = secondary cases / susceptible contacts during one incubation period.",
+        "Exclude the index case from numerator and denominator; exclude immune contacts from the denominator.",
+        "Here 10 / (48 - 8) = 10 / 40 = 25%.",
+        "Attack rate is a cumulative incidence (a proportion) used for short outbreak periods.",
+        "Hepatitis A incubation is about 15 to 50 days; postexposure vaccine or immune globulin is given within 2 weeks of exposure."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Only the catchable count",
+        "meaning": "The denominator contains only people who could catch the infection: remove the index case (already sick) and the immune (cannot catch it). Then divide the new cases by who is left."
+      }
+    },
+    "refs": [
+      "Review: attack rate and secondary attack rate in outbreak investigation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-021",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Herd immunity threshold and vaccine coverage",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "herd-immunity",
+      "vaccination",
+      "calculation"
+    ],
+    "stem": "A physician advising a state public health department is planning a vaccination campaign against a newly emerged respiratory virus. In a fully susceptible population, each infected person infects on average 5 others (basic reproduction number, R0, of 5). The available vaccine is 90% effective at preventing infection, and protection is assumed to be lasting. No one in the population has prior immunity.",
+    "lead": "Approximately what proportion of the population must be vaccinated to stop sustained transmission?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "20%"
+      },
+      {
+        "id": "B",
+        "text": "72%"
+      },
+      {
+        "id": "C",
+        "text": "80%"
+      },
+      {
+        "id": "D",
+        "text": "89%"
+      },
+      {
+        "id": "E",
+        "text": "100%"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "The herd immunity threshold is 1 - 1/R0; because vaccines are not 100% effective, the vaccination coverage needed is that threshold divided by vaccine effectiveness.",
+      "correct": "Transmission stops being sustained when each case infects fewer than one other person on average, which happens when the proportion immune exceeds 1 - 1/R0. With R0 = 5, the threshold is 1 - 1/5 = 0.80, so 80% of the population must be immune. A 90%-effective vaccine makes only 90% of vaccinated people immune, so the coverage needed is 0.80 / 0.90 = 0.89, about 89%. Higher R0 or lower effectiveness pushes the required coverage up; if effectiveness were below 80% here, even vaccinating everyone would not reach the threshold.",
+      "distractors": {
+        "A": "20% is 1/R0, the proportion that can remain susceptible at the threshold, not the proportion that must be immune or vaccinated.",
+        "B": "72% is 0.80 x 0.90, which multiplies by vaccine effectiveness instead of dividing. This would be the proportion immune if 80% were vaccinated, which falls short of the threshold.",
+        "C": "80% is the proportion that must be immune. It would be the required coverage only with a 100%-effective vaccine.",
+        "E": "Vaccinating everyone is unnecessary because herd immunity protects the remaining susceptible people once the threshold is passed. Coverage of 100% would be required only if effectiveness equaled the threshold."
+      },
+      "pearl": "Herd immunity threshold = 1 - 1/R0; required coverage = threshold / vaccine effectiveness.",
+      "highYield": [
+        "Herd immunity threshold = 1 - 1/R0 (R0 = 5 -> 80% immune).",
+        "Required vaccination coverage = (1 - 1/R0) / vaccine effectiveness = 0.80 / 0.90 = 89%.",
+        "Effective reproduction number R = R0 x proportion susceptible; transmission declines when R < 1.",
+        "The more contagious the infection (higher R0), the higher the threshold.",
+        "If vaccine effectiveness is lower than the threshold, vaccination alone cannot reach herd immunity."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "One minus one over R, then divide by the vaccine",
+        "meaning": "First find how many must be immune (1 - 1/R0). Then, because not every vaccinated person becomes immune, divide by the vaccine's effectiveness to get how many must be vaccinated."
+      }
+    },
+    "refs": [
+      "Review: basic reproduction number, herd immunity threshold and vaccine coverage"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-022",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Crossover trial design: need for a washout period",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "crossover-trial",
+      "trial-design",
+      "study-design"
+    ],
+    "stem": "A pulmonologist at an academic outpatient clinic plans to compare two short-acting inhaled bronchodilators in 40 adults with stable, moderate chronic obstructive pulmonary disease. Each patient will receive one inhaler for 2 weeks and then the other for 2 weeks, in random order, with spirometry measured at the end of each period. Each patient therefore serves as his or her own control.",
+    "lead": "Which of the following design features is most essential for the validity of this study?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "A sample several times larger than a parallel-group trial would need"
+      },
+      {
+        "id": "B",
+        "text": "Different patients in each treatment period"
+      },
+      {
+        "id": "C",
+        "text": "A single outcome measurement at the end of the study"
+      },
+      {
+        "id": "D",
+        "text": "Treatments whose effects persist for several months"
+      },
+      {
+        "id": "E",
+        "text": "A washout period between the two treatment periods"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "In a crossover trial each participant receives both treatments in random order; a washout period between periods is essential so that the effect of the first treatment does not carry over into the second.",
+      "correct": "Because each patient receives both inhalers, comparisons are made within patients, removing between-patient variability and allowing a small sample. The design is valid only if the condition is stable and the treatment effects are short-lived and reversible, and only if the first treatment's effect has disappeared before the second is measured. A washout period (or analysis restricted to the end of each period after an adequate washout) prevents carryover, which would blur the difference between treatments. Randomizing the order also guards against period effects, such as gradual change in the disease over time.",
+      "distractors": {
+        "A": "A crossover trial usually needs fewer participants than a parallel-group trial, because each patient acts as his or her own control and between-patient variability is removed.",
+        "B": "Using different patients in each period would make it a parallel-group trial. The defining feature of a crossover trial is that the same patients receive both treatments.",
+        "C": "Outcomes must be measured at the end of each treatment period to compare the two treatments within each patient. A single measurement at the end of the study could not separate the two effects.",
+        "D": "Long-lasting effects cause carryover into the next period and make a crossover design unsuitable. Crossover trials require treatments with short-lived, reversible effects."
+      },
+      "pearl": "Crossover trial: stable chronic disease, short-acting treatment, random order, adequate washout.",
+      "highYield": [
+        "Crossover trial: each participant receives all treatments in random order and serves as own control.",
+        "Requires a stable chronic condition and treatments with short, reversible effects.",
+        "Washout period prevents carryover of the first treatment's effect.",
+        "Needs fewer participants than a parallel-group trial because between-person variability is removed.",
+        "Unsuitable for curable conditions, progressive disease or outcomes such as death."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Rinse the glass between wines",
+        "meaning": "At a tasting you rinse the glass before pouring the second wine so the first does not change its taste. The washout period rinses out the first treatment before the second is judged."
+      }
+    },
+    "refs": [
+      "Review: crossover trials, carryover and washout periods"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-023",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Correct interpretation of a p value",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-abstract",
+      "p-value",
+      "hypothesis-testing"
+    ],
+    "stem": "A neurologist in an outpatient clinic reads the following abstract.\n\nMethods: 400 adults with episodic migraine were randomly assigned to a new preventive drug or placebo for 12 weeks in a double-blind trial. The primary outcome was the change in monthly migraine days. Results: Monthly migraine days fell by a mean of 3.1 with the drug and 2.2 with placebo (difference 0.9 days, 95% CI 0.1 to 1.7; p = 0.03). Conclusion: The drug reduced migraine frequency.\n\nA resident asks what the p value of 0.03 means.",
+    "lead": "Which of the following is the correct interpretation of this p value?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "If the drug had no effect, a difference at least this large would occur in 3% of trials"
+      },
+      {
+        "id": "B",
+        "text": "There is a 3% probability that the drug truly has no effect on monthly migraine frequency"
+      },
+      {
+        "id": "C",
+        "text": "There is a 97% probability that the drug truly reduces migraine frequency"
+      },
+      {
+        "id": "D",
+        "text": "The 0.9-day difference between the groups is large enough to be clinically important"
+      },
+      {
+        "id": "E",
+        "text": "There is a 3% chance that the observed result is due to bias in the trial's design"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "A p value is the probability of obtaining a result at least as extreme as the one observed if the null hypothesis were true; it is not the probability that the null hypothesis is true and says nothing about bias or clinical importance.",
+      "correct": "The p value is calculated assuming the null hypothesis (no true difference between drug and placebo). It tells you how often, under that assumption, chance alone would produce a difference of 0.9 days or more. Here that would happen about 3% of the time, which is below the conventional threshold of 0.05, so the result is called statistically significant. The p value does not give the probability that the null hypothesis is true or false, because that would require knowing how plausible the hypothesis was before the trial. It also does not address bias in the design or whether a 0.9-day difference matters to patients.",
+      "distractors": {
+        "B": "This is the most common misreading. The p value is computed assuming the null is true; it cannot also be the probability that the null is true. That probability depends on prior plausibility as well as on the data.",
+        "C": "This is the same error restated. One minus the p value is not the probability that the drug works.",
+        "D": "Statistical significance does not establish clinical importance. A reduction of 0.9 migraine days a month, with a lower confidence limit of 0.1 day, may be too small to matter to many patients.",
+        "E": "The p value addresses random error (chance) only. Bias is systematic error from flaws in design or conduct, such as broken blinding or loss to follow-up, and is judged from the methods, not the p value."
+      },
+      "pearl": "A p value answers: \"If nothing were going on, how surprising are these data?\" It does not tell you the chance that the hypothesis is true, or whether the effect matters.",
+      "highYield": [
+        "p value = probability of a result at least as extreme as observed, assuming the null hypothesis is true.",
+        "It is not the probability that the null (or the alternative) hypothesis is true.",
+        "p < 0.05 (alpha) is a convention for statistical significance, not a measure of effect size.",
+        "The p value addresses chance only, not bias or clinical importance.",
+        "The 95% CI gives the range of effects compatible with the data and shows effect size and precision."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "P is for 'Pretend nothing works'",
+        "meaning": "Every p value starts by pretending the null hypothesis is true (nothing works), then asks how often chance would produce data like these. It never tells you the chance that nothing works."
+      }
+    },
+    "refs": [
+      "Review: hypothesis testing, p values and their common misinterpretations"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-024",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Statistically significant but clinically trivial effect",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-abstract",
+      "clinical-significance",
+      "confidence-interval"
+    ],
+    "stem": "An internist in the office reads the following abstract while reviewing treatment for a 66-year-old woman whose hypertension is controlled on two drugs.\n\nMethods: 20,000 adults with treated hypertension were randomly assigned to add a new supplement or placebo for 6 months. Results: Mean systolic blood pressure fell 1.2 mm Hg more with the supplement than with placebo (95% CI 0.8 to 1.6 mm Hg; p < 0.001). Adverse effects were similar. Conclusion: The supplement significantly lowers blood pressure.",
+    "lead": "Which of the following is the best interpretation of these results?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Not statistically significant, because the confidence interval is narrow"
+      },
+      {
+        "id": "B",
+        "text": "Statistically significant but probably too small to matter clinically"
+      },
+      {
+        "id": "C",
+        "text": "Clinically important, because the p value is extremely small and the sample is large"
+      },
+      {
+        "id": "D",
+        "text": "Likely due to chance, despite the large sample size"
+      },
+      {
+        "id": "E",
+        "text": "Underpowered to detect a clinically meaningful difference"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Very large trials can make tiny differences statistically significant; clinical importance is judged from the size of the effect and its confidence interval, not from the p value.",
+      "correct": "The CI (0.8 to 1.6 mm Hg) excludes zero and p is below 0.001, so the difference is real in a statistical sense: chance is a very unlikely explanation. But even the upper limit of the CI is only 1.6 mm Hg, far smaller than the reductions usually considered clinically meaningful for an individual patient (typically several mm Hg or more). With 20,000 participants the trial had the power to detect almost any difference, however small. The supplement is unlikely to provide a meaningful benefit for this patient, and the cost and pill burden of adding it would need to be weighed against a negligible effect.",
+      "distractors": {
+        "A": "A narrow CI indicates a precise estimate, not a nonsignificant one. Significance depends on whether the CI excludes the null value (0 for a difference), and this one does.",
+        "C": "The p value measures how unlikely the result is under the null hypothesis, not how large the effect is. A very small p value with a very large sample can accompany a trivial effect.",
+        "D": "With p below 0.001 and a CI that excludes zero, chance is an unlikely explanation. The large sample makes the estimate more reliable, not less.",
+        "E": "Twenty thousand participants give enormous power; the trial detected a difference of about 1 mm Hg. Underpowering produces wide CIs and nonsignificant results, the opposite of this trial."
+      },
+      "pearl": "Statistical significance answers \"is it real?\"; the effect size and its CI answer \"does it matter?\" Read the CI limits against the smallest effect worth having.",
+      "highYield": [
+        "Large samples make tiny effects statistically significant; judge importance from effect size.",
+        "Compare the CI limits with the minimal clinically important difference.",
+        "Narrow CI = precise estimate; CI excluding the null value = statistically significant.",
+        "A small p value does not mean a large effect."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Real versus relevant",
+        "meaning": "The p value and CI excluding zero tell you the effect is real (not chance). Whether it is relevant depends on its size: a real 1 mm Hg drop is still too small to matter for a patient."
+      }
+    },
+    "refs": [
+      "Review: statistical versus clinical significance, minimal clinically important difference"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-025",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Inconclusive small trial: wide confidence interval",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "research-abstract",
+      "statistical-power",
+      "confidence-interval"
+    ],
+    "stem": "A hospitalist on the inpatient ward reads the following abstract.\n\nMethods: 120 adults hospitalized with severe community-acquired pneumonia were randomly assigned to an adjunctive drug or placebo in addition to standard antibiotics. The primary outcome was 30-day mortality. Results: 6 of 60 patients (10%) in the drug group and 9 of 60 (15%) in the placebo group died (relative risk 0.67, 95% CI 0.25 to 1.76; p = 0.41). Conclusion: The adjunctive drug does not reduce mortality in severe pneumonia.",
+    "lead": "Which of the following is the most appropriate interpretation of this trial?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "It proves that the drug does not reduce mortality"
+      },
+      {
+        "id": "B",
+        "text": "It shows that the drug reduces mortality by one third"
+      },
+      {
+        "id": "C",
+        "text": "It is inconclusive because it cannot exclude an important benefit or harm"
+      },
+      {
+        "id": "D",
+        "text": "It shows that the drug increases mortality"
+      },
+      {
+        "id": "E",
+        "text": "It shows that the drug is therapeutically equivalent to placebo in severe pneumonia"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "A nonsignificant result from a small trial with a wide confidence interval is inconclusive: absence of evidence of benefit is not evidence of absence of benefit.",
+      "correct": "The point estimate (relative risk 0.67) suggests a one-third reduction in mortality, but the 95% CI runs from 0.25 (a 75% reduction) to 1.76 (a 76% increase). The data are therefore compatible with a large benefit, no effect, or substantial harm. With only 15 deaths in total the trial was far too small to detect even a sizable mortality difference, so a type II error is a real possibility. The authors' conclusion that the drug \"does not reduce mortality\" overstates the evidence; the correct conclusion is that the question remains unanswered and requires a larger trial.",
+      "distractors": {
+        "A": "A nonsignificant p value does not prove that there is no effect. The wide CI includes clinically important benefit, so the trial cannot rule it out. This conclusion would be justified only if the CI were narrow and centered close to 1.0.",
+        "B": "The point estimate suggests a one-third reduction, but the CI includes 1.0 and extends to 1.76, so the reduction is not statistically established. Quoting the point estimate alone ignores its imprecision.",
+        "D": "The point estimate favors the drug, and although the CI extends above 1.0, the data do not show harm. Harm would require the whole CI to lie above 1.0.",
+        "E": "Equivalence requires a CI that lies entirely within narrow, prespecified margins around 1.0. A CI from 0.25 to 1.76 is far too wide to support equivalence."
+      },
+      "pearl": "Absence of evidence is not evidence of absence: read the CI. A wide interval spanning both benefit and harm means \"we do not know.\"",
+      "highYield": [
+        "A nonsignificant result with a wide CI is inconclusive, not negative.",
+        "Small trials with few events have low power and a high risk of type II error.",
+        "The CI shows which effects are compatible with the data: here 75% reduction to 76% increase.",
+        "To conclude no important effect, the whole CI must exclude clinically important values.",
+        "Power rises with more events, larger effects, lower variability and higher alpha."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A blurry photo is not an empty room",
+        "meaning": "A small trial is a blurry photograph: you cannot see the effect, but that does not mean the room is empty. A wide confidence interval is the blur; a bigger trial sharpens the picture."
+      }
+    },
+    "refs": [
+      "Review: statistical power, type II error and interpreting nonsignificant results"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-026",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Regression to the mean in an uncontrolled before-after study",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "regression-to-the-mean",
+      "bias",
+      "quality-improvement"
+    ],
+    "stem": "A physician leading a quality improvement program at a community health center enrolls every adult whose systolic blood pressure is 160 mm Hg or higher at a single screening visit into a 3-month lifestyle program. At the 3-month visit, mean systolic pressure in participants has fallen from 168 to 156 mm Hg, with the largest falls in those with the highest initial readings. Adults who met the same screening criterion but declined the program, and who had no change in treatment, also showed a fall from 167 to 157 mm Hg at a routine follow-up visit 3 months later.",
+    "lead": "Which of the following best explains most of the fall in blood pressure seen in the participants?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Hawthorne effect"
+      },
+      {
+        "id": "B",
+        "text": "Regression to the mean"
+      },
+      {
+        "id": "C",
+        "text": "Lead-time bias"
+      },
+      {
+        "id": "D",
+        "text": "Placebo effect"
+      },
+      {
+        "id": "E",
+        "text": "Observer expectation bias"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "When people are selected because a measurement is extreme, their repeat measurements tend to be closer to the average even without any intervention (regression to the mean); a concurrent control group reveals it.",
+      "correct": "Blood pressure varies from visit to visit. Selecting people because of one high reading preferentially picks those whose reading that day was high partly by chance; on remeasurement many of them will be lower, and the effect is largest in those with the most extreme initial values. The decisive clue is that eligible adults who declined the program and received no new treatment fell by almost exactly as much (10 versus 12 mm Hg). Most of the apparent benefit is therefore regression to the mean, not the program. Remedies include basing eligibility on the average of several readings and comparing with a randomized or concurrent control group.",
+      "distractors": {
+        "A": "The Hawthorne effect is a change in behavior because people know they are being observed. It could affect participants in the program, but it would not explain the same fall in people who declined and were not being studied.",
+        "C": "Lead-time bias is the apparent prolongation of survival from earlier diagnosis in screening studies. It does not affect repeated measurements of blood pressure.",
+        "D": "A placebo effect requires receiving something perceived as treatment. Those who declined the program received nothing new, yet their pressures fell as much.",
+        "E": "Observer expectation bias could make staff record lower readings in program participants they hope have improved. It cannot explain the equal fall in decliners, whose pressures were measured at routine visits outside the program."
+      },
+      "pearl": "Select on an extreme value and the next measurement will usually look better by itself: always look for a control group before crediting an intervention.",
+      "highYield": [
+        "Regression to the mean: extreme initial values tend to move toward the average on remeasurement.",
+        "It is largest when selection is based on a single extreme reading of a variable measurement.",
+        "An uncontrolled before-after study cannot separate it from a true intervention effect.",
+        "Prevent it: average several baseline readings and use a concurrent or randomized control group.",
+        "Hawthorne effect requires awareness of being observed; it would not affect untreated decliners."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The tallest wave falls back",
+        "meaning": "If you choose waves at their tallest moment, they will be lower when you look again whatever you do. Patients chosen at their highest reading drift back toward their usual level on their own."
+      }
+    },
+    "refs": [
+      "Review: regression to the mean, uncontrolled before-after designs"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-027",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Correlation coefficient and coefficient of determination",
+    "difficulty": 1,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "correlation",
+      "regression",
+      "calculation"
+    ],
+    "stem": "An endocrinologist at a university clinic reads a cross-sectional study of 300 adults without diabetes. Waist circumference and fasting insulin concentration were measured in each participant. The scatter plot shows a roughly linear relationship, and the Pearson correlation coefficient is r = 0.60 (p < 0.001).",
+    "lead": "Approximately what proportion of the variation in fasting insulin concentration is explained by its linear relationship with waist circumference?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "36%"
+      },
+      {
+        "id": "B",
+        "text": "40%"
+      },
+      {
+        "id": "C",
+        "text": "60%"
+      },
+      {
+        "id": "D",
+        "text": "77%"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "The square of the Pearson correlation coefficient (r squared, the coefficient of determination) gives the proportion of variance in one variable explained by its linear relationship with the other.",
+      "correct": "The coefficient of determination is r squared: 0.60 x 0.60 = 0.36. So about 36% of the variability in fasting insulin among these adults is accounted for by the linear relationship with waist circumference, and the remaining 64% reflects other factors (genetics, physical activity, diet, measurement error). An r of 0.60 indicates a moderate positive correlation; the small p value shows that the correlation is unlikely to be zero, but says nothing about its strength. As a cross-sectional association, it does not establish that a larger waist causes higher insulin.",
+      "distractors": {
+        "B": "40% is 1 - 0.60, a subtraction with no statistical meaning. The unexplained proportion is 1 - r squared = 64%.",
+        "C": "60% treats r itself as a proportion. The correlation coefficient measures the strength and direction of a linear relationship; it must be squared to give the proportion of variance explained.",
+        "D": "77% is the square root of 0.60. Taking the square root instead of the square inflates the apparent strength of the relationship."
+      },
+      "pearl": "r tells strength and direction; r squared tells the share of variance explained. r = 0.6 explains only 36%.",
+      "highYield": [
+        "Pearson r ranges from -1 to +1 and measures strength and direction of a linear relationship.",
+        "r squared (coefficient of determination) = proportion of variance explained: 0.60 squared = 0.36.",
+        "A significant p value means r is unlikely to be zero, not that the correlation is strong.",
+        "Correlation does not establish causation, especially in cross-sectional data.",
+        "r near 0 can still hide a strong nonlinear relationship."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Square r to share the variance",
+        "meaning": "To find how much of one variable's spread is explained by the other, square the correlation coefficient: r = 0.6 gives 0.36, or 36%."
+      }
+    },
+    "refs": [
+      "Review: correlation coefficient, coefficient of determination, correlation versus causation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "s3f-a-028",
+    "step": "step3",
+    "system": "biostats",
+    "discipline": "biostats",
+    "topic": "Secular trend in a before-after quality improvement study",
+    "difficulty": 2,
+    "tags": [
+      "step3-fip",
+      "img-focus",
+      "quality-improvement",
+      "secular-trend",
+      "study-design"
+    ],
+    "stem": "A hospital's quality committee reviews the effect of a sepsis care bundle introduced on January 1. In-hospital mortality among adults with sepsis was 18% during the year before introduction, similar to each of the previous 5 years (17% to 18%), and 14% during the year after. The committee plans to report that the bundle reduced sepsis mortality by 4 percentage points. A statewide registry shows that, over the same 2 years, sepsis mortality in comparable hospitals that did not adopt the bundle fell from 17.5% to 13.5%.",
+    "lead": "Which of the following is the most likely explanation for the fall in mortality at this hospital?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Hawthorne effect"
+      },
+      {
+        "id": "B",
+        "text": "Lead-time bias"
+      },
+      {
+        "id": "C",
+        "text": "Confounding by indication"
+      },
+      {
+        "id": "D",
+        "text": "Regression to the mean"
+      },
+      {
+        "id": "E",
+        "text": "Secular trend"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "In an uncontrolled before-after comparison, outcomes may change because of a secular trend (a change over time affecting everyone, such as wider awareness, new coding practices or changes in case mix); a concurrent control group or interrupted time series analysis is needed to attribute a change to the intervention.",
+      "correct": "Mortality fell by the same amount (about 4 percentage points) in comparable hospitals that did not adopt the bundle. Something affecting all hospitals over these 2 years, such as earlier recognition, broader sepsis definitions that add milder cases, changes in coding or national campaigns, explains the improvement better than the bundle. This is a secular (temporal) trend. A design with a concurrent control group, such as comparing the change at this hospital with the change at non-adopting hospitals, or an interrupted time series looking for a break in the trend at the moment of introduction, would show whether the bundle added anything beyond the background trend.",
+      "distractors": {
+        "A": "The Hawthorne effect is improvement caused by staff knowing they are being observed. It could contribute at this hospital, but it would not explain the identical fall at hospitals that were not part of the program.",
+        "B": "Lead-time bias arises when earlier diagnosis lengthens measured survival without changing the time of death, as in cancer screening. In-hospital mortality is a proportion of patients who die, not a survival time measured from diagnosis, so earlier diagnosis cannot create this bias here.",
+        "C": "Confounding by indication occurs when the reason for receiving a treatment is linked to the outcome in an observational comparison of treated and untreated patients. Here the comparison is of time periods, not of treated versus untreated patients chosen by a clinician.",
+        "D": "Regression to the mean would be likely if the bundle had been introduced after an unusually bad year. The baseline year (18%) was typical of the previous 5 years, so an extreme starting point is not the explanation."
+      },
+      "pearl": "Before crediting a quality improvement intervention, check whether everyone else improved too: use a concurrent control group or an interrupted time series.",
+      "highYield": [
+        "Secular trend: outcomes change over time for reasons unrelated to the intervention.",
+        "Uncontrolled before-after studies cannot separate an intervention effect from a secular trend.",
+        "Concurrent control groups or interrupted time series (several points before and after) address it.",
+        "Regression to the mean is likely when an intervention starts after an unusually extreme period.",
+        "Changes in case definitions or coding can lower mortality by adding milder cases."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A rising tide lifts every boat",
+        "meaning": "If every hospital's results improved at the same time, the tide (a secular trend) lifted them all; your boat's new engine (the bundle) cannot take the credit unless it rose faster than the others."
+      }
+    },
+    "glossary": [
+      {
+        "term": "care bundle",
+        "plain": "A small set of evidence-based practices performed together for a condition, used in U.S. hospital quality programs."
+      }
+    ],
+    "refs": [
+      "Review: before-after studies, secular trends, interrupted time series in quality improvement"
+    ],
+    "status": "draft-ai"
+  }
+]

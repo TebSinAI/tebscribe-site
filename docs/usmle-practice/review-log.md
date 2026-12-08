@@ -103,10 +103,80 @@ and pH thresholds); the q14 dextrose and q31 severe-feature wording in the new p
 without the usual criteria in the explanation); s3-amb-012 (COPD survival pearl omits newer evidence); whether to keep
 the "lemon epidural, banana subdural" aid (s2-sen-017), which now carries a note about the unrelated spina bifida signs.
 
+## 2026-12-04: 635 new questions for one full-length form per exam
+
+The bank is now 1,019 questions: Step 1 287, Step 2 CK 320, Step 3 412 (Day 1 FIP 232, Day 2 ACM 180), enough for one
+full-length simulation of each exam (Step 1: 14 blocks, 280 items; Step 2 CK: 16 blocks, 320; Step 3 Day 1: 12 blocks,
+232; Day 2: 9 blocks, 180). 23 writers each covered different systems and were told not to repeat a testing point already
+in the bank. Every question has 3-6 high-yield points; 722 of the 1,019 now have a memory technique (acronym, phrase,
+image, story, rule or contrast). Writers were told to copy nothing from commercial books, banks, courses or apps.
+
+Same review method as before: a second reader answered every item with the key hidden, then checked explanations,
+calculations, guideline claims and memory aids. **635 of 635 blind answers matched the key; no key was changed;
+142 items were edited.** Each file then passed `tests/check-qbank.mjs`. Item-by-item notes: `full-length-review-notes.md`.
+
+| File | Questions | Blind answers matching key | Items edited |
+|---|---|---|---|
+| step1-full-a..g (7 files) | 187 | 187 | 43 |
+| step2ck-full-a..e (5 files) | 136 | 136 | 37 |
+| step3-full-fip-a..g (7 files) | 200 | 200 | 40 |
+| step3-full-acm-a..d (4 files) | 112 | 112 | 22 |
+
+### Look at these first (full-length round)
+
+- **s1f-c-020** Tacrolimus: cyclosporine was a second defensible answer; replaced by basiliximab in review.
+- **s3f-c-016** The stem said "permanent atrial fibrillation" with an organized atrial rhythm on the ECG; changed to paroxysmal.
+- **s3f-e-026** Plasma to reverse warfarin before urgent surgery no longer matches practice (4-factor PCC); stem rewritten.
+- **s3f-g-011** PCOS workup lead reworded so DHEA sulfate is not a second answer.
+- **s2f-c-016** The correct option was conspicuously the longest; distractors rewritten to similar length.
+- **s1f-b-014, s1f-g-018, s2f-b-004** Memory aids tied to one commercial review book (or not widely used) replaced with original ones. Owner: confirm keeping FEVER and LMNOP labelled classic.
+- **s1f-f-004 / s1f-f-021** Urease is the key in two items of the same form; consider re-keying one.
+- **s3f-f-001** Thunderclap headache with a normal CT: LP keyed, CT angiography deliberately not offered.
+- **s3f-e-011** Hyperprolactinemia on risperidone vs prolactinoma: a judgment call.
+- **Moving guidance, worth a date check:** HIPAA access timing (s1f-b-027), latent TB regimens (s1f-e-022), USPSTF PSA 2018 (s3f-b-026), McDonald 2024 (s3f-f-006), iPLEDGE changes in 2026 (s3a-c-018), ADA 2026 diagnosis wording (s3f-e-012), obeticholic acid and bezlotoxumab market status (s3f-d-007, s3a-b-006), ecallantide (s2f-e-027), anticoagulation in triple-positive APS (s2f-e-022).
+
+### App changes in this round
+
+- Step 3 Day 2 break pool set to 45 minutes (USMLE Step 3 page: "a minimum of 45 minutes"); Day 1 stays 55.
+- A full Day 1 form stops at the published 232 items and spreads them 4 x 20 + 8 x 19, each block 30 minutes; before,
+  it filled 240 and borrowed 8 Day 2 items.
+- Browser run: one full-length simulation of each exam answered item by item through the exam screen, every block
+  ended, results complete; no console errors.
+
+## 2026-12-04 (later): bank-wide audit of memory techniques, originality and answer detail
+
+The owner asked that every question come with a detailed answer and a current memory technique, royalty free, with
+nothing copied. Five writer/reviewer pairs worked through the 17 older files (the full-length files were already done).
+
+- **Every question in the bank now has a memory technique: 1,019 of 1,019.** 297 were added, using all six types
+  (acronym, phrase, image, story, rule, contrast).
+- **Originality:** 24 aids were replaced with original ones because they are known mainly from one commercial review
+  book, course or program, or because their origin was uncertain. Among them: SHiNE SKiS, SHIPP, FEVER, LMNOP, HELPERR,
+  the "Rule of 2s" and "Rule of 4s", the hyper-GLUC thiazide acronym, CRASH and Burn, FAT RN, the 5 Ps of interstitial
+  nephritis, and a Ewing sarcoma aid that named a real person. About 45 short, generic aids taught everywhere stay
+  labelled "classic" (for example SPIKES, JONES, MUDPILES, CRAB, PALM-COEIN, Hs and Ts, ABCDE).
+- **Answer detail:** 79 wrong-option explanations got one appended sentence saying when that option would be the right
+  answer. Existing text was not rewritten; where no natural case exists, none was invented.
+- **The owner's Block 1:** only memory aids were added; his text is unchanged. Thin or garbled explanations in it are
+  listed in `audit-notes.md` (q05 C, q07, q13, q22, q30, q35, q36, q38, q39).
+- **Independent review:** the second readers checked every aid and appended sentence and made 21 corrections, for
+  example: the Gram stain in s1-crr-013 (no organisms), testes vs pituitary in hemochromatosis (s2-mx2-021), return to
+  sports after mononucleosis (s2-md2-016), and aspirin risk factors in pregnancy (s3-pop-008). A script check confirmed
+  that only `explanation.mnemonic` changed, plus text appended to the end of `explanation.distractors`.
+
+### Look at these first (audit)
+
+- **s2-b1-q14** (owner's block): the potassium cutoff for holding insulin is 3.3 in his text and 3.5 in the 2024 consensus; the new aid names both.
+- **s3-pop-016** Clozapine: the explanation gives the monitoring schedule as current practice; the FDA ended the clozapine REMS in 2025.
+- **s1-be-014, s1-be-016** Confidentiality and duty-to-protect aids simplify state law; check against the explanations' caveats.
+- **s3-amb-009** The aid says every adrenal incidentaloma needs a 1-mg dexamethasone test (matches guidance, memorized as an absolute).
+- **s2-med-008** The original acronym HEAF for Lofgren syndrome shares its name with the Heaf tuberculin test; consider renaming.
+- Confirm you agree with dropping the replaced "classic" aids listed above.
+
 ## Not covered yet
 
 - No question has an image, audio or video (ECGs, radiographs, histology, heart sounds).
 - No multi-question abstract or drug-advertisement sets (single items describe them in words).
-- Blueprint coverage is uneven at this size; Step 1 foundational science (8 questions) is the thinnest area.
+- Step 1 foundational science (8 questions tagged "general") is still the thinnest area; most new Step 1 basic science is tagged by organ system.
 - Step 3 computer-based case simulations (CCS) are not built; the Step 3 set is multiple-choice only.
 - Questions 9, 10, 11, 32, 33 and 34 of the owner's Block 1 were lost in transit and are absent.

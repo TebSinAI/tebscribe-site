@@ -26,10 +26,15 @@
  *   names) is plain text. Render with textContent, never innerHTML.
  * - Confidence scale: 1 = guessing, 2 = fairly sure, 3 = certain, null = not asked / not given.
  * - Question status: "unused" (never answered), "correct" / "incorrect" (by the MOST RECENT attempt).
- *   "flagged" and "due" are independent of those.
+ *   "flagged" and "due" are independent of those. "missed" (pool and count) = answered wrong at least once, ever,
+ *   including questions later answered right: the first attempt was wrong, or any later attempt was wrong.
+ *   Label the two "Wrong on my last try" (incorrect) and "Ever answered wrong" (missed).
  * - Filter object (used by counts, stats, createSession, dueCount): every field optional,
  *     { step: "step1"|"step2ck"|"step3" (any id in taxonomy().steps), systems: [ids], disciplines: [ids], tags: [any-of], difficulty: [1,2,3],
- *       fileId: "<file name or custom:<setId>>" }       (system / discipline / tag singular strings also work)
+ *       fileId: "<file name or custom:<setId>>",
+ *       areas: ["system:cardio", "discipline:pathology"] }   any-of: a question matches when its system OR its discipline
+ *                                                              is listed (weakestFilter builds this)
+ *     (system / discipline / tag singular strings also work)
  *
  * ============================================================================================================
  * INSTANCE
@@ -86,7 +91,8 @@
  *     cardiovascular questions whose most recent attempt was wrong.
  * label(kind, id) -> human label; kind is "step"|"system"|"discipline"|"difficulty"|"confidence"|"errorCause"|
  *     "mode"|"pool". Unknown ids come back unchanged.
- * counts(filter) -> { total, used, unused, correct, incorrect, flagged, due }   (zeros before the bank loads)
+ * counts(filter) -> { total, used, unused, correct, incorrect, missed, flagged, due }   (zeros before the bank loads)
+ *     incorrect = wrong on the most recent try; missed = wrong at least once, ever (so missed >= incorrect)
  * questionStatus(id) -> { status: "unused"|"correct"|"incorrect", flagged, due:boolean, dueDay|null, attempts:n,
  *     firstAttemptCorrect: boolean|null, note: string, errorCause: string|null }
  *
@@ -106,7 +112,8 @@
  * ============================================================================================================
  * createSession(opts) -> { ok, session, requested, shortfall }      (bank must be loaded)
  *     opts: filter fields (step, systems, disciplines, tags, difficulty) plus
- *       pool   "all" (default) | "unused" | "incorrect" | "flagged" | "due" | "correct"
+ *       pool   "all" (default) | "unused" | "incorrect" (wrong on the last try) | "missed" (ever answered wrong) |
+ *              "flagged" | "due" | "correct"
  *       count  number of questions (default 20; exam: blocks * blockSize; fileId: the whole file)
  *       mode   WHEN EXPLANATIONS SHOW:
  *              "tutor" (default; explanation after each submitQuestion)
@@ -127,11 +134,14 @@
  *              day. Questions carrying the day's tag are drawn first; when there are too few to fill the test the
  *              rest comes from the other matching questions of the step. session.exam.day then is
  *              { id, label, short, tag, fromTag: n drawn from the tag, filled: n taken from the rest }.
+ *       prefer "missed": after the never-answered questions, take the ones answered wrong (last try wrong first,
+ *              then ever wrong) before the ones answered right. Never-answered and missed questions are taken
+ *              alternately, so a short test has some of each. weakestFilter() sets it.
  *       label  free text;  seed  integer for a reproducible draw (default: random)
  *     Selection: seeded shuffle, never-answered questions first, then least recently answered. Choices are
  *     never shuffled. shortfall = requested - delivered when the pool is smaller than count.
  *     Exam mode: blockSize / blockSeconds / breakSeconds / blocks come ONLY from manifest.exam[step]
- *     ("no-exam-config" if absent). A short block gets proportional time (blockSeconds * n / blockSize), all
+ *     ("no-exam-config" if absent). Blocks hold blockSize items, the last one fewer; a full day form with a published item count spreads its items evenly (232 = 4 x 20 + 8 x 19). A block within 5% of blockSize gets the full blockSeconds, a shorter block proportional time (blockSeconds * n / blockSize), all
  *     block times are multiplied by settings.timeMultiplier, and a partial exam gets a proportional share of
  *     the break pool (breakSeconds * blocksInSession / blocks). Only the current block can be answered or
  *     navigated; nextBlock() locks the block for good.
@@ -178,13 +188,17 @@
  * pause(sid, {force}) -> { ok }   resume(sid) -> { ok }
  *     status "paused" <-> "active". Exam mode refuses with "exam-no-pause" unless {force:true}.
  * setBreak(sid, on) -> { ok }      exam only: remembers that the learner is on a break between blocks
- * nextBlock(sid) -> { ok, done, blockIndex }      exam only
- *     Locks the current block. done:true means that was the last block: call finishSession next. Otherwise
+ * nextBlock(sid) -> { ok, done, blockIndex, recorded }      exam only
+ *     Locks the current block and writes its answered questions to history at once (recorded = how many), so an
+ *     unfinished multi-block simulation still counts in statistics and those questions are no longer "unused".
+ *     done:true means that was the last block: call finishSession next. Otherwise
  *     the next block is active, timer is reset to its limit and position is its first question.
  * finishSession(sid) -> { ok, results }
  *     Scores the session, writes every not-yet-recorded answer to history, updates the review schedule and
  *     today's activity, stores the session compact. Unanswered questions count as incorrect in the session
- *     score but are NOT written to history (they stay "unused"). Calling it twice is harmless.
+ *     score but are NOT written to history (they stay "unused"). Tutor mode: an answer that was picked but never
+ *     submitted counts as unanswered (not scored, not in history, the question stays unused), exactly as the
+ *     End-test dialog says; listSessions().answered counts only submitted tutor answers too. Calling it twice is harmless.
  *     results: { sessionId, mode, timed, total, answered, omitted, correct, incorrect, accuracy (of total),
  *       accuracyAnswered, interval, firstAttempt: {n, correct, accuracy}, repeat: {n, correct, accuracy},
  *       totalMs, meanSeconds, confidentWrong, changes: {wrongToRight, rightToWrong, wrongToWrong},
@@ -244,6 +258,14 @@
  *         and today never breaks a streak before it is over. Word it kindly; there is no penalty state.
  *     today: { answered, goal, goalMet, remaining } }
  *   With no bank loaded only the overall numbers are filled (breakdowns are empty).
+ * weakestFilter(step, { areas = 3, minN = 8, kinds = ["system", "discipline"] }) -> {
+ *     enough: boolean, minN, areas: [weakest rows as in stats().weakest, at most `areas`], filter|null, count,
+ *     prefer: "missed", label, message, best: { kind, id, label, n }|null }
+ *     The learner's weakest systems and/or subjects (disciplines) for one exam (step null/undefined = all exams), picked
+ *     with the stats().weakest ranking (only areas with n >= minN first attempts). filter = { step, areas: [...] }
+ *     (any-of) to pass to counts / createSession (with prefer: "missed"). enough:false when no area has minN
+ *     answers yet: filter is null, message says "Answer at least 8 questions in an area to find your weakest." and
+ *     best names the area closest to the minimum (null when nothing is answered). Offer a mixed test instead.
  * readiness(step) -> { enoughData, minNeeded, n, firstAttemptAccuracy, interval, timedShare,
  *     blueprintCoverage: { approximate: true, coveredShare, areas: [{ label, systems, weight: [min, max] (% of
  *     the exam), n, share (fraction of the learner's first attempts), accuracy, status: "none"|"thin"|"ok" }] }
@@ -351,7 +373,7 @@
   const DISCIPLINES = ["anatomy", "physiology", "biochem-genetics", "pathology", "pharmacology", "microbiology", "immunology", "behavioral", "biostats", "ethics-communication", "patient-safety", "medicine", "surgery", "pediatrics", "obgyn", "psychiatry", "emergency", "preventive"];
   const QSTATUS = ["draft-ai", "physician-reviewed"];
   const MODES = ["tutor", "timed", "exam"];
-  const POOLS = ["all", "unused", "incorrect", "flagged", "due", "correct"];
+  const POOLS = ["all", "unused", "incorrect", "missed", "flagged", "due", "correct"];
   const CAUSES = ["knowledge", "misread", "timing", "changed-answer", "guess"];
   const LABELS = {
     step: { step1: "Step 1", step2ck: "Step 2 CK", step3: "Step 3" },
@@ -372,7 +394,7 @@
     confidence: { 1: "Guessing", 2: "Fairly sure", 3: "Certain" },
     errorCause: { knowledge: "Did not know it", misread: "Misread the question", timing: "Ran out of time", "changed-answer": "Changed from the right answer", guess: "Guessed" },
     mode: { tutor: "Tutor", timed: "Timed", exam: "Exam simulation" },
-    pool: { all: "All questions", unused: "Unused", incorrect: "Incorrect", flagged: "Flagged", due: "Due for review", correct: "Correct" }
+    pool: { all: "All questions", unused: "Unused", incorrect: "Wrong on my last try", missed: "Ever answered wrong", flagged: "Flagged", due: "Due for review", correct: "Correct" }
   };
   const SETTING_DEFAULTS = {
     theme: "auto", fontScale: 1, timeMultiplier: 1, secondsPerQuestion: 90, confidencePrompt: true, showGlossary: true,
@@ -558,7 +580,7 @@
           const mn = ex.mnemonic;
           if (!mn || typeof mn !== "object") e.push("explanation.mnemonic must be an object");
           else {
-            if (!["acronym", "phrase", "image"].includes(mn.type)) e.push("explanation.mnemonic.type must be acronym, phrase or image");
+            if (!["acronym", "phrase", "image", "story", "rule", "contrast"].includes(mn.type)) e.push("explanation.mnemonic.type must be acronym, phrase, image, story, rule or contrast");
             if (!["classic", "original"].includes(mn.source)) e.push("explanation.mnemonic.source must be classic or original");
             if (!isStr(mn.text, 2) || mn.text.length > 90) e.push("explanation.mnemonic.text must be 2-90 characters");
             if (mn.type === "acronym") {
@@ -1004,10 +1026,16 @@
         disciplines: arr(f.disciplines !== undefined ? f.disciplines : f.discipline).filter((x) => typeof x === "string"),
         tags: arr(f.tags !== undefined ? f.tags : f.tag).filter((x) => typeof x === "string"),
         difficulty: arr(f.difficulty).map(Number).filter((x) => [1, 2, 3].includes(x)),
-        fileId: typeof f.fileId === "string" && f.fileId ? f.fileId : null
+        fileId: typeof f.fileId === "string" && f.fileId ? f.fileId : null,
+        areas: arr(f.areas).map(parseAreaKey).filter(Boolean)
       };
     }
-    function isEmptyFilter(f) { return !f.step && !f.systems.length && !f.disciplines.length && !f.tags.length && !f.difficulty.length && !f.fileId; }
+    // "system:cardio" | "discipline:pathology" ("subject:" is accepted for discipline) -> { kind, id } | null
+    function parseAreaKey(x) {
+      const m = typeof x === "string" ? /^(system|discipline|subject):([a-z0-9-]{1,40})$/.exec(x) : null;
+      return m ? { kind: m[1] === "system" ? "system" : "discipline", id: m[2] } : null;
+    }
+    function isEmptyFilter(f) { return !f.step && !f.systems.length && !f.disciplines.length && !f.tags.length && !f.difficulty.length && !f.fileId && !f.areas.length; }
     function matches(q, f) {
       if (f.step && q.step !== f.step) return false;
       if (f.systems.length && !f.systems.includes(q.system)) return false;
@@ -1015,16 +1043,25 @@
       if (f.difficulty.length && !f.difficulty.includes(q.difficulty)) return false;
       if (f.tags.length && !(q.tags || []).some((t) => f.tags.includes(t))) return false;
       if (f.fileId && fileOf[q.id] !== f.fileId) return false;
+      if (f.areas.length && !f.areas.some((a) => q[a.kind] === a.id)) return false;
       return true;
     }
     function lastAttempt(e) { return e && e.attempts.length ? e.attempts[e.attempts.length - 1] : null; }
     function statusOf(e) { if (!e || !e.n) return "unused"; const l = lastAttempt(e); return (l ? l.correct : e.firstAttemptCorrect) ? "correct" : "incorrect"; }
     function isDue(e, day) { return !!(e && e.n && e.sr && e.sr.due <= day); }
+    // Wrong at least once, ever: the first attempt, a counted repeat, or a kept attempt was wrong.
+    function everWrong(e) {
+      if (!e || !e.n) return false;
+      if (e.firstAttemptCorrect === false || (e.first && e.first.correct === false)) return true;
+      if ((e.repeatN || 0) > (e.repeatCorrect || 0)) return true;
+      return e.attempts.some((a) => !a.correct);
+    }
     function inPool(qid, pool, day) {
       const e = entry(qid);
       switch (pool) {
         case "unused": return !e || !e.n;
         case "incorrect": return statusOf(e) === "incorrect";
+        case "missed": return everWrong(e);
         case "correct": return statusOf(e) === "correct";
         case "flagged": return !!(e && e.flag);
         case "due": return isDue(e, day);
@@ -1032,7 +1069,7 @@
       }
     }
     function counts(filter) {
-      const out = { total: 0, used: 0, unused: 0, correct: 0, incorrect: 0, flagged: 0, due: 0 };
+      const out = { total: 0, used: 0, unused: 0, correct: 0, incorrect: 0, missed: 0, flagged: 0, due: 0 };
       if (!bankState) return out;
       const f = normFilter(filter), day = dayKey(now());
       for (const q of bankState.questions) {
@@ -1040,6 +1077,7 @@
         const e = entry(q.id), st = statusOf(e);
         out.total++; out[st]++;
         if (st !== "unused") out.used++;
+        if (everWrong(e)) out.missed++;
         if (e && e.flag) out.flagged++;
         if (isDue(e, day)) out.due++;
       }
@@ -1189,7 +1227,11 @@
       const xday = ex && ex.day ? ex.day : null;
       let requested = Number.isInteger(opts.count) && opts.count > 0 ? opts.count : null;
       if (requested === null) {
-        if (mode === "exam") requested = (Number.isInteger(opts.blocks) && opts.blocks > 0 ? Math.min(opts.blocks, ex.blocks) : ex.blocks) * ex.blockSize;
+        if (mode === "exam") {
+          requested = (Number.isInteger(opts.blocks) && opts.blocks > 0 ? Math.min(opts.blocks, ex.blocks) : ex.blocks) * ex.blockSize;
+          // a day with a published item count (Step 3 Day 1: 232 in 12 blocks) never asks for more than that
+          if (xday && xday.items) requested = Math.min(requested, xday.items);
+        }
         else requested = f.fileId || explicit ? cands.length : 20;
       }
       requested = Math.min(requested, 2000);
@@ -1198,12 +1240,18 @@
       let chosen, dayInfo = null;
       // Exam day (e.g. Step 3 Day 1): draw from the questions carrying that day's tag. When the tag has too few to
       // fill the test, the rest comes from the other questions that match (the whole step, unless filters narrow it).
+      const prefer = opts.prefer === "missed" ? "missed" : null;
       const draw = (list, n) => {
         const unseen = [], seen = [];
         for (const q of shuffle(list, rnd)) { const e = entry(q.id); (e && e.n ? seen : unseen).push(q); }
         const lastAt = (q) => { const l = lastAttempt(entry(q.id)); return l ? l.at : 0; };
         seen.sort((a, b) => lastAt(a) - lastAt(b));
-        return unseen.concat(seen).slice(0, n);
+        if (prefer !== "missed") return unseen.concat(seen).slice(0, n);
+        // never answered and answered wrong (last try wrong first, then ever wrong), taken alternately; then the rest
+        const rank = (q) => { const e = entry(q.id); return statusOf(e) === "incorrect" ? 0 : everWrong(e) ? 1 : 2; };
+        const wrong = seen.filter((q) => rank(q) < 2).sort((a, b) => rank(a) - rank(b)), rest = seen.filter((q) => rank(q) === 2), mixed = [];
+        for (let i = 0; i < Math.max(unseen.length, wrong.length); i++) { if (i < unseen.length) mixed.push(unseen[i]); if (i < wrong.length) mixed.push(wrong[i]); }
+        return mixed.concat(rest).slice(0, n);
       };
       if (xday && !explicit && !f.fileId && order !== "bank") {
         const tagged = xday.tag ? cands.filter((q) => (q.tags || []).includes(xday.tag)) : [];
@@ -1229,7 +1277,7 @@
       const s = {
         id: newId(), v: 1, label: isStr(opts.label) ? opts.label.trim().slice(0, 80) : modeLabel(mode, timed) + " · " + n + (n === 1 ? " question" : " questions"),
         mode: mode, timed: timed, step: step || null, status: "active", createdAt: t, finishedAt: null, seed: seed,
-        opts: { step: f.step, systems: f.systems, disciplines: f.disciplines, tags: f.tags, difficulty: f.difficulty, fileId: f.fileId, pool: pool, count: requested, mode: mode, timer: timed, order: order, explicit: !!explicit, day: xday ? xday.id : null },
+        opts: { step: f.step, systems: f.systems, disciplines: f.disciplines, tags: f.tags, difficulty: f.difficulty, fileId: f.fileId, areas: f.areas.map((a) => a.kind + ":" + a.id), pool: pool, count: requested, mode: mode, timer: timed, order: order, explicit: !!explicit, day: xday ? xday.id : null, prefer: prefer },
         qids: chosen.map((q) => q.id), position: 0, key: Object.create(null), items: Object.create(null),
         timer: { limitMs: null, remainingMs: null, elapsedMs: 0, multiplier: mult, savedAt: t }, exam: null, pauses: 0, result: null
       };
@@ -1237,13 +1285,22 @@
       if (timed && mode !== "exam") s.timer.limitMs = s.timer.remainingMs = Math.round(n * set.secondsPerQuestion * mult * 1000);
       if (mode === "exam") {
         const blocks = [];
-        for (let start = 0; start < n; start += ex.blockSize) {
-          const end = Math.min(n, start + ex.blockSize);
-          blocks.push({ start: start, end: end, limitMs: Math.round(ex.blockSeconds * 1000 * mult * (end - start) / ex.blockSize), status: start === 0 ? "active" : "pending" });
+        // Blocks of blockSize, the last one shorter. A full day form with a published item count (Step 3 Day 1:
+        // 232 in 12 blocks) instead spreads the items evenly, larger blocks first (4 x 20 + 8 x 19), as on the real
+        // exam. A block within 5% of full size gets the full block time; a shorter one gets proportional time.
+        const nb = Math.ceil(n / ex.blockSize), even = !!(xday && xday.items && n === xday.items && nb === ex.blocks);
+        const small = even ? Math.floor(n / nb) : ex.blockSize, extra = even ? n - small * nb : 0, slack = Math.floor(ex.blockSize * 0.05);
+        for (let b = 0, start = 0; b < nb; b++) {
+          const size = Math.min(n - start, small + (b < extra ? 1 : 0)), end = start + size;
+          const share = size >= ex.blockSize - slack ? 1 : size / ex.blockSize;
+          blocks.push({ start: start, end: end, limitMs: Math.round(ex.blockSeconds * 1000 * mult * share), status: start === 0 ? "active" : "pending" });
+          start = end;
         }
         const brk = Math.round((isNum(ex.breakSeconds) ? ex.breakSeconds : 0) * 1000 * Math.min(1, blocks.length / ex.blocks));
         s.exam = { blockSize: ex.blockSize, blockSeconds: ex.blockSeconds, blockIndex: 0, onBreak: false, breakTotalMs: brk, breakRemainingMs: brk, blocks: blocks };
         if (xday) s.exam.day = dayInfo || { id: xday.id, label: xday.label, short: xday.short, tag: xday.tag, fromTag: null, filled: null };
+        // A partial simulation is never called a "full simulation", whatever label the caller sent.
+        if (blocks.length < ex.blocks && /\bfull simulation\b/i.test(s.label)) s.label = s.label.replace(/\bfull simulation\b/i, "simulation, " + blocks.length + (blocks.length === 1 ? " block" : " blocks"));
         s.timer.limitMs = s.timer.remainingMs = blocks[0].limitMs;
       }
       if (!S.sessions) S.sessions = Object.create(null);
@@ -1253,11 +1310,17 @@
       return done({ session: clone(s), requested: requested, shortfall: Math.max(0, requested - n) }, r1, r2);
     }
     function getSession(id) { const s = loadSession(id); return s ? clone(s) : null; }
+    // Does this item count as answered? Tutor mode: only once submitted (an answer picked but never submitted is not
+    // scored and stays unused, as the End-test dialog says). Other modes: any selected choice.
+    function isScored(s, it) {
+      if (!it || it.selected === null || it.selected === undefined) return false;
+      return s.mode === "tutor" ? !!(it.submitted || it.recorded) : true;
+    }
     function listSessions() {
       return index().list.slice().sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0)).map((e) => {
         const o = { id: e.id, label: e.label, mode: e.mode, timed: typeof e.timed === "boolean" ? e.timed : e.mode !== "tutor", step: e.step || null, status: e.status, createdAt: e.createdAt, finishedAt: e.finishedAt || null, count: e.count, answered: 0, correct: null, accuracy: null };
         if (e.status === "finished") { o.answered = e.answered || 0; o.correct = e.correct || 0; o.accuracy = ratio(o.correct, e.count); }
-        else { const s = loadSession(e.id); if (s) o.answered = s.qids.reduce((n, q) => n + (s.items[q] && s.items[q].selected != null ? 1 : 0), 0); }
+        else { const s = loadSession(e.id); if (s) o.answered = s.qids.reduce((n, q) => n + (isScored(s, s.items[q]) ? 1 : 0), 0); }
         return o;
       });
     }
@@ -1366,16 +1429,31 @@
       const o = openSession(sid); if (o.err) return o.err;
       const s = o.s, x = s.exam;
       if (!x) return fail("not-exam");
-      x.blocks[x.blockIndex].status = "done";
+      const closing = x.blocks[x.blockIndex];
+      closing.status = "done";
       x.onBreak = false;
-      if (x.blockIndex >= x.blocks.length - 1) { s.timer.remainingMs = 0; return done({ done: true, blockIndex: x.blockIndex }, saveSession(s)); }
+      // A closed block can never change again, so its answers go into history now: an unfinished multi-block
+      // simulation then counts in statistics and its answered questions stop being served as unused.
+      // finishSession does not record them a second time (it.blockRecorded; a different flag from the tutor-submit
+      // `recorded`, because js/analytics.js still reports these answers when the simulation is finished).
+      let rec = 0;
+      for (let i = closing.start; i < closing.end; i++) {
+        const qid = s.qids[i], it = s.items[qid];
+        if (!isScored(s, it) || it.recorded || it.blockRecorded) continue;
+        const ok = it.selected === s.key[qid];
+        it.firstTime = recordAttempt(qid, { at: now(), selected: it.selected, correct: ok, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, timed: !!s.timed, change: classifyChange(it, s.key[qid]) }).firstTime;
+        it.blockRecorded = true; rec++;
+      }
+      const rh = rec ? saveHist() : null, ra = rec ? saveActivity() : null;
+      if (rec) emit("history");
+      if (x.blockIndex >= x.blocks.length - 1) { s.timer.remainingMs = 0; return done({ done: true, blockIndex: x.blockIndex, recorded: rec }, saveSession(s), rh, ra); }
       x.blockIndex++;
       const b = x.blocks[x.blockIndex];
       b.status = "active";
       s.timer.limitMs = s.timer.remainingMs = b.limitMs;
       s.timer.savedAt = now();
       s.position = b.start;
-      return done({ done: false, blockIndex: x.blockIndex }, saveSession(s));
+      return done({ done: false, blockIndex: x.blockIndex, recorded: rec }, saveSession(s), rh, ra);
     }
     function buildResults(s) {
       const res = clone(s.result);
@@ -1397,7 +1475,7 @@
       const bump = (map, id, ok) => { const a = map[id] || (map[id] = { n: 0, correct: 0 }); a.n++; if (ok) a.correct++; };
       const correctAt = [];
       s.qids.forEach((qid, i) => {
-        const it = s.items[qid], q = getQuestion(qid), answered = !!it && it.selected !== null && it.selected !== undefined;
+        const it = s.items[qid], q = getQuestion(qid), answered = isScored(s, it);
         const ok = answered && it.selected === s.key[qid];
         correctAt[i] = answered ? ok : null;
         bump(sys, q ? q.system : "unknown", ok); bump(disc, q ? q.discipline : "unknown", ok);
@@ -1415,7 +1493,7 @@
         }
         const change = classifyChange(it, s.key[qid]);
         let firstTime = !!it.firstTime;
-        if (!it.recorded) firstTime = recordAttempt(qid, { at: at, selected: it.selected, correct: ok, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, timed: !!s.timed, change: change }).firstTime;
+        if (!it.recorded && !it.blockRecorded) firstTime = recordAttempt(qid, { at: at, selected: it.selected, correct: ok, ms: it.elapsedMs, confidence: it.confidence, sessionId: s.id, mode: s.mode, timed: !!s.timed, change: change }).firstTime;
         res.answered++; if (ok) res.correct++;
         const bucket = firstTime ? res.firstAttempt : res.repeat;
         bucket.n++; if (ok) bucket.correct++;
@@ -1567,6 +1645,32 @@
       out.weakest = weak.slice(0, limit);
       out.streak = streakInfo();
       out.today = todayInfo();
+      return out;
+    }
+    function weakestFilter(step, opt) {
+      opt = isObj(opt) ? opt : {};
+      step = isStep(step) ? step : null;
+      const want = Number.isInteger(opt.areas) && opt.areas > 0 ? Math.min(opt.areas, 10) : 3;
+      const minN = Number.isInteger(opt.minN) && opt.minN > 0 ? opt.minN : 8;
+      const kinds = arr(opt.kinds).filter((k) => k === "system" || k === "discipline");
+      const use = kinds.length ? kinds : ["system", "discipline"];
+      const st = stats(step ? { step: step } : null, { minN: minN, limit: 100 });
+      const picked = st.weakest.filter((w) => use.includes(w.kind)).slice(0, want);
+      const out = { enough: picked.length > 0, minN: minN, areas: picked, filter: null, count: 0, prefer: "missed", label: "", message: "", best: null };
+      if (!picked.length) {
+        let best = null;
+        for (const kind of use) for (const row of kind === "system" ? st.bySystem : st.byDiscipline) {
+          if (row.n > 0 && (!best || row.n > best.n)) best = { kind: kind, id: row.id, label: row.label, n: row.n };
+        }
+        out.best = best;
+        out.message = "Answer at least " + minN + " questions in an area to find your weakest." + (best ? " So far your most-answered area is " + best.label + ", with " + best.n + "." : "");
+        return out;
+      }
+      out.filter = { step: step, areas: picked.map((w) => w.kind + ":" + w.id) };
+      out.count = counts(out.filter).total;
+      const names = picked.map((w) => w.label);
+      out.label = "Weakest areas: " + (names.length < 2 ? names.join("") : names.slice(0, -1).join(", ") + " and " + names[names.length - 1]);
+      out.message = "Your weakest " + (picked.length === 1 ? "area is " : picked.length + " areas are ") + out.label.slice(15) + ", by first-try accuracy (areas with at least " + minN + " answers).";
       return out;
     }
     function pct(x) { return Math.round(x * 100) + "%"; }
@@ -1842,7 +1946,7 @@
       loadBank: loadBank, bank: () => bankState, getQuestion: getQuestion, files: orElse(files, () => []), taxonomy: taxonomy, label: label,
       modeLabel: modeLabel, listQuestions: orElse(listQuestions, () => []),
       examConfig: orElse(examConfig, null),
-      counts: orElse(counts, () => ({ total: 0, used: 0, unused: 0, correct: 0, incorrect: 0, flagged: 0, due: 0 })),
+      counts: orElse(counts, () => ({ total: 0, used: 0, unused: 0, correct: 0, incorrect: 0, missed: 0, flagged: 0, due: 0 })),
       questionStatus: orElse(questionStatus, () => ({ status: "unused", flagged: false, due: false, dueDay: null, attempts: 0, firstAttemptCorrect: null, note: "", errorCause: null })),
       // settings
       getSettings: orElse(getSettings, () => Object.assign({}, SETTING_DEFAULTS)), setSettings: safe(setSettings), resetSettings: safe(resetSettings),
@@ -1856,7 +1960,7 @@
       // spaced review
       dueQuestions: orElse(dueQuestions, () => []), dueCount: orElse(dueCount, 0),
       // analytics
-      stats: stats, readiness: readiness,
+      stats: stats, readiness: readiness, weakestFilter: weakestFilter,
       // plan
       getPlan: orElse(getPlan, null), setPlan: safe(setPlan), planStatus: planStatus,
       activity: orElse(() => Object.assign({}, activity()), () => ({})),

@@ -41,8 +41,8 @@
       "summary": "Confirmed resistant hypertension (above goal on three drugs including a diuretic, with adherence and home readings verified) calls for a search for secondary causes, and primary aldosteronism is the most common one.",
       "correct": "This patient has true resistant hypertension: three drugs of different classes at full dose including a long-acting thiazide-type diuretic, documented adherence, and elevated home readings that exclude a white-coat effect. Interfering substances have been excluded. The next task is to look for a secondary cause, and primary aldosteronism is found in a substantial minority of patients with resistant hypertension. Her low potassium makes it more likely, although most patients with primary aldosteronism have a normal potassium. The screening test is a morning plasma aldosterone concentration with plasma renin activity (the aldosterone-to-renin ratio); a high ratio with a suppressed renin is followed by confirmatory testing and then imaging. Screening in resistant hypertension is recommended by the Endocrine Society guideline on primary aldosteronism.",
       "distractors": {
-        "A": "Adding a fourth drug without looking for a cause misses a treatable and possibly curable diagnosis. Hydralazine is also a late choice in resistant hypertension because it causes reflex tachycardia and fluid retention.",
-        "B": "Adrenal imaging comes after biochemical confirmation. Nonfunctioning adrenal nodules are common, so imaging first can point to the wrong gland or the wrong diagnosis.",
+        "A": "Adding a fourth drug without looking for a cause misses a treatable and possibly curable diagnosis. Hydralazine is also a late choice in resistant hypertension because it causes reflex tachycardia and fluid retention. It is a later option once secondary causes have been excluded and spironolactone has been tried.",
+        "B": "Adrenal imaging comes after biochemical confirmation. Nonfunctioning adrenal nodules are common, so imaging first can point to the wrong gland or the wrong diagnosis. Adrenal CT is the next step after primary aldosteronism has been confirmed biochemically.",
         "D": "Obstructive sleep apnea is a common contributor to resistant hypertension, but she does not snore and is not overweight. It would be the right test in a patient with snoring, witnessed apneas or daytime sleepiness.",
         "E": "Renovascular disease is suggested by an abdominal bruit, a rise in creatinine after starting an ACE inhibitor or ARB, flash pulmonary edema or asymmetric kidneys. None is present, and her creatinine is normal on losartan."
       },
@@ -54,7 +54,13 @@
         "Most patients with primary aldosteronism have a normal potassium; hypokalemia raises suspicion, but its absence does not exclude it.",
         "Sequence: high ratio with suppressed renin -> confirmatory test -> adrenal imaging. Never image first: nonfunctioning adrenal nodules are common.",
         "Renal artery stenosis clues: abdominal bruit, creatinine rise after an ACE inhibitor or ARB, flash pulmonary edema, asymmetric kidneys."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Resistant hypertension: ratio before more drugs",
+        "meaning": "When blood pressure stays high on three drugs, check the plasma aldosterone-to-renin ratio before adding a fourth, even if potassium is normal. Image the adrenals only after the biochemistry confirms primary aldosteronism."
+      }
     },
     "refs": [
       "Review: resistant hypertension and secondary causes (AHA scientific statement on resistant hypertension, 2018; Endocrine Society primary aldosteronism guideline)"
@@ -72,7 +78,7 @@
       "step3-acm",
       "statin-intolerance",
       "secondary-prevention",
-      "adverse-drug-effect"
+      "adverse-drug-effects"
     ],
     "stem": "A 63-year-old man comes to the office for follow-up 4 weeks after he stopped atorvastatin. He had a myocardial infarction treated with a coronary stent 8 months ago and was taking high-dose atorvastatin when he developed aching in both thighs and calves without weakness. At that time, serum creatine kinase was 1.5 times the upper limit of normal, and thyroid-stimulating hormone and creatinine were normal. The aching resolved completely within 2 weeks of stopping the drug. He takes aspirin, metoprolol and lisinopril, and no supplements. He drinks no alcohol.\n\nMuscle strength is normal. LDL cholesterol today is 142 mg/dL (3.7 mmol/L).",
     "lead": "Which of the following is the most appropriate lipid-lowering strategy now?",
@@ -116,7 +122,13 @@
         "After MI, a high-intensity statin is indicated whatever the LDL, and most patients tolerate a statin when it is reintroduced.",
         "Ezetimibe is the add-on when the highest tolerated statin dose is not enough; it replaces a statin only after more than one statin has failed.",
         "Fibrates and niacin do not reduce cardiovascular events in statin-treated patients; fibrates are for severe hypertriglyceridemia to prevent pancreatitis."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Stop, settle, check, retry",
+        "meaning": "Muscle aches on a statin with a near-normal creatine kinase: stop the statin, let the symptoms settle, check TSH and interacting drugs, then retry with a lower dose or a different statin. After a myocardial infarction, a statin is too important to give up."
+      }
     },
     "refs": [
       "Review: statin-associated muscle symptoms and secondary prevention of coronary disease (AHA/ACC cholesterol guideline, 2018)"
@@ -322,7 +334,13 @@
         "Cilostazol improves walking distance but has a boxed warning against use in heart failure of any severity.",
         "Revascularization: lifestyle-limiting claudication despite exercise and medical therapy, or urgently for rest pain, ulcers or gangrene.",
         "Beta blockers do not worsen claudication; continue them when indicated for heart disease."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A walking track with a coach, and a closed gate for cilostazol",
+        "meaning": "Picture leg pain on walking treated first on a walking track with a coach (supervised exercise), together with risk-factor control. At the gate to cilostazol hangs a 'no entry' sign for anyone with heart failure."
+      }
     },
     "glossary": [
       {
@@ -390,7 +408,13 @@
         "Counsel on genital yeast infections and holding the drug during acute illness with poor intake; diuretic and sulfonylurea doses may need lowering.",
         "Avoid in heart failure: thiazolidinediones (fluid retention) and saxagliptin (more heart failure hospitalizations).",
         "More sulfonylurea or insulin lowers glucose but adds hypoglycemia and weight gain and does not protect the heart or kidneys."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "SGLT2 inhibitors for the heart and kidneys, not for the number",
+        "meaning": "In type 2 diabetes with heart failure or albuminuric kidney disease, add an SGLT2 inhibitor such as empagliflozin for its heart and kidney protection, whatever the hemoglobin A1c. Avoid pioglitazone and saxagliptin in heart failure."
+      }
     },
     "refs": [
       "Review: comorbidity-based drug selection in type 2 diabetes (ADA Standards of Care; KDIGO diabetes in CKD guideline, 2022)"
@@ -482,7 +506,7 @@
       "step3-acm",
       "osteoporosis",
       "bisphosphonate",
-      "adverse-drug-effect"
+      "adverse-drug-effects"
     ],
     "stem": "A 71-year-old woman comes to the office because of 6 weeks of dull, aching pain in the right mid-thigh that is worse when she walks or climbs stairs. She has had no fall or injury. She has postmenopausal osteoporosis and has taken alendronate weekly for 9 years, with calcium and vitamin D. She takes no glucocorticoids.\n\nShe walks with a slight limp. Rotation of the right hip is full and painless, and there is no tenderness over the greater trochanter or the lumbar spine. Straight leg raising does not reproduce the pain. Strength, sensation and reflexes in the legs are normal.",
     "lead": "Which of the following is the most appropriate next step in management?",
@@ -514,9 +538,9 @@
       "correct": "Prolonged bisphosphonate use suppresses bone remodeling, and a rare result is an atypical fracture of the femoral shaft or subtrochanteric region that begins as a stress reaction in the lateral cortex. The typical warning is weeks of dull thigh or groin pain on weight bearing with no trauma, exactly as here, and the hip and spine examinations give no other explanation. Plain radiographs of the full length of both femurs are the first test: they may show focal thickening or a transverse lucent line in the lateral cortex. Both sides are imaged because the lesion is bilateral in a substantial minority of patients. If the films are normal and suspicion remains, MRI or a bone scan follows. A positive finding means stopping the bisphosphonate, protected weight bearing and orthopedic referral, because these lesions can progress to a complete fracture.",
       "distractors": {
         "A": "Bone density testing measures treatment response and fracture risk but cannot show a cortical stress fracture, and its result would not change what must be done now.",
-        "B": "Lumbar radiculopathy can cause thigh pain, but there is no back pain, the straight leg raise is negative and the neurologic examination is normal.",
+        "B": "Lumbar radiculopathy can cause thigh pain, but there is no back pain, the straight leg raise is negative and the neurologic examination is normal. MRI of the spine would be appropriate for suspected lumbar radiculopathy with a progressive neurologic deficit, or with pain that persists despite several weeks of conservative care.",
         "C": "Treating this as a muscle strain delays the diagnosis and encourages loading of a bone that may be about to break. It would be reasonable for thigh pain after exertion in a patient with no bisphosphonate exposure and a normal radiograph.",
-        "E": "Greater trochanteric pain syndrome causes lateral hip pain with focal tenderness over the trochanter, which she does not have."
+        "E": "Greater trochanteric pain syndrome causes lateral hip pain with focal tenderness over the trochanter, which she does not have. An injection suits greater trochanteric pain syndrome with point tenderness over the trochanter."
       },
       "pearl": "Bisphosphonate for years plus new thigh or groin ache: radiograph both femurs before anything else.",
       "imgNote": "Alendronate is usually prescribed once weekly in the United States. The risk of atypical femoral fracture rises with duration of use, which is one reason U.S. physicians reassess the need for continued therapy after about 5 years of oral treatment.",
@@ -526,7 +550,13 @@
         "Image both femurs: atypical femoral fractures are bilateral in a substantial minority.",
         "Normal films but ongoing suspicion -> MRI or bone scan. Positive -> stop the bisphosphonate, protected weight bearing, orthopedic referral.",
         "Risk rises with duration of use, so the need for continued oral bisphosphonate is reassessed after about 5 years."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A frozen bone that cannot fix its cracks",
+        "meaning": "Picture a thigh bone 'frozen' by years of bisphosphonate: it cannot repair tiny cracks, so a crack in the outer cortex of the shaft aches for weeks before it breaks. X-ray both femurs, because the other side can be affected too."
+      }
     },
     "refs": [
       "Review: long-term adverse effects of bisphosphonates (atypical femoral fracture, osteonecrosis of the jaw); ASBMR task force report on atypical femoral fractures"
@@ -588,7 +618,13 @@
         "1-mg overnight dexamethasone suppression test in every incidentaloma: mild autonomous cortisol secretion is the most common hormonal problem.",
         "Aldosterone-to-renin ratio only with hypertension or hypokalemia; metanephrines if not a lipid-rich adenoma or symptoms suggest pheochromocytoma.",
         "Never biopsy an adrenal mass before excluding pheochromocytoma. Surgery: functioning tumor, size over 4 cm, or suspicious imaging."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Imaging asks 'benign?'; hormones ask 'working?'",
+        "meaning": "For an adrenal incidentaloma, imaging decides whether the mass looks benign or malignant. Hormone tests decide whether it is functioning. Every patient needs a 1-mg overnight dexamethasone test, whatever the mass looks like."
+      }
     },
     "glossary": [
       {
@@ -725,7 +761,13 @@
         "A spacer removes the need to time the puff with the breath and reduces drug deposited in the mouth.",
         "Reassess control 4 to 6 weeks after correcting technique.",
         "Still uncontrolled on correctly used low-dose inhaled corticosteroid -> step up to ICS-formoterol for maintenance and relief."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Check the technique before the prescription",
+        "meaning": "Before stepping up asthma treatment, watch the patient use the inhaler. Poor technique and poor adherence are the commonest causes of uncontrolled asthma; a spacer helps with a metered-dose inhaler."
+      }
     },
     "glossary": [
       {
@@ -859,7 +901,7 @@
       "summary": "The first step in evaluating an incidental pulmonary nodule is to obtain earlier imaging: a solid nodule that has been stable for at least 2 years is benign and needs no further workup.",
       "correct": "A 9-mm solid nodule in a former smoker has a real, though modest, chance of being malignant, and without other information it would need further evaluation. The most useful, cheapest and safest information is whether the nodule was there before. Solid lung cancers grow measurably over months, so a solid nodule that is unchanged in size over 2 years or more can be considered benign and left alone. She had a chest CT 3 years ago, so those images should be retrieved and compared before any new test is ordered. If the nodule is new or larger, or the old images cannot be found, a solid nodule larger than 8 mm is evaluated with a short-interval CT (about 3 months), PET-CT or tissue sampling depending on the estimated probability of cancer (Fleischner Society guidelines, 2017).",
       "distractors": {
-        "A": "Bronchoscopy has a low yield for a small peripheral nodule unless navigational techniques are used, and no tissue diagnosis is needed if the nodule proves to be stable.",
+        "A": "Bronchoscopy has a low yield for a small peripheral nodule unless navigational techniques are used, and no tissue diagnosis is needed if the nodule proves to be stable. It is more useful for central lesions near the larger airways.",
         "C": "Needle biopsy carries a risk of pneumothorax and is reserved for nodules with an intermediate or high probability of cancer after noninvasive assessment.",
         "D": "PET-CT is a reasonable test for a solid nodule larger than 8 mm with an intermediate probability of malignancy, but it adds cost and radiation and is unnecessary if old films show stability.",
         "E": "Resection is both diagnostic and therapeutic for a nodule with a high probability of cancer in a patient fit for surgery. Operating before reviewing prior imaging risks removing a benign lesion."
@@ -872,7 +914,13 @@
         "Needle biopsy (pneumothorax risk) and resection are for intermediate or high probability nodules after noninvasive assessment.",
         "Bronchoscopy has low yield for small peripheral nodules unless navigational techniques are used.",
         "Subsolid (ground-glass) nodules grow slowly, so stability is judged over a longer period (about 5 years), not 2."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Old images first",
+        "meaning": "For an incidental lung nodule, find any earlier CT or chest radiograph before ordering PET, biopsy or surgery. A solid nodule unchanged for 2 years is benign and needs no further workup."
+      }
     },
     "glossary": [
       {
@@ -940,7 +988,13 @@
         "Reduce or stop the drug if creatinine rises more than about 30%, hyperkalemia cannot be controlled, or there is symptomatic hypotension.",
         "Creatinine rise over 30%, especially with a bruit, widespread atherosclerosis or flash pulmonary edema -> suspect bilateral renal artery stenosis.",
         "Never combine an ACE inhibitor with an ARB: more hyperkalemia and AKI, no benefit. Switch to an ARB only for ACE inhibitor cough."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Up to 30% is expected",
+        "meaning": "After starting an ACE inhibitor or ARB, a creatinine rise of up to 30% reflects lower pressure in the glomerulus, not kidney injury: continue the drug and recheck. A larger rise suggests renal artery stenosis or volume depletion."
+      }
     },
     "refs": [
       "Review: renin-angiotensin system blockade in proteinuric chronic kidney disease and its monitoring (KDIGO CKD guideline, 2024)"
@@ -1148,7 +1202,13 @@
         "Esophageal adenocarcinoma risk factors: long-standing reflux, Barrett esophagus, male sex, obesity.",
         "Manometry and pH monitoring come after endoscopy has excluded a structural lesion.",
         "Test-and-treat for H. pylori is for uninvestigated dyspepsia in younger patients without alarm features."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Red flags on the esophagus",
+        "meaning": "Picture red flags planted along the esophagus: dysphagia, weight loss, bleeding and anemia. Any red flag means endoscopy now, however well the proton pump inhibitor is controlling the heartburn."
+      }
     },
     "refs": [
       "Review: gastroesophageal reflux disease, alarm features and complications (ACG reflux guideline, 2022)"
@@ -1210,7 +1270,13 @@
         "HCV antibody stays positive for life; reinfection is detected with HCV RNA.",
         "Liver follow-up can stop after cure only if there was no advanced fibrosis before treatment.",
         "Transplant evaluation is for decompensation (ascites, variceal bleeding, encephalopathy) or HCC within transplant criteria."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "The virus is gone; the scar remains",
+        "meaning": "Curing hepatitis C removes the virus, but established cirrhosis keeps its risk of hepatocellular carcinoma, so ultrasound every 6 months (with or without alpha-fetoprotein) continues for life."
+      }
     },
     "refs": [
       "Review: follow-up after hepatitis C cure; hepatocellular carcinoma surveillance in cirrhosis (AASLD guidance)"
@@ -1340,7 +1406,13 @@
         "Polymyalgia rheumatica: age over 50, shoulder and hip girdle pain, prolonged morning stiffness, high ESR, normal strength and normal CK.",
         "Headache, jaw claudication, scalp tenderness or visual symptoms -> giant cell arteritis: high-dose steroids now and temporal artery biopsy.",
         "Taper slowly over a year or more with bone protection; methotrexate is a steroid-sparing add-on for relapse."
-      ]
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Polymyalgia rheumatica versus giant cell arteritis",
+        "meaning": "Polymyalgia rheumatica: shoulder and hip girdle stiffness, high ESR, and a dramatic response to about 15 mg of prednisone. Giant cell arteritis: headache, jaw claudication or visual symptoms, high-dose prednisone (40 to 60 mg) and temporal artery biopsy."
+      }
     },
     "refs": [
       "Review: polymyalgia rheumatica and its relationship to giant cell arteritis; differential diagnosis of proximal muscle pain and weakness"
@@ -1402,7 +1474,13 @@
         "Treat a flare with a full-dose NSAID, colchicine or a glucocorticoid, chosen by kidney, ulcer and heart status.",
         "Titrate allopurinol gradually to a serum urate below 6 mg/dL.",
         "Stop allopurinol for rash or other signs of hypersensitivity, not for a flare."
-      ]
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Put out the fire; keep the fire station",
+        "meaning": "Picture a gout flare as a fire in the joint. Put out the fire with naproxen, colchicine or a corticosteroid, but do not close the fire station (allopurinol), which prevents future fires. Early flares after starting allopurinol are expected."
+      }
     },
     "glossary": [
       {
@@ -1474,7 +1552,13 @@
         "Topiramate: kidney stones, weight loss, teratogenic (oral clefts). Best for an overweight patient with reliable contraception.",
         "Valproate: highly teratogenic (neural tube defects, impaired neurodevelopment) and causes weight gain; avoid in women who could become pregnant.",
         "Amitriptyline is taken at night and is sedating (helps insomnia). Triptans on 10 or more days a month can cause medication-overuse headache."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Let the other diagnoses choose the drug",
+        "meaning": "For migraine prevention, choose by comorbidity: asthma rules out propranolol, kidney stones rule out topiramate, possible pregnancy rules out valproate, and insomnia or depression favors amitriptyline."
+      }
     },
     "refs": [
       "Review: preventive treatment of migraine and adverse effects of beta blockers, topiramate, valproate and tricyclic antidepressants"
@@ -1524,7 +1608,7 @@
       "correct": "He has taken sertraline reliably for 6 weeks, long enough to judge its effect, and has improved but not remitted: his symptom score has fallen by less than half and core symptoms persist. He is taking the usual starting dose and tolerates it well, so the simplest, safest and most logical step is to increase the dose within the approved range and reassess in 4 to 6 weeks. The goal of treatment is remission, not just improvement, because residual symptoms predict relapse. Switching drugs or adding a second agent is considered only after an adequate trial at an adequate dose. Psychotherapy continues alongside.",
       "distractors": {
         "A": "Augmentation with a second-generation antipsychotic is an option for a partial response to an adequate dose of an antidepressant. It adds metabolic effects and akathisia and is premature here.",
-        "B": "Leaving the dose unchanged for another 8 weeks after an incomplete response at 6 weeks prolongs illness; further large gains at the same dose are unlikely.",
+        "B": "Leaving the dose unchanged for another 8 weeks after an incomplete response at 6 weeks prolongs illness; further large gains at the same dose are unlikely. Continuing the same dose is right once the patient is in remission, or when the drug has been taken for less than the 4 to 6 weeks needed to judge its effect.",
         "D": "Electroconvulsive therapy is for severe depression with psychosis, catatonia, refusal to eat or high suicide risk, or after several adequate medication trials have failed.",
         "E": "Switching to another antidepressant is appropriate when there is no response or the drug is not tolerated. He has responded partially and has no adverse effects, so the gain from sertraline would be thrown away."
       },
@@ -1536,7 +1620,13 @@
         "Response = at least a 50% fall in symptom score; a smaller fall is a partial response.",
         "No response or intolerable side effects -> switch; partial response at an adequate dose -> augment (for example, with an antipsychotic).",
         "ECT: depression with psychosis or catatonia, refusal to eat, high suicide risk, or several failed medication trials."
-      ]
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Dose up before you add or switch",
+        "meaning": "A partial response with no adverse effects on a low dose means the drug has not had a full trial. Increase the dose first; augment or switch only after an adequate dose has been given for 4 to 8 weeks."
+      }
     },
     "glossary": [
       {
@@ -1672,7 +1762,13 @@
         "Do not replace it with a benzodiazepine or zolpidem: both increase falls, fractures and confusion in older adults.",
         "Treating one drug's side effect with another drug (donepezil for anticholinergic symptoms) is a prescribing cascade.",
         "Stop the offending drug and repeat cognitive testing after several weeks before diagnosing dementia."
-      ]
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "'PM' on the label means an anticholinergic",
+        "meaning": "Nonprescription nighttime products labeled 'PM' usually contain diphenhydramine or doxylamine, both anticholinergic. In an older adult with new confusion, constipation or urinary retention, stop the product rather than add a drug to treat its effects."
+      }
     },
     "glossary": [
       {

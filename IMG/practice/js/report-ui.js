@@ -101,13 +101,13 @@
   /* ───────────── the dialog ───────────── */
   function fallbackBody(q, reason) {
     var subject = "USMLE practice: problem with question " + q.id;
-    var body = "Question ID: " + q.id + "\nTopic: " + (q.topic || "") + "\n\nWhat looks wrong:\n";
+    var body = "Question ID: " + q.id + "\nTopic: " + (q.topic || "") + "\n\nWhat looks wrong:\n\n\nThe answer I think is correct (if any):\n";
     var copied = h("span.tbq-hint", { role: "status" });
     var why = reason === "custom"
       ? "This question comes from a set you imported yourself, so the automatic review cannot check it. If the set came from someone else, tell them; you can also email us with the question ID."
       : reason === "offline"
         ? "You are offline. You can also email us; include the question ID."
-        : "Automatic review of reports is not switched on yet. Email us instead and include the question ID; a physician reads every message.";
+        : "Reports are sent by email for now. The button below opens an email to " + CONTACT + " with the question ID filled in. Say what looks wrong and which answer you think is right. A person reads every report.";
     return h("div.tbq-stack.tbq-stack--sm.tbr-fallback", null,
       h("p", null, why),
       h("p.tbr-id", null, "Question ID: ", h("code", null, q.id)),
@@ -224,7 +224,9 @@
     root.appendChild(pg);
     var listBox = h("div.tbq-stack"), live = h("p.tbq-vh", { role: "status" });
     pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Messages"),
-      h("p.tbq-muted", null, "Replies to the questions you reported. An AI reviewer (Claude Sonnet) checks each report, usually within minutes; anything it cannot settle safely goes to the physician who runs this site.")));
+      h("p.tbq-muted", null, R.configured()
+        ? "Replies to the questions you reported. An AI reviewer (Claude Sonnet) checks each report, usually within minutes; anything it cannot settle safely goes to the physician who runs this site."
+        : "Reports are sent by email for now, and a person reads every one. Replies come by email, not on this page.")));
     var checkBtn = h("button.tbq-btn.tbq-btn--secondary.tbq-btn--sm", { type: "button", onclick: function () {
       checkBtn.disabled = true;
       R.flush(true).then(function () { return R.poll(); }).then(function (r) {
@@ -274,7 +276,7 @@
       tools.hidden = readAllBtn.hidden && checkBtn.hidden;
       if (!all.length) {
         listBox.appendChild(ui.empty({ icon: "info", title: "No reports yet",
-          body: R.configured() ? "If a question looks wrong, open its explanation and choose \"Report a problem or contest the answer\". The reply will appear here." : "Automatic review of reports is not switched on yet. To report a problem, use \"Report a problem\" under an explanation; it opens an email to us.",
+          body: R.configured() ? "If a question looks wrong, open its explanation and choose \"Report a problem or contest the answer\". The reply will appear here." : "Reports are sent by email for now, so replies come by email, not on this page. To report a problem, choose \"Report a problem\" under an explanation; it opens an email to " + CONTACT + " with the question ID. A person reads every report.",
           actions: [h("a.tbq-btn.tbq-btn--secondary", { href: "#/help?s=report" }, "How reports are handled")] }));
         return;
       }

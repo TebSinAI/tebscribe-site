@@ -12,7 +12,12 @@
  *   <a href="#" data-tb-consent-open>Your Privacy Choices</a>
  *
  * NEVER include on tebchart.com's static pages (script-free by ruling).
- * The first-party tb-beacon.js is separate: no cookies, no storage, DNT/GPC aware.
+ * The first-party tb-beacon.js is separate: no cookies, no storage, DNT/GPC aware. It runs on every
+ * page whatever the choice here, and the banner text says so (it must stay true).
+ *
+ * Accessibility: the banner is inserted at the top of <body> (after a leading skip link), so keyboard
+ * users reach it first; after a choice, focus returns to the link that opened it, or to <main>.
+ * It is hidden while the practice app's exam simulation is open (html.tbs-on, set by IMG/practice/js/sim.js).
  */
 (function () {
   "use strict";
@@ -24,7 +29,7 @@
   var T = {
     en: {
       label: "Cookie choice",
-      text: "We use Google Analytics to count visits, only if you say yes. Nothing loads until you choose.",
+      text: "Google Analytics loads only if you accept. On every page we also run an anonymous visit counter that uses no cookies, collects no personal data and respects Do Not Track and Global Privacy Control.",
       accept: "Accept", decline: "Decline", policy: "Privacy policy"
     }
   };
@@ -76,12 +81,30 @@
     gtag("config", GA, loc ? { anonymize_ip: true, page_location: loc } : { anonymize_ip: true });
   }
 
-  var banner = null;
+  var banner = null, opener = null;
   function close() { if (banner && banner.parentNode) banner.parentNode.removeChild(banner); banner = null; }
 
+  // Put focus somewhere sensible after a choice: back on the link that opened the banner, otherwise
+  // the start of the page's main content (never lost on <body>).
+  function restoreFocus() {
+    var to = opener && document.contains(opener) ? opener : document.querySelector("main, [role=main]");
+    opener = null;
+    if (!to) return;
+    if (to.tagName === "MAIN" || to.getAttribute("role") === "main") {
+      if (!to.hasAttribute("tabindex")) {
+        to.setAttribute("tabindex", "-1");
+        to.style.outline = "none"; // a ring around the whole page body would only confuse
+        to.addEventListener("blur", function rm() { to.removeAttribute("tabindex"); to.style.outline = ""; to.removeEventListener("blur", rm); });
+      }
+    }
+    try { to.focus({ preventScroll: true }); } catch (e) { to.focus(); }
+  }
+
   function choose(yes) {
+    var hadFocus = banner && banner.contains(document.activeElement);
     write(yes);
     close();
+    if (hadFocus) restoreFocus(); else opener = null;
     if (yes && !hasGPC()) loadGA();
     if (!yes) gtag("consent", "update", { analytics_storage: "denied" });
   }
@@ -99,7 +122,10 @@
       "box-shadow:0 8px 30px rgba(0,0,0,.35);font:14px/1.45 var(--font,-apple-system,system-ui,sans-serif)}" +
       "@media (prefers-color-scheme:dark){#tb-consent{--tbc-bg:var(--bg-2,var(--panel,#16181F));--tbc-fg:var(--fg,var(--ink,#F5F6FA))}}" +
       "#tb-consent p{margin:0;flex:1 1 260px;color:inherit}" +
-      "#tb-consent a{color:var(--blue,#0A84FF);text-decoration:underline}" +
+      // Same colour as the banner text (contrast well above 4.5:1 on either theme), underlined.
+      "#tb-consent a{color:inherit;text-decoration:underline;text-underline-offset:2px;font-weight:600}" +
+      "#tb-consent a:focus-visible{outline:2px solid var(--blue,#0A84FF);outline-offset:2px;border-radius:3px}" +
+      "html.tbs-on #tb-consent{display:none}" +
       "#tb-consent .tbc-b{display:flex;gap:8px;flex:0 0 auto}" +
       "#tb-consent button{min-height:40px;min-width:92px;padding:0 16px;border-radius:999px;cursor:pointer;" +
       "font:600 14px/1 var(--font,system-ui,sans-serif);color:inherit;background:transparent;" +
@@ -108,8 +134,14 @@
     return st;
   }
 
-  function show() {
+  function isSkip(el) {
+    return el && el.tagName === "A" && /skip/i.test((el.className || "") + " " + (el.id || "")) &&
+      (el.getAttribute("href") || "").charAt(0) === "#";
+  }
+
+  function show(from) {
     if (banner) return;
+    opener = from && from.focus ? from : null;
     var t = str();
     banner = document.createElement("div");
     banner.id = "tb-consent";
@@ -131,7 +163,11 @@
     box.appendChild(no); box.appendChild(yes);
     banner.appendChild(css());
     banner.appendChild(p); banner.appendChild(box);
-    document.body.appendChild(banner);
+    // Early in the tab order: first in <body>, after a leading skip link (fixed position, so it still
+    // shows at the bottom of the screen).
+    var ref = document.body.firstElementChild;
+    while (ref && isSkip(ref)) ref = ref.nextElementSibling;
+    document.body.insertBefore(banner, ref);
     // Phones: sit above the pinned "Get started" bar instead of covering it.
     var fab = document.querySelector(".j3d-fab");
     if (fab && getComputedStyle(fab).display !== "none") {
@@ -145,7 +181,7 @@
   function wire() {
     document.addEventListener("click", function (e) {
       var el = e.target && e.target.closest ? e.target.closest("[data-tb-consent-open]") : null;
-      if (el) { e.preventDefault(); show(); }
+      if (el) { e.preventDefault(); show(el); }
     });
     var c = read();
     if (hasGPC()) {

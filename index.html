@@ -244,7 +244,7 @@
      namespace "tebDictate"). An earlier version of this comment claimed the
      property was "shared with tebiq.com" — that was aspirational and never built;
      ruled out 2026-08-01 (privacy-policy conflict). -->
-<script defer src="/tb-consent.js" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-consent.js?v=2" data-ga="G-1XZK7XBL67"></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -655,6 +655,23 @@ html.j3d-on .tb-overview{display:none}
 html.j3d-on .tb-overview:target{display:block;position:fixed;inset:0;z-index:90;overflow:auto;overscroll-behavior:contain;padding:92px 20px 70px;background:rgba(6,7,12,.97);backdrop-filter:blur(14px);border:0}
 html.j3d-on .tb-overview:target .tb-ov-close{display:inline-block;position:sticky;top:0;float:right;margin:-40px 0 0 12px;padding:9px 16px;border:1px solid var(--hair-strong);border-radius:999px;background:rgba(14,17,25,.9);color:var(--fg);font-size:14px;font-weight:550}
 html.j3d-on .tb-overview:target .tb-ov-foot{display:block;margin-top:40px}
+/* A link to a section inside the overview (/#principles, /#faq) opens the overview panel too. */
+html.j3d-on .tb-overview:has(:target){display:block;position:fixed;inset:0;z-index:90;overflow:auto;overscroll-behavior:contain;padding:92px 20px 70px;background:rgba(6,7,12,.97);backdrop-filter:blur(14px);border:0}
+html.j3d-on .tb-overview:has(:target) .tb-ov-close{display:inline-block;position:sticky;top:0;float:right;margin:-40px 0 0 12px;padding:9px 16px;border:1px solid var(--hair-strong);border-radius:999px;background:rgba(14,17,25,.9);color:var(--fg);font-size:14px;font-weight:550}
+html.j3d-on .tb-overview:has(:target) .tb-ov-foot{display:block;margin-top:40px}
+.tb-overview :target{scroll-margin-top:96px}
+/* Product grid fallback (no WebGL globe yet, or it failed): during the 3D tour the grid is a single
+   swipeable row pinned near the bottom, so it can never grow up over the hero text (phones and desktop). */
+html.j3d-on #tb-globe.tb-globe:not(.tb-on){top:auto;left:0;right:0;bottom:4vh;height:auto;min-height:0;padding:0}
+html.j3d-on #tb-globe:not(.tb-on) .tb-globe-list{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:10px;max-width:none;margin:0;padding:4px 16px 10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+html.j3d-on #tb-globe:not(.tb-on) .tb-globe-list li{flex:0 0 210px;scroll-snap-align:start}
+html.j3d-on #tb-globe:not(.tb-on) .tb-globe-list a{height:100%;max-width:none;padding:12px 14px!important}
+html.j3d-on #tb-globe:not(.tb-on) .tb-globe-list a b{font-size:1rem!important}
+html.j3d-on #tb-globe:not(.tb-on) .tb-globe-list a span{font-size:.82rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:768px){
+  html.j3d-on #tb-globe.tb-globe:not(.tb-on){bottom:calc(84px + env(safe-area-inset-bottom))}
+  html.j3d-on #tb-globe:not(.tb-on) .tb-globe-list li{flex-basis:min(58vw,200px)}
+}
 /* Desktop: copy on the left, globe on the right, both above the fold */
 @media (min-width:1000px) and (min-height:560px){
   html.j3d-on #hero{right:50%;left:0;top:calc(76px + 8vh);padding:0 0 0 max(28px,5vw);text-align:left;transform-origin:0 0}
@@ -688,7 +705,7 @@ html.j3d-on .tb-overview:target .tb-ov-foot{display:block;margin-top:40px}
 .j3d-lang option{color:#111;background:#fff}
 [data-j3d-main][dir=rtl] .j3d-block ul,[data-j3d-main][dir=rtl] .j3d-block ol{text-align:right}
 </style>
-<script src="/tb-nav.js?v=1"></script>
+<script src="/tb-nav.js?v=2"></script>
 <meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -882,9 +899,9 @@ html.j3d-on .tb-overview:target .tb-ov-foot{display:block;margin-top:40px}
       </article>
       <article class="tb-ov-card">
         <h3>IMG roadmap and free USMLE practice questions</h3>
-        <p>A free 10-part guide for international medical graduates, written by an emergency physician. It follows the pathway from medical school abroad to a U.S. license: ECFMG certification, the USMLE, OET, U.S. clinical experience, ERAS and the Match, what to do if you do not match, newer state pathways for experienced physicians, visas for doctors, and a master checklist. Requirements change, so confirm them with ECFMG, NRMP and USCIS. This is general information, not legal or immigration advice.</p>
-        <p>Alongside it, free USMLE practice questions for Step 1, Step 2 CK and Step 3 (multiple-choice only for Step 3): original questions with explanations, no account needed. Questions are labelled drafts until a physician has reviewed them. Not affiliated with the USMLE program, NBME or FSMB.</p>
-        <p class="tb-ov-links"><a href="/IMG/">Open the IMG roadmap</a> <a href="/IMG/practice/">Free USMLE practice questions</a> <a href="/IMG/practice/step-1/">Step 1</a> <a href="/IMG/practice/step-2-ck/">Step 2 CK</a> <a href="/IMG/practice/step-3/">Step 3</a></p>
+        <p>A free 10-part guide for international medical graduates, written by an emergency physician. It follows the pathway from medical school abroad to a U.S. license: ECFMG certification, the USMLE, OET, U.S. clinical experience, ERAS and the Match, what to do if you do not match, newer state pathways for experienced physicians, visas for doctors, and a master checklist. A getting-started guide gives a step-by-step plan for each stage, from choosing a medical school abroad to practicing physicians, with the U.S. and Canadian routes side by side. Requirements change, so confirm them with ECFMG, NRMP and USCIS. This is general information, not legal or immigration advice.</p>
+        <p>Alongside it, free USMLE practice questions for Step 1, Step 2 CK and Step 3 (multiple-choice only for Step 3): original questions with explanations. Start practicing now, with no sign-up, no account and no cost. All we ask is honest feedback: tell us what works, what doesn&#39;t and what you need next. Questions are labelled drafts until a physician has reviewed them. Not affiliated with the USMLE program, NBME or FSMB.</p>
+        <p class="tb-ov-links"><a href="/IMG/">Open the IMG roadmap</a> <a href="/IMG/start/">Getting started: a plan for your stage</a> <a href="/IMG/practice/">Free USMLE practice questions</a> <a href="/IMG/practice/step-1/">Step 1</a> <a href="/IMG/practice/step-2-ck/">Step 2 CK</a> <a href="/IMG/practice/step-3/">Step 3</a></p>
       </article>
       <article class="tb-ov-card">
         <h3>Free medical calculators and clinical tools</h3>
@@ -896,8 +913,8 @@ html.j3d-on .tb-overview:target .tb-ov-foot{display:block;margin-top:40px}
         <p>tebIntake is an offline, multilingual patient intake kiosk for front desks that captures history in the patient's own language and drafts a summary for staff to review; it is not released yet. tebCapture sends video from your phone to one paired computer, end-to-end encrypted. Bellody is a private family organizer for iPhone with no account, no ads and no tracking.</p>
         <p class="tb-ov-links"><a href="/apps/tebintake.html">tebIntake</a> <a href="/apps/tebcapture.html">tebCapture</a> <a href="/bellody/">Bellody</a> <a href="/products.html">All products</a></p>
       </article>
-      <article class="tb-ov-card">
-        <h3>Privacy and clinical responsibility</h3>
+      <article class="tb-ov-card" id="principles" tabindex="-1">
+        <h3>Why we're different: privacy and clinical responsibility</h3>
         <p>Encrypted in transit and at rest (AES). Never used for training. Never sold. TebScribe builds documentation tools for licensed clinicians. They do not diagnose or treat, and the clinician reviews and signs every note.</p>
         <p class="tb-ov-links"><a href="/products-by-dr-c/">Apps by Dr. C</a> <a href="mailto:mchelehmal@tebscribe.com">Contact</a></p>
       </article>
