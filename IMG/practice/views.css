@@ -199,3 +199,33 @@ fieldset.tbq-field[hidden],.tbq-field[hidden]{display:none}
 .tbq-intro .tbq-start{color:var(--tbq-fg)}
 .tbq-intro .tbq-premed{font-size:var(--tbq-fs-sm);color:var(--tbq-fg2)}
 .tbq-intro .tbq-premed a{font-weight:600}
+
+/* grow.js: install card, save-your-progress card, Save / Install / More pages */
+.tbqg-card{display:flex;gap:14px;align-items:flex-start}
+.tbqg-card .tbq-card__title{margin:0}
+.tbqg-card__icon img{display:block;width:48px;height:48px;border-radius:12px}
+.tbqg-save{background:var(--tbq-accent-tint);border-color:var(--tbq-accent)}
+.tbqg-save--compact{margin-block-start:1rem}
+.tbqg-checks{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.tbqg-check{display:flex;gap:.6rem;align-items:flex-start}
+.tbqg-check .tbq-icon{flex:none;color:var(--tbq-ok);margin-block-start:.2rem}
+.tbqg-steps{margin:0;padding-inline-start:1.4rem;display:grid;gap:.5rem}
+.tbqg-promise{border-style:dashed}
+.tbqg-apps{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.tbqg-app{display:flex;gap:12px;align-items:center;min-height:64px;padding:12px 14px;border:1px solid var(--tbq-line);border-radius:var(--tbq-radius);
+  background:var(--tbq-panel);color:var(--tbq-fg);text-decoration:none}
+.tbqg-app:hover{border-color:var(--tbq-accent)}
+.tbqg-app:focus-visible{outline:3px solid var(--tbq-focus);outline-offset:2px}
+.tbqg-app__badge{flex:none;width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem}
+.tbqg-app__badge--warm{background:var(--tbq-warn-bg);color:var(--tbq-warn)}
+.tbqg-app__badge--ok{background:var(--tbq-ok-bg);color:var(--tbq-ok)}
+.tbqg-app__badge--info{background:var(--tbq-accent-tint);color:var(--tbq-accent)}
+.tbqg-app__badge--ink{background:var(--tbq-panel2);color:var(--tbq-fg)}
+.tbqg-app__text{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.tbqg-app__name{font-weight:700}
+.tbqg-app__desc{font-size:var(--tbq-fs-sm);color:var(--tbq-fg2)}
+.tbqg-app__go{flex:none;color:var(--tbq-fg2)}
+.tbqv-more{text-align:center}
+.tbqs-keep{padding-block-end:.75rem;margin-block-end:.25rem;border-block-end:1px solid var(--tbq-line)}
+.tbqs-keep .tbq-card__title{margin:0}
+@media (max-width:420px){.tbqg-install .tbqg-card__icon{display:none}}

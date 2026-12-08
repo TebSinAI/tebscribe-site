@@ -99,7 +99,7 @@
  * ============================================================================================================
  * 2. SETTINGS
  * ============================================================================================================
- * getSettings() -> { theme: "auto"|"light"|"dark", fontScale: 0.9..1.5, timeMultiplier: 1|1.25|1.5|2,
+ * getSettings() -> { theme: "auto"|"light"|"dark"|"contrast" (high contrast), easyRead: bool (false; wider letter, word and line spacing), fontScale: 0.9..1.5, timeMultiplier: 1|1.25|1.5|2,
  *     secondsPerQuestion: 30..600 (default 90), confidencePrompt: bool (true), showGlossary: bool (true),
  *     units: "us"|"si", dailyGoal: 1..500 (20), keyboardShortcuts: bool (true), reducedMotion: "auto"|"on"|"off",
  *     showTimer: bool (true; false hides the running clock on the test screen, time is still counted and the
@@ -398,14 +398,14 @@
   };
   const SETTING_DEFAULTS = {
     theme: "auto", fontScale: 1, timeMultiplier: 1, secondsPerQuestion: 90, confidencePrompt: true, showGlossary: true,
-    units: "us", dailyGoal: 20, keyboardShortcuts: true, reducedMotion: "auto", showTimer: true, showPace: true
+    units: "us", dailyGoal: 20, keyboardShortcuts: true, reducedMotion: "auto", showTimer: true, showPace: true, easyRead: false
   };
   const SETTING_CHECKS = {
-    theme: (v) => ["auto", "light", "dark"].includes(v),
+    theme: (v) => ["auto", "light", "dark", "contrast"].includes(v),
     fontScale: (v) => isNum(v) && v >= 0.9 && v <= 1.5,
     timeMultiplier: (v) => [1, 1.25, 1.5, 2].includes(v),
     secondsPerQuestion: (v) => isNum(v) && v >= 30 && v <= 600,
-    confidencePrompt: isBool, showGlossary: isBool, keyboardShortcuts: isBool, showTimer: isBool, showPace: isBool,
+    confidencePrompt: isBool, showGlossary: isBool, keyboardShortcuts: isBool, showTimer: isBool, showPace: isBool, easyRead: isBool,
     units: (v) => v === "us" || v === "si",
     dailyGoal: (v) => Number.isInteger(v) && v >= 1 && v <= 500,
     reducedMotion: (v) => ["auto", "on", "off"].includes(v)

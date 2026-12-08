@@ -92,6 +92,23 @@
   --tbq-focus:#0A5BC4;--tbq-shadow:0 12px 34px rgba(20,40,90,.14);
   color-scheme:light;
 }
+:root[data-theme=contrast]{
+  --tbq-bg:#000;--tbq-bg2:#000;--tbq-panel:#000;--tbq-panel2:#1A1A1A;
+  --tbq-fg:#FFF;--tbq-fg2:#F2F2F2;
+  --tbq-line:#FFF;--tbq-line2:#FFF;
+  --tbq-accent:#FFE14D;--tbq-accent-bg:#FFE14D;--tbq-on-accent:#000;--tbq-accent-tint:rgba(255,225,77,.18);
+  --tbq-ok:#7CFFB2;--tbq-ok-bg:rgba(124,255,178,.14);
+  --tbq-warn:#FFD84D;--tbq-warn-bg:rgba(255,216,77,.16);
+  --tbq-bad:#FF9C9C;--tbq-bad-bg:rgba(255,156,156,.16);--tbq-danger-bg:#B00020;
+  --tbq-focus:#FFE14D;--tbq-shadow:none;
+  color-scheme:dark;
+}
+:root[data-theme=contrast] a{text-decoration:underline}
+:root[data-theme=contrast] .tbq-card,:root[data-theme=contrast] .tbq-btn{border-width:2px}
+@media (prefers-contrast:more){:root:not([data-theme=contrast]){--tbq-line:var(--tbq-line2);--tbq-fg2:var(--tbq-fg)}}
+/* Easier reading (Settings > Appearance > Reading) */
+html[data-tbq-read=easy] body{letter-spacing:.03em;word-spacing:.12em;line-height:1.85}
+html[data-tbq-read=easy] p,html[data-tbq-read=easy] li{max-width:68ch;text-align:start}
 @media (max-width:859px){:root{--tbq-bottom:calc(58px + env(safe-area-inset-bottom,0px))}}
 html.tbq-chrome-none{--tbq-top:0px;--tbq-bottom:0px}
 html{--tbq-viewbar:0px;--tbq-dock:calc(var(--tbq-bottom) + var(--tbq-viewbar))}
@@ -198,7 +215,7 @@ html[data-tbq-motion=reduce] *,html[data-tbq-motion=reduce] *::before,html[data-
   .tbq-nav .tbq-nav__long{display:none}
 }
 html.tbq-booting .tbq-nav{display:none}
-@media (max-width:859px){.tbq-head__exams,.tbq-head__fb{display:none!important}}
+@media (max-width:859px){.tbq-head__exams,.tbq-head__fb{display:none!important}.tbq-head__links{flex-wrap:wrap;justify-content:flex-end;min-width:0;max-width:100%}.tbq-head__links a{white-space:normal}}
 @media (max-width:479px){.tbq-head{gap:.25rem .5rem}.tbq-head__links{gap:0}.tbq-head__help span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.tbq-head__help{min-width:44px;justify-content:center}}
 /* the site consent banner (tb-consent.js) sits above the phone tab bar, or above the bar a view pins to the
    bottom (--tbq-viewbar), instead of covering it. Toasts use the same offset (.tbq-toasts below). */

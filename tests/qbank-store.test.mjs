@@ -150,7 +150,7 @@ test("taxonomy labels", async () => {
 });
 test("settings: defaults, validation, persistence", async () => {
   const ctx = await fresh(), { store } = ctx;
-  assert.deepEqual(store.getSettings(), { theme: "auto", fontScale: 1, timeMultiplier: 1, secondsPerQuestion: 90, confidencePrompt: true, showGlossary: true, units: "us", dailyGoal: 20, keyboardShortcuts: true, reducedMotion: "auto", showTimer: true, showPace: true });
+  assert.deepEqual(store.getSettings(), { theme: "auto", fontScale: 1, timeMultiplier: 1, secondsPerQuestion: 90, confidencePrompt: true, showGlossary: true, units: "us", dailyGoal: 20, keyboardShortcuts: true, reducedMotion: "auto", showTimer: true, showPace: true, easyRead: false });
   const r = store.setSettings({ theme: "dark", fontScale: 9, timeMultiplier: 1.5, units: "si", bogus: 1, showTimer: false, showPace: "no" });
   assert.equal(r.ok, true);
   assert.deepEqual(r.rejected.sort(), ["bogus", "fontScale", "showPace"]);
@@ -158,6 +158,8 @@ test("settings: defaults, validation, persistence", async () => {
   assert.equal(again.showTimer, false, "hide-timer preference is a stored setting"); assert.equal(again.showPace, true);
   assert.equal(store.exportAll().data.settings.showTimer, false, "and is part of a backup");
   assert.equal(again.theme, "dark"); assert.equal(again.fontScale, 1); assert.equal(again.timeMultiplier, 1.5); assert.equal(again.units, "si");
+  const r2 = store.setSettings({ theme: "contrast", easyRead: true, }); assert.equal(r2.ok, true); assert.equal(store.getSettings().theme, "contrast", "high-contrast theme is valid"); assert.equal(store.getSettings().easyRead, true, "easier reading is a stored setting");
+  assert.deepEqual(store.setSettings({ theme: "neon", easyRead: "yes" }).rejected.sort(), ["easyRead", "theme"]); store.setSettings({ theme: "dark", easyRead: false });
 });
 test("createSession: filters, modes, seeded and interleaved selection", async () => {
   const { store } = await fresh();
