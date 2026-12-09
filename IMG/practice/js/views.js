@@ -479,7 +479,7 @@
     /* optional email updates (js/signup.js): last on the page, only after a first finished test, hidden for good after Subscribe or "Not now" */
     var mail = !T.grow && T.signup ? T.signup.homeCard() : null;
     if (mail) pg.appendChild(mail);
-    pg.appendChild(h("p.tbq-small.tbqv-more", null, h("a", { href: "#/more" }, "More free tools from Dr. C"), " · ", h("a", { href: "#/install" }, "Add to home screen")));
+    pg.appendChild(h("p.tbq-small.tbqv-more", null, h("a", { href: "#/more" }, "Apps by Dr. C"), " · ", h("a", { href: "#/install" }, "Add to home screen")));
   }
 
   /* ───────────── build (new test) ───────────── */
@@ -1417,7 +1417,7 @@
     /* the phone app: install, save, more (js/grow.js) */
     if (T.grow) pg.appendChild(card("App and account", [
       p(T.grow.installed() ? "You are using the installed app." : "Add USMLE Practice to your home screen: one tap to open, works offline."),
-      h("div.tbq-row", null, T.grow.installed() ? null : link("Add to home screen", "#/install", "secondary", "download"), link("Save your progress free", "#/save", "secondary"), link("More from Dr. C", "#/more", "quiet"))
+      h("div.tbq-row", null, T.grow.installed() ? null : link("Add to home screen", "#/install", "secondary", "download"), link("Save your progress free", "#/save", "secondary"), link("Apps by Dr. C", "#/more", "quiet"))
     ]));
 
     var plan = S.getPlan();

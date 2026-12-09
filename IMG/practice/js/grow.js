@@ -2,7 +2,7 @@
  * Classic deferred script, loaded after app.js and signup.js (it uses TBQ.ui and TBQ.signup.form). No dependencies.
  * Styles: views.css (tbqg-*). All text through textContent (ui.el). No innerHTML.
  *
- * Routes (declared in app.js ROUTES): #/save, #/install, #/more.
+ * Routes (declared in app.js ROUTES): #/save, #/install, #/more (Apps by Dr. C).
  * Home cards (views.js calls them when present):
  *   TBQ.grow.installCard()  -> Element | null   null when already installed (standalone) or "Not now" in the last 30 days
  *   TBQ.grow.saveCard(o)    -> Element | null   null once signed up from this device or "Not now" in the last 14 days
@@ -176,37 +176,45 @@
   function renderMore(root2, params, ctx) {
     var pg = page(root2);
     pg.appendChild(h("header.tbq-stack--sm", null,
-      h("h1.tbq-h1", null, "More from Dr. C"),
-      h("p.tbq-lede", null, "Tools built on shift, by a doctor who walked the IMG road."),
-      h("p", null, "Dr. Mohammad Chelehmalzadeh earned a bachelor's degree at the University of Toronto and a medical degree at Central America Health Sciences University. He passed the Canadian evaluating exam and the U.S. medical licensing exams, did a family medicine residency in Philadelphia and now practices emergency medicine in the United States. Everything here exists to make that road shorter for you.")));
+      h("h1.tbq-h1", null, "Apps by Dr. C"),
+      h("p.tbq-lede", null, "Every app from TebScribe, built by an emergency physician who still works clinical shifts.")));
     pg.appendChild(h("section.tbq-stack", { "aria-labelledby": "tbqg-m1" },
-      h("h2.tbq-h2#tbqg-m1", null, "For your path to residency"),
+      h("h2.tbq-h2#tbqg-m1", null, "Available now"),
+      h("ul.tbqg-apps", null,
+        appRow({ href: "/apps/tebiq.html", badge: "IQ", tone: "ink", name: "tebIQ", desc: "AI medical scribe that turns the patient visit into a structured clinical note. iPhone, Apple Watch, Android and web." }),
+        appRow({ href: "/apps/tebdictate.html", badge: "Mic", tone: "ok", name: "tebDictate", desc: "Your phone is the microphone; the words appear on any computer. Free, end-to-end encrypted." }),
+        appRow({ href: "/bellody/", badge: "Fam", tone: "ok", name: "Bellody", desc: "Private family organizer for iPhone: schedules, school, chores and caregiver info. No account, no ads." }))));
+    pg.appendChild(h("section.tbq-stack", { "aria-labelledby": "tbqg-m2" },
+      h("h2.tbq-h2#tbqg-m2", null, "For international medical graduates"),
       h("ul.tbqg-apps", null,
         appRow({ href: "/IMG/interview/", badge: "$149", tone: "warm", name: "Mock residency interview", desc: "A live video interview with Dr. C. Tough and surprise questions, recorded, scored and analyzed." }),
-        appRow({ href: "/IMG/", badge: "Free", tone: "ok", name: "The IMG roadmap", desc: "Every step from ECFMG certification to Match Day, with official links." }),
+        appRow({ href: "/IMG/", badge: "Free", tone: "ok", name: "IMG roadmap", desc: "Every step from medical school abroad to a U.S. residency, with official links." }),
         appRow({ href: "/IMG/start/", badge: "Free", tone: "ok", name: "Your plan by stage", desc: "Answer a few questions and get the next steps for where you are now." }),
         appRow({ href: "/IMG/canada/", badge: "Free", tone: "ok", name: "Canada residency guide", desc: "CaRMS requirements for IMGs, province by province." }),
         appRow({ href: "/IMG/spots/", badge: "Soon", tone: "info", name: "tebIQ Academy", desc: "U.S. clinical note practice for IMGs. In development. Join the early list." }))));
-    pg.appendChild(h("section.tbq-stack", { "aria-labelledby": "tbqg-m2" },
-      h("h2.tbq-h2#tbqg-m2", null, "Apps for clinicians and patients"),
+    pg.appendChild(h("section.tbq-stack", { "aria-labelledby": "tbqg-m3" },
+      h("h2.tbq-h2#tbqg-m3", null, "Coming soon"),
       h("ul.tbqg-apps", null,
-        appRow({ href: "https://tebiq.com/?" + UTM + "tebiq", ext: true, badge: "IQ", tone: "ink", name: "tebIQ", desc: "AI medical scribe built by an ER doctor. Free to start." }),
-        appRow({ href: "https://tebdictate.com/?" + UTM + "tebdictate", ext: true, badge: "Mic", tone: "ink", name: "tebDictate", desc: "Your phone is the microphone; the words appear on any computer. Free, end-to-end encrypted." }),
-        appRow({ href: "https://tebchart.com/?" + UTM + "tebchart", ext: true, badge: "Rx", tone: "ink", name: "tebChart", desc: "Discharge instructions, kept on your iPhone. Free, no account." })),
-      h("p.tbq-small", null, h("a", { href: "/products-by-dr-c/" }, "All apps by Dr. C"))));
+        appRow({ href: "/apps/tebchart.html", badge: "Soon", tone: "info", name: "tebChart", desc: "Your health records, organized from your discharge papers and kept on your own iPhone." }),
+        appRow({ href: "/apps/tebintake.html", badge: "Soon", tone: "info", name: "tebIntake", desc: "Multilingual front-desk intake that works offline, with a summary for staff to review." }),
+        appRow({ href: "/apps/tebcapture.html", badge: "Soon", tone: "info", name: "tebCapture", desc: "Your phone is an encrypted camera: video straight to one paired computer." })),
+      h("p.tbq-small", null, h("a", { href: "/apps.html" }, "See every app on one page"))));
     if (!prefs().signupDone) {
-      pg.appendChild(h("section.tbq-card.tbqg-card.tbqg-save", { "aria-labelledby": "tbqg-m3" },
+      pg.appendChild(h("section.tbq-card.tbqg-card.tbqg-save", { "aria-labelledby": "tbqg-m4" },
         h("div.tbq-stack--sm", null,
-          h("h2.tbq-card__title#tbqg-m3", null, "Be first when the next tool launches"),
+          h("h2.tbq-card__title#tbqg-m4", null, "Be first when the next app launches"),
           h("p", null, "One email when something new is ready. " + PROMISE),
           h("div.tbq-row", null, link("Sign up free", "#/save", "primary")))));
     }
+    pg.appendChild(h("section.tbq-stack--sm", { "aria-labelledby": "tbqg-m5" },
+      h("h2.tbq-h3#tbqg-m5", null, "About Dr. C"),
+      h("p.tbq-small.tbq-muted", null, "Dr. Mohammad Chelehmalzadeh earned a bachelor's degree at the University of Toronto and a medical degree at Central America Health Sciences University, passed the Canadian evaluating exam and the U.S. medical licensing exams, did a family medicine residency in Philadelphia and now practices emergency medicine in the United States.")));
   }
 
   T.grow = { installCard: installCard, saveCard: saveCard, installed: installed, promptInstall: promptInstall, PROMISE: PROMISE, SYNC_LIVE: SYNC_LIVE };
   var views = { save: { title: "Save your progress", nav: "settings", render: renderSave },
     install: { title: "Add to home screen", nav: "settings", render: renderInstall },
-    more: { title: "More from Dr. C", nav: "more", render: renderMore } };
+    more: { title: "Apps by Dr. C", nav: "more", render: renderMore } };
   Object.keys(views).forEach(function (k) {
     if (typeof T.register === "function") T.register(k, views[k]);
     else { T.views = T.views || {}; T.views[k] = views[k]; }
