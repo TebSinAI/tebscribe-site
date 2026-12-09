@@ -55,7 +55,7 @@ test("email body: nothing answered", () => {
   assert.match(body, /What would help you most next\?\n\(not answered\)/);
   assert.equal((body.match(/\(nothing written\)/g) || []).length, 2);
   assert.match(body, /Practised on this device: nothing yet/);
-  assert.match(F.buildBody(null, null), /App version: tbq-shell-v16/, "defaults to APP_VERSION");
+  assert.match(F.buildBody(null, null), /App version: tbq-shell-v17/, "defaults to APP_VERSION");
 });
 
 test("email body: unknown choices are ignored, text is trimmed and capped", () => {
