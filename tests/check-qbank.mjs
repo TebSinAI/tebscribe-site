@@ -159,6 +159,11 @@ if (process.argv[1] && process.argv[1].endsWith("check-qbank.mjs")) {
     const r = await import(su);
     if (typeof r.default === "function") code += await r.default();
   }
+  const sy = join(ROOT, "tests", "sync.test.mjs");
+  if (process.argv.length <= 2 && existsSync(sy)) {
+    const r = await import(sy);
+    if (typeof r.default === "function") code += await r.default();
+  }
   const fb = join(ROOT, "tests", "feedback.test.mjs");
   if (process.argv.length <= 2 && existsSync(fb)) {
     const r = await import(fb);

@@ -11,15 +11,16 @@ const S = require("../IMG/practice/js/signup.js");
 const tests = [];
 const test = (name, fn) => tests.push([name, fn]);
 
-test("same endpoint and source as the /IMG/ form", () => {
+test("same endpoint as the /IMG/ form, this app's own list tag and its recorded sentence", () => {
   assert.equal(S.ENDPOINT, "https://tebiq.com/api/pulse/subscribe");
-  assert.equal(S.SOURCE, "img");
+  assert.equal(S.SOURCE, "img-practice");
+  assert.equal(S.DISCLOSURE, "No ads. We never sell your data. We use your email to sign you in on your devices and to tell you about new tebScribe products and features. Unsubscribe anytime.");
 });
 
-test("request body: trimmed email, source img, only the campaign tags", () => {
+test("request body: trimmed email, source img-practice, only the campaign tags", () => {
   assert.deepEqual(S.requestBody("  doc@example.com ", { utm_source: "linkedin", utm_medium: "social", utm_campaign: "always_on", other: "x", utm_term: 5 }),
-    { email: "doc@example.com", source: "img", utm: { utm_source: "linkedin", utm_medium: "social", utm_campaign: "always_on" } });
-  assert.deepEqual(S.requestBody("a@b.co", undefined), { email: "a@b.co", source: "img", utm: {} });
+    { email: "doc@example.com", source: "img-practice", utm: { utm_source: "linkedin", utm_medium: "social", utm_campaign: "always_on" } });
+  assert.deepEqual(S.requestBody("a@b.co", undefined), { email: "a@b.co", source: "img-practice", utm: {} });
   assert.deepEqual(S.requestBody("a@b.co", null).utm, {});
   assert.equal(S.requestBody("a@b.co", { utm_content: "x".repeat(80) }).utm.utm_content.length, 64);
   assert.deepEqual(Object.keys(S.requestBody("a@b.co", {})).sort(), ["email", "source", "utm"]);

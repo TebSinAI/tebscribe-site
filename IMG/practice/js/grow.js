@@ -9,8 +9,9 @@
  *                                              (o.compact: one line and a button, for a first visit)
  *   TBQ.grow.installed()    -> boolean          running as an installed app
  *
- * SYNC_LIVE is false until the sign-in and sync service exists. While false, the copy never claims that results already
- * sync: it says sign-up is free now, that we email when sync opens, and how to move results today with a backup file.
+ * syncLive() asks js/sync.js whether the sign-in and sync service is open (it is closed until the flag on tebiq.com is
+ * turned on). While closed, the copy never claims that results already sync: it says sign-up is free now, that we email
+ * when sync opens, and how to move results today with a backup file. While open, #/save shows TBQ.sync.panel().
  *
  * Device-only memory (localStorage "tbq.v1.ui", shared with views.js and signup.js):
  *   installLater: ms timestamp of "Not now" on the install card
@@ -22,9 +23,10 @@
   var T = (root.TBQ = root.TBQ || {}), ui = T.ui;
   if (!ui || T.grow) return;
   var h = ui.el, doc = root.document, UI_KEY = "tbq.v1.ui", DAY = 864e5;
-  var SYNC_LIVE = false;
-  var PROMISE = "Free. No ads. We never sell your data. We use your email only to tell you when TebScribe has a new product or feature" +
-    (SYNC_LIVE ? " and to send your sign-in links" : "") + ". Unsubscribe anytime.";
+  function syncLive() { try { return !!(T.sync && T.sync.live()); } catch (e) { return false; } }
+  function syncOn() { try { return !!(T.sync && T.sync.signedIn()); } catch (e) { return false; } }
+  // The sentence recorded as consent for this list (js/signup.js DISCLOSURE), after "Free."
+  var PROMISE = "Free. " + ((T.signup && T.signup.DISCLOSURE) || "No ads. We never sell your data. We use your email to sign you in on your devices and to tell you about new tebScribe products and features. Unsubscribe anytime.");
   var UTM = "utm_source=tebscribe&utm_medium=practice_app&utm_campaign=more_from_dr_c&utm_content=";
 
   function prefs() { try { var v = JSON.parse(root.localStorage.getItem(UI_KEY) || "{}"); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } }
@@ -116,8 +118,8 @@
   function saveCard(o) {
     o = o || {};
     var pr = prefs();
-    if (pr.signupDone || recent(pr.saveLater, 14)) return null;
-    var id = "tbqg-s" + (o.compact ? "c" : ""), c;
+    if (syncOn() || (pr.signupDone && !syncLive()) || recent(pr.saveLater, 14)) return null;
+    var id = "tbqg-s" + (o.compact ? "c" : ""), c, SYNC_LIVE = syncLive();
     var later = btn("Not now", "quiet", function () { savePrefs({ saveLater: Date.now() }); dismiss(c, "Hidden. You can sign up any time in Settings."); });
     later.classList.add("tbq-btn--sm");
     var lead = SYNC_LIVE ? "Your scores live only on this device right now. Sign up free to keep them on every phone and computer."
@@ -131,10 +133,11 @@
     return c;
   }
   function renderSave(root2, params, ctx) {
-    var pg = page(root2), done = !!prefs().signupDone;
+    var pg = page(root2), done = !!prefs().signupDone, SYNC_LIVE = syncLive();
+    var sync = SYNC_LIVE && T.sync && typeof T.sync.panel === "function" ? T.sync.panel() : null;
     pg.appendChild(h("header.tbq-stack--sm", null,
       h("h1.tbq-h1", null, "Your progress, on every device. Free."),
-      h("p.tbq-lede", null, "Right now your scores, marked questions and notes are saved only in this browser. Clear it or change phones, and they are gone.")));
+      h("p.tbq-lede", null, syncOn() ? "Sync is on. Your scores, marked questions and notes are kept in step on every device you sign in on." : "Right now your scores, marked questions and notes are saved only in this browser. Clear it or change phones, and they are gone.")));
     var form = T.signup && typeof T.signup.form === "function" ? T.signup.form("save", { submitLabel: "Save my progress free", note: "Your email address goes to TebScribe's mailing list. Your practice data stays on this device." }) : null;
     var how = SYNC_LIVE ? [
       check("Scores, marked questions and notes saved safely"),
@@ -145,15 +148,20 @@
       check("First to hear about new TebScribe tools and features for IMGs."),
       check("Nothing changes in the app: it stays free, and you keep practicing with no account.")
     ];
-    pg.appendChild(h("section.tbq-card.tbq-stack", { "aria-labelledby": "tbqg-sf" },
-      h("h2.tbq-card__title#tbqg-sf", null, done ? "You are signed up from this device" : "Sign up free"),
-      h("ul.tbqg-checks", null, how),
-      done ? h("p", null, "Thank you. You can sign up another email address below.") : null,
-      form));
+    if (sync) {
+      pg.appendChild(h("ul.tbqg-checks", null, how));
+      pg.appendChild(sync);
+    } else {
+      pg.appendChild(h("section.tbq-card.tbq-stack", { "aria-labelledby": "tbqg-sf" },
+        h("h2.tbq-card__title#tbqg-sf", null, done ? "You are signed up from this device" : "Sign up free"),
+        h("ul.tbqg-checks", null, how),
+        done ? h("p", null, "Thank you. You can sign up another email address below.") : null,
+        form));
+    }
     pg.appendChild(h("section.tbq-card.tbq-card--flat.tbq-stack.tbqg-promise", { "aria-labelledby": "tbqg-pr" },
       h("h2.tbq-card__title#tbqg-pr", null, "Our promise"),
       h("p", null, PROMISE)));
-    if (!SYNC_LIVE) {
+    if (!sync) {
       pg.appendChild(h("section.tbq-card.tbq-card--flat.tbq-stack", { "aria-labelledby": "tbqg-mv" },
         h("h2.tbq-card__title#tbqg-mv", null, "Move your progress to another device today"),
         h("ol.tbqg-steps", null,
@@ -211,7 +219,7 @@
       h("p.tbq-small.tbq-muted", null, "Dr. Mohammad Chelehmalzadeh earned a bachelor's degree at the University of Toronto and a medical degree at Central America Health Sciences University, passed the Canadian evaluating exam and the U.S. medical licensing exams, did a family medicine residency in Philadelphia and now practices emergency medicine in the United States.")));
   }
 
-  T.grow = { installCard: installCard, saveCard: saveCard, installed: installed, promptInstall: promptInstall, PROMISE: PROMISE, SYNC_LIVE: SYNC_LIVE };
+  T.grow = { installCard: installCard, saveCard: saveCard, installed: installed, promptInstall: promptInstall, PROMISE: PROMISE, syncLive: syncLive };
   var views = { save: { title: "Save your progress", nav: "settings", render: renderSave },
     install: { title: "Add to home screen", nav: "settings", render: renderInstall },
     more: { title: "Apps by Dr. C", nav: "more", render: renderMore } };

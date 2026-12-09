@@ -4,8 +4,8 @@
  *
  * WHAT IS SENT, AND WHEN
  * - Only when the learner types an email address and presses Subscribe: one POST to ENDPOINT with
- *   { email, source: "img", utm: window.tbUtm || {} }, the same endpoint and payload as the form on /IMG/
- *   (IMG/img.js). Nothing else from the app (progress, notes, ids) is attached. Never automatic, never pre-filled.
+ *   { email, source: "img-practice", utm: window.tbUtm || {} }, the same endpoint as the form on /IMG/
+ *   (IMG/img.js), with this app's own list tag: the service records DISCLOSURE below, word for word, as the consent. Nothing else from the app (progress, notes, ids) is attached. Never automatic, never pre-filled.
  * - The service worker only handles same-origin GET requests, so this cross-origin POST always goes to the network.
  * - Usage events (js/analytics.js, consent-gated, allowlisted): practice_signup { placement, result } on every reply
  *   or network failure, generate_lead { form: "practice_app" } on a 201 (new subscriber), practice_academy_click
@@ -29,7 +29,10 @@
   "use strict";
 
   var ENDPOINT = "https://tebiq.com/api/pulse/subscribe";
-  var SOURCE = "img";
+  var SOURCE = "img-practice";
+  // Recorded word for word as the learner's consent for this list (tebiq.com, IMG_PRACTICE_DISCLOSURE). It is shown
+  // next to every sign-up box in the app. Change both together.
+  var DISCLOSURE = "No ads. We never sell your data. We use your email to sign you in on your devices and to tell you about new tebScribe products and features. Unsubscribe anytime.";
   var UI_KEY = "tbq.v1.ui";
   var SPOTS = "/IMG/spots/";
   var MSG = {
@@ -65,7 +68,7 @@
     return { ok: false, kind: "failed", message: MSG.failed, result: "error", lead: false };
   }
 
-  var pure = { ENDPOINT: ENDPOINT, SOURCE: SOURCE, MSG: MSG, validEmail: validEmail, requestBody: requestBody, outcome: outcome };
+  var pure = { ENDPOINT: ENDPOINT, SOURCE: SOURCE, DISCLOSURE: DISCLOSURE, MSG: MSG, validEmail: validEmail, requestBody: requestBody, outcome: outcome };
   if (typeof module !== "undefined" && module && module.exports) module.exports = pure;
   if (!root || !root.document) return;
 
@@ -79,7 +82,7 @@
   function announce(text) { var st = root.document.getElementById("tbq-status"); if (!st) return; st.textContent = ""; setTimeout(function () { st.textContent = text; }, 60); }
   function track(name, params) { try { if (typeof T.track === "function") T.track(name, params); } catch (e) {} }
 
-  var TEXT = "Sign up free to be first when sync across devices opens, and to hear about new TebScribe products and features for IMGs. No ads. We never sell your data. Unsubscribe anytime.";
+  var TEXT = "Sign up free to be first when sync across devices opens, and to hear about new TebScribe products and features for IMGs.";
   var NOTE = "Your email address goes to TebScribe's mailing list, separately from your practice progress, which stays on this device.";
 
   /* the form: label, email field, Subscribe, a live status line. o.onDone(outcome) after a 2xx. */
@@ -93,7 +96,8 @@
     var f = h("form.tbqs-form", { novalidate: true, "data-placement": placement },
       h("label.tbq-label", { for: id + "-email" }, "Email address"),
       h("div.tbqs-row", null, input, go),
-      h("p.tbq-small.tbq-muted#" + id + "-note", null, o.note || NOTE),
+      h("p.tbq-small.tbq-muted#" + id + "-note", null, DISCLOSURE),
+      h("p.tbq-small.tbq-muted", null, o.note || NOTE),
       msg);
     f.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -203,5 +207,5 @@
   }
 
   T.signup = { form: form, homeCard: homeCard, settingsBlock: settingsBlock, academyCard: academyCard,
-    ENDPOINT: ENDPOINT, validEmail: validEmail, requestBody: requestBody, outcome: outcome, MSG: MSG };
+    ENDPOINT: ENDPOINT, DISCLOSURE: DISCLOSURE, validEmail: validEmail, requestBody: requestBody, outcome: outcome, MSG: MSG };
 })(typeof window !== "undefined" ? window : null);
