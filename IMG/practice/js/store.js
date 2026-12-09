@@ -307,7 +307,10 @@
  * importAll(obj, { merge = false }) -> { ok, imported: { questions, sessions, customSets } }
  *     Validates shape first ("invalid" otherwise; nothing is touched). merge:false replaces everything on this
  *     device. merge:true keeps local settings and plan, unions sessions and custom sets by id, and merges each
- *     question's history (attempts unioned, earliest first attempt wins, flags OR-ed, local note kept).
+ *     question's history (attempts unioned, earliest first attempt wins). Mark, note and error cause: the side
+ *     that changed last wins, a removal included (flagAt / noteAt / causeAt); entries with no change time merge
+ *     the old way (either mark, local note). A history reset (resetAt) drops the other side's older attempts,
+ *     and a deleted test (data.deleted.sessions) is removed here and never brought back.
  * resetAll({ keepSettings, keepCustom }) -> { ok }
  * resetHistory({ step, system, keepNotes = true, keepFlags = true, sessions = false }) -> { ok, cleared: n }
  *     Unlimited and granular. No step/system = every question. Clears attempts, first-attempt flag, schedule
@@ -412,6 +415,8 @@
   };
   const LADDER = [7, 16, 35, 80, 180];
   const MAX_ATTEMPTS = 8;
+  const STAMPS = ["flagAt", "noteAt", "causeAt", "resetAt"];   // per-question change times (ms), see mergeEntry
+  const MAX_GONE = 1000;
   const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
   const ID_RE = /^[a-z0-9][a-z0-9-]{2,40}$/;
   const SID_RE = /^[A-Za-z0-9_-]{1,40}$/;
@@ -742,20 +747,33 @@
       if (e.flag === true) out.flag = true;
       if (isStr(e.note)) out.note = e.note.slice(0, 4000);
       if (CAUSES.includes(e.cause)) out.cause = e.cause;
-      return out.n || out.flag || out.note ? out : null;
+      // When the mark, note, cause or a reset last changed (ms). Kept even when the value itself is gone, so a
+      // removal on one device can win over an older copy from another (see mergeEntry).
+      let stamped = false;
+      for (const k of STAMPS) if (isNum(e[k]) && e[k] > 0) { out[k] = Math.floor(e[k]); stamped = true; }
+      return out.n || out.flag || out.note || stamped ? out : null;
     }
     function hist() {
       if (!S.history) {
         const stored = read(K.history, (v) => isObj(v.q), true), q = Object.create(null);
         if (stored) for (const id of Object.keys(stored.q)) { const e = cleanEntry(stored.q[id]); if (e) q[id] = e; }
-        S.history = { v: 1, q: q };
+        S.history = { v: 1, q: q, gone: cleanGone(stored && stored.gone) };
       }
       return S.history;
     }
     function saveHist() { return write(K.history, hist(), true); }
     function entry(qid) { return hist().q[qid]; }
     function entryFor(qid) { const h = hist(); return h.q[qid] || (h.q[qid] = { attempts: [], n: 0 }); }
-    function prune(qid) { const e = entry(qid); if (e && !e.n && !e.flag && !e.note) delete hist().q[qid]; }
+    function prune(qid) { const e = entry(qid); if (e && !e.n && !e.flag && !e.note && !STAMPS.some((k) => e[k])) delete hist().q[qid]; }
+    // Deleted tests: { sessionId: deletedAt }. Travels in a backup so a merge does not bring a deleted test back.
+    function cleanGone(g) {
+      const out = Object.create(null);
+      if (isObj(g)) for (const id of Object.keys(g)) if (SID_RE.test(id) && isNum(g[id]) && g[id] > 0) out[id] = Math.floor(g[id]);
+      const ids = Object.keys(out);
+      if (ids.length > MAX_GONE) { ids.sort((x, y) => out[x] - out[y]); for (const id of ids.slice(0, ids.length - MAX_GONE)) delete out[id]; }
+      return out;
+    }
+    function markGone(sid) { const h = hist(); h.gone[sid] = now(); h.gone = cleanGone(h.gone); }
     function activity() {
       if (!S.activity) {
         const stored = read(K.activity, isObj, false), a = Object.create(null);
@@ -1139,11 +1157,13 @@
       const was = it.first === answer, is = it.selected === answer;
       return was ? (is ? null : "right-to-wrong") : is ? "wrong-to-right" : "wrong-to-wrong";
     }
-    function getHistory(qid) { const e = typeof qid === "string" ? entry(qid) : null; return e ? clone(e) : null; }
+    // An entry that only remembers when something was removed (see STAMPS) reads as "no history".
+    function getHistory(qid) { const e = typeof qid === "string" ? entry(qid) : null; return e && (e.n || e.flag || e.note) ? clone(e) : null; }
     function setQuestionFlag(qid, on) {
       if (typeof qid !== "string" || !qid) return fail("invalid");
       const e = entryFor(qid);
       if (on) e.flag = true; else delete e.flag;
+      e.flagAt = now();
       prune(qid);
       const r = saveHist(); emit("history");
       return done(null, r);
@@ -1152,6 +1172,7 @@
       if (typeof qid !== "string" || !qid) return fail("invalid");
       const e = entryFor(qid), t = typeof text === "string" ? text.slice(0, 4000) : "";
       if (t.trim()) e.note = t; else delete e.note;
+      e.noteAt = now();
       prune(qid);
       const r = saveHist(); emit("history");
       return done(null, r);
@@ -1161,6 +1182,7 @@
       const e = entry(qid);
       if (!e || !e.n) return fail("invalid", "That question has not been answered yet.");
       if (cause) e.cause = cause; else delete e.cause;
+      e.causeAt = now();
       const r = saveHist(); emit("history");
       return done(null, r);
     }
@@ -1380,6 +1402,7 @@
       if (on) it.flag = true; else delete it.flag;
       const e = entryFor(qid);
       if (on) e.flag = true; else delete e.flag;
+      e.flagAt = now();
       prune(qid);
       const r1 = saveSession(s), r2 = saveHist();
       emit("history");
@@ -1535,9 +1558,10 @@
       if (i < 0 && !loadSession(sid)) return fail("not-found");
       dropSession(sid);
       if (i >= 0) idx.list.splice(i, 1);
-      const r = write(K.sessions, idx, true);
+      markGone(sid);
+      const r = write(K.sessions, idx, true), r2 = saveHist();
       emit("session");
-      return done(null, r);
+      return done(null, r, r2);
     }
 
     // ---------- analytics ----------
@@ -1760,11 +1784,33 @@
     function allSessions() { const out = []; for (const e of index().list) { const s = loadSession(e.id); if (s) out.push(s); } return out; }
     function exportAll() {
       try {
-        return clone({ format: "tbq-backup", version: 1, schema: SCHEMA, exportedAt: now(), data: { settings: settings(), history: hist().q, sessions: allSessions(), plan: plan(), activity: activity(), custom: custom().sets, ext: extExport() } });
+        return clone({ format: "tbq-backup", version: 1, schema: SCHEMA, exportedAt: now(), data: { settings: settings(), history: hist().q, sessions: allSessions(), plan: plan(), activity: activity(), custom: custom().sets, deleted: { sessions: hist().gone }, ext: extExport() } });
       } catch (e) { return { format: "tbq-backup", version: 1, schema: SCHEMA, exportedAt: now(), data: { settings: getSettings(), history: {}, sessions: [], plan: null, activity: {}, custom: [] } }; }
+    }
+    // The part of an entry that survives a reset made at R on another device: attempts after R only.
+    function afterReset(e, R) {
+      if (!R || (e.resetAt || 0) >= R || !e.n || (e.first && e.first.at > R)) return e;
+      const at = e.attempts.filter((x) => x.at > R), o = { attempts: at, n: at.length };
+      if (at.length) {
+        const f = at[0];
+        o.first = { at: f.at, correct: f.correct, ms: f.ms || 0, confidence: f.confidence || null, mode: f.mode, change: f.change || null, timed: !!f.timed };
+        o.firstAttemptCorrect = f.correct; o.repeatN = at.length - 1; o.repeatCorrect = at.slice(1).filter((x) => x.correct).length;
+        if (e.sr && e.sr.last > R) o.sr = e.sr;
+      }
+      for (const k of ["flag", "note", "cause"].concat(STAMPS)) if (e[k]) o[k] = e[k];
+      return o;
+    }
+    // Mark, note and cause: the side that changed it last wins, and a removal counts as a change. Entries saved
+    // before changes were timed carry no time: two of those merge the old way (either mark, this device's note).
+    function newest(out, a, b, key, atKey) {
+      const ta = a[atKey] || 0, tb = b[atKey] || 0, v = ta === tb ? a[key] || b[key] : ta > tb ? a[key] : b[key];
+      if (v) out[key] = v;
+      if (ta || tb) out[atKey] = Math.max(ta, tb);
     }
     function mergeEntry(a, b) {
       if (!a) return b; if (!b) return a;
+      const R = Math.max(a.resetAt || 0, b.resetAt || 0);
+      a = afterReset(a, R); b = afterReset(b, R);
       const seen = Object.create(null), attempts = [];
       for (const x of a.attempts.concat(b.attempts)) { const k = x.at + "|" + x.sessionId; if (!seen[k]) { seen[k] = true; attempts.push(x); } }
       attempts.sort((x, y) => x.at - y.at);
@@ -1783,9 +1829,10 @@
         const sa = a.sr, sb = b.sr; out.sr = sa && sb ? (sa.last >= sb.last ? sa : sb) : sa || sb;
         if (!out.sr) delete out.sr;
       } else out.n = 0;
-      if (a.flag || b.flag) out.flag = true;
-      if (a.note || b.note) out.note = a.note || b.note;
-      if (a.cause || b.cause) out.cause = a.cause || b.cause;
+      newest(out, a, b, "flag", "flagAt");
+      newest(out, a, b, "note", "noteAt");
+      newest(out, a, b, "cause", "causeAt");
+      if (R) out.resetAt = R;
       return out;
     }
     function cleanSet(s) {
@@ -1802,6 +1849,7 @@
       for (const id of Object.keys(d.history || {})) { if (id.length > 60) continue; const e = cleanEntry(d.history[id]); if (e) inHist[id] = e; }
       const inSessions = (d.sessions || []).filter((s) => isObj(s) && validSession(s) && s.qids.length <= 5000 && s.qids.every((x) => typeof x === "string")).map((s) => hydrate(clone(s)));
       const inSets = (d.custom || []).map(cleanSet).filter(Boolean);
+      const inGone = cleanGone(isObj(d.deleted) ? d.deleted.sessions : null);
       const results = [];
       if (!merge) {
         wipe();
@@ -1810,6 +1858,8 @@
       }
       const h = hist();
       for (const id of Object.keys(inHist)) h.q[id] = merge ? mergeEntry(h.q[id], inHist[id]) : inHist[id];
+      for (const id of Object.keys(inGone)) h.gone[id] = Math.max(h.gone[id] || 0, inGone[id]);
+      h.gone = cleanGone(h.gone);
       results.push(saveHist());
       const act = activity();
       if (isObj(d.activity)) for (const k of Object.keys(d.activity)) if (DAY_RE.test(k) && parseDay(k) && isNum(d.activity[k]) && d.activity[k] > 0) act[k] = Math.max(act[k] || 0, Math.floor(d.activity[k]));
@@ -1817,7 +1867,10 @@
       const idx = index();
       let nSessions = 0;
       if (!S.sessions) S.sessions = Object.create(null);
+      // A test deleted on another device goes here too, and is not brought back by an older copy.
+      for (const id of Object.keys(h.gone)) { const i = idx.list.findIndex((e) => e.id === id); if (i >= 0) { dropSession(id); idx.list.splice(i, 1); } }
       for (const s of inSessions) {
+        if (h.gone[s.id]) continue;
         const existing = loadSession(s.id);
         if (existing && !(existing.status !== "finished" && s.status === "finished")) continue;
         if (s.status === "finished" && !isObj(s.result)) continue;
@@ -1867,17 +1920,20 @@
       let cleared = 0;
       for (const id of Object.keys(h.q)) {
         if (step || system) { const q = bankState.byId[id]; if (!q || (step && q.step !== step) || (system && q.system !== system)) continue; }
-        const e = h.q[id], keep = { attempts: [], n: 0 };
+        const e = h.q[id], keep = { attempts: [], n: 0 }, t = now();
         if (e.n) cleared++;
-        if (keepFlags && e.flag) keep.flag = true;
-        if (keepNotes && e.note) keep.note = e.note;
-        if (keep.flag || keep.note) h.q[id] = keep; else delete h.q[id];
+        for (const k of STAMPS) if (e[k]) keep[k] = e[k];
+        if (e.n || e.resetAt) keep.resetAt = t;
+        if (keepFlags) { if (e.flag) keep.flag = true; } else if (e.flag || e.flagAt) keep.flagAt = t;
+        if (keepNotes) { if (e.note) keep.note = e.note; } else if (e.note || e.noteAt) keep.noteAt = t;
+        if (e.cause || e.causeAt) keep.causeAt = t;
+        h.q[id] = keep; prune(id);
       }
       const results = [saveHist()];
       if (opt.sessions === true) {
         const idx = index();
-        idx.list = idx.list.filter((e) => { if (e.status !== "finished" || (step && e.step !== step)) return true; dropSession(e.id); return false; });
-        results.push(write(K.sessions, idx, true));
+        idx.list = idx.list.filter((e) => { if (e.status !== "finished" || (step && e.step !== step)) return true; dropSession(e.id); markGone(e.id); return false; });
+        results.push(write(K.sessions, idx, true), saveHist());
       }
       emit("history");
       return done({ cleared: cleared }, ...results);

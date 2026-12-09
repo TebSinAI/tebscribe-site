@@ -24,7 +24,7 @@
   var CONTACT = "support@tebscribe.com";
   var SUBJECT = "USMLE practice feedback";
   // Keep in step with SHELL in ../sw.js (tests/feedback.test.mjs checks it).
-  var APP_VERSION = "tbq-shell-v15";
+  var APP_VERSION = "tbq-shell-v16";
   var MAX = 1500;
   var EXAMS = [["step1", "Step 1"], ["step2ck", "Step 2 CK"], ["step3", "Step 3"], ["several", "More than one"], ["other", "Other"]];
   var NEEDS = [

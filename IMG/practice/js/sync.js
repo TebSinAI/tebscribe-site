@@ -152,6 +152,7 @@
       try {
         if (deps.store.listSessions().length) return false;
         var d = deps.store.exportAll().data || {};
+        if (d.deleted && Object.keys(d.deleted.sessions || {}).length) return false;   // deletions here must merge, not be replaced
         return !Object.keys(d.history || {}).length && !(d.custom || []).length;
       } catch (e) { return false; }
     }
