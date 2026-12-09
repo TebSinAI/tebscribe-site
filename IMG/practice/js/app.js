@@ -33,6 +33,7 @@
  * Routes (hash): #/home (default) #/build #/exam/<sessionId> #/results/<sessionId>
  *   #/review/<sessionId>/<index> #/question/<questionId> #/stats #/plan #/browse #/settings #/help
  *   #/start/<step>  (starts a 10-question test for that exam; linked from the exam pages step-1/ step-2-ck/ step-3/)
+ *   #/sync  where the emailed sign-in link lands (js/sync.js; the one-time token is removed from the address at once)
  *   #/feedback  "Tell us what you need": optional feedback sent by the learner's own email app (js/feedback.js). The header
  *               link [data-tbq-feedback] "Feedback" (accessible name "Give feedback") shows from 860 px up; narrower screens reach it from Help and Home.
  *   #/messages  (replies to the learner's question reports; js/report-ui.js. The header link [data-tbq-messages] starts
@@ -110,6 +111,7 @@
     memorize: { title: "How to memorize for the USMLE", nav: "help" },
     start: { title: "Starting a test" },
     save: { title: "Save your progress", nav: "settings" },
+    sync: { title: "Sync", nav: "settings" },
     install: { title: "Add to home screen", nav: "settings" },
     more: { title: "Apps by Dr. C", nav: "more" }
   };

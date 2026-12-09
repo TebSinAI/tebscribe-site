@@ -30,7 +30,7 @@
   var T = (window.TBQ = window.TBQ || {}), ui = T.ui, S = T.store;
   // The one sentence about usage counts (js/analytics.js), used in Settings and Help. Keep it in step with index.html and the exam pages.
   // The one sentence about the optional email sign-up (js/signup.js), used in Settings and Help.
-  var SIGNUP_NOTE = "If you choose to sign up for updates, your email address is sent to TebScribe's mailing list; nothing else from the app is attached to it.";
+  var SIGNUP_NOTE = "If you choose to sign up for updates, your email address is sent to TebScribe's mailing list; nothing else from the app is attached to it. Only if you turn on sync across devices, a copy of your practice data is kept on TebScribe's server, encrypted and tied to your email address, until you delete it.";
   var USAGE_NOTE = "Only if you accepted analytics on the site's cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions, and the choices ticked on the feedback form), with no notes, written text or personal details.";
   // "Tell us what you need" (js/feedback.js, #/feedback): a quiet one-line link, or nothing if that script did not load.
   function fbLine(lead, placement) { return T.feedback && typeof T.feedback.line === "function" ? T.feedback.line(lead, placement) : null; }
