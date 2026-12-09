@@ -34,7 +34,7 @@
 
   var API = "https://tebiq.com/api/pulse/sync";
   var SOURCE = "img-practice";
-  var KEY = "tbq.v1.sync", LIVE_KEY = "tbq.v1.syncLive";
+  var KEY = "tbq.v1.sync", LIVE_KEY = "tbq.v1.syncLive", UI_KEY = "tbq.v1.ui";
   var LIVE_TTL = 6 * 3600 * 1000, MAX_ROUNDS = 4;
   // Recorded word for word as the learner's consent (tebiq.com, IMG_PRACTICE_DISCLOSURE). Change both together.
   var DISCLOSURE = "No ads. We never sell your data. We use your email to sign you in on your devices and to tell you about new tebScribe products and features. Unsubscribe anytime.";
@@ -160,10 +160,15 @@
     function apply(data) {
       if (!isObj(data)) return false;
       applying = true;
+      // A replacing import clears every tbq.v1.* key on the device, this sign-in included: put ours back.
+      var mine = [KEY, LIVE_KEY, UI_KEY].map(function (k) { var v = null; try { v = deps.storage.getItem(k); } catch (e) {} return [k, v]; });
       try {
         var r = deps.store.importAll(data, { merge: !deviceEmpty() });
         return !!(r && r.ok !== false);
-      } catch (e) { return false; } finally { applying = false; }
+      } catch (e) { return false; } finally {
+        mine.forEach(function (kv) { try { if (typeof kv[1] === "string" && deps.storage.getItem(kv[0]) == null) deps.storage.setItem(kv[0], kv[1]); } catch (e) {} });
+        applying = false;
+      }
     }
 
     function fail(r) {

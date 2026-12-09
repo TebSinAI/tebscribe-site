@@ -51,7 +51,7 @@ function server(opt = {}) {
 }
 function memory() { const m = new Map(); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k), _m: m }; }
 /* a small stand-in for store.js: sessions by id, history by question id (merge = union) */
-function fakeStore(seed = {}) {
+function fakeStore(seed = {}, storage) {
   const st = { sessions: { ...(seed.sessions || {}) }, history: { ...(seed.history || {}) }, settings: seed.settings || { theme: "light" }, imports: [] };
   return {
     _st: st,
@@ -60,7 +60,8 @@ function fakeStore(seed = {}) {
     importAll: (obj, o) => {
       if (!obj || obj.format !== "tbq-backup") return { ok: false };
       st.imports.push(!!(o && o.merge));
-      if (!(o && o.merge)) { st.sessions = {}; st.history = {}; st.settings = obj.data.settings; }
+      // like store.js: a replacing import first clears every tbq.v1.* key on the device
+      if (!(o && o.merge)) { st.sessions = {}; st.history = {}; st.settings = obj.data.settings; if (storage) for (const k of [...storage._m.keys()]) if (k.startsWith("tbq.v1.")) storage.removeItem(k); }
       for (const s of obj.data.sessions) st.sessions[s.id] = st.sessions[s.id] || s;
       Object.assign(st.history, obj.data.history);
       return { ok: true };
@@ -68,7 +69,7 @@ function fakeStore(seed = {}) {
   };
 }
 function device(srv, seed) {
-  const storage = memory(), store = fakeStore(seed);
+  const storage = memory(), store = fakeStore(seed, storage);
   let t = 1000, on = true;
   const eng = Y.createEngine({ fetch: srv.fetch, storage, store, now: () => (t += 1000), online: () => on });
   return { eng, storage, store, offline: (v) => { on = !v; }, tick: (ms) => { t += ms; } };
@@ -153,6 +154,18 @@ test("first device saves; a new empty device loads the copy whole; a used device
   assert.deepEqual(Object.keys(a.store._st.sessions).sort(), ["s1", "s9"]);
 });
 
+test("a new empty device stays signed in after it loads the copy", async () => {
+  const srv = server(), a = device(srv, { history: { q1: { n: 1 } } }), b = device(srv);
+  await a.eng.signIn(srv.token("doc@example.com")); await a.eng.sync();
+  b.storage.setItem("tbq.v1.ui", JSON.stringify({ theme: "dark" }));
+  await b.eng.signIn(srv.token("doc@example.com"));
+  assert.equal((await b.eng.sync()).ok, true);
+  assert.deepEqual(b.store._st.imports, [false], "loaded whole");
+  assert.notEqual(b.eng.state(), null, "the replacing import must not take the sign-in with it");
+  assert.equal(b.eng.live(), true);
+  assert.equal(JSON.parse(b.storage.getItem("tbq.v1.ui")).theme, "dark");
+  assert.equal((await b.eng.sync()).ok, true, "and the next sync still works");
+});
 test("nothing changed: one read, no write", async () => {
   const srv = server(), a = device(srv, { sessions: { s1: { id: "s1" } } });
   await signIn(a, srv); await a.eng.sync();
