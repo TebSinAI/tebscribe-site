@@ -377,16 +377,21 @@
         h("div.tbq-row", null, go, link("Build your own test", "#/build", "secondary")),
         h("section.tbq-stack--sm.tbqv-waysec", { "aria-labelledby": "tbqv-ways0" }, h("h2#tbqv-ways0", null, "How do you want to practice?"), ways0),
         small("The first test is untimed and shows the explanation after each answer. No account is needed. " + bankLine()),
-        h("h2", null, "How to use this"),
+        storageBanner());
+      /* "How to use this" sits beside the start card on wide screens (the intro's side column), under it on phones */
+      var how0 = h("section.tbq-card.tbq-card--flat.tbq-stack--sm.tbqv-how", { "aria-labelledby": "tbqv-how0" },
+        h("h2#tbqv-how0", null, "How to use this"),
         h("ol.tbqv-steps", null,
           h("li", null, h("strong", null, "Answer a short mixed block on most days. "), "Ten or twenty questions is enough. Mixing systems works better than finishing one system at a time."),
           h("li", null, h("strong", null, "Read every explanation. "), "Also for the questions you got right. Mark how sure you were, so the app can show you where you are certain but wrong."),
-          h("li", null, h("strong", null, "Come back for the reviews that are due. "), "Missed questions return the next day, and correct ones return after longer and longer gaps.")),
-        storageBanner());
+          h("li", null, h("strong", null, "Come back for the reviews that are due. "), "Missed questions return the next day, and correct ones return after longer and longer gaps.")));
       drawWays0();
       var body = ctx.intro || page(root, "narrow");
       var lede = body.querySelector(".tbq-lede");
-      if (lede && lede.parentNode === body) body.insertBefore(cta, lede.nextSibling); else body.appendChild(cta);
+      if (lede) lede.parentNode.insertBefore(cta, lede.nextSibling); else body.appendChild(cta);
+      /* side column of the static intro (wide screens): how to use it, then save and install */
+      var side = body.querySelector(".tbq-intro__side") || body;
+      if (side === body) body.appendChild(how0); else side.insertBefore(how0, side.firstChild);
       if (ctx.intro) root.appendChild(ctx.intro); else body.insertBefore(h("h1.tbq-h1", null, "Free USMLE practice questions for IMGs"), body.firstChild);
       /* the static intro carries the "All we ask" line with the feedback link; without it, add one */
       var fb0 = ctx.intro && ctx.intro.querySelector('a[href="#/feedback"]') ? null : fbLine("Free, with no sign-up. All we ask is honest feedback.", "home");
@@ -395,19 +400,23 @@
       /* "Save your progress" and "Add to home screen" (js/grow.js); older builds fall back to the email card */
       var mail0 = T.grow ? T.grow.saveCard({ compact: true }) : T.signup ? T.signup.homeCard() : null;
       var inst0 = T.grow ? T.grow.installCard() : null;
-      if (mail0) body.appendChild(mail0);
-      if (inst0) body.appendChild(inst0);
-      return function () { cta.remove(); if (fb0) fb0.remove(); if (mail0) mail0.remove(); if (inst0) inst0.remove(); };
+      /* wide screens: save and install side by side under the start card; phones: stacked */
+      var grow0 = (mail0 || inst0) ? h("div.tbqv-grow0", null, mail0, inst0) : null;
+      if (grow0) cta.parentNode.insertBefore(grow0, cta.nextSibling);
+      return function () { cta.remove(); how0.remove(); if (grow0) grow0.remove(); if (fb0) fb0.remove(); if (mail0) mail0.remove(); if (inst0) inst0.remove(); };
     }
 
     /* returning learner */
-    var pg = page(root), ps = S.planStatus(), active = S.activeSession(), sb = storageBanner();
-    pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Your practice"), p("Everything here is saved on this device only.", "tbq-muted"),
+    var pg0 = page(root, "wide"), ps = S.planStatus(), active = S.activeSession(), sb = storageBanner();
+    /* wide screens: a rail (resume, today, save, install) beside the practice choices; phones: one column, same order */
+    var rail = h("div.tbqv-home__rail.tbq-stack--lg"), pg = h("div.tbqv-home__main.tbq-stack--lg");
+    pg0.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Your practice"), p("Everything here is saved on this device only.", "tbq-muted"),
       fbLine("Free, with no sign-up. All we ask is honest feedback: what works, what doesn't and what you need next.", "home")));
-    if (sb) pg.appendChild(sb);
+    if (sb) pg0.appendChild(sb);
+    pg0.appendChild(h("div.tbqv-home", null, rail, pg));
     if (active) {
       var answered = Object.keys(active.items || {}).filter(function (k) { var it = active.items[k]; return it && it.selected && (active.mode !== "tutor" || it.submitted); }).length;  /* tutor: only submitted answers count, as in the store */
-      pg.appendChild(h("section.tbq-card.tbq-stack.tbqv-resume", null, h("h2.tbq-card__title", null, "Pick up where you stopped"),
+      rail.appendChild(h("section.tbq-card.tbq-stack.tbqv-resume", null, h("h2.tbq-card__title", null, "Pick up where you stopped"),
         h("p", null, h("strong", null, active.label || "Test"), resumeMeta(active, answered)),
         h("div.tbq-row", null, link("Resume test", "#/exam/" + active.id, "primary", "play"))));
     }
@@ -433,11 +442,11 @@
     var dueWhere = ps.dueScope ? " for " + S.label("step", ps.dueScope) + " (the exam in your study plan)" : stepIds().length > 1 ? ", counting all exams" : "";
     todayCard.appendChild(h("p.tbq-small.tbq-muted", null, plural(ps.dueToday, "review") + " due today" + dueWhere + ". " + (ps.message || "")));
     todayCard.appendChild(actRow);
-    pg.appendChild(todayCard);
+    rail.appendChild(todayCard);
     /* "Save your progress" and "Add to home screen" (js/grow.js), right under Today */
     var save1 = T.grow ? T.grow.saveCard() : null, inst1 = T.grow ? T.grow.installCard() : null;
-    if (save1) pg.appendChild(save1);
-    if (inst1) pg.appendChild(inst1);
+    if (save1) rail.appendChild(save1);
+    if (inst1) rail.appendChild(inst1);
 
     /* how do you want to practice? (the five ways in) + quick starts, both for the exam chosen here */
     var waysEl = h("div"), quickBox = h("div"), quick = h("section.tbq-stack", null, h("h2.tbq-h2", null, "Quick start"));
@@ -479,7 +488,7 @@
     /* optional email updates (js/signup.js): last on the page, only after a first finished test, hidden for good after Subscribe or "Not now" */
     var mail = !T.grow && T.signup ? T.signup.homeCard() : null;
     if (mail) pg.appendChild(mail);
-    pg.appendChild(h("p.tbq-small.tbqv-more", null, h("a", { href: "#/more" }, "Apps by Dr. C"), " · ", h("a", { href: "#/install" }, "Add to home screen")));
+    rail.appendChild(h("p.tbq-small.tbqv-more", null, h("a", { href: "#/more" }, "Apps by Dr. C"), " · ", h("a", { href: "#/install" }, "Add to home screen")));
   }
 
   /* ───────────── build (new test) ───────────── */
