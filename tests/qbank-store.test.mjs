@@ -791,6 +791,79 @@ test("import with merge unions history instead of replacing it", async () => {
   assert.equal(two.store.importAll(one.store.exportAll(), { merge: true }).imported.sessions, 0, "importing the same backup twice adds nothing");
   assert.equal(two.store.getHistory(a.session.qids[0]).n, 2);
 });
+// Two devices that sync: each change is sent to the other with a merging import, in both directions.
+const syncPair = (x, y) => { assert.equal(y.store.importAll(x.store.exportAll(), { merge: true }).ok, true); assert.equal(x.store.importAll(y.store.exportAll(), { merge: true }).ok, true); };
+test("merge: the newest change to a note or mark wins, removals included", async () => {
+  const one = await fresh(), two = await fresh();
+  one.store.setQuestionNote("fx-a-000", "first wording"); one.store.setQuestionFlag("fx-a-001", true); one.store.setQuestionNote("fx-a-002", "delete me");
+  syncPair(one, two);
+  assert.equal(two.store.getHistory("fx-a-000").note, "first wording"); assert.equal(two.store.questionStatus("fx-a-001").flagged, true);
+  // an edit, an unmark and a deleted note on device 1 reach device 2
+  one.clock.addMs(5000); two.clock.addMs(5000);
+  one.store.setQuestionNote("fx-a-000", "edited wording"); one.store.setQuestionFlag("fx-a-001", false); one.store.setQuestionNote("fx-a-002", "");
+  syncPair(one, two);
+  for (const d of [one, two]) {
+    assert.equal(d.store.getHistory("fx-a-000").note, "edited wording");
+    assert.equal(d.store.questionStatus("fx-a-001").flagged, false, "the unmark is not undone by the other device");
+    assert.equal(d.store.questionStatus("fx-a-002").note, "", "the deleted note does not come back");
+  }
+  // both devices write a different note on the same question: the later one wins on both
+  one.clock.addMs(1000); one.store.setQuestionNote("fx-a-003", "written first");
+  two.clock.addMs(9000); two.store.setQuestionNote("fx-a-003", "written later");
+  syncPair(one, two); syncPair(two, one);
+  for (const d of [one, two]) assert.equal(d.store.getHistory("fx-a-003").note, "written later");
+  // marking again after an unmark wins again
+  two.clock.addMs(1000); two.store.setQuestionFlag("fx-a-001", true);
+  syncPair(two, one);
+  assert.equal(one.store.questionStatus("fx-a-001").flagged, true);
+  // the change times survive a reload and a replacing import
+  const again = await reopen(one);
+  assert.equal(again.store.exportAll().data.history["fx-a-001"].flagAt, two.clock.now());
+  const three = await fresh();
+  assert.equal(three.store.importAll(one.store.exportAll()).ok, true);
+  assert.equal(three.store.exportAll().data.history["fx-a-002"].noteAt > 0, true, "a removal is remembered");
+  assert.equal(three.store.notes().some((n) => n.qid === "fx-a-002"), false);
+});
+test("merge: data saved before change times existed merges the old way, and a timed change beats it", async () => {
+  const one = await fresh(), two = await fresh();
+  const old = { format: "tbq-backup", version: 1, data: { history: { "fx-a-000": { attempts: [], n: 0, flag: true, note: "old note" } }, sessions: [] } };
+  assert.equal(one.store.importAll(old).ok, true); assert.equal(two.store.importAll(old).ok, true);
+  two.store.importAll({ format: "tbq-backup", version: 1, data: { history: { "fx-a-001": { attempts: [], n: 0, flag: true } }, sessions: [] } }, { merge: true });
+  syncPair(one, two);
+  assert.equal(one.store.questionStatus("fx-a-001").flagged, true, "either mark, as before");
+  assert.equal(one.store.getHistory("fx-a-000").note, "old note");
+  one.clock.addMs(1000); one.store.setQuestionFlag("fx-a-000", false); one.store.setQuestionNote("fx-a-000", "");
+  syncPair(one, two);
+  assert.equal(two.store.getHistory("fx-a-000"), null, "the timed removal wins over the untimed copy");
+});
+test("merge: a history reset and a deleted test carry across and stay gone", async () => {
+  const one = await fresh(), two = await fresh();
+  const a = run(one.store, { fileId: "s1-a.json", count: 4, order: "bank", mode: "timed" }, () => false);
+  one.store.setQuestionNote(a.session.qids[0], "keep me");
+  syncPair(one, two);
+  assert.equal(two.store.getHistory(a.session.qids[0]).n, 1); assert.equal(two.store.listSessions().length, 1);
+  one.clock.addMs(60000); two.clock.addMs(60000);
+  assert.equal(one.store.resetHistory({ sessions: true }).cleared, 4);
+  syncPair(one, two);
+  for (const d of [one, two]) {
+    assert.equal(d.store.stats().firstAttempt.n, 0, "the reset reached the other device and was not undone");
+    assert.equal(d.store.listSessions().length, 0, "the deleted test is gone on both");
+    assert.equal(d.store.getHistory(a.session.qids[0]).note, "keep me", "notes survive a reset unless asked");
+    assert.equal(d.store.getHistory(a.session.qids[0]).n, 0);
+  }
+  // an answer given after the reset, on the other device, is kept and counts as a first attempt
+  two.clock.addMs(60000);
+  run(two.store, { fileId: "s1-a.json", count: 1, order: "bank", mode: "timed" }, () => true);
+  syncPair(two, one);
+  assert.equal(one.store.getHistory(a.session.qids[0]).firstAttemptCorrect, true); assert.equal(one.store.getHistory(a.session.qids[0]).n, 1);
+  assert.equal(one.store.listSessions().length, 1);
+  // deleting one test
+  const sid = one.store.listSessions()[0].id;
+  assert.equal(one.store.deleteSession(sid).ok, true);
+  syncPair(one, two);
+  assert.equal(two.store.listSessions().length, 0); assert.equal(one.store.listSessions().length, 0);
+  assert.equal(Object.keys(one.store.exportAll().data.deleted.sessions).length, 2);
+});
 test("resetHistory is granular and keeps notes unless asked", async () => {
   const { store } = await fresh();
   run(store, { count: 30, mode: "timed" }, (q, i) => i % 2 === 0);
