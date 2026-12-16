@@ -4,7 +4,8 @@
  *
  * Include (self-hosted, one line per page, BEFORE tb-consent.js so the page's content group is known):
  *   <script defer src="/tb-track.js?v=1"></script>
- * NOT on /IMG/practice/index.html: the practice app has its own allowlisted events (IMG/practice/js/analytics.js)
+ * NOT on /IMG/practice/index.html or /surgery/index.html: the practice apps have their own allowlisted events
+ * (IMG/practice/js/analytics.js, surgery/js/analytics.js)
  * and its page states exactly what it sends. NEVER on tebchart.com's static pages (script-free by ruling).
  *
  * RULES
@@ -51,6 +52,7 @@
     var p = String(path || "/").toLowerCase();
     if (p === "/" || p === "/index.html" || p === "/classic.html" || p.indexOf("/3d/") === 0) return "home";
     if (p.indexOf("/img/practice") === 0) return "usmle_practice";
+    if (p === "/surgery" || p.indexOf("/surgery/") === 0) return "absite_practice";
     if (p.indexOf("/img/interview") === 0) return "img_interview";
     if (p.indexOf("/img/") === 0 || p === "/img") return "img";
     if (p.indexOf("/apps/tebdictate") === 0 || p.indexOf("/free-dictation") === 0) return "tebdictate";
@@ -77,7 +79,7 @@
     }
     if (host && host !== "tebscribe.com") return "";
     var g = group(path);
-    return /^(teb[a-z]+|bellody|usmle_practice|img_interview)$/.test(g) && g !== here ? g : "";
+    return /^(teb[a-z]+|bellody|usmle_practice|absite_practice|img_interview)$/.test(g) && g !== here ? g : "";
   }
   /* what may be sent about a link's address */
   function linkInfo(href, loc) {

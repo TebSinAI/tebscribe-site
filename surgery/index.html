@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-tb-nav-pad-off>
+<head>
+<script>
+/* Campaign tags from the landing URL, kept for this tab only (sessionStorage "tb_utm"),
+   same as the rest of the site. Values cut to 64 chars. */
+(function () {
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], u = {}, found = false;
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = (q.get(k) || "").trim().slice(0, 64); if (v) { u[k] = v; found = true; } });
+  } catch (e) {}
+  try {
+    if (found) sessionStorage.setItem("tb_utm", JSON.stringify(u));
+    else {
+      var saved = JSON.parse(sessionStorage.getItem("tb_utm") || "{}") || {};
+      KEYS.forEach(function (k) { if (typeof saved[k] === "string" && saved[k]) u[k] = saved[k].slice(0, 64); });
+    }
+  } catch (e) {}
+  window.tbUtm = u;
+})();
+</script>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Free ABSITE Practice Questions for Surgery Residents | TebScribe</title>
+<meta name="description" content="Free ABSITE practice questions and study guides for general surgery residents. Start now, no sign-up. Not affiliated with the American Board of Surgery." />
+<link rel="canonical" href="https://tebscribe.com/surgery/" />
+<meta property="og:title" content="Free ABSITE Practice Questions for Surgery Residents | TebScribe" />
+<meta property="og:description" content="Start practicing now: timed and tutor-mode tests with an explanation for every choice, plus a study guide for each subject. No sign-up, no account, no cost. All we ask is honest feedback. Not affiliated with the American Board of Surgery." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tebscribe.com/surgery/" />
+<meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#06070C" />
+<meta name="color-scheme" content="dark light" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="ABSITE Practice" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ABSITE Practice by TebScribe","alternateName":"ABSITE Practice","url":"https://tebscribe.com/surgery/","description":"Free practice questions and study guides for the ABSITE (American Board of Surgery In-Training Examination), for general surgery residents. Original questions drafted with AI assistance; not yet reviewed by a surgeon. Runs in the browser with no account. For study practice only. ABSITE is a registered trademark of the American Board of Surgery, Inc., which is not affiliated with and does not sponsor or endorse this site.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"student","audienceType":"General surgery residents"},"isPartOf":{"@type":"WebSite","name":"TebScribe","url":"https://tebscribe.com/"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"}}</script>
+<script src="/tb-nav.js?v=2"></script>
+<script defer src="/tb-consent.js?v=4" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-beacon.js" data-property="tebscribe"></script>
+<link rel="stylesheet" href="practice.css?v=9" />
+<link rel="stylesheet" href="exam.css?v=7" />
+<link rel="stylesheet" href="sim.css?v=3" />
+<link rel="stylesheet" href="views.css?v=11" />
+<link rel="stylesheet" href="report.css?v=1" />
+<link rel="stylesheet" href="learn.css?v=3" />
+<link rel="stylesheet" href="guides.css?v=1" />
+</head>
+<body>
+<a class="tbq-skip" href="#tbq-app">Skip to the practice app</a>
+
+<main id="tbq-app" tabindex="-1">
+ <!-- Static intro: what a reader or a search engine gets without JavaScript.
+      app.js lifts this element out and hands it to views as ctx.intro. -->
+ <section id="tbq-intro" class="tbq-intro">
+  <div class="tbq-intro__hero">
+  <div class="tbq-intro__main">
+  <p class="tbq-crumb"><span class="tbq-crumb__back"><a href="/">&larr; TebScribe</a> · </span><a href="#/guides">Study guides by subject</a></p>
+  <h1>Free ABSITE practice for general surgery residents</h1>
+  <p class="tbq-lede"><strong class="tbq-start">Start now. No sign-up, no ads, no cost.</strong> Original practice questions for the American Board of Surgery In-Training Examination, with exam-style timing, an explanation for every choice, memory aids and a study guide for each subject. Add it to your phone&#39;s home screen and it works offline, between cases or on call.</p>
+  </div>
+  <div class="tbq-intro__side">
+  <p class="tbq-ask">All we ask is honest feedback: tell us what works, what doesn't and what you need next. <a href="#/feedback">Tell us what you need</a>.</p>
+
+  <noscript>
+   <p class="tbq-banner tbq-banner--warning">This practice tool needs JavaScript to run tests and save your progress. Turn JavaScript on in your browser and reload this page. To send us feedback, email <a href="mailto:support@tebscribe.com?subject=ABSITE%20practice%20feedback">support@tebscribe.com</a>.</p>
+  </noscript>
+  </div>
+  </div>
+
+  <div class="tbq-intro__more">
+  <section class="tbq-intro__part" aria-labelledby="how-made">
+  <h2 id="how-made">Who it is for, and how it was made</h2>
+  <p>For U.S. general surgery residents, PGY-1 to PGY-5, preparing for the ABSITE: the American Board of Surgery In-Training Examination, which residents take at their own program each year, usually in late January.</p>
+  <p>All questions are original. They were drafted with AI assistance. No surgeon or other physician has reviewed them yet, so each question says &ldquo;Draft: awaiting physician review&rdquo;. Questions will be marked when a surgeon reviews them. Drafts can contain mistakes: check anything that looks wrong against a current reference, and report it.</p>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="whats-in">
+  <h2 id="whats-in">What is in it</h2>
+  <ul>
+   <li><strong>One exam: the ABSITE.</strong> Questions are sorted into surgical subjects grouped from the published ABSITE content outline, from fluids and electrolytes to trauma, vascular and the abdomen. About 80% of the real exam is clinical management and 20% is applied science; each question here is labelled as applied science or as a kind of clinical decision.</li>
+   <li><strong>Study guides.</strong> One for each subject: must-know facts, memory aids, compare tables, decision pathways and common traps. <a href="#/guides">Open the study guides</a>.</li>
+   <li><strong>Build your own test.</strong> Choose the subjects and question types, the number of questions, when to see the explanations, and whether a timer runs.</li>
+   <li><strong>An exam simulation.</strong> Timed blocks that follow the ABSITE format (two 2.5-hour sessions, with no going back to the first one), for as many questions as the bank has. It is TebScribe&#39;s own practice screen, not the official software.</li>
+   <li><strong>An explanation for every question.</strong> Why the answer is right, why each other choice is wrong, the high-yield points and what to review next.</li>
+   <li><strong>Your own performance view.</strong> Accuracy by subject and question type, shown as a range, plus a study plan built from your exam date, the reviews that are due and the questions you missed.</li>
+   <li><strong>Saved in this browser only.</strong> No account and no sign-up. Your answers and notes stay on this device, and you can export a backup file, move it to another device or delete everything at any time. Only if you accepted analytics on the site&#39;s cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions, and the choices ticked on the feedback form), with no notes, written text or personal details. No ads, and we never sell your data.</li>
+   <li><strong>Install it like an app.</strong> Add it to your phone&#39;s home screen from the browser (<a href="#/install">how</a>). No app store and no download fee.</li>
+   <li><strong>Works offline after the first visit.</strong> In browsers that support it, once the page has fully loaded you can keep practicing without a connection. It does not work in private windows.</li>
+  </ul>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="whats-not">
+  <h2 id="whats-not">What it is not</h2>
+  <ul>
+   <li><strong>Not official.</strong> ABSITE&reg; is a registered trademark of the American Board of Surgery, Inc., which is not affiliated with and does not sponsor or endorse this site.</li>
+   <li><strong>Not real exam questions.</strong> Nothing here is copied or recalled from an actual examination.</li>
+   <li><strong>Not physician-reviewed yet.</strong> The questions are AI-assisted drafts (see above). Check anything that looks wrong against a current reference, and report it.</li>
+   <li><strong>Not a score predictor.</strong> The tool does not estimate your ABSITE percent correct or standard score.</li>
+   <li><strong>Not a way to register.</strong> Residents take the ABSITE through their program; you cannot register for it individually. <a href="https://www.absurgery.org/get-certified/for-programs/in-training-exams/" rel="noopener">About the exam, from the American Board of Surgery</a>.</li>
+   <li><strong>Not medical advice.</strong> It is for study practice only and must not be used to make decisions about patient care.</li>
+  </ul>
+  </section>
+  </div>
+ </section>
+</main>
+
+<div id="tbq-status" class="tbq-vh" role="status" aria-live="polite"></div>
+<div id="tbq-overlays"></div>
+
+<footer class="tbq-foot"><p>ABSITE Practice by TebScribe is for study only and is not medical advice. ABSITE&reg; is a registered trademark of the American Board of Surgery, Inc., which is not affiliated with and does not sponsor or endorse this site. <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+
+<script defer src="js/store.js?v=10"></script>
+<script defer src="js/report.js?v=1"></script>
+<script defer src="js/analytics.js?v=9"></script>
+<script defer src="js/app.js?v=12"></script>
+<script defer src="js/grow.js?v=4"></script>
+<script defer src="js/exam.js?v=10"></script>
+<script defer src="js/sim.js?v=3"></script>
+<script defer src="js/views.js?v=14"></script>
+<script defer src="js/report-ui.js?v=3"></script>
+<script defer src="js/learn.js?v=3"></script>
+<script defer src="js/guides.js?v=1"></script>
+<script defer src="js/memorize.js?v=2"></script>
+<script defer src="js/feedback.js?v=7"></script>
+</body>
+</html>

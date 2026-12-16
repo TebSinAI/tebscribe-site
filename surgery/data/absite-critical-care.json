@@ -1,0 +1,979 @@
+[
+  {
+    "id": "ab-icu-001",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "applied-science",
+    "topic": "Hemodynamic profile of septic shock",
+    "difficulty": 1,
+    "tags": ["shock", "pulmonary-artery-catheter", "hemodynamics"],
+    "stem": "A 66-year-old man is in the surgical intensive care unit 3 days after a sigmoid colectomy with primary anastomosis. Over 6 hours he has become confused and hypotensive. Temperature is 39.1 C (102.4 F), pulse is 122/min and regular, and blood pressure is 82/38 mm Hg. His extremities are warm and flushed with brisk capillary refill. The abdomen is distended and diffusely tender. A pulmonary artery catheter placed for monitoring gives the values shown.",
+    "table": {
+      "caption": "Pulmonary artery catheter measurements",
+      "headers": ["Measurement", "Result", "Reference"],
+      "rows": [
+        ["Central venous pressure", "3 mm Hg", "2-8 mm Hg"],
+        ["Pulmonary capillary wedge pressure", "6 mm Hg", "6-12 mm Hg"],
+        ["Cardiac index", "5.1 L/min/m2", "2.5-4.0 L/min/m2"],
+        ["Systemic vascular resistance", "460 dyn-s/cm5", "800-1200 dyn-s/cm5"],
+        ["Mixed venous oxygen saturation", "83%", "65-75%"]
+      ]
+    },
+    "lead": "Which of the following types of shock best explains these findings?",
+    "choices": [
+      { "id": "A", "text": "Cardiogenic shock" },
+      { "id": "B", "text": "Hypovolemic shock" },
+      { "id": "C", "text": "Neurogenic shock" },
+      { "id": "D", "text": "Obstructive shock" },
+      { "id": "E", "text": "Septic shock" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Recognise the hemodynamic signature of early septic (distributive) shock on a pulmonary artery catheter: low resistance, high output, low-normal filling pressures and a high mixed venous saturation.",
+      "correct": "Fever, warm flushed extremities and a tender abdomen 3 days after a colonic anastomosis point to an anastomotic leak with sepsis. The catheter confirms a distributive state: systemic vascular resistance is very low, the heart compensates with a high cardiac index, filling pressures are low to normal because of venodilation and capillary leak, and the mixed venous saturation is high because tissues extract oxygen poorly and blood is shunted past capillary beds.",
+      "distractors": {
+        "A": "Cardiogenic shock is pump failure: low cardiac index, high wedge pressure, high systemic vascular resistance and a low mixed venous saturation. It would fit a patient with a large myocardial infarction and cool, clammy extremities.",
+        "B": "Hypovolemic shock also has low filling pressures, but cardiac index is low, resistance is high from vasoconstriction and mixed venous saturation is low. It would fit postoperative bleeding with cool, pale extremities.",
+        "C": "Neurogenic shock lowers resistance through loss of sympathetic tone, but it follows a cervical or high thoracic cord injury and typically shows bradycardia with a low or normal cardiac output, not fever and a hyperdynamic heart.",
+        "D": "Obstructive shock (tamponade, massive pulmonary embolism, tension pneumothorax) gives a high central venous pressure, low cardiac index and high resistance. Tamponade adds equalised diastolic pressures."
+      },
+      "pearl": "High cardiac output with low resistance and a high mixed venous saturation is distributive shock; in a febrile postoperative patient that means sepsis until proven otherwise.",
+      "highYield": [
+        "Septic shock: low SVR, high cardiac index, low-normal CVP and wedge, high SvO2.",
+        "Cardiogenic shock: low cardiac index, high wedge, high SVR, low SvO2.",
+        "Hypovolemic shock: low CVP and wedge, low cardiac index, high SVR, low SvO2.",
+        "Neurogenic shock: low SVR with bradycardia and warm skin after a cord injury at T6 or above.",
+        "Hypotension and fever a few days after a bowel anastomosis -> think anastomotic leak."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Septic shock is a fire hydrant knocked wide open",
+        "meaning": "The pipes are wide open (low resistance), the pump races to keep up (high output), the tank gauge reads low (low filling pressures) and the water comes back unused (high mixed venous saturation)."
+      }
+    },
+    "refs": ["Review: types of shock and their pulmonary artery catheter profiles"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-002",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "applied-science",
+    "topic": "Determinants of arterial oxygen content",
+    "difficulty": 3,
+    "tags": ["oxygen-delivery", "physiology", "transfusion"],
+    "stem": "A 58-year-old woman is mechanically ventilated in the intensive care unit 2 days after an emergency splenectomy and distal pancreatectomy for trauma. She is sedated and hemodynamically stable with a cardiac index of 3.4 L/min/m2. Ventilator settings include an FiO2 of 0.40 and PEEP of 5 cm H2O. Arterial blood gas analysis shows pH 7.39, PaCO2 40 mm Hg, PaO2 110 mm Hg and an oxygen saturation of 99%. Hemoglobin is 7.0 g/dL (70 g/L). The team is discussing how each possible intervention would change the amount of oxygen carried in each deciliter of her arterial blood.",
+    "lead": "Which of the following interventions would produce the largest increase in this patient's arterial oxygen content?",
+    "choices": [
+      { "id": "A", "text": "Dobutamine infusion" },
+      { "id": "B", "text": "Increase in FiO2 to 1.0" },
+      { "id": "C", "text": "Increase in PEEP to 10 cm H2O" },
+      { "id": "D", "text": "Red blood cell transfusion of 2 units" },
+      { "id": "E", "text": "Sodium bicarbonate infusion" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Apply the arterial oxygen content equation: content depends almost entirely on hemoglobin and its saturation, and dissolved oxygen contributes very little.",
+      "correct": "Arterial oxygen content = (1.34 x hemoglobin x saturation) + (0.003 x PaO2). Here it is about (1.34 x 7 x 0.99) + (0.003 x 110) = 9.6 mL/dL. Because hemoglobin is already 99% saturated, the only large lever left is hemoglobin itself: two units raise it to about 9 g/dL and content to about 12.3 mL/dL, a gain near 2.7 mL/dL. Raising PaO2 even to 400 mm Hg adds only about 1 mL/dL of dissolved oxygen.",
+      "distractors": {
+        "A": "Dobutamine raises cardiac output and so raises oxygen delivery (content x cardiac output x 10), but it does not change the oxygen content of each deciliter of blood. It would be the answer if the question asked about a low cardiac output.",
+        "B": "Hemoglobin is already fully saturated, so extra inspired oxygen only adds dissolved oxygen at 0.003 mL/dL per mm Hg. This would help far more if the saturation were 85%.",
+        "C": "PEEP recruits alveoli and improves saturation when there is shunt and hypoxemia. With a saturation of 99% there is nothing to gain, and higher PEEP may lower venous return and cardiac output.",
+        "E": "Alkalinisation shifts the oxyhemoglobin curve to the left, which increases affinity and impairs unloading at the tissues. It does not add meaningful oxygen content when saturation is already 99%."
+      },
+      "pearl": "Once hemoglobin is saturated, oxygen content rises with hemoglobin, not with PaO2: each gram of hemoglobin carries 1.34 mL of oxygen, each mm Hg of PaO2 only 0.003 mL/dL.",
+      "highYield": [
+        "CaO2 = (1.34 x Hb x SaO2) + (0.003 x PaO2); normal is about 20 mL/dL.",
+        "Oxygen delivery = cardiac output x CaO2 x 10; normal about 1000 mL/min.",
+        "Oxygen consumption is about 250 mL/min, so the normal extraction ratio is about 25% and SvO2 about 75%.",
+        "Consumption becomes supply dependent only when delivery falls below a critical level; then lactate rises.",
+        "Right shift of the oxyhemoglobin curve (acidosis, fever, high CO2, high 2,3-DPG) improves unloading."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Hemoglobin is the bus, dissolved oxygen is the pedestrians",
+        "meaning": "Almost all oxygen rides on hemoglobin (1.34 mL per gram). The dissolved fraction walks (0.003 mL/dL per mm Hg of PaO2). If the buses are full, adding buses helps; turning up inspired oxygen only adds a few walkers."
+      }
+    },
+    "refs": ["Review: oxygen content, delivery, consumption and extraction ratio"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-003",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "applied-science",
+    "topic": "Inotrope choice with beta blockade",
+    "difficulty": 2,
+    "tags": ["inotropes", "vasopressors", "pharmacology"],
+    "stem": "A 71-year-old man with ischemic cardiomyopathy who takes high-dose metoprolol at home is in the intensive care unit 6 hours after an open right hemicolectomy. He received his usual metoprolol on the morning of surgery. He is oliguric with cool extremities. Pulse is 68/min and blood pressure is 104/72 mm Hg. Pulmonary artery catheter measurements show a cardiac index of 1.7 L/min/m2, a pulmonary capillary wedge pressure of 24 mm Hg and a systemic vascular resistance of 1750 dyn-s/cm5. The team wants an agent that will increase contractility and lower afterload without relying on the beta-adrenergic receptor.",
+    "lead": "Which of the following agents best meets this goal?",
+    "choices": [
+      { "id": "A", "text": "Dobutamine" },
+      { "id": "B", "text": "Milrinone" },
+      { "id": "C", "text": "Norepinephrine" },
+      { "id": "D", "text": "Phenylephrine" },
+      { "id": "E", "text": "Vasopressin" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Match vasoactive drugs to their receptors: milrinone is a phosphodiesterase-3 inhibitor that raises cyclic AMP downstream of the beta receptor, giving inotropy and vasodilation despite beta blockade.",
+      "correct": "This is a low-output, high-filling-pressure, high-resistance (cardiogenic) state in a beta-blocked patient with an adequate blood pressure. Milrinone inhibits phosphodiesterase 3, so cyclic AMP rises in myocardium (more contractility) and in vascular smooth muscle (arterial and pulmonary vasodilation) without needing the beta receptor. Its main drawbacks are hypotension, a long half-life and accumulation in renal failure.",
+      "distractors": {
+        "A": "Dobutamine is a beta-1 agonist with some beta-2 effect and is the usual first inotrope for low output, but it competes with metoprolol at the same receptor and its effect is blunted by beta blockade.",
+        "C": "Norepinephrine is mainly an alpha-1 agonist with modest beta-1 activity. It is first line in septic shock, but here it would raise an already high afterload.",
+        "D": "Phenylephrine is a pure alpha-1 agonist. It raises resistance with no inotropy and can lower cardiac output further; it suits vasodilation with a normal heart, such as after neuraxial anesthesia.",
+        "E": "Vasopressin constricts through V1 receptors and has no inotropic effect. It is added to norepinephrine in vasodilatory shock, not used for a failing ventricle with high resistance."
+      },
+      "pearl": "Milrinone is an inodilator that bypasses the beta receptor: think of it for low output with high afterload, pulmonary hypertension or beta blockade, and expect hypotension.",
+      "highYield": [
+        "Milrinone: PDE-3 inhibitor -> more cAMP -> inotropy plus systemic and pulmonary vasodilation; renally cleared.",
+        "Dobutamine: beta-1 greater than beta-2; raises contractility and heart rate, mild fall in SVR.",
+        "Norepinephrine: alpha-1 greater than beta-1; first-line pressor in septic shock.",
+        "Phenylephrine: pure alpha-1; reflex bradycardia, no inotropy.",
+        "Vasopressin: V1 on vascular smooth muscle, V2 in the collecting duct; still works in acidosis.",
+        "Epinephrine: beta effects dominate at low dose, alpha at high dose; raises lactate and glucose."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Milrinone climbs in through the back window",
+        "meaning": "The beta receptor is the front door to cyclic AMP, and a beta blocker locks it. Milrinone skips the door and blocks the enzyme (PDE-3) that breaks cyclic AMP down, so the heart squeezes harder and the vessels relax anyway."
+      }
+    },
+    "refs": ["Review: vasopressors and inotropes, receptors and hemodynamic effects"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-004",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "management",
+    "topic": "First-line vasopressor in septic shock",
+    "difficulty": 1,
+    "tags": ["sepsis", "vasopressors", "resuscitation"],
+    "stem": "A 54-year-old woman is brought to the emergency department with 2 days of fever, right upper quadrant pain and jaundice. Temperature is 39.4 C (102.9 F), pulse is 118/min, respirations are 26/min and blood pressure is 78/42 mm Hg. Lactate is 4.6 mmol/L. Blood cultures are drawn and piperacillin-tazobactam is started within the first hour. After 30 mL/kg of balanced crystalloid her blood pressure is 80/44 mm Hg (mean 56 mm Hg) and her extremities remain warm. Ultrasonography shows a dilated common bile duct with stones, and endoscopic biliary drainage is being arranged.",
+    "lead": "Which of the following is the most appropriate vasoactive agent to start now?",
+    "choices": [
+      { "id": "A", "text": "Dobutamine" },
+      { "id": "B", "text": "Dopamine" },
+      { "id": "C", "text": "Epinephrine" },
+      { "id": "D", "text": "Norepinephrine" },
+      { "id": "E", "text": "Phenylephrine" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Know the sequence of septic shock resuscitation: early antibiotics and cultures, crystalloid, norepinephrine as the first vasopressor to a mean arterial pressure of 65 mm Hg, and source control.",
+      "correct": "She has septic shock from cholangitis: hypotension that persists after an adequate crystalloid bolus with a raised lactate. Norepinephrine is the first-line vasopressor (Surviving Sepsis Campaign 2021) because its alpha-1 effect restores vascular tone while modest beta-1 activity preserves cardiac output, with fewer arrhythmias than dopamine. It is titrated to a mean arterial pressure of 65 mm Hg and should not delay biliary drainage, which is the definitive treatment.",
+      "distractors": {
+        "A": "Dobutamine is an inotrope that can lower blood pressure through beta-2 vasodilation. It is added when cardiac output stays low despite adequate volume and pressure, not used first in vasodilatory shock.",
+        "B": "Dopamine causes more tachyarrhythmias than norepinephrine and is no longer a first choice. Low-dose 'renal' dopamine does not protect the kidney.",
+        "C": "Epinephrine is a later-line agent in septic shock, added when norepinephrine and vasopressin are inadequate. It is first line in anaphylaxis.",
+        "E": "Phenylephrine is a pure alpha-1 agonist with no inotropic support and may reduce cardiac output. It is a fallback when norepinephrine causes a serious tachyarrhythmia, not a first choice."
+      },
+      "pearl": "Septic shock that persists after fluids gets norepinephrine first, vasopressin second, and hydrocortisone if the pressor requirement keeps rising; none of it replaces source control.",
+      "highYield": [
+        "Septic shock (Sepsis-3, 2016) = sepsis needing a vasopressor for MAP of 65 mm Hg with lactate above 2 mmol/L despite fluids.",
+        "Surviving Sepsis Campaign 2021: antibiotics within 1 hour in shock, 30 mL/kg crystalloid suggested within 3 hours.",
+        "Norepinephrine first; add vasopressin rather than escalating norepinephrine indefinitely.",
+        "Hydrocortisone 200 mg/day is for shock with an ongoing vasopressor requirement.",
+        "Balanced crystalloids are preferred to normal saline; avoid starches.",
+        "Source control (drain, debride, divert) as soon as practical."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Sepsis 1-30-65, then norepi",
+        "meaning": "Antibiotics within 1 hour, 30 mL/kg of crystalloid, mean arterial pressure target of 65 mm Hg, and norepinephrine is the first vasopressor if fluid does not get there.",
+        "note": "Numbers follow the Surviving Sepsis Campaign 2021 guideline."
+      }
+    },
+    "refs": ["Review: septic shock resuscitation, vasopressor sequence and source control"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-005",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "management",
+    "topic": "Lung-protective ventilation in ARDS",
+    "difficulty": 1,
+    "tags": ["ards", "mechanical-ventilation", "lung-protective"],
+    "stem": "A 47-year-old man with severe necrotizing pancreatitis is intubated for worsening hypoxemia. He is 175 cm tall (predicted body weight 70 kg) and weighs 104 kg. Chest radiograph shows new bilateral diffuse opacities, and bedside echocardiography shows normal left ventricular function without signs of volume overload. On volume assist-control ventilation with a tidal volume of 700 mL, a rate of 16/min, FiO2 of 0.60 and PEEP of 10 cm H2O, the plateau pressure is 36 cm H2O. Arterial blood gas analysis shows pH 7.41, PaCO2 37 mm Hg and PaO2 84 mm Hg.",
+    "lead": "Which of the following is the most appropriate change to the ventilator settings?",
+    "choices": [
+      { "id": "A", "text": "Decrease the tidal volume to 420 mL" },
+      { "id": "B", "text": "Increase the inspiratory flow rate" },
+      { "id": "C", "text": "Increase the tidal volume to 800 mL" },
+      { "id": "D", "text": "Start a neuromuscular blocker infusion" },
+      { "id": "E", "text": "Switch to pressure support ventilation" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Apply lung-protective ventilation in acute respiratory distress syndrome: tidal volume 6 mL/kg of predicted body weight and plateau pressure of 30 cm H2O or less.",
+      "correct": "Acute onset, bilateral opacities not explained by heart failure and a PaO2/FiO2 ratio of 140 on PEEP of at least 5 cm H2O define moderate ARDS. His tidal volume is 10 mL/kg of predicted body weight and the plateau pressure is 36 cm H2O, both injurious. Reducing the tidal volume to 6 mL/kg of predicted (not actual) body weight, about 420 mL, and keeping the plateau pressure at or below 30 cm H2O lowers mortality. The rate is raised to protect minute ventilation, and a modest respiratory acidosis is accepted.",
+      "distractors": {
+        "B": "A higher inspiratory flow shortens inspiration and raises peak pressure; it helps air trapping in obstructive disease but does not reduce the alveolar overdistension measured by plateau pressure.",
+        "C": "A larger tidal volume would improve gas exchange numbers briefly while worsening volutrauma. Tidal volume is set by predicted body weight, which depends on height and sex, not on his actual 104 kg.",
+        "D": "Neuromuscular blockade is considered in severe ARDS with dyssynchrony after lung-protective settings are in place. It does not correct an excessive tidal volume.",
+        "E": "Pressure support is a spontaneous weaning mode with no guaranteed tidal volume limit and is not suitable for a patient in the acute phase with high pressures."
+      },
+      "pearl": "In ARDS set the tidal volume from height, not from the scale: 6 mL/kg predicted body weight with a plateau pressure of 30 cm H2O or less.",
+      "highYield": [
+        "Berlin definition: onset within 1 week, bilateral opacities, not cardiac, PaO2/FiO2 300 or less on PEEP of at least 5.",
+        "Severity by PaO2/FiO2: mild 200-300, moderate 100-200, severe below 100.",
+        "Low tidal volume (6 mL/kg predicted body weight) and plateau pressure of 30 or less reduce mortality.",
+        "Permissive hypercapnia is acceptable; a main contraindication is raised intracranial pressure.",
+        "Prone positioning for long daily sessions (16 hours or more in the landmark 2013 trial) lowers mortality when PaO2/FiO2 stays below 150.",
+        "Plateau pressure reflects alveolar distension; peak pressure also includes airway resistance."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "ARDS runs on 6 and 30",
+        "meaning": "Tidal volume 6 mL/kg of predicted body weight, plateau pressure no higher than 30 cm H2O. If the patient is still below a PaO2/FiO2 of 150, turn them prone."
+      }
+    },
+    "refs": ["Review: ARDS definition, low tidal volume ventilation and prone positioning"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-006",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "complications",
+    "topic": "Dynamic hyperinflation (auto-PEEP)",
+    "difficulty": 3,
+    "tags": ["mechanical-ventilation", "auto-peep", "hypotension"],
+    "stem": "A 63-year-old man with severe chronic obstructive pulmonary disease is intubated in the intensive care unit for hypercapnic respiratory failure 2 days after a laparoscopic cholecystectomy. Ten minutes after he is placed on volume assist-control ventilation at a rate of 24/min with a tidal volume of 600 mL, his blood pressure falls from 128/70 to 68/40 mm Hg and pulse rises to 124/min. The ventilator shows rising peak and plateau pressures, and the expiratory flow tracing does not return to zero before each new breath. Breath sounds are equal but faint on both sides with prolonged expiratory wheezes. The trachea is midline. Oxygen saturation is 95%.",
+    "lead": "Which of the following is the most appropriate immediate step?",
+    "choices": [
+      { "id": "A", "text": "Begin a norepinephrine infusion" },
+      { "id": "B", "text": "Disconnect the patient from the ventilator" },
+      { "id": "C", "text": "Increase the respiratory rate" },
+      { "id": "D", "text": "Obtain CT angiography of the chest" },
+      { "id": "E", "text": "Perform bilateral needle decompression" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Recognise dynamic hyperinflation (auto-PEEP) as a cause of hypotension soon after intubation in obstructive lung disease, and treat it by allowing full exhalation.",
+      "correct": "A high rate and large tidal volume in a patient with expiratory airflow obstruction leave too little time to exhale. Each breath stacks on the last, intrathoracic pressure climbs, venous return falls and the patient becomes hypotensive. The expiratory flow that never reaches zero is the clue. Briefly disconnecting the circuit lets trapped gas escape and restores preload within seconds, which is both diagnostic and therapeutic. Afterwards lower the rate and tidal volume, lengthen expiratory time and treat bronchospasm.",
+      "distractors": {
+        "A": "A vasopressor does not fix the cause, which is impaired venous return from trapped gas. It may be needed for post-intubation vasodilation once hyperinflation is excluded.",
+        "C": "A faster rate shortens expiratory time further and worsens breath stacking. The correct ventilator change is the opposite: lower rate, lower tidal volume, longer expiration.",
+        "D": "Pulmonary embolism can cause sudden hypotension, but it does not explain the flow tracing or rising plateau pressure, and an unstable patient should not travel before a reversible cause is treated at the bedside.",
+        "E": "Tension pneumothorax is the main alternative, but it gives unilateral absent breath sounds; tracheal deviation is a late and inconstant sign. Decompression follows if pressure does not recover after disconnection."
+      },
+      "pearl": "Hypotension minutes after intubating a patient with asthma or COPD is breath stacking until proven otherwise: take them off the ventilator and let them exhale.",
+      "highYield": [
+        "Auto-PEEP: expiratory flow fails to reach zero; measured with an end-expiratory hold.",
+        "Hemodynamic effect is the same as tension physiology: high intrathoracic pressure, low venous return.",
+        "Fix: lower rate, lower tidal volume, higher inspiratory flow to lengthen expiratory time, bronchodilators.",
+        "Applied PEEP set below the intrinsic PEEP can reduce the work of triggering in COPD.",
+        "Unilateral absent breath sounds with high airway pressures -> tension pneumothorax, decompress."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Stacked breaths? Pop the circuit.",
+        "meaning": "When an obstructed patient drops their pressure on the ventilator and the expiratory flow never reaches zero, disconnect the circuit for several seconds so the trapped air can leave, then set a slower rate."
+      }
+    },
+    "refs": ["Review: auto-PEEP, ventilator waveforms and causes of post-intubation hypotension"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-007",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "diagnosis",
+    "topic": "Predicting failure of extubation",
+    "difficulty": 3,
+    "tags": ["ventilator-weaning", "extubation", "spontaneous-breathing-trial"],
+    "stem": "A 72-year-old woman has been mechanically ventilated for 6 days after an emergency Hartmann procedure for perforated diverticulitis. Her sepsis has resolved and she is off vasopressors. She is awake, follows commands and has a strong cough with scant secretions. Thirty minutes into a spontaneous breathing trial on pressure support of 5 cm H2O she appears mildly anxious. Pulse is 104/min and blood pressure is 142/78 mm Hg. Measurements taken during the trial are shown.",
+    "table": {
+      "caption": "Measurements during the spontaneous breathing trial",
+      "headers": ["Measurement", "Result"],
+      "rows": [
+        ["Respiratory rate", "36/min"],
+        ["Spontaneous tidal volume", "250 mL"],
+        ["FiO2", "0.40"],
+        ["PEEP", "5 cm H2O"],
+        ["Arterial pH", "7.38"],
+        ["PaO2", "86 mm Hg"],
+        ["Negative inspiratory force", "-30 cm H2O"]
+      ]
+    },
+    "lead": "Which of the following measurements most strongly predicts that extubation will fail?",
+    "choices": [
+      { "id": "A", "text": "Arterial pH" },
+      { "id": "B", "text": "Negative inspiratory force" },
+      { "id": "C", "text": "Rapid shallow breathing index" },
+      { "id": "D", "text": "Ratio of PaO2 to FiO2" },
+      { "id": "E", "text": "Required level of PEEP" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Calculate and interpret the rapid shallow breathing index (respiratory rate divided by tidal volume in liters) when assessing readiness for extubation.",
+      "correct": "The rapid shallow breathing index is 36 breaths/min divided by 0.25 L, or 144. A value above about 105 predicts failure of liberation because fast, small breaths signal that the respiratory muscles cannot sustain the load. Her other measurements are acceptable, so the breathing pattern is the finding that should keep the tube in. She should be rested, the cause sought (weakness, fluid overload, pain, a tight abdomen, anxiety) and the trial repeated the next day.",
+      "distractors": {
+        "A": "A pH of 7.38 shows that she is not retaining carbon dioxide during the trial. A falling pH with a rising PaCO2 would indicate failure.",
+        "B": "A negative inspiratory force more negative than about -20 to -25 cm H2O indicates adequate inspiratory muscle strength; hers is -30, which favours success.",
+        "D": "Her ratio is 86/0.40 = 215. Oxygenation is adequate for extubation when the ratio is above roughly 150-200 on FiO2 of 0.40-0.50 or less.",
+        "E": "PEEP of 5 cm H2O is a minimal setting. A requirement above about 8 cm H2O would argue against extubation."
+      },
+      "pearl": "Rapid shallow breathing index = rate / tidal volume in liters; below 105 favours successful extubation, above 105 predicts failure.",
+      "highYield": [
+        "Daily sedation interruption paired with a spontaneous breathing trial shortens ventilator days.",
+        "Trial lasts 30-120 minutes on a T-piece or low pressure support with PEEP of 5 or less.",
+        "Readiness: cause resolving, FiO2 0.40-0.50 or less, PEEP 5-8 or less, no significant pressors, able to initiate breaths.",
+        "Also needed: follows commands or protects airway, effective cough, manageable secretions.",
+        "A cuff leak test screens for laryngeal edema in patients at risk of post-extubation stridor.",
+        "Tracheostomy is considered when prolonged ventilation is expected, commonly around 1-2 weeks."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Breaths over liters: under 105 the tube can go",
+        "meaning": "Divide the respiratory rate by the tidal volume in liters. A patient taking 20 breaths of 0.5 L scores 40 and will likely do well; one taking 36 breaths of 0.25 L scores 144 and will tire."
+      }
+    },
+    "refs": ["Review: ventilator weaning, spontaneous breathing trials and extubation criteria"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-008",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "management",
+    "topic": "Empiric therapy for ventilator-associated pneumonia",
+    "difficulty": 2,
+    "tags": ["vap", "pneumonia", "antibiotics", "icu-infection"],
+    "stem": "A 59-year-old man has been intubated for 8 days after a motor vehicle collision with multiple rib fractures and a pulmonary contusion. He completed a 5-day course of intravenous ceftriaxone for a urinary tract infection 3 days ago. Today his temperature is 38.9 C (102 F), his oxygen requirement has risen from FiO2 0.35 to 0.60 and the nurse reports thick purulent tracheal secretions. Leukocyte count is 17,400/mm3. Chest radiograph shows a new right lower lobe consolidation. In this unit, 25% of Staphylococcus aureus isolates are methicillin resistant. Bronchoalveolar lavage fluid is sent for quantitative culture.",
+    "lead": "Which of the following is the most appropriate empiric antibiotic regimen?",
+    "choices": [
+      { "id": "A", "text": "Ampicillin-sulbactam" },
+      { "id": "B", "text": "Ceftriaxone and azithromycin" },
+      { "id": "C", "text": "Ertapenem" },
+      { "id": "D", "text": "Moxifloxacin" },
+      { "id": "E", "text": "Piperacillin-tazobactam and vancomycin" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Choose empiric therapy for ventilator-associated pneumonia that covers Pseudomonas aeruginosa and, when risk factors are present, methicillin-resistant Staphylococcus aureus.",
+      "correct": "Pneumonia arising 48 hours or more after intubation is ventilator-associated pneumonia. Empiric therapy must cover Staphylococcus aureus, Pseudomonas aeruginosa and other gram-negative bacilli. Recent intravenous antibiotics and a high unit prevalence of resistant staphylococci call for an agent active against resistant S. aureus (vancomycin or linezolid) in addition to an antipseudomonal beta-lactam such as piperacillin-tazobactam (IDSA/ATS 2016). The same guideline suggests adding a second antipseudomonal agent from another class when risk factors for multidrug resistance, such as recent intravenous antibiotics, are present; none of the other regimens offered covers either organism. Therapy is narrowed to the lavage culture result, and about 7 days is sufficient for most patients.",
+      "distractors": {
+        "A": "Ampicillin-sulbactam covers oral flora and anaerobes and suits early aspiration in a patient without resistance risks. It does not cover Pseudomonas or resistant staphylococci.",
+        "B": "Ceftriaxone with azithromycin treats community-acquired pneumonia, including atypical organisms. It misses the resistant hospital flora expected after 8 days of ventilation and recent ceftriaxone.",
+        "C": "Ertapenem is the carbapenem without reliable activity against Pseudomonas or Acinetobacter, and it does not cover resistant staphylococci.",
+        "D": "Moxifloxacin has poor antipseudomonal activity and unreliable activity against resistant staphylococci. Among the fluoroquinolones, ciprofloxacin and levofloxacin are the ones with Pseudomonas activity."
+      },
+      "pearl": "Ventilator-associated pneumonia: sample the lower airway, start an antipseudomonal beta-lactam plus an agent for resistant staphylococci when risk factors exist, then narrow and stop at about 7 days.",
+      "highYield": [
+        "Definition: pneumonia developing 48 hours or more after endotracheal intubation.",
+        "Common organisms: S. aureus, Pseudomonas, Klebsiella, Enterobacter, Acinetobacter.",
+        "Quantitative thresholds commonly used: bronchoalveolar lavage 10,000 CFU/mL, protected brush 1,000 CFU/mL.",
+        "Prior intravenous antibiotics within 90 days is the key risk factor for resistant organisms (IDSA/ATS 2016).",
+        "Prevention: head of bed 30-45 degrees, daily sedation interruption and breathing trial, oral care, subglottic suction.",
+        "Daptomycin is inactivated by surfactant and is never used for pneumonia."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Late pneumonia on the ventilator: cover the green bug and the gold bug",
+        "meaning": "Green is Pseudomonas (green pigment) and gold is Staphylococcus aureus (aureus means golden). An antipseudomonal beta-lactam handles the green, vancomycin or linezolid handles resistant gold."
+      }
+    },
+    "refs": ["Review: ventilator-associated pneumonia diagnosis, empiric coverage and prevention bundle"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-009",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "diagnosis",
+    "topic": "Prerenal azotemia and fractional excretion of sodium",
+    "difficulty": 1,
+    "tags": ["acute-kidney-injury", "fena", "oliguria"],
+    "stem": "A 68-year-old man has made 90 mL of urine over the past 6 hours on the first day after a low anterior resection. He had a bowel preparation before surgery and estimated blood loss was 600 mL. He has received no diuretics or contrast. Pulse is 108/min and blood pressure is 98/60 mm Hg. Mucous membranes are dry and the abdomen is soft. The urinary catheter has been flushed and is patent, and a bladder scan shows no residual. His preoperative creatinine was 0.9 mg/dL (80 µmol/L). Current studies are shown.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Serum sodium", "140 mEq/L"],
+        ["Blood urea nitrogen", "42 mg/dL"],
+        ["Serum creatinine", "1.8 mg/dL (159 µmol/L)"],
+        ["Urine sodium", "8 mEq/L"],
+        ["Urine creatinine", "120 mg/dL"],
+        ["Urine osmolality", "620 mOsm/kg"],
+        ["Urine sediment", "Hyaline casts"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Administer intravenous furosemide" },
+      { "id": "B", "text": "Begin renal replacement therapy" },
+      { "id": "C", "text": "Give an isotonic crystalloid bolus" },
+      { "id": "D", "text": "Obtain renal ultrasonography" },
+      { "id": "E", "text": "Restrict intravenous fluids" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Use urine indices to separate prerenal azotemia from intrinsic renal injury in postoperative oliguria, and treat prerenal oliguria by restoring volume.",
+      "correct": "Fractional excretion of sodium = (urine Na x plasma Cr) / (plasma Na x urine Cr) x 100 = (8 x 1.8) / (140 x 120) x 100 = 0.09%. A value below 1%, urine sodium below 20 mEq/L, concentrated urine above 500 mOsm/kg, a urea-to-creatinine ratio above 20 and bland hyaline casts all show intact tubules avidly retaining sodium and water. With tachycardia, dry mucosa and fluid losses from bowel preparation and surgery, this is prerenal azotemia from hypovolemia, and the treatment is volume.",
+      "distractors": {
+        "A": "A loop diuretic increases urine volume without improving renal perfusion and deepens hypovolemia. It is for volume overload, and it also invalidates later sodium indices.",
+        "B": "Renal replacement is for refractory acidosis, hyperkalemia, volume overload, uremic complications or dialyzable toxins. None is present, and the cause here is reversible.",
+        "D": "Ultrasonography looks for hydronephrosis from postrenal obstruction. A patent catheter and an empty bladder make lower tract obstruction unlikely, and the indices already point to a prerenal cause.",
+        "E": "Fluid restriction suits a euvolemic or overloaded patient with established intrinsic injury. Withholding volume here risks converting prerenal azotemia into acute tubular necrosis."
+      },
+      "pearl": "A kidney that holds on to sodium (fractional excretion below 1%) and concentrates its urine is working properly and asking for perfusion.",
+      "highYield": [
+        "Prerenal: FENa below 1%, urine Na below 20, urine osmolality above 500, BUN:Cr above 20, hyaline casts.",
+        "Acute tubular necrosis: FENa above 2%, urine Na above 40, urine osmolality near 300, muddy brown granular casts.",
+        "On diuretics use fractional excretion of urea: below 35% suggests prerenal.",
+        "FENa can be below 1% in contrast nephropathy, rhabdomyolysis and early obstruction.",
+        "First step in postoperative oliguria: check or flush the catheter, then assess volume status.",
+        "Adequate urine output in an adult is about 0.5 mL/kg/h."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "The thirsty kidney hoards salt: 1, 20, 20, 500",
+        "meaning": "Prerenal azotemia: fractional excretion of sodium below 1%, urine sodium below 20 mEq/L, urea-to-creatinine ratio above 20, urine osmolality above 500 mOsm/kg."
+      }
+    },
+    "refs": ["Review: acute kidney injury, prerenal versus intrinsic causes and urine indices"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-010",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "management",
+    "topic": "Renal replacement in the unstable patient",
+    "difficulty": 2,
+    "tags": ["renal-replacement", "hyperkalemia", "acute-kidney-injury"],
+    "stem": "A 64-year-old man is in the intensive care unit 3 days after repair of a ruptured abdominal aortic aneurysm. He has been anuric for 18 hours. He is ventilated and requires norepinephrine at 0.3 µg/kg/min to keep his blood pressure at 92/50 mm Hg. Crackles are heard over both lung fields and chest radiograph shows pulmonary edema. Serum potassium is 6.8 mEq/L, creatinine is 5.2 mg/dL (460 µmol/L) and arterial pH is 7.14 with a bicarbonate of 12 mEq/L. The electrocardiogram shows peaked T waves that persist after intravenous calcium, insulin with dextrose, sodium bicarbonate and inhaled albuterol.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Continuous venovenous hemodiafiltration" },
+      { "id": "B", "text": "Intermittent hemodialysis" },
+      { "id": "C", "text": "Peritoneal dialysis" },
+      { "id": "D", "text": "Repeat insulin and dextrose" },
+      { "id": "E", "text": "Sodium zirconium cyclosilicate" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Recognise the indications for urgent renal replacement and choose a continuous modality in a patient who is hemodynamically unstable.",
+      "correct": "He has three urgent indications: hyperkalemia with electrocardiographic changes refractory to medical therapy, severe metabolic acidosis and volume overload with anuria. Because he depends on a vasopressor, a continuous modality is preferred. Continuous venovenous therapy removes solute and fluid slowly over 24 hours, which avoids the rapid shifts in volume and osmolality that cause hypotension during intermittent hemodialysis. Survival and renal recovery are similar between modalities; the choice is driven by hemodynamic tolerance.",
+      "distractors": {
+        "B": "Intermittent hemodialysis clears potassium fastest and is the usual choice in a stable patient, but removing fluid over 3-4 hours is poorly tolerated by a patient on norepinephrine.",
+        "C": "Peritoneal dialysis is slow and unreliable for life-threatening hyperkalemia, and a fresh laparotomy with an aortic graft makes instilling peritoneal fluid inappropriate.",
+        "D": "Insulin shifts potassium into cells for a few hours but removes none from the body. In an anuric patient the level rebounds, and it does nothing for the acidosis or pulmonary edema.",
+        "E": "Gastrointestinal potassium binders act over hours and are adjuncts for non-urgent hyperkalemia. They do not address acidosis or volume overload."
+      },
+      "pearl": "Indications for renal replacement are refractory acidosis, electrolytes (potassium), ingestions, overload and uremia; if the patient is on a vasopressor, run it continuously.",
+      "highYield": [
+        "Hyperkalemia with ECG changes: calcium first to stabilise the membrane, then shift, then remove.",
+        "Calcium does not lower the serum potassium; insulin and beta agonists shift it; dialysis, diuretics and binders remove it.",
+        "Continuous therapy gives slower fluid and solute removal and better hemodynamic tolerance.",
+        "Uremic indications: pericarditis, encephalopathy, bleeding from platelet dysfunction.",
+        "Dialyzable toxins include methanol, ethylene glycol, lithium and salicylates.",
+        "Continuous circuits need anticoagulation, commonly regional citrate; watch ionised calcium."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "AEIOU",
+        "meaning": ["Acidosis that is refractory", "Electrolytes, mainly hyperkalemia", "Ingestions of dialyzable toxins", "Overload of volume", "Uremia with pericarditis, encephalopathy or bleeding"],
+        "note": "Each indication applies when medical therapy has failed or the problem is life threatening."
+      }
+    },
+    "refs": ["Review: indications for renal replacement therapy and continuous versus intermittent modalities"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-011",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "operative",
+    "topic": "Abdominal compartment syndrome",
+    "difficulty": 2,
+    "tags": ["abdominal-compartment-syndrome", "bladder-pressure", "decompressive-laparotomy"],
+    "stem": "A 42-year-old man underwent laparotomy with splenectomy and packing of a liver laceration after a motorcycle crash; the fascia was closed primarily. Over the next 10 hours he received 14 L of crystalloid and blood products. He is now sedated and paralysed on the ventilator. Urine output has fallen to 5 mL/h. On volume-control ventilation with unchanged settings, peak airway pressure has risen from 26 to 44 cm H2O. Blood pressure is 88/54 mm Hg on norepinephrine, and central venous pressure is 19 mm Hg. The abdomen is tense. Hemoglobin is stable at 9.6 g/dL (96 g/L). Bladder pressure measured at end expiration is 31 mm Hg on two readings.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Additional crystalloid bolus" },
+      { "id": "B", "text": "CT scan of the abdomen and pelvis" },
+      { "id": "C", "text": "Decompressive laparotomy" },
+      { "id": "D", "text": "Furosemide infusion" },
+      { "id": "E", "text": "Hemodialysis" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Diagnose abdominal compartment syndrome from a sustained bladder pressure above 20 mm Hg with new organ dysfunction and treat it with decompression and temporary abdominal closure.",
+      "correct": "Massive resuscitation, visceral edema, packing and a closed fascia have raised intra-abdominal pressure to 31 mm Hg. The consequences are all present: oliguria from renal vein and parenchymal compression, high airway pressures from a pushed-up diaphragm, and hypotension from caval compression despite a falsely high central venous pressure. He is already sedated and paralysed, so medical measures are exhausted. Opening the abdomen and leaving it open with a temporary closure is the definitive treatment.",
+      "distractors": {
+        "A": "More crystalloid adds bowel and abdominal wall edema and raises the pressure further. The high central venous pressure here is transmitted abdominal pressure, not a sign that preload can be pushed higher.",
+        "B": "The diagnosis is clinical and confirmed by bladder pressure. Moving an unstable patient to the scanner delays treatment; imaging is for a stable patient with an unclear cause.",
+        "D": "Oliguria here is caused by compression of the kidneys and their veins, not by volume overload. A diuretic will not restore urine output until the pressure is relieved.",
+        "E": "Dialysis treats the consequences of renal failure but not its mechanical cause, and it does nothing for the ventilatory and hemodynamic compromise."
+      },
+      "pearl": "A tense abdomen with oliguria, rising airway pressures and hypotension after massive resuscitation is abdominal compartment syndrome: measure the bladder pressure and open the abdomen.",
+      "highYield": [
+        "Intra-abdominal hypertension is a sustained pressure of 12 mm Hg or more (WSACS 2013).",
+        "Abdominal compartment syndrome: sustained pressure above 20 mm Hg with new organ dysfunction.",
+        "Measure via the bladder at end expiration, supine, with a small instilled volume.",
+        "Effects: low urine output, high airway pressures, low venous return, raised intracranial pressure.",
+        "Temporising steps: sedation, paralysis, gastric and rectal decompression, drain ascites, limit fluids.",
+        "Abdominal perfusion pressure = mean arterial pressure minus intra-abdominal pressure; 60 mm Hg or more has been proposed as a goal, but it is not a validated target."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "12 is hypertension; 20 plus a failing organ is a compartment",
+        "meaning": "Bladder pressure of 12 mm Hg or more is intra-abdominal hypertension. Above 20 mm Hg with a new failing organ (kidney, lung or circulation) is abdominal compartment syndrome and needs decompression."
+      }
+    },
+    "refs": ["Review: abdominal compartment syndrome, bladder pressure measurement and the open abdomen"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-012",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "management",
+    "topic": "Indications for stress ulcer prophylaxis",
+    "difficulty": 2,
+    "tags": ["stress-ulcer", "prophylaxis", "gi-bleeding"],
+    "stem": "A 61-year-old man is in the intensive care unit after an elective open ventral hernia repair complicated by aspiration pneumonia. He has been mechanically ventilated for 4 days and is expected to need several more. He takes low-dose aspirin at home for primary prevention; it is being held. A nasogastric tube is in place and he is tolerating enteral tube feeding at goal rate. He is hemodynamically stable off vasopressors. Platelet count is 212,000/mm3 and INR is 1.1. The pharmacist asks whether the pantoprazole ordered on admission should be continued.",
+    "lead": "Which of the following features of this patient is the strongest indication for stress ulcer prophylaxis?",
+    "choices": [
+      { "id": "A", "text": "Age older than 50 years" },
+      { "id": "B", "text": "Enteral tube feeding" },
+      { "id": "C", "text": "Home use of low-dose aspirin" },
+      { "id": "D", "text": "Mechanical ventilation for more than 48 hours" },
+      { "id": "E", "text": "Nasogastric tube in place" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Identify the major risk factors for clinically important stress-related mucosal bleeding in the intensive care unit: mechanical ventilation for more than 48 hours and coagulopathy.",
+      "correct": "Stress ulcers are caused by splanchnic hypoperfusion that weakens the mucosal barrier of the gastric fundus and body. The two strongest independent risk factors for clinically important bleeding are respiratory failure needing mechanical ventilation for more than 48 hours and coagulopathy. He has the first, so acid suppression with a proton pump inhibitor or H2 blocker is justified while he remains ventilated, and should be stopped when the risk factor resolves.",
+      "distractors": {
+        "A": "Age alone is not an indication. Prophylaxis given to every older inpatient adds cost and possible harm (Clostridioides difficile infection, pneumonia) without benefit.",
+        "B": "Enteral nutrition supports mucosal blood flow and buffers acid, so it lowers the risk of stress bleeding. It is a reason to reconsider prophylaxis in low-risk patients, not an indication for it.",
+        "C": "Low-dose aspirin that is currently held is a minor consideration. Combined antiplatelet or anticoagulant therapy with a history of ulcer bleeding would carry more weight.",
+        "E": "A nasogastric tube can cause local erosions but is not an accepted indication for acid suppression by itself."
+      },
+      "pearl": "Stress ulcer prophylaxis is for the ventilated (more than 48 hours) and the coagulopathic; stop it when the patient leaves that risk group.",
+      "highYield": [
+        "Major risk factors: mechanical ventilation over 48 hours; coagulopathy (commonly defined as platelets below 50,000/mm3 or INR above 1.5).",
+        "Other accepted indications: severe head or spinal cord injury, major burns, shock, prior ulcer bleeding.",
+        "Curling ulcer follows major burns; Cushing ulcer follows head injury and is prone to perforation.",
+        "Stress gastritis is typically multiple shallow erosions in the fundus and body.",
+        "Acid suppression is associated with more C. difficile infection and possibly more pneumonia."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Two days on the tube, or blood that will not clot",
+        "meaning": "The two major indications for stress ulcer prophylaxis are mechanical ventilation for more than 48 hours and coagulopathy. Being old, in the unit or fed by tube is not enough."
+      }
+    },
+    "refs": ["Review: stress-related mucosal disease, risk factors and prophylaxis in the intensive care unit"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-013",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "management",
+    "topic": "Sedation choice in ICU delirium",
+    "difficulty": 2,
+    "tags": ["sedation", "delirium", "dexmedetomidine"],
+    "stem": "A 70-year-old man has been ventilated for 5 days after an esophagectomy complicated by pneumonia, which is now improving. He has no history of alcohol or benzodiazepine use. He has been sedated with a continuous midazolam infusion. Each morning when the infusion is paused he becomes agitated, pulls at his endotracheal tube, cannot sustain attention and screens positive for delirium on a validated bedside tool. Pain is controlled with intermittent fentanyl. Pulse is 98/min and blood pressure is 146/82 mm Hg. On minimal ventilator settings his gas exchange is adequate, but spontaneous breathing trials are stopped each day because of agitation.",
+    "lead": "Replacing midazolam with which of the following sedatives is most likely to allow this patient to be extubated?",
+    "choices": [
+      { "id": "A", "text": "Dexmedetomidine" },
+      { "id": "B", "text": "Etomidate" },
+      { "id": "C", "text": "Lorazepam" },
+      { "id": "D", "text": "Pentobarbital" },
+      { "id": "E", "text": "Phenobarbital" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Choose a non-benzodiazepine sedative for the ventilated patient and know why dexmedetomidine suits agitated delirium that is blocking extubation.",
+      "correct": "Benzodiazepine infusions are a modifiable risk factor for delirium and prolong ventilation. Dexmedetomidine is a central alpha-2 agonist that produces a light, rousable sedation with some analgesia and almost no respiratory depression, so it can be continued through a breathing trial and extubation. Society of Critical Care Medicine guidance (2018) favours propofol or dexmedetomidine over benzodiazepines, and dexmedetomidine specifically when agitation is preventing liberation. Expect bradycardia and hypotension.",
+      "distractors": {
+        "B": "Etomidate is an induction agent. Even a single dose suppresses 11-beta-hydroxylase and cortisol synthesis, and it is not used as a continuous sedative.",
+        "C": "Lorazepam is another benzodiazepine and would perpetuate delirium. Its intravenous form carries propylene glycol, which can cause an osmolar-gap metabolic acidosis at high doses.",
+        "D": "Pentobarbital produces deep coma with respiratory and cardiovascular depression. It is reserved for refractory intracranial hypertension or status epilepticus.",
+        "E": "Phenobarbital is long acting and sedating and has a role in alcohol withdrawal and seizures, neither of which applies here; it would delay extubation."
+      },
+      "pearl": "For the agitated, delirious patient who is otherwise ready to breathe alone, switch from a benzodiazepine to dexmedetomidine: sedation without loss of respiratory drive.",
+      "highYield": [
+        "Dexmedetomidine: alpha-2 agonist; rousable sedation, no respiratory depression; bradycardia and hypotension.",
+        "Propofol: fast on and off; hypotension, hypertriglyceridemia, pancreatitis, propofol infusion syndrome.",
+        "Propofol infusion syndrome: metabolic acidosis, rhabdomyolysis, hyperkalemia, cardiac failure with high prolonged doses.",
+        "Benzodiazepines are first line for alcohol withdrawal but worsen delirium otherwise.",
+        "Treat pain first, target light sedation, and interrupt sedation daily.",
+        "Delirium prevention is non-drug: reorientation, sleep, early mobility, glasses and hearing aids, remove tethers."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Benzodiazepine fog versus dexmedetomidine doze",
+        "meaning": "A benzodiazepine leaves the patient foggy, delirious and breathing less. Dexmedetomidine leaves the patient dozing but rousable and breathing normally, at the price of a slower pulse and lower pressure."
+      }
+    },
+    "refs": ["Review: sedation, analgesia and delirium management in the intensive care unit"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-014",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "complications",
+    "topic": "Unstable postoperative atrial fibrillation",
+    "difficulty": 1,
+    "tags": ["atrial-fibrillation", "arrhythmia", "cardioversion"],
+    "stem": "A 69-year-old man is in the intensive care unit 3 days after a transthoracic esophagectomy. He suddenly reports chest pressure and lightheadedness and then becomes difficult to rouse. Pulse is 164/min and irregularly irregular, and blood pressure is 72/40 mm Hg. Oxygen saturation is 91% on 4 L/min by nasal cannula. The monitor and a 12-lead electrocardiogram show a narrow-complex tachycardia with no P waves and a variable ventricular response, with new 2-mm ST depressions in the lateral leads. Serum potassium this morning was 3.9 mEq/L and magnesium was 1.9 mg/dL.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Adenosine" },
+      { "id": "B", "text": "Amiodarone" },
+      { "id": "C", "text": "Digoxin" },
+      { "id": "D", "text": "Diltiazem" },
+      { "id": "E", "text": "Synchronized cardioversion" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Treat new postoperative atrial fibrillation according to stability: immediate synchronized cardioversion when it causes hypotension, ischemia or altered mental status.",
+      "correct": "He has atrial fibrillation with a rapid ventricular response causing hypotension, ischemic chest pain with ST depression and a falling level of consciousness. An unstable tachyarrhythmia is treated with immediate synchronized direct-current cardioversion, synchronized so that the shock is not delivered on the T wave. After rhythm is restored, search for the trigger; after esophagectomy, new atrial fibrillation should prompt a look for anastomotic leak, pneumonia, hypovolemia and electrolyte depletion.",
+      "distractors": {
+        "A": "Adenosine briefly blocks the atrioventricular node and terminates re-entrant supraventricular tachycardia. It will not convert atrial fibrillation and wastes time in an unstable patient.",
+        "B": "Amiodarone is useful for rate and rhythm control in a stable patient, particularly with poor ventricular function or borderline pressure, but it acts over hours.",
+        "C": "Digoxin slows the ventricular rate slowly and weakly in high-catecholamine states. It has no role in the unstable patient.",
+        "D": "Diltiazem is a good rate-control drug for a stable patient with preserved ventricular function, but it is a negative inotrope and vasodilator that would worsen a pressure of 72/40 mm Hg."
+      },
+      "pearl": "Postoperative atrial fibrillation with hypotension, ischemia or altered mentation gets synchronized cardioversion; the stable patient gets rate control and a search for the trigger.",
+      "highYield": [
+        "Postoperative atrial fibrillation peaks on days 2-4, most often after cardiac and thoracic surgery.",
+        "Stable: rate control with a beta blocker or diltiazem; amiodarone if ventricular function is poor.",
+        "Correct potassium and magnesium, hypoxia, pain and volume status.",
+        "New atrial fibrillation after esophagectomy can be the first sign of an anastomotic leak.",
+        "Anticoagulation is considered when fibrillation lasts beyond 48 hours, weighed against bleeding risk.",
+        "Wide irregular tachycardia with pre-excitation: avoid nodal blockers."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Unstable gets electricity, stable gets a slower rate",
+        "meaning": "If the fast rhythm is causing low pressure, chest pain, heart failure or confusion, shock it in synchronized mode. If the patient is stable, slow the rate with a beta blocker or diltiazem and fix the trigger."
+      }
+    },
+    "refs": ["Review: postoperative atrial fibrillation, rate control and indications for cardioversion"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-015",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "management",
+    "topic": "Perioperative ST-elevation myocardial infarction",
+    "difficulty": 2,
+    "tags": ["myocardial-infarction", "postoperative", "reperfusion"],
+    "stem": "A 67-year-old man with diabetes and peripheral arterial disease is recovering in the intensive care unit 20 hours after an open aortobifemoral bypass. He reports new substernal pressure and nausea. Pulse is 92/min, blood pressure is 124/76 mm Hg and oxygen saturation is 96% on 2 L/min by nasal cannula. The abdomen is soft, drain output is serosanguinous and minimal, and distal pulses are palpable. Hemoglobin is stable at 10.4 g/dL (104 g/L). A 12-lead electrocardiogram shows 3-mm ST elevations in leads II, III and aVF with reciprocal depressions in I and aVL. Troponin is elevated. Aspirin is given.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Coronary angiography with percutaneous intervention" },
+      { "id": "B", "text": "CT angiography of the chest" },
+      { "id": "C", "text": "Intravenous alteplase" },
+      { "id": "D", "text": "Observation with serial troponin measurements" },
+      { "id": "E", "text": "Urgent coronary artery bypass grafting" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Manage a postoperative ST-elevation myocardial infarction with primary percutaneous coronary intervention, because recent major surgery contraindicates fibrinolysis.",
+      "correct": "ST elevation in the inferior leads with reciprocal changes and a raised troponin is an acute inferior ST-elevation infarction from coronary occlusion. Reperfusion is time critical. Major surgery within the previous weeks is a contraindication to fibrinolytic therapy because of the risk of catastrophic bleeding at the operative site, so the correct reperfusion strategy is emergency coronary angiography with percutaneous intervention. Antiplatelet and anticoagulant choices are agreed between the surgeon and cardiologist.",
+      "distractors": {
+        "B": "CT angiography would look for pulmonary embolism or dissection. The electrocardiogram shows a regional injury pattern with reciprocal changes that is diagnostic of coronary occlusion, so imaging only delays reperfusion.",
+        "C": "Fibrinolysis is used for ST-elevation infarction when timely catheterisation is unavailable, but a fresh aortic reconstruction 20 hours ago makes the bleeding risk unacceptable.",
+        "D": "Serial troponins and medical optimisation suit the more common postoperative demand-type infarction without ST elevation in a stable patient. They are not adequate for an occluded artery.",
+        "E": "Bypass grafting is reserved for anatomy unsuitable for percutaneous treatment, failed intervention or mechanical complications. It is not the first reperfusion strategy."
+      },
+      "pearl": "Most postoperative infarctions are silent, without ST elevation, and occur in the first 48 hours; the one with ST elevation goes to the catheterisation laboratory, not to fibrinolysis.",
+      "highYield": [
+        "Perioperative infarction peaks within 48 hours of surgery and is often painless.",
+        "Most are supply-demand mismatch (tachycardia, hypotension, anemia, hypoxia) without ST elevation.",
+        "Demand infarction: correct the trigger, aspirin, beta blocker and statin as tolerated.",
+        "ST elevation: primary percutaneous intervention; recent major surgery contraindicates fibrinolysis.",
+        "Inferior infarction can involve the right ventricle: preload dependent, avoid nitrates.",
+        "Vascular surgery patients carry the highest perioperative cardiac risk among non-cardiac operations."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Fresh incision: catheter, never clot-buster",
+        "meaning": "A postoperative patient with ST elevation needs the artery opened mechanically in the catheterisation laboratory. Fibrinolytic drugs dissolve the surgical clot as well as the coronary one."
+      }
+    },
+    "refs": ["Review: perioperative myocardial infarction, presentation and reperfusion strategy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-016",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "management",
+    "topic": "High-risk pulmonary embolism after surgery",
+    "difficulty": 3,
+    "tags": ["pulmonary-embolism", "embolectomy", "obstructive-shock"],
+    "stem": "A 62-year-old woman collapses while walking in the hallway 2 days after a pancreaticoduodenectomy for pancreatic adenocarcinoma. She is intubated. Pulse is 132/min and blood pressure is 74/46 mm Hg despite 1 L of crystalloid and a norepinephrine infusion at 0.4 µg/kg/min. Neck veins are distended and the lungs are clear. The abdomen is soft and drain output is serous. Bedside echocardiography shows a dilated, hypokinetic right ventricle with a small, underfilled left ventricle. CT angiography shows a saddle embolus extending into both main pulmonary arteries. Hemoglobin is 10.1 g/dL (101 g/L). An unfractionated heparin infusion is started with the agreement of the surgeon.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Bolus of intravenous crystalloid, 2 L" },
+      { "id": "B", "text": "Embolectomy, catheter-based or surgical" },
+      { "id": "C", "text": "Inferior vena cava filter placement alone" },
+      { "id": "D", "text": "Switch to low-molecular-weight heparin" },
+      { "id": "E", "text": "Systemic alteplase" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Choose mechanical reperfusion for high-risk (massive) pulmonary embolism when systemic thrombolysis is contraindicated by recent major surgery.",
+      "correct": "Persistent hypotension with right ventricular failure from a saddle embolus is high-risk pulmonary embolism, and anticoagulation alone carries a high mortality. Reperfusion is needed. Systemic thrombolysis would normally be first, but a pancreaticoduodenectomy 2 days ago, with fresh anastomoses and a large retroperitoneal dissection, makes major bleeding likely. When thrombolysis is contraindicated or has failed, the embolus is removed mechanically by catheter-directed therapy or surgical embolectomy, depending on local expertise.",
+      "distractors": {
+        "A": "Aggressive volume loading overdistends a failing right ventricle, pushes the septum into the left ventricle and lowers cardiac output further. Only a small, cautious bolus is reasonable.",
+        "C": "A filter prevents further emboli when anticoagulation cannot be given or fails, but it does nothing to relieve the obstruction that is causing shock now.",
+        "D": "Low-molecular-weight heparin is appropriate for stable pulmonary embolism. In an unstable patient who may need a procedure, unfractionated heparin is preferred because it is short acting and reversible.",
+        "E": "Systemic alteplase is the standard reperfusion therapy for high-risk pulmonary embolism without contraindications. Major surgery within the preceding weeks is a contraindication."
+      },
+      "pearl": "Massive pulmonary embolism needs reperfusion: thrombolysis if it is safe, embolectomy by catheter or surgery if it is not.",
+      "highYield": [
+        "High-risk (massive) pulmonary embolism = sustained hypotension or shock from the embolus.",
+        "Intermediate risk: normal pressure with right ventricular strain or raised troponin; anticoagulate and watch closely.",
+        "Hemodynamics: high central venous pressure, normal or low wedge pressure, low cardiac output.",
+        "Support the right ventricle with norepinephrine and avoid large fluid boluses.",
+        "Vena cava filter: for a contraindication to, or failure of, anticoagulation.",
+        "Start heparin on strong suspicion before imaging if bleeding risk allows."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Dissolve it or pull it out",
+        "meaning": "A pulmonary embolus causing shock must be cleared. If the patient can safely bleed a little, dissolve it with systemic thrombolysis. If a recent operation or brain lesion makes bleeding dangerous, remove it by catheter or open embolectomy."
+      }
+    },
+    "refs": ["Review: risk stratification and reperfusion options for acute pulmonary embolism"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-017",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "complications",
+    "topic": "Cardiac tamponade after cardiac surgery",
+    "difficulty": 2,
+    "tags": ["tamponade", "obstructive-shock", "pulmonary-artery-catheter"],
+    "stem": "A 65-year-old man is in the intensive care unit 5 hours after coronary artery bypass grafting. Mediastinal chest tube output was 220 mL/h for the first 3 hours and then fell abruptly to 10 mL/h. Over the past hour his urine output has dropped and his extremities have become cool. Pulse is 124/min and blood pressure is 82/64 mm Hg, with a 22 mm Hg fall in systolic pressure during inspiration. Breath sounds are equal on both sides and peak airway pressures are unchanged. Chest radiograph shows a widened mediastinum compared with the immediate postoperative film. Pulmonary artery catheter values are shown.",
+    "table": {
+      "caption": "Pulmonary artery catheter measurements",
+      "headers": ["Measurement", "Result"],
+      "rows": [
+        ["Central venous pressure", "22 mm Hg"],
+        ["Pulmonary artery pressure", "38/22 mm Hg"],
+        ["Pulmonary capillary wedge pressure", "21 mm Hg"],
+        ["Cardiac index", "1.6 L/min/m2"],
+        ["Systemic vascular resistance", "1820 dyn-s/cm5"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Intra-aortic balloon pump placement" },
+      { "id": "B", "text": "Mediastinal re-exploration" },
+      { "id": "C", "text": "Milrinone infusion" },
+      { "id": "D", "text": "Needle thoracostomy" },
+      { "id": "E", "text": "Systemic heparinization" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Recognise postoperative cardiac tamponade from equalised diastolic pressures, a low cardiac index and a sudden fall in chest tube output, and treat it by re-exploration.",
+      "correct": "Central venous, pulmonary artery diastolic and wedge pressures are all about 22 mm Hg. Equalisation of diastolic pressures with a low cardiac index, narrow pulse pressure and pulsus paradoxus is the signature of tamponade. The abrupt fall in a previously brisk chest tube output means the tubes have clotted and blood is collecting around the heart, which the widened mediastinum confirms. Postoperative tamponade is caused by clot, often localised, so the treatment is urgent re-exploration to evacuate it and control bleeding.",
+      "distractors": {
+        "A": "A balloon pump supports a failing left ventricle by reducing afterload and improving coronary flow. Left ventricular failure gives a wedge pressure well above the central venous pressure, not equal pressures.",
+        "C": "Milrinone is for low output with high afterload from poor contractility. Here the heart cannot fill; an inodilator would lower preload and pressure and worsen the shock.",
+        "D": "Tension pneumothorax also causes obstructive shock with high central venous pressure, but it gives unilateral absent breath sounds and rising airway pressures, which are not present.",
+        "E": "Heparin would treat a pulmonary embolus, which raises central venous pressure but leaves the wedge pressure normal or low. In a bleeding patient it would be harmful."
+      },
+      "pearl": "After heart surgery, chest tubes that suddenly stop draining plus equalised filling pressures and a falling output mean tamponade: reopen the chest.",
+      "highYield": [
+        "Tamponade: CVP = pulmonary artery diastolic = wedge, low cardiac index, high SVR.",
+        "Pulsus paradoxus is an inspiratory fall in systolic pressure of more than 10 mm Hg.",
+        "First chamber to collapse on echocardiography is the right atrium, then the right ventricle in diastole.",
+        "Clotted postoperative blood is not reliably drained by a needle; re-explore.",
+        "Tension pneumothorax: same neck veins and hypotension, but absent breath sounds and high airway pressures.",
+        "Massive pulmonary embolism: high CVP with a normal or low wedge pressure."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Tamponade presses every diastolic number onto one line",
+        "meaning": "Picture a hand squeezing the whole heart evenly: right atrial, pulmonary artery diastolic and wedge pressures all read the same high value, and nothing can fill, so the output falls."
+      }
+    },
+    "refs": ["Review: obstructive shock, tamponade and tension pneumothorax physiology"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-018",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "diagnosis",
+    "topic": "Ancillary testing in brain death determination",
+    "difficulty": 2,
+    "tags": ["brain-death", "apnea-test", "organ-donation"],
+    "stem": "A 34-year-old man is in the intensive care unit 3 days after a gunshot wound to the head with diffuse cerebral edema and transtentorial herniation on CT. He has received no sedatives or neuromuscular blockers for 48 hours and a toxicology screen is negative. Core temperature is 36.8 C (98.2 F), systolic blood pressure is 112 mm Hg on vasopressin and electrolytes are normal. He has no response to pain, fixed dilated pupils and absent corneal, oculovestibular, gag and cough reflexes. Patellar reflexes are present. An apnea test is started but is stopped after 3 minutes because oxygen saturation falls to 80% and systolic pressure to 70 mm Hg; PaCO2 at that point is 48 mm Hg.",
+    "lead": "Which of the following is the most appropriate next step to determine death by neurologic criteria?",
+    "choices": [
+      { "id": "A", "text": "CT scan of the head without contrast" },
+      { "id": "B", "text": "Lumbar puncture with cerebrospinal fluid analysis" },
+      { "id": "C", "text": "MRI of the brain with diffusion-weighted imaging" },
+      { "id": "D", "text": "Radionuclide cerebral perfusion scan" },
+      { "id": "E", "text": "Repeat urine toxicology screen" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Know the clinical criteria for brain death and that an ancillary test showing absent cerebral blood flow is used when the apnea test cannot be completed.",
+      "correct": "He has a known irreversible cause, no confounders, coma and absent brainstem reflexes, but the apnea test was aborted for hypoxemia and hypotension before PaCO2 reached the required level, so it is inconclusive. When any part of the clinical examination or the apnea test cannot be completed safely, an ancillary test demonstrating absent intracranial blood flow is required. A radionuclide perfusion scan showing no intracranial uptake, or conventional four-vessel angiography, serves this purpose. Spinal reflexes such as patellar jerks are compatible with brain death.",
+      "distractors": {
+        "A": "A repeat CT would show the known edema and herniation. Structural imaging establishes the cause but does not demonstrate absent cerebral function or blood flow.",
+        "B": "Lumbar puncture has no role in determining brain death and is dangerous with herniation. It would be used to look for infection in an unexplained coma.",
+        "C": "Diffusion-weighted MRI shows the extent of ischemic injury and helps prognosis after cardiac arrest, but it is not an accepted ancillary test for death by neurologic criteria.",
+        "E": "Confounding drugs have already been excluded by history, elapsed time and a negative screen. Repeating it does not replace the incomplete apnea test."
+      },
+      "pearl": "Brain death is a clinical diagnosis: coma, absent brainstem reflexes and apnea with confounders excluded. If the apnea test cannot be finished, prove absent cerebral blood flow.",
+      "highYield": [
+        "Prerequisites: known irreversible cause, no sedatives or paralytics, normothermia, adequate blood pressure, no severe metabolic derangement.",
+        "Apnea test is positive when there is no breathing effort with PaCO2 of 60 mm Hg or more and a rise of 20 mm Hg or more above baseline; the 2023 AAN/AAP/CNS/SCCM guideline adds pH below 7.30.",
+        "Spinal reflexes (deep tendon reflexes, triple flexion) can persist and do not exclude brain death.",
+        "Ancillary flow tests: radionuclide perfusion scan, four-vessel angiography, transcranial Doppler.",
+        "Time of death is when the criteria are met, such as the time of the confirming blood gas or ancillary result.",
+        "Donor management commonly needs treatment of diabetes insipidus and hormonal support."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Apnea test: 60, or up by 20; cannot finish, show no flow",
+        "meaning": "The test confirms apnea when PaCO2 reaches 60 mm Hg and has risen at least 20 mm Hg above baseline with no breath taken. If the patient cannot tolerate it, order a study that shows no blood reaches the brain."
+      }
+    },
+    "refs": ["Review: brain death criteria, apnea testing and ancillary studies"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-019",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "complications",
+    "topic": "Perioperative adrenal insufficiency",
+    "difficulty": 2,
+    "tags": ["adrenal-insufficiency", "steroids", "refractory-hypotension"],
+    "stem": "A 57-year-old woman with rheumatoid arthritis who has taken prednisone 15 mg daily for 3 years undergoes an emergency sigmoid colectomy for obstruction. No glucocorticoid was given perioperatively. Twelve hours later she is lethargic and nauseated. Temperature is 38.6 C (101.5 F), pulse is 118/min and blood pressure is 76/40 mm Hg despite 4 L of crystalloid and a norepinephrine infusion at an increasing dose. The abdomen is appropriately tender and drain output is serous. Hemoglobin is unchanged, lactate is 1.6 mmol/L, and CT of the abdomen shows expected postoperative changes. Other studies are shown.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Sodium", "127 mEq/L"],
+        ["Potassium", "4.4 mEq/L"],
+        ["Glucose", "58 mg/dL (3.2 mmol/L)"],
+        ["Leukocyte count", "9,800/mm3 with 9% eosinophils"],
+        ["Creatinine", "1.0 mg/dL (88 µmol/L)"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate pharmacotherapy?",
+    "choices": [
+      { "id": "A", "text": "Dobutamine" },
+      { "id": "B", "text": "Fludrocortisone" },
+      { "id": "C", "text": "Hydrocortisone" },
+      { "id": "D", "text": "Levothyroxine" },
+      { "id": "E", "text": "Methylene blue" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Recognise acute adrenal insufficiency in a chronically steroid-treated patient who is stressed by surgery, and treat it with intravenous hydrocortisone.",
+      "correct": "Long-term prednisone suppresses the hypothalamic-pituitary-adrenal axis, so her adrenals cannot raise cortisol output for the stress of emergency surgery. The result is hypotension that does not respond to fluids or catecholamines, with fever, nausea, hyponatremia, hypoglycemia and eosinophilia, and no evidence of bleeding or sepsis. Treatment is empirical intravenous hydrocortisone, typically 100 mg followed by 50 mg every 6-8 hours, without waiting for a cortisol result. Cortisol is needed for vascular responsiveness to catecholamines.",
+      "distractors": {
+        "A": "Dobutamine treats low cardiac output from poor contractility. Her problem is loss of vascular tone from cortisol deficiency, and beta-2 vasodilation could lower her pressure further.",
+        "B": "Fludrocortisone replaces mineralocorticoid in primary adrenal failure. In steroid-induced (secondary) insufficiency aldosterone is preserved, as her normal potassium shows, and stress-dose hydrocortisone has enough mineralocorticoid effect anyway.",
+        "D": "Myxedema coma causes hypothermia, bradycardia and hypoventilation rather than fever and tachycardia. Giving thyroid hormone before glucocorticoid can also precipitate adrenal crisis.",
+        "E": "Methylene blue is a rescue agent for vasoplegia after cardiopulmonary bypass and treats methemoglobinemia. It does not address cortisol deficiency."
+      },
+      "pearl": "Hypotension that ignores fluids and pressors in a patient on chronic steroids is adrenal crisis until proven otherwise: give hydrocortisone first, test later.",
+      "highYield": [
+        "Chronic steroid use (roughly prednisone 5 mg or more daily for over 3 weeks) can suppress the adrenal axis.",
+        "Secondary insufficiency: low sodium and glucose, normal potassium because aldosterone is intact.",
+        "Primary insufficiency: hyperkalemia, hyperpigmentation, needs fludrocortisone as well.",
+        "Dexamethasone does not cross-react with the cortisol assay, so it can be given before a stimulation test.",
+        "Etomidate inhibits 11-beta-hydroxylase and can suppress cortisol synthesis after a single dose.",
+        "Critically ill glucose is kept at 180 mg/dL or below (commonly 140-180); intensive control to 81-108 raised mortality and severe hypoglycemia (NICE-SUGAR 2009)."
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The adrenal that forgot how to work",
+        "meaning": "For three years prednisone did the adrenal's job, so the gland dozed off. On the night of emergency surgery nobody covered its shift: pressure fell, sugar fell, sodium fell, and no amount of fluid or norepinephrine helped until hydrocortisone was given."
+      }
+    },
+    "refs": ["Review: adrenal insufficiency in the surgical patient and perioperative stress-dose steroids"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-icu-020",
+    "step": "absite",
+    "system": "critical-care",
+    "discipline": "applied-science",
+    "topic": "Cyanide toxicity after smoke inhalation",
+    "difficulty": 3,
+    "tags": ["cyanide", "carbon-monoxide", "smoke-inhalation"],
+    "stem": "A 38-year-old man is pulled unconscious from a burning apartment where foam furniture and carpeting were on fire. He is intubated at the scene and given 100% oxygen. On arrival 40 minutes later he remains comatose. Pulse is 128/min and blood pressure is 78/44 mm Hg after 2 L of crystalloid. There is soot in the oropharynx and burns covering 5% of the body surface. Arterial blood gas analysis shows pH 7.08, PaCO2 30 mm Hg and PaO2 410 mm Hg. Lactate is 13 mmol/L, carboxyhemoglobin is 11% and central venous oxygen saturation is 89%. The antidote preferred for this presentation in a patient with smoke inhalation is given.",
+    "lead": "Which of the following best describes the mechanism of action of this antidote?",
+    "choices": [
+      { "id": "A", "text": "Converts hemoglobin to methemoglobin" },
+      { "id": "B", "text": "Displaces carbon monoxide from hemoglobin" },
+      { "id": "C", "text": "Donates sulfur to the enzyme rhodanese" },
+      { "id": "D", "text": "Reduces methemoglobin to hemoglobin" },
+      { "id": "E", "text": "Scavenges cyanide to form cyanocobalamin" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Recognise cyanide poisoning in a smoke inhalation victim from severe lactic acidosis with high venous oxygen saturation, and know how hydroxocobalamin works and why it is preferred.",
+      "correct": "Burning synthetic materials release hydrogen cyanide, which blocks cytochrome c oxidase (complex IV), so cells cannot use oxygen. The clues are coma and shock with a lactate far above what an 11% carboxyhemoglobin explains, and a high venous oxygen saturation because oxygen is not extracted. Hydroxocobalamin is preferred in smoke inhalation: its cobalt binds cyanide directly to form cyanocobalamin (vitamin B12), which is excreted in urine, without reducing oxygen-carrying capacity. It turns skin and urine red and interferes with some colorimetric assays.",
+      "distractors": {
+        "A": "Nitrites create methemoglobin, which draws cyanide off cytochrome oxidase. In a fire victim who also has carboxyhemoglobin this removes more functional hemoglobin, and nitrites cause hypotension, so they are avoided here.",
+        "B": "High-flow or hyperbaric oxygen displaces carbon monoxide and shortens its half-life. He is already on 100% oxygen, and an 11% level does not account for this degree of acidosis and shock.",
+        "C": "Sodium thiosulfate supplies sulfur so rhodanese can convert cyanide to thiocyanate. It is safe with carbon monoxide but slow, so it is an adjunct, not the preferred first antidote.",
+        "D": "Methylene blue reduces methemoglobin back to hemoglobin and treats methemoglobinemia from agents such as benzocaine or dapsone. It has no effect on cyanide."
+      },
+      "pearl": "Fire victim with lactate above about 10 mmol/L and a high venous saturation: treat for cyanide with hydroxocobalamin while continuing 100% oxygen for carbon monoxide.",
+      "highYield": [
+        "Cyanide inhibits cytochrome c oxidase (complex IV): oxygen is delivered but cannot be used.",
+        "Hydroxocobalamin + cyanide -> cyanocobalamin; does not impair oxygen carriage.",
+        "Carbon monoxide binds hemoglobin about 240 times more avidly than oxygen and shifts the curve left.",
+        "Pulse oximetry reads falsely normal in carbon monoxide poisoning; use co-oximetry.",
+        "Carboxyhemoglobin half-life: about 4-6 hours on room air, about 1-1.5 hours on 100% oxygen, under 30 minutes with hyperbaric oxygen.",
+        "Nitroprusside at high or prolonged doses is another source of cyanide toxicity."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Carbon monoxide steals the seat; cyanide locks the furnace",
+        "meaning": "Carbon monoxide takes oxygen's seat on hemoglobin, so less oxygen is carried: give 100% oxygen. Cyanide locks the mitochondrial furnace (complex IV), so oxygen arrives but is not burned: give hydroxocobalamin."
+      }
+    },
+    "refs": ["Review: carbon monoxide and cyanide poisoning in smoke inhalation, antidotes and mechanisms"],
+    "status": "draft-ai"
+  }
+]

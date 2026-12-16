@@ -85,7 +85,7 @@
     // built-in "Content group" dimension, on page_view and every later event. /tb-track.js owns the mapping.
     try {
       cfg.content_group = window.TBTrack && window.TBTrack.group ? window.TBTrack.group(location.pathname)
-        : /^\/IMG\/practice/i.test(location.pathname) ? "usmle_practice" : "other";
+        : /^\/IMG\/practice/i.test(location.pathname) ? "usmle_practice" : /^\/surgery(\/|$)/i.test(location.pathname) ? "absite_practice" : "other";
     } catch (e) {}
     // ?ga_debug=1 on any page: this visit shows in GA's Admin > DebugView (for checking events; nothing else changes)
     try { if (/[?&]ga_debug=1(&|$)/.test(location.search)) cfg.debug_mode = true; } catch (e) {}

@@ -1,0 +1,3672 @@
+{
+ "version": 1,
+ "updated": "2026-12-16",
+ "note": "Original study guides written for this site. Drafted with AI; awaiting surgeon review. For study only.",
+ "guides": [
+  {
+   "system": "fluids-nutrition",
+   "overview": "The exam tests numbers and patterns here: compartment sizes, fluid and secretion composition, correction rates, caloric values and the signature picture of each electrolyte or nutrient deficiency. Learn the handful of formulas until they are automatic, then practise reading a set of labs as a pattern (which fluid was lost, which acid-base disorder follows, which fluid replaces it). For nutrition, know when to feed, by which route, how much, and what goes wrong.",
+   "mustKnow": [
+    "Body water is 60% of weight: 40% intracellular, 20% extracellular (15% interstitial, 5% plasma). Blood volume is about 70 mL/kg.",
+    "Maintenance fluid: 4-2-1 mL/kg/h (first 10 kg, next 10 kg, each kg after). Daily sodium 1-2 mEq/kg and potassium 0.5-1 mEq/kg.",
+    "0.9% saline: Na 154, Cl 154. Lactated Ringer's: Na 130, K 4, Ca about 3, Cl 109, lactate 28 mEq/L. 3% saline: Na 513 mEq/L.",
+    "Hyponatremia with seizure or coma: 3% saline bolus to raise sodium 4-6 mEq/L, then limit the 24-hour rise to about 8-10 mEq/L to avoid osmotic demyelination.",
+    "Free water deficit = total body water x (sodium / 140 - 1). Correct chronic hypernatremia slowly to avoid cerebral edema.",
+    "SIADH is euvolemic (fluid restrict); cerebral salt wasting is hypovolemic (give saline); diabetes insipidus gives dilute polyuria with high sodium (desmopressin if central).",
+    "Hyperkalemia with ECG changes: calcium first, then insulin with dextrose and albuterol, then remove potassium (diuretic, binder, dialysis).",
+    "Refractory hypokalemia or hypocalcemia: replace magnesium first.",
+    "Gastric losses cause hypochloremic, hypokalemic metabolic alkalosis with paradoxical aciduria: treat with 0.9% saline plus potassium chloride.",
+    "Losses below the pylorus (pancreas, bile, small bowel, diarrhea) cause non-anion gap acidosis: replace with lactated Ringer's. Pancreatic juice has the most bicarbonate.",
+    "Calories: dextrose 3.4, protein 4, fat 9 kcal/g; 20% lipid 2 kcal/mL. Stressed adults need about 25-30 kcal/kg/day and 1.2-2.0 g/kg/day protein (ASPEN and SCCM, 2016).",
+    "Respiratory quotient: fat 0.7, protein 0.8, carbohydrate 1.0; above 1.0 is overfeeding with lipogenesis, below 0.7 is starvation.",
+    "Refeeding syndrome: insulin drives phosphate, potassium and magnesium into cells. Low phosphate causes respiratory failure. Give thiamine and start feeds low.",
+    "If the gut works, use it. Parenteral nutrition is for a gut that cannot be used; its main dangers are line sepsis, hyperglycemia and liver disease."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "MUDPILES",
+     "meaning": [
+      "Methanol",
+      "Uremia",
+      "Diabetic ketoacidosis",
+      "Propylene glycol",
+      "Iron or isoniazid",
+      "Lactic acidosis",
+      "Ethylene glycol",
+      "Salicylates"
+     ],
+     "note": "Causes of a high anion gap acidosis. Add D-lactate in short bowel and starvation or alcoholic ketosis."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Too little ADH floods the urine; too much ADH floods the blood",
+     "meaning": "Diabetes insipidus: no ADH effect, large volumes of dilute urine, sodium rises. SIADH: too much ADH, small volumes of concentrated urine, sodium falls. They are mirror images, and so are the treatments: give desmopressin and water, or restrict water."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Lost above the pylorus: saline and potassium. Lost below: lactated Ringer's",
+     "meaning": "Vomiting and nasogastric suction remove acid and chloride, so replace with 0.9% saline plus potassium chloride. Pancreatic, biliary, small-bowel and diarrheal losses remove bicarbonate, so replace with a balanced buffered fluid."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "The terminal ileum is the last station on the line",
+     "meaning": "Two passengers get off only at the last station: vitamin B12 and bile salts. Remove the station and both are lost: megaloblastic anemia, bile salt diarrhea or steatorrhea, gallstones and oxalate kidney stones follow."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Chromium sugar, copper cells, selenium heart, zinc skin",
+     "meaning": "Four trace elements, four organs: chromium deficiency gives hyperglycemia, copper gives anemia and neutropenia (with a B12-like neuropathy), selenium gives cardiomyopathy and muscle pain, zinc gives a perioral and acral rash with hair loss and poor healing."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Hypocalcemia stretches the QT; hypercalcemia shrinks it",
+     "meaning": "Low calcium: long QT, tetany, perioral numbness, Chvostek and Trousseau signs. High calcium: short QT, polyuria, constipation, confusion. Low magnesium also lengthens the QT and causes torsades de pointes."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "The unused gut and the lazy gallbladder",
+     "meaning": "On long-term parenteral nutrition nothing reaches the duodenum, so no cholecystokinin is released. The gallbladder never empties and fills with sludge and stones, the liver becomes fatty and cholestatic, and the unused mucosa thins. Even small enteral feeds help prevent all three."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Gastrointestinal secretions: approximate electrolyte content (mEq/L) and replacement",
+     "headers": [
+      "Secretion",
+      "Sodium",
+      "Potassium",
+      "Chloride",
+      "Bicarbonate",
+      "Effect of loss and replacement"
+     ],
+     "rows": [
+      [
+       "Saliva",
+       "10-30",
+       "25",
+       "10-30",
+       "30",
+       "Small volume; notable for high potassium"
+      ],
+      [
+       "Gastric juice",
+       "60",
+       "10",
+       "130",
+       "0",
+       "Hypochloremic hypokalemic alkalosis; 0.9% saline plus potassium"
+      ],
+      [
+       "Pancreatic juice",
+       "140",
+       "5",
+       "75",
+       "115",
+       "Non-anion gap acidosis; lactated Ringer's, add bicarbonate if needed"
+      ],
+      [
+       "Bile",
+       "145",
+       "5",
+       "100",
+       "35",
+       "Mild acidosis; lactated Ringer's"
+      ],
+      [
+       "Ileal fluid",
+       "140",
+       "5",
+       "105",
+       "30",
+       "Volume depletion, mild acidosis, zinc and magnesium loss; lactated Ringer's"
+      ],
+      [
+       "Colonic fluid (diarrhea)",
+       "60",
+       "30",
+       "40",
+       "30",
+       "Hypokalemia with non-anion gap acidosis; replace potassium and bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Common intravenous fluids (mEq/L)",
+     "headers": [
+      "Fluid",
+      "Sodium",
+      "Chloride",
+      "Other",
+      "Osmolarity",
+      "Watch for"
+     ],
+     "rows": [
+      [
+       "0.9% saline",
+       "154",
+       "154",
+       "None",
+       "308",
+       "Hyperchloremic non-anion gap acidosis in large volumes"
+      ],
+      [
+       "Lactated Ringer's",
+       "130",
+       "109",
+       "K 4, Ca about 3, lactate 28",
+       "273",
+       "Slightly hypotonic: caution in brain injury"
+      ],
+      [
+       "0.45% saline",
+       "77",
+       "77",
+       "None",
+       "154",
+       "Hyponatremia if used as postoperative maintenance"
+      ],
+      [
+       "5% dextrose in water",
+       "0",
+       "0",
+       "Dextrose 50 g/L (170 kcal/L)",
+       "252",
+       "Pure free water once dextrose is metabolised"
+      ],
+      [
+       "3% saline",
+       "513",
+       "513",
+       "None",
+       "1,026",
+       "Rapid sodium rise; central access preferred for infusions"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Approach to hyponatremia in a surgical patient",
+     "steps": [
+      "Seizure, coma or respiratory arrest: give a 3% saline bolus first and work up the cause afterwards.",
+      "Check serum osmolality. Normal or high means pseudohyponatremia or hyperglycemia (sodium falls about 1.6 mEq/L per 100 mg/dL rise in glucose), not a water problem.",
+      "If hypotonic, assess volume status at the bedside: hypovolemic, euvolemic or hypervolemic.",
+      "Hypovolemic with urine sodium below 20 mEq/L: extrarenal loss (vomiting, diarrhea, third space). Give isotonic saline.",
+      "Hypovolemic with urine sodium above 40 mEq/L: renal loss (diuretics, cerebral salt wasting, adrenal insufficiency). Give saline and treat the cause.",
+      "Euvolemic with urine osmolality above 100 mOsm/kg: SIADH after excluding hypothyroidism and adrenal insufficiency. Restrict fluid.",
+      "Hypervolemic (heart failure, cirrhosis, renal failure): restrict fluid and sodium, give diuretics.",
+      "In every case limit the rise to about 8-10 mEq/L per 24 hours and recheck sodium every few hours during active correction."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Nutrient deficiencies and their signature findings",
+     "headers": [
+      "Nutrient",
+      "Typical setting",
+      "Findings"
+     ],
+     "rows": [
+      [
+       "Phosphate",
+       "Refeeding after starvation",
+       "Weakness, failure to wean from ventilator, rhabdomyolysis, hemolysis"
+      ],
+      [
+       "Zinc",
+       "Fistula or stoma losses, parenteral nutrition without trace elements",
+       "Perioral and acral rash, alopecia, loss of taste, poor wound healing"
+      ],
+      [
+       "Copper",
+       "Gastric bypass, excess zinc",
+       "Anemia, neutropenia, myeloneuropathy"
+      ],
+      [
+       "Chromium",
+       "Long-term parenteral nutrition",
+       "Hyperglycemia with insulin resistance, neuropathy"
+      ],
+      [
+       "Selenium",
+       "Long-term parenteral nutrition",
+       "Cardiomyopathy, muscle pain and weakness"
+      ],
+      [
+       "Essential fatty acids",
+       "Fat-free parenteral nutrition",
+       "Dry scaly dermatitis, alopecia, thrombocytopenia"
+      ],
+      [
+       "Thiamine",
+       "Alcohol use, refeeding, bariatric surgery with vomiting",
+       "Wernicke encephalopathy, lactic acidosis, high-output heart failure"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing fluid restriction for hyponatremia after subarachnoid hemorrhage when the patient is hypovolemic, because the labs look like SIADH; cerebral salt wasting needs salt and volume.",
+    "Choosing insulin or dialysis first for hyperkalemia with a wide QRS, because they lower potassium; calcium comes first since it is the only step that protects the heart within minutes.",
+    "Choosing lactated Ringer's for a vomiting patient with metabolic alkalosis, because it is the usual resuscitation fluid; chloride-rich 0.9% saline with potassium is what corrects it.",
+    "Choosing lactic acidosis or renal failure for an acidosis after large-volume saline without calculating the anion gap; a normal gap with high chloride points to the fluid or to bicarbonate loss.",
+    "Choosing parenteral nutrition for a patient with a working gut who merely cannot swallow, because it seems more complete; enteral feeding is safer and the route is chosen by duration and gastric function.",
+    "Choosing to start full-calorie feeding in a severely malnourished patient, because the deficit is large; this precipitates refeeding syndrome, so start low and replace phosphate, potassium, magnesium and thiamine."
+   ]
+  },
+  {
+   "system": "heme-wound",
+   "overview": "The exam tests whether you can read a coagulation profile or thromboelastogram and pick the right product or reversal agent, recognise transfusion and anticoagulant complications early, and recall the timeline, cells and collagen biology of wound healing. Study it as a set of pairs: test and pathway, drug and antidote, product and contents, phase and cell. Most questions are answered by one discriminating fact, so learn the contrasts.",
+   "mustKnow": [
+    "PT = extrinsic pathway (factor VII); aPTT = intrinsic pathway (XII, XI, IX, VIII); both include the common pathway (X, V, II, fibrinogen).",
+    "Factor VII has the shortest half-life, so the PT rises first with warfarin, vitamin K deficiency and liver failure.",
+    "Factor VIII and von Willebrand factor are made by endothelial cells, not hepatocytes: factor VIII is normal or high in liver failure and low in disseminated intravascular coagulation.",
+    "Cryoprecipitate = fibrinogen, factor VIII, von Willebrand factor, factor XIII; plasma = all factors; four-factor concentrate = II, VII, IX, X.",
+    "von Willebrand disease is the most common inherited bleeding disorder: type 1 gets desmopressin, type 3 gets factor concentrate, desmopressin is generally avoided in type 2B (thrombocytopenia).",
+    "Heparin works through antithrombin; heparin resistance suggests antithrombin deficiency, treated with antithrombin concentrate or plasma.",
+    "Heparin-induced thrombocytopenia: platelets fall by more than half at days 5-10 with thrombosis; stop all heparin, start argatroban or bivalirudin, delay warfarin.",
+    "Factor V Leiden (resistance to activated protein C) is the most common inherited hypercoagulable state.",
+    "Warfarin lowers protein C before the clotting factors: early skin necrosis, worst in protein C deficiency; bridge with heparin.",
+    "Transfusion-related acute lung injury: hypoxemia and bilateral infiltrates within 6 hours without volume overload; supportive care, no diuretics.",
+    "Massive transfusion: balanced red cells, plasma and platelets; watch ionized calcium, temperature, potassium and fibrinogen.",
+    "The macrophage is the essential cell of wound healing; fibroblasts dominate proliferation; myofibroblasts cause contraction.",
+    "Type III collagen is laid down first and replaced by type I; collagen content peaks near 3 weeks and strength plateaus near 80% at about 3 months.",
+    "Vitamin A reverses steroid inhibition of healing; vitamin C is needed for proline and lysine hydroxylation; zinc deficiency slows epithelialisation."
+   ],
+   "mnemonics": [
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "1972",
+     "meaning": "The vitamin K-dependent clotting factors are X (10), IX (9), VII (7) and II (2). Proteins C and S are vitamin K dependent too.",
+     "note": "These are the factors lowered by warfarin and replaced by four-factor concentrate."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "PT is the short word for the short path; PTT is the long word for the long path",
+     "meaning": "PT tests the short extrinsic path (factor VII) and is followed for warfarin. PTT tests the longer intrinsic path (XII, XI, IX, VIII) and is followed for unfractionated heparin."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Warfarin's first days are pro-Clot: C falls first",
+     "meaning": "Protein C has a short half-life, so it falls before factors II, IX and X. For the first few days of warfarin the patient is briefly hypercoagulable, which is why heparin bridging is used and why skin necrosis occurs in protein C deficiency."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Bernard-Soulier: Big platelets, Ib. Glanzmann: Grip lost, IIb/IIIa.",
+     "meaning": "Bernard-Soulier syndrome lacks glycoprotein Ib, so large platelets cannot attach to von Willebrand factor. Glanzmann thrombasthenia lacks glycoprotein IIb/IIIa, so platelets cannot grip each other through fibrinogen. Both are treated with platelets."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "DIDNT HEAL",
+     "meaning": [
+      "Diabetes",
+      "Infection",
+      "Drugs such as steroids and chemotherapy",
+      "Nutritional deficiency",
+      "Tissue necrosis",
+      "Hypoxia and ischemia",
+      "Excessive tension on the edges",
+      "Another wound competing for substrate",
+      "Low temperature"
+     ],
+     "note": "Checklist for a wound that is not healing; infection is the most common cause."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Three first, one forever",
+     "meaning": "Type III collagen appears first in granulation tissue and the early wound; type I collagen replaces it and is the collagen of mature scar, skin, bone and tendon."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "The wound's shift roster",
+     "meaning": "Platelets clock in within minutes and plug the leak. Neutrophils take the first night shift and are busiest at 24-48 hours. Macrophages take over by day 2-3 and run the site. Fibroblasts arrive to build from about day 4, and the remodeling crew works for up to a year."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Thromboelastography: what each segment means",
+     "headers": [
+      "Parameter",
+      "What it measures",
+      "Abnormal pattern",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "R time",
+       "Time to first fibrin: clotting factors",
+       "Prolonged",
+       "Plasma (protamine if heparin effect)"
+      ],
+      [
+       "K time",
+       "Time to reach a set clot firmness: fibrinogen",
+       "Prolonged",
+       "Cryoprecipitate or fibrinogen concentrate"
+      ],
+      [
+       "Alpha angle",
+       "Rate of clot build-up: fibrinogen",
+       "Decreased",
+       "Cryoprecipitate or fibrinogen concentrate"
+      ],
+      [
+       "Maximum amplitude",
+       "Clot strength: platelets, with fibrinogen",
+       "Decreased",
+       "Platelets"
+      ],
+      [
+       "LY30",
+       "Clot breakdown at 30 minutes: fibrinolysis",
+       "Increased",
+       "Tranexamic acid"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Anticoagulants and how to reverse them",
+     "headers": [
+      "Drug",
+      "Target",
+      "Monitoring",
+      "Reversal"
+     ],
+     "rows": [
+      [
+       "Unfractionated heparin",
+       "Antithrombin: IIa and Xa",
+       "aPTT or anti-Xa",
+       "Protamine, 1 mg per 100 units"
+      ],
+      [
+       "Low-molecular-weight heparin",
+       "Antithrombin: mainly Xa",
+       "Anti-Xa if needed",
+       "Protamine, partial effect"
+      ],
+      [
+       "Warfarin",
+       "Vitamin K epoxide reductase: II, VII, IX, X",
+       "INR",
+       "Four-factor concentrate plus intravenous vitamin K"
+      ],
+      [
+       "Dabigatran",
+       "Thrombin (IIa)",
+       "Thrombin time",
+       "Idarucizumab; dialysis"
+      ],
+      [
+       "Rivaroxaban, apixaban",
+       "Factor Xa",
+       "Drug-calibrated anti-Xa",
+       "Four-factor concentrate; andexanet alfa where available"
+      ],
+      [
+       "Argatroban, bivalirudin",
+       "Thrombin (IIa)",
+       "aPTT",
+       "None; stop the infusion (short half-life)"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Keloid versus hypertrophic scar",
+     "headers": [
+      "Feature",
+      "Keloid",
+      "Hypertrophic scar"
+     ],
+     "rows": [
+      [
+       "Borders",
+       "Extends beyond the original wound",
+       "Stays within the original wound"
+      ],
+      [
+       "Onset",
+       "Months after injury",
+       "Weeks after injury"
+      ],
+      [
+       "Natural course",
+       "Persists or grows",
+       "Often regresses over months to years"
+      ],
+      [
+       "Typical setting",
+       "Earlobe, deltoid, presternal; darker skin; familial",
+       "Flexor surfaces, wounds under tension, burns"
+      ],
+      [
+       "Treatment",
+       "Intralesional steroid, silicone, pressure; excision only with adjuvant",
+       "Silicone, pressure, steroid; release tension if across a joint"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Platelets falling on heparin",
+     "steps": [
+      "Confirm the fall: more than 50% from baseline, beginning 5-10 days after heparin was started (or within a day if heparin was given in roughly the previous month).",
+      "Look for thrombosis (limb duplex, graft check) and skin necrosis at injection sites; exclude sepsis, dilution and other drugs.",
+      "If the probability is intermediate or high, stop every source of heparin: infusions, subcutaneous doses, flushes, coated catheters and low-molecular-weight heparin.",
+      "Start a non-heparin anticoagulant at once: argatroban (liver cleared) if kidney function is poor, bivalirudin if liver function is poor.",
+      "Send the platelet factor 4 immunoassay; confirm a positive result with the serotonin release assay.",
+      "Do not transfuse platelets unless there is serious bleeding.",
+      "Start warfarin only after the platelet count has recovered (usually to at least 150,000/mm3; American Society of Hematology 2018), overlapping with the non-heparin agent."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing fresh frozen plasma for urgent warfarin reversal when four-factor concentrate with vitamin K is available, because plasma is slower, larger in volume and often incomplete.",
+    "Choosing platelet transfusion for uremic bleeding or heparin-induced thrombocytopenia, because the problem is platelet function or platelet activation, not platelet number.",
+    "Choosing diuretics for respiratory failure after transfusion when the patient is hypotensive with flat neck veins, because that is lung injury, not circulatory overload.",
+    "Choosing low-molecular-weight heparin or early warfarin after heparin-induced thrombocytopenia is suspected, because one cross-reacts and the other causes limb gangrene.",
+    "Choosing the neutrophil or the fibroblast as the essential cell of wound healing, because the macrophage is the cell whose absence stops repair.",
+    "Choosing excision alone for a keloid, or observation for it as if it were a hypertrophic scar, because keloids do not regress and recur after simple excision."
+   ]
+  },
+  {
+   "system": "infection",
+   "overview": "The exam tests surgical infection as a set of decisions: when prophylaxis is enough, when an infection needs a drain or a knife instead of a drug, and how long to treat once the source is controlled. Learn the wound classes, the prophylaxis rules and the handful of infections where delay kills (necrotizing infection, fulminant C. difficile colitis, line sepsis), then tie each antibiotic class to its mechanism and its typical resistance.",
+   "mustKnow": [
+    "Wound classes: I clean, II clean-contaminated (hollow viscus entered under control), III contaminated (gross spillage, fresh trauma), IV dirty (pus, perforation, devitalized tissue).",
+    "Prophylactic antibiotics go in within 60 minutes before incision (120 minutes for vancomycin and fluoroquinolones) and stop at closure.",
+    "Redose cefazolin every 4 hours during the operation and after blood loss above about 1,500 mL.",
+    "Staphylococcus aureus is the most common organism in surgical site infection; E. coli and Bacteroides fragilis dominate intra-abdominal infection.",
+    "A superficial wound infection is treated by opening the incision; antibiotics are added only for cellulitis, systemic signs or prosthetic material.",
+    "Necrotizing soft tissue infection is a clinical diagnosis: pain beyond the erythema, crepitus, gray drainage, sepsis. Debride immediately and add clindamycin for toxin suppression.",
+    "After adequate source control of an intra-abdominal infection, about 4 days of antibiotics is enough; failure to improve means look for an undrained collection.",
+    "Fulminant C. difficile colitis: oral vancomycin 500 mg every 6 hours plus intravenous metronidazole; total abdominal colectomy with end ileostomy for shock, megacolon or perforation.",
+    "Candidemia: echinocandin, remove central lines, dilated eye examination, treat 14 days after the first negative culture.",
+    "Line infection with S. aureus, Pseudomonas, Candida or sepsis: remove the catheter. Guidewire exchange is not treatment.",
+    "Postoperative fever in the first hours with wound pain and thin drainage is a clostridial or streptococcal wound infection until the dressing has been taken down.",
+    "Tetanus: fewer than 3 doses or unknown history gets vaccine for any wound, plus immune globulin if the wound is not clean and minor.",
+    "Needlestick: hepatitis B has vaccine and immune globulin, HIV has 28 days of three-drug prophylaxis, hepatitis C has follow-up testing only.",
+    "Aminoglycosides need oxygen to enter bacteria, so they fail against anaerobes and in the acidic, low-oxygen core of an abscess."
+   ],
+   "mnemonics": [
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Rule of 3s for needlesticks: 30, 3, 0.3",
+     "meaning": "Approximate risk of transmission after a needlestick from a positive source: hepatitis B about 30% (e antigen-positive source, nonimmune worker), hepatitis C about 3% or less, HIV about 0.3%.",
+     "note": "Modern estimates for hepatitis C are closer to 2% or lower; the order of magnitude is what is tested."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "The wound-class kitchen",
+     "meaning": "Class I: you never opened the fridge. Class II: you opened it carefully and nothing spilled. Class III: the soup spilled on the floor. Class IV: the soup was already rotten when you arrived."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Wind, water, wound, walking, wonder drugs: but hours-old fever means look at the wound",
+     "meaning": "Timing of postoperative fever runs from atelectasis (day 1-2) to urinary infection (day 3), wound infection (day 5), venous thrombosis (day 5-7) and drug fever or abscess (after day 7). A high fever in the first hours breaks the order: unwrap the wound for clostridial or streptococcal infection.",
+     "note": "The first five words are a widely used classroom sequence. Atelectasis is common early but is a poorly supported cause of fever, so treat day 1-2 fever as a prompt to examine the patient, not as a diagnosis."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Walls versus factories",
+     "meaning": "Cell wall drugs (beta-lactams, vancomycin, echinocandins for fungi) kill by breaking the wall. Ribosome drugs split by subunit: aminoglycosides and tetracyclines hit 30S; clindamycin, macrolides and linezolid hit 50S."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Daptomycin drowns in the lung",
+     "meaning": "Picture daptomycin molecules sinking into a pool of soapy surfactant in the alveoli. Surfactant inactivates the drug, so it treats bacteremia and soft tissue infection but never pneumonia."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Fist fights grow Eikenella, pets grow Pasteurella",
+     "meaning": "Human bites and clenched-fist injuries carry Eikenella corrodens; cat and dog bites carry Pasteurella multocida. Amoxicillin-clavulanate covers both, and clenched-fist wounds over a knuckle need joint exploration."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Surgical wound classes",
+     "headers": [
+      "Class",
+      "Definition",
+      "Example",
+      "Relative infection risk"
+     ],
+     "rows": [
+      [
+       "I Clean",
+       "No hollow viscus entered, no inflammation",
+       "Inguinal hernia repair, thyroidectomy",
+       "Lowest (about 1-2%)"
+      ],
+      [
+       "II Clean-contaminated",
+       "Gastrointestinal, biliary, respiratory or urinary tract entered under controlled conditions",
+       "Elective colectomy, cholecystectomy",
+       "Low (under 10%)"
+      ],
+      [
+       "III Contaminated",
+       "Gross spillage, acute nonpurulent inflammation, fresh traumatic wound, major break in technique",
+       "Enterotomy with spillage, gunshot wound to the colon",
+       "Moderate (about 10-20%)"
+      ],
+      [
+       "IV Dirty-infected",
+       "Pus, perforated viscus, old traumatic wound with devitalized tissue",
+       "Perforated diverticulitis with abscess",
+       "Highest (up to about 40%)"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Antibiotic class, target and typical resistance",
+     "headers": [
+      "Drug class",
+      "Target",
+      "Resistance or caveat to know"
+     ],
+     "rows": [
+      [
+       "Beta-lactams",
+       "Penicillin-binding proteins (cell wall cross-linking)",
+       "Beta-lactamases; MRSA makes PBP2a (mecA)"
+      ],
+      [
+       "Vancomycin",
+       "D-Ala-D-Ala end of the wall precursor",
+       "VRE changes it to D-Ala-D-Lac; flushing infusion reaction if given fast; nephrotoxic"
+      ],
+      [
+       "Aminoglycosides",
+       "30S ribosome, bactericidal",
+       "Modifying enzymes; no anaerobic activity; nephrotoxic and ototoxic"
+      ],
+      [
+       "Clindamycin, macrolides, linezolid",
+       "50S ribosome",
+       "erm methylation of 23S rRNA (macrolides, clindamycin); clindamycin suppresses toxin production; linezolid causes thrombocytopenia"
+      ],
+      [
+       "Fluoroquinolones",
+       "DNA gyrase and topoisomerase IV",
+       "Target mutations and efflux; tendon rupture, QT prolongation"
+      ],
+      [
+       "Metronidazole",
+       "DNA damage by reduced radicals in anaerobes",
+       "Disulfiram-like reaction; peripheral neuropathy with long courses"
+      ],
+      [
+       "Echinocandins",
+       "Beta-1,3-glucan synthase in the fungal wall",
+       "First line for candidemia; poor urine and central nervous system penetration"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected intra-abdominal infection after an operation",
+     "steps": [
+      "Resuscitate and assess stability; fever, ileus or leukocytosis after about day 4-5 raises suspicion of abscess or leak.",
+      "Start empiric antibiotics that cover enteric gram-negative rods and anaerobes; broaden for health care-associated infection.",
+      "If there is diffuse peritonitis or shock without another cause, go to the operating room for source control.",
+      "If the patient is stable, obtain computed tomography with intravenous and enteric contrast.",
+      "A sizable, accessible, walled-off collection is drained percutaneously under image guidance; send fluid for culture.",
+      "Multiple or inaccessible collections, an uncontrolled leak or failure of drainage needs an operation.",
+      "After adequate source control, give about 4 days of antibiotics and stop.",
+      "If fever or leukocytosis persists, repeat imaging for a residual collection instead of extending the course."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Tetanus prophylaxis",
+     "headers": [
+      "Immunization history",
+      "Clean, minor wound",
+      "All other wounds"
+     ],
+     "rows": [
+      [
+       "Unknown or fewer than 3 doses",
+       "Vaccine",
+       "Vaccine plus tetanus immune globulin"
+      ],
+      [
+       "3 or more doses, last dose within 5 years",
+       "Nothing",
+       "Nothing"
+      ],
+      [
+       "3 or more doses, last dose 5-10 years ago",
+       "Nothing",
+       "Vaccine"
+      ],
+      [
+       "3 or more doses, last dose more than 10 years ago",
+       "Vaccine",
+       "Vaccine"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing CT or MRI when the examination already shows crepitus, skin necrosis and shock, because imaging feels safer than operating; the delay is what raises mortality in necrotizing infection.",
+    "Choosing a longer or broader antibiotic course when fever persists after an abdominal operation, because the real problem is an undrained collection that needs source control.",
+    "Choosing guidewire exchange or antibiotic lock for a line infected with S. aureus or Candida, because salvage is only for low-virulence organisms in long-term catheters.",
+    "Choosing segmental colectomy for fulminant C. difficile colitis because the serosa looks normal; the disease is mucosal and involves the whole colon.",
+    "Choosing fluconazole for a septic patient with yeast in the blood before the species is known, because C. glabrata and C. krusei are often resistant; start an echinocandin.",
+    "Choosing to continue prophylactic antibiotics for days after closure because a drain or prosthesis is in place; prophylaxis ends at closure regardless of drains."
+   ]
+  },
+  {
+   "system": "periop",
+   "overview": "Perioperative questions test whether you can get a patient with real comorbidities safely through an operation: which drugs to hold and for how long, who needs cardiac testing, and what the anesthetic agents do when they go wrong. Study it as three lists (medications to stop or continue, anesthetic drugs with their signature side effects, and postoperative emergencies with one-line treatments) and practice the local anesthetic dose calculation until it is automatic.",
+   "mustKnow": [
+    "A patient who can perform 4 or more metabolic equivalents (two flights of stairs) without symptoms needs no stress testing before elective noncardiac surgery.",
+    "Revised cardiac risk index: high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes, creatinine above 2 mg/dL.",
+    "Continue beta-blockers and statins through surgery; do not start a high-dose beta-blocker on the day of the operation.",
+    "Elective surgery waits about 30 days after a bare-metal stent and about 6 months after a drug-eluting stent; aspirin is continued when possible.",
+    "Warfarin is stopped 5 days before major surgery; bridge with heparin for a mechanical mitral valve or very recent venous thromboembolism, not for ordinary atrial fibrillation.",
+    "SGLT2 inhibitors are stopped at least 3 days before surgery (FDA labeling, 2020) to avoid euglycemic ketoacidosis; metformin is held on the day of surgery.",
+    "Prednisone above about 5 mg daily for more than 3 weeks can suppress the adrenal axis; refractory postoperative hypotension in such a patient gets hydrocortisone 100 mg.",
+    "Malignant hyperthermia: volatile agents and succinylcholine trigger it, rising end-tidal carbon dioxide is the first sign, dantrolene 2.5 mg/kg is the treatment.",
+    "Succinylcholine is avoided in burns, denervation, crush injury, prolonged immobility and hyperkalemia; rocuronium is the alternative and sugammadex reverses it.",
+    "Lidocaine maximum is about 4.5 mg/kg plain and 7 mg/kg with epinephrine; 1% means 10 mg/mL. Local anesthetic toxicity is treated with 20% lipid emulsion.",
+    "Etomidate keeps blood pressure stable but inhibits 11-beta-hydroxylase; ketamine raises pulse and pressure and bronchodilates; propofol drops blood pressure.",
+    "Nitrous oxide diffuses into closed gas spaces: avoid it in bowel obstruction, pneumothorax and middle ear surgery.",
+    "Stopping smoking for 4 to 8 weeks or more before surgery lowers pulmonary complications; upper abdominal and thoracic incisions carry the highest pulmonary risk.",
+    "Postoperative delirium is managed by removing benzodiazepines and anticholinergics and treating the cause; haloperidol only for dangerous agitation."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "CHIRPS",
+     "meaning": [
+      "Cerebrovascular disease",
+      "Heart failure",
+      "Ischemic heart disease",
+      "Renal insufficiency (creatinine above 2 mg/dL)",
+      "Pancreas failing: insulin-treated diabetes",
+      "Surgery that is high risk (vascular, intraperitoneal, intrathoracic)"
+     ],
+     "note": "The six factors of the revised cardiac risk index; each adds one point."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Hold countdown: 5 warfarin and clopidogrel, 3 flozins, 2 direct anticoagulants, 0 metformin",
+     "meaning": "Approximate days to stop before major surgery: warfarin and clopidogrel 5 (clopidogrel up to 7), SGLT2 inhibitors 3, direct oral anticoagulants about 2 (longer with renal impairment), metformin the morning of surgery."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Three induction agents, three personalities",
+     "meaning": "Propofol is the calm one that drops the pressure. Etomidate is the steady one that silences the adrenal. Ketamine is the excitable one that raises pulse and pressure, opens the bronchi and leaves strange dreams."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Sugammadex is a doughnut",
+     "meaning": "Picture a ring-shaped sugar molecule swallowing a rocuronium molecule whole and carrying it to the kidney. It encapsulates aminosteroid blockers (rocuronium, vecuronium) and does nothing for succinylcholine or cisatracurium."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "The ladder of local anesthetic toxicity",
+     "meaning": "The patient climbs one rung at a time: numb lips and a metallic taste, ringing ears, slurred speech, a seizure, then the heart stops. Bupivacaine can skip straight to the top rung. Lipid emulsion is the way back down."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Nausea risk has four equal points",
+     "meaning": "Female sex, nonsmoker, previous postoperative nausea or motion sickness, and postoperative opioids each add about the same risk. With two or more, give combination prophylaxis such as ondansetron plus dexamethasone."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Home medications around major elective surgery",
+     "headers": [
+      "Drug",
+      "Plan",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Beta-blocker, statin",
+       "Continue, including the morning of surgery",
+       "Withdrawal raises ischemic events"
+      ],
+      [
+       "Aspirin for a coronary stent",
+       "Continue for most operations",
+       "Stent thrombosis outweighs bleeding"
+      ],
+      [
+       "Clopidogrel",
+       "Hold 5-7 days if the stent period has passed",
+       "Irreversible P2Y12 blockade"
+      ],
+      [
+       "Warfarin",
+       "Hold 5 days; bridge only for high thrombotic risk",
+       "Long half-life of clotting factors"
+      ],
+      [
+       "Direct oral anticoagulant",
+       "Hold about 2 days, longer with renal impairment; no bridge",
+       "Short half-life"
+      ],
+      [
+       "SGLT2 inhibitor",
+       "Hold at least 3 days",
+       "Euglycemic ketoacidosis"
+      ],
+      [
+       "Chronic prednisone",
+       "Take usual dose; add stress-dose hydrocortisone for major surgery",
+       "Suppressed adrenal axis"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Anesthetic drugs and their signature problem",
+     "headers": [
+      "Drug",
+      "Useful property",
+      "Signature problem"
+     ],
+     "rows": [
+      [
+       "Propofol",
+       "Rapid on and off, antiemetic",
+       "Hypotension, respiratory depression"
+      ],
+      [
+       "Etomidate",
+       "Hemodynamically stable induction",
+       "Adrenal suppression (11-beta-hydroxylase)"
+      ],
+      [
+       "Ketamine",
+       "Analgesia, bronchodilation, preserved breathing",
+       "Tachycardia, hypertension, emergence hallucinations"
+      ],
+      [
+       "Succinylcholine",
+       "Fastest onset, shortest duration",
+       "Hyperkalemia, malignant hyperthermia, prolonged block with pseudocholinesterase deficiency"
+      ],
+      [
+       "Rocuronium",
+       "Rapid-sequence alternative, reversed by sugammadex",
+       "Long duration at intubating doses"
+      ],
+      [
+       "Cisatracurium",
+       "Hofmann elimination: safe in renal and hepatic failure",
+       "Slower onset"
+      ],
+      [
+       "Nitrous oxide",
+       "Fast, weak, analgesic",
+       "Expands closed gas spaces; nausea"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Cardiac evaluation before noncardiac surgery",
+     "steps": [
+      "Emergency operation: proceed, with monitoring and risk-factor management; do not delay for testing.",
+      "Active cardiac condition (acute coronary syndrome, decompensated heart failure, severe symptomatic valve disease, unstable arrhythmia): treat it first.",
+      "Low-risk operation (for example skin, breast, cataract, endoscopy): proceed without testing.",
+      "Functional capacity of 4 or more metabolic equivalents without symptoms: proceed without testing.",
+      "Poor or unknown capacity with risk factors: order stress testing only if the result would change management.",
+      "Coronary revascularization before surgery is done only when it is indicated on its own merits, not to get the patient through the operation.",
+      "Recent stent: defer elective surgery until the minimum dual antiplatelet period has passed."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected malignant hyperthermia in the operating room",
+     "steps": [
+      "Recognize: unexplained rise in end-tidal carbon dioxide, tachycardia, rigidity; fever is late.",
+      "Stop the volatile agent and succinylcholine; call for help and the dantrolene cart.",
+      "Hyperventilate with 100% oxygen at high flow; switch to intravenous anesthesia.",
+      "Give dantrolene 2.5 mg/kg intravenously and repeat until signs resolve.",
+      "Cool the patient actively and treat hyperkalemia and acidosis; avoid calcium channel blockers.",
+      "Maintain urine output to protect the kidney from myoglobin; follow creatine kinase and potassium.",
+      "Admit to intensive care for at least 24 hours because signs recur in up to a quarter of patients; counsel the family about testing."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing preoperative stress testing for a patient who climbs stairs without symptoms, because testing feels thorough; good functional capacity ends the workup.",
+    "Choosing heparin bridging for every patient on warfarin, because it seems protective; in atrial fibrillation without a mechanical valve it only adds bleeding.",
+    "Choosing sepsis workup and more vasopressors for refractory hypotension in a patient on chronic prednisone, because fever suggests infection; give hydrocortisone first.",
+    "Choosing fever as the first sign of malignant hyperthermia, because of the name; the earliest sign is a rising end-tidal carbon dioxide.",
+    "Choosing succinylcholine for rapid intubation weeks after a burn or spinal cord injury, because it is the fastest agent; upregulated receptors cause lethal hyperkalemia.",
+    "Choosing lorazepam or restraints for an agitated older patient after surgery, because they quiet the room; both prolong delirium unless the cause is alcohol withdrawal."
+   ]
+  },
+  {
+   "system": "critical-care",
+   "overview": "The exam tests bedside physiology: reading a hemodynamic profile, matching a vasoactive drug to its receptor, setting and troubleshooting a ventilator, and recognising the handful of ICU emergencies that have one correct immediate action. Learn the equations and the shock table until you can reproduce them from memory, then practise turning a set of numbers into a diagnosis and a next step.",
+   "mustKnow": [
+    "Oxygen delivery = cardiac output x (1.34 x Hb x SaO2 + 0.003 x PaO2) x 10; hemoglobin and saturation dominate, dissolved oxygen is minor.",
+    "Normal oxygen extraction is about 25%, so normal SvO2 is about 75%. Low SvO2 means poor delivery; high SvO2 in shock means sepsis, shunting or cyanide.",
+    "Septic shock: low SVR, high cardiac output, low-normal wedge. Cardiogenic: low output, high wedge, high SVR. Hypovolemic: low wedge, low output, high SVR.",
+    "Tamponade equalises diastolic pressures (CVP = pulmonary artery diastolic = wedge). Massive pulmonary embolism gives a high CVP with a normal or low wedge.",
+    "Norepinephrine is the first vasopressor in septic shock; add vasopressin next, then hydrocortisone for a persisting requirement (Surviving Sepsis Campaign 2021).",
+    "ARDS ventilation: tidal volume 6 mL/kg predicted body weight, plateau pressure 30 cm H2O or less, permissive hypercapnia, prone if PaO2/FiO2 stays below 150.",
+    "PaCO2 is controlled by minute ventilation (rate and tidal volume); PaO2 is controlled by FiO2 and mean airway pressure (PEEP).",
+    "Rapid shallow breathing index = respiratory rate / tidal volume in liters; below 105 predicts successful extubation.",
+    "Prerenal azotemia: FENa below 1%, urine sodium below 20, BUN:Cr above 20, urine osmolality above 500. Tubular necrosis: FENa above 2%, muddy brown casts.",
+    "Abdominal compartment syndrome: bladder pressure above 20 mm Hg with new organ dysfunction; treat with decompressive laparotomy.",
+    "Stress ulcer prophylaxis is indicated for mechanical ventilation beyond 48 hours or coagulopathy; stop it when the risk ends.",
+    "Unstable tachyarrhythmia gets synchronized cardioversion; stable postoperative atrial fibrillation gets rate control and correction of triggers.",
+    "ICU glucose is commonly kept at 140-180 mg/dL; intensive control to the normal range raised mortality and severe hypoglycemia (NICE-SUGAR 2009).",
+    "Brain death: irreversible cause, no confounders, coma, absent brainstem reflexes and a positive apnea test (PaCO2 60 mm Hg or more, rise of 20 or more)."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "CHOD",
+     "meaning": [
+      "Cardiogenic: the pump fails",
+      "Hypovolemic: the tank is empty",
+      "Obstructive: the outflow or filling is blocked",
+      "Distributive: the pipes are too wide"
+     ],
+     "note": "Only distributive shock has a low SVR; the other three have a low output with a high SVR."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "HOSE",
+     "meaning": [
+      "Head of bed up 30-45 degrees",
+      "Oral care",
+      "Sedation interruption every day",
+      "Extubate early with a daily breathing trial"
+     ],
+     "note": "Bundle for preventing ventilator-associated pneumonia; the tube is the hose."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Squeeze, push, or both",
+     "meaning": "Phenylephrine and vasopressin only squeeze vessels (alpha-1 and V1). Dobutamine and milrinone push the heart and relax vessels. Norepinephrine mostly squeezes with a little push; epinephrine does both strongly."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Tension pneumothorax versus tamponade",
+     "meaning": "Both give hypotension with distended neck veins. Tension pneumothorax has absent breath sounds on one side and high airway pressures: decompress the chest. Tamponade has clear, equal lungs, muffled heart sounds and equalised pressures: drain the pericardium (after heart surgery it is clot, so reopen the chest)."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Rate and volume move CO2; oxygen and PEEP move O2",
+     "meaning": "To fix a high PaCO2 raise the respiratory rate or tidal volume. To fix a low PaO2 raise FiO2 or PEEP. Changing the wrong pair is a classic distractor."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "The ARDS lung is a baby lung",
+     "meaning": "Only a small part of the injured lung still takes air, about the size of a child's lung. Give it child-sized breaths (6 mL/kg of predicted weight) or the healthy part is overstretched."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "SvO2 tells you which side failed",
+     "meaning": "Low mixed venous saturation: delivery is short (low output, anemia, hypoxemia) and tissues are extracting more. High mixed venous saturation in a shocked patient: tissues cannot extract (sepsis, cyanide) or blood is bypassing them."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Shock profiles on a pulmonary artery catheter",
+     "headers": [
+      "Type",
+      "CVP",
+      "Wedge pressure",
+      "Cardiac output",
+      "SVR",
+      "SvO2"
+     ],
+     "rows": [
+      [
+       "Hypovolemic",
+       "Low",
+       "Low",
+       "Low",
+       "High",
+       "Low"
+      ],
+      [
+       "Cardiogenic (left ventricle)",
+       "High",
+       "High",
+       "Low",
+       "High",
+       "Low"
+      ],
+      [
+       "Septic (early)",
+       "Low or normal",
+       "Low or normal",
+       "High",
+       "Low",
+       "High"
+      ],
+      [
+       "Neurogenic",
+       "Low",
+       "Low",
+       "Low or normal, with bradycardia",
+       "Low",
+       "Variable"
+      ],
+      [
+       "Tamponade",
+       "High",
+       "High, equal to CVP",
+       "Low",
+       "High",
+       "Low"
+      ],
+      [
+       "Massive pulmonary embolism",
+       "High",
+       "Normal or low",
+       "Low",
+       "High",
+       "Low"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Vasoactive drugs: receptor and best use",
+     "headers": [
+      "Drug",
+      "Main receptor or target",
+      "Net effect",
+      "Typical use"
+     ],
+     "rows": [
+      [
+       "Norepinephrine",
+       "Alpha-1, some beta-1",
+       "Raises SVR, maintains output",
+       "First line in septic shock"
+      ],
+      [
+       "Vasopressin",
+       "V1 (vessels), V2 (kidney)",
+       "Raises SVR, no inotropy",
+       "Added to norepinephrine in vasodilatory shock"
+      ],
+      [
+       "Phenylephrine",
+       "Alpha-1 only",
+       "Raises SVR, reflex bradycardia",
+       "Vasodilation with a normal heart, such as after spinal anesthesia"
+      ],
+      [
+       "Epinephrine",
+       "Beta-1 and beta-2, alpha-1 at higher dose",
+       "Raises output and SVR, raises lactate",
+       "Anaphylaxis, cardiac arrest, refractory shock"
+      ],
+      [
+       "Dobutamine",
+       "Beta-1, some beta-2",
+       "Raises output, slight fall in SVR",
+       "Cardiogenic shock with adequate pressure"
+      ],
+      [
+       "Milrinone",
+       "Phosphodiesterase 3 inhibitor",
+       "Raises output, lowers systemic and pulmonary resistance",
+       "Low output with beta blockade or pulmonary hypertension"
+      ],
+      [
+       "Dopamine",
+       "Dopamine, beta-1, then alpha-1 with rising dose",
+       "Dose dependent; more arrhythmia",
+       "Rarely preferred; selected bradycardic patients"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Daily pathway to extubation",
+     "steps": [
+      "Confirm the reason for intubation is resolving and the patient is off or on minimal vasopressors.",
+      "Check oxygenation: FiO2 0.40-0.50 or less and PEEP 5-8 cm H2O or less with an acceptable PaO2.",
+      "Interrupt sedation; the patient should wake, follow commands and trigger breaths.",
+      "Run a spontaneous breathing trial for 30-120 minutes on a T-piece or low pressure support.",
+      "Calculate rate / tidal volume in liters; above 105, or distress, desaturation or instability, means rest and retry tomorrow.",
+      "If the trial is passed, confirm airway protection: effective cough, manageable secretions, cuff leak if at risk of edema.",
+      "Extubate; if prolonged ventilation is expected instead, plan a tracheostomy."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Low urine output after surgery",
+     "steps": [
+      "Check the catheter: flush it, look for kinks, scan the bladder.",
+      "Assess volume and perfusion: heart rate, pressure, drains, hemoglobin, examination.",
+      "If the abdomen is tense or airway pressures are rising, measure bladder pressure for compartment syndrome.",
+      "If hypovolemic, give an isotonic bolus and reassess; look for bleeding.",
+      "If the picture is unclear, send urine sodium, creatinine and osmolality; FENa below 1% is prerenal, above 2% is tubular injury.",
+      "Stop nephrotoxins, dose-adjust drugs, and obtain ultrasonography if obstruction is possible.",
+      "Start renal replacement for refractory acidosis, hyperkalemia, volume overload, uremic complications or dialyzable toxins; use a continuous mode if on vasopressors."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing more fluid for a high central venous pressure with hypotension when the cause is tamponade, tension pneumothorax, right heart failure from embolism or abdominal compartment syndrome, because the high pressure is transmitted and fluid does not fix obstruction.",
+    "Choosing a tidal volume from the patient's actual weight in ARDS when it should come from predicted body weight based on height, because lung size does not grow with obesity.",
+    "Choosing fibrinolysis for a postoperative ST-elevation infarction or massive pulmonary embolism when recent major surgery calls for catheter or surgical treatment, because the drug dissolves the surgical clot too.",
+    "Choosing a diuretic for postoperative oliguria when the urine indices are prerenal, because making more urine without restoring perfusion deepens hypovolemia and risks converting prerenal azotemia into tubular necrosis.",
+    "Choosing a rate-control drug for atrial fibrillation with hypotension or ischemia when synchronized cardioversion is needed, because diltiazem and beta blockers lower the pressure further.",
+    "Choosing to raise the respiratory rate when a patient with obstructive lung disease becomes hypotensive on the ventilator, because a shorter expiratory time worsens breath stacking."
+   ]
+  },
+  {
+   "system": "trauma-burns",
+   "overview": "Trauma questions are decision questions: given the mechanism, the vital signs and one test result, where does the patient go next (operating room, scanner, angiography suite or observation)? Learn each algorithm as a fork driven by hemodynamic stability, then memorize the short list of numbers and anatomic rules (shock classes, chest tube thresholds, neck and retroperitoneal zones). Burn questions reward a few calculations and the side effects of topical agents.",
+   "mustKnow": [
+    "Primary survey order is airway with cervical spine protection, breathing, circulation, disability, exposure; fix each problem before moving on.",
+    "Systolic pressure does not fall until class III hemorrhage (30% to 40% of blood volume); tachycardia and a narrowed pulse pressure come first.",
+    "Unstable with a positive FAST goes to laparotomy; a stable patient goes to CT, whatever the FAST shows.",
+    "Hemothorax needs thoracotomy for about 1,500 mL on chest tube insertion or about 200 mL/h for 2 to 4 hours; retained clot needs early thoracoscopic evacuation.",
+    "Emergency department thoracotomy works best for penetrating chest wounds with signs of life lost on or just before arrival.",
+    "Penetrating neck injury: hard signs mean operative exploration; stable patients with platysma violation get CT angiography.",
+    "Blunt aortic injury occurs at the isthmus just distal to the left subclavian artery; give a beta-blocker first, then endovascular repair.",
+    "Blunt spleen or liver injury: stability, not grade, decides operation; a contrast blush in a stable patient is embolized.",
+    "Hypothermia, acidosis and coagulopathy call for damage control: pack, staple, temporary closure, resuscitate, return in 24 to 48 hours.",
+    "Blunt retroperitoneal hematoma: explore zone I; leave zones II and III closed unless expanding or pulsatile.",
+    "Blood at the meatus means retrograde urethrogram before a catheter; intraperitoneal bladder rupture is repaired, extraperitoneal is drained by catheter.",
+    "Cerebral perfusion pressure equals mean arterial pressure minus intracranial pressure; avoid even one episode of hypotension or hypoxia after brain injury.",
+    "Burn resuscitation counts only partial- and full-thickness burns, times the clock from the injury, and is titrated to urine output of about 0.5 mL/kg/h in adults.",
+    "Mafenide causes metabolic acidosis and pain, silver sulfadiazine causes leukopenia, silver nitrate causes hyponatremia and methemoglobinemia."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "ABCDE",
+     "meaning": [
+      "Airway with cervical spine protection",
+      "Breathing and ventilation",
+      "Circulation with hemorrhage control",
+      "Disability (neurologic status)",
+      "Exposure and environmental control"
+     ],
+     "note": "The order is the answer to most 'next step' questions in an unstable patient."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Five places to hide a shock-sized bleed: chest, belly, pelvis, thighs, street",
+     "meaning": "Life-threatening blood loss can only be in the chest (radiograph), the abdomen (FAST), the pelvis and retroperitoneum (pelvic radiograph), the long bones (examination), or outside the body at the scene (history and wounds)."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Slow and warm is the cord; fast and cold is the blood",
+     "meaning": "Neurogenic shock gives hypotension with bradycardia and warm skin from lost sympathetic tone; hemorrhagic shock gives hypotension with tachycardia and cool, clammy skin. In trauma, assume blood until proven otherwise."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Tamponade is a heart in a tight fist",
+     "meaning": "The fist stops the heart from filling: neck veins bulge, the pressure falls and the sounds are muffled (Beck triad). Opening the fist (pericardial drainage by operation) is the treatment; fluid only buys minutes."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Urethra: look before you thread",
+     "meaning": "With blood at the meatus, perineal or scrotal hematoma, or a high-riding prostate, obtain a retrograde urethrogram before threading a catheter. If the urethra is disrupted, place a suprapubic tube."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Burn depth by touch: red hurts, blisters weep, leather sleeps",
+     "meaning": "Superficial burns are red and painful. Partial-thickness burns blister, weep and are very painful. Full-thickness burns are leathery, dry and insensate and need excision and grafting."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Pregnant trauma: tilt the mother to treat the child",
+     "meaning": "After about 20 weeks the uterus compresses the vena cava when supine, so displace it to the left. The best treatment for the fetus is resuscitation of the mother; maternal vital signs change late because of expanded blood volume."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Classes of hemorrhagic shock (70-kg adult)",
+     "headers": [
+      "Class",
+      "Blood loss",
+      "Pulse",
+      "Systolic pressure",
+      "Mental status and urine"
+     ],
+     "rows": [
+      [
+       "I",
+       "Under 15% (up to 750 mL)",
+       "Under 100/min",
+       "Normal",
+       "Normal; over 30 mL/h"
+      ],
+      [
+       "II",
+       "15% to 30% (750 to 1,500 mL)",
+       "100 to 120/min",
+       "Normal, narrowed pulse pressure",
+       "Anxious; 20 to 30 mL/h"
+      ],
+      [
+       "III",
+       "30% to 40% (1,500 to 2,000 mL)",
+       "120 to 140/min",
+       "Decreased",
+       "Confused; 5 to 15 mL/h"
+      ],
+      [
+       "IV",
+       "Over 40% (over 2,000 mL)",
+       "Over 140/min",
+       "Markedly decreased",
+       "Lethargic; negligible"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Blunt abdominal trauma",
+     "steps": [
+      "Complete the primary survey and start blood for a hypotensive patient.",
+      "Peritonitis or evisceration: laparotomy without further imaging.",
+      "Unstable: perform FAST with chest and pelvic radiographs.",
+      "Unstable with positive FAST: laparotomy.",
+      "Unstable with negative FAST: look for chest, pelvic, long-bone and external bleeding; repeat FAST or perform peritoneal lavage.",
+      "Stable: CT of the abdomen and pelvis with intravenous contrast.",
+      "Solid organ injury in a stable patient: nonoperative management, with angioembolization for a contrast blush.",
+      "Failure of nonoperative management (instability, peritonitis, ongoing transfusion): operate."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Retroperitoneal hematoma zones",
+     "headers": [
+      "Zone",
+      "Location and contents",
+      "Blunt mechanism",
+      "Penetrating mechanism"
+     ],
+     "rows": [
+      [
+       "I",
+       "Central: aorta, vena cava, pancreas, duodenum",
+       "Explore",
+       "Explore"
+      ],
+      [
+       "II",
+       "Lateral: kidneys, adrenals, ureters, ascending and descending colon",
+       "Leave unless expanding or pulsatile",
+       "Usually explore"
+      ],
+      [
+       "III",
+       "Pelvic: iliac vessels, presacral plexus",
+       "Do not open; binder, packing, angioembolization",
+       "Explore"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Topical burn agents",
+     "headers": [
+      "Agent",
+      "Eschar penetration",
+      "Pain",
+      "Signature side effect"
+     ],
+     "rows": [
+      [
+       "Silver sulfadiazine",
+       "Limited",
+       "Painless",
+       "Transient leukopenia; avoid with sulfonamide allergy"
+      ],
+      [
+       "Mafenide acetate",
+       "Excellent (ears, cartilage)",
+       "Painful",
+       "Hyperchloremic metabolic acidosis (carbonic anhydrase inhibition)"
+      ],
+      [
+       "Silver nitrate solution",
+       "Poor",
+       "Painless",
+       "Hyponatremia, hypochloremia, methemoglobinemia, black staining"
+      ],
+      [
+       "Bacitracin",
+       "Minimal",
+       "Painless",
+       "Contact dermatitis; used on face and superficial burns"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing CT for a hypotensive patient with a positive FAST, because the scanner feels more precise; instability sends the patient to the operating room.",
+    "Choosing splenectomy for a high-grade splenic injury in a stable patient, because grade seems to dictate surgery; hemodynamic status decides.",
+    "Choosing to open a pelvic or perirenal hematoma after blunt trauma, because it is in front of you; release of tamponade causes uncontrolled bleeding.",
+    "Choosing pericardiocentesis for traumatic tamponade, because it works for medical effusions; clotted blood needs an operative window, sternotomy or thoracotomy.",
+    "Choosing a urethral catheter in a man with pelvic fracture and blood at the meatus, because urine output is needed; a urethrogram comes first.",
+    "Choosing to start the burn fluid clock at hospital arrival, because that is when care began; the first 8 hours run from the time of injury, and superficial (first-degree) burns are left out of the burn size."
+   ]
+  },
+  {
+   "system": "onc-transplant",
+   "overview": "The exam tests the genes behind surgical cancer syndromes, how chemotherapy and radiation act and what they damage, and the principles of margins and nodal staging. In transplantation it tests immunology (HLA, crossmatch, rejection by timing), the mechanism and toxicity of each immunosuppressant, and the classic early complications of kidney and liver grafts. Study it as paired lists: gene and operation, drug and toxicity, timing and diagnosis.",
+   "mustKnow": [
+    "Tumor suppressors need both copies lost (APC, TP53, RB1, BRCA1/2, CDH1, PTEN); oncogenes need one activated copy (RET, KRAS, MYC, ERBB2, KIT).",
+    "Colorectal sequence: APC loss first, then KRAS activation, then TP53 loss. Lynch syndrome is mismatch repair failure (MLH1, MSH2, MSH6, PMS2) with microsatellite instability.",
+    "Prophylactic surgery by gene: APC -> proctocolectomy; RET -> thyroidectomy; CDH1 -> total gastrectomy; BRCA1/2 -> risk-reducing mastectomy and salpingo-oophorectomy.",
+    "Markers follow disease, they rarely diagnose it: CEA colorectal, AFP liver and germ cell, CA 19-9 pancreas and bile duct, CA-125 ovary, calcitonin medullary thyroid.",
+    "Radiation is most effective in M and G2 and least in late S; it needs oxygen to fix free-radical DNA damage, so hypoxic tumor centers are resistant.",
+    "Signature toxicities: doxorubicin heart, bleomycin lung, cisplatin kidney and ear, vincristine nerve, cyclophosphamide bladder, oxaliplatin cold neuropathy.",
+    "Sentinel node biopsy stages a clinically negative basin; a palpable node gets a needle biopsy instead. Melanoma margins never exceed 2 cm.",
+    "Hyperacute rejection: preformed antibody, minutes to hours, remove the graft. Acute: T cells, days to months, pulse steroids. Chronic: years, fibrosis, no good treatment.",
+    "Crossmatch mixes recipient serum with donor lymphocytes; a positive T-cell crossmatch stops a kidney transplant. HLA-DR matters most for matching.",
+    "Calcineurin inhibitors (tacrolimus, cyclosporine) cut IL-2 production and are nephrotoxic; sirolimus blocks mTOR, spares the kidney and impairs wound healing.",
+    "Perigraft fluid after kidney transplant: creatinine equal to serum is lymphocele, far above serum is urine leak. Sudden anuria: flush the catheter, then duplex the vessels.",
+    "Liver graft dysfunction: duplex the hepatic artery first. The grafted bile duct depends on that artery alone, so thrombosis causes bile leak and strictures.",
+    "Infection timeline: first month ordinary surgical infections; months 1-6 opportunists, led by cytomegalovirus; after 6 months community infections.",
+    "Skin squamous cell carcinoma is the most common post-transplant cancer; lymphoproliferative disorder is Epstein-Barr virus driven and first treated by reducing immunosuppression."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "THINK",
+     "meaning": [
+      "Tremor and other neurotoxicity",
+      "Hyperglycemia (new diabetes)",
+      "Increased blood pressure",
+      "Nephrotoxicity",
+      "K high (hyperkalemia)"
+     ],
+     "note": "Tacrolimus toxicity: think before raising the dose when creatinine climbs."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Rejection clock: minutes, months, years",
+     "meaning": "Hyperacute rejection happens within minutes to hours (antibody already present). Acute rejection happens in the first weeks to months (T cells, or new antibody). Chronic rejection takes years (fibrosis and vessel narrowing). The timing in the stem usually gives the answer."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Suppressors are brakes, oncogenes are accelerators",
+     "meaning": "A car still stops with one working brake, so tumor suppressors need both copies lost (two hits, loss of function). One stuck accelerator is enough to speed, so an oncogene needs only one activating mutation (gain of function)."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Class I is a name tag on everyone; class II is a badge worn only by security",
+     "meaning": "HLA class I (A, B, C) is on every nucleated cell and is read by CD8 T cells. Class II (DR, DQ, DP) is carried only by antigen-presenting cells and is read by CD4 T cells. The simple arithmetic check is 8 x 1 = 8 and 4 x 2 = 8."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Month one is the surgeon's bugs; months one to six are the pharmacist's bugs",
+     "meaning": "In the first month infections come from the operation and hospital (wound, urine, line, lung). From 1 to 6 months they come from the immunosuppression: cytomegalovirus above all, plus Pneumocystis, fungi and other opportunists."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "The kidney recipient's three plumbing failures",
+     "meaning": "Early, urine leaks from an ischemic ureter tip (fluid creatinine sky high). Weeks later, lymph leaks from cut iliac lymphatics (fluid creatinine equals serum, leg swells). The third is not a leak but a blockage: if blood stops flowing in, the urine stops flowing out at once: sudden anuria means check the catheter, then the artery."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Rejection by timing",
+     "headers": [
+      "Type",
+      "Timing",
+      "Mechanism",
+      "Biopsy clue",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Hyperacute",
+       "Minutes to hours",
+       "Preformed antibody to ABO or HLA; complement",
+       "Thrombosis, necrosis",
+       "Remove graft; prevent by crossmatch"
+      ],
+      [
+       "Acute cellular",
+       "Days to months",
+       "Recipient T cells against donor HLA",
+       "Lymphocytes, tubulitis or endothelialitis",
+       "Pulse steroids; antithymocyte globulin if resistant"
+      ],
+      [
+       "Acute antibody-mediated",
+       "Days to months",
+       "New or rebounding donor-specific antibody",
+       "C4d in capillaries",
+       "Plasmapheresis, immunoglobulin, rituximab"
+      ],
+      [
+       "Chronic",
+       "Months to years",
+       "Mixed immune and nonimmune injury",
+       "Intimal fibrosis, atrophy, scarring",
+       "None effective; retransplant"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Immunosuppressants: target and toxicity",
+     "headers": [
+      "Drug",
+      "Mechanism",
+      "Toxicity to remember"
+     ],
+     "rows": [
+      [
+       "Tacrolimus",
+       "Binds FK-binding protein; inhibits calcineurin; less IL-2",
+       "Kidney, tremor, diabetes, high potassium"
+      ],
+      [
+       "Cyclosporine",
+       "Binds cyclophilin; inhibits calcineurin",
+       "Kidney, hypertension, gum hyperplasia, hirsutism"
+      ],
+      [
+       "Sirolimus",
+       "Binds FK-binding protein; inhibits mTOR",
+       "Poor wound healing, lymphocele, lipids, cytopenias"
+      ],
+      [
+       "Mycophenolate",
+       "Inhibits inosine monophosphate dehydrogenase",
+       "Diarrhea, leukopenia"
+      ],
+      [
+       "Azathioprine",
+       "Purine analog",
+       "Marrow suppression; toxic with allopurinol"
+      ],
+      [
+       "Corticosteroids",
+       "Block cytokine gene transcription",
+       "Poor healing, diabetes, bone loss"
+      ],
+      [
+       "Antithymocyte globulin",
+       "Depletes T cells",
+       "Cytokine release, later lymphoproliferative disorder"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Hereditary syndromes the surgeon acts on",
+     "headers": [
+      "Gene",
+      "Syndrome",
+      "Main tumors",
+      "Surgical point"
+     ],
+     "rows": [
+      [
+       "APC",
+       "Familial adenomatous polyposis",
+       "Colon, duodenum, desmoid",
+       "Prophylactic proctocolectomy"
+      ],
+      [
+       "Mismatch repair genes",
+       "Lynch",
+       "Colon (right sided), endometrium, ovary, stomach",
+       "Early frequent colonoscopy; consider extended colectomy"
+      ],
+      [
+       "RET",
+       "Multiple endocrine neoplasia 2",
+       "Medullary thyroid, pheochromocytoma",
+       "Early thyroidectomy; exclude pheochromocytoma first"
+      ],
+      [
+       "CDH1",
+       "Hereditary diffuse gastric cancer",
+       "Signet-ring gastric, lobular breast",
+       "Prophylactic total gastrectomy"
+      ],
+      [
+       "BRCA1/2",
+       "Hereditary breast and ovarian",
+       "Breast, ovary, pancreas, prostate",
+       "Risk-reducing mastectomy, salpingo-oophorectomy"
+      ],
+      [
+       "TP53",
+       "Li-Fraumeni",
+       "Sarcoma, breast, brain, adrenal cortex, leukemia",
+       "Limit radiation where possible"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Rising creatinine or low urine output after kidney transplant",
+     "steps": [
+      "Flush or replace the bladder catheter and assess volume status",
+      "Check the calcineurin inhibitor trough (a high level suggests drug toxicity)",
+      "Duplex ultrasound: arterial and venous flow, hydronephrosis, fluid collection",
+      "No flow -> immediate re-exploration for arterial or venous thrombosis",
+      "Collection present -> aspirate and send creatinine: equal to serum is lymphocele (drain, then peritoneal window); far above serum is urine leak (catheter, stent or reimplantation)",
+      "Hydronephrosis without a collection -> ureteral stricture: nephrostomy and stent",
+      "Normal ultrasound and drug level -> graft biopsy for rejection or BK virus nephropathy"
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing pulse steroids for every creatinine rise when the ultrasound has not been done, because vascular and urologic causes must be excluded before rejection is treated.",
+    "Choosing continued endoscopic surveillance for a CDH1 carrier from a diffuse gastric cancer family with a normal endoscopy, because signet-ring foci hide under normal mucosa and total gastrectomy is the recommended option.",
+    "Choosing panel-reactive antibody when the question describes recipient serum against this donor's cells, because that is the crossmatch.",
+    "Choosing chemotherapy first for post-transplant lymphoproliferative disorder, because reducing immunosuppression is the first step.",
+    "Choosing tacrolimus as the cause of wound dehiscence and hyperlipidemia, because that profile belongs to sirolimus; tacrolimus harms the kidney and nerves.",
+    "Choosing liver biopsy or cholangiography first for early liver graft dysfunction with a bile leak, because hepatic artery thrombosis must be excluded by duplex."
+   ]
+  },
+  {
+   "system": "stats-ethics",
+   "overview": "The exam asks you to calculate from a 2 x 2 table, name the error or bias in a described study, pick the right statistical test and choose the most professional action in an ethics or safety scenario. Practice the arithmetic until it is automatic, and for ethics learn the order of authority for decisions and the rule that patient safety and honesty come before convenience.",
+   "mustKnow": [
+    "Sensitivity = TP/(TP+FN); specificity = TN/(TN+FP). They belong to the test and do not change with prevalence.",
+    "Positive predictive value = TP/(TP+FP); negative predictive value = TN/(TN+FN). Both shift with prevalence.",
+    "Type I error (alpha) is a false positive finding; type II (beta) is a missed true difference. Power = 1 - beta and rises with sample size.",
+    "Number needed to treat = 1 / absolute risk reduction. Relative risk reduction overstates benefit when baseline risk is low.",
+    "Continuous outcome: t test for two groups, analysis of variance for three or more. Categorical outcome: chi-square, or Fisher exact for small counts.",
+    "Skewed or ordinal data use nonparametric tests: Mann-Whitney U for two groups, Kruskal-Wallis for three or more.",
+    "Evidence ranks: meta-analysis of randomized trials, randomized trial, cohort, case-control, case series, expert opinion.",
+    "Cohort studies start from exposure and give relative risk; case-control studies start from outcome and give odds ratios, and suit rare diseases.",
+    "Intention-to-treat analysis keeps patients in their assigned arm and preserves the benefit of randomization.",
+    "Informed consent needs capacity, disclosure of nature, risks, benefits and alternatives (including no treatment), understanding and a voluntary choice.",
+    "Capacity is decision-specific and judged by the physician; a capable adult may refuse life-saving treatment.",
+    "A designated health care agent outranks the default family hierarchy; surrogates decide by substituted judgment.",
+    "Errors that reach the patient are disclosed promptly by the team with an apology, whether or not harm occurred.",
+    "An impaired colleague is removed from patient care first and then reported through the chain of command; never events trigger root cause analysis."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SEAL",
+     "meaning": [
+      "Sample size larger",
+      "Effect size larger",
+      "Alpha set higher",
+      "Less variability in the data"
+     ],
+     "note": "Four things that raise statistical power."
+    },
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "SnNout and SpPin",
+     "meaning": "A highly Sensitive test, when Negative, rules the disease out. A highly Specific test, when Positive, rules the disease in.",
+     "note": "Use sensitive tests to screen and specific tests to confirm."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "CURA",
+     "meaning": [
+      "Choice: can express a consistent choice",
+      "Understanding: can restate the relevant information",
+      "Reasoning: can compare options logically",
+      "Appreciation: sees how it applies to own situation"
+     ],
+     "note": "The four abilities that make up decision-making capacity."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Cohort looks forward from the cause; case-control looks back from the casualty",
+     "meaning": "A cohort study starts with exposed and unexposed people and counts who develops disease (relative risk). A case-control study starts with people who have the disease and controls who do not, then looks back for exposure (odds ratio)."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Prevalence pulls the positive predictive value with it",
+     "meaning": "When disease is common, a positive result is more believable (positive predictive value rises) and a negative one less so (negative predictive value falls). When disease is rare, the reverse holds. Sensitivity and specificity do not move."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "Safe first, then say",
+     "meaning": "A surgeon arrives smelling of alcohol. The first duty is to the patient on the table: the case does not start with that surgeon. The second is to say it to someone with authority (the chief or chair), not to cover, lecture privately and move on."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Which test?",
+     "headers": [
+      "Outcome variable",
+      "Groups",
+      "Test"
+     ],
+     "rows": [
+      [
+       "Continuous, normal",
+       "2 independent",
+       "Unpaired t test"
+      ],
+      [
+       "Continuous, normal",
+       "2 paired (same subjects)",
+       "Paired t test"
+      ],
+      [
+       "Continuous, normal",
+       "3 or more",
+       "Analysis of variance"
+      ],
+      [
+       "Continuous skewed or ordinal",
+       "2 / 3 or more",
+       "Mann-Whitney U / Kruskal-Wallis"
+      ],
+      [
+       "Categorical (proportions)",
+       "2 or more",
+       "Chi-square; Fisher exact if small counts"
+      ],
+      [
+       "Time to event",
+       "2 or more",
+       "Kaplan-Meier curves with log-rank; Cox regression to adjust"
+      ],
+      [
+       "Two continuous variables",
+       "One group",
+       "Correlation or linear regression"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Bias: what it is and how to prevent it",
+     "headers": [
+      "Bias",
+      "What happens",
+      "Prevention"
+     ],
+     "rows": [
+      [
+       "Selection",
+       "Groups differ at entry",
+       "Randomization, consecutive enrollment"
+      ],
+      [
+       "Confounding",
+       "A third factor is tied to exposure and outcome",
+       "Randomize, match, stratify or adjust"
+      ],
+      [
+       "Observer (detection)",
+       "Assessor knows the group",
+       "Blinding"
+      ],
+      [
+       "Recall",
+       "Cases remember exposure better",
+       "Use records; prospective design"
+      ],
+      [
+       "Lead-time",
+       "Earlier diagnosis lengthens survival only on paper",
+       "Compare mortality, not survival from diagnosis"
+      ],
+      [
+       "Length-time",
+       "Screening finds slow-growing disease",
+       "Randomized screening trial"
+      ],
+      [
+       "Attrition",
+       "Unequal loss to follow-up",
+       "Intention-to-treat; minimize dropout"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Who decides for the surgical patient?",
+     "steps": [
+      "Life-threatening emergency and no one available -> treat under implied consent",
+      "Assess capacity for this decision: understand, appreciate, reason, express a choice",
+      "Capacity present -> the patient decides, including refusal of recommended treatment",
+      "Capacity absent -> look for an advance directive and a designated health care agent and follow them",
+      "No agent -> default surrogate by state hierarchy (commonly spouse, adult children, parents, siblings) using substituted judgment",
+      "Wishes unknown -> surrogate applies the best-interest standard",
+      "No surrogate or an unresolvable conflict -> ethics consultation; court-appointed guardian if needed"
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Effect measures from a trial",
+     "headers": [
+      "Measure",
+      "Formula",
+      "Example: 10% control, 6% treated"
+     ],
+     "rows": [
+      [
+       "Absolute risk reduction",
+       "Control rate - treated rate",
+       "0.04 (4 points)"
+      ],
+      [
+       "Relative risk",
+       "Treated rate / control rate",
+       "0.6"
+      ],
+      [
+       "Relative risk reduction",
+       "1 - relative risk",
+       "40%"
+      ],
+      [
+       "Number needed to treat",
+       "1 / absolute risk reduction",
+       "25"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing sensitivity when the stem asks 'given a positive test, what is the chance of disease', because that is positive predictive value.",
+    "Choosing relative risk reduction to calculate number needed to treat, because the reciprocal must be taken of the absolute difference.",
+    "Choosing 'no difference exists' after a small negative trial, because an underpowered study may be a type II error.",
+    "Choosing the spouse as decision-maker when the patient named someone else in a valid health care power of attorney, because the designated agent has priority.",
+    "Choosing to confront an impaired colleague privately and let the case proceed, because patient safety requires stopping the case and reporting.",
+    "Choosing retraining or discipline after a never event, because the expected response is a system-focused root cause analysis."
+   ]
+  },
+  {
+   "system": "abdomen-hernia",
+   "overview": "This subject tests groin and abdominal wall anatomy as seen from the front and from inside, the choice of hernia repair in clean and contaminated fields, and the complications of repair. It also covers the spleen (indications for splenectomy and life after it), retroperitoneal and abdominal wall masses, and the physiology and hazards of laparoscopy. Study it by drawing the anatomy (inguinal canal, myopectineal orifice, rectus sheath) until you can label nerves and vessels from memory, then learn each condition as a short decision rule.",
+   "mustKnow": [
+    "Inferior epigastric vessels divide the groin: direct hernia is medial, indirect is lateral, femoral is below the inguinal ligament and medial to the femoral vein.",
+    "Open repair endangers the ilioinguinal, iliohypogastric and genital branch of genitofemoral nerves; laparoscopic repair endangers the lateral femoral cutaneous nerve and femoral branch of genitofemoral.",
+    "Triangle of doom (vas medially, gonadal vessels laterally) holds the external iliac vessels; triangle of pain (lateral to gonadal vessels, below the iliopubic tract) holds the nerves.",
+    "Suspected strangulation (tender irreducible bulge with erythema, fever, leukocytosis or lactate) goes to the operating room; do not attempt reduction.",
+    "Femoral hernias strangulate most often of the groin hernias; repair must reach the Cooper ligament (Cooper ligament repair or preperitoneal mesh).",
+    "Recurrent inguinal hernia: use the approach not used before (anterior first time -> laparoscopic or posterior next) to avoid the scarred field.",
+    "Incisional hernia: close the fascia and reinforce with mesh; retrorectus placement is favored (lowest pooled recurrence). Uncoated polypropylene must not touch bowel.",
+    "Below the arcuate line all three aponeuroses pass in front of the rectus; only transversalis fascia and peritoneum lie behind it.",
+    "Richter hernia traps only the antimesenteric bowel wall (strangulation without obstruction); Littre hernia contains a Meckel diverticulum.",
+    "Spigelian hernia lies along the semilunar line near the arcuate line, hides under the external oblique and is often found only on CT or ultrasonography.",
+    "Immune thrombocytopenia: splenectomy after failed medical therapy; look for accessory spleens (hilum first). Hereditary spherocytosis: splenectomy after about age 5-6, plus cholecystectomy if stones.",
+    "Vaccinate for pneumococcus, meningococcus and Haemophilus influenzae type b 14 days before elective or 14 days after emergency splenectomy; fever in an asplenic patient needs immediate antibiotics.",
+    "After splenectomy expect Howell-Jolly bodies, target cells and a transient rise in platelets and leukocytes; portal or splenic vein thrombosis presents with fever and vague abdominal pain.",
+    "Pneumoperitoneum lowers functional residual capacity, venous return, cardiac output and renal blood flow, and raises systemic vascular resistance, airway pressure and arterial carbon dioxide."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "FLIP",
+     "meaning": [
+      "Femoral vein laterally",
+      "Lacunar ligament medially",
+      "Inguinal ligament in front",
+      "Pectineal (Cooper) ligament behind"
+     ],
+     "note": "The four borders of the femoral canal; the lacunar ligament is the tight edge that strangulates."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Richter pinches a wall; Littre carries a Meckel",
+     "meaning": "A Richter hernia traps only part of the bowel circumference (the antimesenteric wall), so it can become gangrenous while the patient still passes flatus. A Littre hernia is any hernia whose sac contains a Meckel diverticulum."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Grynfeltt is greater and higher; Petit is small and low",
+     "meaning": "The superior lumbar triangle (Grynfeltt), below the twelfth rib, is the larger and the more common site of lumbar hernia. The inferior lumbar triangle (Petit) sits just above the iliac crest between the latissimus dorsi and the external oblique."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Sphere cells: wait for the fifth birthday, check the gallbladder",
+     "meaning": "In hereditary spherocytosis splenectomy is delayed until about age 5 or 6 to reduce overwhelming infection, and the gallbladder is imaged beforehand because pigment stones are common; cholecystectomy is added if stones are present."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Ureters pulled to the middle like curtains drawn shut",
+     "meaning": "In retroperitoneal fibrosis a plaque around the aorta drags both ureters medially and obstructs them. Picture two curtains (ureters) pulled toward the centre of a window (the aorta). Treatment is ureteral stenting, biopsy to exclude malignancy, glucocorticoids, and ureterolysis with omental wrapping if these fail."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Abscess in the spleen: one pocket drain, many pockets remove",
+     "meaning": "A single unilocular splenic abscess can be treated with antibiotics and percutaneous drainage. Multiple or multiloculated abscesses, or failure of drainage, are treated with splenectomy. Endocarditis and intravenous drug use are the usual sources."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Groin hernias compared",
+     "headers": [
+      "Feature",
+      "Indirect inguinal",
+      "Direct inguinal",
+      "Femoral"
+     ],
+     "rows": [
+      [
+       "Path",
+       "Through the internal ring along the cord",
+       "Through the floor of the Hesselbach triangle",
+       "Through the femoral canal below the inguinal ligament"
+      ],
+      [
+       "Relation to inferior epigastric vessels",
+       "Lateral",
+       "Medial",
+       "Below the iliopubic tract, medial to the femoral vein"
+      ],
+      [
+       "Cause",
+       "Patent processus vaginalis",
+       "Acquired weakness of transversalis fascia",
+       "Acquired widening of the femoral ring"
+      ],
+      [
+       "Typical patient",
+       "Any age, most common hernia in both sexes",
+       "Older men, raised abdominal pressure",
+       "Older women"
+      ],
+      [
+       "Strangulation risk",
+       "Intermediate",
+       "Low",
+       "High"
+      ],
+      [
+       "Repair must cover",
+       "Internal ring and floor",
+       "Inguinal floor",
+       "Femoral canal down to the Cooper ligament"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Nerves at risk in inguinal hernia repair",
+     "headers": [
+      "Nerve",
+      "Where it runs",
+      "Deficit if injured",
+      "Repair that endangers it"
+     ],
+     "rows": [
+      [
+       "Ilioinguinal",
+       "On the cord under the external oblique aponeurosis",
+       "Numbness or pain at base of penis, anterior scrotum or labium, upper medial thigh",
+       "Open"
+      ],
+      [
+       "Iliohypogastric",
+       "On the internal oblique above the canal",
+       "Suprapubic numbness or pain",
+       "Open"
+      ],
+      [
+       "Genital branch of genitofemoral",
+       "Deep, on the posteroinferior side of the cord with the cremasteric vessels",
+       "Lost cremasteric reflex, scrotal pain",
+       "Open and laparoscopic"
+      ],
+      [
+       "Femoral branch of genitofemoral",
+       "Triangle of pain, on the psoas",
+       "Numbness of the upper anterior thigh",
+       "Laparoscopic (tacks)"
+      ],
+      [
+       "Lateral femoral cutaneous",
+       "Triangle of pain, near the anterior superior iliac spine",
+       "Burning anterolateral thigh",
+       "Laparoscopic (tacks)"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Painful irreducible groin or ventral hernia",
+     "steps": [
+      "Assess for strangulation: skin erythema, marked tenderness, fever, tachycardia, leukocytosis, raised lactate, peritonitis.",
+      "Any sign of strangulation: resuscitate, give antibiotics and operate urgently; do not attempt reduction.",
+      "No sign of strangulation and a short history: attempt gentle reduction with analgesia and head-down positioning.",
+      "Reduction succeeds: observe for return of pain or peritonitis, then repair during the same admission or soon after.",
+      "Reduction fails: operate urgently.",
+      "At operation inspect the bowel; resect non-viable bowel. If the contents reduce before they are seen and strangulation was suspected, examine the bowel by laparoscopy or laparotomy.",
+      "Clean field: mesh repair. Gross contamination: tissue repair or staged approach, avoiding permanent mesh in soiled tissue."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Splenectomy: indications and aftercare",
+     "headers": [
+      "Topic",
+      "Key point"
+     ],
+     "rows": [
+      [
+       "Immune thrombocytopenia",
+       "Splenectomy after failed medical therapy; look for accessory spleens; transfuse platelets after the splenic artery is ligated"
+      ],
+      [
+       "Hereditary spherocytosis",
+       "Splenectomy corrects anemia but not the membrane defect; delay to about age 5-6; add cholecystectomy if gallstones"
+      ],
+      [
+       "Vaccines",
+       "Pneumococcus, meningococcus, Haemophilus influenzae type b; 14 days before elective or 14 days after emergency splenectomy"
+      ],
+      [
+       "Blood smear afterward",
+       "Howell-Jolly bodies, target cells, Pappenheimer and Heinz bodies; their absence means residual splenic tissue"
+      ],
+      [
+       "Early complications",
+       "Left lower lobe atelectasis, pancreatic tail injury with fistula, subphrenic abscess, portal or splenic vein thrombosis"
+      ],
+      [
+       "Splenic cysts",
+       "Echinococcal: do not spill, treat with albendazole and operation; symptomatic or large nonparasitic cysts: unroofing or partial splenectomy"
+      ],
+      [
+       "Splenic artery aneurysm",
+       "Treat if symptomatic, pregnant or of childbearing age, or above the guideline size threshold"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing manual reduction for a hernia with red overlying skin and systemic toxicity, because incarceration without strangulation is the only setting where reduction is appropriate.",
+    "Choosing a Lichtenstein, Bassini or Shouldice repair for a femoral hernia, because none of them closes the femoral canal below the inguinal ligament.",
+    "Choosing operative evacuation for a rectus sheath hematoma that is still bleeding, because angioembolization controls the artery while keeping the tamponade.",
+    "Choosing enucleation or debulking for a retroperitoneal sarcoma because it looks encapsulated, when the pseudocapsule contains tumor and en bloc resection with adherent organs is required.",
+    "Choosing vaccination on the first days after emergency splenectomy in a patient with reliable follow-up, because the antibody response is better at 14 days.",
+    "Choosing tension pneumothorax when end-tidal carbon dioxide collapses at insufflation with normal airway pressures and a mill-wheel murmur, because that pattern is gas embolism."
+   ]
+  },
+  {
+   "system": "hpb",
+   "overview": "The exam tests hepatobiliary and pancreatic surgery mostly as decisions: when to drain, when to resect, which operation, and how to recognize and rescue a complication. Learn the anatomy that makes operations safe (critical view, hepatic artery variants, liver segments, the vessels behind the pancreas), then learn each disease as a short pathway with its exceptions. Lesion tables (liver masses, pancreatic cysts, neuroendocrine tumors) repay memorizing side by side.",
+   "mustKnow": [
+    "Critical view of safety: triangle cleared, lower third of gallbladder off the cystic plate, only two structures entering the gallbladder. If not achieved, bail out with subtotal cholecystectomy.",
+    "Acute cholecystitis in a fit patient: laparoscopic cholecystectomy on the index admission. Cholecystostomy is for patients too ill for surgery.",
+    "Cholangitis: resuscitate, antibiotics, then ERCP drainage; urgent if shock or confusion persists. Percutaneous transhepatic drainage if ERCP fails.",
+    "Bile duct injury: drain, control sepsis, define biliary and arterial anatomy, refer. Leak in continuity: ERCP stent. Transection: Roux-en-Y hepaticojejunostomy.",
+    "Gallbladder cancer: T1a needs cholecystectomy only; T1b or deeper needs resection of segments 4b/5 with portal lymphadenectomy. Polyp of 10 mm or more: cholecystectomy.",
+    "Choledochal cyst types I and IV: excise the cyst and reconstruct with Roux-en-Y hepaticojejunostomy because of cholangiocarcinoma risk. Never drain the cyst into bowel.",
+    "Hilar cholangiocarcinoma: resection means bile duct resection plus hepatectomy including the caudate lobe; distal tumors need pancreaticoduodenectomy.",
+    "Cantlie line (gallbladder fossa to vena cava, along the middle hepatic vein) divides right and left liver. The falciform ligament separates segment 4 from segments 2 and 3.",
+    "Hepatocellular carcinoma: resect if Child-Pugh A without portal hypertension; transplant if within Milan criteria with a poor liver. Imaging is diagnostic in cirrhosis.",
+    "Future liver remnant minimum: 20% normal liver, 30% after chemotherapy, 40% cirrhosis. Too small: portal vein embolization, then re-measure.",
+    "Variceal bleeding: octreotide, antibiotics, band ligation; refractory bleeding gets TIPS. TIPS can cause or worsen encephalopathy. Splenic vein thrombosis with gastric varices: splenectomy.",
+    "Pancreatic necrosis: no prophylactic antibiotics; if infected, delay, drain by catheter, then minimally invasive necrosectomy. Treat pseudocysts only if symptomatic and mature.",
+    "Pancreatic cancer: more than 180 degrees of superior mesenteric artery or celiac contact, or distant disease, means no upfront resection. Vein involvement can be reconstructed.",
+    "After pancreaticoduodenectomy: delayed gastric emptying is most common; fistula is managed with drainage; a sentinel bleed needs urgent angiography."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "WDHA",
+     "meaning": [
+      "Watery, secretory stool that continues with fasting",
+      "Diarrhea of several liters a day",
+      "Hypokalemia",
+      "Achlorhydria"
+     ],
+     "note": "VIPoma syndrome. Correct fluids and potassium and start octreotide before resection; most are in the distal pancreas."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Glucagonoma: the 4 Ds",
+     "meaning": "Dermatitis (necrolytic migratory erythema), Diabetes, Deep vein thrombosis and Depression, usually with weight loss. The tumor is typically large, in the body or tail, and often already metastatic."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Choledochal cysts 1 to 5: spindle, side pocket, in the wall, many, inside the liver only",
+     "meaning": "Type I fusiform dilation of the extrahepatic duct (most common), II a true diverticulum, III choledochocele within the duodenal wall, IV multiple cysts (extrahepatic with or without intrahepatic), V intrahepatic only (Caroli disease)."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "The liver clock: 1 hides behind, then 2 to 8 run clockwise",
+     "meaning": "Facing the patient's liver, the caudate (segment 1) sits behind. Segments 2 and 3 are the left lateral section, 4 is left medial, then 5 (right anterior inferior), 6 and 7 (right posterior, inferior then superior) and 8 (right anterior superior) run clockwise."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Pringle stops what comes in, not what backs up",
+     "meaning": "Clamping the hepatoduodenal ligament occludes hepatic artery and portal vein inflow. Liver bleeding that continues during a Pringle maneuver comes from the hepatic veins or retrohepatic vena cava."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Chronic pancreatitis: big duct, drain it; big head, core it; small duct, take it out",
+     "meaning": "A dilated duct (about 7 mm or more) without a head mass gets a lateral pancreaticojejunostomy. An inflammatory head mass gets head resection (duodenum-preserving coring or pancreaticoduodenectomy). Small-duct disease needs resection, at the extreme total pancreatectomy with islet autotransplantation."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Gastrinoma triangle: cystic duct, duodenal bend, pancreatic neck",
+     "meaning": "Most gastrinomas lie in the triangle bounded by the cystic and common duct junction, the junction of the second and third parts of the duodenum, and the neck of the pancreas. The duodenal wall is the most common site, especially in MEN1."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Benign liver lesions",
+     "headers": [
+      "Lesion",
+      "Typical patient and imaging",
+      "Risk",
+      "Management"
+     ],
+     "rows": [
+      [
+       "Hemangioma",
+       "Most common benign tumor; peripheral nodular enhancement that fills in toward the center",
+       "Rupture is rare; large lesions may cause pain or consumptive coagulopathy",
+       "Do not biopsy; observe; resect or enucleate only for symptoms"
+      ],
+      [
+       "Focal nodular hyperplasia",
+       "Young woman; uniform arterial enhancement, central scar, retains hepatobiliary contrast",
+       "No bleeding risk of note, no malignant potential",
+       "Reassure; no need to stop contraceptives"
+      ],
+      [
+       "Hepatocellular adenoma",
+       "Woman on estrogen, or anabolic steroid use; fat or hemorrhage, no hepatobiliary uptake",
+       "Hemorrhage and malignant change, higher at 5 cm or more and in men",
+       "Stop hormones; resect if 5 cm or more, male, or beta-catenin subtype; embolize if bleeding"
+      ],
+      [
+       "Simple cyst",
+       "Thin wall, no septa or enhancement",
+       "None",
+       "Leave alone; laparoscopic unroofing if symptomatic"
+      ],
+      [
+       "Hydatid cyst",
+       "Sheep or dog exposure; calcified wall, daughter cysts, floating membranes",
+       "Rupture with anaphylaxis, biliary communication",
+       "Albendazole, then surgery or percutaneous treatment; avoid spillage"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Pancreatic cystic lesions",
+     "headers": [
+      "Lesion",
+      "Who and where",
+      "Fluid CEA / amylase",
+      "Management"
+     ],
+     "rows": [
+      [
+       "Pseudocyst",
+       "After pancreatitis; no epithelial lining",
+       "Low / very high",
+       "Observe; drain internally if symptomatic and mature"
+      ],
+      [
+       "Serous cystadenoma",
+       "Older woman; microcystic honeycomb, central scar",
+       "Low / low",
+       "Observe unless symptomatic or growing"
+      ],
+      [
+       "Mucinous cystic neoplasm",
+       "Middle-aged woman; body or tail; no duct communication; ovarian-type stroma",
+       "High / low",
+       "Resect"
+      ],
+      [
+       "Branch-duct IPMN",
+       "Older patient; head or uncinate; communicates with duct",
+       "High / high",
+       "Surveillance; resect for jaundice, enhancing mural nodule or main duct involvement"
+      ],
+      [
+       "Main-duct IPMN",
+       "Diffuse or segmental duct dilation, mucin at a gaping papilla",
+       "High / high",
+       "Resect in fit patients"
+      ],
+      [
+       "Solid pseudopapillary neoplasm",
+       "Woman in her twenties or thirties; solid and cystic with hemorrhage",
+       "Low / low",
+       "Resect; excellent prognosis"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Functional pancreatic neuroendocrine tumors",
+     "headers": [
+      "Tumor",
+      "Syndrome",
+      "Usual site",
+      "Key point"
+     ],
+     "rows": [
+      [
+       "Insulinoma",
+       "Fasting hypoglycemia; high insulin, C-peptide and proinsulin",
+       "Anywhere in the pancreas",
+       "Mostly benign and solitary; enucleate"
+      ],
+      [
+       "Gastrinoma",
+       "Refractory ulcers, diarrhea; gastrin rises after secretin",
+       "Gastrinoma triangle, often duodenal wall",
+       "Majority malignant; screen for MEN1"
+      ],
+      [
+       "Glucagonoma",
+       "Necrolytic migratory erythema, diabetes, thrombosis, weight loss",
+       "Body and tail",
+       "Usually large and malignant; anticoagulate around surgery"
+      ],
+      [
+       "VIPoma",
+       "Watery diarrhea, hypokalemia, achlorhydria",
+       "Body and tail",
+       "Rehydrate and give octreotide before resection"
+      ],
+      [
+       "Somatostatinoma",
+       "Diabetes, gallstones, steatorrhea",
+       "Pancreatic head or periampullary duodenum",
+       "Rare; cholecystectomy is done with resection"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected bile duct injury after cholecystectomy",
+     "steps": [
+      "Suspect it in any patient who is not recovering as expected: pain, fever, bilious drain output, distension or jaundice in the first week.",
+      "Obtain ultrasound or CT to look for a fluid collection and for dilated ducts.",
+      "Drain any collection percutaneously and treat sepsis; this, not repair, is the first priority.",
+      "Define the anatomy: ERCP shows leaks and the duct from below; if the duct is cut off, add MRCP or percutaneous transhepatic cholangiography to see above.",
+      "Duct in continuity (cystic stump leak, small lateral injury, stricture): endoscopic sphincterotomy and stent.",
+      "Duct divided or a segment missing: assess the hepatic arteries, then refer to a hepatobiliary center for Roux-en-Y hepaticojejunostomy.",
+      "Injury recognized during the operation without biliary expertise on site: do not explore or repair; place drains and transfer."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing endoscopic stenting for a completely transected or clipped bile duct, because a stent can only cross a duct that is still in continuity.",
+    "Choosing percutaneous drainage for an uncomplicated amebic abscess, because it responds to metronidazole alone and drainage is for non-responders or impending rupture.",
+    "Choosing resection for hepatocellular carcinoma in a patient with ascites, varices or thrombocytopenia, because portal hypertension makes post-hepatectomy liver failure likely; transplant instead.",
+    "Choosing early open necrosectomy for infected pancreatic necrosis, because delayed catheter drainage first gives fewer complications and is often all that is needed.",
+    "Choosing biopsy for a suspected hemangioma, a typical hepatocellular carcinoma in cirrhosis, or a resectable pancreatic head mass, because imaging is sufficient and biopsy adds risk without changing the plan.",
+    "Choosing observation after a small self-limited bleed following pancreaticoduodenectomy, because a sentinel bleed with a fistula signals a pseudoaneurysm that needs angiography now."
+   ]
+  },
+  {
+   "system": "foregut",
+   "overview": "The exam tests the foregut as a set of decisions: which study proves the diagnosis, which operation fits the disease and stage, and how to recognise the complication of that operation. Learn the anatomy at risk (arteries, vagi, hiatus), the manometry patterns and the postgastrectomy and bariatric syndromes as contrasts, then drill the stage-based cancer pathways.",
+   "mustKnow": [
+    "Esophageal arteries: cervical = inferior thyroid; thoracic = bronchial and aortic branches; abdominal = left gastric and inferior phrenic. The esophagus has no serosa.",
+    "Achalasia = failed LES relaxation plus absent peristalsis. Treat with Heller myotomy and a partial wrap, peroral endoscopic myotomy or pneumatic dilation. Scope first to exclude a tumor.",
+    "Before fundoplication: endoscopy, manometry and objective proof of reflux (pH monitoring when endoscopy is normal).",
+    "Hiatal hernia: type I sliding; II fundus beside a normally placed junction; III both; IV other organs. Symptomatic paraesophageal hernias are repaired.",
+    "Barrett esophagus: nondysplastic -> surveillance; confirmed flat high-grade dysplasia -> ablation (flat low-grade: ablation or close surveillance); any nodule -> endoscopic resection first.",
+    "Esophageal cancer: T1a endoscopic resection; T1b and selected T2 N0 esophagectomy; T3 or node-positive preoperative therapy (chemoradiation, or perioperative chemotherapy for adenocarcinoma) then esophagectomy.",
+    "Esophageal perforation: most are iatrogenic. Uncontained or septic -> operate: repair, buttress and drain if the tissue is healthy.",
+    "Gastric conduit depends on the right gastroepiploic artery. Posterior duodenal ulcers bleed from the gastroduodenal artery; anterior ulcers perforate.",
+    "Gastric ulcer types: I lesser curvature and IV near the junction have normal or low acid; II (gastric plus duodenal) and III (prepyloric) have high acid; V is drug-induced.",
+    "Every gastric ulcer is biopsied; a perforated or bleeding gastric ulcer is excised or biopsied at operation because it may be cancer.",
+    "Gastric adenocarcinoma: negative-margin gastrectomy (subtotal for distal, total for proximal or diffuse) with at least 16 nodes examined.",
+    "GIST: CD117 positive, from interstitial cells of Cajal; resect with clear margins, no lymphadenectomy; imatinib for high-risk or metastatic disease.",
+    "Low-grade gastric MALT lymphoma with H. pylori is treated by eradication therapy; gastric lymphoma is rarely a surgical disease.",
+    "After gastric bypass: sustained tachycardia = leak; crampy pain with a mesenteric swirl = internal hernia; ulcer at the gastrojejunostomy = marginal ulcer."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SPMO",
+     "meaning": [
+      "Sliding (type I)",
+      "Paraesophageal with the junction in place (type II)",
+      "Mixed, junction and fundus both up (type III)",
+      "Other organs in the sac (type IV)"
+     ],
+     "note": "Hiatal hernia types in order, I to IV."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "One and four are low; two and three are high",
+     "meaning": "Gastric ulcer types I (lesser curvature) and IV (near the junction) have normal or low acid. Types II (with a duodenal ulcer) and III (prepyloric) are high-acid ulcers that behave like duodenal ulcers."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Front leaks air, back leaks blood",
+     "meaning": "Anterior duodenal ulcers perforate into the free peritoneal cavity. Posterior duodenal ulcers erode into the gastroduodenal artery and bleed."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Early dumping is a fluid shift; late dumping is a sugar crash",
+     "meaning": "Early dumping (within 30 minutes): hyperosmolar chyme pulls fluid into the gut, causing cramps, diarrhea and palpitations. Late dumping (1 to 3 hours): insulin overshoot causes hypoglycemia."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Three doors a bowel loop can slip through after bypass",
+     "meaning": "Internal hernia sites after Roux-en-Y gastric bypass: Petersen space behind the Roux limb, the mesenteric defect at the jejunojejunostomy, and the transverse mesocolon window when the limb is retrocolic."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Smooth lump under intact mucosa: shell it out, do not bite it",
+     "meaning": "An esophageal leiomyoma is a smooth submucosal mass with normal overlying mucosa. Mucosal biopsy scars the plane and risks perforation at enucleation, so the lesion is characterized by endoscopic ultrasonography, and symptomatic or large lesions are enucleated without prior mucosal biopsy."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "VIP",
+     "meaning": [
+      "Vomiting or retching first",
+      "Intense chest pain next",
+      "Pneumomediastinum or subcutaneous emphysema"
+     ],
+     "note": "The classic sequence of spontaneous esophageal rupture."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Esophageal motility disorders on high-resolution manometry",
+     "headers": [
+      "Disorder",
+      "LES relaxation",
+      "Esophageal body",
+      "Usual treatment"
+     ],
+     "rows": [
+      [
+       "Achalasia type I",
+       "Impaired",
+       "Absent peristalsis, no pressurization",
+       "Myotomy or pneumatic dilation"
+      ],
+      [
+       "Achalasia type II",
+       "Impaired",
+       "Absent peristalsis, panesophageal pressurization",
+       "Myotomy or dilation; best response"
+      ],
+      [
+       "Achalasia type III",
+       "Impaired",
+       "Premature spastic contractions",
+       "Long myotomy, often endoscopic"
+      ],
+      [
+       "Distal esophageal spasm",
+       "Normal",
+       "Premature contractions in 20% or more of swallows",
+       "Medical first; long myotomy if refractory"
+      ],
+      [
+       "Hypercontractile (jackhammer) esophagus",
+       "Normal",
+       "Very high-amplitude contractions",
+       "Medical first; myotomy rarely"
+      ],
+      [
+       "Scleroderma esophagus",
+       "Low resting pressure",
+       "Weak or absent distal peristalsis",
+       "Acid suppression; partial wrap if operated"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Postgastrectomy syndromes",
+     "headers": [
+      "Syndrome",
+      "Key feature",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Early dumping",
+       "Cramps, diarrhea, flushing within 30 minutes of eating",
+       "Diet changes; octreotide if refractory"
+      ],
+      [
+       "Late dumping",
+       "Hypoglycemia 1 to 3 hours after meals",
+       "Low-carbohydrate small meals; octreotide"
+      ],
+      [
+       "Afferent loop syndrome",
+       "Postprandial pain relieved by bilious vomiting without food",
+       "Roux-en-Y conversion or enteroenterostomy"
+      ],
+      [
+       "Alkaline reflux gastritis",
+       "Burning pain, bilious vomiting with food, no relief",
+       "Roux-en-Y with a limb of 45 to 60 cm"
+      ],
+      [
+       "Blind loop syndrome",
+       "Bacterial overgrowth, steatorrhea, B12 deficiency",
+       "Antibiotics; revise the loop if persistent"
+      ],
+      [
+       "Retained antrum",
+       "High gastrin, recurrent ulcer, flat secretin test",
+       "Resect the retained antrum or suppress acid"
+      ],
+      [
+       "Roux stasis",
+       "Vomiting and fullness without mechanical obstruction",
+       "Promotility drugs; near-total gastrectomy if refractory"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Nonvariceal upper gastrointestinal bleeding",
+     "steps": [
+      "Resuscitate through large-bore access, protect the airway if hematemesis is massive, and correct coagulopathy.",
+      "Start an intravenous proton pump inhibitor.",
+      "Perform endoscopy within 24 hours, sooner after resuscitation if unstable.",
+      "Treat high-risk lesions (active bleeding or visible vessel) with a clip or thermal therapy, alone or combined with epinephrine injection; epinephrine injection alone is inadequate.",
+      "If bleeding recurs, repeat endoscopic therapy once.",
+      "If it fails again, choose angiographic embolization, or operate if unstable or embolization is not available.",
+      "At operation: duodenal ulcer -> duodenotomy and three-point ligation; gastric ulcer -> excise or biopsy and oversew.",
+      "Afterward, test for and eradicate H. pylori and stop nonsteroidal drugs."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Bariatric operations: signature complications",
+     "headers": [
+      "Operation",
+      "Early",
+      "Late"
+     ],
+     "rows": [
+      [
+       "Roux-en-Y gastric bypass",
+       "Leak at the gastrojejunostomy, bleeding, embolism",
+       "Marginal ulcer, internal hernia, stricture, iron and B12 deficiency"
+      ],
+      [
+       "Sleeve gastrectomy",
+       "Staple-line leak near the angle of His, bleeding",
+       "Reflux, stricture at the incisura"
+      ],
+      [
+       "Adjustable gastric band",
+       "Port or tubing problems",
+       "Slippage with prolapse, erosion into the stomach, esophageal dilation"
+      ],
+      [
+       "Biliopancreatic diversion with duodenal switch",
+       "Leak, including the duodenal stump",
+       "Protein malnutrition, fat-soluble vitamin deficiency"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing a 360-degree fundoplication after myotomy for achalasia, because an aperistaltic esophagus cannot push through a full wrap.",
+    "Choosing radiofrequency ablation for a Barrett nodule, because a visible lesion must be resected first to stage it.",
+    "Choosing gastrinoma for every high gastrin, because a high gastric pH (acid-suppressing drugs, atrophic gastritis) makes hypergastrinemia appropriate, and a flat secretin test after Billroth II points to retained antrum.",
+    "Choosing observation after a negative contrast study in a tachycardic gastric bypass patient, because imaging misses leaks and delay raises mortality.",
+    "Choosing lymphadenectomy for a GIST or gastrectomy for gastric lymphoma, because GIST rarely spreads to nodes and lymphoma is treated with antibiotics, radiation or chemotherapy.",
+    "Choosing a simple omental patch for a perforated gastric ulcer without biopsy, because gastric ulcers can be cancers and must be sampled or excised."
+   ]
+  },
+  {
+   "system": "colorectal",
+   "overview": "This subject covers the small bowel, appendix, colon, rectum and anus. The exam mostly asks for the next step or the right operation, and the answer usually turns on one deciding feature: stable or unstable, contained or free, length of a stricture, height of a tumor, how much sphincter is involved. Study each condition as a decision point with its threshold, and learn the blood supply and the hereditary syndromes cold.",
+   "mustKnow": [
+    "Terminal ileum absorbs bile acids and vitamin B12. Resection under about 100 cm gives watery bile acid diarrhea (cholestyramine); over 100 cm gives steatorrhea.",
+    "Adhesive small-bowel obstruction without strangulation: decompress, then water-soluble contrast. Contrast in the colon by 24 hours predicts resolution; none by 24 hours predicts failure.",
+    "Crohn disease: resect to grossly normal margins only. Strictureplasty by length: under 10 cm Heineke-Mikulicz, 10 to 20 cm Finney, longer side-to-side isoperistaltic.",
+    "Enterocutaneous fistula: control sepsis, protect skin, feed, define anatomy, and wait 3 to 6 months before definitive repair.",
+    "Short-bowel syndrome is likely with less than roughly 100 cm of small bowel ending in a stoma, or about 60 cm with the colon in continuity. The ileocecal valve and colon help.",
+    "Appendiceal neuroendocrine tumor: under 1 cm, appendectomy; over 2 cm, or smaller with base, margin or mesoappendix involved, right hemicolectomy. Carcinoid syndrome implies liver metastases.",
+    "Watersheds: splenic flexure (Griffiths) and rectosigmoid (Sudeck). Ischemic colitis is usually nonocclusive and managed supportively unless there is full-thickness necrosis.",
+    "Sigmoid volvulus: endoscopic detorsion then same-admission sigmoid colectomy. Cecal volvulus: right hemicolectomy without endoscopy.",
+    "Colonic pseudo-obstruction (Ogilvie): exclude mechanical obstruction, correct electrolytes and stop opioids; neostigmine (monitored, atropine at hand) if the cecum exceeds about 12 cm or no better in 48 to 72 hours.",
+    "Emergency ulcerative colitis operation: total abdominal colectomy with end ileostomy. Elective: total proctocolectomy with ileal pouch-anal anastomosis.",
+    "Colon cancer resection takes the named vessel and at least 12 lymph nodes. Node-positive disease (stage III) gets adjuvant chemotherapy.",
+    "Rectal cancer is staged locally with pelvic MRI. T3, T4 or node-positive disease gets neoadjuvant therapy, then total mesorectal excision.",
+    "Anal canal squamous cell carcinoma: chemoradiation with fluorouracil and mitomycin. Abdominoperineal resection is for persistence or recurrence.",
+    "Familial adenomatous polyposis (APC, chromosome 5q): prophylactic proctocolectomy or colectomy; then watch the duodenum, the second most common site of cancer."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "FRIENDS",
+     "meaning": [
+      "Foreign body",
+      "Radiation",
+      "Inflammatory bowel disease or infection",
+      "Epithelialized tract",
+      "Neoplasm",
+      "Distal obstruction",
+      "Short tract (under 2 cm)"
+     ],
+     "note": "Reasons an enterocutaneous fistula fails to close on its own."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Meckel rule of 2s",
+     "meaning": "About 2% of people, within about 2 feet of the ileocecal valve, about 2 inches long, 2 common heterotopic tissues (gastric, pancreatic), often symptomatic before age 2. It is a true diverticulum on the antimesenteric border from the vitelline duct."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Hinchey: one near, two far, three pus, four stool",
+     "meaning": "Stage I is a pericolic abscess next to the colon, II is a pelvic or distant abscess, III is generalized purulent peritonitis, IV is feculent peritonitis. I and II are drained or treated with antibiotics; III and IV are operated on."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Goodsall clock: front goes straight, back bends to six",
+     "meaning": "Draw a transverse line through the anus with the patient in lithotomy. An external opening in front of the line tracks straight (radially) to the nearest crypt. One behind the line curves to the posterior midline, the 6 o'clock position. Exception: an anterior opening more than about 3 cm from the verge may also track to the posterior midline."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Dentate line: above is gut, below is skin",
+     "meaning": "Above the line: columnar mucosa, visceral (painless) innervation, internal hemorrhoids, drainage to internal iliac and inferior mesenteric nodes. Below: squamous epithelium, somatic (painful) innervation, external hemorrhoids, drainage to inguinal nodes."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Freckled lips, hamartoma grips",
+     "meaning": "Peutz-Jeghers syndrome (STK11): dark freckles on the lips and buccal mucosa with hamartomatous small-bowel polyps that act as lead points and grip the bowel into intussusception. Cancer risk is raised in the gut, pancreas, breast and gonads."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Hemorrhoid ladder: 1 fiber, 2 band, 3 band or cut, 4 cut",
+     "meaning": "Internal hemorrhoid grades: I bleed without prolapse (fiber), II prolapse and reduce spontaneously (banding), III need manual reduction (banding or hemorrhoidectomy), IV cannot be reduced (hemorrhoidectomy). Never band below the dentate line."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Sigmoid versus cecal volvulus",
+     "headers": [
+      "Feature",
+      "Sigmoid",
+      "Cecal"
+     ],
+     "rows": [
+      [
+       "Typical patient",
+       "Elderly, institutionalized, chronic constipation",
+       "Younger adult, mobile right colon, prior surgery or pregnancy"
+      ],
+      [
+       "Radiograph",
+       "Bent inner tube from the pelvis pointing to the right upper quadrant",
+       "Kidney-shaped loop pointing to the left upper quadrant"
+      ],
+      [
+       "Small-bowel dilation",
+       "Usually absent early",
+       "Usually present"
+      ],
+      [
+       "First step without peritonitis",
+       "Endoscopic detorsion with rectal tube",
+       "Operation; endoscopy is unreliable"
+      ],
+      [
+       "Definitive treatment",
+       "Sigmoid colectomy on the same admission",
+       "Right hemicolectomy"
+      ],
+      [
+       "Gangrene or peritonitis",
+       "Resection, usually Hartmann procedure",
+       "Resection, ileostomy if unstable"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Hereditary colorectal cancer and polyposis syndromes",
+     "headers": [
+      "Syndrome",
+      "Gene and inheritance",
+      "Polyp type",
+      "Key associations",
+      "Surgical point"
+     ],
+     "rows": [
+      [
+       "Familial adenomatous polyposis",
+       "APC, autosomal dominant",
+       "Hundreds to thousands of adenomas",
+       "Duodenal and periampullary cancer, desmoid tumors, osteomas",
+       "Prophylactic proctocolectomy with pouch, or colectomy with ileorectal anastomosis if the rectum is spared"
+      ],
+      [
+       "Lynch syndrome",
+       "MLH1, MSH2, MSH6, PMS2 or EPCAM, autosomal dominant",
+       "Few adenomas, rapid progression",
+       "Endometrial, ovarian, gastric, small-bowel and urothelial cancer",
+       "Colon cancer: consider extended (subtotal) colectomy; colonoscopy every 1 to 2 years"
+      ],
+      [
+       "MUTYH-associated polyposis",
+       "MUTYH, autosomal recessive",
+       "Tens to hundreds of adenomas",
+       "Duodenal polyps",
+       "Managed by polyp burden; colectomy if not controllable endoscopically"
+      ],
+      [
+       "Peutz-Jeghers syndrome",
+       "STK11, autosomal dominant",
+       "Hamartomas, mostly small bowel",
+       "Mucocutaneous pigmentation; breast, pancreatic and gonadal tumors",
+       "Polypectomy; operate for intussusception or bleeding, clearing polyps at the same time"
+      ],
+      [
+       "Juvenile polyposis",
+       "SMAD4 or BMPR1A, autosomal dominant",
+       "Juvenile hamartomas",
+       "Hereditary hemorrhagic telangiectasia with SMAD4",
+       "Endoscopic clearance; colectomy for uncontrollable burden or dysplasia"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Acute lower gastrointestinal bleeding",
+     "steps": [
+      "Resuscitate: two large-bore lines, crystalloid, blood, correct coagulopathy, hold anticoagulants.",
+      "If hematochezia comes with instability, exclude an upper source (gastric aspirate or upper endoscopy).",
+      "Stable or bleeding has stopped: bowel preparation, then colonoscopy during the admission.",
+      "Unstable or ongoing brisk bleeding: CT angiography.",
+      "Positive CT angiography: catheter angiography with superselective embolization.",
+      "Source localized but bleeding continues after embolization or endoscopy: segmental colectomy.",
+      "Exsanguinating colonic bleeding that cannot be localized: subtotal colectomy as a last resort.",
+      "Negative upper and lower endoscopy with recurrent bleeding: evaluate the small bowel (capsule endoscopy, CT enterography, consider Meckel scan in the young)."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Acute mesenteric ischemia: four types",
+     "headers": [
+      "Type",
+      "Setting",
+      "Imaging",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Arterial embolus",
+       "Atrial fibrillation, recent infarction; sudden pain out of proportion",
+       "Filling defect beyond the middle colic origin; proximal jejunum spared",
+       "Embolectomy, assess bowel, second look"
+      ],
+      [
+       "Arterial thrombosis",
+       "Atherosclerosis, prior postprandial pain and weight loss",
+       "Occlusion at the origin of the artery; whole midgut at risk",
+       "Stent or bypass, resect dead bowel"
+      ],
+      [
+       "Nonocclusive",
+       "Shock, vasopressors, digoxin, dialysis",
+       "Patent origin with narrowed, beaded, pruned branches",
+       "Restore flow, wean pressors, intra-arterial papaverine"
+      ],
+      [
+       "Venous thrombosis",
+       "Hypercoagulable state, cirrhosis, pancreatitis; subacute pain",
+       "Thrombus in the superior mesenteric vein, thick bowel wall, ascites",
+       "Heparin; operate only for peritonitis"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing colonoscopic detorsion for cecal volvulus, because it is right for sigmoid volvulus; cecal volvulus goes to right hemicolectomy.",
+    "Choosing early reoperation for an enterocutaneous fistula at 2 to 6 weeks, because the leak seems to demand repair; dense adhesions make this the most dangerous window.",
+    "Choosing proctocolectomy with an ileal pouch for toxic megacolon, because it is the curative operation; in an emergency the rectum is left and only the abdominal colon is removed.",
+    "Choosing abdominoperineal resection as first treatment for anal canal squamous cell carcinoma, because it is a low tumor; chemoradiation is first and preserves the sphincter.",
+    "Choosing fistulotomy for every fistula-in-ano, because it has the best cure rate; a tract through much of the external sphincter needs a sphincter-sparing procedure.",
+    "Choosing cholestyramine for diarrhea after a long ileal resection, because it works after a short one; with a depleted bile acid pool it worsens steatorrhea."
+   ]
+  },
+  {
+   "system": "breast",
+   "overview": "The exam tests decisions more than facts: how to work up a mass or an abnormal image, what a core biopsy result obliges you to do next, which operation fits the disease, and how to manage the axilla. Learn the pathways (palpable mass, discordance, high-risk lesion, DCIS, invasive cancer, positive sentinel node) as algorithms, then add the axillary anatomy and the drug toxicities.",
+   "mustKnow": [
+    "Palpable mass: under 30 ultrasound first; 30 or older diagnostic mammogram plus ultrasound; solid and suspicious gets a core needle biopsy.",
+    "Imaging and pathology must be concordant. A benign core biopsy of a BI-RADS 4C or 5 lesion is discordant and needs excision or repeat biopsy.",
+    "Atypical ductal hyperplasia on core biopsy is excised (upgrade about 10-20%). Classic LCIS is a bilateral risk marker; pleomorphic LCIS is treated like DCIS.",
+    "DCIS: lumpectomy with radiation or mastectomy; no nodal staging with lumpectomy, sentinel node biopsy with mastectomy; tamoxifen if receptor positive.",
+    "Lumpectomy plus whole-breast radiation gives the same survival as mastectomy for early invasive cancer.",
+    "Margins: no ink on tumor for invasive cancer; 2 mm for DCIS treated with lumpectomy and radiation (SSO-ASTRO consensus 2014 and 2016).",
+    "Axillary levels are defined by the pectoralis minor: I lateral, II posterior, III medial. A standard dissection takes levels I and II.",
+    "Long thoracic nerve: serratus anterior, winged scapula. Thoracodorsal nerve: latissimus dorsi. Intercostobrachial nerve: medial arm numbness, most often injured.",
+    "Clinically node-negative T1-T2 cancer, lumpectomy with whole-breast radiation, 1-2 positive sentinel nodes: no completion axillary dissection (ACOSOG Z0011).",
+    "Inflammatory cancer (T4d): neoadjuvant chemotherapy, then modified radical mastectomy, then radiation. No sentinel node biopsy and no immediate reconstruction.",
+    "Pathologic nipple discharge is unilateral, spontaneous, single-duct, bloody or clear. Most common cause is intraductal papilloma; treat by duct excision after imaging.",
+    "BRCA1: breast (often triple negative) and ovarian cancer. BRCA2: breast, male breast, prostate and pancreatic cancer. Risk-reducing salpingo-oophorectomy lowers ovarian cancer deaths.",
+    "Male breast cancer: almost always ductal and hormone receptor positive; test for BRCA2; mastectomy with sentinel node biopsy, then tamoxifen.",
+    "Tamoxifen: thrombosis and endometrial cancer. Aromatase inhibitors: bone loss and arthralgia. Trastuzumab: reversible cardiomyopathy."
+   ],
+   "mnemonics": [
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Minor sets the levels: beside, behind, beyond",
+     "meaning": "The pectoralis minor defines the axillary levels. Level I lies beside (lateral to) it, level II behind it, level III beyond (medial to) it. Nodes between the two pectoral muscles are Rotter nodes."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Long thoracic lies on the ribs; thoracodorsal lies on the vessels",
+     "meaning": "In the axilla the long thoracic nerve is found flat against the chest wall on the serratus anterior. The thoracodorsal nerve runs more laterally with the thoracodorsal artery and vein to the latissimus dorsi."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "DUCTS",
+     "meaning": [
+      "Discharge that is bloody or clear",
+      "Unilateral",
+      "Comes spontaneously",
+      "Traced to a single duct",
+      "Send for imaging and duct excision"
+     ],
+     "note": "These features define pathologic nipple discharge. Bilateral, multiduct, milky or green discharge on expression is physiologic."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "BRCA1 keeps to breast and ovary; BRCA2 also reaches men and the pancreas",
+     "meaning": "BRCA1 is linked mainly to breast and ovarian cancer, and its breast cancers are often triple negative. BRCA2 also raises ovarian risk, though less than BRCA1, and adds male breast cancer, prostate and pancreatic cancer; its breast cancers are usually receptor positive."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "DCIS: no nodes unless the breast goes",
+     "meaning": "Pure DCIS treated by lumpectomy needs no axillary staging. If the breast is removed, do the sentinel node biopsy at the same operation, because mapping is impossible after mastectomy."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Gynecomastia is rubbery and central; cancer is hard and off-centre",
+     "meaning": "Gynecomastia is a rubbery, often tender, concentric disc directly under the nipple, on one or both sides. Male breast cancer is a hard, painless, eccentric mass, sometimes with nipple retraction or bloody discharge, and needs mammography and core biopsy."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "algorithm",
+     "title": "Palpable breast mass",
+     "steps": [
+      "History and examination; a dominant mass that persists through a menstrual cycle always needs imaging.",
+      "Age under 30: targeted ultrasound. Age 30 or older: diagnostic mammogram plus ultrasound.",
+      "Simple cyst: leave alone if asymptomatic, aspirate if symptomatic. Bloody fluid or a residual mass needs biopsy.",
+      "Solid mass that is not clearly benign: image-guided core needle biopsy with clip placement.",
+      "Compare pathology with imaging. Concordant benign: follow-up imaging. Discordant: excise or re-biopsy.",
+      "Atypical ductal hyperplasia, or a papilloma or radial scar with atypia, on the core: surgical excision.",
+      "Cancer: receptors and HER2, then plan breast operation and axillary staging."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Core biopsy result and what to do",
+     "headers": [
+      "Core biopsy result",
+      "Meaning",
+      "Next step"
+     ],
+     "rows": [
+      [
+       "Fibroadenoma, concordant",
+       "Benign",
+       "Observe; excise if growing, large or symptomatic"
+      ],
+      [
+       "Benign but imaging BI-RADS 5",
+       "Discordant, likely sampling error",
+       "Excision or repeat biopsy"
+      ],
+      [
+       "Atypical ductal hyperplasia",
+       "May be the edge of DCIS",
+       "Surgical excision"
+      ],
+      [
+       "Classic LCIS or ALH, concordant",
+       "Risk marker for both breasts",
+       "Surveillance and risk-reducing endocrine therapy; excision is selective"
+      ],
+      [
+       "Pleomorphic LCIS",
+       "Behaves like DCIS",
+       "Excision to negative margins"
+      ],
+      [
+       "DCIS",
+       "Non-invasive cancer",
+       "Lumpectomy with radiation, or mastectomy with sentinel node biopsy"
+      ],
+      [
+       "Phyllodes tumor",
+       "Stromal tumor, hematogenous spread",
+       "Wide excision with clear margins, no node surgery"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Systemic therapy: target and signature toxicity",
+     "headers": [
+      "Drug",
+      "Used for",
+      "Toxicity to remember"
+     ],
+     "rows": [
+      [
+       "Tamoxifen",
+       "Receptor-positive cancer, any menopausal status; risk reduction",
+       "Venous thromboembolism, endometrial cancer, hot flashes"
+      ],
+      [
+       "Aromatase inhibitors",
+       "Receptor-positive cancer after menopause",
+       "Osteoporosis, fractures, arthralgia"
+      ],
+      [
+       "Trastuzumab",
+       "HER2-positive cancer",
+       "Cardiomyopathy, usually reversible"
+      ],
+      [
+       "Doxorubicin",
+       "Chemotherapy backbone",
+       "Dose-related cardiomyopathy, secondary leukemia"
+      ],
+      [
+       "Taxanes",
+       "Chemotherapy backbone",
+       "Peripheral neuropathy"
+      ],
+      [
+       "Cyclophosphamide",
+       "Chemotherapy backbone",
+       "Hemorrhagic cystitis, myelosuppression"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Managing the axilla in invasive cancer",
+     "steps": [
+      "Examine the axilla and image it; biopsy any suspicious node with a needle.",
+      "Clinically node negative: sentinel lymph node biopsy with the breast operation (may be omitted in selected women 70 or older with small receptor-positive, HER2-negative cancers; SSO Choosing Wisely 2016).",
+      "Sentinel node negative: no further axillary surgery.",
+      "1-2 positive sentinel nodes after lumpectomy with planned whole-breast radiation, T1-T2: no dissection.",
+      "3 or more positive sentinel nodes, or sentinel node not found: axillary dissection of levels I and II.",
+      "Biopsy-proven positive nodes with surgery first, or residual nodal disease after neoadjuvant chemotherapy: axillary dissection.",
+      "Inflammatory cancer: axillary dissection as part of modified radical mastectomy; sentinel node biopsy is not used."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing short-interval follow-up after a benign core biopsy of a BI-RADS 5 lesion, because the result looks reassuring; discordance requires excision.",
+    "Choosing sentinel node biopsy for pure DCIS treated by lumpectomy, because it is 'cancer'; nodes are staged only with mastectomy or when invasion is found.",
+    "Choosing completion axillary dissection for one positive sentinel node after lumpectomy, when the patient is cN0, T1-T2 and will receive whole-breast radiation.",
+    "Choosing another course of antibiotics for 'mastitis' in a non-lactating woman, when persistent erythema and skin edema call for a punch biopsy to exclude inflammatory cancer.",
+    "Choosing an aromatase inhibitor alone for a premenopausal woman, because it works only when the ovaries are not making estrogen.",
+    "Choosing lumpectomy with radiation for a cancer in the first trimester, when radiation cannot be given during pregnancy and chemotherapy must wait for the second trimester; lumpectomy is acceptable only if radiation is deferred until after delivery."
+   ]
+  },
+  {
+   "system": "skin-soft",
+   "overview": "Questions centre on getting the biopsy right, then matching margins and nodal staging to the tumor: melanoma by Breslow thickness, sarcoma by grade and depth, and the rarer tumors (Merkel cell, dermatofibrosarcoma protuberans) by their behaviour. Add the reconstructive basics: graft take, why grafts fail, and when a flap is needed. Memorise the margin numbers as one table.",
+   "mustKnow": [
+    "Suspected melanoma: full-thickness excisional biopsy with 1-3 mm margins; punch or incisional biopsy for large, facial or acral lesions. Avoid superficial shaves.",
+    "Melanoma margins: in situ 0.5-1 cm; up to 1 mm 1 cm; 1.01-2 mm 1-2 cm; over 2 mm 2 cm.",
+    "Sentinel node biopsy for melanoma thicker than 1 mm; consider it for T1b tumors (0.8-1 mm, or thinner with ulceration).",
+    "Superficial spreading is the most common melanoma; nodular grows vertically early; acral lentiginous affects palms, soles and nail beds.",
+    "Basal cell carcinoma: most common skin cancer, pearly papule with telangiectasia, peripheral palisading, almost never metastasizes. The morpheaform type has the worst local behaviour.",
+    "Squamous cell carcinoma: keratin pearls, arises from actinic keratosis, can spread to nodes; a Marjolin ulcer is squamous cancer in a chronic wound or scar.",
+    "Mohs surgery is for cancers on the face and other tissue-sparing sites, recurrent tumors and aggressive histology.",
+    "Merkel cell carcinoma: CK20 perinuclear dot, polyomavirus, elderly or immunosuppressed; wide excision, sentinel node biopsy and usually radiation.",
+    "Soft-tissue sarcoma: MRI then core needle biopsy; any open biopsy on a limb uses a longitudinal incision. Grade is the main prognostic factor.",
+    "Sarcomas spread through the blood: extremity tumors to lung, retroperitoneal and visceral tumors to liver. Nodes are involved in only a few subtypes.",
+    "Dermatofibrosarcoma protuberans: CD34 positive, COL1A1-PDGFB fusion; wide excision with 2-3 cm margins or Mohs; imatinib if unresectable.",
+    "Graft take: imbibition 0-48 h, inosculation 48-72 h, neovascularization by days 4-7. Hematoma or seroma is the most common cause of failure.",
+    "Split-thickness grafts take more easily and contract more later; full-thickness grafts contract less later and look better.",
+    "Pressure injury: stage 1 non-blanching redness, 2 partial thickness, 3 full thickness to fat, 4 exposed muscle, tendon or bone. Offload first; flaps for clean stage 3-4 wounds."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SCARE",
+     "meaning": [
+      "Synovial sarcoma",
+      "Clear cell sarcoma",
+      "Angiosarcoma",
+      "Rhabdomyosarcoma",
+      "Epithelioid sarcoma"
+     ],
+     "note": "The sarcomas that do spread to lymph nodes; all others spread almost only through the blood."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Split shrinks later; full shrinks at once",
+     "meaning": "A split-thickness graft has little dermis, so it recoils little when cut (primary contraction) but the wound contracts a lot as it heals (secondary). A full-thickness graft recoils more at harvest but resists later contraction, which suits the face and hands."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Pressure stages: red, raw, fat, bone",
+     "meaning": "Stage 1 is intact red skin that does not blanch. Stage 2 is raw partial-thickness loss or a blister. Stage 3 reaches fat. Stage 4 exposes muscle, tendon or bone. Slough or eschar hiding the base makes it unstageable."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Basal is a pearl; squamous is a crust",
+     "meaning": "Picture a basal cell carcinoma as a shiny pearl with fine red vessels and a rolled edge. Picture a squamous cell carcinoma as a rough crusted or ulcerated plaque on sun-damaged skin. The pearl stays local; the crust can reach nodes."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Hidradenitis lives where apocrine glands live",
+     "meaning": "Hidradenitis suppurativa affects the axilla, groin, perineum and inframammary folds with recurrent nodules, sinus tracts and scarring. Mild disease gets antibiotics and smoking cessation, moderate to severe disease may get a tumor necrosis factor inhibitor, and refractory disease needs wide excision of all the involved skin, not repeated incision and drainage."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Random flaps live on length-to-width; axial flaps live on a named artery",
+     "meaning": "A random-pattern flap is fed by the subdermal plexus, so its safe length is limited by the width of its base. An axial flap carries a named vessel along its length and can be longer or moved as a free flap. Free flap failure is most often caused by venous thrombosis."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Margins and nodal staging by tumor",
+     "headers": [
+      "Tumor",
+      "Excision margin",
+      "Nodal staging"
+     ],
+     "rows": [
+      [
+       "Melanoma in situ",
+       "0.5-1 cm",
+       "None"
+      ],
+      [
+       "Melanoma up to 1 mm",
+       "1 cm",
+       "Consider sentinel node at 0.8-1 mm or with ulceration"
+      ],
+      [
+       "Melanoma 1.01-2 mm",
+       "1-2 cm",
+       "Sentinel node biopsy"
+      ],
+      [
+       "Melanoma over 2 mm",
+       "2 cm",
+       "Sentinel node biopsy"
+      ],
+      [
+       "Merkel cell carcinoma",
+       "1-2 cm",
+       "Sentinel node biopsy; radiation often added"
+      ],
+      [
+       "Dermatofibrosarcoma protuberans",
+       "2-3 cm to fascia, or Mohs",
+       "None"
+      ],
+      [
+       "Low-risk basal or squamous cell carcinoma",
+       "About 4-6 mm",
+       "None unless nodes are palpable"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected extremity soft-tissue sarcoma",
+     "steps": [
+      "Suspect when a mass is deep to fascia, larger than 5 cm, enlarging or fixed.",
+      "MRI of the limb before any biopsy.",
+      "Core needle biopsy with the tract in line with the planned longitudinal incision.",
+      "Stage with chest CT; grade, size and depth set the stage.",
+      "Wide resection with negative margins, taking the biopsy tract; preserve the limb when function allows.",
+      "Add radiation (before or after surgery) for high-grade, deep or large tumors and close margins.",
+      "Follow with examination, local imaging and chest imaging; consider resection of limited lung metastases."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Split-thickness versus full-thickness skin grafts",
+     "headers": [
+      "Feature",
+      "Split-thickness",
+      "Full-thickness"
+     ],
+     "rows": [
+      [
+       "Contents",
+       "Epidermis and part of the dermis",
+       "Epidermis and all of the dermis"
+      ],
+      [
+       "Take",
+       "More reliable, tolerates a poorer bed",
+       "Needs a well-vascularized bed"
+      ],
+      [
+       "Primary contraction",
+       "Less",
+       "More"
+      ],
+      [
+       "Secondary contraction",
+       "More",
+       "Less"
+      ],
+      [
+       "Appearance and durability",
+       "Poorer colour match, less durable",
+       "Better colour, texture and durability"
+      ],
+      [
+       "Donor site",
+       "Heals by re-epithelialization; can be re-harvested",
+       "Must be closed; limited supply"
+      ],
+      [
+       "Typical use",
+       "Large wounds, burns; can be meshed",
+       "Face, hands, small defects"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Pigmented lesion to treated melanoma",
+     "steps": [
+      "Changing, asymmetric, irregular, multicoloured or larger than 6 mm: biopsy now.",
+      "Full-thickness excisional biopsy with 1-3 mm margins, oriented along the limb.",
+      "Read the Breslow thickness, ulceration and margins from the report.",
+      "Examine all nodal basins; palpable nodes get a needle biopsy and, if positive, therapeutic dissection with systemic therapy (immunotherapy is increasingly given before the dissection).",
+      "Clinically negative nodes and thickness over 1 mm: lymphoscintigraphy and sentinel node biopsy at the time of wide excision.",
+      "Wide excision to fascia with the margin set by thickness.",
+      "Positive sentinel node: nodal ultrasound surveillance or completion dissection, and consider adjuvant immunotherapy or targeted therapy."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing a shave biopsy or cryotherapy for a suspicious pigmented lesion, because it is quick; the Breslow thickness is lost.",
+    "Choosing a margin wider than 2 cm or an elective node dissection for a thick melanoma, when 2 cm with sentinel node biopsy is the maximum standard.",
+    "Choosing excisional biopsy or a transverse incision for a large deep thigh mass, because it removes the lump; it contaminates the compartment of a likely sarcoma.",
+    "Choosing sentinel node biopsy for dermatofibrosarcoma protuberans or a typical sarcoma, when these tumors rarely reach lymph nodes.",
+    "Choosing a skin graft for a wound with exposed bone without periosteum or tendon without paratenon, when the bed cannot support a graft and a flap is needed.",
+    "Choosing more wound care for a chronic ulcer or old scar that has changed, when a biopsy to exclude squamous cell carcinoma is the next step."
+   ]
+  },
+  {
+   "system": "endocrine",
+   "overview": "The exam tests endocrine surgery as a series of ordered decisions: prove the hormone excess biochemically, then localise, then choose the smallest operation that cures, and know the anatomy that gets injured on the way. Study it by disease pathway (nodule, cancer type, hypercalcemia, adrenal mass, MEN syndrome) and memorise the order of steps, since most wrong answers are a correct step taken too early.",
+   "mustKnow": [
+    "Thyroid nodule: TSH and ultrasound first. Low TSH -> radionuclide scan (hot nodules are not aspirated); normal or high TSH -> aspiration based on size and ultrasound features.",
+    "Papillary: most common, lymphatic spread, psammoma bodies, follows childhood neck radiation. Follicular: hematogenous spread, diagnosed only by capsular or vascular invasion.",
+    "Medullary: C cells, calcitonin and CEA, amyloid, RET. Exclude pheochromocytoma first; total thyroidectomy with central neck dissection; no radioactive iodine.",
+    "Anaplastic: older patient, rapidly enlarging hard mass, airway compromise; usually unresectable and treated with palliative or multimodal therapy.",
+    "Recurrent laryngeal nerve: unilateral injury gives hoarseness, bilateral gives stridor. External branch of the superior laryngeal nerve: loss of high pitch.",
+    "Graves options: thionamide, radioactive iodine, or total thyroidectomy. Operation is favored with eye disease, pregnancy with drug failure, large goiter or suspicious nodule.",
+    "Primary hyperparathyroidism: operate if symptomatic. If asymptomatic: age under 50, calcium over 1 mg/dL above normal, osteoporosis, silent stones or reduced kidney function (international workshop, 2022).",
+    "Secondary hyperparathyroidism (renal failure): low or normal calcium, high phosphorus, high PTH; treat medically. Operate for calciphylaxis, refractory bone disease or pruritus.",
+    "Tertiary hyperparathyroidism: autonomous glands after transplant, high calcium with high PTH; subtotal parathyroidectomy if it persists.",
+    "Adrenal incidentaloma: test function in all (metanephrines, 1-mg dexamethasone test, aldosterone-to-renin ratio if hypertensive). Resect if functional, over about 4 cm or suspicious.",
+    "Cushing workup: confirm cortisol excess, then ACTH. Low ACTH -> adrenal imaging. High ACTH -> pituitary MRI; petrosal sinus sampling separates pituitary from ectopic sources.",
+    "Adrenal insufficiency after surgery: hypotension unresponsive to fluids and pressors, fever, low sodium, high potassium, low glucose. Give hydrocortisone 100 mg intravenously without waiting for tests.",
+    "Pituitary: prolactinoma is most common and is treated with a dopamine agonist. Other functioning adenomas and macroadenomas with visual loss get transsphenoidal resection.",
+    "Most common cause of Cushing syndrome overall is exogenous steroids; most common endogenous cause is a pituitary adenoma (Cushing disease)."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "PPP",
+     "meaning": [
+      "Parathyroid hyperplasia",
+      "Pancreatic and duodenal neuroendocrine tumors",
+      "Pituitary adenoma"
+     ],
+     "note": "MEN 1. The parathyroid is the most common and usually the first to appear."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "ABC",
+     "meaning": [
+      "Alpha blockade first, for 1 to 2 weeks",
+      "Beta blockade second, only for tachycardia",
+      "Crystalloid and salt loading before the operation"
+     ],
+     "note": "Pheochromocytoma preparation. Salt and fluid loading runs alongside the alpha blocker; the beta blocker is never given first."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "2A has a parathyroid Addition; 2B has a Body and Bumps",
+     "meaning": "Both have medullary thyroid cancer and pheochromocytoma. MEN 2A adds parathyroid hyperplasia. MEN 2B has no parathyroid disease but a marfanoid body and mucosal neuroma bumps on the lips and tongue."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Thyroglobulin for the follicle, calcitonin for the C cell",
+     "meaning": "Follow papillary and follicular cancer with thyroglobulin after total thyroidectomy. Follow medullary cancer with calcitonin and CEA. Each marker comes from the cell of origin."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Superior glands fall back, inferior glands fall forward",
+     "meaning": "An enlarged superior parathyroid sinks posteriorly behind the nerve into the tracheoesophageal groove and behind the esophagus. A missing inferior gland has gone anteriorly and down with the thymus."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Low ACTH, look at the adrenal; high ACTH, look at the head, then the chest",
+     "meaning": "In confirmed Cushing syndrome a suppressed ACTH means an adrenal source. A high ACTH means pituitary disease (most often) or an ectopic source such as a lung tumor."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Hungry bones eat three minerals",
+     "meaning": "After parathyroidectomy for severe disease, remineralising bone takes up calcium, phosphorus and magnesium, so all three fall. In simple hypoparathyroidism phosphorus is high instead."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Thyroid cancers compared",
+     "headers": [
+      "Type",
+      "Cell and marker",
+      "Spread",
+      "Key features",
+      "Treatment outline"
+     ],
+     "rows": [
+      [
+       "Papillary",
+       "Follicular cell; thyroglobulin",
+       "Lymphatic",
+       "Most common; psammoma bodies, clear grooved nuclei; prior neck radiation",
+       "Lobectomy or total thyroidectomy by risk; therapeutic node dissection; radioactive iodine for higher risk"
+      ],
+      [
+       "Follicular",
+       "Follicular cell; thyroglobulin",
+       "Blood (bone, lung)",
+       "Needs capsular or vascular invasion on histology; iodine-deficient regions",
+       "Diagnostic lobectomy; total thyroidectomy and radioactive iodine if invasive"
+      ],
+      [
+       "Oncocytic (Hurthle cell)",
+       "Follicular cell; thyroglobulin",
+       "Blood and nodes",
+       "Poor iodine uptake; diagnosed by invasion",
+       "Lobectomy for diagnosis; total thyroidectomy if carcinoma"
+      ],
+      [
+       "Medullary",
+       "C cell; calcitonin, CEA",
+       "Nodes early, then blood",
+       "Amyloid; RET; about 25% hereditary",
+       "Exclude pheochromocytoma; total thyroidectomy with central neck dissection; no radioactive iodine"
+      ],
+      [
+       "Anaplastic",
+       "Undifferentiated; no marker",
+       "Local invasion, rapid",
+       "Older patient, rapidly growing hard mass, airway symptoms",
+       "Usually unresectable; airway planning, multimodal or palliative care; targeted therapy if BRAF mutated"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Hyperparathyroidism: primary, secondary, tertiary and its mimic",
+     "headers": [
+      "Condition",
+      "Calcium",
+      "Phosphorus",
+      "PTH",
+      "Urine calcium",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Primary",
+       "High",
+       "Low",
+       "High or inappropriately normal",
+       "Normal or high",
+       "Parathyroidectomy when indicated"
+      ],
+      [
+       "Secondary (renal failure)",
+       "Low or normal",
+       "High",
+       "High",
+       "Low",
+       "Phosphate binders, vitamin D analogs, calcimimetic; operate if refractory"
+      ],
+      [
+       "Tertiary (after transplant)",
+       "High",
+       "Low or normal",
+       "High",
+       "Variable",
+       "Subtotal parathyroidectomy if persistent"
+      ],
+      [
+       "Familial hypocalciuric hypercalcemia",
+       "Mildly high",
+       "Normal",
+       "Normal or mildly high",
+       "Very low (clearance ratio below 0.01)",
+       "None; do not operate"
+      ],
+      [
+       "Hypercalcemia of malignancy",
+       "High, often severe",
+       "Variable",
+       "Suppressed",
+       "High",
+       "Fluids, bisphosphonate, treat the tumor"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Adrenal mass found by accident",
+     "steps": [
+      "Take a history and examine for hypertension, spells, cushingoid features, virilisation and known cancer.",
+      "Test function in everyone: plasma free metanephrines and a 1-mg overnight dexamethasone suppression test.",
+      "If hypertensive or hypokalemic, add an aldosterone-to-renin ratio.",
+      "Read the unenhanced scan: 10 Hounsfield units or less, homogeneous and smooth means lipid-rich adenoma.",
+      "Functional tumor: prepare (alpha blockade, steroids or spironolactone as appropriate) and resect. Aldosteronism gets adrenal vein sampling first.",
+      "Nonfunctional and over about 4 cm or suspicious on imaging: resect; use an open approach if carcinoma is suspected.",
+      "Nonfunctional, small and benign-appearing: observe.",
+      "Biopsy only for suspected metastasis from a known cancer, after pheochromocytoma is excluded."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "MEN syndromes",
+     "headers": [
+      "Syndrome",
+      "Gene",
+      "Components",
+      "Surgical point"
+     ],
+     "rows": [
+      [
+       "MEN 1",
+       "MEN1 (menin), tumor suppressor",
+       "Parathyroid hyperplasia, pancreatic and duodenal neuroendocrine tumors, pituitary adenoma",
+       "Treat the parathyroids first: 3.5-gland resection with cervical thymectomy"
+      ],
+      [
+       "MEN 2A",
+       "RET, proto-oncogene",
+       "Medullary thyroid cancer, pheochromocytoma, parathyroid hyperplasia",
+       "Pheochromocytoma first; thyroidectomy by age 5 for codon 634"
+      ],
+      [
+       "MEN 2B",
+       "RET (M918T)",
+       "Medullary thyroid cancer, pheochromocytoma, mucosal neuromas, marfanoid habitus",
+       "Thyroidectomy in the first year of life; no parathyroid disease"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing a beta blocker first for pheochromocytoma because the patient is tachycardic, when unopposed alpha stimulation makes the hypertension worse; alpha blockade always comes first.",
+    "Choosing adrenalectomy on the side of the nodule in primary aldosteronism without adrenal vein sampling, because nonfunctioning nodules are common with age and the scan can point to the wrong side or miss bilateral disease.",
+    "Choosing fine-needle aspiration for a nodule with a suppressed TSH, when a radionuclide scan comes first and a hot nodule needs no aspiration.",
+    "Choosing parathyroidectomy for mild hypercalcemia with an unsuppressed PTH without checking urine calcium, because familial hypocalciuric hypercalcemia looks identical and is not helped by surgery.",
+    "Choosing intubation attempts or imaging for a tense neck with stridor after thyroidectomy, when opening the wound at the bedside is what decompresses the neck and makes the airway manageable.",
+    "Choosing iodide before the thionamide in thyroid storm, because iodine given first is used as substrate for more hormone."
+   ]
+  },
+  {
+   "system": "vascular",
+   "overview": "Vascular questions test thresholds and timing (when to operate on a carotid, an aneurysm or an ischemic limb), recognition of postoperative complications, and the anatomy at risk in common exposures. Study it as a set of decision points: learn the trigger for each intervention, the first step when something goes wrong after surgery, and the few contrasts that separate look-alike conditions (embolus versus thrombosis, arterial versus venous ulcer, type A versus type B dissection).",
+   "mustKnow": [
+    "Symptomatic carotid stenosis of 70 to 99% in a fit patient is repaired within about 2 weeks; an occluded internal carotid is left alone.",
+    "A new neurologic deficit in the recovery room after carotid endarterectomy means thrombosis of the repair until proven otherwise: re-explore or image immediately.",
+    "Abdominal aortic aneurysm: repair at 5.5 cm in men, 5.0 to 5.4 cm in women (SVS 2018) or for symptoms; screen men 65 to 75 who ever smoked (USPSTF 2019).",
+    "Hypotension, back pain and a pulsatile mass is a ruptured aneurysm: operating room, permissive hypotension, no CT if unstable.",
+    "Any gastrointestinal bleed in a patient with an aortic graft is an aortoenteric fistula until proven otherwise.",
+    "Stanford type A dissection (ascending aorta involved) is a surgical emergency; type B is treated with a beta-blocker first and stented only if complicated.",
+    "Claudication is treated with smoking cessation, exercise, antiplatelet and statin; rest pain or tissue loss is limb-threatening and needs revascularization.",
+    "Ankle-brachial index: 0.9 or less is abnormal, below about 0.4 is severe, above 1.4 is uninterpretable (calcified vessels), so measure toe pressures.",
+    "Great saphenous vein is the best conduit for any infrainguinal bypass and is strongly preferred below the knee; prosthetic is acceptable above the knee.",
+    "Acute limb ischemia: heparin at once. Sensory loss plus motor loss means an immediately threatened limb that needs revascularization now; a rigid, paralyzed, mottled limb is not salvageable.",
+    "Compartment syndrome is a clinical diagnosis: pain out of proportion and pain on passive stretch are early, loss of pulses is late. Treat with fasciotomy, not elevation.",
+    "Venous ulcers sit over the medial malleolus in a warm, pigmented, edematous leg and are treated with compression after arterial disease is excluded.",
+    "Dialysis access order: distal before proximal, fistula before graft, nondominant arm first (radiocephalic, then brachiocephalic, then transposed brachiobasilic); avoid long-term catheters.",
+    "Buerger disease: young smoker with distal ischemia of hands and feet and migratory superficial phlebitis; the only effective treatment is complete tobacco cessation."
+   ],
+   "mnemonics": [
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "30 days, 2 years, later",
+     "meaning": "Bypass graft failure by time: within 30 days it is a technical error, from 30 days to 2 years it is intimal hyperplasia, and after 2 years it is atherosclerosis."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "The six Ps of acute limb ischemia",
+     "meaning": "Pain, pallor, pulselessness, poikilothermia (cold limb), paresthesia and paralysis. The last two measure the threat: sensory loss means threatened, motor loss means immediately threatened.",
+     "note": "Do not wait for paralysis; it means muscle and nerve are already dying."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Rule of 6s for a mature fistula",
+     "meaning": "A usable arteriovenous fistula at about 6 weeks is at least 6 mm in diameter, less than 6 mm below the skin and carries about 600 mL/min of flow.",
+     "note": "A fistula that fails these marks at 6 weeks should be imaged for a correctable stenosis or side branch."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Embolus: good leg yesterday. Thrombosis: bad leg for years",
+     "meaning": "An embolus strikes a patient with a cardiac source, no claudication and normal pulses in the other leg, and is treated by embolectomy. Thrombosis occurs on chronic disease, with prior claudication and weak contralateral pulses, and needs imaging and usually lysis or bypass."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Arterial ulcer: toes, dry, painful. Venous ulcer: ankle, wet, brown",
+     "meaning": "Arterial ulcers are on the toes and pressure points, punched out, pale and painful in a cool hairless foot. Venous ulcers are above the medial malleolus, shallow and weeping, in a warm leg with brown pigmentation and edema."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Three ages of arteritis",
+     "meaning": "Picture three patients in a row: a 30-year-old man with a cigarette and black fingertips (Buerger), a 30-year-old woman with no pulse at the wrist (Takayasu, aortic arch branches), and a 70-year-old with a headache and a sore jaw when chewing (giant cell arteritis, give steroids before the biopsy)."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Fear of food, loss of weight, two vessels down",
+     "meaning": "Chronic mesenteric ischemia: pain after meals leads to fear of eating and weight loss, and it usually takes severe disease in at least two of the three mesenteric arteries. Treatment is revascularization."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Endoleaks after endovascular aneurysm repair",
+     "headers": [
+      "Type",
+      "Source of flow",
+      "Management"
+     ],
+     "rows": [
+      [
+       "I",
+       "Proximal (Ia) or distal (Ib) attachment site",
+       "Treat when found: balloon, cuff or limb extension"
+      ],
+      [
+       "II",
+       "Back-bleeding lumbar or inferior mesenteric artery",
+       "Observe; embolize if the sac enlarges by 5 mm or more"
+      ],
+      [
+       "III",
+       "Separation of components or a tear in the fabric",
+       "Treat when found: reline with a covered stent graft"
+      ],
+      [
+       "IV",
+       "Porosity of the graft fabric",
+       "Self-limited once anticoagulation is reversed; observe"
+      ],
+      [
+       "V",
+       "Sac growth with no visible leak (endotension)",
+       "Reline or convert to open repair if growth continues"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Acute limb ischemia: grading the threat",
+     "headers": [
+      "Category",
+      "Sensory loss",
+      "Motor loss",
+      "Doppler signals",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Viable",
+       "None",
+       "None",
+       "Arterial and venous audible",
+       "Heparin, imaging, elective or urgent revascularization"
+      ],
+      [
+       "Marginally threatened",
+       "Minimal (toes)",
+       "None",
+       "Arterial often absent, venous audible",
+       "Heparin, imaging, prompt lysis or surgery"
+      ],
+      [
+       "Immediately threatened",
+       "Beyond the toes, rest pain",
+       "Mild to moderate",
+       "Arterial absent, venous audible",
+       "Heparin and emergency revascularization, consider fasciotomy"
+      ],
+      [
+       "Irreversible",
+       "Profound, anesthetic",
+       "Paralysis, rigor",
+       "Arterial and venous absent",
+       "Amputation"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected extremity arterial injury",
+     "steps": [
+      "Control external bleeding with direct pressure or a tourniquet and resuscitate.",
+      "Reduce fractures and dislocations, then re-examine the pulses.",
+      "Hard signs (pulsatile bleeding, expanding hematoma, bruit or thrill, absent pulse, ischemic limb): go to the operating room.",
+      "No hard signs: measure the arterial pressure index against an uninjured arm.",
+      "Index below 0.9: CT angiography. Index 0.9 or above with a normal examination: observe with serial examinations.",
+      "At operation: proximal and distal control, temporary shunt if the patient is unstable or the bone needs fixing first, repair with contralateral saphenous vein.",
+      "Add fasciotomy for ischemia longer than about 6 hours, combined arterial and venous injury or tense compartments."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Four kinds of acute mesenteric ischemia",
+     "headers": [
+      "Cause",
+      "Typical patient",
+      "Imaging clue",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Arterial embolus",
+       "Atrial fibrillation, sudden pain",
+       "Filling defect beyond the middle colic, normal origin",
+       "Embolectomy, resect dead bowel, second look"
+      ],
+      [
+       "Arterial thrombosis",
+       "Prior postprandial pain and weight loss",
+       "Occlusion at a calcified origin",
+       "Bypass or stenting, resect dead bowel, second look"
+      ],
+      [
+       "Nonocclusive",
+       "Shock, vasopressors, dialysis, digoxin",
+       "Diffuse narrowing, no occlusion",
+       "Correct low flow, intra-arterial vasodilator, operate for peritonitis"
+      ],
+      [
+       "Venous thrombosis",
+       "Hypercoagulable state, cirrhosis, pancreatitis",
+       "Thrombus in the superior mesenteric vein, thick bowel wall",
+       "Heparin; operate only for peritonitis"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing CT angiography for a hypotensive patient with a pulsatile mass, because confirmation feels safer: an unstable suspected rupture goes straight to the operating room.",
+    "Accepting an ankle-brachial index above 1.4 as normal perfusion in a diabetic with a foot ulcer, because the number is high: it reflects calcified, incompressible arteries.",
+    "Choosing angioplasty or bypass for stable claudication, because a lesion is visible: first-line treatment is smoking cessation, exercise and medical therapy.",
+    "Choosing a proton pump inhibitor and repeat endoscopy for a brief bleed in a patient with an aortic graft, because the first endoscopy was normal: that is the herald bleed of an aortoenteric fistula.",
+    "Waiting for absent pulses before diagnosing compartment syndrome, because perfusion looks intact: pulses persist until late and pain on passive stretch is the early sign.",
+    "Choosing a stent for fibromuscular dysplasia or for a subclavian vein in effort thrombosis, because stents treat stenoses: the first needs angioplasty alone and the second needs first rib resection."
+   ]
+  },
+  {
+   "system": "peds-thoracic",
+   "overview": "This subject groups pediatric surgery, thoracic and cardiac surgery, and the surgical subspecialties (head and neck, urology, gynecology, orthopedics, plastics). The exam rewards pattern recognition: a classic presentation, the one study that confirms it, and whether the next step is resuscitation, a specific operation or a non-surgical pathway. Study it as paired contrasts (gastroschisis versus omphalocele, neuroblastoma versus Wilms tumor) and as short decision pathways rather than as isolated facts.",
+   "mustKnow": [
+    "Bilious emesis in a newborn is midgut volvulus until proven otherwise: upper GI series if stable, straight to laparotomy if peritonitis or shock.",
+    "Pyloric stenosis causes hypochloremic, hypokalemic metabolic alkalosis; correct volume and chloride with saline before pyloromyotomy.",
+    "Congenital diaphragmatic hernia kills by pulmonary hypoplasia and hypertension: intubate, gentle ventilation, delayed repair after stabilization.",
+    "Gastroschisis: right of cord, no sac, isolated, intestinal atresia. Omphalocele: sac, midline, cardiac and chromosomal anomalies.",
+    "Necrotizing enterocolitis: pneumatosis confirms it; pneumoperitoneum is the accepted absolute indication for operation; clinical deterioration on full medical therapy is a relative one.",
+    "Intussusception (ileocolic, 6 months to 3 years): air or contrast enema reduction unless peritonitis or perforation, then operate.",
+    "Biliary atresia: conjugated jaundice beyond 2 weeks of age; Kasai portoenterostomy works best before about 60 days.",
+    "Pediatric numbers: maintenance fluid 4-2-1 mL/kg/h, bolus 20 mL/kg crystalloid, blood 10 mL/kg, blood volume about 80 mL/kg.",
+    "Inguinal hernia in an infant is repaired soon after diagnosis (high ligation of the sac); undescended testis gets orchiopexy between about 6 and 18 months of age.",
+    "Lung resection: predicted postoperative FEV1 and DLCO above 60% are low risk; peak VO2 below 10 mL/kg/min is prohibitive.",
+    "Suspicious mediastinal nodes in lung cancer need tissue (endobronchial ultrasound or mediastinoscopy) before resection is offered or denied.",
+    "Left internal mammary artery to the left anterior descending artery is the coronary bypass conduit with the best long-term patency.",
+    "Testicular torsion is a clinical diagnosis: explore within 6 hours and fix both testes. A solid testicular mass gets radical inguinal orchiectomy, never scrotal biopsy.",
+    "Compartment syndrome is diagnosed by pain out of proportion and pain on passive stretch; pulses are present until late."
+   ],
+   "mnemonics": [
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "4-2-1 rule",
+     "meaning": "Hourly maintenance fluid: 4 mL/kg for the first 10 kg, 2 mL/kg for the next 10 kg, and 1 mL/kg for each kilogram above 20. A 25-kg child needs 40 + 20 + 5 = 65 mL/h."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Volvulus by the hour, intussusception by the enema, pylorus by the chloride",
+     "meaning": "Three vomiting infants, three tempos: malrotation with volvulus goes to the operating room now; intussusception goes to radiology for enema reduction; pyloric stenosis goes to the ward for saline until the chloride is corrected."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Front four Ts, back is nerves",
+     "meaning": "Anterior mediastinal masses are the four Ts: thymoma, teratoma (germ cell), terrible lymphoma and thyroid. Posterior mediastinal masses are neurogenic tumors. The middle holds nodes and cysts.",
+     "note": "Check alpha-fetoprotein and beta-hCG in a young man with an anterior mass."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Double bubble, soap bubble, no bubble",
+     "meaning": "Radiograph shorthand for the obstructed newborn: a double bubble is duodenal atresia; a soap-bubble or ground-glass right lower quadrant is meconium ileus; a coiled tube with no gas below the diaphragm is pure esophageal atresia without a fistula."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "TRAP",
+     "meaning": [
+      "Tube fails: lung not re-expanded despite a working chest tube",
+      "Recurrence (second episode on the same side, or first on the other side)",
+      "Air leak persisting beyond about 3 to 5 days",
+      "Pilots, divers and bilateral disease: operate after the first episode"
+     ],
+     "note": "When a spontaneous pneumothorax needs more than a chest tube (thoracoscopic blebectomy and pleurodesis). Tension physiology is a separate matter: decompress at once without waiting for imaging."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Second cleft is lateral and still; thyroglossal is midline and moves",
+     "meaning": "A second branchial cleft cyst sits lateral, along the anterior border of the sternocleidomastoid, and does not move. A thyroglossal duct cyst is midline and rises with swallowing or tongue protrusion; excise it with the central hyoid bone (Sistrunk procedure)."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Humerus holds the radial, fibular neck holds the peroneal, lunate holds the median",
+     "meaning": "Fracture and dislocation nerve pairs: midshaft humerus with radial nerve (wrist drop), fibular neck with common peroneal nerve (foot drop), lunate dislocation with median nerve, anterior shoulder dislocation with axillary nerve."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "The vomiting or obstructed newborn and infant",
+     "headers": [
+      "Condition",
+      "Typical clue",
+      "Confirming study",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Pyloric stenosis",
+       "Nonbilious projectile emesis at 3 to 6 weeks",
+       "Ultrasound",
+       "Saline resuscitation, then pyloromyotomy"
+      ],
+      [
+       "Malrotation with volvulus",
+       "Bilious emesis, often first month",
+       "Upper GI series",
+       "Emergency Ladd procedure"
+      ],
+      [
+       "Duodenal atresia",
+       "Bilious emesis day 1, trisomy 21, double bubble",
+       "Abdominal radiograph",
+       "Duodenoduodenostomy"
+      ],
+      [
+       "Jejunoileal atresia",
+       "Distension, many dilated loops",
+       "Radiograph, contrast enema",
+       "Resection and anastomosis"
+      ],
+      [
+       "Meconium ileus",
+       "Cystic fibrosis, ground-glass right lower quadrant",
+       "Contrast enema (microcolon)",
+       "Hyperosmolar enema; operate if complicated"
+      ],
+      [
+       "Hirschsprung disease",
+       "No meconium in 48 hours, explosive stool on rectal exam",
+       "Suction rectal biopsy",
+       "Pull-through"
+      ],
+      [
+       "Intussusception",
+       "Colicky pain, currant jelly stool, 6 months to 3 years",
+       "Ultrasound (target sign)",
+       "Air enema reduction"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Paired contrasts in pediatric surgery",
+     "headers": [
+      "Feature",
+      "First condition",
+      "Second condition"
+     ],
+     "rows": [
+      [
+       "Abdominal wall defect",
+       "Gastroschisis: right of cord, no sac, isolated",
+       "Omphalocele: midline, sac, cardiac and chromosomal anomalies"
+      ],
+      [
+       "Abdominal tumor",
+       "Neuroblastoma: under 2 years, calcified, crosses midline, encases vessels",
+       "Wilms tumor: 3 to 4 years, intrarenal, displaces vessels, lung metastases"
+      ],
+      [
+       "Atresia mechanism",
+       "Duodenal: failed recanalization",
+       "Jejunoileal: mesenteric vascular accident"
+      ],
+      [
+       "Diaphragmatic hernia",
+       "Bochdalek: posterolateral, left, neonatal distress",
+       "Morgagni: anterior, retrosternal, found later"
+      ],
+      [
+       "Neck cyst",
+       "Thyroglossal duct: midline, moves with tongue, Sistrunk",
+       "Branchial cleft: lateral, anterior to sternocleidomastoid"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Solitary pulmonary nodule to resection",
+     "steps": [
+      "Compare with old imaging: a solid nodule stable for 2 years or with benign calcification needs no further workup.",
+      "Estimate cancer risk from size, spiculation, upper lobe location, age and smoking history.",
+      "Low risk or very small nodule: serial CT surveillance. Intermediate risk and 8 mm or larger: PET-CT and tissue sampling.",
+      "High risk in a fit patient: proceed to staging and surgical resection, which is both diagnostic and therapeutic.",
+      "Stage with PET-CT, and brain MRI for stage II or higher; sample enlarged or PET-avid mediastinal nodes.",
+      "Check fitness: predicted postoperative FEV1 and DLCO; exercise testing when either is below 60%.",
+      "N0 to N1 and fit: anatomic resection (lobectomy) with nodal sampling. Proven N2: multimodality therapy (resection only as part of it in selected patients). N3 or malignant effusion: no resection."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Pleural space problems: what triggers an operation",
+     "headers": [
+      "Problem",
+      "First-line treatment",
+      "Operate when"
+     ],
+     "rows": [
+      [
+       "Primary spontaneous pneumothorax",
+       "Observation or aspiration if small, chest tube if large",
+       "Recurrence, air leak beyond about 3 to 5 days, unexpanded lung, bilateral, high-risk occupation"
+      ],
+      [
+       "Empyema, fibrinopurulent",
+       "Chest tube with alteplase and dornase",
+       "Failure of drainage: thoracoscopic debridement"
+      ],
+      [
+       "Empyema, organized",
+       "None effective",
+       "Peel with trapped lung: decortication"
+      ],
+      [
+       "Chylothorax",
+       "Drainage, bowel rest or medium-chain diet, octreotide",
+       "Output above about 1 L/day or no closure by about 2 weeks: duct ligation"
+      ],
+      [
+       "Hemothorax, traumatic",
+       "Large-bore chest tube",
+       "1,500 mL initially or about 200 mL/h for 2 to 4 hours; retained clot: early thoracoscopy"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing immediate pyloromyotomy when the chloride is low and bicarbonate high, because the diagnosis is surgical; the alkalosis must be corrected first.",
+    "Choosing emergency repair of a congenital diaphragmatic hernia when the infant is hypoxic, because the bowel is in the chest; the problem is the lung, and repair is delayed.",
+    "Choosing laparotomy for necrotizing enterocolitis when there is only pneumatosis or portal venous gas, because the films look alarming; free air is the absolute indication.",
+    "Choosing lobectomy when PET shows an avid mediastinal node, or chemoradiation when it does, because imaging seems conclusive; the node needs tissue first.",
+    "Choosing enucleation for a pleomorphic adenoma when the tumor is benign, because it seems conservative; it recurs, so superficial parotidectomy is required.",
+    "Choosing oophorectomy for a dusky torsed ovary in a young woman, because it looks dead; detorsion and conservation is the standard."
+   ]
+  }
+ ]
+}
