@@ -52,3 +52,10 @@ Same consent-gated Google Analytics 4 property as the rest of the site. The page
 `content_group: "absite_practice"`. Events are the practice app's allowlist (`surgery/js/analytics.js`), with
 `step: "absite"`: `practice_test_start`, `practice_start`, `practice_complete` and the others listed in
 `docs/usmle-practice/analytics.md`. No answers, emails or free text are sent.
+
+## Bank size
+
+817 questions in 45 files (December 2026): the first 14 sets of 20 plus 31 "second sets" written from topic lists
+that do not overlap the first sets. Every set had an independent second read, and a cross-file pass replaced
+questions that repeated a teaching point. Three full 250-question simulations can be taken without a repeated
+question (unseen questions are served first). All questions remain `draft-ai` until a surgeon reviews them.
