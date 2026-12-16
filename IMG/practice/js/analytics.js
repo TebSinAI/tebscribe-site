@@ -28,7 +28,8 @@
  * - Listens for the "tbq:route" window event that app.js dispatches on each render -> practice_view
  *   (+ practice_highyield_view). report-ui.js calls TBQ.track for practice_report_open / practice_report_fallback.
  * - signup.js calls TBQ.track for practice_signup { placement, result }, practice_academy_click { link, placement } and
- *   GA's recommended generate_lead { form: "practice_app" } (a new email subscriber). The email address is never passed.
+ *   GA's recommended generate_lead { form: "practice_app" } and sign_up { method: "practice_app" } (a new email subscriber;
+ *   sign_up is the name shared with tebiq.com). The email address is never passed.
  * - feedback.js calls TBQ.track for practice_feedback { exam, needs, action } (Send by email / Copy feedback): category ids
  *   only. needs must be a comma-separated list of lower-case ids; the written answers are never passed.
  */
@@ -38,11 +39,11 @@
   const EVENTS = ["practice_view", "practice_test_start", "practice_question_answered", "practice_test_finish",
     "practice_report_open", "practice_report_submit", "practice_report_fallback", "practice_report_result",
     "practice_highyield_view", "practice_backup", "practice_flag", "practice_signup", "practice_academy_click", "generate_lead",
-    "practice_feedback"];
+    "practice_feedback", "sign_up"];
   const PARAMS = ["view", "step", "mode", "timed", "question_count", "pool", "source", "file", "day", "blocks",
     "question_id", "system", "discipline", "correct", "first_attempt", "confidence", "seconds",
     "answered", "unanswered", "percent_correct", "minutes", "kind", "route", "keep_out", "action", "outcome",
-    "on", "group", "merge", "ok", "placement", "result", "link", "form", "exam", "needs", "transport_type", "page_location"];
+    "on", "group", "merge", "ok", "placement", "result", "link", "form", "exam", "needs", "method", "transport_type", "page_location"];
   const VIEWS = ["home", "build", "exam", "results", "review", "question", "stats", "plan", "browse", "settings", "help",
     "messages", "highyield", "start", "exam_page", "feedback", "memorize"];
   // practice_test_start "source" values a caller may name itself (createSession opts.source), from the "How do you want to

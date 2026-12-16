@@ -268,7 +268,9 @@ test("reports: submit (sent / queued), result outcomes once each, no text or tok
 
 test("sign-up and Academy events: allowlisted, consent-gated, and never carry an email address", () => {
   const w = fakeWin(), a = A.create({ win: w });
-  for (const name of ["practice_signup", "practice_academy_click", "generate_lead"]) assert.ok(A.EVENTS.includes(name), name);
+  for (const name of ["practice_signup", "practice_academy_click", "generate_lead", "sign_up"]) assert.ok(A.EVENTS.includes(name), name);
+  a.track("sign_up", { method: "practice_app", email: "doc@example.com" });
+  assert.deepEqual(events(w, "sign_up").map((p) => Object.keys(p).sort()), [["method", "page_location"]]);
   for (const k of ["placement", "result", "link", "form"]) assert.ok(A.PARAMS.includes(k), k);
   a.track("practice_signup", { placement: "home", result: "ok", email: "doc@example.com" });
   a.track("practice_signup", { placement: "settings", result: "error" });

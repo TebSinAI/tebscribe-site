@@ -25,6 +25,15 @@ for (const f of files) {
   const gtag = count(s, /<script[^>]*src=["'][^"']*googletagmanager\.com\/gtag\/js/g);
   const inc = count(s, /<script[^>]*src=["']\/tb-consent\.js(\?v=\d+)?["']/g);
   const link = count(s, /data-tb-consent-open/g);
+  // tb-track.js (site-wide click / scroll / form events): once on every page, before tb-consent.js, except the
+  // practice app, which has its own allowlisted events (IMG/practice/js/analytics.js).
+  const isApp = relative(ROOT, f).split("\\").join("/") === "IMG/practice/index.html";
+  const trk = count(s, /<script[^>]*src=["']\/tb-track\.js(\?v=\d+)?["']/g);
+  const order = s.indexOf("/tb-track.js") < s.indexOf("/tb-consent.js");
+  if (trk !== (isApp ? 0 : 1) || (!isApp && !order)) {
+    bad++;
+    console.error(`FAIL ${relative(ROOT, f)}: tb-track include=${trk} (want ${isApp ? 0 : 1}${isApp ? "" : ", before tb-consent.js"})`);
+  }
   if (gtag !== 0 || inc !== 1 || link !== 1) {
     bad++;
     console.error(`FAIL ${relative(ROOT, f)}: static gtag=${gtag} (want 0), tb-consent include=${inc} (want 1), open link=${link} (want 1)`);
