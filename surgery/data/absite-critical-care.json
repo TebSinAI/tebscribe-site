@@ -934,46 +934,93 @@
     "id": "ab-icu-020",
     "step": "absite",
     "system": "critical-care",
-    "discipline": "applied-science",
-    "topic": "Cyanide toxicity after smoke inhalation",
-    "difficulty": 3,
-    "tags": ["cyanide", "carbon-monoxide", "smoke-inhalation"],
-    "stem": "A 38-year-old man is pulled unconscious from a burning apartment where foam furniture and carpeting were on fire. He is intubated at the scene and given 100% oxygen. On arrival 40 minutes later he remains comatose. Pulse is 128/min and blood pressure is 78/44 mm Hg after 2 L of crystalloid. There is soot in the oropharynx and burns covering 5% of the body surface. Arterial blood gas analysis shows pH 7.08, PaCO2 30 mm Hg and PaO2 410 mm Hg. Lactate is 13 mmol/L, carboxyhemoglobin is 11% and central venous oxygen saturation is 89%. The antidote preferred for this presentation in a patient with smoke inhalation is given.",
-    "lead": "Which of the following best describes the mechanism of action of this antidote?",
+    "discipline": "management",
+    "topic": "Drug-induced torsades de pointes",
+    "difficulty": 2,
+    "tags": [
+      "torsades-de-pointes",
+      "long-qt",
+      "arrhythmia",
+      "magnesium"
+    ],
+    "stem": "A 71-year-old woman is in the intensive care unit 5 days after a Hartmann procedure for perforated diverticulitis. For 2 days she has received intravenous haloperidol for agitated delirium and ondansetron for nausea, and fluconazole was started yesterday for yeast in the peritoneal fluid. She has had high nasogastric output and is receiving furosemide. The monitor now shows repeated 10- to 20-second runs of a wide-complex tachycardia at 220/min in which the QRS complexes change amplitude and appear to twist around the baseline. Each run stops by itself, and she feels lightheaded during them. Between runs her pulse is 56/min and blood pressure is 114/66 mm Hg. A 12-lead ECG between runs shows sinus bradycardia with a corrected QT interval of 570 ms.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Potassium",
+          "3.1 mEq/L"
+        ],
+        [
+          "Magnesium",
+          "1.4 mg/dL"
+        ],
+        [
+          "Ionized calcium",
+          "4.6 mg/dL (1.15 mmol/L)"
+        ],
+        [
+          "Creatinine",
+          "1.0 mg/dL (88 µmol/L)"
+        ]
+      ]
+    },
+    "lead": "In addition to stopping the offending drugs and replacing potassium, which of the following is the most appropriate immediate pharmacotherapy?",
     "choices": [
-      { "id": "A", "text": "Converts hemoglobin to methemoglobin" },
-      { "id": "B", "text": "Displaces carbon monoxide from hemoglobin" },
-      { "id": "C", "text": "Donates sulfur to the enzyme rhodanese" },
-      { "id": "D", "text": "Reduces methemoglobin to hemoglobin" },
-      { "id": "E", "text": "Scavenges cyanide to form cyanocobalamin" }
+      {
+        "id": "A",
+        "text": "Adenosine"
+      },
+      {
+        "id": "B",
+        "text": "Amiodarone"
+      },
+      {
+        "id": "C",
+        "text": "Digoxin"
+      },
+      {
+        "id": "D",
+        "text": "Diltiazem"
+      },
+      {
+        "id": "E",
+        "text": "Magnesium sulfate"
+      }
     ],
     "answer": "E",
     "explanation": {
-      "summary": "Recognise cyanide poisoning in a smoke inhalation victim from severe lactic acidosis with high venous oxygen saturation, and know how hydroxocobalamin works and why it is preferred.",
-      "correct": "Burning synthetic materials release hydrogen cyanide, which blocks cytochrome c oxidase (complex IV), so cells cannot use oxygen. The clues are coma and shock with a lactate far above what an 11% carboxyhemoglobin explains, and a high venous oxygen saturation because oxygen is not extracted. Hydroxocobalamin is preferred in smoke inhalation: its cobalt binds cyanide directly to form cyanocobalamin (vitamin B12), which is excreted in urine, without reducing oxygen-carrying capacity. It turns skin and urine red and interferes with some colorimetric assays.",
+      "summary": "Tests recognition of torsades de pointes from acquired QT prolongation in a postoperative patient and its first-line treatment with intravenous magnesium.",
+      "correct": "Polymorphic ventricular tachycardia with twisting QRS complexes on a background of a long QT interval is torsades de pointes. She has several stacked causes: haloperidol, ondansetron and fluconazole all prolong repolarization, and she has hypokalemia, hypomagnesemia and bradycardia. Intravenous magnesium sulfate is the first treatment for a patient with a pulse, and it works whether or not the serum magnesium is low; it suppresses the early afterdepolarizations that trigger each run. The QT-prolonging drugs are stopped and potassium is brought to the high-normal range. If runs continue, the heart rate is raised with isoproterenol or temporary overdrive pacing, because a faster rate shortens the QT interval.",
       "distractors": {
-        "A": "Nitrites create methemoglobin, which draws cyanide off cytochrome oxidase. In a fire victim who also has carboxyhemoglobin this removes more functional hemoglobin, and nitrites cause hypotension, so they are avoided here.",
-        "B": "High-flow or hyperbaric oxygen displaces carbon monoxide and shortens its half-life. He is already on 100% oxygen, and an 11% level does not account for this degree of acidosis and shock.",
-        "C": "Sodium thiosulfate supplies sulfur so rhodanese can convert cyanide to thiocyanate. It is safe with carbon monoxide but slow, so it is an adjunct, not the preferred first antidote.",
-        "D": "Methylene blue reduces methemoglobin back to hemoglobin and treats methemoglobinemia from agents such as benzocaine or dapsone. It has no effect on cyanide."
+        "A": "Adenosine blocks the atrioventricular node and terminates reentrant supraventricular tachycardia. It has no effect on a ventricular rhythm triggered by long repolarization.",
+        "B": "Amiodarone is used for monomorphic ventricular tachycardia with a normal QT interval. It prolongs the QT interval itself and can make torsades worse.",
+        "C": "Digoxin slows the ventricular rate in atrial fibrillation. It does not treat ventricular tachycardia and is itself proarrhythmic when potassium is low.",
+        "D": "Diltiazem controls the rate in atrial fibrillation or flutter. Given for a wide-complex ventricular rhythm it only adds hypotension and bradycardia, and bradycardia promotes torsades."
       },
-      "pearl": "Fire victim with lactate above about 10 mmol/L and a high venous saturation: treat for cyanide with hydroxocobalamin while continuing 100% oxygen for carbon monoxide.",
+      "pearl": "Twisting polymorphic ventricular tachycardia with a long QT: give intravenous magnesium, stop the QT-prolonging drugs, fill the potassium, and speed the heart if it recurs.",
       "highYield": [
-        "Cyanide inhibits cytochrome c oxidase (complex IV): oxygen is delivered but cannot be used.",
-        "Hydroxocobalamin + cyanide -> cyanocobalamin; does not impair oxygen carriage.",
-        "Carbon monoxide binds hemoglobin about 240 times more avidly than oxygen and shifts the curve left.",
-        "Pulse oximetry reads falsely normal in carbon monoxide poisoning; use co-oximetry.",
-        "Carboxyhemoglobin half-life: about 4-6 hours on room air, about 1-1.5 hours on 100% oxygen, under 30 minutes with hyperbaric oxygen.",
-        "Nitroprusside at high or prolonged doses is another source of cyanide toxicity."
+        "Torsades de pointes = polymorphic ventricular tachycardia with a prolonged QT interval; magnesium is first-line even with a normal magnesium level",
+        "Common surgical-ward culprits: haloperidol, ondansetron, droperidol, methadone, azole antifungals, macrolides, fluoroquinolones, amiodarone and sotalol",
+        "Hypokalemia, hypomagnesemia, hypocalcemia and bradycardia all lengthen repolarization and add to the drug effect",
+        "Recurrent, pause-dependent torsades: raise the heart rate with isoproterenol or overdrive pacing",
+        "Sustained torsades without a pulse or with collapse: immediate unsynchronized defibrillation",
+        "Polymorphic ventricular tachycardia with a normal QT interval suggests ischemia, which is treated differently"
       ],
       "mnemonic": {
-        "type": "contrast",
+        "type": "phrase",
         "source": "original",
-        "text": "Carbon monoxide steals the seat; cyanide locks the furnace",
-        "meaning": "Carbon monoxide takes oxygen's seat on hemoglobin, so less oxygen is carried: give 100% oxygen. Cyanide locks the mitochondrial furnace (complex IV), so oxygen arrives but is not burned: give hydroxocobalamin."
+        "text": "Long QT twisting: Mag it, pace it, pull the drugs",
+        "meaning": "Three moves for torsades with a pulse: intravenous magnesium first, a faster heart rate (isoproterenol or overdrive pacing) if it comes back, and removal of every QT-prolonging drug while potassium is repleted. Amiodarone is not on the list because it lengthens the QT interval."
       }
     },
-    "refs": ["Review: carbon monoxide and cyanide poisoning in smoke inhalation, antidotes and mechanisms"],
+    "refs": [
+      "Review: acquired long QT syndrome and torsades de pointes in hospitalized patients, causes and treatment"
+    ],
     "status": "draft-ai"
   }
 ]

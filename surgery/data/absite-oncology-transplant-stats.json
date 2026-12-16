@@ -268,65 +268,67 @@
     "id": "ab-onts-005",
     "step": "absite",
     "system": "onc-transplant",
-    "discipline": "operative",
-    "topic": "Melanoma margins and sentinel node biopsy",
-    "difficulty": 1,
+    "discipline": "applied-science",
+    "topic": "Anti-VEGF therapy and the timing of elective surgery",
+    "difficulty": 2,
     "tags": [
-      "melanoma",
-      "sentinel-node",
-      "margins"
+      "targeted-therapy",
+      "angiogenesis",
+      "wound-healing",
+      "colorectal-liver-metastases"
     ],
-    "stem": "A 47-year-old man has a pigmented lesion on the upper back that was removed by excisional biopsy with 2-mm margins. Pathology shows superficial spreading melanoma with a Breslow thickness of 2.4 mm and ulceration; the biopsy margins are free of tumor. He is otherwise healthy. Examination shows a healing scar with no satellite lesions and no palpable cervical, axillary or inguinal lymph nodes.",
-    "lead": "Which of the following is the most appropriate operation?",
+    "stem": "A 61-year-old man had a sigmoid colectomy 5 months ago for adenocarcinoma with three synchronous metastases confined to the right lobe of the liver. He has since received fluorouracil, leucovorin and irinotecan together with a monoclonal antibody. During treatment he developed hypertension that required amlodipine, and urinalysis now shows 2+ protein. Restaging CT shows a partial response with no new disease, and a right hepatectomy is planned. The surgeon schedules the operation several weeks later than the cytotoxic drugs alone would require and asks that the antibody be omitted from the final cycle, explaining that it raises the risk of bleeding, wound dehiscence and anastomotic or bowel perforation.",
+    "lead": "Which of the following best describes the mechanism of action of this antibody?",
     "choices": [
       {
         "id": "A",
-        "text": "Wide excision with 1-cm margins alone"
+        "text": "Blocks CTLA-4 on T lymphocytes"
       },
       {
         "id": "B",
-        "text": "Wide excision with 1-cm margins and sentinel lymph node biopsy"
+        "text": "Blocks the epidermal growth factor receptor"
       },
       {
         "id": "C",
-        "text": "Wide excision with 2-cm margins alone"
+        "text": "Blocks the HER2 receptor"
       },
       {
         "id": "D",
-        "text": "Wide excision with 2-cm margins and sentinel lymph node biopsy"
+        "text": "Neutralizes vascular endothelial growth factor"
       },
       {
         "id": "E",
-        "text": "Wide excision with 4-cm margins and bilateral axillary dissection"
+        "text": "Targets CD20 on B lymphocytes"
       }
     ],
     "answer": "D",
     "explanation": {
-      "summary": "Tests the two decisions made from Breslow thickness in clinically node-negative melanoma: the width of the excision margin and whether to stage the nodal basin with sentinel node biopsy.",
-      "correct": "Excision margins in melanoma are set by Breslow thickness: a tumor thicker than 2 mm is re-excised with 2-cm margins down to the muscular fascia. A tumor thicker than 1 mm with a clinically negative basin also carries enough risk of occult nodal disease that sentinel lymph node biopsy is recommended; nodal status is the strongest predictor of outcome and guides adjuvant therapy. On the trunk, drainage is unpredictable, so preoperative lymphoscintigraphy maps the basin or basins, and the sentinel node is taken at the same operation as the wide excision so that lymphatic drainage is not disturbed first.",
+      "summary": "Tests the mechanism of bevacizumab, its class toxicities (hypertension, proteinuria, bleeding, perforation, poor wound healing) and why it is stopped well before elective surgery.",
+      "correct": "Hypertension and proteinuria appearing on treatment, with a surgeon's concern about bleeding, perforation and wound failure, identify bevacizumab, an antibody that binds circulating vascular endothelial growth factor A and keeps it from its receptors on endothelium. Tumors need new vessels to grow beyond a few millimeters, so blocking the signal slows them, but healing wounds and anastomoses depend on the same angiogenesis. The antibody has a half-life of about 3 weeks, so its effect outlasts a chemotherapy cycle. It is therefore stopped well ahead of elective surgery, commonly about 6 weeks, and not restarted until roughly a month afterward and the wound has healed.",
       "distractors": {
-        "A": "A 1-cm margin suits a melanoma 1 mm thick or less, and omitting nodal staging suits a thin, non-ulcerated lesion. This tumor is thicker than 2 mm and ulcerated.",
-        "B": "Sentinel node biopsy is correct, but a 1-cm margin is too narrow for a tumor thicker than 2 mm and carries a higher local recurrence risk.",
-        "C": "The margin is correct, but skipping sentinel node biopsy leaves a tumor with a substantial risk of occult nodal metastasis unstaged.",
-        "E": "Margins wider than 2 cm add morbidity without benefit, and elective dissection of clinically negative basins has been replaced by sentinel node biopsy."
+        "A": "Ipilimumab blocks CTLA-4 and releases T-cell activation. Its toxicities are immune-related (colitis, hepatitis, dermatitis, hypophysitis), not hypertension and proteinuria, and it is not part of standard therapy for colorectal liver metastases.",
+        "B": "Cetuximab and panitumumab block the epidermal growth factor receptor in RAS wild-type colorectal cancer. They cause an acneiform rash and magnesium wasting and do not carry the same wound-healing warning.",
+        "C": "Trastuzumab blocks HER2 in breast and gastric cancer. Its characteristic toxicity is a usually reversible fall in left ventricular function.",
+        "E": "Rituximab depletes CD20-positive B cells in lymphoma and post-transplant lymphoproliferative disorder. It causes infusion reactions and hepatitis B reactivation."
       },
-      "pearl": "Breslow thickness sets both answers: margin (never more than 2 cm) and sentinel node biopsy (recommended above 1 mm).",
+      "pearl": "A drug that starves tumor vessels also starves a healing wound: stop anti-VEGF antibody about 6 weeks before elective surgery.",
       "highYield": [
-        "Melanoma margins: in situ 0.5-1 cm; 1 mm or less -> 1 cm; over 1 to 2 mm -> 1-2 cm; over 2 mm -> 2 cm",
-        "Sentinel node biopsy: recommended when thicker than 1 mm with clinically negative nodes; considered for thinner lesions with ulceration or other high-risk features",
-        "Do the sentinel node biopsy at the same operation as the wide excision; a prior wide excision or flap alters drainage",
-        "Trunk and head-and-neck lesions need lymphoscintigraphy because drainage can go to more than one basin",
-        "Clinically palpable node -> needle biopsy and therapeutic management, not sentinel node biopsy"
+        "Bevacizumab binds VEGF-A; toxicities are hypertension, proteinuria, bleeding, arterial thrombosis, bowel perforation and impaired wound healing",
+        "Long half-life (about 20 days): hold well before elective surgery and restart only after the wound has healed",
+        "Angiogenesis is needed for a tumor to grow beyond 1 to 2 mm, the limit of diffusion",
+        "Hypoxia stabilizes hypoxia-inducible factor, which drives VEGF expression; loss of VHL does the same in clear cell renal carcinoma",
+        "Anti-EGFR antibodies work only in RAS wild-type colorectal cancer: acneiform rash, hypomagnesemia",
+        "Trastuzumab -> reversible cardiomyopathy; rituximab -> hepatitis B reactivation"
       ],
       "mnemonic": {
-        "type": "rule",
+        "type": "story",
         "source": "original",
-        "text": "Thin 1, thick 2, never more; past 1 mm, find the node",
-        "meaning": "Margin in centimeters follows thickness in millimeters up to a ceiling of 2 cm (1 mm or less -> 1 cm; over 2 mm -> 2 cm). Once the melanoma is thicker than 1 mm, add sentinel lymph node biopsy."
+        "text": "Cut the tumor's water pipes and the wound goes thirsty too",
+        "meaning": "Bevacizumab shuts off the signal that lays new pipes (blood vessels). The tumor dries up, but so do the wound and the anastomosis, and the old pipes leak and stiffen: bleeding, perforation, proteinuria and hypertension. Turn the drug off weeks before the builders (surgeons) arrive."
       }
     },
     "refs": [
-      "Review: melanoma excision margins and principles of sentinel lymph node biopsy"
+      "Review: tumor angiogenesis and anti-VEGF therapy, perioperative timing and toxicities"
     ],
     "status": "draft-ai"
   },
