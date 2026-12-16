@@ -1,0 +1,1105 @@
+[
+  {
+    "id": "ab-inf-001",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "applied-science",
+    "topic": "Aminoglycoside failure in an abscess",
+    "difficulty": 2,
+    "tags": [
+      "aminoglycosides",
+      "anaerobes",
+      "pharmacology"
+    ],
+    "stem": "A 54-year-old woman is transferred with persistent fever 5 days after admission to another hospital for perforated sigmoid diverticulitis. Because she reported a severe penicillin allergy, she has been treated with intravenous gentamicin alone, and measured peak serum concentrations have been in the therapeutic range. Temperature is 38.9 C (102 F) and pulse is 108/min. Computed tomography shows a 6-cm rim-enhancing pelvic abscess. Percutaneous drainage returns foul-smelling pus with a pH of 6.4 that grows Escherichia coli and Bacteroides fragilis.",
+    "lead": "Which of the following best explains the failure of gentamicin to treat the Bacteroides fragilis in this patient?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Bacterial beta-lactamase hydrolyzes the drug within the abscess cavity"
+      },
+      {
+        "id": "B",
+        "text": "Drug binding to the 50S ribosomal subunit is blocked by methylation"
+      },
+      {
+        "id": "C",
+        "text": "Drug uptake across the bacterial membrane requires oxygen-dependent transport"
+      },
+      {
+        "id": "D",
+        "text": "Hepatic metabolism converts the drug to an inactive metabolite"
+      },
+      {
+        "id": "E",
+        "text": "Tight binding to plasma proteins prevents the drug from leaving the circulation"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the mechanism of aminoglycosides and why they have no activity against anaerobes and work poorly inside an abscess.",
+      "correct": "Aminoglycosides must cross the bacterial cytoplasmic membrane to reach the 30S ribosomal subunit, and that step is an energy-dependent process driven by aerobic electron transport. Obligate anaerobes such as Bacteroides fragilis lack this transport, so they are intrinsically resistant whatever the serum concentration. The same uptake is impaired in the hypoxic, acidic environment of an abscess, which also reduces killing of the facultative gram-negative rods there. The correct treatment is drainage plus an agent with anaerobic activity, such as metronidazole.",
+      "distractors": {
+        "A": "Beta-lactamases hydrolyze the beta-lactam ring of penicillins and cephalosporins; aminoglycosides have no such ring. Enzymatic resistance to aminoglycosides comes from modifying enzymes that acetylate, adenylate or phosphorylate the drug, and it is not the reason anaerobes are resistant.",
+        "B": "Aminoglycosides bind the 30S subunit, not the 50S subunit. Methylation of the 23S ribosomal RNA of the 50S subunit is the mechanism of resistance to macrolides and clindamycin.",
+        "D": "Aminoglycosides are not metabolized by the liver. They are excreted unchanged by glomerular filtration, which is why the dose is adjusted for renal function and why they concentrate in the proximal tubule.",
+        "E": "Aminoglycosides have low protein binding and distribute in the extracellular fluid. Their problem in an abscess is not delivery from plasma but failure of bacterial uptake at low oxygen tension and low pH."
+      },
+      "pearl": "Aminoglycosides need oxygen to get into the bacterium: no activity against anaerobes and poor activity in an abscess.",
+      "highYield": [
+        "Aminoglycosides: bind the 30S subunit, bactericidal, concentration-dependent killing with a post-antibiotic effect",
+        "Uptake into the bacterium is oxygen dependent -> anaerobes are intrinsically resistant; low pH in pus reduces activity further",
+        "Toxicity: nephrotoxicity (proximal tubule, usually nonoliguric), irreversible ototoxicity, potentiation of neuromuscular blockade",
+        "Acquired resistance is most often from modifying enzymes (acetylation, adenylation, phosphorylation)",
+        "Metronidazole is the mirror image: it is activated only by anaerobic metabolism, so it has no activity against aerobes",
+        "An abscess is treated by drainage; antibiotics alone penetrate and work poorly in pus"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Gentamicin needs air; metronidazole needs no air",
+        "meaning": "Aminoglycosides enter bacteria only by oxygen-dependent transport, so they work on aerobic gram-negative rods and never on anaerobes. Metronidazole is activated only by anaerobic reduction, so it works on anaerobes and never on aerobes."
+      }
+    },
+    "refs": [
+      "Review: aminoglycoside mechanism, spectrum, resistance and toxicity"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-002",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "applied-science",
+    "topic": "Laboratory monitoring during daptomycin therapy",
+    "difficulty": 2,
+    "tags": [
+      "daptomycin",
+      "adverse-effects",
+      "mrsa"
+    ],
+    "stem": "A 61-year-old man is being treated for methicillin-resistant Staphylococcus aureus bacteremia with lumbar vertebral osteomyelitis that followed an infected dialysis catheter, which has been removed. Vancomycin was stopped after 5 days because of a rising creatinine in his remaining renal function and difficulty keeping drug levels in range, and intravenous daptomycin was started. A 6-week course is planned, to be completed through an outpatient infusion center. His other medications are atorvastatin, amlodipine and sevelamer. Repeat blood cultures are negative. The infusion nurse asks which laboratory study should be checked at baseline and every week for the specific toxicity of this antibiotic.",
+    "lead": "Which of the following laboratory studies should be monitored weekly because of this drug's characteristic toxicity?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Creatine kinase"
+      },
+      {
+        "id": "B",
+        "text": "Lipase"
+      },
+      {
+        "id": "C",
+        "text": "Platelet count"
+      },
+      {
+        "id": "D",
+        "text": "Serum trough drug concentration"
+      },
+      {
+        "id": "E",
+        "text": "Thyroid-stimulating hormone"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the characteristic adverse effect of daptomycin (skeletal muscle toxicity) and how it is monitored, against the toxicities of the other agents used for resistant gram-positive infection.",
+      "correct": "Daptomycin causes a dose-related skeletal myopathy that can progress to rhabdomyolysis. Creatine kinase is measured at baseline and at least weekly, and more often in patients with renal impairment or those taking a statin, both of which apply here. The drug is stopped if the patient has muscle pain or weakness with a creatine kinase above about 5 times the upper limit of normal, or has a level above about 10 times the upper limit without symptoms. Many clinicians hold the statin during treatment.",
+      "distractors": {
+        "B": "Pancreatitis is not a characteristic toxicity of daptomycin. Lipase would be followed for drug-induced pancreatitis from agents such as tigecycline, azathioprine or didanosine if symptoms developed.",
+        "C": "Myelosuppression with thrombocytopenia is the characteristic toxicity of linezolid, usually after more than 2 weeks of treatment, and would be the weekly test if linezolid had been chosen.",
+        "D": "Therapeutic drug monitoring is standard for vancomycin and aminoglycosides, to limit nephrotoxicity and confirm adequate exposure. Daptomycin is dosed by weight and renal function without routine drug levels.",
+        "E": "Thyroid function is monitored with amiodarone and lithium, not with any of the antibiotics used for resistant gram-positive infections."
+      },
+      "pearl": "Daptomycin: check creatine kinase weekly, and never use it for pneumonia.",
+      "highYield": [
+        "Daptomycin: lipopeptide that inserts into the gram-positive cell membrane (calcium dependent) and depolarizes it; bactericidal",
+        "Toxicity: myopathy and rhabdomyolysis (weekly creatine kinase; risk rises with statins and renal failure) and eosinophilic pneumonia",
+        "Daptomycin is inactivated by pulmonary surfactant -> not for pneumonia",
+        "Linezolid: thrombocytopenia after about 2 weeks, serotonin syndrome with serotonergic drugs, lactic acidosis, neuropathy",
+        "Vancomycin: nephrotoxicity, and a histamine-mediated flushing reaction that is prevented by slowing the infusion",
+        "Staphylococcus aureus bacteremia needs source removal, repeat cultures and a prolonged course when bone or a valve is seeded"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Dapto the weightlifter with no lungs",
+        "meaning": "Picture daptomycin as a bodybuilder with sore, swollen muscles (myopathy, so check creatine kinase weekly) who cannot breathe in (inactivated by surfactant, useless for pneumonia, and can cause eosinophilic pneumonia)."
+      }
+    },
+    "refs": [
+      "Review: adverse effects of daptomycin, linezolid and vancomycin"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-003",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "diagnosis",
+    "topic": "Surgical wound classification after enterotomy",
+    "difficulty": 1,
+    "tags": [
+      "wound-class",
+      "ssi",
+      "hernia"
+    ],
+    "stem": "A 57-year-old man undergoes elective open repair of a 9-cm midline incisional hernia. He has had two previous laparotomies. During lysis of dense adhesions, a loop of jejunum fixed to the old scar is torn over 2 cm, and a large amount of bilious succus spills over the omentum and into the subcutaneous tissue before it can be controlled. There is no abscess, no pus and no devitalized bowel. The enterotomy is closed in two layers, the field is irrigated and the remaining adhesions are divided without further injury. The circulating nurse asks how to record the wound class before the surgeon decides how to reinforce the fascial closure.",
+    "lead": "Which of the following is the correct wound classification for this operation?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Clean, because the bowel was not the intended target of the operation"
+      },
+      {
+        "id": "B",
+        "text": "Clean-contaminated, because the enterotomy was repaired immediately"
+      },
+      {
+        "id": "C",
+        "text": "Contaminated, because there was gross spillage from the gastrointestinal tract"
+      },
+      {
+        "id": "D",
+        "text": "Dirty-infected, because enteric contents reached the peritoneal cavity"
+      },
+      {
+        "id": "E",
+        "text": "Dirty-infected, because the operation was performed through a previous incision"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the four surgical wound classes and the features that move an operation from one class to the next.",
+      "correct": "Wound class is assigned at the end of the operation from what actually happened, not from what was planned. Entry into the gastrointestinal tract under controlled conditions without unusual contamination is clean-contaminated; gross spillage from the gastrointestinal tract, as occurred here, makes the wound contaminated (class III). The same class applies to a major break in sterile technique, a fresh open traumatic wound and acute nonpurulent inflammation. The expected infection rate rises with each class, which is why permanent synthetic mesh is used with great caution in this field.",
+      "distractors": {
+        "A": "A clean wound (class I) is one in which no hollow viscus is entered, there is no inflammation and technique is unbroken, such as an uncomplicated hernia repair. The planned operation was clean, but the class is recorded from the events of the case.",
+        "B": "Clean-contaminated (class II) describes entry into the respiratory, alimentary, biliary or genitourinary tract under controlled conditions without unusual contamination, such as an elective colectomy. Prompt repair does not undo gross spillage.",
+        "D": "Dirty-infected (class IV) means infection or a perforated viscus was already present before the operation: pus, an old traumatic wound with devitalized tissue or established peritonitis. Fresh spillage is contamination, not infection.",
+        "E": "A previous incision has no bearing on wound class. The class depends on which tracts were entered, the degree of contamination and whether infection already existed."
+      },
+      "pearl": "Controlled entry into a tract is class II; gross spillage is class III; pus or a pre-existing perforation is class IV.",
+      "highYield": [
+        "Class I clean: no tract entered, no inflammation (hernia, thyroid, breast)",
+        "Class II clean-contaminated: respiratory, alimentary, biliary or genitourinary tract entered under controlled conditions",
+        "Class III contaminated: gross gastrointestinal spillage, major break in technique, fresh traumatic wound, acute nonpurulent inflammation",
+        "Class IV dirty-infected: pus, perforated viscus or established infection present before the operation; old traumatic wound with dead tissue",
+        "Wound class is recorded at the end of the case from the actual findings and events",
+        "Infection risk rises stepwise from class I to class IV; contaminated and dirty skin wounds may be left open or closed in delayed fashion"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Enter, spill, pus: II, III, IV",
+        "meaning": "Controlled entry into a hollow tract makes the wound class II, gross spillage or a major break in technique makes it class III, and pus or a perforation that was there before the incision makes it class IV. Nothing entered is class I."
+      }
+    },
+    "refs": [
+      "Review: surgical wound classification and infection risk by class"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-004",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Antibiotic duration after penetrating colon injury",
+    "difficulty": 2,
+    "tags": [
+      "trauma",
+      "antibiotic-duration",
+      "stewardship"
+    ],
+    "stem": "A 24-year-old man is brought to the trauma bay 40 minutes after a single stab wound to the left lower quadrant. He is hemodynamically stable with peritonitis on examination. A dose of cefoxitin is given, and he undergoes laparotomy 2 hours after the injury. There is a 2-cm laceration of the sigmoid colon with moderate fecal contamination of the pelvis and no other injury. The laceration is debrided and repaired primarily, the abdomen is irrigated and the fascia is closed with the skin left open. He was not in shock at any time and received no blood products. In the recovery room the nurse asks for the antibiotic plan.",
+    "lead": "Which of the following is the most appropriate plan for antibiotic therapy?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Continue for 4 days after the operation"
+      },
+      {
+        "id": "B",
+        "text": "Continue for 7 days after the operation"
+      },
+      {
+        "id": "C",
+        "text": "Continue until the leukocyte count is normal"
+      },
+      {
+        "id": "D",
+        "text": "Continue until the skin wound is closed"
+      },
+      {
+        "id": "E",
+        "text": "Stop within 24 hours of the operation"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the distinction between peritoneal contamination and established intra-abdominal infection: a traumatic bowel injury repaired early needs only perioperative antibiotics.",
+      "correct": "Within the first hours after a bowel injury the peritoneum is contaminated but not yet infected, and repair of the injury with irrigation removes the source. Antibiotics in this setting are prophylaxis, and trials in penetrating abdominal trauma show that 24 hours is as effective as longer courses, including when the colon is injured. Trauma and surgical infection society guidelines limit therapy to no more than 24 hours for traumatic bowel perforation operated on within about 12 hours. Longer courses add resistance and Clostridioides difficile without lowering the rate of abscess.",
+      "distractors": {
+        "A": "About 4 days is the course for an established complicated intra-abdominal infection after adequate source control, such as perforated appendicitis with an abscess. This patient was operated on before infection could become established.",
+        "B": "Seven days or longer was traditional practice but has not been shown to reduce infection after hollow viscus injury, and it increases resistant organisms and antibiotic-associated colitis.",
+        "C": "Leukocytosis is expected after trauma and laparotomy and does not indicate infection. Using it as a stopping rule prolongs antibiotics without benefit.",
+        "D": "Leaving the skin open is itself the measure that prevents incisional infection in a contaminated wound. Systemic antibiotics do not need to continue until delayed primary closure or healing by secondary intention."
+      },
+      "pearl": "Contamination is not infection: early repair of a traumatic bowel injury needs 24 hours of antibiotics or less.",
+      "highYield": [
+        "Traumatic bowel injury operated on within about 12 hours: antibiotics for 24 hours or less, colon injuries included",
+        "Perforated gastroduodenal ulcer operated on within 24 hours is treated the same way: short perioperative course",
+        "Established intra-abdominal infection with source control: about 4 days",
+        "Give a single broad-spectrum dose with aerobic and anaerobic cover before laparotomy for penetrating abdominal trauma",
+        "Hemorrhage dilutes antibiotics: redose after large-volume blood loss and resuscitation",
+        "Most nondestructive colon wounds are repaired primarily; skin over a contaminated laparotomy can be left open"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Spill today, stop tomorrow; pus gets four",
+        "meaning": "Fresh contamination from a bowel injury repaired within hours needs antibiotics for no more than 24 hours. An established intra-abdominal infection (pus, abscess, late perforation) with source control gets about 4 days."
+      }
+    },
+    "refs": [
+      "Review: antibiotic duration in penetrating abdominal trauma and intra-abdominal infection"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-005",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Fever in the first 24 hours after operation",
+    "difficulty": 1,
+    "tags": [
+      "postoperative-fever",
+      "stewardship"
+    ],
+    "stem": "A 45-year-old woman is evaluated 14 hours after an uncomplicated laparoscopic right hemicolectomy for a large cecal adenoma. She received no blood products, and her urinary catheter was removed in the operating room. She reports incisional pain of 4 on a 10-point scale and is using the incentive spirometer. Temperature is 38.4 C (101.1 F), pulse is 88/min, blood pressure is 124/76 mm Hg, respirations are 14/min and oxygen saturation is 97% on room air. The lungs are clear. The abdomen is soft and appropriately tender. All port sites and the extraction incision are clean and dry with no erythema, blistering or drainage, and the peripheral intravenous site is unremarkable.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Blood cultures and chest radiography"
+      },
+      {
+        "id": "B",
+        "text": "Clinical observation without further testing"
+      },
+      {
+        "id": "C",
+        "text": "Computed tomography of the abdomen and pelvis"
+      },
+      {
+        "id": "D",
+        "text": "Empiric broad-spectrum antibiotics"
+      },
+      {
+        "id": "E",
+        "text": "Urinalysis and urine culture"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the timeline of postoperative fever: an isolated fever in the first day or two in a patient who looks well is almost always noninfectious and needs examination, not a workup.",
+      "correct": "Fever in the first 24 to 48 hours after a major operation is usually the result of cytokine release (interleukin-6, interleukin-1 and tumor necrosis factor) from tissue injury and resolves on its own. This patient has normal vital signs otherwise, a benign examination and, most important, normal wounds. Cultures and imaging at this stage have a very low yield and lead to false-positive results and unneeded antibiotics. The correct action is bedside assessment, which has been done, and continued observation.",
+      "distractors": {
+        "A": "Blood cultures and chest radiography have a very low yield for isolated early fever. They are appropriate for fever after about the third day, or earlier if there are respiratory findings, hypotension or a suspected aspiration.",
+        "C": "An intra-abdominal abscess or a clinically apparent anastomotic leak typically presents around days 5 to 7. Imaging this early shows expected postoperative gas and fluid and cannot identify an abscess.",
+        "D": "Antibiotics are not indicated without evidence of infection. They would be urgent if the wound showed spreading erythema, bullae, severe pain or thin gray drainage, which signal early necrotizing infection.",
+        "E": "Urinary infection is a cause of fever from about day 3 onward in patients with an indwelling catheter. Her catheter is out, and she has no urinary symptoms."
+      },
+      "pearl": "Fever on day 1: look at the wound and the patient, then wait. The only early wound infections are streptococcal and clostridial, and they are obvious.",
+      "highYield": [
+        "First 48 hours: cytokine-mediated inflammatory response is the usual cause; no routine workup if the patient is otherwise well",
+        "Atelectasis is common early after surgery but has not been shown to cause fever",
+        "Early causes that must not be missed: necrotizing wound infection (group A Streptococcus, Clostridium), aspiration, transfusion or drug reaction, malignant hyperthermia, adrenal insufficiency",
+        "Day 3 to 5: urinary infection, pneumonia, intravenous line infection",
+        "Day 5 to 7 and later: surgical site infection, anastomotic leak, intra-abdominal abscess, venous thromboembolism, Clostridioides difficile",
+        "Always inspect every wound in a febrile postoperative patient before ordering tests"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Day 1 look, day 3 culture, day 5 scan",
+        "meaning": "Early fever is the inflammatory response: examine the patient and the wound. From about day 3, culture urine, sputum, blood and lines. From about day 5, think of wound infection, leak and abscess, and image the abdomen when the examination points there."
+      }
+    },
+    "refs": [
+      "Review: differential diagnosis of postoperative fever by postoperative day"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-006",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Catheter-associated asymptomatic bacteriuria",
+    "difficulty": 1,
+    "tags": [
+      "urinary-catheter",
+      "bacteriuria",
+      "stewardship"
+    ],
+    "stem": "A 66-year-old man is on the surgical ward 3 days after a low anterior resection for rectal cancer. The urinary catheter placed in the operating room is still in. The night nurse sent a urine specimen from the catheter because the urine looked cloudy and had a strong odor. He is alert and reports no suprapubic or flank pain. Temperature is 37.1 C (98.8 F), pulse is 76/min and blood pressure is 132/78 mm Hg. The abdomen is soft, there is no costovertebral angle tenderness, and the leukocyte count is 8,900/mm3. Urinalysis shows 30 to 50 leukocytes per high-power field and positive leukocyte esterase. The culture grows more than 100,000 colony-forming units/mL of Escherichia coli susceptible to all agents tested.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Begin oral ciprofloxacin and leave the catheter in place"
+      },
+      {
+        "id": "B",
+        "text": "Exchange the catheter and begin intravenous ceftriaxone"
+      },
+      {
+        "id": "C",
+        "text": "Irrigate the bladder with an antibiotic solution"
+      },
+      {
+        "id": "D",
+        "text": "Remove the catheter and give no antibiotics"
+      },
+      {
+        "id": "E",
+        "text": "Remove the catheter and start nitrofurantoin for 5 days"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the difference between catheter-associated asymptomatic bacteriuria, which is not treated, and catheter-associated urinary tract infection, which requires symptoms or signs.",
+      "correct": "A catheter-associated urinary tract infection requires a positive culture together with symptoms or signs attributable to the urinary tract, such as fever without another source, suprapubic or flank pain, or otherwise unexplained delirium or sepsis. This patient has bacteriuria and pyuria only. Bacteriuria develops at a rate of several percent per catheter-day, and pyuria, cloudiness and odor do not separate colonization from infection in a catheterized patient. Treatment does not improve outcomes and selects resistant organisms. The effective intervention is to remove the catheter as soon as it is no longer needed.",
+      "distractors": {
+        "A": "Antibiotics for asymptomatic bacteriuria do not prevent later symptomatic infection, and leaving the catheter in place guarantees recolonization, often with a more resistant organism.",
+        "B": "Exchanging a catheter and treating would be reasonable for a true symptomatic infection when the catheter has been in for about 2 weeks or more and is still required. He has no symptoms and no longer needs the catheter.",
+        "C": "Antibiotic bladder irrigation does not clear catheter colonization, breaks the closed drainage system and is not recommended for prevention or treatment.",
+        "E": "A short oral course is treatment for symptomatic cystitis. Without symptoms, removal of the catheter alone is correct; bacteriuria often clears once the foreign body is out."
+      },
+      "pearl": "A positive urine culture from a catheter without symptoms is colonization: take the catheter out, not the prescription pad.",
+      "highYield": [
+        "Catheter-associated infection = positive culture plus urinary symptoms or signs with no other source; culture alone is colonization",
+        "Pyuria, cloudy urine and odor do not indicate infection in a catheterized patient",
+        "Duration of catheterization is the main risk factor; remove the catheter as early as possible, usually on postoperative day 1 or 2",
+        "Asymptomatic bacteriuria is treated in pregnancy and before urologic procedures that breach the mucosa",
+        "Prevention: insert only when indicated, aseptic insertion, closed drainage, bag below the bladder, daily review of need",
+        "Do not send urine cultures from catheterized patients without symptoms or an unexplained fever"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Treat the patient's symptoms, not the bag's contents",
+        "meaning": "Bacteria, white cells, cloudiness and odor in a catheter specimen are expected colonization. Only urinary symptoms or an otherwise unexplained fever or sepsis make it an infection that needs antibiotics."
+      }
+    },
+    "refs": [
+      "Review: catheter-associated urinary tract infection and asymptomatic bacteriuria"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-007",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "De-escalation of therapy for ventilator-associated pneumonia",
+    "difficulty": 2,
+    "tags": [
+      "pneumonia",
+      "de-escalation",
+      "mssa"
+    ],
+    "stem": "A 58-year-old man remains intubated 6 days after an esophagectomy complicated by aspiration. On day 4 of mechanical ventilation he develops a temperature of 38.8 C (101.8 F), purulent secretions, a rising oxygen requirement and a new right lower lobe infiltrate. Bronchoalveolar lavage is performed, and vancomycin and piperacillin-tazobactam are started. Three days later he is afebrile and his oxygen requirement has returned to baseline. The quantitative lavage culture has grown more than 10,000 colony-forming units/mL of Staphylococcus aureus that is susceptible to oxacillin, with no other organism. A nasal swab for methicillin-resistant S. aureus is negative, and blood cultures are sterile. He has no drug allergies.",
+    "lead": "Which of the following is the most appropriate change to his antibiotic regimen?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Change to cefazolin alone"
+      },
+      {
+        "id": "B",
+        "text": "Change to daptomycin alone"
+      },
+      {
+        "id": "C",
+        "text": "Continue both drugs to complete a 7-day course"
+      },
+      {
+        "id": "D",
+        "text": "Stop all antibiotics now"
+      },
+      {
+        "id": "E",
+        "text": "Stop piperacillin-tazobactam and continue vancomycin alone"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests de-escalation of empiric therapy for hospital-acquired or ventilator-associated pneumonia once a reliable culture identifies the organism.",
+      "correct": "Empiric therapy for ventilator-associated pneumonia is deliberately broad and must be narrowed when a good-quality lower respiratory culture returns. This lavage grew only methicillin-susceptible S. aureus above the diagnostic threshold, and the patient has improved. An antistaphylococcal beta-lactam (cefazolin, nafcillin or oxacillin) is the treatment of choice and kills this organism more rapidly than vancomycin. The pulmonary society and infectious disease society guideline (2016) recommends narrowing to one of these agents and a total course of about 7 days.",
+      "distractors": {
+        "B": "Daptomycin is bound and inactivated by pulmonary surfactant and failed in pneumonia trials. It is used for bloodstream and soft-tissue infections with resistant gram-positive organisms, never for pneumonia.",
+        "C": "Continuing two broad agents ignores the culture result. Unneeded antipseudomonal and anti-MRSA therapy increases resistance, Clostridioides difficile infection and kidney injury (this combination in particular).",
+        "D": "He has a culture-confirmed pneumonia at a diagnostic quantitative threshold and has had only 3 days of therapy. Stopping is appropriate when cultures are negative and an alternative diagnosis is likely.",
+        "E": "Vancomycin is inferior to beta-lactams for methicillin-susceptible S. aureus, with slower killing and higher failure rates. It is kept only for resistant strains or a serious beta-lactam allergy."
+      },
+      "pearl": "Start broad, then let the culture narrow you: susceptible Staphylococcus aureus gets a beta-lactam, not vancomycin.",
+      "highYield": [
+        "Pneumonia arising 48 hours or more after intubation is ventilator-associated; obtain a lower respiratory culture before antibiotics",
+        "Empiric cover: Staphylococcus aureus and Pseudomonas; add MRSA cover when risk factors or local prevalence warrant",
+        "De-escalate at 48 to 72 hours to the narrowest agent for the organism grown",
+        "Methicillin-susceptible S. aureus: cefazolin, nafcillin or oxacillin beats vancomycin",
+        "Usual course is about 7 days when the clinical response is good",
+        "A negative MRSA nasal swab has a high negative predictive value for MRSA pneumonia and supports stopping vancomycin"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Wide net on day 0, fishing line on day 3",
+        "meaning": "Begin ventilator-associated pneumonia treatment with a broad net over Staphylococcus aureus and Pseudomonas, then at 48 to 72 hours switch to the single narrowest drug for the organism caught, and stop at about 7 days."
+      }
+    },
+    "refs": [
+      "Review: hospital-acquired and ventilator-associated pneumonia, culture-directed de-escalation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-008",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "applied-science",
+    "topic": "Fascial planes in Fournier gangrene",
+    "difficulty": 3,
+    "tags": [
+      "fournier",
+      "anatomy",
+      "necrotizing-infection"
+    ],
+    "stem": "A 63-year-old man with diabetes mellitus and alcohol use disorder is taken to the operating room for a necrotizing infection of the scrotum that began as a neglected perianal abscess. At exploration, gray, nonbleeding fascia with thin, foul fluid is found throughout the scrotum and base of the penis. The same plane of necrosis is followed over the pubis and up the anterior abdominal wall as far as the left costal margin, deep to the subcutaneous fat and superficial to the external oblique aponeurosis. The fascia of both thighs is healthy a short distance below the inguinal ligaments. The testes are viable, and the deep fascia of the penis is intact.",
+    "lead": "Which of the following anatomic relationships best explains the spread of this infection to the abdominal wall?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Attachment of Colles fascia to the fascia lata of the thigh"
+      },
+      {
+        "id": "B",
+        "text": "Attachment of Colles fascia to the posterior edge of the perineal membrane"
+      },
+      {
+        "id": "C",
+        "text": "Continuity of Buck fascia with the transversalis fascia"
+      },
+      {
+        "id": "D",
+        "text": "Continuity of Colles fascia with Scarpa fascia"
+      },
+      {
+        "id": "E",
+        "text": "Continuity of the tunica vaginalis with the peritoneal cavity"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the anatomy of the superficial perineal fascia and how it directs, and limits, the spread of Fournier gangrene.",
+      "correct": "The membranous layer of the superficial perineal fascia (Colles fascia) is continuous with the dartos fascia of the scrotum and penis and, over the pubis, with the membranous layer of the superficial abdominal fascia (Scarpa fascia). Infection that reaches the space deep to Colles fascia therefore has an open path beneath Scarpa fascia up the anterior abdominal wall, and can reach the chest wall. This is exactly the plane described at operation: deep to the fat and superficial to the external oblique.",
+      "distractors": {
+        "A": "This attachment is real, but it explains a limit rather than a route. Colles fascia is fixed to the ischiopubic rami and Scarpa fascia fuses with the fascia lata just below the inguinal ligament, which is why the thighs are usually spared.",
+        "B": "This attachment is also real and also a barrier: fusion of Colles fascia with the posterior border of the perineal membrane and the perineal body limits spread backward from the superficial perineal pouch.",
+        "C": "Buck fascia is the deep fascia of the penis that encloses the corpora; it is not continuous with the transversalis fascia. Infection from a urethral source spreads to the dartos and Colles planes only once Buck fascia is breached.",
+        "E": "The tunica vaginalis communicates with the peritoneum only when the processus vaginalis is patent. The testes and their coverings are typically spared in Fournier gangrene, and this infection is superficial to the abdominal wall muscles, not intraperitoneal."
+      },
+      "pearl": "Dartos, Colles and Scarpa are one continuous sheet: scrotal necrosis can run to the costal margin but stops at the thigh.",
+      "highYield": [
+        "Colles fascia (perineum) = dartos (scrotum and penis) = Scarpa fascia (abdomen): one continuous membranous layer",
+        "Barriers: Colles fascia attaches to the ischiopubic rami and perineal membrane; Scarpa fascia fuses with the fascia lata below the inguinal ligament",
+        "Testes are usually spared: their blood supply is the testicular arteries from the aorta, separate from the scrotal wall",
+        "Sources: anorectal (most common), urogenital and skin; usually polymicrobial",
+        "Debride until the fascia bleeds and no longer separates easily; plan a second look; exposed testes can be placed in thigh pouches",
+        "Fecal diversion is considered for sphincter destruction or uncontrollable wound soiling, not routinely"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "One apron: dartos pocket, Colles seat, Scarpa bib",
+        "meaning": "Imagine a single apron worn under the skin: its pocket is the dartos of the scrotum, its seat is Colles fascia in the perineum and its bib is Scarpa fascia on the abdomen. Pus under the apron runs from pocket to bib, but the apron is stitched down at the thighs and behind the perineum."
+      }
+    },
+    "refs": [
+      "Review: superficial perineal fascia, routes of spread and operative management of Fournier gangrene"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-009",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "diagnosis",
+    "topic": "Spontaneous Clostridium septicum myonecrosis",
+    "difficulty": 3,
+    "tags": [
+      "gas-gangrene",
+      "clostridium",
+      "colon-cancer"
+    ],
+    "stem": "A 68-year-old woman is brought to the emergency department with 8 hours of excruciating pain in the right thigh. She has had no injury, injection or recent operation. Temperature is 38.6 C (101.5 F), pulse is 132/min and blood pressure is 84/50 mm Hg. The thigh is tense with bronze discoloration, hemorrhagic bullae and crepitus. Fluid from a bulla shows large gram-positive rods and very few neutrophils. She receives penicillin and clindamycin and undergoes radical debridement of necrotic, noncontractile muscle, followed by two further debridements. Blood and muscle cultures grow Clostridium septicum. Two weeks later she is recovering on the ward.",
+    "table": {
+      "caption": "Laboratory studies on admission",
+      "headers": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Hemoglobin",
+          "9.4 g/dL (94 g/L)"
+        ],
+        [
+          "Mean corpuscular volume",
+          "73 fL"
+        ],
+        [
+          "Leukocyte count",
+          "17,800/mm3 with 86% neutrophils, no blasts"
+        ],
+        [
+          "Platelet count",
+          "210,000/mm3"
+        ],
+        [
+          "Creatine kinase",
+          "6,900 U/L"
+        ],
+        [
+          "Lactate",
+          "5.8 mmol/L"
+        ]
+      ]
+    },
+    "lead": "Which of the following studies is the most appropriate additional evaluation before discharge?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Bone marrow biopsy"
+      },
+      {
+        "id": "B",
+        "text": "Colonoscopy"
+      },
+      {
+        "id": "C",
+        "text": "Computed tomography of the chest"
+      },
+      {
+        "id": "D",
+        "text": "Transesophageal echocardiography"
+      },
+      {
+        "id": "E",
+        "text": "Upper endoscopy"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the association between spontaneous (nontraumatic) clostridial myonecrosis caused by Clostridium septicum and occult colorectal cancer.",
+      "correct": "Gas gangrene without a wound is the signature of Clostridium septicum, an aerotolerant organism that enters the blood through a breach in the bowel mucosa and seeds normal muscle. The portal of entry is most often a colonic malignancy, typically in the cecum or right colon, and less often a hematologic malignancy with neutropenic enterocolitis. Her microcytic anemia with a normal leukocyte count and differential supports a bleeding right-sided colon lesion, so colonoscopy is required once she has recovered.",
+      "distractors": {
+        "A": "Leukemia and other causes of neutropenia are associated with C. septicum bacteremia through neutropenic enterocolitis, and a marrow biopsy would be pursued if the blood counts were abnormal. Her leukocyte count and differential are normal.",
+        "C": "The lung is not a recognized portal of entry for this organism. Chest imaging would be part of staging only after a colon cancer is found.",
+        "D": "Echocardiography is the paired evaluation for Streptococcus gallolyticus (formerly S. bovis) bacteremia, which is linked to both endocarditis and colon neoplasia. Clostridial bacteremia rarely infects valves.",
+        "E": "The association is with colonic, chiefly right-sided, lesions rather than gastric or duodenal disease. Upper endoscopy would follow only if colonoscopy did not explain the anemia."
+      },
+      "pearl": "Gas gangrene with no wound means Clostridium septicum, and Clostridium septicum means look in the colon.",
+      "highYield": [
+        "Traumatic gas gangrene: Clostridium perfringens, inoculated into devitalized, ischemic muscle",
+        "Spontaneous gas gangrene: Clostridium septicum, hematogenous from the gut -> colonoscopy for occult cancer",
+        "Alpha toxin of C. perfringens is a phospholipase C (lecithinase) that lyses cell membranes: myonecrosis, hemolysis, shock",
+        "Gram stain: large gram-positive rods with few or no neutrophils, because the toxins destroy leukocytes",
+        "Treatment: immediate radical debridement or amputation plus penicillin and clindamycin; hyperbaric oxygen is only an adjunct and never delays surgery",
+        "Streptococcus gallolyticus bacteremia carries the same colon association and also needs echocardiography"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Perfringens comes through the skin; septicum comes through the cecum",
+        "meaning": "Clostridium perfringens causes gas gangrene after trauma or contaminated wounds. Clostridium septicum causes it with no wound at all, arriving by blood from a colonic tumor, classically in the cecum, so the survivor needs a colonoscopy."
+      }
+    },
+    "refs": [
+      "Review: clostridial myonecrosis, organisms, toxins and associated conditions"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-010",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "operative",
+    "topic": "Infected ischemic diabetic foot: order of treatment",
+    "difficulty": 2,
+    "tags": [
+      "diabetic-foot",
+      "abscess",
+      "limb-ischemia"
+    ],
+    "stem": "A 59-year-old man with type 2 diabetes mellitus and peripheral neuropathy comes to the emergency department with 4 days of swelling of the right foot and 1 day of rigors. Temperature is 39.1 C (102.4 F), pulse is 118/min and blood pressure is 102/60 mm Hg. An ulcer beneath the first metatarsal head drains foul pus, the medial plantar arch is boggy and fluctuant, and erythema extends to the ankle. Pedal pulses are not palpable, Doppler signals are monophasic, the ankle-brachial index is 1.35 and the toe pressure is 24 mm Hg. Leukocyte count is 23,000/mm3 and glucose is 468 mg/dL (26 mmol/L). Radiographs show no gas and no bone destruction. Fluids, insulin, vancomycin and piperacillin-tazobactam are started.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Angiography with revascularization before any debridement"
+      },
+      {
+        "id": "B",
+        "text": "Below-knee amputation"
+      },
+      {
+        "id": "C",
+        "text": "Hyperbaric oxygen therapy"
+      },
+      {
+        "id": "D",
+        "text": "Magnetic resonance imaging of the foot followed by 6 weeks of antibiotics"
+      },
+      {
+        "id": "E",
+        "text": "Urgent operative drainage and debridement of the foot"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the sequence of care for a diabetic foot with both deep infection and ischemia: control sepsis first, then revascularize, then reconstruct.",
+      "correct": "This patient has a deep plantar-space abscess with systemic sepsis in an ischemic limb. Undrained pus in the closed compartments of the foot raises tissue pressure, thromboses small vessels and destroys the foot within hours to days, and antibiotics do not penetrate it. The first step is urgent incision, drainage and debridement of all necrotic tissue, leaving the wound open, even though perfusion is poor. Vascular imaging and revascularization follow within days once sepsis is controlled, and definitive closure or a limited amputation is done after blood flow is restored.",
+      "distractors": {
+        "A": "Revascularization is needed, as the toe pressure shows, but it comes after drainage. Delaying source control for angiography lets the infection spread, and placing a bypass or stent through a septic field risks graft infection.",
+        "B": "Primary major amputation is reserved for a foot that cannot be salvaged or for life-threatening sepsis not controlled by drainage. Most such feet can be saved by drainage followed by revascularization.",
+        "C": "Hyperbaric oxygen is at most an adjunct for selected chronic wounds after revascularization and debridement. It has no role in the acute treatment of an abscess.",
+        "D": "Imaging for osteomyelitis and a prolonged antibiotic course address a stable foot with suspected bone infection. This is a surgical emergency in which the examination already shows an abscess."
+      },
+      "pearl": "Septic ischemic foot: drain first, revascularize second, close or amputate last.",
+      "highYield": [
+        "Deep diabetic foot infection with systemic signs -> urgent drainage and debridement regardless of perfusion",
+        "Medial calcification makes the ankle-brachial index falsely high (above 1.3) in diabetes: use toe pressures or waveforms",
+        "Revascularize within days of drainage; definitive closure or minor amputation after perfusion is restored",
+        "Dry gangrene without infection is the reverse: revascularize first, then amputate at the level that will heal",
+        "Probe-to-bone positive ulcer suggests osteomyelitis; bone biopsy and culture confirm it",
+        "Moderate and severe infections are polymicrobial: cover gram-positive cocci, gram-negative rods and anaerobes"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Wet foot: knife then flow. Dry foot: flow then knife.",
+        "meaning": "Wet gangrene or an abscess in an ischemic foot is drained first and revascularized afterward. Dry, uninfected gangrene is revascularized first so that the later amputation heals at the most distal level."
+      }
+    },
+    "refs": [
+      "Review: diabetic foot infection, assessment of perfusion and timing of revascularization"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-011",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Skin abscess with systemic signs: adjunctive antibiotic",
+    "difficulty": 1,
+    "tags": [
+      "abscess",
+      "mrsa",
+      "skin-soft-tissue"
+    ],
+    "stem": "A 27-year-old man who wrestles for a university team comes to the emergency department with a painful lump on the right buttock for 4 days. Two teammates have had similar lesions this season, and he was treated for a boil on the forearm 3 months ago. He has no chronic illness and no drug allergies. Temperature is 38.5 C (101.3 F) and pulse is 104/min. There is a 4-cm fluctuant mass with a central point of pus and 6 cm of surrounding warm erythema. The abscess is incised under local anesthesia, loculations are broken up and the cavity is irrigated. Purulent fluid is sent for culture, and he is otherwise well enough to go home.",
+    "lead": "Which of the following oral antibiotics is the most appropriate addition to his treatment?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Amoxicillin-clavulanate"
+      },
+      {
+        "id": "B",
+        "text": "Cephalexin"
+      },
+      {
+        "id": "C",
+        "text": "Ciprofloxacin"
+      },
+      {
+        "id": "D",
+        "text": "Dicloxacillin"
+      },
+      {
+        "id": "E",
+        "text": "Trimethoprim-sulfamethoxazole"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests treatment of a purulent skin infection: drainage is the primary therapy, and when an antibiotic is indicated it must cover community-associated methicillin-resistant Staphylococcus aureus.",
+      "correct": "A purulent abscess in an athlete with recurrent boils and affected contacts is community-associated methicillin-resistant S. aureus until the culture says otherwise. Incision and drainage is the essential treatment. An adjunctive antibiotic is added here because he has fever, tachycardia and extensive surrounding cellulitis, and it must be active against this organism: trimethoprim-sulfamethoxazole or doxycycline are the standard oral choices, with clindamycin an option where local resistance is low. Therapy is then adjusted to the culture.",
+      "distractors": {
+        "A": "Amoxicillin-clavulanate is the choice for animal and human bite wounds. The beta-lactamase inhibitor does not overcome methicillin resistance, which is due to an altered penicillin-binding protein.",
+        "B": "Cephalexin covers streptococci and methicillin-susceptible staphylococci and is appropriate for nonpurulent cellulitis. All beta-lactams except ceftaroline are inactive against methicillin-resistant strains.",
+        "C": "Fluoroquinolones have unreliable activity against staphylococci, and resistance emerges quickly. Ciprofloxacin is aimed at gram-negative rods.",
+        "D": "Dicloxacillin is an antistaphylococcal penicillin for methicillin-susceptible strains only and would be a reasonable step-down if the culture showed susceptibility."
+      },
+      "pearl": "Pus means staphylococcus and needs a knife; if a drug is added, it must cover MRSA.",
+      "highYield": [
+        "Purulent infection (abscess, furuncle, carbuncle): Staphylococcus aureus; primary treatment is incision and drainage, with culture",
+        "Add antibiotics for systemic signs, extensive cellulitis, immunocompromise, multiple or recurrent lesions, or failure of drainage alone",
+        "Oral agents for community MRSA: trimethoprim-sulfamethoxazole, doxycycline, clindamycin (check local resistance), linezolid",
+        "Nonpurulent cellulitis: beta-hemolytic streptococci -> cephalexin or penicillin",
+        "Methicillin resistance = mecA gene -> altered penicillin-binding protein 2a; beta-lactamase inhibitors do not help",
+        "Risk settings: contact sports, crowding, shared equipment, injection drug use, previous MRSA"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Pus: staph and steel. No pus: strep and cephalexin.",
+        "meaning": "A purulent lesion is Staphylococcus aureus (often MRSA) and is treated by drainage, with trimethoprim-sulfamethoxazole or doxycycline if a drug is needed. Diffuse cellulitis without pus is streptococcal and responds to a beta-lactam."
+      }
+    },
+    "refs": [
+      "Review: purulent versus nonpurulent skin infection and oral therapy for community-associated MRSA"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-012",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Invasive wound mucormycosis after trauma",
+    "difficulty": 3,
+    "tags": [
+      "mucormycosis",
+      "fungal-infection",
+      "trauma"
+    ],
+    "stem": "A 34-year-old farm worker is in the surgical intensive care unit 9 days after a tractor rollover with an open tibial fracture and a large soil-contaminated degloving injury of the left leg. He required massive transfusion and has had three operative debridements and external fixation. Despite vancomycin and piperacillin-tazobactam, he has daily fevers to 39 C (102.2 F), and the wound margins have turned black and advance several centimeters each day, with a white cottony growth on the exposed muscle. Bacterial cultures show only skin flora. A biopsy from the wound edge shows broad, ribbon-like hyphae with rare septa branching at right angles and invading blood vessel walls, with thrombosis and tissue infarction.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Caspofungin and continued dressing changes"
+      },
+      {
+        "id": "B",
+        "text": "Fluconazole and negative-pressure wound therapy"
+      },
+      {
+        "id": "C",
+        "text": "Liposomal amphotericin B and radical debridement"
+      },
+      {
+        "id": "D",
+        "text": "Voriconazole and continued dressing changes"
+      },
+      {
+        "id": "E",
+        "text": "Voriconazole and radical debridement"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests recognition of invasive wound mucormycosis from its histology and its treatment with amphotericin B and aggressive surgery, as opposed to the voriconazole used for aspergillosis.",
+      "correct": "Broad, sparsely septate, ribbon-like hyphae branching at right angles identify the Mucorales (Rhizopus, Mucor and related molds), which are soil organisms that invade blood vessels and cause progressive black, infarcted tissue. Antifungal drugs penetrate dead, thrombosed tissue poorly, so treatment is urgent radical debridement back to bleeding tissue, repeated as needed and sometimes requiring amputation, together with liposomal amphotericin B. Posaconazole or isavuconazole can be used for step-down therapy.",
+      "distractors": {
+        "A": "Echinocandins inhibit glucan synthesis and treat Candida; they have no useful activity against the Mucorales as single agents, and dressing changes leave infarcted, fungus-laden tissue in place.",
+        "B": "Fluconazole has no activity against molds. Negative-pressure dressings are for clean, viable wound beds and are contraindicated over necrotic, infected tissue.",
+        "D": "Voriconazole does not cover the Mucorales, and breakthrough mucormycosis is described in patients receiving it. Without debridement the infection continues to advance.",
+        "E": "The surgery is right but the drug is wrong. Voriconazole is the treatment of choice for invasive aspergillosis, whose hyphae are narrow and regularly septate with acute-angle branching."
+      },
+      "pearl": "Black, marching wound edges with broad ribbon hyphae at right angles: amphotericin B and the knife, not voriconazole.",
+      "highYield": [
+        "Mucorales: broad, ribbon-like, pauciseptate hyphae, right-angle branching, angioinvasion -> thrombosis and black necrosis",
+        "Aspergillus: narrow, septate hyphae with acute-angle branching -> voriconazole",
+        "Mucormycosis treatment: liposomal amphotericin B plus radical debridement and reversal of the predisposing condition",
+        "Risk factors: diabetic ketoacidosis, neutropenia, steroids, iron overload or deferoxamine, burns and soil-contaminated trauma",
+        "Voriconazole, fluconazole and echinocandins do not treat mucormycosis; posaconazole and isavuconazole do",
+        "Suspect a mold when a wound worsens on broad antibacterial therapy: send tissue for histology, not just a swab"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Mucor: wide ribbons, wide angles, wide excision",
+        "meaning": "Mucorales have wide ribbon hyphae branching at wide (90 degree) angles and need wide debridement with amphotericin B. Aspergillus has slim septate hyphae branching at sharp (45 degree) angles and is treated with voriconazole."
+      }
+    },
+    "refs": [
+      "Review: invasive mold infections of wounds, histology and antifungal spectrum"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-013",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Rabies postexposure prophylaxis after a wild animal bite",
+    "difficulty": 2,
+    "tags": [
+      "rabies",
+      "bite-wound",
+      "prophylaxis"
+    ],
+    "stem": "A 42-year-old man comes to the emergency department 3 hours after a raccoon bit his left hand while he was taking out the trash in daylight. The animal ran into the woods and could not be captured. He has never received rabies vaccine, is not immunocompromised and had a tetanus booster 3 years ago. There are two puncture wounds over the thenar eminence with no tendon, joint or neurovascular injury. The wounds are washed thoroughly with soap and water, irrigated and left open, and amoxicillin-clavulanate is prescribed.",
+    "lead": "Which of the following is the most appropriate rabies prophylaxis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Observation only, with treatment if symptoms develop"
+      },
+      {
+        "id": "B",
+        "text": "Rabies immune globulin infiltrated into the wounds, without vaccine"
+      },
+      {
+        "id": "C",
+        "text": "Rabies vaccine series alone, without immune globulin"
+      },
+      {
+        "id": "D",
+        "text": "Rabies vaccine series plus immune globulin infiltrated into and around the wounds"
+      },
+      {
+        "id": "E",
+        "text": "Rabies vaccine series plus immune globulin mixed in the same syringe"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests rabies postexposure prophylaxis in a previously unvaccinated person: wound cleansing, passive immunization at the wound and active immunization at a distant site.",
+      "correct": "A bite from a raccoon, skunk, fox or bat that is not available for testing is treated as a rabies exposure. A person never vaccinated before needs both arms of prophylaxis: human rabies immune globulin, with as much of the dose as is anatomically feasible infiltrated into and around the wounds to neutralize virus before it enters nerves, and the vaccine series given intramuscularly in the deltoid to induce lasting antibody. The United States immunization advisory committee (2010) schedule for immunocompetent patients is four vaccine doses, on days 0, 3, 7 and 14.",
+      "distractors": {
+        "A": "Rabies is almost uniformly fatal once symptoms appear, so there is no treat-on-symptoms strategy. Observation applies to the animal, not the patient: a healthy domestic dog, cat or ferret can be confined and watched for 10 days.",
+        "B": "Immune globulin gives only passive protection lasting a few weeks, while the incubation period can last months. Active immunization with vaccine is always required.",
+        "C": "Vaccine alone, as two doses on days 0 and 3, is the regimen for a person who was fully vaccinated before the exposure. An unvaccinated person has no antibody for the first week or more and needs immune globulin to cover that gap.",
+        "E": "Immune globulin must never be given in the same syringe or at the same anatomic site as the vaccine, because it neutralizes the vaccine antigen. Any volume left after wound infiltration is injected intramuscularly at a site distant from the vaccine."
+      },
+      "pearl": "Never vaccinated: wash, immune globulin into the wound, vaccine in the deltoid. Previously vaccinated: wash and two doses of vaccine only.",
+      "highYield": [
+        "Thorough washing with soap and water is the first and a highly effective step of rabies prophylaxis",
+        "Unvaccinated: immune globulin (weight based) infiltrated at the wound plus vaccine on days 0, 3, 7 and 14; a fifth dose if immunocompromised",
+        "Previously vaccinated: vaccine on days 0 and 3, no immune globulin",
+        "Vaccine goes in the deltoid, away from the immune globulin; never in the gluteal region",
+        "Wild carnivores and bats are presumed rabid unless tested; healthy dogs, cats and ferrets are observed for 10 days; small rodents and rabbits almost never transmit",
+        "Bite wounds of the hand: irrigate, leave open, amoxicillin-clavulanate (Pasteurella, anaerobes, Eikenella in human bites)"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The raccoon's house call",
+        "meaning": "A raccoon bites and runs. You wash the door it came through (soap and water), post guards at that door right away (immune globulin into the wound), and train an army in a different town (vaccine in the deltoid on days 0, 3, 7 and 14). Guards and trainees are never housed together."
+      }
+    },
+    "refs": [
+      "Review: rabies postexposure prophylaxis and management of animal bite wounds"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-014",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "applied-science",
+    "topic": "Microbiology of tertiary peritonitis",
+    "difficulty": 3,
+    "tags": [
+      "peritonitis",
+      "enterococcus",
+      "candida"
+    ],
+    "stem": "A 71-year-old man has been in the intensive care unit for 24 days. He underwent a Hartmann procedure for perforated diverticulitis with feculent peritonitis, followed on day 9 by relaparotomy and washout for multiple interloop abscesses. He has received piperacillin-tazobactam and then meropenem throughout. He remains febrile and ventilator dependent with rising bilirubin and creatinine. Computed tomography shows diffuse, thin-walled, poorly localized fluid without a drainable collection, free air or contrast extravasation. At a third laparotomy there is cloudy serosanguineous fluid throughout the abdomen with fibrinous exudate; the rectal stump and colostomy are intact, and no abscess is found.",
+    "lead": "Culture of the peritoneal fluid is most likely to grow which of the following?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Candida albicans and Enterococcus faecium"
+      },
+      {
+        "id": "B",
+        "text": "Escherichia coli and Bacteroides fragilis"
+      },
+      {
+        "id": "C",
+        "text": "Mycobacterium tuberculosis alone"
+      },
+      {
+        "id": "D",
+        "text": "Neisseria gonorrhoeae and Chlamydia trachomatis"
+      },
+      {
+        "id": "E",
+        "text": "Streptococcus pneumoniae alone"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the definition of tertiary peritonitis and the shift in flora from community enteric organisms to low-virulence, antibiotic-selected nosocomial organisms.",
+      "correct": "Peritonitis that persists or recurs at least 48 hours after apparently adequate source control of secondary peritonitis is called tertiary peritonitis. The typical operative finding is diffuse, poorly localized thin fluid without a discrete abscess or ongoing leak. Weeks of broad-spectrum therapy have eliminated the original coliforms and anaerobes and selected organisms that are intrinsically resistant or opportunistic: enterococci, Candida, coagulase-negative staphylococci, Pseudomonas and Enterobacter. The condition reflects failure of host defenses as much as infection and carries a high mortality.",
+      "distractors": {
+        "B": "These are the classic organisms of secondary peritonitis from a colonic perforation in a patient from the community, and were probably present at his first operation. Three weeks of piperacillin-tazobactam and meropenem will have eradicated them.",
+        "C": "Tuberculous peritonitis is a chronic illness with lymphocytic ascites, a thickened peritoneum studded with nodules and a high adenosine deaminase level, not a complication of repeated laparotomy.",
+        "D": "These organisms ascend from the genital tract to cause pelvic inflammatory disease and perihepatitis in young women. They are not acquired in the intensive care unit.",
+        "E": "A single organism without a visceral source defines primary (spontaneous) bacterial peritonitis, as in children with nephrotic syndrome or adults with cirrhotic ascites, where enteric gram-negative rods are most common."
+      },
+      "pearl": "Primary peritonitis is one organism, secondary is the gut's coliforms and anaerobes, tertiary is what the antibiotics left behind: Enterococcus, Candida, Staphylococcus epidermidis, Pseudomonas.",
+      "highYield": [
+        "Primary peritonitis: monomicrobial, no visceral source (cirrhotic ascites, peritoneal dialysis) -> antibiotics alone",
+        "Secondary peritonitis: polymicrobial from a perforated or leaking viscus (Escherichia coli, Bacteroides fragilis) -> source control",
+        "Tertiary peritonitis: persistent or recurrent infection 48 hours or more after adequate source control; no discrete source",
+        "Tertiary flora: Enterococcus, Candida, coagulase-negative staphylococci, Pseudomonas, Enterobacter",
+        "Culture-directed therapy and organ support are the mainstays; repeated laparotomy helps only when there is a drainable or correctable source",
+        "Candida grown from peritoneal fluid in a critically ill patient with health care-associated peritonitis is treated, usually with an echinocandin"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "One bug, gut bugs, hospital bugs",
+        "meaning": "Primary peritonitis grows one organism, secondary peritonitis grows the mixed coliforms and anaerobes of the gut, and tertiary peritonitis grows the hospital's antibiotic-selected survivors such as Enterococcus, Candida, Staphylococcus epidermidis and Pseudomonas."
+      }
+    },
+    "refs": [
+      "Review: primary, secondary and tertiary peritonitis, definitions and microbiology"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-015",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Abdominal actinomycosis mimicking malignancy",
+    "difficulty": 2,
+    "tags": [
+      "actinomycosis",
+      "abdominal-mass",
+      "penicillin"
+    ],
+    "stem": "A 52-year-old man has a slowly enlarging, hard mass in the right lower quadrant 8 months after an open appendectomy for perforated appendicitis. He has lost 5 kg (11 lb) and has low-grade fevers. The mass is fixed to the abdominal wall, and two sinuses in the old scar drain thin fluid containing yellow grains. Computed tomography shows an infiltrating, enhancing mass that involves the cecum, the abdominal wall muscles and the iliacus without respect for tissue planes; there is no lymphadenopathy and no bowel obstruction. Core biopsy shows dense fibrosis, neutrophilic microabscesses and granules made of gram-positive, branching, filamentous organisms that do not stain with an acid-fast stain. There is no malignancy.",
+    "lead": "Which of the following is the most appropriate treatment?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Intravenous amphotericin B followed by itraconazole"
+      },
+      {
+        "id": "B",
+        "text": "Intravenous penicillin G followed by months of oral penicillin"
+      },
+      {
+        "id": "C",
+        "text": "Rifampin, isoniazid, pyrazinamide and ethambutol"
+      },
+      {
+        "id": "D",
+        "text": "Right hemicolectomy with en bloc abdominal wall resection"
+      },
+      {
+        "id": "E",
+        "text": "Trimethoprim-sulfamethoxazole for 6 months"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests recognition of abdominal actinomycosis, a chronic infection that imitates an invasive tumor, and its treatment with prolonged penicillin rather than radical resection.",
+      "correct": "Actinomyces israelii is an anaerobic, gram-positive, branching filamentous commensal of the mouth, bowel and female genital tract that invades after the mucosa is breached, classically after perforated appendicitis. It produces a woody mass that crosses tissue planes, draining sinuses and yellow sulfur granules, and it is not acid-fast. Treatment is high-dose penicillin for a prolonged period, typically several weeks intravenously followed by 6 to 12 months orally, because the organism lies in poorly perfused fibrous tissue. Surgery is limited to drainage of abscesses, excision of persistent sinuses or relief of obstruction.",
+      "distractors": {
+        "A": "This is the regimen for severe endemic fungal infection such as blastomycosis or histoplasmosis. Actinomyces is a bacterium despite its fungus-like name and filaments, and antifungal drugs have no effect.",
+        "C": "Ileocecal tuberculosis can produce a right lower quadrant mass and fistulas, but it shows caseating granulomas and acid-fast bacilli that are slender rods, not branching filaments in sulfur granules.",
+        "D": "Radical en bloc resection is the operation for a locally advanced cecal carcinoma. The biopsy has excluded malignancy and established an infection that responds to antibiotics; extensive resection adds morbidity without benefit.",
+        "E": "Trimethoprim-sulfamethoxazole is the treatment for Nocardia, which is also a branching gram-positive filament but is aerobic, weakly acid-fast and typically causes lung, brain and skin disease in immunocompromised patients."
+      },
+      "pearl": "A woody mass that ignores tissue planes and drains yellow granules is actinomycosis: months of penicillin, not a cancer operation.",
+      "highYield": [
+        "Actinomyces israelii: anaerobic, gram-positive, branching filaments, not acid-fast, sulfur granules, normal mucosal flora",
+        "Sites: cervicofacial after dental work (most common), ileocecal after appendicitis, pelvic with a long-standing intrauterine device, thoracic after aspiration",
+        "Hallmarks: indolent hard mass, spread across tissue planes, sinus tracts, mimics malignancy",
+        "Treatment: prolonged penicillin (weeks intravenously, then months orally); surgery only as an adjunct",
+        "Nocardia: aerobic, weakly acid-fast, immunocompromised host, lung and brain -> trimethoprim-sulfamethoxazole"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Actino: anaerobe, not acid-fast, penicillin. Nocardia: needs air, acid-fast, sulfa.",
+        "meaning": "Both are branching gram-positive filaments. Actinomyces is an anaerobe from normal flora, is not acid-fast, forms sulfur granules and is treated with penicillin. Nocardia is an aerobe from soil, is weakly acid-fast and is treated with a sulfonamide."
+      }
+    },
+    "refs": [
+      "Review: actinomycosis and nocardiosis, presentation, microbiology and treatment"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-inf-016",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Endocarditis prophylaxis before colonoscopy",
+    "difficulty": 2,
+    "tags": [
+      "endocarditis",
+      "prophylaxis",
+      "endoscopy"
+    ],
+    "stem": "A 58-year-old woman is seen in the surgery clinic before a colonoscopy with possible polypectomy for 2 months of intermittent painless hematochezia. Four years ago she was treated with 6 weeks of intravenous antibiotics for native mitral valve endocarditis caused by viridans streptococci after a dental extraction; she did not need valve surgery. She has mild residual mitral regurgitation, takes no anticoagulants and has no drug allergies. She has no fever, abdominal pain or diarrhea, and anoscopy shows no active infection. She says her dentist gives her an antibiotic before every cleaning and asks what she should take before this procedure to protect her heart valve.",
+    "lead": "Which of the following is the most appropriate recommendation for prevention of infective endocarditis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Amoxicillin 2 g orally 1 hour before the procedure"
+      },
+      {
+        "id": "B",
+        "text": "Ampicillin and gentamicin intravenously before the procedure"
+      },
+      {
+        "id": "C",
+        "text": "No antibiotic prophylaxis"
+      },
+      {
+        "id": "D",
+        "text": "Piperacillin-tazobactam intravenously at the start of the procedure"
+      },
+      {
+        "id": "E",
+        "text": "Vancomycin intravenously before the procedure"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the two-part rule for endocarditis prophylaxis: it requires both a highest-risk cardiac condition and a procedure for which prophylaxis is recommended, and gastrointestinal procedures are not among them.",
+      "correct": "Previous infective endocarditis places this patient in the highest-risk cardiac group, which is why she correctly receives amoxicillin before dental work that manipulates the gingiva. The American cardiology society guideline (2007, reaffirmed 2021) does not recommend antibiotics solely to prevent endocarditis before gastrointestinal or genitourinary procedures, including colonoscopy with polypectomy, in any patient: bacteremia is brief, no benefit has been shown, and the risks of the antibiotic outweigh it. She has no established infection of the gastrointestinal tract, so no antibiotic is needed.",
+      "distractors": {
+        "A": "This is the correct regimen and timing (30 to 60 minutes before) for a highest-risk patient undergoing a dental procedure that manipulates the gingiva or perforates the oral mucosa. It does not apply to endoscopy of the colon.",
+        "B": "This combination was the regimen recommended for high-risk patients before gastrointestinal and genitourinary procedures in older guidelines. That recommendation was withdrawn in 2007.",
+        "D": "Broad enteric coverage is treatment for an established intra-abdominal infection. If a high-risk cardiac patient has such an infection, the regimen should include an agent active against enterococci, but that is treatment and not prophylaxis.",
+        "E": "Vancomycin was the alternative for penicillin-allergic patients in the older gastrointestinal regimens. She has no allergy and, more to the point, no indication for prophylaxis."
+      },
+      "pearl": "Endocarditis prophylaxis needs a highest-risk heart and a qualifying procedure, which in practice means dental; not endoscopy, not colectomy.",
+      "highYield": [
+        "Highest-risk hearts: prosthetic valve or prosthetic repair material, previous endocarditis, unrepaired cyanotic or incompletely repaired congenital disease, transplant valvulopathy",
+        "Qualifying procedures: dental work that manipulates the gingiva or periapical region or perforates the oral mucosa",
+        "Also reasonable: respiratory tract procedures with incision of the mucosa, and operations on infected skin or musculoskeletal tissue (cover staphylococci and streptococci)",
+        "Not indicated solely for endocarditis prevention: gastrointestinal and genitourinary procedures, including endoscopy",
+        "Standard dental regimen: amoxicillin 2 g orally 30 to 60 minutes before",
+        "Mitral valve prolapse, rheumatic valve disease and bicuspid aortic valve alone no longer qualify"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Two keys: a high-risk valve and a dentist's drill",
+        "meaning": "Prophylaxis opens only with both keys: a highest-risk cardiac condition (prosthetic valve, prior endocarditis, certain congenital disease, transplant valvulopathy) and a dental procedure that disturbs the gums. A scope or scalpel in the gut or urinary tract is not a key."
+      }
+    },
+    "refs": [
+      "Review: infective endocarditis prophylaxis, cardiac conditions and procedures that qualify"
+    ],
+    "status": "draft-ai"
+  }
+]

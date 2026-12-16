@@ -6,15 +6,34 @@
     "discipline": "diagnosis",
     "topic": "Likelihood ratio and post-test probability",
     "difficulty": 3,
-    "tags": ["biostatistics", "likelihood-ratio", "post-test-probability"],
+    "tags": [
+      "biostatistics",
+      "likelihood-ratio",
+      "post-test-probability"
+    ],
     "stem": "A 68-year-old woman with three prior laparotomies is admitted with adhesive small-bowel obstruction. She has mild diffuse tenderness without peritonitis, and her vital signs are normal. From the history, examination and imaging, the attending surgeon estimates the probability of strangulated bowel at 25%. The hospital laboratory offers a serum assay that, in a well-conducted validation study of similar patients, had a sensitivity of 90% and a specificity of 80% for strangulation confirmed at operation. The assay result is positive.",
     "lead": "Which of the following is the best estimate of the probability that this patient has strangulated bowel?",
     "choices": [
-      { "id": "A", "text": "4%" },
-      { "id": "B", "text": "25%" },
-      { "id": "C", "text": "60%" },
-      { "id": "D", "text": "80%" },
-      { "id": "E", "text": "90%" }
+      {
+        "id": "A",
+        "text": "4%"
+      },
+      {
+        "id": "B",
+        "text": "25%"
+      },
+      {
+        "id": "C",
+        "text": "60%"
+      },
+      {
+        "id": "D",
+        "text": "80%"
+      },
+      {
+        "id": "E",
+        "text": "90%"
+      }
     ],
     "answer": "C",
     "explanation": {
@@ -41,7 +60,9 @@
         "meaning": "Turn the pretest probability into odds (25% is 1 to 3), multiply by the likelihood ratio (x 4.5 gives 1.5 to 1), then turn the odds back into a probability (1.5 / 2.5 = 60%). The middle step is the only place the test enters."
       }
     },
-    "refs": ["Review: likelihood ratios, pretest and post-test probability"],
+    "refs": [
+      "Review: likelihood ratios, pretest and post-test probability"
+    ],
     "status": "draft-ai"
   },
   {
@@ -51,15 +72,34 @@
     "discipline": "diagnosis",
     "topic": "Moving the cutoff along a receiver operating curve",
     "difficulty": 1,
-    "tags": ["biostatistics", "roc-curve", "sensitivity-specificity"],
+    "tags": [
+      "biostatistics",
+      "roc-curve",
+      "sensitivity-specificity"
+    ],
     "stem": "A pancreatic surgery group measures drain fluid amylase on postoperative day 1 after pancreatoduodenectomy to predict clinically relevant pancreatic fistula. In 600 consecutive patients, a receiver operating characteristic curve for the measurement has an area under the curve of 0.86. The group currently treats values above 5,000 U/L as positive. Because they intend to remove drains on day 3 in every patient with a negative result, they decide to lower the cutoff to 600 U/L so that very few fistulas are missed. The patient population and the assay are unchanged.",
     "lead": "Which of the following is the most likely consequence of this change?",
     "choices": [
-      { "id": "A", "text": "Area under the curve decreases" },
-      { "id": "B", "text": "False-positive results increase" },
-      { "id": "C", "text": "Negative predictive value decreases" },
-      { "id": "D", "text": "Sensitivity decreases" },
-      { "id": "E", "text": "Specificity increases" }
+      {
+        "id": "A",
+        "text": "Area under the curve decreases"
+      },
+      {
+        "id": "B",
+        "text": "False-positive results increase"
+      },
+      {
+        "id": "C",
+        "text": "Negative predictive value decreases"
+      },
+      {
+        "id": "D",
+        "text": "Sensitivity decreases"
+      },
+      {
+        "id": "E",
+        "text": "Specificity increases"
+      }
     ],
     "answer": "B",
     "explanation": {
@@ -67,7 +107,7 @@
       "correct": "A receiver operating characteristic curve plots sensitivity (true-positive rate) against 1 - specificity (false-positive rate) for every possible cutoff of a continuous test. Lowering the cutoff labels more patients positive: more patients with fistula are caught, so sensitivity rises, but more patients without fistula also exceed the threshold, so false positives rise and specificity falls. The operating point slides up and to the right along the same curve. That is the correct choice when the cost of a missed case (an undrained fistula) is higher than the cost of a false alarm (a drain kept a few extra days).",
       "distractors": {
         "A": "The area under the curve summarizes discrimination across all cutoffs. It belongs to the test in that population and does not change when a different point on the curve is chosen.",
-        "C": "With fewer false negatives, a negative result becomes more trustworthy, so negative predictive value rises at the same prevalence. It would fall if the cutoff were raised.",
+        "C": "Lowering the cutoff removes false negatives, so for a test that discriminates as this one does a negative result becomes more trustworthy and negative predictive value rises at the same prevalence. It falls when the cutoff is raised.",
         "D": "Sensitivity decreases when the cutoff is raised, because more true cases fall below the threshold. Lowering the cutoff does the opposite.",
         "E": "Specificity increases when the cutoff is raised, at the cost of missed cases. A high-specificity cutoff suits a test used to confirm disease before a risky intervention."
       },
@@ -86,7 +126,9 @@
         "meaning": "Dropping the threshold is like lowering a fishing net: you catch nearly every fish (true positives, higher sensitivity) but also haul up old boots (false positives, lower specificity). The lake itself, the area under the curve, has not changed."
       }
     },
-    "refs": ["Review: receiver operating characteristic curves and choice of diagnostic cutoff"],
+    "refs": [
+      "Review: receiver operating characteristic curves and choice of diagnostic cutoff"
+    ],
     "status": "draft-ai"
   },
   {
@@ -96,15 +138,34 @@
     "discipline": "applied-science",
     "topic": "Type I error from multiple comparisons",
     "difficulty": 2,
-    "tags": ["biostatistics", "type-i-error", "multiple-comparisons"],
+    "tags": [
+      "biostatistics",
+      "type-i-error",
+      "multiple-comparisons"
+    ],
     "stem": "A randomized trial assigns 900 patients having elective colorectal resection to an antiseptic-impregnated incisional dressing or a standard dressing. The primary outcome, surgical site infection within 30 days, occurs in 11.8% and 12.4% of patients, respectively (P = 0.78). The investigators then compare the two dressings within 18 subgroups that were not specified in the protocol, each tested at a significance level of 0.05. Infection is less frequent with the antiseptic dressing among patients with diabetes (P = 0.03); no other subgroup shows a difference. The abstract concludes that the dressing prevents infection in patients with diabetes.",
     "lead": "Which of the following would most appropriately have guarded against a spurious subgroup finding?",
     "choices": [
-      { "id": "A", "text": "Adjusting the significance threshold for the number of comparisons" },
-      { "id": "B", "text": "Enrolling a larger number of patients in each arm" },
-      { "id": "C", "text": "Restricting the analysis to patients who completed the protocol" },
-      { "id": "D", "text": "Using one-tailed instead of two-tailed tests" },
-      { "id": "E", "text": "Using nonparametric instead of parametric tests" }
+      {
+        "id": "A",
+        "text": "Adjusting the significance threshold for the number of comparisons"
+      },
+      {
+        "id": "B",
+        "text": "Enrolling a larger number of patients in each arm"
+      },
+      {
+        "id": "C",
+        "text": "Restricting the analysis to patients who completed the protocol"
+      },
+      {
+        "id": "D",
+        "text": "Using one-tailed instead of two-tailed tests"
+      },
+      {
+        "id": "E",
+        "text": "Using nonparametric instead of parametric tests"
+      }
     ],
     "answer": "A",
     "explanation": {
@@ -127,11 +188,13 @@
       "mnemonic": {
         "type": "image",
         "source": "original",
-        "text": "Roll twenty dice and someone gets a six",
-        "meaning": "One roll rarely shows a six, but roll enough dice and a six is nearly certain. Each subgroup test is another roll at 1 in 20 odds; with 18 rolls a 'significant' result is more likely than not. Bonferroni makes the six harder to roll by dividing alpha by the number of dice."
+        "text": "Spin a 20-slot wheel 18 times and your number comes up",
+        "meaning": "Each test at alpha 0.05 is one spin of a wheel with 20 slots, one of which reads 'significant' by chance alone. One spin rarely lands there; 18 spins land there at least once about 60% of the time. Bonferroni shrinks the winning slot by dividing alpha by the number of spins."
       }
     },
-    "refs": ["Review: type I error, multiple comparisons and subgroup analysis"],
+    "refs": [
+      "Review: type I error, multiple comparisons and subgroup analysis"
+    ],
     "status": "draft-ai"
   },
   {
@@ -141,15 +204,34 @@
     "discipline": "management",
     "topic": "Reading a confidence interval for a relative risk",
     "difficulty": 3,
-    "tags": ["biostatistics", "confidence-interval", "p-value"],
+    "tags": [
+      "biostatistics",
+      "confidence-interval",
+      "p-value"
+    ],
     "stem": "A randomized trial enrolls 380 patients having a permanent end colostomy and assigns them to prophylactic mesh reinforcement of the stoma site or to no mesh. At 2 years, parastomal hernia is found on examination or imaging in 28 of 190 patients (14.7%) in the mesh group and 40 of 190 (21.1%) in the no-mesh group. The authors report a relative risk of 0.70 with a 95% confidence interval of 0.45 to 1.09. A resident presenting the paper at journal club is asked what the P value for this comparison must have been, since the table that listed it is missing from the handout.",
     "lead": "Which of the following P values is most consistent with the reported result?",
     "choices": [
-      { "id": "A", "text": "0.001" },
-      { "id": "B", "text": "0.02" },
-      { "id": "C", "text": "0.049" },
-      { "id": "D", "text": "0.11" },
-      { "id": "E", "text": "0.90" }
+      {
+        "id": "A",
+        "text": "0.001"
+      },
+      {
+        "id": "B",
+        "text": "0.02"
+      },
+      {
+        "id": "C",
+        "text": "0.049"
+      },
+      {
+        "id": "D",
+        "text": "0.11"
+      },
+      {
+        "id": "E",
+        "text": "0.90"
+      }
     ],
     "answer": "D",
     "explanation": {
@@ -177,7 +259,9 @@
         "meaning": "If the 95% interval for a ratio (relative risk, odds ratio, hazard ratio) contains 1, or the interval for a difference contains 0, the result is not significant at 0.05. How far the interval pokes past that value tells you how far P sits above 0.05."
       }
     },
-    "refs": ["Review: confidence intervals, P values and precision of an estimate"],
+    "refs": [
+      "Review: confidence intervals, P values and precision of an estimate"
+    ],
     "status": "draft-ai"
   },
   {
@@ -187,15 +271,34 @@
     "discipline": "applied-science",
     "topic": "Censoring in Kaplan-Meier survival analysis",
     "difficulty": 2,
-    "tags": ["biostatistics", "survival-analysis", "censoring"],
+    "tags": [
+      "biostatistics",
+      "survival-analysis",
+      "censoring"
+    ],
     "stem": "Investigators estimate 5-year overall survival after hepatectomy for colorectal liver metastases using the Kaplan-Meier method. Patients were enrolled over 6 years and the database was closed for analysis on a fixed date. One patient who was operated on in the final year of enrollment was alive with 11 months of follow-up when the database closed. Another patient moved abroad and could not be contacted after a clinic visit 26 months after operation, at which time she was alive. Neither patient is known to have died.",
     "lead": "Which of the following best describes how these two patients are handled in the analysis?",
     "choices": [
-      { "id": "A", "text": "They are assigned the median survival time of the remaining cohort" },
-      { "id": "B", "text": "They are counted as alive at 5 years" },
-      { "id": "C", "text": "They are counted as at risk until last contact and then censored" },
-      { "id": "D", "text": "They are counted as deaths at the time of last contact" },
-      { "id": "E", "text": "They are excluded from the analysis" }
+      {
+        "id": "A",
+        "text": "They are assigned the median survival time of the remaining cohort"
+      },
+      {
+        "id": "B",
+        "text": "They are counted as alive at 5 years"
+      },
+      {
+        "id": "C",
+        "text": "They are counted as at risk until last contact and then censored"
+      },
+      {
+        "id": "D",
+        "text": "They are counted as deaths at the time of last contact"
+      },
+      {
+        "id": "E",
+        "text": "They are excluded from the analysis"
+      }
     ],
     "answer": "C",
     "explanation": {
@@ -223,7 +326,9 @@
         "meaning": "A censored patient is a guest who leaves before the party ends: they are counted at the table for every course served while they were present, and no one assumes anything about what happened after they left. They are neither struck from the guest list nor declared to have stayed all night."
       }
     },
-    "refs": ["Review: survival analysis, censoring, log-rank test and Cox regression"],
+    "refs": [
+      "Review: survival analysis, censoring, log-rank test and Cox regression"
+    ],
     "status": "draft-ai"
   },
   {
@@ -233,29 +338,64 @@
     "discipline": "diagnosis",
     "topic": "Odds ratio from a case-control study",
     "difficulty": 2,
-    "tags": ["biostatistics", "odds-ratio", "case-control"],
-    "stem": "Mesh infection requiring explantation is an uncommon complication of ventral hernia repair. A hernia center identifies all 40 patients who required mesh explantation for infection over 12 years. For each of these patients, two patients who had mesh repair in the same year and did not develop infection are selected from the operative log. Charts are reviewed for active smoking at the time of the repair. The findings are shown.",
+    "tags": [
+      "biostatistics",
+      "odds-ratio",
+      "case-control"
+    ],
+    "stem": "Mesh infection requiring explantation is an uncommon complication of ventral hernia repair. A hernia center identifies all 40 patients who required mesh explantation for infection over 12 years. As a comparison group, 80 patients who had mesh repair at the center during the same 12 years and did not develop infection are selected at random from the operative log. Charts are reviewed for active smoking at the time of the repair. The findings are shown.",
     "table": {
       "caption": "Smoking status at the time of hernia repair",
-      "headers": ["", "Mesh explanted for infection", "No mesh infection"],
+      "headers": [
+        "",
+        "Mesh explanted for infection",
+        "No mesh infection"
+      ],
       "rows": [
-        ["Active smoker", "24", "24"],
-        ["Nonsmoker", "16", "56"],
-        ["Total", "40", "80"]
+        [
+          "Active smoker",
+          "24",
+          "24"
+        ],
+        [
+          "Nonsmoker",
+          "16",
+          "56"
+        ],
+        [
+          "Total",
+          "40",
+          "80"
+        ]
       ]
     },
     "lead": "Which of the following values is the appropriate measure of the association between smoking and mesh infection in this study?",
     "choices": [
-      { "id": "A", "text": "0.29" },
-      { "id": "B", "text": "1.5" },
-      { "id": "C", "text": "2.0" },
-      { "id": "D", "text": "2.25" },
-      { "id": "E", "text": "3.5" }
+      {
+        "id": "A",
+        "text": "0.29"
+      },
+      {
+        "id": "B",
+        "text": "1.5"
+      },
+      {
+        "id": "C",
+        "text": "2.0"
+      },
+      {
+        "id": "D",
+        "text": "2.25"
+      },
+      {
+        "id": "E",
+        "text": "3.5"
+      }
     ],
     "answer": "E",
     "explanation": {
       "summary": "Tests recognition of a case-control design and calculation of the odds ratio as its measure of association.",
-      "correct": "Patients were selected by outcome (cases with mesh infection, controls without) and exposure was then determined by looking back: a case-control study. Because the investigators fixed the ratio of cases to controls at 1 to 2, the proportion with infection in the table is artificial and risk cannot be calculated. The valid measure is the odds ratio: odds of smoking among cases (24/16 = 1.5) divided by odds of smoking among controls (24/56 = 0.43), or the cross-product (24 x 56) / (16 x 24) = 3.5. When the outcome is rare in the source population, as here, the odds ratio approximates the relative risk.",
+      "correct": "Patients were selected by outcome (cases with mesh infection, controls without) and exposure was then determined by looking back: a case-control study. Because the investigators chose how many controls to sample (two for every case), the proportion with infection in the table is artificial and risk cannot be calculated. The valid measure is the odds ratio: odds of smoking among cases (24/16 = 1.5) divided by odds of smoking among controls (24/56 = 0.43), or the cross-product (24 x 56) / (16 x 24) = 3.5. When the outcome is rare in the source population, as here, the odds ratio approximates the relative risk.",
       "distractors": {
         "A": "0.29 is the inverted cross-product, (16 x 24) / (24 x 56). It would describe the odds of infection in nonsmokers relative to smokers.",
         "B": "1.5 is the odds of smoking among the cases alone (24/16). An odds ratio must compare this with the odds of smoking among the controls.",
@@ -278,7 +418,9 @@
         "meaning": "Multiply the two 'agreeing' corners (exposed cases x unexposed controls = 24 x 56) and divide by the two 'disagreeing' corners (unexposed cases x exposed controls = 16 x 24). The result, 3.5, is the odds ratio."
       }
     },
-    "refs": ["Review: study designs and measures of association (odds ratio versus relative risk)"],
+    "refs": [
+      "Review: study designs and measures of association (odds ratio versus relative risk)"
+    ],
     "status": "draft-ai"
   },
   {
@@ -288,15 +430,34 @@
     "discipline": "management",
     "topic": "Crossover and intention-to-treat analysis",
     "difficulty": 1,
-    "tags": ["biostatistics", "intention-to-treat", "randomized-trial"],
+    "tags": [
+      "biostatistics",
+      "intention-to-treat",
+      "randomized-trial"
+    ],
     "stem": "A multicenter superiority trial randomizes 200 adults with recurrent uncomplicated sigmoid diverticulitis to elective sigmoid colectomy or to continued nonoperative management. The primary outcome is a validated gastrointestinal quality-of-life score at 12 months. During follow-up, 25 of the 100 patients assigned to nonoperative management undergo colectomy because of persistent symptoms, and 10 of the 100 patients assigned to colectomy decline the operation. Outcome data are available for all 200 patients. The statistician asks how the 25 patients who crossed over to operation should be handled in the primary analysis.",
     "lead": "Which of the following is the most appropriate handling of these 25 patients?",
     "choices": [
-      { "id": "A", "text": "Analyze them in the nonoperative group" },
-      { "id": "B", "text": "Analyze them in the colectomy group" },
-      { "id": "C", "text": "Analyze them as a separate third group" },
-      { "id": "D", "text": "Censor their data at the time of operation" },
-      { "id": "E", "text": "Exclude them from the analysis" }
+      {
+        "id": "A",
+        "text": "Analyze them in the nonoperative group"
+      },
+      {
+        "id": "B",
+        "text": "Analyze them in the colectomy group"
+      },
+      {
+        "id": "C",
+        "text": "Analyze them as a separate third group"
+      },
+      {
+        "id": "D",
+        "text": "Censor their data at the time of operation"
+      },
+      {
+        "id": "E",
+        "text": "Exclude them from the analysis"
+      }
     ],
     "answer": "A",
     "explanation": {
@@ -323,7 +484,9 @@
         "meaning": "The coin toss decides the group for the analysis, not what the patient later chose or needed. A patient who was dealt the nonoperative card is counted with the nonoperative arm even if an operation followed."
       }
     },
-    "refs": ["Review: intention-to-treat, per-protocol and as-treated analysis"],
+    "refs": [
+      "Review: intention-to-treat, per-protocol and as-treated analysis"
+    ],
     "status": "draft-ai"
   },
   {
@@ -333,25 +496,64 @@
     "discipline": "diagnosis",
     "topic": "Effect modification versus confounding",
     "difficulty": 2,
-    "tags": ["biostatistics", "effect-modification", "confounding"],
+    "tags": [
+      "biostatistics",
+      "effect-modification",
+      "confounding"
+    ],
     "stem": "A prospective cohort study follows 2,000 patients having open upper abdominal operations and compares postoperative pulmonary complications in those who received thoracic epidural analgesia with those who received systemic opioids alone. The proportion of patients with chronic obstructive pulmonary disease is 30% in each analgesia group, and other measured baseline characteristics are similar. The results are shown.",
     "table": {
       "caption": "Relative risk of pulmonary complications, epidural versus systemic opioids",
-      "headers": ["Patients", "Relative risk", "95% confidence interval"],
+      "headers": [
+        "Patients",
+        "Relative risk",
+        "95% confidence interval"
+      ],
       "rows": [
-        ["All patients", "0.65", "0.52 to 0.82"],
-        ["With chronic obstructive pulmonary disease", "0.40", "0.27 to 0.59"],
-        ["Without chronic obstructive pulmonary disease", "0.98", "0.72 to 1.33"],
-        ["Test for interaction", "P = 0.001", ""]
+        [
+          "All patients",
+          "0.65",
+          "0.52 to 0.82"
+        ],
+        [
+          "With chronic obstructive pulmonary disease",
+          "0.40",
+          "0.27 to 0.59"
+        ],
+        [
+          "Without chronic obstructive pulmonary disease",
+          "0.98",
+          "0.72 to 1.33"
+        ],
+        [
+          "Test for interaction",
+          "P = 0.001",
+          ""
+        ]
       ]
     },
     "lead": "Which of the following best describes the role of chronic obstructive pulmonary disease in this study?",
     "choices": [
-      { "id": "A", "text": "Confounder" },
-      { "id": "B", "text": "Effect modifier" },
-      { "id": "C", "text": "Intermediate variable on the causal pathway" },
-      { "id": "D", "text": "Source of misclassification bias" },
-      { "id": "E", "text": "Source of selection bias" }
+      {
+        "id": "A",
+        "text": "Confounder"
+      },
+      {
+        "id": "B",
+        "text": "Effect modifier"
+      },
+      {
+        "id": "C",
+        "text": "Intermediate variable on the causal pathway"
+      },
+      {
+        "id": "D",
+        "text": "Source of misclassification bias"
+      },
+      {
+        "id": "E",
+        "text": "Source of selection bias"
+      }
     ],
     "answer": "B",
     "explanation": {
@@ -369,7 +571,7 @@
         "Controlling confounding: randomization, restriction, matching (design); stratification, multivariable regression (analysis)",
         "Effect modifier: the exposure-outcome effect differs across its levels; a finding to be reported, not adjusted away",
         "Effect modification is detected by stratified estimates that differ and by a significant interaction term",
-        "Randomization prevents confounding but does not remove effect modification"
+        "Randomization balances confounders on average but does not remove effect modification"
       ],
       "mnemonic": {
         "type": "contrast",
@@ -378,7 +580,9 @@
         "meaning": "Confounding is fog on the camera lens: wipe it off (stratify or adjust) and the true single picture appears. Effect modification is a real difference in the scene itself: the treatment works in one subgroup and not in another, so you show both pictures."
       }
     },
-    "refs": ["Review: confounding, effect modification and stratified analysis"],
+    "refs": [
+      "Review: confounding, effect modification and stratified analysis"
+    ],
     "status": "draft-ai"
   },
   {
@@ -388,15 +592,34 @@
     "discipline": "management",
     "topic": "Interpreting a noninferiority margin",
     "difficulty": 3,
-    "tags": ["biostatistics", "noninferiority", "confidence-interval"],
+    "tags": [
+      "biostatistics",
+      "noninferiority",
+      "confidence-interval"
+    ],
     "stem": "A randomized trial tests whether fibrin glue fixation of mesh is noninferior to tack fixation in laparoscopic inguinal hernia repair, on the grounds that glue may cause less chronic pain. The primary outcome is hernia recurrence at 2 years. The protocol prespecifies a noninferiority margin of 5 percentage points for the absolute difference in recurrence (glue minus tacks). Recurrence occurs in 18 of 300 patients (6.0%) with glue and 12 of 300 patients (4.0%) with tacks. The difference is 2.0 percentage points, with a two-sided 95% confidence interval of -1.5 to 5.5 percentage points. Intention-to-treat and per-protocol analyses give the same result.",
-    "lead": "Which of the following is the most appropriate conclusion about recurrence?",
+    "lead": "Which of the following conclusions about recurrence with glue fixation, compared with tack fixation, is supported by these data?",
     "choices": [
-      { "id": "A", "text": "Glue fixation is equivalent to tack fixation" },
-      { "id": "B", "text": "Glue fixation is inferior to tack fixation" },
-      { "id": "C", "text": "Glue fixation is noninferior to tack fixation" },
-      { "id": "D", "text": "Glue fixation is superior to tack fixation" },
-      { "id": "E", "text": "Noninferiority of glue fixation has not been established" }
+      {
+        "id": "A",
+        "text": "Equivalence is demonstrated"
+      },
+      {
+        "id": "B",
+        "text": "Inferiority is demonstrated"
+      },
+      {
+        "id": "C",
+        "text": "Noninferiority is demonstrated"
+      },
+      {
+        "id": "D",
+        "text": "Superiority is demonstrated"
+      },
+      {
+        "id": "E",
+        "text": "Noninferiority is not demonstrated"
+      }
     ],
     "answer": "E",
     "explanation": {
@@ -412,7 +635,7 @@
       "highYield": [
         "Noninferiority: new treatment is not worse than standard by more than a prespecified margin; chosen when the new treatment offers another advantage",
         "Declare noninferiority only when the confidence interval for the difference excludes the margin",
-        "The margin must be set before the trial and be smaller than the smallest clinically important difference",
+        "The margin is set before the trial, on clinical grounds, and should be no larger than the largest loss of efficacy that is clinically acceptable",
         "Interval crosses the margin and includes no difference -> inconclusive",
         "Nonadherence and crossover make arms look alike, so intention-to-treat can favor noninferiority; per-protocol results should agree",
         "Failure to show a difference in a superiority trial is not proof of noninferiority or equivalence"
@@ -424,7 +647,9 @@
         "meaning": "The margin is a painted line and the confidence interval is the car. Noninferiority is granted only when the entire car is parked inside the line. If the bumper (the confidence limit) hangs over it, as 5.5 hangs over 5, you have not parked, wherever the driver's seat (the point estimate) happens to be."
       }
     },
-    "refs": ["Review: noninferiority and equivalence trials, margins and confidence intervals"],
+    "refs": [
+      "Review: noninferiority and equivalence trials, margins and confidence intervals"
+    ],
     "status": "draft-ai"
   },
   {
@@ -434,15 +659,34 @@
     "discipline": "applied-science",
     "topic": "Incidence versus prevalence",
     "difficulty": 1,
-    "tags": ["epidemiology", "incidence", "prevalence"],
+    "tags": [
+      "epidemiology",
+      "incidence",
+      "prevalence"
+    ],
     "stem": "A regional cancer registry tracks metastatic gastrointestinal stromal tumor in a stable population of 4 million people. For many years about 20 new cases were recorded annually and median survival was under 2 years. A tyrosine kinase inhibitor then became available that controls the disease for several years in most patients but does not cure it. Over the following decade, referral patterns, diagnostic methods and the number of new cases recorded each year did not change, and median survival rose to about 5 years.",
     "lead": "Which of the following best describes the incidence and prevalence of this disease in the region at the end of the decade, compared with before the drug was available?",
     "choices": [
-      { "id": "A", "text": "Incidence decreased; prevalence decreased" },
-      { "id": "B", "text": "Incidence decreased; prevalence increased" },
-      { "id": "C", "text": "Incidence unchanged; prevalence decreased" },
-      { "id": "D", "text": "Incidence unchanged; prevalence increased" },
-      { "id": "E", "text": "Incidence increased; prevalence increased" }
+      {
+        "id": "A",
+        "text": "Incidence decreased; prevalence decreased"
+      },
+      {
+        "id": "B",
+        "text": "Incidence decreased; prevalence increased"
+      },
+      {
+        "id": "C",
+        "text": "Incidence unchanged; prevalence decreased"
+      },
+      {
+        "id": "D",
+        "text": "Incidence unchanged; prevalence increased"
+      },
+      {
+        "id": "E",
+        "text": "Incidence increased; prevalence increased"
+      }
     ],
     "answer": "D",
     "explanation": {
@@ -470,53 +714,82 @@
         "meaning": "Water running in from the tap is new cases (incidence). The water level in the tub is everyone living with the disease (prevalence). Cure and death are the drain. Partly plug the drain with a life-prolonging drug and the tub fills, although the tap has not been turned up."
       }
     },
-    "refs": ["Review: incidence, prevalence and their relationship to disease duration"],
+    "refs": [
+      "Review: incidence, prevalence and their relationship to disease duration"
+    ],
     "status": "draft-ai"
   },
   {
     "id": "ab-stat-011",
     "step": "absite",
     "system": "stats-ethics",
-    "discipline": "complications",
-    "topic": "Root cause analysis after a retained sponge",
+    "discipline": "management",
+    "topic": "Plan-do-study-act cycle to test a change",
     "difficulty": 1,
-    "tags": ["patient-safety", "root-cause-analysis", "quality-improvement"],
-    "stem": "A 54-year-old man undergoes emergency laparotomy and omental patch repair of a perforated duodenal ulcer at 2:00 AM. The circulating nurse is relieved by a colleague partway through the operation, and the final sponge count is reported as correct. On postoperative day 5 he has fever, and CT of the abdomen shows a radiopaque marker in the left upper quadrant. At reoperation a laparotomy sponge is removed, and he recovers without further complication. The patient and his family have been told what happened, and the event has been entered in the hospital's safety reporting system.",
-    "lead": "Which of the following is the most appropriate method for the hospital to evaluate this event?",
+    "tags": [
+      "quality-improvement",
+      "plan-do-study-act",
+      "patient-safety"
+    ],
+    "stem": "The surgical quality committee of a 400-bed hospital audits pharmacologic venous thromboembolism prophylaxis on its general surgery wards. Of the doses ordered over 3 months, 16% were not given. The committee has already charted the documented reasons: patient refusal accounts for nearly two thirds of missed doses, far more than any other cause. No patient in the audit was harmed. A nurse educator proposes that, whenever a dose is refused, the nurse give a brief scripted explanation of why the injection matters and offer it again. The committee wants to learn quickly whether this works in practice, and to adjust the script if it does not, before asking every ward to adopt it.",
+    "lead": "Which of the following quality improvement methods is most appropriate for the committee's next step?",
     "choices": [
-      { "id": "A", "text": "Failure mode and effects analysis" },
-      { "id": "B", "text": "Focused review of the attending surgeon's competence" },
-      { "id": "C", "text": "Plan-do-study-act cycle" },
-      { "id": "D", "text": "Root cause analysis" },
-      { "id": "E", "text": "Statistical process control charting" }
+      {
+        "id": "A",
+        "text": "Failure mode and effects analysis"
+      },
+      {
+        "id": "B",
+        "text": "Morbidity and mortality conference review"
+      },
+      {
+        "id": "C",
+        "text": "Pareto chart analysis"
+      },
+      {
+        "id": "D",
+        "text": "Plan-do-study-act cycle"
+      },
+      {
+        "id": "E",
+        "text": "Root cause analysis"
+      }
     ],
     "answer": "D",
     "explanation": {
-      "summary": "Tests selection of root cause analysis as the retrospective, systems-focused method for investigating a serious adverse event.",
-      "correct": "An unintentionally retained surgical item is a serious, preventable adverse event that hospitals are expected to investigate with a comprehensive systematic analysis; root cause analysis is the standard method. A multidisciplinary team reconstructs the sequence of events after the fact, asks repeatedly why each step failed (here, the handoff between nurses, counting practice at night and in emergencies, and the absence of an adjunct such as radiofrequency detection or a closing radiograph), and identifies latent system factors and corrective actions. The emphasis is on how the system allowed the error, not on which individual to blame.",
+      "summary": "Tests selection of the plan-do-study-act cycle as the method for testing a proposed change on a small scale before spreading it.",
+      "correct": "The committee already knows the size of the problem and its dominant cause, and it has a specific change in mind. What it lacks is evidence that the change works on its own wards. A plan-do-study-act cycle supplies that: plan the change and predict its effect (for example, on one ward for 2 weeks, with the proportion of ordered doses given as the measure), do it on that small scale, study the result against the prediction, and act by adopting, adapting or abandoning the change. Cycles are short and repeated, each one informed by the last, so the script can be revised quickly and the test widened to more wards only once the measure improves.",
       "distractors": {
-        "A": "Failure mode and effects analysis is prospective: a team maps a process before harm occurs, lists how each step could fail and ranks the risks. It suits the design of a new counting protocol, not the investigation of an event that has happened.",
-        "B": "Review of one clinician's competence addresses individual performance concerns. Retained items almost always reflect system failures in counting and communication, and a punitive first response discourages reporting.",
-        "C": "A plan-do-study-act cycle tests a change on a small scale and refines it. It is the right tool for trialing the corrective actions that come out of the analysis, not for finding the causes.",
-        "E": "Control charts track a measure over time to separate common-cause from special-cause variation. They can monitor count discrepancies after changes are made but do not explain a single event."
+        "A": "Failure mode and effects analysis is prospective hazard mapping: a team lists how each step of a high-risk process could fail and ranks the failures by severity, likelihood and detectability. It suits the design of a complex new process, such as a new infusion pump protocol, not a quick test of whether a simple change improves a measure.",
+        "B": "A morbidity and mortality conference discusses individual adverse outcomes for education and peer learning. No patient was harmed here, and case discussion does not test an intervention.",
+        "C": "A Pareto chart ranks causes by frequency to show the few that account for most of a problem. The committee has done this already; it is how refusal was identified as the main target.",
+        "E": "Root cause analysis is a retrospective, systems-focused investigation of a serious adverse event or close call that has happened. It finds causes and corrective actions; it does not test whether a corrective action works."
       },
-      "pearl": "Root cause analysis looks back at an event that happened; failure mode and effects analysis looks forward at one that could.",
+      "pearl": "Find the cause first, then test the fix small and fast: plan-do-study-act is the tool for trying a change, not for discovering what went wrong.",
       "highYield": [
-        "Root cause analysis: retrospective, multidisciplinary, systems-focused; asks why repeatedly; ends with corrective actions",
-        "Failure mode and effects analysis: prospective; rates each potential failure by severity, likelihood and detectability",
-        "Plan-do-study-act: rapid small tests of change, repeated in cycles",
-        "Swiss cheese model: harm occurs when gaps in several defensive layers line up; active errors at the sharp end, latent conditions in the system",
-        "Retained item risk factors: emergency operation, unplanned change in procedure, high body mass index; a correct count does not exclude one",
-        "Just culture: console human error, coach at-risk behavior, sanction only reckless behavior"
+        "Plan-do-study-act: small, rapid, repeated tests of one change, each with a stated prediction and a measure",
+        "Act step: adopt, adapt or abandon the change, then run the next cycle; widen the scale only as results hold",
+        "Root cause analysis: retrospective look at an event that happened; failure mode and effects analysis: prospective look at how a process could fail",
+        "Pareto principle: a few causes account for most of the problem; fix those first",
+        "Run and control charts follow a measure over time and separate common-cause from special-cause variation",
+        "Improvement projects track an outcome measure, a process measure and a balancing measure (unintended effects)"
       ],
       "mnemonic": {
-        "type": "contrast",
-        "source": "original",
-        "text": "RCA is the rear-view mirror; FMEA is the windshield",
-        "meaning": "Root cause analysis looks backward at a crash that has already happened to learn why. Failure mode and effects analysis looks forward through the windshield for hazards on a road not yet driven. Plan-do-study-act is the short test drive after the repair."
+        "type": "acronym",
+        "source": "classic",
+        "text": "PDSA",
+        "meaning": [
+          "Plan the change and predict the result",
+          "Do it on a small scale",
+          "Study the data against the prediction",
+          "Act: adopt, adapt or abandon, then repeat"
+        ],
+        "note": "Use it to test a fix; use root cause analysis to find out why an event happened."
       }
     },
-    "refs": ["Review: patient safety tools (root cause analysis, failure mode and effects analysis, plan-do-study-act)"],
+    "refs": [
+      "Review: quality improvement methods (plan-do-study-act, Pareto analysis, root cause analysis, failure mode and effects analysis)"
+    ],
     "status": "draft-ai"
   },
   {
@@ -526,15 +799,34 @@
     "discipline": "management",
     "topic": "Observed-to-expected mortality ratio",
     "difficulty": 2,
-    "tags": ["quality-improvement", "risk-adjustment", "observed-to-expected"],
+    "tags": [
+      "quality-improvement",
+      "risk-adjustment",
+      "observed-to-expected"
+    ],
     "stem": "A tertiary referral hospital receives its semiannual report from a national risk-adjusted surgical outcomes registry. For emergency laparotomy, 48 of the hospital's 400 patients died within 30 days (12%), compared with 8% across all participating hospitals. Using each patient's preoperative risk factors, the registry model predicted 64 deaths at this hospital (16%). The report gives an observed-to-expected mortality ratio of 0.75 with a 95% confidence interval of 0.57 to 0.99. A hospital board member asks the chief of surgery whether the program has a mortality problem.",
     "lead": "Which of the following is the most accurate interpretation of this report?",
     "choices": [
-      { "id": "A", "text": "Fewer patients died than predicted for the hospital's case mix" },
-      { "id": "B", "text": "More patients died than predicted for the hospital's case mix" },
-      { "id": "C", "text": "Mortality cannot be distinguished from that predicted for the case mix" },
-      { "id": "D", "text": "The hospital's patients were at lower risk than the registry average" },
-      { "id": "E", "text": "The risk model is invalid because observed and predicted deaths differ" }
+      {
+        "id": "A",
+        "text": "Fewer patients died than predicted for the hospital's case mix"
+      },
+      {
+        "id": "B",
+        "text": "More patients died than predicted for the hospital's case mix"
+      },
+      {
+        "id": "C",
+        "text": "Mortality cannot be distinguished from that predicted for the case mix"
+      },
+      {
+        "id": "D",
+        "text": "The hospital's patients were at lower risk than the registry average"
+      },
+      {
+        "id": "E",
+        "text": "The risk model is invalid because observed and predicted deaths differ"
+      }
     ],
     "answer": "A",
     "explanation": {
@@ -562,7 +854,9 @@
         "meaning": "The expected count is a hospital's handicap, set by how hard its course (case mix) is. A raw score of 12 looks worse than a rival's 8, but against a handicap of 16 it is a win. Observed divided by expected below 1 means the hospital beat its handicap."
       }
     },
-    "refs": ["Review: risk adjustment, observed-to-expected ratios and surgical quality registries"],
+    "refs": [
+      "Review: risk adjustment, observed-to-expected ratios and surgical quality registries"
+    ],
     "status": "draft-ai"
   }
 ]
