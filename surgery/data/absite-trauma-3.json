@@ -1,0 +1,728 @@
+[
+  {
+    "id": "ab-trma-036",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "operative",
+    "topic": "Combined arterial and skeletal injury of the limb: sequence",
+    "difficulty": 3,
+    "tags": ["extremity-vascular", "mangled-extremity", "damage-control"],
+    "stem": "A 31-year-old man is brought to the operating room after a motorcycle crash with an open, grossly unstable fracture of the distal right femur. Extrication and transport were prolonged, and he reached the trauma bay 5 hours after injury; the foot is cold and pale with no Doppler signals. After 2 units of red blood cells his pulse is 96/min and blood pressure is 118/70 mm Hg, and he has no other major injuries. Exploration shows a transected distal superficial femoral artery with 3 cm of contused, nonviable wall and an intact femoral vein. The tibial and sciatic nerves are intact and the foot is not crushed.",
+    "lead": "Which of the following is the most appropriate operative sequence?",
+    "choices": [
+      { "id": "A", "text": "Definitive plate fixation of the femur, then interposition vein graft" },
+      { "id": "B", "text": "Ligation of the artery, external fixation, then observation of the foot" },
+      { "id": "C", "text": "Temporary intravascular shunt, external fixation, then interposition vein graft" },
+      { "id": "D", "text": "Mobilization and end-to-end arterial repair, then intramedullary nailing" },
+      { "id": "E", "text": "Above-knee amputation, because the limb has been ischemic for 5 hours" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the order of operations when an ischemic limb has both an arterial injury and an unstable fracture: restore flow first with a shunt, stabilize the bone, then do the definitive repair and release the compartments.",
+      "correct": "The limb is already 5 hours ischemic, so every further minute without flow costs muscle. A temporary intravascular shunt restores perfusion within minutes. The fracture can then be brought out to length and held with an external fixator without the clock running, and without the manipulation tearing a fresh suture line. The definitive repair comes last, on a stable limb of known length: a 3 cm defect needs an interposition graft, ideally reversed great saphenous vein from the uninjured leg. Ischemia of this duration makes reperfusion compartment syndrome likely, so four-compartment leg fasciotomy is added at the same operation.",
+      "distractors": {
+        "A": "Plating first adds an hour or more of warm ischemia to a limb that is already at the limit. Fixation before vascular repair is acceptable only when the limb is not ischemic, or after a shunt is in place.",
+        "B": "Ligation of the superficial femoral or popliteal artery carries a high risk of limb loss. Ligation is a damage-control choice for a dying patient, or for a single injured tibial or forearm artery when the others are patent.",
+        "D": "A 3 cm segment of artery cannot be made up by mobilization; the repair would be under tension and would thrombose or disrupt, especially if the femur is then manipulated for nailing. Primary repair suits clean injuries with a defect of about 1 to 2 cm or less.",
+        "E": "Primary amputation is for a limb that cannot be salvaged (for example a crushed foot with tibial nerve disruption and prolonged warm ischemia) or for a patient too unstable for reconstruction. This patient is stable with intact nerves."
+      },
+      "pearl": "Ischemic limb with a fracture: shunt, then fix, then graft, then fasciotomy. Life comes before limb, and flow comes before the frame.",
+      "highYield": [
+        "Ischemic limb plus unstable fracture -> temporary shunt first, external fixation second, definitive vascular repair last",
+        "Arterial defect too long for tension-free repair -> reversed saphenous vein from the uninjured leg",
+        "Prolonged ischemia (about 4 to 6 hours), combined arterial and venous injury or crush -> prophylactic fasciotomy",
+        "Shunts are also the damage-control answer when the patient is too unstable for a reconstruction",
+        "Hard signs of arterial injury (pulsatile bleeding, expanding hematoma, absent pulse, bruit or thrill, ischemia) -> operate without further imaging",
+        "Limb salvage scores do not reliably predict amputation; the decision is clinical and life takes priority over limb"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Flow, Frame, Final repair, Fascia",
+        "meaning": "Four F's in order: restore Flow with a shunt, put on the external fixator Frame, do the Final vein graft on a stable limb, then open the Fascia because reperfused muscle swells."
+      }
+    },
+    "refs": ["Review: combined vascular and orthopedic extremity injury, temporary intravascular shunts and fasciotomy indications"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-037",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "diagnosis",
+    "topic": "Gustilo-Anderson classification of open fractures",
+    "difficulty": 2,
+    "tags": ["open-fracture", "orthopedic-trauma", "classification"],
+    "stem": "A 44-year-old woman is struck by a car while crossing the street. She has a comminuted fracture of the right tibial shaft with a 14-cm laceration over the anteromedial leg. Cefazolin is given in the emergency department within 30 minutes of arrival, and tetanus immunization is updated. In the operating room, after irrigation and debridement of devitalized muscle and skin, the periosteum is found to be stripped and 8 cm of tibia remains exposed; it cannot be covered with the remaining local soft tissue. The foot is warm with palpable pedal pulses, and the ankle-brachial index is 1.0.",
+    "lead": "Which of the following is the correct classification of this open fracture?",
+    "choices": [
+      { "id": "A", "text": "Type I" },
+      { "id": "B", "text": "Type II" },
+      { "id": "C", "text": "Type IIIA" },
+      { "id": "D", "text": "Type IIIB" },
+      { "id": "E", "text": "Type IIIC" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the Gustilo-Anderson types of open fracture, in particular the three subtypes of type III, which are separated by soft tissue coverage and arterial injury rather than by wound length.",
+      "correct": "A high-energy open fracture with a wound over 10 cm and extensive soft tissue damage is type III. The subtype depends on what is left after debridement: here the periosteum is stripped and bone remains exposed with too little local tissue to cover it, which defines type IIIB. These fractures need a rotational or free flap for coverage and carry a much higher rate of infection and nonunion than type IIIA. The classification is properly assigned in the operating room after debridement, not from the look of the wound in the emergency department.",
+      "distractors": {
+        "A": "Type I is a clean wound under 1 cm, usually a low-energy inside-out puncture by a bone spike, with minimal soft tissue injury.",
+        "B": "Type II is a wound of about 1 to 10 cm with moderate soft tissue damage and no extensive stripping, flaps or crush.",
+        "C": "Type IIIA has extensive soft tissue injury or a high-energy pattern (including segmental or heavily comminuted fractures), but the bone can still be covered with local soft tissue after debridement.",
+        "E": "Type IIIC is any open fracture with an arterial injury that requires repair, whatever the size of the wound. This patient has normal pulses and a normal ankle-brachial index."
+      },
+      "pearl": "Within type III: A is adequate cover, B is bare bone that needs a flap, C is a circulation injury that needs repair.",
+      "highYield": [
+        "Type I: under 1 cm, clean; type II: 1 to 10 cm, moderate soft tissue injury; type III: over 10 cm or high energy",
+        "IIIA: bone coverable with local tissue; IIIB: periosteal stripping and exposed bone needing a flap; IIIC: arterial injury needing repair",
+        "Farm injuries, heavy contamination, segmental fractures and high-velocity gunshot fractures are type III regardless of wound length",
+        "Early intravenous antibiotics are the intervention most clearly tied to a lower infection rate; give a first-generation cephalosporin as soon as possible",
+        "Traditional teaching: type III adds gram-negative coverage and farm or fecal contamination adds penicillin for clostridia; regimens vary by center",
+        "Final type is assigned after operative debridement"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Type III: A = Adequate cover, B = Bare bone, C = Circulation",
+        "meaning": "The three subtypes of a type III open fracture follow their letters. A: Adequate soft tissue covers the bone. B: Bare bone with stripped periosteum, so a flap is needed. C: Circulation is injured and the artery needs repair."
+      }
+    },
+    "refs": ["Review: open fracture classification, antibiotic selection and timing of debridement and coverage"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-038",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "management",
+    "topic": "Femoral shaft fractures in an unresuscitated polytrauma patient",
+    "difficulty": 3,
+    "tags": ["damage-control-orthopedics", "femur-fracture", "polytrauma"],
+    "stem": "A 27-year-old man is in the operating room 2 hours after a motorcycle crash. A splenectomy for a shattered spleen has just been completed and the abdomen is dry. He also has bilateral pulmonary contusions and closed, displaced fractures of both femoral shafts, which are in traction splints; both feet are warm with palpable pulses. He has received 8 units of red blood cells with plasma and platelets and is still being transfused. Temperature is 34.6 C (94.3 F), pulse is 124/min and blood pressure is 94/58 mm Hg. The ratio of arterial PO2 to inspired oxygen fraction is 180.",
+    "table": {
+      "caption": "Laboratory studies at the end of the laparotomy",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Arterial pH", "7.21"],
+        ["Base deficit", "10 mEq/L"],
+        ["Lactate", "6.1 mmol/L"],
+        ["INR", "1.8"],
+        ["Hemoglobin", "8.4 g/dL (84 g/L)"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate management of the femoral fractures?",
+    "choices": [
+      { "id": "A", "text": "External fixation now, intramedullary nailing after resuscitation" },
+      { "id": "B", "text": "Reamed intramedullary nailing of both femurs now" },
+      { "id": "C", "text": "Open reduction and plate fixation of both femurs now" },
+      { "id": "D", "text": "Skeletal traction for 2 weeks, then intramedullary nailing" },
+      { "id": "E", "text": "Bilateral hip spica casts without operative fixation" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the choice between early definitive fixation and damage-control orthopedics for long-bone fractures, which is decided by the patient's physiology rather than by the fracture.",
+      "correct": "Femoral shaft fractures should be stabilized early, because an unstable femur keeps bleeding, hurts, feeds marrow fat and inflammatory mediators into the circulation and keeps the patient flat in bed. In a patient who is warm, perfused and clotting, that means reamed intramedullary nailing within about the first day. This patient is the opposite: he is cold, acidotic, coagulopathic, still in shock and has contused lungs. Two nailing procedures would add hours of operating time and blood loss, and reaming pushes marrow contents into lungs that are already injured. External fixators can be placed quickly with almost no blood loss; they restore length, control fracture bleeding and pain, and allow him to be nursed upright in the intensive care unit. The fixators are exchanged for nails once temperature, lactate and clotting have normalized, usually within days and preferably before the pin sites become colonized.",
+      "distractors": {
+        "B": "Reamed nailing is the definitive treatment and the right first operation in a resuscitated patient. Done now, it is a long second hit of bleeding, cooling and marrow embolization in a patient with shock, coagulopathy and lung contusions.",
+        "C": "Plating needs wide exposure of both thighs and loses more blood than nailing. It is not the standard fixation for adult shaft fractures and is even less suitable in a coagulopathic patient.",
+        "D": "Prolonged traction leaves the fractures mobile and the patient supine, which raises the risk of pneumonia, respiratory failure, venous thromboembolism and pressure injury. Traction is a bridge of hours, not weeks.",
+        "E": "Spica casting is a treatment for femoral fractures in young children. It cannot hold adult femoral fractures and would block access to the abdomen and groins."
+      },
+      "pearl": "Fix the femur early in every patient; the patient's physiology decides whether that means a nail (resuscitated) or an external fixator (cold, acidotic, coagulopathic).",
+      "highYield": [
+        "Resuscitated patient with a femoral shaft fracture -> early reamed intramedullary nailing; fewer pulmonary complications and shorter stay than delayed fixation",
+        "Persistent shock, hypothermia, acidosis, coagulopathy or severe chest or head injury -> temporary external fixation, definitive nailing later",
+        "Convert the external fixator to a nail once lactate, temperature and clotting are normal, ideally within about 2 weeks to limit pin-site infection of the nail",
+        "A closed femoral shaft fracture can hide 1 to 1.5 L of blood in the thigh",
+        "Reaming and canal pressurization embolize marrow fat; fat embolism syndrome is hypoxemia, confusion and petechiae 1 to 3 days after a long-bone fracture",
+        "Traction splints are a temporary measure to reduce pain and bleeding, not a definitive treatment in adults"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Scaffolding in the storm, renovation in fair weather",
+        "meaning": "While the storm of shock, cold and coagulopathy is still blowing, put up scaffolding (external fixators) in minutes. The full renovation (intramedullary nails) waits for fair weather: a warm, perfused, clotting patient."
+      }
+    },
+    "refs": ["Review: timing of long-bone fixation in polytrauma, early definitive care versus damage-control orthopedics"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-039",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "applied-science",
+    "topic": "Nerve injury with supracondylar humerus fracture",
+    "difficulty": 2,
+    "tags": ["peripheral-nerve", "fracture", "anatomy"],
+    "stem": "A 6-year-old girl is brought to the emergency department after falling from playground climbing bars onto her outstretched left hand. The elbow is swollen and held in slight flexion. Radiographs show an extension-type supracondylar fracture of the humerus with posterior displacement of the distal fragment. The hand is warm and pink with a palpable radial pulse. When asked to make a circle with her thumb and index finger, she instead pinches the pads together with the thumb interphalangeal joint and the index distal interphalangeal joint held straight. She can extend the wrist and fingers and spread the fingers. Sensation to light touch is intact over the entire hand.",
+    "lead": "Which of the following nerves is most likely injured?",
+    "choices": [
+      { "id": "A", "text": "Anterior interosseous nerve" },
+      { "id": "B", "text": "Axillary nerve" },
+      { "id": "C", "text": "Musculocutaneous nerve" },
+      { "id": "D", "text": "Posterior interosseous nerve" },
+      { "id": "E", "text": "Ulnar nerve" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the nerve most often injured in an extension-type supracondylar humerus fracture and how to recognize a pure motor anterior interosseous palsy at the bedside.",
+      "correct": "The anterior interosseous nerve is a motor branch of the median nerve that supplies the flexor pollicis longus, the flexor digitorum profundus to the index and middle fingers and the pronator quadratus. It has no cutaneous territory. Loss of flexion at the thumb interphalangeal joint and the index distal interphalangeal joint, with normal sensation, is therefore its signature: the child cannot form a round circle with thumb and index finger. It is the nerve most often injured in extension-type supracondylar fractures, where the proximal fragment is driven anteriorly into the median nerve and brachial artery. Most of these are neurapraxias that recover over weeks to months.",
+      "distractors": {
+        "B": "The axillary nerve is injured with anterior shoulder dislocation or surgical neck fractures of the humerus, causing deltoid weakness and numbness over the lateral shoulder.",
+        "C": "The musculocutaneous nerve supplies the elbow flexors and sensation to the lateral forearm. It is rarely injured by fractures and would not affect thumb or finger flexion.",
+        "D": "The posterior interosseous nerve is the motor branch of the radial nerve to the finger and thumb extensors, classically injured with radial head dislocation as in a Monteggia fracture. Her finger extension is intact.",
+        "E": "The ulnar nerve is at risk in flexion-type supracondylar fractures and from a medially placed pin. Injury causes weak finger abduction and numbness of the little finger; she can spread her fingers and sensation is normal."
+      },
+      "pearl": "A child with a supracondylar fracture who cannot make a round circle with thumb and index finger, and has normal sensation, has an anterior interosseous nerve palsy.",
+      "highYield": [
+        "Extension-type supracondylar fracture -> anterior interosseous nerve (median) most often; brachial artery also at risk",
+        "Anterior interosseous nerve: flexor pollicis longus, flexor digitorum profundus to index and middle fingers, pronator quadratus; no skin sensation",
+        "Mid-shaft humerus fracture -> radial nerve in the spiral groove -> wrist drop",
+        "Surgical neck of humerus or anterior shoulder dislocation -> axillary nerve",
+        "Fibular neck fracture -> common peroneal nerve -> foot drop; medial epicondyle fracture -> ulnar nerve",
+        "Pink, perfused hand without a pulse after reduction is usually observed; a white, cold hand needs exploration"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The round O collapses into a flat teardrop",
+        "meaning": "Ask for a circle with thumb and index finger. With an anterior interosseous palsy the two end joints cannot bend, so the round O flattens into a pinched teardrop. The skin still feels normal because this nerve carries no cutaneous sensation."
+      }
+    },
+    "refs": ["Review: nerve injuries associated with specific fractures and dislocations of the upper and lower limb"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-040",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "management",
+    "topic": "Multiple rib fractures in an older adult: failing analgesia",
+    "difficulty": 1,
+    "tags": ["geriatric-trauma", "rib-fractures", "regional-analgesia"],
+    "stem": "An 81-year-old woman is on hospital day 2 after falling down three steps. CT scan showed fractures of the right fourth through eighth ribs without flail segment, pneumothorax, hemothorax or spinal fracture. She has hypertension and stage 3 chronic kidney disease and takes amlodipine; she takes no antiplatelet or anticoagulant drugs. She is receiving scheduled acetaminophen, lidocaine patches and patient-controlled intravenous hydromorphone. She rates her pain as 8 of 10 with each breath, is drowsy but arousable and has a weak cough. Incentive spirometry volume has fallen from 1,250 mL on admission to 500 mL, and she now needs 5 L/min of oxygen to keep a saturation of 91%. Pulse is 92/min and blood pressure is 148/82 mm Hg.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Platelet count", "212,000/mm3"],
+        ["INR", "1.0"],
+        ["Creatinine", "1.5 mg/dL (133 micromol/L)"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in pain management?",
+    "choices": [
+      { "id": "A", "text": "Add a continuous basal infusion to the hydromorphone pump" },
+      { "id": "B", "text": "Thoracic epidural catheter with local anesthetic infusion" },
+      { "id": "C", "text": "Scheduled intravenous ketorolac" },
+      { "id": "D", "text": "Circumferential elastic chest binder" },
+      { "id": "E", "text": "Oral extended-release oxycodone" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests escalation to regional analgesia when systemic analgesia is failing in an older adult with multiple rib fractures, before splinting leads to pneumonia and respiratory failure.",
+      "correct": "Rib fractures kill older adults through pain: shallow breaths and a suppressed cough lead to atelectasis, retained secretions, pneumonia and respiratory failure, and the risk climbs with age and with each additional broken rib. This patient is failing multimodal systemic therapy in both directions at once. Her pain is uncontrolled and her spirometry volumes are falling, yet the opioid is already making her drowsy. Regional analgesia breaks that trade-off by blocking the fractured segments without sedation or respiratory depression, so she can breathe deeply and cough. A thoracic epidural infusion is the classic choice for multiple unilateral or bilateral fractures, and she has no contraindication: clotting is normal, she takes no antithrombotic drugs, the spine is intact and she is not hypotensive. A paravertebral catheter or a fascial plane block gives similar relief on one side and is the alternative when an epidural is unsafe.",
+      "distractors": {
+        "A": "A basal opioid infusion in an opioid-naive 81-year-old with reduced renal clearance deepens sedation and hypoventilation, the same problems that are developing now, and still treats movement pain poorly.",
+        "C": "Nonsteroidal drugs are useful components of multimodal rib fracture analgesia in patients with normal kidneys. With a creatinine of 1.5 mg/dL in an 81-year-old with chronic kidney disease, ketorolac risks acute kidney injury and bleeding.",
+        "D": "Binding or strapping the chest reduces pain by restricting chest wall motion, which lowers tidal volume and promotes atelectasis and pneumonia. It is no longer used.",
+        "E": "A long-acting oral opioid has the same sedating and respiratory depressant effects as the pump, with slower titration and accumulation in renal impairment and old age."
+      },
+      "pearl": "Older adult with several rib fractures, uncontrolled pain and falling spirometry volumes: move to regional analgesia early rather than adding more opioid.",
+      "highYield": [
+        "Rib fractures in older adults: pneumonia and mortality rise with age and with each additional fracture; admit to a monitored bed with a low threshold",
+        "First line is multimodal: scheduled acetaminophen, a nonsteroidal drug if kidneys and bleeding risk allow, topical lidocaine, small opioid doses, incentive spirometry and early mobilization",
+        "Failure of systemic analgesia or a falling vital capacity -> thoracic epidural or paravertebral catheter",
+        "Epidural contraindications: coagulopathy or recent anticoagulant dose, unstable spinal fracture, hypovolemia or shock, infection at the site; time heparin prophylaxis around placement and removal",
+        "Epidural local anesthetic causes sympathetic block: hypotension and urinary retention",
+        "Chest binders are obsolete; operative rib fixation is considered mainly for flail chest with respiratory failure"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Numb the ribs, not the brain",
+        "meaning": "Opioids quiet the pain by dulling the brain, and the breathing goes with it. A regional block numbs only the broken ribs, so the older patient stays awake, breathes deeply and coughs."
+      }
+    },
+    "refs": ["Review: analgesia for multiple rib fractures in older adults, multimodal therapy and regional techniques"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-041",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "management",
+    "topic": "Pediatric hemorrhagic shock: resuscitation after first bolus",
+    "difficulty": 2,
+    "tags": ["pediatric-trauma", "hemorrhagic-shock", "resuscitation"],
+    "stem": "A 5-year-old boy who weighs 20 kg is brought to the trauma bay after a car crash in which he was a rear-seat passenger wearing only a lap belt. He is drowsy but answers questions. Pulse is 158/min, blood pressure is 88/54 mm Hg and respirations are 30/min. The extremities are cool and mottled with a capillary refill of 4 seconds. There is a band of bruising across the lower abdomen, which is distended and tender. Focused ultrasonography shows free fluid in the hepatorenal recess and pelvis. Two peripheral intravenous lines are placed and 400 mL of warmed isotonic crystalloid is given. Ten minutes later pulse is 154/min and blood pressure is 84/50 mm Hg, and perfusion is unchanged.",
+    "lead": "Which of the following is the most appropriate next step in resuscitation?",
+    "choices": [
+      { "id": "A", "text": "Two more 20 mL/kg crystalloid boluses, then reassessment" },
+      { "id": "B", "text": "Packed red blood cells, 10 mL/kg, with early plasma and platelets" },
+      { "id": "C", "text": "Norepinephrine infusion titrated to blood pressure" },
+      { "id": "D", "text": "5% albumin, 20 mL/kg" },
+      { "id": "E", "text": "Maintenance fluids and CT scan of the abdomen and pelvis" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests recognition of compensated shock in a child with a near-normal blood pressure, and the move to weight-based blood transfusion when one crystalloid bolus fails.",
+      "correct": "Children hold their systolic pressure by intense vasoconstriction and tachycardia until a large share of blood volume is gone, so tachycardia, cool mottled skin, delayed capillary refill and a dull sensorium are the signs of shock; hypotension is late and ominous. This boy has an obvious source of bleeding and did not respond to a 20 mL/kg bolus. The next step is blood: packed red cells at about 10 mL/kg (200 mL here; trauma courses quote 10 to 20 mL/kg), with plasma and platelets in balanced ratios if bleeding continues, while the surgeon prepares for laparotomy. A child who stays unstable despite transfusion with free abdominal fluid needs an operation, not a scanner.",
+      "distractors": {
+        "A": "Repeated crystalloid boluses in a bleeding child dilute clotting factors and hemoglobin, worsen hypothermia and acidosis and delay blood. Current trauma teaching limits crystalloid and moves to blood products early.",
+        "C": "Vasopressors raise the number on the monitor while the child continues to bleed and the gut and kidneys are further underperfused. The treatment of hemorrhagic shock is volume with blood and control of the source.",
+        "D": "Albumin expands plasma volume but carries no oxygen and no clotting factors; it offers nothing over crystalloid in hemorrhage.",
+        "E": "CT scanning is for the hemodynamically normal child, in whom most solid organ injuries are then managed without operation. A child in ongoing shock should not leave the resuscitation area for imaging."
+      },
+      "pearl": "In a child, tachycardia and poor skin perfusion are shock; a normal blood pressure is not reassurance. One 20 mL/kg bolus, then blood at 10 mL/kg.",
+      "highYield": [
+        "Child's blood volume is about 80 mL/kg; hypotension appears late, after a large loss",
+        "Lowest acceptable systolic pressure from age 1 to 10 years: about 70 mm Hg plus twice the age in years",
+        "Bolus dosing: isotonic crystalloid 20 mL/kg; packed red cells 10 mL/kg",
+        "Target urine output: about 2 mL/kg/h in infants, 1 mL/kg/h in children, 0.5 mL/kg/h in adolescents",
+        "No intravenous access after brief attempts -> intraosseous line in the proximal tibia, avoiding a fractured limb",
+        "Lap-belt bruise in a child -> think small bowel or mesenteric injury and a flexion-distraction (Chance) fracture of the lumbar spine"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "20, then 10: clear once, then red",
+        "meaning": "The pediatric trauma fluid rule in two numbers: 20 mL/kg of clear crystalloid once, and if the child is still in shock, 10 mL/kg of red cells. Do not keep pouring clear fluid into a bleeding child."
+      }
+    },
+    "refs": ["Review: pediatric trauma resuscitation, signs of compensated shock and weight-based fluid and blood dosing"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-042",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "applied-science",
+    "topic": "Epidural hematoma: source of bleeding",
+    "difficulty": 1,
+    "tags": ["head-injury", "epidural-hematoma", "anatomy"],
+    "stem": "A 27-year-old woman is struck on the right side of the head by the swinging boom of a sailboat. She is unresponsive for about 30 seconds, then recovers and helps bring the boat back to the dock. Ninety minutes later her crewmates bring her to the emergency department because she has vomited twice and become difficult to rouse. Pulse is 54/min and blood pressure is 168/92 mm Hg. She opens her eyes only to pain; the right pupil is 6 mm and nonreactive, and the left is 3 mm and reactive. CT scan of the head shows a fracture of the squamous part of the right temporal bone and an underlying biconvex, hyperdense extra-axial collection that stops at the coronal suture, with 8 mm of midline shift.",
+    "lead": "Injury to which of the following vessels is the most likely source of this collection?",
+    "choices": [
+      { "id": "A", "text": "Bridging cortical veins" },
+      { "id": "B", "text": "Lenticulostriate arteries" },
+      { "id": "C", "text": "Middle meningeal artery" },
+      { "id": "D", "text": "Superior sagittal sinus" },
+      { "id": "E", "text": "Vertebral artery" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the anatomy behind an epidural hematoma: arterial bleeding between skull and dura from the middle meningeal artery after a temporal bone fracture, and why the clot is lens-shaped.",
+      "correct": "The middle meningeal artery, a branch of the maxillary artery, enters the skull through the foramen spinosum and runs in a groove on the inner surface of the thin temporal bone near the pterion. A fracture here tears it, and arterial pressure strips the dura off the inner table. Because the dura is firmly attached at the sutures, the clot cannot spread past them and bulges inward as a biconvex lens. The brief loss of consciousness, a lucid interval and then rapid decline with an ipsilateral dilated pupil (uncal compression of the oculomotor nerve) and a Cushing response complete the picture. Treatment is emergency craniotomy and evacuation.",
+      "distractors": {
+        "A": "Torn bridging veins bleed into the subdural space, giving a crescent that follows the hemisphere and crosses suture lines but not the falx. This is typical of older or alcoholic patients with brain atrophy and usually comes with more underlying brain injury.",
+        "B": "Lenticulostriate arteries rupture in hypertensive hemorrhage, producing a clot within the basal ganglia rather than an extra-axial collection under a fracture.",
+        "D": "A sagittal sinus tear can cause a venous epidural hematoma at the vertex, usually under a fracture crossing the midline. It would not lie under the squamous temporal bone.",
+        "E": "Vertebral artery injury follows cervical spine fractures or neck rotation and presents with posterior circulation stroke, not a supratentorial extra-axial hematoma."
+      },
+      "pearl": "Lens under a temporal fracture, stopped by sutures: middle meningeal artery. Crescent that crosses sutures: bridging veins.",
+      "highYield": [
+        "Epidural: middle meningeal artery, biconvex, does not cross sutures, lucid interval, usually little underlying brain injury",
+        "Subdural: bridging veins, crescent, crosses sutures but not the falx; worse prognosis because of the associated brain injury",
+        "Middle meningeal artery: branch of the maxillary artery, enters through the foramen spinosum, exposed at the pterion",
+        "Uncal herniation: ipsilateral dilated pupil from oculomotor nerve compression, usually contralateral hemiparesis",
+        "Cushing response (hypertension, bradycardia, irregular breathing) signals critically raised intracranial pressure"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Lens is pinned by sutures; crescent runs free",
+        "meaning": "An epidural clot lies outside the dura, which is pinned to the skull at every suture, so it stays put and swells into a lens. A subdural clot lies under the dura, where nothing pins it, so it spreads as a thin crescent over the whole hemisphere."
+      }
+    },
+    "refs": ["Review: epidural versus subdural hematoma, vascular anatomy, CT appearance and herniation signs"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-043",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "applied-science",
+    "topic": "Anterior cord syndrome: spared tract",
+    "difficulty": 2,
+    "tags": ["spinal-cord-injury", "neuroanatomy", "incomplete-cord-syndrome"],
+    "stem": "A 45-year-old man dives into the shallow end of a swimming pool and strikes the top of his head on the bottom. He is pulled out awake and breathing. In the emergency department he cannot move his legs and has only weak shoulder shrug and elbow flexion. Below the level of the shoulders he cannot distinguish sharp from dull or warm from cold. He correctly reports the direction of passive movement of his great toes and feels a vibrating tuning fork at both ankles. CT scan shows a burst fracture of the C5 vertebral body with a bone fragment retropulsed into the front of the spinal canal.",
+    "lead": "Sparing of which of the following structures best explains the sensory functions that are preserved in this patient?",
+    "choices": [
+      { "id": "A", "text": "Anterior corticospinal tracts" },
+      { "id": "B", "text": "Anterior horn gray matter" },
+      { "id": "C", "text": "Lateral corticospinal tracts" },
+      { "id": "D", "text": "Lateral spinothalamic tracts" },
+      { "id": "E", "text": "Posterior columns" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the anatomy of anterior cord syndrome: loss of motor function and of pain and temperature sensation, with preserved proprioception and vibration carried in the posterior columns.",
+      "correct": "A flexion or axial load injury that pushes bone or disc into the front of the canal damages the anterior two-thirds of the cord, the territory of the anterior spinal artery. That region holds the corticospinal tracts (paralysis) and the spinothalamic tracts (loss of pain and temperature). The posterior columns (fasciculus gracilis and fasciculus cuneatus) lie at the back of the cord, are supplied by the paired posterior spinal arteries and carry joint position sense, vibration and fine touch, which is why those are intact here. The same pattern follows anterior spinal artery ischemia, for example after thoracoabdominal aortic repair. It has the worst outlook for motor recovery of the incomplete cord syndromes.",
+      "distractors": {
+        "A": "The anterior corticospinal tracts carry uncrossed motor fibers to axial muscles. They lie within the injured anterior cord and carry no sensory information.",
+        "B": "Anterior horn cells are lower motor neurons. Their loss explains flaccid weakness at the level of the injury, not preserved sensation below it.",
+        "C": "The lateral corticospinal tracts are the main descending motor pathway. Their injury produces the paralysis below the lesion seen in this patient.",
+        "D": "The lateral spinothalamic tracts carry pain and temperature from the opposite side of the body. They are damaged here, which is why he cannot tell sharp from dull."
+      },
+      "pearl": "Anterior cord syndrome takes movement and pain and temperature and leaves position and vibration: the back of the cord has its own blood supply.",
+      "highYield": [
+        "Anterior cord: paralysis plus loss of pain and temperature; proprioception and vibration intact; worst motor prognosis",
+        "Anterior spinal artery supplies the anterior two-thirds of the cord; two posterior spinal arteries supply the posterior columns",
+        "Causes: flexion or burst fracture with retropulsed bone or disc, and aortic surgery with loss of radicular supply (artery of Adamkiewicz, usually T9 to T12, more often left)",
+        "Brown-Sequard (hemisection): same-side motor and proprioception loss, opposite-side pain and temperature loss; best prognosis",
+        "Posterior cord syndrome is rare: position and vibration lost with strength preserved"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A house flooded from the front door",
+        "meaning": "Picture the cord as a house flooded from the front: the front rooms (motor tracts and pain and temperature tracts) are ruined, but the back room on its own water line (posterior columns, posterior spinal arteries) stays dry, so position and vibration sense survive."
+      }
+    },
+    "refs": ["Review: incomplete spinal cord syndromes, tract anatomy and spinal cord blood supply"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-044",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "diagnosis",
+    "topic": "Cervical spine clearance with a normal CT and neurologic symptoms",
+    "difficulty": 2,
+    "tags": ["cervical-spine", "imaging", "spine-clearance"],
+    "stem": "A 34-year-old man is brought to the emergency department in a rigid cervical collar after a rollover car crash. He is alert, with a Glasgow Coma Scale score of 15, and has not used alcohol or drugs. Vital signs are normal. He reports neck pain and tingling in both hands. There is tenderness over the spinous processes of C5 and C6. Grip strength is 4/5 bilaterally, and pinprick sensation is reduced over the thumbs and index fingers; the lower extremities are normal. CT scan of the cervical spine with sagittal and coronal reconstructions shows no fracture, malalignment or prevertebral swelling. He has no other injuries.",
+    "lead": "Which of the following is the most appropriate next step in evaluation of the cervical spine?",
+    "choices": [
+      { "id": "A", "text": "Collar removal and outpatient follow-up" },
+      { "id": "B", "text": "CT angiography of the neck" },
+      { "id": "C", "text": "Flexion-extension radiographs" },
+      { "id": "D", "text": "Magnetic resonance imaging of the cervical spine" },
+      { "id": "E", "text": "Three-view cervical spine radiographs" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the limits of CT in clearing the cervical spine: a neurologic deficit referable to the cervical cord or roots requires MRI even when the CT is normal.",
+      "correct": "CT is excellent for bone but can miss the injuries that produce deficits without a fracture: disc herniation, ligamentous disruption, epidural hematoma and cord contusion. This patient has midline tenderness and objective deficits in the C6 distribution with weak grip, so his spine cannot be cleared clinically or by CT. The collar stays on and MRI is obtained to look at the cord, discs and ligaments. A cord injury with normal radiographs and CT is well recognized in children with lax ligaments and in adults with pre-existing canal narrowing.",
+      "distractors": {
+        "A": "Clinical clearance without imaging requires an alert, sober patient with no midline tenderness, no neurologic deficit and no distracting injury. He fails two of these, and a normal CT does not override a deficit.",
+        "B": "CT angiography of the neck screens for blunt carotid or vertebral artery injury, prompted by findings such as fractures through the transverse foramen, C1 to C3 fractures, subluxation or an unexplained lateralizing deficit. It does not image the cord or ligaments.",
+        "C": "Flexion-extension films are often inadequate in the acute setting because of muscle spasm, and moving the neck of a patient with a neurologic deficit is unsafe. MRI has replaced them.",
+        "E": "Plain radiographs are less sensitive than the CT he has already had and add nothing."
+      },
+      "pearl": "A normal cervical CT clears the bones, not the cord. Any neurologic deficit keeps the collar on and sends the patient to MRI.",
+      "highYield": [
+        "Clinical clearance without imaging: alert, not intoxicated, no midline tenderness, no focal deficit, no painful distracting injury",
+        "Fails clinical criteria -> CT of the cervical spine, not plain films",
+        "Neurologic deficit with a normal CT -> keep the collar, obtain MRI",
+        "Obtunded adult with a normal high-quality CT: many trauma guidelines (for example EAST 2015) allow collar removal on the CT alone",
+        "Neurogenic shock (hypotension with bradycardia, warm skin) follows cord injury above about T6; exclude bleeding first"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "CT sees the cage, MRI sees the cable",
+        "meaning": "The bony spine is the cage and the spinal cord is the cable inside it. CT shows a broken cage. When the cable is malfunctioning (weakness, numbness) and the cage looks intact, only MRI shows the cable, its discs and its ligaments."
+      }
+    },
+    "refs": ["Review: cervical spine clearance criteria, role of CT and MRI, and blunt cerebrovascular injury screening"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-045",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "management",
+    "topic": "Tranexamic acid: time window after injury",
+    "difficulty": 3,
+    "tags": ["tranexamic-acid", "hemorrhagic-shock", "fibrinolysis"],
+    "stem": "A 36-year-old man is transferred to a trauma center from a rural clinic after a tractor rolled over his pelvis. The transfer record gives the time of injury as 4 hours 40 minutes before arrival; weather delayed the helicopter. He received 2 L of crystalloid and a pelvic binder before transfer and no other medications. On arrival pulse is 128/min and blood pressure is 86/50 mm Hg. Pelvic radiograph shows a vertical shear fracture, and focused abdominal ultrasonography shows no free fluid. The massive transfusion protocol is activated and angiography is being arranged. The resident asks whether tranexamic acid should be given.",
+    "lead": "Which of the following is the most appropriate use of tranexamic acid in this patient?",
+    "choices": [
+      { "id": "A", "text": "Give 1 g over 10 minutes now, then 1 g over 8 hours" },
+      { "id": "B", "text": "Give 1 g over 10 minutes now, with no infusion" },
+      { "id": "C", "text": "Give 2 g as a single bolus now" },
+      { "id": "D", "text": "Give 1 g after angiographic control of bleeding" },
+      { "id": "E", "text": "Do not give it; more than 3 hours have passed since injury" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the time window for empiric tranexamic acid in bleeding trauma patients: benefit within 3 hours of injury, greatest in the first hour, and no benefit with possible harm after 3 hours.",
+      "correct": "Tranexamic acid is a lysine analog that occupies the lysine-binding sites on plasminogen, so plasminogen cannot bind fibrin and be activated to plasmin. Early after injury, shock releases tissue plasminogen activator and fibrinolysis is excessive; blocking it saves lives. In the large randomized CRASH-2 trial (2010, with a timing analysis in 2011), treatment within 1 hour gave the largest fall in death from bleeding, treatment between 1 and 3 hours still helped, and treatment started after 3 hours was associated with more deaths from bleeding. Later after injury many patients have shifted to fibrinolysis shutdown, where an antifibrinolytic can add nothing. At nearly 5 hours, the drug is withheld and resuscitation and hemorrhage control proceed.",
+      "distractors": {
+        "A": "This is the standard regimen (1 g over 10 minutes, then 1 g over 8 hours) and would be right if he had arrived within 3 hours of injury with significant bleeding or at risk of it.",
+        "B": "Dropping the infusion does not fix the problem, which is the time since injury, not the dose.",
+        "C": "A single 2 g dose has been used before hospital arrival, but again only within the early window. A larger dose late after injury does not restore the benefit and raises the risk of seizures.",
+        "D": "Waiting until after hemorrhage control makes the delay longer still. The drug works by protecting early clot, so if it is used it is given as soon as possible, not after the bleeding has been stopped."
+      },
+      "pearl": "Tranexamic acid in trauma is a drug of the first 3 hours: the sooner the better, and past 3 hours do not start it.",
+      "highYield": [
+        "Tranexamic acid: lysine analog; blocks plasminogen binding to fibrin, so less plasmin and less clot breakdown",
+        "Trauma dosing: 1 g over 10 minutes, then 1 g over 8 hours, started within 3 hours of injury",
+        "Benefit is greatest in the first hour and falls with each delay; started after 3 hours, deaths from bleeding rose (CRASH-2)",
+        "Adverse effects: seizures at high doses; reduce the dose in renal failure; avoid in bleeding from the upper urinary tract (clot obstruction)",
+        "Aminocaproic acid works the same way and is less potent"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "1 gram, 1 gram, and never after hour 3",
+        "meaning": "One gram as a bolus, one gram over 8 hours, and the first dose must start within 3 hours of the injury itself (not of hospital arrival). Count from the injury time on the transfer sheet."
+      }
+    },
+    "refs": ["Review: tranexamic acid mechanism, dosing and timing in traumatic hemorrhage"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-046",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "management",
+    "topic": "High-voltage electrical injury with pigmented urine",
+    "difficulty": 1,
+    "tags": ["electrical-injury", "rhabdomyolysis", "burn-resuscitation"],
+    "stem": "A 29-year-old utility lineman who weighs 80 kg is brought to the emergency department 1 hour after his right hand touched a 7,200-volt line. He was thrown from a ladder but has no fractures on imaging. There is a charred, depressed 3-cm wound on the right palm and a 4-cm wound on the sole of the left foot; total skin involvement is about 3% of body surface. Lactated Ringer solution has been running at 125 mL/h. Pulse is 108/min and blood pressure is 126/78 mm Hg. The right forearm is soft, with intact sensation and painless passive finger extension. Electrocardiogram shows sinus tachycardia. The bladder catheter has drained 20 mL of dark red-brown urine over the past hour; dipstick is strongly positive for blood, and microscopy shows no red cells. Serum creatine kinase is 31,000 U/L.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Continue fluids at the current rate, based on the size of the skin burn" },
+      { "id": "B", "text": "Increase the lactated Ringer rate and titrate to a higher urine output target" },
+      { "id": "C", "text": "Give intravenous furosemide to increase urine flow" },
+      { "id": "D", "text": "Begin urgent hemodialysis to remove the pigment" },
+      { "id": "E", "text": "Perform right forearm fasciotomy and carpal tunnel release now" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests fluid management in high-voltage electrical injury: the skin wounds underestimate deep muscle necrosis, and pigmented urine calls for a higher urine output target than a thermal burn.",
+      "correct": "Current follows low-resistance tissue and bone heats the muscle around it, so a high-voltage injury (1,000 volts or more) destroys deep muscle under small contact wounds. Dark urine that is dipstick-positive for blood without red cells is myoglobin, confirmed here by the creatine kinase. Myoglobin precipitates in the tubules and is directly toxic, particularly in concentrated acidic urine. Surface-area formulas do not apply: fluid is increased until urine output is roughly 1 to 1.5 mL/kg/h (about 75 to 100 mL/h in an adult; burn and trauma courses differ slightly on the exact figure) and kept there until the urine clears. He also needs cardiac monitoring and repeated compartment checks.",
+      "distractors": {
+        "A": "A formula based on 3% skin involvement gives far too little fluid, because the real injury is the hidden muscle. The usual thermal burn target of 0.5 mL/kg/h is also too low when pigment is present.",
+        "C": "A loop diuretic produces urine by depleting an already underfilled circulation and makes urine output useless as a guide. Volume comes first; mannitol or bicarbonate are unproven adjuncts considered only after adequate fluid.",
+        "D": "Myoglobin is cleared poorly by dialysis. Dialysis is for established renal failure with the usual indications (hyperkalemia, acidosis, volume overload), not for prevention.",
+        "E": "Fasciotomy and carpal tunnel release are indicated for a tense compartment, pain on passive stretch, progressive nerve deficit or vascular compromise. His forearm is soft with a normal examination, so it is re-examined frequently."
+      },
+      "pearl": "In electrical injury the skin lies about the depth. Dark urine means push fluid to about twice the usual urine output target until it runs clear.",
+      "highYield": [
+        "High voltage is 1,000 volts or more: deep muscle necrosis under small entry and exit wounds",
+        "Pigmented urine -> crystalloid to a urine output of about 1 to 1.5 mL/kg/h (75 to 100 mL/h in adults) until it clears; surface-area formulas underestimate needs",
+        "Electrocardiogram on arrival for every electrical injury; continuous monitoring for high voltage, arrhythmia, loss of consciousness or an abnormal tracing",
+        "Compartment syndrome is common: fasciotomy, not escharotomy alone, because the swelling is under the fascia",
+        "Associated injuries: fractures and posterior shoulder dislocation from tetanic contraction or falls, delayed cataracts, spinal cord and peripheral nerve deficits",
+        "Child biting a cord: delayed labial artery bleeding when the eschar separates in 1 to 2 weeks"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "An iceberg: small tip on the skin, dark water in the bag",
+        "meaning": "The contact wound is the tip of an iceberg of dead muscle. The cola-colored urine in the catheter bag is the warning that the bulk lies below, and the answer is to flush the kidneys with fluid until the bag runs clear."
+      }
+    },
+    "refs": ["Review: electrical injury, myoglobinuria, cardiac monitoring and indications for fasciotomy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-047",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "operative",
+    "topic": "Timing of excision for deep burns",
+    "difficulty": 1,
+    "tags": ["burn-excision", "skin-graft", "burn-wound-infection"],
+    "stem": "A 30-year-old man is on hospital day 2 after a house fire. He has full-thickness burns of the anterior trunk and both legs totaling 30% of body surface; the wounds are leathery, white to brown, dry and insensate. There was no inhalation injury. Fluid resuscitation is complete, urine output is 60 mL/h and he requires no vasopressors. Temperature is 37.9 C (100.2 F) and pulse is 104/min. The wounds are being dressed with a topical antimicrobial. His back, arms and scalp are unburned and available as donor sites.",
+    "lead": "Which of the following is the most appropriate plan for his burn wounds?",
+    "choices": [
+      { "id": "A", "text": "Daily topical dressings until the eschar separates, then grafting of granulation tissue" },
+      { "id": "B", "text": "Intravenous broad-spectrum antibiotics, with excision deferred for 2 weeks" },
+      { "id": "C", "text": "Staged excision and split-thickness autografting beginning within the next few days" },
+      { "id": "D", "text": "Bedside enzymatic debridement, with grafting only if the wounds fail to heal in 6 weeks" },
+      { "id": "E", "text": "Negative pressure wound therapy over the intact eschar for 3 weeks" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the principle that deep burns are excised and grafted early, once the patient is resuscitated, rather than waiting for the eschar to separate.",
+      "correct": "Full-thickness burns have no epidermal elements left to regrow, so they can only close by contraction or by grafting. The eschar is dead, avascular protein: it cannot be reached by systemic antibiotics, becomes heavily colonized within days and drives both invasive infection and the hypermetabolic and inflammatory response. Removing it in the first days after resuscitation and closing the wound with split-thickness autograft lowers the rate of burn wound sepsis, shortens the hospital stay and improves survival and function. Large burns are excised in stages to limit blood loss and hypothermia, with allograft or a skin substitute as temporary cover where donor skin runs short.",
+      "distractors": {
+        "A": "Waiting for bacterial enzymes to separate the eschar over 2 to 3 weeks was the practice before early excision. It leaves the patient with an infected open wound for weeks and produces more sepsis and worse scars.",
+        "B": "Prophylactic systemic antibiotics do not penetrate avascular eschar, do not prevent burn wound infection and select resistant organisms. They are reserved for proven infection or the perioperative period.",
+        "D": "A full-thickness burn will not heal in 6 weeks at any size beyond a few centimeters. Burns that are not expected to heal within about 3 weeks should be excised and grafted to avoid hypertrophic scar and contracture.",
+        "E": "Negative pressure therapy can help secure a graft or prepare a wound bed, but it does nothing for intact eschar and delays the definitive operation."
+      },
+      "pearl": "Dead skin is the disease. Once resuscitated, a patient with deep burns gets early excision and grafting, not weeks of dressings.",
+      "highYield": [
+        "Full-thickness and deep partial-thickness burns -> early excision and autografting in the first days after resuscitation",
+        "Burns not expected to heal within about 3 weeks scar badly and should be grafted",
+        "Signs of invasive burn wound infection: black or violaceous discoloration, conversion of partial to full thickness, early eschar separation, sepsis",
+        "Diagnosis of invasive infection: wound biopsy showing organisms in viable tissue; treatment is urgent excision plus systemic antibiotics",
+        "Meshed split-thickness graft covers more area; sheet grafts for face and hands; grafts fail from hematoma or seroma, shear and infection",
+        "Tangential excision bleeds heavily: stage large burns and limit blood loss with tourniquets and dilute epinephrine"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Eschar is a lease for bacteria: evict early",
+        "meaning": "Eschar is dead tissue with no blood supply, so antibiotics cannot enter and bacteria move in rent-free. The cure is eviction: cut the eschar away in the first days and close the door behind it with a skin graft."
+      }
+    },
+    "refs": ["Review: early burn excision and grafting, burn wound infection and skin graft principles"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-048",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "complications",
+    "topic": "Invasive burn wound infection",
+    "difficulty": 2,
+    "tags": ["burn-wound-infection", "burn-sepsis", "pseudomonas"],
+    "stem": "A 44-year-old man is on hospital day 9 after flame burns to 35% of his body surface. The full-thickness burns of his chest and arms were excised and grafted on day 3; deep partial-thickness burns of both thighs have been dressed twice daily with silver sulfadiazine while awaiting a second operation. Over the past 12 hours he has become confused and has stopped tolerating tube feeds, and he now needs an insulin infusion. Temperature is 35.7 C (96.3 F), pulse is 128/min and blood pressure is 88/50 mm Hg after a 2-L crystalloid bolus. The thigh wounds, previously pink and moist, are now dry with black and violaceous patches, green exudate and a sweet odor; the eschar is lifting at the edges, and the unburned skin around them is swollen and red. Blood cultures and a wound biopsy are sent, and broad-spectrum intravenous antibiotics are started.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Day 8", "Day 9"],
+      "rows": [
+        ["Leukocyte count", "11,400/mm3", "3,100/mm3"],
+        ["Platelet count", "246,000/mm3", "88,000/mm3"],
+        ["Glucose", "132 mg/dL (7.3 mmol/L)", "286 mg/dL (15.9 mmol/L)"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate additional management?",
+    "choices": [
+      { "id": "A", "text": "Collagenase ointment for enzymatic debridement" },
+      { "id": "B", "text": "Hyperbaric oxygen therapy" },
+      { "id": "C", "text": "Negative-pressure wound therapy over the eschar" },
+      { "id": "D", "text": "Urgent operative excision to viable tissue" },
+      { "id": "E", "text": "Surface swab cultures with continued current dressings" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests recognition of invasive burn wound infection and its treatment: systemic antibiotics plus urgent surgical excision of the infected burn.",
+      "correct": "A burn that changes colour to black or violet, converts from partial to full thickness, separates its eschar early and inflames the surrounding unburned skin has been invaded, and the systemic picture confirms it: hypothermia, new glucose intolerance, feeding intolerance, confusion, falling leukocyte and platelet counts and hypotension. Green pigment and a sweet odor point to Pseudomonas aeruginosa, the classic gram-negative invader after the first week. Eschar is avascular, so intravenous antibiotics reach the infected tissue poorly; the mass of dead, heavily colonized tissue has to be removed. Treatment is antibiotics that cover Pseudomonas and resistant staphylococci together with prompt excision down to bleeding, viable tissue, followed by temporary or definitive coverage. The biopsy, showing organisms in viable tissue beneath the eschar, confirms the diagnosis but does not delay the operation in a septic patient.",
+      "distractors": {
+        "A": "Enzymatic debridement works over days and suits small burns in stable patients. It cannot control a necrotizing infection that is already causing shock.",
+        "B": "Hyperbaric oxygen has no established role in invasive burn wound infection and would delay source control in an unstable patient.",
+        "C": "Negative-pressure dressings help secure skin grafts and manage clean wound beds. Sealing a dressing over infected dead tissue leaves the source in place.",
+        "E": "Surface swabs grow whatever colonizes the eschar and cannot separate colonization from invasion. Continuing silver sulfadiazine, which penetrates eschar poorly, lets the infection advance."
+      },
+      "pearl": "Burn wound turning black or violet with early eschar separation and new sepsis: invasive infection; give systemic antibiotics and excise it now.",
+      "highYield": [
+        "Signs of invasion: black, violet or green discoloration, partial-thickness burn converting to full thickness, early eschar separation, cellulitis of unburned skin",
+        "Burn sepsis clues: hypothermia or fever, new hyperglycemia, feeding intolerance, confusion, thrombocytopenia, leukopenia",
+        "Colonization versus invasion: surface swabs cannot tell; biopsy showing organisms in viable subeschar tissue is diagnostic",
+        "Treatment: systemic antibiotics plus urgent excision to viable tissue; mafenide is the topical agent that penetrates eschar",
+        "Timeline: gram-positive cocci in the first days, gram-negative rods such as Pseudomonas after about a week, fungi later after broad-spectrum antibiotics",
+        "Fever, tachycardia and leukocytosis alone are part of the hypermetabolic burn response and do not prove infection"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Colour change plus early lifting eschar plus a crashing patient: cut it out",
+        "meaning": "Three warnings in a burn wound: it changes colour (black, violet or green), the eschar lifts ahead of schedule, and the patient turns septic. Together they mean invasion of living tissue, and the answer is excision, not a new cream."
+      }
+    },
+    "refs": ["Review: burn wound colonization versus invasive infection, diagnosis by biopsy and surgical management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-049",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "applied-science",
+    "topic": "Hypermetabolic response to major burns",
+    "difficulty": 2,
+    "tags": ["burn-metabolism", "nutrition", "pharmacology"],
+    "stem": "A 9-year-old boy is in the burn unit 3 weeks after scald and flame burns to 45% of his body surface. All full-thickness areas were excised and grafted in the first week, and the grafts have taken. He receives continuous high-protein enteral feeding at the calculated goal and the room is kept warm. He is afebrile, cultures are negative and he has no pain at rest. Pulse is persistently 150 to 160/min. Indirect calorimetry shows a resting energy expenditure of 170% of predicted, and he has lost visible muscle bulk in the thighs and shoulders. Thyroid function tests are normal.",
+    "lead": "Which of the following agents is most likely to lower both his heart rate and his resting energy expenditure?",
+    "choices": [
+      { "id": "A", "text": "Dobutamine" },
+      { "id": "B", "text": "Hydrocortisone" },
+      { "id": "C", "text": "Levothyroxine" },
+      { "id": "D", "text": "Oxandrolone" },
+      { "id": "E", "text": "Propranolol" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the mediators of post-burn hypermetabolism and the drug that blunts the catecholamine-driven part of it.",
+      "correct": "After a major burn, catecholamines, cortisol and glucagon stay elevated for many months, long after the wounds are closed. Catecholamines are the main driver of the tachycardia, raised cardiac work, heat production and lipolysis; together with cortisol they cause muscle protein breakdown and insulin resistance. Nonselective beta blockade with propranolol lowers heart rate and cardiac work, reduces resting energy expenditure and peripheral lipolysis and limits muscle wasting. The evidence is strongest in severely burned children, with the dose titrated to lower the heart rate by about one fifth.",
+      "distractors": {
+        "A": "Dobutamine is a beta agonist. It would raise heart rate, oxygen consumption and energy expenditure further.",
+        "B": "Cortisol is already high and is one of the catabolic hormones responsible for muscle breakdown and hyperglycemia. Adding a glucocorticoid worsens wasting and impairs healing.",
+        "C": "Thyroid hormone raises metabolic rate and heart rate. His thyroid function is normal, and the low triiodothyronine seen in critical illness is not treated.",
+        "D": "Oxandrolone, an oral anabolic steroid, is also used after major burns: it improves net protein balance and lean body mass and speeds donor site healing. It does not slow the heart or reduce energy expenditure, and it can raise liver enzymes."
+      },
+      "pearl": "Burn hypermetabolism is a catecholamine state that outlasts wound closure. Propranolol turns down the rate and the burn; oxandrolone rebuilds the muscle.",
+      "highYield": [
+        "Mediators: catecholamines, cortisol, glucagon; hypermetabolism can persist for a year or more after a large burn",
+        "Propranolol: lowers heart rate, cardiac work, energy expenditure and lipolysis",
+        "Oxandrolone: preserves lean body mass; monitor transaminases",
+        "Nonpharmacologic measures: early excision and closure, warm room (about 30 C or more), early enteral feeding within 24 to 48 hours, treating infection",
+        "Protein needs are high: about 1.5 to 2 g/kg/day in adults and more in children; carbohydrate is the main calorie source, with glucose control by insulin",
+        "Enteral feeding is preferred over parenteral; it preserves gut mucosa and lowers infection rates"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Propranolol is the brake, oxandrolone is the builder",
+        "meaning": "Two drugs for burn hypermetabolism with different jobs. Propranolol is the brake: it slows the heart and lowers energy use by blocking catecholamines. Oxandrolone is the builder: it adds muscle protein but leaves the heart rate alone."
+      }
+    },
+    "refs": ["Review: hypermetabolic response to burn injury, nutritional support and anticatabolic drugs"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-trma-050",
+    "step": "absite",
+    "system": "trauma-burns",
+    "discipline": "management",
+    "topic": "Rattlesnake envenomation with a tense limb",
+    "difficulty": 2,
+    "tags": ["snakebite", "antivenom", "compartment-syndrome"],
+    "stem": "A 41-year-old man is brought to the emergency department 2 hours after being bitten on the left ankle by a rattlesnake while hiking in Arizona. Two fang marks ooze dark blood. Swelling and ecchymosis, marked at the ankle on arrival 40 minutes ago, now reach the mid-thigh. The calf is tense and very painful, and he reports tingling around his mouth. Pulse is 116/min and blood pressure is 104/62 mm Hg. Dorsalis pedis and posterior tibial pulses are palpable, the toes are warm and sensation in the foot is intact. He has no bleeding from the gums, nose or urine.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Hemoglobin", "15.8 g/dL (158 g/L)"],
+        ["Platelet count", "58,000/mm3"],
+        ["INR", "1.9"],
+        ["Fibrinogen", "88 mg/dL"],
+        ["Creatine kinase", "640 U/L"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Crotalid antivenom given intravenously" },
+      { "id": "B", "text": "Four-compartment fasciotomy of the leg" },
+      { "id": "C", "text": "Fresh frozen plasma and platelet transfusion" },
+      { "id": "D", "text": "Incision of the fang marks with suction and a proximal tourniquet" },
+      { "id": "E", "text": "Prophylactic intravenous antibiotics and observation" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the indications for antivenom after pit viper envenomation and the point that antivenom, not fasciotomy or blood products, is the first treatment for a swollen limb and venom-induced coagulopathy.",
+      "correct": "Pit viper venom contains enzymes that destroy local tissue and capillaries and consume fibrinogen and platelets. Progressive local swelling, laboratory coagulopathy and systemic signs (tachycardia, hypotension, perioral tingling) are each an indication for crotalid antivenom, an ovine Fab or equine F(ab')2 antibody fragment that binds venom. It is given intravenously and repeated until swelling stops advancing and the laboratory values and vital signs stabilize, with maintenance doses to prevent recurrence. Most of the swelling is in the subcutaneous tissue rather than under the fascia, so a tense limb usually softens with antivenom and elevation; true compartment syndrome is uncommon.",
+      "distractors": {
+        "B": "Fasciotomy does not remove venom and adds a large wound in a patient with coagulopathy. It is reserved for a measured, persistently raised compartment pressure with signs of ischemia after adequate antivenom.",
+        "C": "Transfused clotting factors and platelets are consumed by circulating venom within minutes. Blood products are for major bleeding, given together with antivenom; he is not bleeding.",
+        "D": "Cutting, suction, tourniquets, ice and electric shock do not remove meaningful venom and add tissue damage or ischemia. Field care is immobilization, removal of rings and tight clothing and rapid transport.",
+        "E": "Infection after snakebite is uncommon and prophylactic antibiotics are not recommended. Observation alone suits a dry bite: fang marks with no swelling, no systemic signs and normal laboratory values over at least 8 hours."
+      },
+      "pearl": "Pit viper bite with advancing swelling, coagulopathy or systemic signs: antivenom, and more antivenom, before anyone picks up a scalpel.",
+      "highYield": [
+        "Pit vipers (rattlesnake, copperhead, cottonmouth): local tissue destruction, thrombocytopenia, low fibrinogen",
+        "Antivenom indications: progressive swelling, abnormal coagulation tests or platelet count, systemic signs",
+        "Tense limb after a bite -> antivenom and elevation first; fasciotomy only for documented compartment pressure that stays high",
+        "Blood products do not correct venom-induced coagulopathy without antivenom",
+        "Coral snake (elapid): little local reaction, delayed descending paralysis and respiratory failure; admit and observe even if the bite looks minor",
+        "Recheck platelets and fibrinogen after discharge: coagulopathy can recur days after Fab antivenom"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Vials before blades",
+        "meaning": "For a swollen, tense limb after a pit viper bite, reach for antivenom vials before a fasciotomy blade. The swelling is mostly above the fascia and the venom is still circulating; neutralizing it treats the limb and the clotting together."
+      }
+    },
+    "refs": ["Review: pit viper and coral snake envenomation, antivenom indications and the limited role of fasciotomy"],
+    "status": "draft-ai"
+  }
+]

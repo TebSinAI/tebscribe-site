@@ -1,0 +1,788 @@
+[
+  {
+    "id": "ab-peri-001",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Functional capacity and preoperative cardiac testing",
+    "difficulty": 1,
+    "tags": ["cardiac-risk", "functional-capacity", "preoperative-evaluation"],
+    "stem": "A 66-year-old man is seen in the preoperative clinic 3 weeks before an elective laparoscopic right colectomy for adenocarcinoma of the ascending colon. He had coronary artery bypass grafting 6 years ago and has type 2 diabetes mellitus treated with insulin. He takes aspirin, metoprolol, atorvastatin and insulin glargine. He walks 2 miles on most days and carries groceries up two flights of stairs without chest pain or dyspnea. Pulse is 64/min and blood pressure is 128/74 mm Hg. There is no jugular venous distension, the lungs are clear and there is no edema. Creatinine is 1.0 mg/dL (88 micromol/L). An electrocardiogram shows sinus rhythm with inferior Q waves, unchanged from 2 years ago.",
+    "lead": "Which of the following is the most appropriate next step in his cardiac evaluation?",
+    "choices": [
+      { "id": "A", "text": "Coronary angiography" },
+      { "id": "B", "text": "Dobutamine stress echocardiography" },
+      { "id": "C", "text": "No further cardiac testing" },
+      { "id": "D", "text": "Resting transthoracic echocardiography" },
+      { "id": "E", "text": "Vasodilator myocardial perfusion imaging" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the stepwise preoperative cardiac evaluation: a patient with known coronary disease but good functional capacity and no active cardiac condition goes to elective noncardiac surgery without stress testing.",
+      "correct": "He has clinical risk factors (ischemic heart disease, insulin-treated diabetes, intraperitoneal surgery), but he has no unstable coronary syndrome, decompensated heart failure, significant arrhythmia or severe valve disease, and he comfortably performs more than 4 metabolic equivalents of activity (climbing two flights of stairs). In that setting stress testing does not change management or improve outcome, so the operation proceeds on his current aspirin, beta-blocker and statin. Testing is reserved for patients with elevated risk and poor or unknown functional capacity, and only when the result would change care (American College of Cardiology/American Heart Association perioperative guideline, 2024).",
+      "distractors": {
+        "A": "Coronary angiography is indicated for an acute coronary syndrome or for the same reasons it would be done outside the perioperative setting. Prophylactic revascularization before noncardiac surgery in stable coronary disease has not been shown to lower perioperative infarction or death.",
+        "B": "Stress echocardiography is considered when a patient at elevated risk has poor or unknown functional capacity (below 4 metabolic equivalents) and the result would change management. He has excellent, symptom-free exercise tolerance.",
+        "D": "Resting echocardiography is useful for dyspnea of unknown cause, suspected or worsening heart failure, or a murmur suggesting severe valve disease. Routine assessment of ventricular function in an asymptomatic patient adds nothing.",
+        "E": "Pharmacologic perfusion imaging is the alternative for patients who cannot exercise and whose functional capacity is poor or cannot be assessed. It is not needed when the patient demonstrates good capacity in daily life."
+      },
+      "pearl": "Two flights of stairs without symptoms is about 4 metabolic equivalents: with no active cardiac condition, that is enough to proceed without stress testing.",
+      "highYield": [
+        "Active cardiac conditions (unstable angina or recent infarction, decompensated heart failure, significant arrhythmia, severe valve disease) are evaluated and treated before elective surgery",
+        "4 metabolic equivalents = climbing two flights of stairs or walking up a hill; good capacity predicts low cardiac risk",
+        "Stress testing only if risk is elevated, functional capacity is poor or unknown, and the result would change management",
+        "Revised Cardiac Risk Index: high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes, creatinine above 2 mg/dL",
+        "Routine coronary revascularization before noncardiac surgery does not improve outcome in stable coronary disease"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Two flights, green light",
+        "meaning": "A patient who can climb two flights of stairs without symptoms has at least 4 metabolic equivalents of capacity. If there is no active cardiac condition, elective surgery goes ahead without stress testing, whatever the list of stable risk factors."
+      }
+    },
+    "refs": ["Review: stepwise preoperative cardiac risk assessment and the Revised Cardiac Risk Index"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-002",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Perioperative beta-blockers and statins",
+    "difficulty": 1,
+    "tags": ["beta-blocker", "statin", "medication-management"],
+    "stem": "A 72-year-old woman is scheduled for an elective femoral-popliteal bypass for lifestyle-limiting claudication. She had a myocardial infarction 5 years ago and has hypertension and hyperlipidemia. For the past 5 years she has taken metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, aspirin 81 mg daily and lisinopril 10 mg daily. She has no angina or dyspnea. Pulse is 62/min and blood pressure is 132/78 mm Hg. She will fast from midnight for a first-case start and asks what to do about her metoprolol and atorvastatin before and after the operation.",
+    "lead": "Which of the following instructions is most appropriate?",
+    "choices": [
+      { "id": "A", "text": "Continue both drugs, including on the morning of the operation" },
+      { "id": "B", "text": "Continue atorvastatin; hold metoprolol from the day before the operation" },
+      { "id": "C", "text": "Continue metoprolol; stop atorvastatin 1 week before the operation" },
+      { "id": "D", "text": "Hold both drugs on the morning of the operation and until she is eating" },
+      { "id": "E", "text": "Continue atorvastatin; double the metoprolol dose on the morning of the operation" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests perioperative management of long-term cardiac medication: beta-blockers and statins are continued without interruption through noncardiac surgery.",
+      "correct": "A patient who already takes a beta-blocker should keep taking it, with a sip of water on the morning of surgery and by an intravenous equivalent if she cannot take pills afterwards. Long-term blockade upregulates beta receptors, so abrupt withdrawal produces rebound tachycardia and hypertension and is associated with perioperative ischemia and death. Statins are also continued: stopping them perioperatively is associated with more cardiac events, and their plaque-stabilizing effect is most relevant in vascular surgery patients.",
+      "distractors": {
+        "B": "Withholding a long-term beta-blocker exposes upregulated receptors to the catecholamine surge of surgery. It would be reasonable to hold a dose only for marked bradycardia or hypotension, which she does not have.",
+        "C": "There is no bleeding or anesthetic reason to stop a statin before surgery, and discontinuation is linked to worse cardiac outcomes. Patients having vascular surgery who are not on a statin should be started on one.",
+        "D": "Holding all morning medication because of fasting is a common error. Fasting rules allow pills with a sip of water. An ACE inhibitor is the drug in her list that many clinicians omit on the morning of surgery, because of hypotension after induction.",
+        "E": "Giving a new or much larger beta-blocker dose on the day of surgery lowers nonfatal infarction but increases hypotension, stroke and death. If the dose needs adjustment, it is titrated over days to weeks beforehand."
+      },
+      "pearl": "Never stop a long-term beta-blocker or statin for surgery, and never start a high-dose beta-blocker on the day of surgery.",
+      "highYield": [
+        "Long-term beta-blocker: continue through surgery; abrupt withdrawal causes rebound tachycardia, hypertension and ischemia",
+        "Starting a high-dose beta-blocker on the day of surgery reduces infarction but increases stroke, hypotension and death",
+        "Statins: continue; start one before vascular surgery if the patient is not already taking it",
+        "ACE inhibitors and angiotensin receptor blockers are commonly withheld on the morning of surgery to limit hypotension after induction",
+        "Aspirin taken for established coronary disease is usually continued for peripheral vascular operations"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Beta-blockers and statins stay; nothing new on the day",
+        "meaning": "Patients already taking a beta-blocker or a statin continue them without a gap, including the morning of surgery. A beta-blocker is not started or sharply increased on the day of the operation, because that raises stroke and death."
+      }
+    },
+    "refs": ["Review: perioperative continuation of cardiovascular medication"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-003",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Magnet response of an implantable defibrillator",
+    "difficulty": 3,
+    "tags": ["implantable-defibrillator", "pacemaker", "electrocautery"],
+    "stem": "A 70-year-old man with ischemic cardiomyopathy and complete heart block is brought to the operating room for an open distal gastrectomy. A dual-chamber implantable cardioverter-defibrillator was placed in the left chest 3 years ago. Interrogation last month showed that he is pacemaker dependent, with an underlying ventricular escape rhythm of 30/min. Monopolar electrocautery will be used through an upper midline incision. The device programmer is not in the room, and a circulating nurse suggests taping a magnet over the generator for the duration of the case.",
+    "lead": "Which of the following best describes the expected effect of the magnet on this type of device?",
+    "choices": [
+      { "id": "A", "text": "Asynchronous pacing begins and tachyarrhythmia therapies remain active" },
+      { "id": "B", "text": "Asynchronous pacing begins and tachyarrhythmia therapies are suspended" },
+      { "id": "C", "text": "All pacing and tachyarrhythmia functions are switched off" },
+      { "id": "D", "text": "Tachyarrhythmia detection is suspended and the pacing mode is unchanged" },
+      { "id": "E", "text": "Neither pacing nor tachyarrhythmia therapies are affected" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the different magnet responses of a pacemaker and an implantable defibrillator, and why a pacemaker-dependent patient with a defibrillator needs formal reprogramming before monopolar cautery near the device.",
+      "correct": "On most implantable defibrillators a magnet suspends tachyarrhythmia detection, so cautery noise is not treated as ventricular fibrillation and no inappropriate shock is given, but it does not change the pacing function. The device keeps sensing, so electromagnetic interference can still be read as intrinsic beats and inhibit pacing. In a patient with an escape rhythm of 30/min that means profound bradycardia or asystole. He therefore needs the device reprogrammed to an asynchronous mode with tachyarrhythmia therapies off, external defibrillation pads in place, and therapies restored before he leaves a monitored setting.",
+      "distractors": {
+        "A": "This is the typical magnet response of a plain pacemaker, which has no tachyarrhythmia therapies: the reed switch closes and the device paces asynchronously at a fixed magnet rate.",
+        "B": "This is the result that is wanted for him, but a magnet alone does not produce it in a defibrillator. It is achieved by reprogramming to asynchronous pacing and switching therapies off with the manufacturer's programmer.",
+        "C": "A magnet never turns pacing off. Pacing continues in the programmed mode, and the suspension of tachyarrhythmia detection lasts only while the magnet is in place for most models.",
+        "E": "A magnet has a defined effect on nearly every implanted cardiac device. A few defibrillators can be programmed to ignore a magnet, which is one more reason to interrogate the device before surgery."
+      },
+      "pearl": "Magnet on a pacemaker = asynchronous pacing. Magnet on a defibrillator = no shocks, but pacing is unchanged and can still be inhibited by cautery.",
+      "highYield": [
+        "Pacemaker plus magnet: asynchronous pacing at a fixed rate, so cautery can no longer inhibit pacing",
+        "Defibrillator plus magnet: tachyarrhythmia detection suspended, pacing mode unchanged",
+        "Pacemaker-dependent patient with a defibrillator and cautery above the umbilicus: reprogram to asynchronous pacing and turn therapies off",
+        "Place the return pad so the current path does not cross the generator; use bipolar cautery or short monopolar bursts",
+        "Keep external defibrillation pads on while therapies are off, and restore therapies before the patient leaves monitoring",
+        "Operations below the umbilicus with the return pad on the thigh rarely cause interference"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Pacemaker magnet: paces blind. Defibrillator magnet: holds its fire",
+        "meaning": "A magnet makes a pacemaker pace asynchronously without sensing. On a defibrillator it only stops shock delivery, and the pacing side still senses and can be inhibited by cautery, so a pacing-dependent patient needs reprogramming."
+      }
+    },
+    "refs": ["Review: perioperative management of pacemakers and implantable defibrillators with electrocautery"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-004",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Early physiologic effects of stopping smoking",
+    "difficulty": 2,
+    "tags": ["smoking-cessation", "pulmonary-risk", "carbon-monoxide"],
+    "stem": "A 58-year-old man with a 40-pack-year smoking history is admitted the day before a semi-urgent open repair of a partially obstructing incisional hernia. He smoked his last cigarette on the morning of admission and agrees not to smoke again. He has a chronic morning cough productive of white sputum. Oxygen saturation by pulse oximetry is 96% on room air, and a co-oximetry sample shows a carboxyhemoglobin level of 8%. The operation is planned for 24 hours after his last cigarette. He asks whether stopping this late makes any difference.",
+    "lead": "Which of the following changes is expected by the time of the operation?",
+    "choices": [
+      { "id": "A", "text": "Decline in sputum production to that of a nonsmoker" },
+      { "id": "B", "text": "Fall in carboxyhemoglobin with improved tissue oxygen delivery" },
+      { "id": "C", "text": "Normalization of the risk of wound infection and dehiscence" },
+      { "id": "D", "text": "Recovery of small-airway function on spirometry" },
+      { "id": "E", "text": "Restoration of normal mucociliary clearance" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the time course of benefit after stopping smoking before surgery: carbon monoxide and nicotine effects clear within a day, while airway and wound-healing benefits take weeks.",
+      "correct": "Carboxyhemoglobin has a half-life of roughly 4 to 6 hours in room air, so within 12 to 24 hours of the last cigarette it falls toward normal. More hemoglobin is available to carry oxygen, and the oxyhemoglobin dissociation curve, which carbon monoxide shifts to the left, moves back to the right so that oxygen is released to tissue more readily. Nicotine-driven tachycardia, hypertension and vasoconstriction also fade over the same period. A standard pulse oximeter reads carboxyhemoglobin as oxyhemoglobin, which is why his saturation looked normal.",
+      "distractors": {
+        "A": "Sputum volume falls only after several weeks without smoking, and some patients produce more sputum in the first days as cilia begin to work again.",
+        "C": "Wound complications fall measurably only after about 4 weeks of abstinence, as tissue oxygenation, collagen synthesis and neutrophil function recover. This is why elective hernia and flap operations are deferred until the patient has stopped.",
+        "D": "Small-airway obstruction and airway reactivity improve over 4 to 6 weeks or longer, and fixed obstruction from emphysema does not reverse at all.",
+        "E": "Ciliary function starts to recover within days but takes several weeks to normalize. It is not restored in 24 hours."
+      },
+      "pearl": "One day without cigarettes clears carbon monoxide and nicotine; lungs and wounds need at least 4 weeks.",
+      "highYield": [
+        "Carboxyhemoglobin half-life is about 4-6 hours in room air; oxygen delivery improves within 12-24 hours of stopping",
+        "Carbon monoxide shifts the oxyhemoglobin curve to the left and occupies hemoglobin binding sites",
+        "Pulse oximetry overestimates saturation in carbon monoxide exposure; co-oximetry gives the true value",
+        "Pulmonary and wound-healing benefit needs at least 4 weeks of abstinence, with more benefit the longer the interval",
+        "Stopping shortly before surgery is not harmful; advise cessation at every preoperative visit and offer nicotine replacement"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Hours for the hemoglobin, weeks for the wounds and windpipes",
+        "meaning": "After the last cigarette, carbon monoxide and nicotine effects clear in 12 to 24 hours. Sputum, ciliary clearance, airway reactivity and wound healing improve only after weeks, with a practical target of at least 4 weeks before elective surgery."
+      }
+    },
+    "refs": ["Review: preoperative smoking cessation and pulmonary risk reduction"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-005",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Basal insulin before surgery in type 1 diabetes",
+    "difficulty": 2,
+    "tags": ["insulin", "type-1-diabetes", "fasting"],
+    "stem": "A 29-year-old woman with type 1 diabetes mellitus since childhood is scheduled for an elective laparoscopic cholecystectomy at 7:30 the next morning. She injects insulin glargine 24 units at bedtime and insulin lispro before each meal according to carbohydrate intake. Hemoglobin A1c is 7.2%, and she has had no hypoglycemia in the past month. She has been told to stop solid food at midnight and clear liquids 2 hours before arrival. She calls the clinic in the afternoon to ask what to do with her insulin tonight and tomorrow morning.",
+    "lead": "Which of the following instructions is most appropriate?",
+    "choices": [
+      { "id": "A", "text": "Omit glargine tonight; take half of the usual lispro on waking" },
+      { "id": "B", "text": "Omit glargine tonight; restart it with the first postoperative meal" },
+      { "id": "C", "text": "Take half of the glargine tonight; take the usual lispro on waking" },
+      { "id": "D", "text": "Take all of the glargine tonight; take the usual lispro on waking" },
+      { "id": "E", "text": "Take about 80% of the glargine tonight; omit lispro while fasting" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests perioperative insulin adjustment in type 1 diabetes: basal insulin is always continued at a modestly reduced dose, and prandial insulin is held while the patient is not eating.",
+      "correct": "She makes no insulin of her own, so she needs basal insulin at all times to suppress lipolysis and ketogenesis, even when she is not eating. The usual instruction is to give about 75% to 80% of the long-acting analog dose the evening before (American Diabetes Association Standards of Care, 2024), which lowers the chance of fasting hypoglycemia while still preventing ketoacidosis. Mealtime insulin covers carbohydrate, so it is omitted while she fasts. Glucose is checked on arrival and every 1 to 2 hours during the operation, with correction doses or an insulin infusion as needed.",
+      "distractors": {
+        "A": "Once last night's glargine wears off she has no basal insulin and becomes ketotic within hours, and rapid-acting insulin without food risks hypoglycemia followed by a gap in coverage.",
+        "B": "Stopping basal insulin because the patient is fasting is the classic cause of perioperative diabetic ketoacidosis in type 1 diabetes. Fasting removes the need for prandial insulin, not for basal insulin.",
+        "C": "A half dose of long-acting analog is more reduction than is needed for a well-matched basal dose, and a full prandial dose with no meal invites hypoglycemia on the way to the hospital.",
+        "D": "The full basal dose is acceptable in some patients with a well-titrated regimen, but the usual prandial dose of lispro without food would cause hypoglycemia."
+      },
+      "pearl": "In type 1 diabetes, fasting cancels the mealtime insulin and never the basal insulin.",
+      "highYield": [
+        "Type 1 diabetes: basal insulin is never stopped; omission leads to ketoacidosis within hours",
+        "Evening before surgery: about 75-80% of the long-acting analog dose; morning of surgery: about half of an NPH dose",
+        "Hold prandial rapid-acting insulin while fasting; use correction doses for hyperglycemia",
+        "Insulin pump: continue the basal rate for short operations, or convert to an intravenous insulin infusion for long ones",
+        "Perioperative glucose target is roughly 100-180 mg/dL; schedule diabetic patients early in the day"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "No meal, no mealtime insulin; no pancreas, no stopping basal",
+        "meaning": "Prandial insulin is tied to food and is held while fasting. Basal insulin replaces what the absent beta cells would secrete between meals and is continued at about four fifths of the dose in type 1 diabetes."
+      }
+    },
+    "refs": ["Review: perioperative insulin adjustment in type 1 and type 2 diabetes"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-006",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Timing of hemodialysis around elective surgery",
+    "difficulty": 2,
+    "tags": ["end-stage-renal-disease", "hemodialysis", "scheduling"],
+    "stem": "A 61-year-old man with end-stage renal disease from diabetic nephropathy needs an elective laparoscopic sigmoid colectomy for recurrent diverticulitis. He has hemodialysis on Monday, Wednesday and Friday through a left brachiocephalic arteriovenous fistula and receives heparin during each session. He is anuric and usually gains 2 to 3 kg between sessions. His potassium before a recent Monday session was 5.8 mEq/L. The surgeon's office calls to coordinate the dates of the operation and the dialysis sessions around it.",
+    "lead": "Which of the following schedules is most appropriate?",
+    "choices": [
+      { "id": "A", "text": "Dialysis on the day before the operation; operation the next morning" },
+      { "id": "B", "text": "Dialysis on the morning of the operation, ending 1 hour before induction" },
+      { "id": "C", "text": "Operation on Monday morning; dialysis that evening after recovery" },
+      { "id": "D", "text": "Operation 2 days after the last dialysis; next session 3 days after the operation" },
+      { "id": "E", "text": "Operation on a non-dialysis day, with the session before it omitted to preserve volume" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests perioperative planning in a dialysis-dependent patient: dialyze within about 24 hours before elective surgery, but not immediately before it.",
+      "correct": "Dialysis on the day before surgery brings the patient to the operating room with potassium, volume and uremic toxins near their best, and leaves time for the heparin given during the session to wear off and for fluid and electrolyte shifts to equilibrate. Potassium is rechecked on the morning of the operation. After surgery, the next session is usually deferred for about 24 hours when potassium and volume allow, and it is run with little or no heparin.",
+      "distractors": {
+        "B": "Dialysis just before induction leaves residual heparin effect, relative intravascular depletion with hypotension on induction, and hypokalemia and disequilibrium from rapid shifts.",
+        "C": "Monday morning is the end of his longest interval without dialysis, when potassium and volume overload peak. Anesthesia, tissue injury and transfusion would raise potassium further before he could be dialyzed.",
+        "D": "This places the operation 2 days after dialysis and then leaves him 5 days in total without a session. Hyperkalemia, acidosis and pulmonary edema would be expected.",
+        "E": "Skipping a session does not help hemodynamics. It delivers a fluid-overloaded, hyperkalemic, more uremic patient with worse platelet function to the operating room."
+      },
+      "pearl": "Dialyze the day before elective surgery, recheck potassium that morning, and use heparin-free dialysis afterwards.",
+      "highYield": [
+        "Elective surgery in a hemodialysis patient: dialysis within about 24 hours before, not immediately before",
+        "Longest interdialytic interval carries the highest risk of hyperkalemia and volume overload",
+        "Check potassium on the morning of surgery; avoid succinylcholine if it is elevated",
+        "No blood pressure cuffs, venipuncture or intravenous lines in the fistula arm",
+        "Uremic platelet dysfunction raises bleeding risk; dialysis improves it and desmopressin is the rapid treatment",
+        "Avoid nonsteroidal anti-inflammatory drugs, meperidine, and magnesium- or phosphate-containing bowel preparations"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Dialyze yesterday, check potassium today, no heparin tomorrow",
+        "meaning": "The session goes the day before the operation, potassium is measured on the morning of surgery, and the first postoperative session is delayed about a day and run without heparin when possible."
+      }
+    },
+    "refs": ["Review: perioperative care of the patient with end-stage renal disease"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-007",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Elective abdominal surgery in decompensated cirrhosis",
+    "difficulty": 3,
+    "tags": ["cirrhosis", "child-pugh", "operative-risk"],
+    "stem": "A 58-year-old man with cirrhosis from hepatitis C and alcohol is referred for an elective cholecystectomy. Over 4 months he has had three episodes of postprandial right upper quadrant pain lasting 1 to 2 hours; ultrasonography shows gallstones without wall thickening and a common bile duct of 4 mm. He has not had alcohol for 1 year. He takes furosemide, spironolactone and lactulose; his family reports occasional mild confusion with a reversed sleep pattern. He is afebrile with normal vital signs. Examination shows scleral icterus, spider angiomata and a moderately distended abdomen with shifting dullness and no tenderness.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Total bilirubin", "3.6 mg/dL (62 micromol/L)"],
+        ["Albumin", "2.5 g/dL (25 g/L)"],
+        ["International normalized ratio", "1.9"],
+        ["Creatinine", "1.1 mg/dL (97 micromol/L)"],
+        ["Platelet count", "68,000/mm3"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate recommendation?",
+    "choices": [
+      { "id": "A", "text": "Laparoscopic cholecystectomy after plasma and platelet transfusion" },
+      { "id": "B", "text": "Laparoscopic subtotal cholecystectomy" },
+      { "id": "C", "text": "Open cholecystectomy with a closed-suction drain" },
+      { "id": "D", "text": "No elective operation; medical optimization and transplant evaluation" },
+      { "id": "E", "text": "Percutaneous cholecystostomy tube" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests risk stratification before elective surgery in cirrhosis: calculate the Child-Pugh class, and avoid elective abdominal operations in class C.",
+      "correct": "His Child-Pugh score is 13: bilirubin above 3 mg/dL (3 points), albumin below 2.8 g/dL (3), INR 1.7 to 2.3 (2), moderate ascites (3) and mild encephalopathy (2). That is class C (10 to 15 points). Historical series of abdominal operations report mortality of about 10% in class A, 30% in class B and 75% or more in class C, from liver failure, bleeding, sepsis and ascitic leak. Intermittent biliary colic does not justify that risk. He should be managed with diet and analgesia, have his ascites and encephalopathy optimized, and be referred for liver transplant evaluation.",
+      "distractors": {
+        "A": "Laparoscopic cholecystectomy is reasonable in Child-Pugh class A and selected class B patients. Transfusing plasma and platelets does not correct the underlying hepatic reserve and adds volume that raises portal pressure.",
+        "B": "Subtotal cholecystectomy is a bailout technique when the hepatocystic triangle cannot be dissected safely or the gallbladder bed bleeds, as in portal hypertension. It does not make an elective operation acceptable in class C disease.",
+        "C": "Open surgery in cirrhosis carries more blood loss, ascitic leak through the wound, and dehiscence than laparoscopy. It is the least favorable approach here.",
+        "E": "Cholecystostomy is a temporizing measure for acute cholecystitis in a patient unfit for surgery. He has uncomplicated biliary colic, and a transhepatic tube through ascites with coagulopathy risks bleeding and leak."
+      },
+      "pearl": "Child-Pugh class C is a contraindication to elective abdominal surgery: optimize and refer for transplant.",
+      "highYield": [
+        "Child-Pugh variables: bilirubin, albumin, INR, ascites, encephalopathy; class A 5-6, B 7-9, C 10-15 points",
+        "Approximate mortality after abdominal surgery: class A 10%, class B 30%, class C 75% or more",
+        "MELD score also predicts operative mortality; risk rises steeply above the mid-teens",
+        "Emergency surgery, open abdominal surgery, ascites and renal dysfunction each add risk in cirrhosis",
+        "Laparoscopic cholecystectomy is acceptable for symptomatic stones in class A and selected class B cirrhosis"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "A: go Ahead. B: Be careful. C: Cancel",
+        "meaning": "Child-Pugh class A tolerates elective surgery with modestly raised risk, class B needs optimization and careful selection, and class C should not have elective abdominal surgery because most reported series show prohibitive mortality."
+      }
+    },
+    "refs": ["Review: operative risk in cirrhosis, Child-Pugh class and MELD score"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-008",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Supine hypotension during surgery in pregnancy",
+    "difficulty": 2,
+    "tags": ["pregnancy", "aortocaval-compression", "laparoscopy"],
+    "stem": "A 31-year-old woman at 29 weeks of gestation is in the operating room for a laparoscopic cholecystectomy after a second admission for gallstone pancreatitis. Fetal heart rate was 145/min before the operation. Five minutes after induction of general anesthesia she is supine with her arms out; the skin has been prepared, but no incision has been made. Blood pressure falls from 116/70 to 78/42 mm Hg and pulse rises from 88 to 122/min. Oxygen saturation is 99%, peak airway pressure is unchanged at 18 cm H2O, breath sounds are equal, and there is no rash or bleeding. End-tidal anesthetic concentration is low.",
+    "lead": "Which of the following is the most appropriate immediate step?",
+    "choices": [
+      { "id": "A", "text": "Administer a 2-liter crystalloid bolus" },
+      { "id": "B", "text": "Displace the uterus to the left by tilting the table" },
+      { "id": "C", "text": "Give intravenous epinephrine" },
+      { "id": "D", "text": "Perform an emergency cesarean delivery" },
+      { "id": "E", "text": "Start a norepinephrine infusion" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests recognition and treatment of aortocaval compression by the gravid uterus in a supine pregnant patient having non-obstetric surgery.",
+      "correct": "From about 20 weeks of gestation the uterus compresses the inferior vena cava, and to a lesser degree the aorta, when the woman lies flat. Venous return and cardiac output fall sharply, and anesthesia removes the compensatory vasoconstriction, so hypotension with tachycardia appears soon after supine positioning. The treatment is to move the uterus off the cava with left lateral tilt of the table, a wedge under the right hip, or manual displacement. This restores preload and uteroplacental flow within seconds, and she should stay tilted for the rest of the operation.",
+      "distractors": {
+        "A": "Fluid does little while the cava is occluded, and a large bolus risks pulmonary edema in pregnancy, when plasma oncotic pressure is low. Modest fluid is an adjunct after the uterus is displaced.",
+        "C": "Epinephrine is the treatment for anaphylaxis, which would be suggested by rash, bronchospasm and rising airway pressure. None of these is present.",
+        "D": "Delivery is considered for maternal cardiac arrest that does not respond within minutes or for an obstetric emergency. A reversible positional fall in preload is not an indication, and delivery at 29 weeks carries major neonatal morbidity.",
+        "E": "A vasopressor does not correct obstructed venous return and can reduce uterine blood flow. It is used only if hypotension persists after uterine displacement."
+      },
+      "pearl": "A pregnant patient beyond about 20 weeks is never left flat on her back: tilt her left.",
+      "highYield": [
+        "Aortocaval compression from about 20 weeks: supine hypotension, treated with left uterine displacement",
+        "Laparoscopy is acceptable in any trimester when an operation is indicated; it is not confined to the second trimester",
+        "Use open entry or place the first port according to fundal height; keep insufflation pressure as low as exposure allows (10-15 mm Hg is the commonly quoted range)",
+        "Check fetal heart rate before and after the operation; prophylactic tocolytics are not indicated",
+        "Symptomatic gallstone disease in pregnancy: cholecystectomy lowers recurrence and readmission compared with observation",
+        "Pregnancy is a hypercoagulable state: use mechanical prophylaxis and early ambulation"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The uterus is a bowling ball resting on a garden hose",
+        "meaning": "Flat on the back, the heavy uterus sits on the vena cava and stops flow to the heart. Rolling the ball to the left opens the hose: tilt the table left or wedge the right hip before reaching for fluid or vasopressors."
+      }
+    },
+    "refs": ["Review: non-obstetric surgery in pregnancy, positioning and laparoscopic technique"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-009",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "diagnosis",
+    "topic": "Frailty assessment before surgery in older adults",
+    "difficulty": 1,
+    "tags": ["geriatric", "frailty", "preoperative-evaluation"],
+    "stem": "An 83-year-old woman is seen before an elective right colectomy for a nonobstructing cecal adenocarcinoma. She lives alone. She has hypertension and osteoarthritis and takes amlodipine, acetaminophen, and diphenhydramine nightly for sleep. Over 6 months she has lost 10 lb (4.5 kg) without trying, feels exhausted by midday, has fallen twice, and now pushes on the armrests to rise from a chair. She has no chest pain, dyspnea or cough. Vital signs are normal. Heart and lung examinations are normal. Hemoglobin is 11.4 g/dL (114 g/L), creatinine is 0.9 mg/dL (80 micromol/L), and an electrocardiogram shows sinus rhythm.",
+    "lead": "Which of the following additional preoperative assessments is most likely to predict her postoperative course?",
+    "choices": [
+      { "id": "A", "text": "Ankle-brachial index" },
+      { "id": "B", "text": "Carotid duplex ultrasonography" },
+      { "id": "C", "text": "Dobutamine stress echocardiography" },
+      { "id": "D", "text": "Spirometry" },
+      { "id": "E", "text": "Timed up-and-go test" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the geriatric preoperative assessment: frailty predicts complications, length of stay, discharge to a facility and death better than age or organ-specific testing.",
+      "correct": "Unintentional weight loss, exhaustion, slowness, weakness and falls are the features of the frailty phenotype, a state of reduced physiologic reserve. Measured frailty, with a simple test such as the timed up-and-go, gait speed, grip strength or a validated frailty index, independently predicts postoperative complications, prolonged stay, discharge to a nursing facility and mortality in older surgical patients. The result guides the consent discussion, prehabilitation with exercise and nutrition, and planning for delirium prevention and discharge. Her nightly diphenhydramine, a strongly anticholinergic drug, should also be stopped as part of the medication review.",
+      "distractors": {
+        "A": "The ankle-brachial index screens for peripheral arterial disease in a patient with claudication, rest pain or a nonhealing wound. She has none of these, and the result would not predict recovery from a colectomy.",
+        "B": "Carotid imaging is for a patient with a transient ischemic attack, stroke or amaurosis. Screening asymptomatic patients before general surgery does not lower perioperative stroke.",
+        "C": "Stress testing is considered for elevated cardiac risk with poor functional capacity when the result would change management. She has no cardiac symptoms, and her limitation is from weakness, which the frailty assessment captures directly.",
+        "D": "Spirometry does not predict postoperative pulmonary complications after abdominal surgery better than the clinical assessment. It is used before lung resection or to characterize unexplained dyspnea."
+      },
+      "pearl": "In older adults, measure frailty, cognition and function: they predict surgical outcome better than age.",
+      "highYield": [
+        "Frailty phenotype: unintentional weight loss, exhaustion, weakness (grip), slow gait, low physical activity",
+        "Frailty independently predicts complications, longer stay, discharge to a facility and mortality",
+        "Geriatric preoperative assessment also covers cognition, function, falls, nutrition, depression, polypharmacy and goals of care",
+        "Medication review: stop or avoid anticholinergics (including diphenhydramine), benzodiazepines and meperidine in older adults",
+        "Preoperative cognitive impairment is the strongest predictor of postoperative delirium",
+        "Prehabilitation (exercise, protein supplementation) is offered when the timing of surgery allows"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Watch her walk before you book her operation",
+        "meaning": "A timed rise from a chair and short walk takes under a minute and reveals frailty. Slow, weak, tired, thinner and falling are the five signs, and they forecast complications and loss of independence better than the birth date."
+      }
+    },
+    "refs": ["Review: preoperative assessment of the older surgical patient, frailty and medication review"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-010",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Timing of hip fracture surgery",
+    "difficulty": 2,
+    "tags": ["hip-fracture", "geriatric", "timing-of-surgery"],
+    "stem": "An 85-year-old woman is admitted at 8 p.m. after a fall from standing at home. Radiographs show a displaced right femoral neck fracture. She has hypertension, stage 3 chronic kidney disease and mild dementia, and she walks indoors with a walker. She has no chest pain, exertional dyspnea, orthopnea or syncope. Pulse is 84/min, blood pressure is 142/80 mm Hg and oxygen saturation is 95% on room air. The lungs are clear, there is no murmur and there is no edema. Hemoglobin is 11.2 g/dL (112 g/L) and creatinine is 1.3 mg/dL (115 micromol/L). An electrocardiogram shows sinus rhythm with nonspecific T-wave changes that are unchanged from 1 year ago. Because her functional capacity is poor, a pharmacologic stress test is proposed; the earliest available appointment is in 3 days.",
+    "lead": "Which of the following is the most appropriate plan?",
+    "choices": [
+      { "id": "A", "text": "Coronary CT angiography, then operative repair" },
+      { "id": "B", "text": "Nonoperative management with analgesia and mobilization as tolerated" },
+      { "id": "C", "text": "Operative repair within 24 to 48 hours without further cardiac testing" },
+      { "id": "D", "text": "Operative repair after 5 days of inpatient medical optimization" },
+      { "id": "E", "text": "Pharmacologic stress testing in 3 days, then operative repair" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests timing of hip fracture surgery: medically stable older patients should be operated on within 24 to 48 hours of admission (American Academy of Orthopaedic Surgeons guideline, 2021), and stress testing should not delay a time-sensitive operation.",
+      "correct": "Hip fracture repair is urgent rather than elective. Delay beyond about 48 hours is associated with higher mortality and with more pneumonia, pressure injury, venous thromboembolism and delirium, because the patient stays immobile and in pain. She has no active cardiac condition: no acute coronary syndrome, decompensated heart failure, unstable arrhythmia or evidence of severe valve disease. A stress test would not change the decision to operate, since an abnormal result would not lead to revascularization before fracture surgery. She should proceed after rapid correction of volume, electrolytes and pain.",
+      "distractors": {
+        "A": "Anatomic coronary imaging in an asymptomatic patient would add delay and contrast exposure to an impaired kidney, and stable coronary disease would not be revascularized before an urgent operation.",
+        "B": "Nonoperative care is reserved for patients who were already nonambulatory with limited life expectancy or whose goals exclude surgery. A displaced femoral neck fracture treated without surgery leaves a patient who walked bedbound and in pain.",
+        "D": "Short delay is justified only to correct a specific reversible problem such as decompensated heart failure, severe electrolyte disturbance or anticoagulant effect. She has none, and days of bed rest are themselves harmful.",
+        "E": "Poor functional capacity prompts stress testing only before elective surgery and only when the result would change management. Here it would push surgery past 72 hours with no change in the plan."
+      },
+      "pearl": "A stable patient with a hip fracture goes to the operating room within 24 to 48 hours; only active, correctable conditions justify waiting.",
+      "highYield": [
+        "Hip fracture surgery within 24-48 hours of admission is associated with lower mortality and less pneumonia, pressure injury and delirium",
+        "Delay only for active conditions: acute coronary syndrome, decompensated heart failure, unstable arrhythmia, severe metabolic derangement",
+        "Stress testing is not indicated before urgent surgery when it will not change management",
+        "Displaced femoral neck fracture in an older adult: arthroplasty; intertrochanteric fracture: fixation with a sliding screw or nail",
+        "Add venous thromboembolism prophylaxis, regional analgesia, early weight bearing and osteoporosis treatment"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Broken hip: fix within two sunrises",
+        "meaning": "The operation should happen within 24 to 48 hours of admission. Every extra day in bed adds pneumonia, pressure injury, clots and delirium, so only an active, treatable medical problem is a reason to wait."
+      }
+    },
+    "refs": ["Review: perioperative management and timing of surgery for hip fracture in older adults"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-011",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "diagnosis",
+    "topic": "Preoperative testing before low-risk surgery",
+    "difficulty": 1,
+    "tags": ["preoperative-testing", "low-risk-surgery", "high-value-care"],
+    "stem": "A 38-year-old man is scheduled for an elective open repair of a reducible right inguinal hernia as an outpatient under monitored anesthesia care with local anesthetic. He has no medical conditions, takes no medications, has never had surgery, does not smoke and has no personal or family history of bleeding or of problems with anesthesia. He runs 3 miles three times a week. Pulse is 62/min, blood pressure is 118/72 mm Hg and body mass index is 24 kg/m2. Heart and lung examinations are normal. The preoperative order set offers a panel of routine tests.",
+    "lead": "Which of the following preoperative tests is most appropriate?",
+    "choices": [
+      { "id": "A", "text": "Chest radiograph" },
+      { "id": "B", "text": "Complete blood count and basic metabolic panel" },
+      { "id": "C", "text": "Electrocardiogram" },
+      { "id": "D", "text": "Prothrombin time and partial thromboplastin time" },
+      { "id": "E", "text": "No preoperative testing" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests selective preoperative testing: healthy patients having low-risk surgery need a history and examination and no routine laboratory, cardiac or radiographic studies.",
+      "correct": "Preoperative tests are ordered when the history, examination or the planned operation makes an abnormal result likely and when that result would change management. He is a healthy, active 38-year-old having a low-risk, minimal blood loss operation. In this group routine tests almost never change care, and the rare abnormal values are mostly false positives that cause delay, further testing and cost. The history and physical examination are the screening tool.",
+      "distractors": {
+        "A": "A chest radiograph is indicated for new or unexplained cardiopulmonary symptoms or signs. Routine films before surgery, at any age, do not change management.",
+        "B": "A blood count is appropriate when significant blood loss is expected or anemia is suspected, and electrolytes and creatinine when the patient has renal disease or takes diuretics, ACE inhibitors or digoxin. None applies here.",
+        "C": "An electrocardiogram is reasonable for known coronary, arrhythmic, structural heart or cerebrovascular disease before surgery of more than low risk. It is not indicated in an asymptomatic patient having a low-risk operation.",
+        "D": "Coagulation studies are for a personal or family bleeding history, liver disease or anticoagulant use. A careful bleeding history is a better screen than the prothrombin time."
+      },
+      "pearl": "Test the patient's diseases and the operation's risks, not the calendar: a healthy patient having low-risk surgery needs no tests.",
+      "highYield": [
+        "Healthy patient, low-risk operation: history and examination only",
+        "Electrocardiogram: known cardiovascular disease or significant risk factors before intermediate- or high-risk surgery",
+        "Chest radiograph: only for new or unstable cardiopulmonary findings",
+        "Coagulation tests: bleeding history, liver disease, anticoagulants; the bleeding history is the best screen",
+        "Pregnancy testing is offered to patients of childbearing potential when the result would change management",
+        "Hemoglobin and type and screen: operations with meaningful expected blood loss"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "No disease, no bleeding, no big operation: no tests",
+        "meaning": "Three questions decide routine testing: does the patient have a relevant disease or drug, is there a bleeding history, and does the operation carry real physiologic stress or blood loss? Three answers of no mean no tests."
+      }
+    },
+    "refs": ["Review: indications for preoperative laboratory, cardiac and radiographic testing"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-012",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Preoperative carbohydrate loading in enhanced recovery",
+    "difficulty": 2,
+    "tags": ["enhanced-recovery", "fasting", "insulin-resistance"],
+    "stem": "A 59-year-old woman without diabetes is scheduled for an elective laparoscopic low anterior resection within an enhanced recovery pathway. Her written instructions say that she may eat a light meal until 6 hours before the operation and drink clear liquids until 2 hours before it. She is also given 400 mL of a clear 12.5% maltodextrin drink to finish 2 to 3 hours before the scheduled start. She asks the resident why she is being told to drink a sugary liquid when her previous surgeon insisted on nothing by mouth after midnight.",
+    "lead": "Which of the following is the principal metabolic effect of this drink?",
+    "choices": [
+      { "id": "A", "text": "Attenuation of postoperative insulin resistance" },
+      { "id": "B", "text": "Buffering of gastric acid to a higher pH" },
+      { "id": "C", "text": "Expansion of plasma volume in place of intravenous fluid" },
+      { "id": "D", "text": "Promotion of hepatic gluconeogenesis" },
+      { "id": "E", "text": "Suppression of endogenous insulin secretion" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the physiologic basis of preoperative carbohydrate loading and the modern fasting intervals used in enhanced recovery pathways.",
+      "correct": "Surgical stress produces insulin resistance in proportion to the size of the operation, and overnight fasting adds to it by bringing the patient to the operating room in a catabolic, glycogen-depleted state. A carbohydrate drink taken 2 to 3 hours before surgery provokes an insulin response similar to a meal, so the patient enters surgery in a fed, anabolic state. This reduces postoperative insulin resistance and lessens thirst, hunger and anxiety; the effect on complications and length of stay is small. Clear fluids leave the stomach within about 90 minutes, so gastric volume at induction is not increased.",
+      "distractors": {
+        "B": "The drink does not neutralize acid. Its safety rests on rapid gastric emptying of clear liquids, which is why the 2-hour limit for clear fluids does not raise aspiration risk.",
+        "C": "A 400 mL drink improves comfort and hydration, but it does not replace intravenous fluid. Fluid balance in enhanced recovery comes from avoiding prolonged fasting and using goal-directed fluid during the operation.",
+        "D": "The carbohydrate load does the opposite: insulin release suppresses gluconeogenesis and glycogenolysis and replenishes hepatic glycogen.",
+        "E": "The drink stimulates insulin secretion. That fed-state insulin response is the mechanism by which the later stress-induced insulin resistance is blunted."
+      },
+      "pearl": "Carbohydrate drink 2 hours before surgery: the patient arrives fed, not fasted, and postoperative insulin resistance is reduced.",
+      "highYield": [
+        "Minimum fasting before anesthesia (American Society of Anesthesiologists practice guidelines, 2017): clear liquids 2 hours, breast milk 4 hours, formula or a light meal 6 hours, fatty meal or meat 8 hours",
+        "Preoperative carbohydrate loading reduces postoperative insulin resistance, thirst and anxiety; its effect on complications is small",
+        "Insulin resistance after surgery is proportional to the magnitude of the operation and is worsened by prolonged fasting",
+        "Clear liquids empty from the stomach within about 90 minutes; solids and fat take much longer",
+        "Other enhanced recovery elements: opioid-sparing analgesia, avoiding fluid overload, early feeding, early mobilization, early removal of tubes and catheters"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "2-4-6-8: clear, breast, light plate, heavy plate",
+        "meaning": "Minimum fasting hours before anesthesia: 2 for clear liquids, 4 for breast milk, 6 for formula, nonhuman milk or a light meal, and 8 for a fatty meal or meat. The carbohydrate drink is a clear liquid, so it fits the 2-hour slot.",
+        "note": "Delayed gastric emptying (gastroparesis, bowel obstruction) overrides these intervals."
+      }
+    },
+    "refs": ["Review: preoperative fasting intervals and the components of enhanced recovery pathways"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-013",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Antiemetic prophylaxis in Parkinson disease",
+    "difficulty": 3,
+    "tags": ["nausea-vomiting", "antiemetics", "dopamine-antagonists"],
+    "stem": "A 67-year-old woman with Parkinson disease is scheduled for a laparoscopic cholecystectomy. Her tremor and rigidity are well controlled with carbidopa-levodopa four times daily. She has never smoked. After a hysterectomy 10 years ago she vomited repeatedly for 2 days, and she becomes carsick easily. Opioids are expected to be needed after the operation. Her electrocardiogram shows sinus rhythm with a corrected QT interval of 420 ms. The anesthesiologist plans a propofol-based anesthetic with dexamethasone at induction and asks the surgical resident to order a second prophylactic antiemetic from a different drug class.",
+    "lead": "Which of the following drugs is most appropriate?",
+    "choices": [
+      { "id": "A", "text": "Droperidol" },
+      { "id": "B", "text": "Haloperidol" },
+      { "id": "C", "text": "Metoclopramide" },
+      { "id": "D", "text": "Ondansetron" },
+      { "id": "E", "text": "Prochlorperazine" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests risk scoring for postoperative nausea and vomiting and the receptor pharmacology of antiemetics: dopamine antagonists are avoided in Parkinson disease.",
+      "correct": "She has all four risk factors for postoperative nausea and vomiting (female sex, nonsmoker, previous postoperative vomiting or motion sickness, and postoperative opioids), so she needs combination prophylaxis with drugs from different classes. Ondansetron blocks serotonin 5-HT3 receptors on vagal afferents in the gut and in the chemoreceptor trigger zone. It has no action at dopamine receptors and does not worsen parkinsonism. Its main adverse effects are headache, constipation and dose-related QT prolongation, and her QT interval is normal.",
+      "distractors": {
+        "A": "Droperidol is a butyrophenone that blocks central D2 receptors. It is an effective antiemetic at low dose, but it can precipitate severe rigidity and akinesia in Parkinson disease, and it also prolongs the QT interval.",
+        "B": "Haloperidol is also a butyrophenone D2 antagonist. Even the small doses used for nausea can worsen parkinsonian motor symptoms.",
+        "C": "Metoclopramide blocks D2 receptors in the chemoreceptor trigger zone and the gut and crosses the blood-brain barrier. It causes extrapyramidal effects and directly opposes levodopa.",
+        "E": "Prochlorperazine is a phenothiazine with strong D2 blockade. Like the other dopamine antagonists, it is contraindicated in Parkinson disease."
+      },
+      "pearl": "In Parkinson disease, avoid every antiemetic that blocks dopamine; ondansetron and dexamethasone are safe choices.",
+      "highYield": [
+        "Risk factors for postoperative nausea and vomiting: female sex, nonsmoker, prior episode or motion sickness, postoperative opioids",
+        "Risk rises from about 10% with no factors to about 80% with all four; high risk gets two or more agents from different classes",
+        "Ondansetron: 5-HT3 antagonist, given near the end of surgery; adverse effects are headache, constipation and QT prolongation",
+        "Dexamethasone is given at induction; propofol-based anesthesia and opioid sparing lower baseline risk",
+        "Dopamine antagonists (metoclopramide, prochlorperazine, promethazine, droperidol, haloperidol) worsen Parkinson disease",
+        "Continue carbidopa-levodopa up to and soon after surgery: abrupt withdrawal can cause rigidity and hyperthermia"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Parkinson disease needs dopamine: block serotonin, not dopamine",
+        "meaning": "Ondansetron works on serotonin 5-HT3 receptors and leaves the dopamine pathway alone. Metoclopramide, prochlorperazine, droperidol and haloperidol all block D2 receptors and undo the effect of levodopa."
+      }
+    },
+    "refs": ["Review: risk factors and prophylaxis for postoperative nausea and vomiting, antiemetic pharmacology"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-014",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Postoperative urinary retention",
+    "difficulty": 1,
+    "tags": ["urinary-retention", "hernia-repair", "bladder-catheterization"],
+    "stem": "A 64-year-old man is in the recovery unit 7 hours after a laparoscopic bilateral inguinal hernia repair under general anesthesia. He received 1.5 L of crystalloid and two doses of intravenous hydromorphone. He has a weak urinary stream and nocturia at baseline and takes no medications. He has tried twice to void while standing and has passed nothing; he now reports lower abdominal pressure. He is afebrile, pulse is 88/min and blood pressure is 148/84 mm Hg. The suprapubic region is full and tender, and the port sites are dry. A bladder ultrasound scan shows a volume of 680 mL.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      { "id": "A", "text": "Bethanechol by mouth" },
+      { "id": "B", "text": "Bladder drainage by in-and-out catheterization" },
+      { "id": "C", "text": "Intravenous fluid bolus and reassessment in 4 hours" },
+      { "id": "D", "text": "Suprapubic catheter placement" },
+      { "id": "E", "text": "Tamsulosin and reassessment the next morning" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests recognition and first-line treatment of postoperative urinary retention: prompt bladder decompression by catheter once a large volume is confirmed.",
+      "correct": "Inability to void with suprapubic discomfort and a scanned volume well above 400 to 600 mL is postoperative urinary retention. The bladder must be emptied now, because sustained overdistension stretches the detrusor and can cause lasting contractile dysfunction, and it also causes pain, hypertension and bradycardia through autonomic reflexes. A single in-and-out catheterization is usually enough once anesthetic and opioid effects wear off, and it carries less infection risk than an indwelling catheter. If retention recurs, an indwelling catheter is left for a few days with an alpha-blocker before a voiding trial.",
+      "distractors": {
+        "A": "Bethanechol, a muscarinic agonist, has not been shown to resolve postoperative retention and is contraindicated when outlet obstruction is likely, as with his prostatic symptoms.",
+        "C": "More fluid adds volume to a bladder that is already overdistended. Generous intravenous fluid is itself a risk factor for retention after hernia and anorectal operations.",
+        "D": "A suprapubic catheter is used when urethral catheterization fails or is contraindicated, as with urethral injury or an impassable stricture. Nothing suggests that here.",
+        "E": "An alpha-blocker lowers the rate of retention when given prophylactically and helps a later voiding trial, but it does not empty a bladder holding 680 mL. Waiting until morning risks detrusor injury."
+      },
+      "pearl": "Cannot void, bladder scan above about 500 mL: drain the bladder now and avoid further overdistension.",
+      "highYield": [
+        "Risk factors: older age, male sex, prostatic enlargement, hernia and anorectal surgery, spinal or epidural anesthesia, opioids, anticholinergics, excess intravenous fluid",
+        "Diagnose with bladder ultrasound: inability to void with a volume above roughly 400-600 mL",
+        "First episode: in-and-out catheterization; recurrence: indwelling catheter for a few days plus an alpha-blocker",
+        "Prolonged overdistension damages the detrusor and can cause chronic retention",
+        "Prevention: restrict perioperative fluid, limit opioids, void before the operation, consider a prophylactic alpha-blocker in high-risk men"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Scan, drain, then think about why",
+        "meaning": "Confirm the volume with a bladder scan, empty the bladder with a single catheterization, and only then address the causes: opioids, fluid load, anesthesia and prostatic obstruction."
+      }
+    },
+    "refs": ["Review: postoperative urinary retention, risk factors and management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-015",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Postoperative demand ischemia",
+    "difficulty": 2,
+    "tags": ["myocardial-infarction", "supply-demand-mismatch", "transfusion"],
+    "stem": "A 74-year-old woman with hypertension, diabetes mellitus and a previous coronary stent placed 6 years ago is evaluated on the morning after an open left colectomy with an estimated blood loss of 700 mL. She rates her incisional pain as 8 of 10 and has no chest pain or dyspnea. Temperature is 37.4 C (99.3 F), pulse is 124/min and regular, blood pressure is 102/60 mm Hg and oxygen saturation is 97% on 2 L/min. The abdomen is soft and appropriately tender, the dressing is dry and the drain output is scant and serous. Hemoglobin is 6.8 g/dL (68 g/L), compared with 10.9 g/dL (109 g/L) before the operation, and was 6.9 g/dL 4 hours ago. An electrocardiogram obtained for tachycardia shows sinus tachycardia with new 2-mm horizontal ST depressions in leads V4 to V6. Troponin is mildly elevated. She received her usual aspirin this morning.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      { "id": "A", "text": "Emergency coronary angiography" },
+      { "id": "B", "text": "Intravenous alteplase" },
+      { "id": "C", "text": "Packed red blood cell transfusion and analgesia" },
+      { "id": "D", "text": "Rapid intravenous metoprolol to a heart rate below 60/min" },
+      { "id": "E", "text": "Unfractionated heparin infusion with clopidogrel loading" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests recognition of the usual form of postoperative myocardial infarction, a painless supply-demand (type 2) event, and its treatment by correcting the cause.",
+      "correct": "Most perioperative myocardial infarctions occur in the first 48 to 72 hours, are painless because of analgesia and residual anesthesia, and appear as ST depression with a troponin rise. They are usually caused by an imbalance of oxygen supply and demand across fixed coronary stenoses and not by acute plaque rupture. She has two clear drivers: severe anemia, which reduces supply, and pain-driven tachycardia, which raises demand and shortens diastolic coronary filling. Transfusion and effective analgesia treat the cause: a hemoglobin below 7 g/dL warrants red cells in any patient, and a more liberal target is generally used while myocardial ischemia is active. Aspirin and her statin are continued, and a beta-blocker is added cautiously once volume and hemoglobin are restored.",
+      "distractors": {
+        "A": "Emergency angiography is for ST-elevation infarction, or for non-ST-elevation infarction with ongoing ischemia, shock or electrical instability after the precipitants have been corrected. It also requires anticoagulation and antiplatelet loading one day after a colectomy.",
+        "B": "Fibrinolysis is used for ST-elevation infarction when timely percutaneous intervention is unavailable. It has no role in ST-depression infarction, and major surgery within the preceding weeks is a contraindication.",
+        "D": "Her tachycardia is compensating for anemia and a reduced blood volume. Rapid beta-blockade to a low heart rate would drop cardiac output and blood pressure and worsen coronary perfusion.",
+        "E": "Full anticoagulation with dual antiplatelet therapy treats plaque-rupture infarction. Here the mechanism is demand ischemia from anemia, and the bleeding risk on the first postoperative day is high, so it would be considered only if ischemia persists after correction."
+      },
+      "pearl": "Postoperative infarction is usually silent demand ischemia: find and fix the tachycardia, anemia, hypotension, hypoxia or pain before reaching for the catheterization laboratory.",
+      "highYield": [
+        "Most postoperative infarctions occur within 48-72 hours, are painless, and show ST depression rather than ST elevation",
+        "Mechanism is usually supply-demand mismatch: tachycardia, anemia, hypotension, hypoxemia, pain, hypothermia with shivering",
+        "Treat the precipitant first; continue aspirin and statin; add a beta-blocker once the patient is not hypovolemic or hypotensive",
+        "Transfuse below about 7 g/dL in stable patients; a higher threshold (about 8 g/dL or above) is generally used with cardiovascular disease or active ischemia",
+        "ST-elevation infarction after surgery: percutaneous intervention, not fibrinolysis",
+        "Isolated troponin elevation after noncardiac surgery independently predicts 30-day mortality"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A racing engine on a quarter tank of fuel",
+        "meaning": "The heart rate is the engine speed (demand) and hemoglobin is the fuel (supply). After surgery the usual infarct comes from running fast on too little: slow the engine by treating pain and refill the tank by transfusing."
+      }
+    },
+    "refs": ["Review: perioperative myocardial infarction and myocardial injury after noncardiac surgery"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-016",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Prolonged postoperative ileus",
+    "difficulty": 2,
+    "tags": ["ileus", "hypokalemia", "opioids"],
+    "stem": "A 63-year-old man has abdominal distension and nausea 5 days after an open right hemicolectomy for cancer. He has vomited twice and has not passed flatus since the operation. He has used 14 mg of intravenous hydromorphone by patient-controlled analgesia in the past 24 hours. Temperature is 37.2 C (99 F), pulse is 84/min and blood pressure is 128/76 mm Hg. The abdomen is distended and tympanitic with mild diffuse tenderness, no guarding and sparse bowel sounds; the incision is clean. Leukocyte count is 8,900/mm3, potassium is 3.0 mEq/L and magnesium is 1.4 mg/dL. CT with oral contrast shows uniformly dilated small bowel and colon with gas and contrast reaching the rectum, no transition point, no fluid collection and no extraluminal contrast.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      { "id": "A", "text": "Bowel rest and nasogastric decompression" },
+      { "id": "B", "text": "Colonoscopic decompression" },
+      { "id": "C", "text": "Exploratory laparotomy" },
+      { "id": "D", "text": "Intravenous neostigmine" },
+      { "id": "E", "text": "Water-soluble contrast enema" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the diagnosis and supportive management of prolonged postoperative ileus and its distinction from mechanical obstruction, anastomotic leak and colonic pseudo-obstruction.",
+      "correct": "Failure of bowel function to return by about the fifth day after open colectomy, with diffuse dilation of both small bowel and colon, contrast reaching the rectum, no transition point and no sign of sepsis, is a prolonged ileus. Treatment is supportive: nothing by mouth, a nasogastric tube because he is vomiting, intravenous fluid, and correction of the reversible contributors. Here those are hypokalemia and hypomagnesemia, which impair smooth muscle contraction, and a large opioid intake, which acts on mu receptors in the myenteric plexus. Magnesium is replaced with potassium, because hypokalemia is refractory until magnesium is corrected. Acetaminophen and, where safe, other nonopioid analgesics replace the opioid, and he is kept walking.",
+      "distractors": {
+        "B": "Colonoscopic decompression is for acute colonic pseudo-obstruction with a cecal diameter of about 12 cm or more that fails conservative care and neostigmine. It would also insufflate a fresh ileocolic anastomosis.",
+        "C": "Reoperation is indicated for peritonitis, anastomotic leak, strangulation or a complete mechanical obstruction that does not resolve. He has a soft abdomen, normal leukocyte count and no transition point.",
+        "D": "Neostigmine treats acute colonic pseudo-obstruction, with massive isolated colonic dilation, after reversible causes have been corrected. It is not a treatment for generalized ileus and is avoided with a recent anastomosis.",
+        "E": "A contrast enema assesses a low colorectal anastomosis or a suspected distal colonic obstruction. The CT has already shown contrast passing to the rectum without a leak."
+      },
+      "pearl": "Ileus with no transition point and no sepsis: rest the gut, fix potassium and magnesium, and cut the opioids.",
+      "highYield": [
+        "Normal return of motility after laparotomy: small bowel within about 24 hours, stomach 24-48 hours, colon 3-5 days",
+        "Ileus: diffuse dilation including the colon, no transition point; mechanical obstruction: transition point with collapsed distal bowel",
+        "Reversible causes: opioids, hypokalemia, hypomagnesemia, intra-abdominal abscess or leak, retroperitoneal hematoma, anticholinergic drugs",
+        "New ileus with fever, tachycardia or leukocytosis after an anastomosis is a leak until proved otherwise",
+        "Prevention: laparoscopy, opioid-sparing or epidural analgesia, avoiding fluid overload, early feeding, alvimopan, chewing gum",
+        "Start parenteral nutrition if enteral intake is not expected for about 7 days in a previously well-nourished patient"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Small bowel 1 day, stomach 2, colon 3 to 5",
+        "meaning": "Motility returns in that order after laparotomy: small bowel within about a day, stomach by the second day and colon between days 3 and 5. No flatus beyond that window is a prolonged ileus and prompts a search for a cause."
+      }
+    },
+    "refs": ["Review: postoperative ileus, differential diagnosis and supportive management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-017",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Alcohol withdrawal delirium with liver dysfunction",
+    "difficulty": 3,
+    "tags": ["alcohol-withdrawal", "benzodiazepines", "delirium-tremens"],
+    "stem": "A 54-year-old man becomes agitated 3 days after an emergency laparotomy with omental patch repair of a perforated duodenal ulcer. He remains on nothing by mouth with a nasogastric tube. His wife says he drinks about a pint of vodka daily. He is pulling at his lines, is disoriented and says insects are crawling on the walls. Temperature is 38.3 C (100.9 F), pulse is 126/min, blood pressure is 172/98 mm Hg and oxygen saturation is 97% on room air. He is diaphoretic with a coarse tremor. There is scleral icterus and there are spider angiomata. The abdomen is soft with appropriate incisional tenderness. Leukocyte count is 10,500/mm3, glucose is 104 mg/dL (5.8 mmol/L), total bilirubin is 3.8 mg/dL (65 micromol/L), albumin is 2.6 g/dL (26 g/L) and the international normalized ratio is 1.8. Thiamine is given.",
+    "lead": "Which of the following is the most appropriate pharmacotherapy?",
+    "choices": [
+      { "id": "A", "text": "Chlordiazepoxide by nasogastric tube on a fixed schedule" },
+      { "id": "B", "text": "Ethanol by intravenous infusion" },
+      { "id": "C", "text": "Haloperidol intravenously as the only agent" },
+      { "id": "D", "text": "Lorazepam intravenously, titrated to symptoms" },
+      { "id": "E", "text": "Propranolol intravenously as the only agent" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests recognition of alcohol withdrawal delirium on postoperative day 3 and the choice of benzodiazepine when hepatic synthetic function is impaired and the gut cannot be used.",
+      "correct": "Disorientation, visual hallucinations, fever, tachycardia, hypertension, diaphoresis and tremor 48 to 96 hours after the last drink are delirium tremens. Long-term alcohol use downregulates GABA-A activity and upregulates NMDA glutamate receptors, and benzodiazepines replace the missing GABA-A effect. They are the only class shown to prevent withdrawal seizures and lower mortality. Lorazepam is preferred here because it can be given intravenously and is cleared by glucuronidation to inactive products, a pathway that is relatively preserved in cirrhosis. Doses are repeated according to a symptom scale until he is calm but rousable.",
+      "distractors": {
+        "A": "Chlordiazepoxide is a good oral agent when the liver is healthy, but it depends on hepatic oxidation and has long-acting active metabolites that accumulate with impaired synthetic function. Enteral absorption is also unreliable after an upper gastrointestinal repair with a tube on suction.",
+        "B": "Ethanol infusion has a narrow margin, is hard to titrate, worsens liver injury and impairs wound healing. It is not recommended for prevention or treatment of withdrawal.",
+        "C": "Haloperidol controls agitation but does not treat the withdrawal state, lowers the seizure threshold and prolongs the QT interval. It can be added for hallucinations only after adequate benzodiazepine dosing.",
+        "E": "A beta-blocker masks the tachycardia, hypertension and tremor that guide dosing without preventing seizures or delirium. It is at most an adjunct."
+      },
+      "pearl": "Delirium tremens peaks at 2 to 4 days after the last drink; treat with benzodiazepines, and choose lorazepam when the liver is failing.",
+      "highYield": [
+        "Withdrawal timeline: tremor and anxiety 6-12 hours, seizures 12-48 hours, hallucinosis 12-48 hours, delirium tremens 48-96 hours",
+        "Benzodiazepines are first line; symptom-triggered dosing uses less drug than fixed schedules",
+        "Lorazepam and oxazepam are glucuronidated with no active metabolites: preferred in liver dysfunction and in older adults",
+        "Give thiamine before glucose to avoid precipitating Wernicke encephalopathy; replace magnesium, potassium and phosphate",
+        "New fever and confusion after surgery also call for a search for infection, hypoxemia and anastomotic or repair leak",
+        "Phenobarbital or propofol with intubation is used for withdrawal refractory to high-dose benzodiazepines"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Sick liver? Lorazepam and oxazepam: Liver OK with these",
+        "meaning": "Lorazepam and oxazepam skip hepatic oxidation and are cleared by glucuronidation to inactive products, so they do not accumulate in cirrhosis as diazepam and chlordiazepoxide do. Only lorazepam of the two is available intravenously."
+      }
+    },
+    "refs": ["Review: alcohol withdrawal syndromes in the surgical patient and benzodiazepine pharmacology"],
+    "status": "draft-ai"
+  }
+]

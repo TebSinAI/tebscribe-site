@@ -1,0 +1,753 @@
+[
+  {
+    "id": "ab-onc-015",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "applied-science",
+    "topic": "T-cell costimulation and belatacept",
+    "difficulty": 2,
+    "tags": ["t-cell-activation", "costimulation", "belatacept", "mhc"],
+    "stem": "A 46-year-old woman with end-stage renal disease from IgA nephropathy receives a living-donor kidney transplant. Because the team wants to avoid long-term calcineurin inhibitor nephrotoxicity, maintenance immunosuppression is planned with mycophenolate, prednisone and belatacept, a fusion protein of the extracellular domain of CTLA-4 and the Fc portion of human IgG1 that is given as a monthly intravenous infusion. Her Epstein-Barr virus IgG was confirmed to be positive before the drug was chosen.",
+    "lead": "This drug prevents T-cell activation by blocking which of the following interactions?",
+    "choices": [
+      { "id": "A", "text": "B7 (CD80/CD86) on the antigen-presenting cell with CD28 on the T cell" },
+      { "id": "B", "text": "CD40 on the antigen-presenting cell with CD40 ligand on the T cell" },
+      { "id": "C", "text": "Interleukin-2 with the alpha chain (CD25) of its receptor on the T cell" },
+      { "id": "D", "text": "MHC class I on the antigen-presenting cell with CD8 on the T cell" },
+      { "id": "E", "text": "MHC class II on the antigen-presenting cell with CD4 on the T cell" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the three-signal model of T-cell activation and where belatacept acts: it blocks the costimulatory second signal between B7 on the antigen-presenting cell and CD28 on the T cell.",
+      "correct": "A naive T cell needs more than antigen. Signal 1 is the T-cell receptor and CD3 recognising peptide on an MHC molecule. Signal 2 is costimulation: B7 (CD80 and CD86) on the antigen-presenting cell binds CD28 on the T cell. Signal 1 without signal 2 produces anergy rather than activation. CTLA-4 is the T cell's own off-switch and binds B7 with much higher affinity than CD28 does. Belatacept is a soluble CTLA-4 fused to an IgG1 Fc tail, so it coats B7 and CD28 never receives its signal. It spares the kidney from calcineurin inhibitor toxicity, at the price of more early acute rejection.",
+      "distractors": {
+        "B": "CD40 and CD40 ligand form a separate costimulatory pair that mainly licenses antigen-presenting cells and drives B-cell class switching. Belatacept does not bind either molecule.",
+        "C": "Interleukin-2 binding to CD25 is the proliferative third signal and is the target of basiliximab, a non-depleting monoclonal antibody used for induction.",
+        "D": "CD8 binding to MHC class I (HLA-A, -B, -C) stabilises signal 1 for cytotoxic T cells. No immunosuppressant in routine use blocks this contact.",
+        "E": "CD4 binding to MHC class II (HLA-DR, -DQ, -DP) stabilises signal 1 for helper T cells. This is antigen recognition, not costimulation, and belatacept does not interfere with it."
+      },
+      "pearl": "Belatacept is CTLA-4-Ig: it soaks up B7 so CD28 gets no second signal. It must not be given to a recipient who is Epstein-Barr virus seronegative.",
+      "highYield": [
+        "Signal 1: T-cell receptor/CD3 + peptide-MHC. Signal 2: B7 (CD80/86) + CD28. Signal 3: interleukin-2 driving proliferation through mTOR",
+        "Signal 1 without signal 2 -> anergy; this is the principle behind costimulation blockade",
+        "MHC class I (HLA-A, B, C): all nucleated cells, presents to CD8. MHC class II (HLA-DR, DQ, DP): antigen-presenting cells, presents to CD4",
+        "Belatacept: no nephrotoxicity and better long-term GFR than a calcineurin inhibitor, but more early acute rejection",
+        "Belatacept is contraindicated if EBV seronegative or unknown: high risk of post-transplant lymphoproliferative disorder, often in the central nervous system",
+        "Tacrolimus and cyclosporine block calcineurin (interleukin-2 transcription); basiliximab blocks CD25; sirolimus blocks mTOR"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A T cell is a vault that needs two keys",
+        "meaning": "The first key is antigen on MHC turning the T-cell receptor. The second key is B7 turning CD28. Belatacept is a decoy lock (CTLA-4) that swallows the second key, so the vault stays shut even though the first key has turned."
+      }
+    },
+    "refs": ["Review: three-signal model of T-cell activation and the sites of action of transplant immunosuppressants"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-016",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "applied-science",
+    "topic": "Serum sickness after antithymocyte globulin",
+    "difficulty": 2,
+    "tags": ["hypersensitivity", "induction", "antithymocyte-globulin", "serum-sickness"],
+    "stem": "A 38-year-old man returns to the clinic 11 days after a deceased-donor kidney transplant. He received rabbit antithymocyte globulin for induction, with the last dose on postoperative day 4, and takes tacrolimus, mycophenolate and prednisone 5 mg daily. For 2 days he has had fever, an itchy rash, pain in both wrists and knees, and jaw pain when he chews. Temperature is 38.6 C (101.5 F), pulse is 96/min and blood pressure is 134/82 mm Hg. There is a morbilliform rash over the trunk with a band of erythema along the sides of the hands and feet. Both wrists are swollen and tender. The graft is not tender and urine output is unchanged.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Leukocyte count", "5,800/mm3"],
+        ["Serum creatinine", "1.3 mg/dL (115 micromol/L), unchanged from discharge"],
+        ["Serum C3", "52 mg/dL (reference 90-180)"],
+        ["Serum C4", "6 mg/dL (reference 10-40)"],
+        ["Urinalysis", "No blood or protein"],
+        ["Blood cultures", "No growth at 48 hours"]
+      ]
+    },
+    "lead": "Which of the following mechanisms best explains this illness?",
+    "choices": [
+      { "id": "A", "text": "Cross-linking of IgE on mast cells with release of histamine" },
+      { "id": "B", "text": "Binding of IgG to antigens fixed on his own cells, with complement lysis" },
+      { "id": "C", "text": "Deposition of circulating antigen-antibody complexes in vessels and joints" },
+      { "id": "D", "text": "Recruitment of macrophages by sensitized T cells over 48 to 72 hours" },
+      { "id": "E", "text": "Release of cytokines from lymphocytes as the drug binds them during infusion" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests recognition of serum sickness after a polyclonal animal-derived induction agent and its classification as a type III (immune complex) hypersensitivity reaction.",
+      "correct": "Rabbit antithymocyte globulin is foreign protein. About 1 to 2 weeks after exposure the recipient makes antibody against the rabbit immunoglobulin while it is still circulating. The resulting immune complexes lodge in small vessels, synovium and skin and fix complement, which is why C3 and C4 are low. Fever, rash, polyarthralgia and jaw pain with a stable creatinine is the typical picture of serum sickness, a type III hypersensitivity reaction. It is treated with a short course of corticosteroids; plasmapheresis is used for severe or refractory cases.",
+      "distractors": {
+        "A": "IgE-mediated (type I) reactions cause urticaria, bronchospasm and hypotension within minutes of exposure. A reaction that starts a week after the last dose and consumes complement is not anaphylaxis.",
+        "B": "Antibody against fixed cell-surface antigens is type II hypersensitivity, the mechanism of hyperacute rejection and of hemolytic transfusion reactions. It would injure the graft or blood cells, not cause arthralgia and rash with normal graft function.",
+        "D": "T cell-mediated (type IV) reactions underlie contact dermatitis, the tuberculin test and acute cellular rejection. They do not consume complement, and rejection would raise the creatinine.",
+        "E": "Cytokine release syndrome does occur with antithymocyte globulin, but it appears during or within hours of the first infusion as fever, rigors and hypotension, which is why patients are premedicated with a corticosteroid, acetaminophen and an antihistamine."
+      },
+      "pearl": "Fever, rash and joint or jaw pain 1 to 2 weeks after rabbit or horse antithymocyte globulin, with low complement and a working graft, is serum sickness: type III, treat with steroids.",
+      "highYield": [
+        "Type I: IgE, mast cells, minutes. Type II: IgG or IgM against fixed cell antigens. Type III: immune complexes. Type IV: T cells, 48-72 hours",
+        "Hyperacute rejection = type II (preformed antibody to ABO or HLA); acute cellular rejection = type IV",
+        "Antithymocyte globulin: polyclonal rabbit or horse IgG that depletes T cells; used for induction and for steroid-resistant rejection",
+        "Antithymocyte globulin toxicity: first-dose cytokine release, leukopenia, thrombocytopenia, serum sickness, more CMV and lymphoproliferative disorder",
+        "Basiliximab: non-depleting monoclonal antibody to CD25 (interleukin-2 receptor); few side effects, used in low-risk recipients",
+        "IgM is a pentamer and the first antibody made; IgG is the main secondary-response antibody and crosses the placenta; IgA protects mucosal surfaces"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Type III is a traffic jam of complexes",
+        "meaning": "Antigen-antibody complexes are trucks too big for the side streets. They pile up where the road narrows (small vessels, joints, skin, glomeruli) and burn complement while they sit there. It takes a week or two to build the trucks, so the jam comes late."
+      }
+    },
+    "refs": ["Review: hypersensitivity reactions and adverse effects of lymphocyte-depleting induction agents"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-017",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "diagnosis",
+    "topic": "Chronic rejection of a kidney graft",
+    "difficulty": 3,
+    "tags": ["chronic-rejection", "kidney-transplant", "graft-biopsy"],
+    "stem": "A 47-year-old woman is seen 6 years after a living-unrelated kidney transplant. She lost her insurance 2 years ago and admits that she often misses doses of tacrolimus and mycophenolate. Her serum creatinine has risen slowly from 1.3 to 2.4 mg/dL over 18 months. She has no fever or graft pain. Blood pressure is 158/94 mm Hg. The graft is not tender and there is 1+ ankle edema. Duplex ultrasonography shows normal renal artery velocities and no hydronephrosis. Laboratory studies are shown.\n\nGraft biopsy shows interstitial fibrosis and tubular atrophy, duplication of the glomerular basement membrane, concentric fibrous thickening of the arterial intima and C4d staining of peritubular capillaries. There is no tubulitis, and immunostaining for SV40 is negative.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Serum creatinine", "2.4 mg/dL (212 micromol/L)"],
+        ["Urine protein", "2.1 g/24 h"],
+        ["Tacrolimus trough", "3.1 ng/mL (low)"],
+        ["Plasma BK virus PCR", "Not detected"],
+        ["Donor-specific anti-HLA-DQ antibody", "Present; absent 3 years ago"]
+      ]
+    },
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      { "id": "A", "text": "Acute T cell-mediated rejection" },
+      { "id": "B", "text": "BK polyomavirus nephropathy" },
+      { "id": "C", "text": "Calcineurin inhibitor nephrotoxicity" },
+      { "id": "D", "text": "Chronic antibody-mediated rejection" },
+      { "id": "E", "text": "Transplant renal artery stenosis" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests recognition of chronic rejection of a kidney graft by its slow course, proteinuria and hypertension, new donor-specific antibody and a biopsy with fibrosis, transplant glomerulopathy and arterial intimal thickening.",
+      "correct": "Chronic rejection develops over months to years as a slow rise in creatinine with proteinuria and hypertension. Under-immunosuppression, here from missed doses and a low trough, allows a new donor-specific anti-HLA antibody to form. The antibody injures graft endothelium again and again, and the healed injury is what the biopsy shows: double contours of the glomerular basement membrane (transplant glomerulopathy), concentric fibrous intimal thickening of arteries, interstitial fibrosis and tubular atrophy, with C4d as the footprint of complement on peritubular capillaries. No treatment reliably reverses it; management is to restore adherence and adequate immunosuppression, control blood pressure and proteinuria, and plan for retransplantation.",
+      "distractors": {
+        "A": "Acute T cell-mediated rejection shows lymphocytes invading tubules (tubulitis) and interstitium, usually with a faster creatinine rise. The biopsy shows no tubulitis and the changes are scarring, not active cellular infiltration.",
+        "B": "BK nephropathy is a disease of over-immunosuppression in the first 1 to 2 years. It shows viral inclusions in tubular cells with positive SV40 staining and viremia, all absent here.",
+        "C": "Calcineurin inhibitor toxicity causes nodular hyaline deposits in afferent arterioles and striped interstitial fibrosis, with little proteinuria, in a patient with adequate or high drug exposure. This patient's trough is low, and C4d, donor-specific antibody and glomerular double contours point to antibody.",
+        "E": "Renal artery stenosis also presents with hypertension and a rising creatinine, but duplex velocities are normal and stenosis would not explain heavy proteinuria or the biopsy findings."
+      },
+      "pearl": "Years after transplant, a creeping creatinine with proteinuria, hypertension, new donor-specific antibody and fibrosis with arterial intimal thickening is chronic rejection; nonadherence is the usual driver.",
+      "highYield": [
+        "Chronic rejection: months to years; antibody- and T cell-driven vascular injury -> intimal fibrosis, graft fibrosis and atrophy; poorly treatable",
+        "Kidney: interstitial fibrosis, tubular atrophy, transplant glomerulopathy (basement membrane double contours), proteinuria",
+        "Other organs: heart -> diffuse coronary allograft vasculopathy; lung -> bronchiolitis obliterans; liver -> vanishing bile ducts",
+        "Calcineurin inhibitor toxicity: afferent arteriolar hyalinosis and striped fibrosis, bland urine, adequate or high trough",
+        "BK nephropathy: tubular viral inclusions, SV40 positive, treated by lowering immunosuppression; chronic rejection needs more reliable immunosuppression",
+        "Medication nonadherence is a leading cause of late graft loss"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Rejection silts up the artery; the drug beads the arteriole",
+        "meaning": "Chronic rejection narrows arteries from the inside with concentric intimal fibrosis, like silt lining a pipe, and comes with protein in the urine and a low drug level. Calcineurin inhibitor toxicity leaves hyaline beads on the small afferent arteriole and stripes of fibrosis, with bland urine and an adequate or high level."
+      }
+    },
+    "refs": ["Review: hyperacute, acute and chronic rejection and the differential diagnosis of late kidney graft dysfunction"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-018",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "applied-science",
+    "topic": "Tacrolimus toxicity from a drug interaction",
+    "difficulty": 2,
+    "tags": ["tacrolimus", "drug-interaction", "cytochrome-p450", "immunosuppression"],
+    "stem": "A 61-year-old man comes to the emergency department 14 months after liver transplantation for alcohol-associated cirrhosis. For 3 days he has had a worsening tremor of both hands, headache and nausea. He is eating and drinking normally. His only immunosuppressant is tacrolimus, and his trough levels have been stable for a year. Six days ago a walk-in clinic prescribed clarithromycin for bronchitis. Temperature is 36.9 C (98.4 F), pulse is 84/min and blood pressure is 168/96 mm Hg. He has a coarse tremor of the outstretched hands. Mucous membranes are moist, there is no rash and the abdomen is not tender.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Serum creatinine", "2.3 mg/dL (203 micromol/L); 1.1 mg/dL (97 micromol/L) one month ago"],
+        ["Serum potassium", "5.9 mEq/L"],
+        ["Serum magnesium", "1.2 mg/dL"],
+        ["Serum glucose", "248 mg/dL (13.8 mmol/L)"],
+        ["AST / ALT", "28 / 31 U/L"],
+        ["Urinalysis", "No cells, casts or protein"],
+        ["Tacrolimus trough", "Pending"]
+      ]
+    },
+    "lead": "Which of the following is the most likely mechanism of these findings?",
+    "choices": [
+      { "id": "A", "text": "Induction of cytochrome P450 3A4" },
+      { "id": "B", "text": "Inhibition of cytochrome P450 3A4" },
+      { "id": "C", "text": "Inhibition of renal tubular creatinine secretion" },
+      { "id": "D", "text": "Interstitial nephritis from the new antibiotic" },
+      { "id": "E", "text": "Prerenal azotemia from reduced oral intake" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the adverse-effect profile of tacrolimus and the mechanism by which a macrolide antibiotic precipitates toxicity: inhibition of CYP3A4 metabolism.",
+      "correct": "Tacrolimus has a narrow therapeutic window and is cleared by cytochrome P450 3A4 (and pumped by P-glycoprotein) in the gut wall and liver. Clarithromycin inhibits both, so a dose that was correct for a year now produces a toxic level. The picture is the tacrolimus toxicity profile: nephrotoxicity from afferent arteriolar vasoconstriction, tremor and headache, hypertension, hyperkalemia, hypomagnesemia and hyperglycemia. The liver graft is uninvolved. Management is to hold or reduce tacrolimus, check the level, stop the interacting drug and choose an alternative such as azithromycin, which has little effect on CYP3A4.",
+      "distractors": {
+        "A": "Enzyme inducers such as rifampin, phenytoin, carbamazepine and St John's wort lower tacrolimus levels. The danger then is rejection, not tremor, hyperkalemia and a rising creatinine.",
+        "C": "Trimethoprim and cimetidine raise serum creatinine by blocking its tubular secretion without true kidney injury. That would not explain tremor, hypertension, low magnesium or hyperglycemia, and he is not taking either drug.",
+        "D": "Allergic interstitial nephritis can follow antibiotics, but it usually brings fever, rash, eosinophilia or white cells in the urine, and it does not cause tremor, hypomagnesemia or hyperglycemia.",
+        "E": "He is eating and drinking and is hypertensive with moist mucous membranes. Volume depletion would not account for the neurologic and metabolic findings."
+      },
+      "pearl": "A stable transplant patient with new tremor, high potassium and a rising creatinine after a new prescription has calcineurin inhibitor toxicity until proven otherwise: look for a CYP3A4 inhibitor.",
+      "highYield": [
+        "Tacrolimus toxicity: nephrotoxicity, tremor and headache, hypertension, hyperkalemia, hypomagnesemia, new-onset diabetes, alopecia",
+        "Cyclosporine shares the nephrotoxicity but adds gingival hyperplasia and hirsutism, with more hypertension and hyperlipidemia",
+        "CYP3A4 inhibitors raise levels: azole antifungals, clarithromycin and erythromycin, diltiazem and verapamil, protease inhibitors, grapefruit",
+        "CYP3A4 inducers lower levels and risk rejection: rifampin, phenytoin, carbamazepine, phenobarbital, St John's wort",
+        "Mycophenolate: diarrhea and leukopenia, teratogenic. Corticosteroids: hyperglycemia, poor wound healing, osteoporosis",
+        "Calcineurin inhibitors constrict the afferent arteriole; chronic use causes arteriolar hyalinosis and striped fibrosis"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Inhibitors plug the drain; inducers widen it",
+        "meaning": "Picture tacrolimus as water in a bath whose drain is CYP3A4. Azoles, macrolides, diltiazem and grapefruit plug the drain, and the bath overflows onto kidney, nerves and potassium. Rifampin and the older anticonvulsants widen the drain, the bath empties and the graft is rejected."
+      }
+    },
+    "refs": ["Review: adverse effects and drug interactions of calcineurin inhibitors and other maintenance immunosuppressants"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-019",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "management",
+    "topic": "Tissue-invasive cytomegalovirus disease",
+    "difficulty": 1,
+    "tags": ["cytomegalovirus", "opportunistic-infection", "kidney-transplant"],
+    "stem": "A 55-year-old man is admitted 8 months after a deceased-donor kidney transplant with 1 week of fever, malaise, crampy abdominal pain and bloody diarrhea. The donor was cytomegalovirus IgG positive and the recipient was negative. He finished 6 months of valganciclovir prophylaxis 2 months ago. He takes tacrolimus, mycophenolate and prednisone. Temperature is 38.7 C (101.7 F), pulse is 104/min and blood pressure is 118/70 mm Hg. The abdomen is soft with mild diffuse tenderness. Laboratory studies are shown. Colonoscopy shows patchy shallow ulcers; biopsy shows enlarged cells with basophilic intranuclear inclusions surrounded by a clear halo.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Leukocyte count", "2,400/mm3"],
+        ["Platelet count", "98,000/mm3"],
+        ["ALT", "112 U/L"],
+        ["Serum creatinine", "1.5 mg/dL (133 micromol/L); baseline 1.4 mg/dL"],
+        ["Stool Clostridioides difficile toxin PCR", "Negative"]
+      ]
+    },
+    "lead": "In addition to lowering the mycophenolate dose, which of the following is the most appropriate treatment?",
+    "choices": [
+      { "id": "A", "text": "Acyclovir" },
+      { "id": "B", "text": "Cidofovir" },
+      { "id": "C", "text": "Fidaxomicin" },
+      { "id": "D", "text": "Foscarnet" },
+      { "id": "E", "text": "Ganciclovir" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests recognition of late-onset tissue-invasive cytomegalovirus disease in a donor-positive, recipient-negative transplant recipient and its first-line treatment with intravenous ganciclovir.",
+      "correct": "A seronegative recipient of a seropositive organ has the highest risk of cytomegalovirus disease, and in patients who receive prophylaxis it typically appears in the months after the drug is stopped. Fever, leukopenia, thrombocytopenia, mild hepatitis and colitis with intranuclear 'owl's eye' inclusions on biopsy establish tissue-invasive disease. Treatment is intravenous ganciclovir together with a reduction in immunosuppression, usually the antimetabolite, continued until symptoms resolve and viremia clears. Oral valganciclovir is acceptable for mild disease, but severe gastrointestinal disease is treated intravenously because absorption is unreliable.",
+      "distractors": {
+        "A": "Acyclovir treats herpes simplex and varicella-zoster. It is too weak against cytomegalovirus to treat established disease.",
+        "B": "Cidofovir is active against cytomegalovirus but is markedly nephrotoxic. It is a reserve drug for resistant virus, not first-line treatment in a kidney recipient.",
+        "C": "Fidaxomicin treats Clostridioides difficile colitis, which was excluded by the stool test and would not produce viral inclusions, leukopenia or hepatitis.",
+        "D": "Foscarnet is used when ganciclovir fails because of a UL97 kinase mutation. It is nephrotoxic and wastes electrolytes, so it is not the first choice."
+      },
+      "pearl": "Donor positive, recipient negative is the high-risk CMV pairing; disease often appears after prophylaxis stops. Tissue-invasive disease is treated with intravenous ganciclovir and less immunosuppression.",
+      "highYield": [
+        "Highest CMV risk: donor seropositive, recipient seronegative; also after lymphocyte-depleting antibody therapy",
+        "Timing: classically months 1 to 6, or shortly after valganciclovir prophylaxis ends",
+        "CMV syndrome: fever, leukopenia, thrombocytopenia. Tissue-invasive: colitis, hepatitis, pneumonitis, retinitis",
+        "Diagnosis: quantitative plasma PCR; biopsy with intranuclear owl's eye inclusions proves tissue invasion",
+        "Ganciclovir causes bone marrow suppression; resistance arises from UL97 mutation -> foscarnet",
+        "CMV is immunomodulatory: it raises the risk of rejection and of other opportunistic infections"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The donor brings the owl; the naive host has no cage",
+        "meaning": "A seropositive donor organ carries latent CMV (the owl with its owl's eye inclusions). A seronegative recipient has no memory T cells to cage it. Valganciclovir keeps the cage door shut; when prophylaxis ends, the owl flies. Ganciclovir is the net."
+      }
+    },
+    "refs": ["Review: cytomegalovirus risk stratification, prophylaxis and treatment after solid organ transplantation"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-020",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "management",
+    "topic": "BK polyomavirus nephropathy",
+    "difficulty": 2,
+    "tags": ["bk-virus", "kidney-transplant", "over-immunosuppression"],
+    "stem": "A 49-year-old woman is found on routine testing to have a serum creatinine of 1.9 mg/dL, up from 1.2 mg/dL 2 months ago. She received a deceased-donor kidney transplant 10 months ago with antithymocyte globulin induction and takes tacrolimus, mycophenolate and prednisone. She feels well. Temperature is 36.8 C (98.2 F) and blood pressure is 132/80 mm Hg. The graft is not tender. Ultrasonography shows no hydronephrosis and normal vascular flow. Laboratory studies are shown. Graft biopsy shows tubulointerstitial inflammation with enlarged tubular epithelial nuclei containing basophilic inclusions; immunostaining for SV40 large T antigen is positive.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Serum creatinine", "1.9 mg/dL (168 micromol/L)"],
+        ["Tacrolimus trough", "11 ng/mL"],
+        ["Urinalysis", "No protein; cytology shows decoy cells"],
+        ["Plasma BK virus PCR", "180,000 copies/mL"],
+        ["Donor-specific anti-HLA antibody", "Not detected"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Intravenous ganciclovir" },
+      { "id": "B", "text": "Plasmapheresis and intravenous immune globulin" },
+      { "id": "C", "text": "Pulse intravenous methylprednisolone" },
+      { "id": "D", "text": "Rabbit antithymocyte globulin" },
+      { "id": "E", "text": "Reduction of maintenance immunosuppression" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests recognition of BK polyomavirus nephropathy and the principle that it is treated by reducing immunosuppression, the opposite of the treatment for the rejection it imitates.",
+      "correct": "BK virus lies dormant in urothelium and tubular cells and reactivates when a kidney recipient is over-immunosuppressed, most often in the first 1 to 2 years. Decoy cells in the urine, high-level viremia and a biopsy with tubular viral inclusions that stain for SV40 make the diagnosis. There is no reliably effective antiviral drug. The treatment is to lower maintenance immunosuppression, usually by reducing or stopping the antimetabolite and lowering the calcineurin inhibitor target, and then to follow the plasma viral load and creatinine closely, since rejection can follow.",
+      "distractors": {
+        "A": "Ganciclovir treats cytomegalovirus. It has no useful activity against polyomavirus, and no other antiviral has been shown to clear BK reliably.",
+        "B": "Plasmapheresis with immune globulin treats antibody-mediated rejection. No donor-specific antibody is present and the biopsy shows virus, not capillary antibody injury.",
+        "C": "Pulse steroids treat acute cellular rejection. The tubulointerstitial inflammation of BK nephropathy looks similar, which is the trap; more immunosuppression accelerates viral destruction of the graft.",
+        "D": "Antithymocyte globulin is reserved for severe or steroid-resistant rejection. T-cell depletion is a cause of BK reactivation and would make it worse."
+      },
+      "pearl": "A rising creatinine with BK viremia and SV40-positive tubular inclusions means too much immunosuppression: turn it down, do not pulse steroids.",
+      "highYield": [
+        "BK polyomavirus: latent in the urinary tract; reactivates with over-immunosuppression, typically in the first 1-2 years after kidney transplant",
+        "Screen with plasma BK PCR; urine decoy cells are sensitive but not specific; biopsy with SV40 stain confirms nephropathy",
+        "Histology mimics acute cellular rejection (tubulitis); SV40 staining separates them",
+        "Treatment: reduce immunosuppression and monitor viral load; no proven antiviral",
+        "BK can also cause transplant ureteral stenosis, and hemorrhagic cystitis after bone marrow transplantation",
+        "JC polyomavirus is the related virus that causes progressive multifocal leukoencephalopathy"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "BK: Back off, for the Kidney",
+        "meaning": "The two letters hold the treatment and the target organ. BK virus attacks the transplanted kidney when immunosuppression is too heavy, and the only reliable therapy is to back off the drugs."
+      }
+    },
+    "refs": ["Review: viral infections of the kidney allograft and the differential diagnosis of graft dysfunction in the first year"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-021",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "management",
+    "topic": "Pneumocystis prophylaxis after transplant",
+    "difficulty": 1,
+    "tags": ["pneumocystis", "prophylaxis", "opportunistic-infection"],
+    "stem": "A 63-year-old man comes to the emergency department 5 months after liver transplantation with 2 weeks of progressive shortness of breath on exertion, dry cough and low-grade fever. He was treated with pulse corticosteroids for rejection 3 months ago and takes tacrolimus, mycophenolate and prednisone. He stopped one of his preventive medications 4 months ago when the prescription ran out and cannot recall its name. Temperature is 38.1 C (100.6 F), pulse is 108/min and respirations are 26/min. Oxygen saturation is 88% on room air and falls to 80% when he walks. The lungs are clear. Serum lactate dehydrogenase and beta-D-glucan are elevated and plasma cytomegalovirus PCR is negative. CT of the chest shows diffuse bilateral ground-glass opacities. Silver stain of bronchoalveolar lavage fluid shows clusters of cup-shaped cysts.",
+    "lead": "Prophylaxis with which of the following drugs would most likely have prevented this infection?",
+    "choices": [
+      { "id": "A", "text": "Fluconazole" },
+      { "id": "B", "text": "Isoniazid" },
+      { "id": "C", "text": "Nystatin" },
+      { "id": "D", "text": "Trimethoprim-sulfamethoxazole" },
+      { "id": "E", "text": "Valganciclovir" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests recognition of Pneumocystis jirovecii pneumonia in a transplant recipient and knowledge that trimethoprim-sulfamethoxazole is the standard prophylaxis.",
+      "correct": "Subacute dyspnea and dry cough with hypoxemia that worsens on exertion, a clear chest, raised lactate dehydrogenase and beta-D-glucan, diffuse ground-glass opacities and cup-shaped cysts on silver stain are Pneumocystis jirovecii pneumonia. The risk peaks in the first 6 months after transplantation and rises again after treatment for rejection. Low-dose trimethoprim-sulfamethoxazole prevents it almost completely. It is given through the early high-risk period (the length varies by organ and program, and some continue it for life) and is restarted whenever immunosuppression is intensified. The same drug in high dose is the treatment of choice.",
+      "distractors": {
+        "A": "Fluconazole prevents Candida infection, for which liver recipients are at particular risk. Pneumocystis is a fungus but lacks ergosterol in its membrane, so azoles do not work against it.",
+        "B": "Isoniazid treats latent tuberculosis in recipients with a positive screening test. Tuberculosis would not produce cysts on silver stain or diffuse ground-glass change.",
+        "C": "Nystatin swish-and-swallow prevents oropharyngeal candidiasis. It is not absorbed and offers no protection in the lung.",
+        "E": "Valganciclovir prevents cytomegalovirus disease. Cytomegalovirus pneumonitis can look similar on imaging, but the PCR is negative and the lavage shows Pneumocystis."
+      },
+      "pearl": "Every solid organ recipient goes home on trimethoprim-sulfamethoxazole; exertional hypoxemia with ground-glass lungs in a patient who stopped it is Pneumocystis pneumonia.",
+      "highYield": [
+        "Pneumocystis pneumonia: subacute dyspnea, dry cough, exertional desaturation, clear chest, high LDH and beta-D-glucan, ground-glass opacities",
+        "Diagnosis: silver or immunofluorescent stain or PCR of induced sputum or bronchoalveolar lavage; the organism cannot be cultured",
+        "Prophylaxis: trimethoprim-sulfamethoxazole through the early high-risk months after transplant and again after rejection treatment",
+        "The same prophylaxis also protects against Toxoplasma and Listeria and reduces urinary tract infection; protection against Nocardia is incomplete",
+        "Sulfa allergy alternatives: dapsone (check G6PD first), atovaquone or monthly inhaled pentamidine",
+        "Trimethoprim raises potassium and raises creatinine without injury by blocking tubular secretion"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "One small pill guards the lungs, the brain and the bladder",
+        "meaning": "Trimethoprim-sulfamethoxazole is the single cheapest protection a recipient takes: Pneumocystis in the lungs, Toxoplasma and Listeria in the brain, and bacteria in the urinary tract. When a transplant patient is short of breath, ask first whether the small pill was stopped."
+      }
+    },
+    "refs": ["Review: timeline of infection after solid organ transplantation and standard antimicrobial prophylaxis"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-022",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "diagnosis",
+    "topic": "Skin cancer after organ transplantation",
+    "difficulty": 1,
+    "tags": ["skin-cancer", "squamous-cell-carcinoma", "post-transplant-malignancy"],
+    "stem": "A 62-year-old man with fair skin comes to the clinic because of a growth on the back of his left hand that has enlarged over 2 months. He received a kidney transplant 12 years ago and takes cyclosporine, azathioprine and prednisone. He worked outdoors as a roofer for 30 years. Examination shows a 1.5-cm firm, flesh-colored nodule with a thick keratotic crust and a central ulcer on the dorsum of the left hand. The surrounding skin has many rough, scaly, erythematous macules, and there are several common warts on both hands. There is no epitrochlear or axillary lymphadenopathy.",
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      { "id": "A", "text": "Amelanotic melanoma" },
+      { "id": "B", "text": "Cutaneous squamous cell carcinoma" },
+      { "id": "C", "text": "Kaposi sarcoma" },
+      { "id": "D", "text": "Merkel cell carcinoma" },
+      { "id": "E", "text": "Nodular basal cell carcinoma" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests knowledge that cutaneous squamous cell carcinoma is the most common malignancy after solid organ transplantation and recognition of its typical appearance.",
+      "correct": "A firm, keratotic, ulcerated nodule arising on sun-damaged skin among actinic keratoses is squamous cell carcinoma. Skin cancer is the most common malignancy in transplant recipients, and immunosuppression reverses the usual ratio: in the general population basal cell carcinoma is several times more common, but in recipients squamous cell carcinoma predominates, with a risk many times that of the general population. These tumors are more often multiple, grow faster, and recur and metastasize more often. Risk rises with years of immunosuppression, sun exposure, fair skin and human papillomavirus, and azathioprine adds to it by sensitizing skin to ultraviolet A.",
+      "distractors": {
+        "A": "Melanoma is more frequent after transplantation, but it is far less common than squamous cell carcinoma, and a keratotic crusted nodule among actinic keratoses is not its usual appearance.",
+        "C": "Kaposi sarcoma, caused by human herpesvirus 8, is greatly increased in recipients but presents as violaceous macules, plaques or nodules, often on the legs or mucosa, not as a keratotic ulcerated nodule.",
+        "D": "Merkel cell carcinoma is a rare, rapidly growing, smooth red or violet dome-shaped nodule without keratin. It is more common in recipients but remains much rarer than squamous cell carcinoma.",
+        "E": "Basal cell carcinoma is the most common skin cancer in the general population and appears as a pearly papule with telangiectasia and a rolled border. After transplantation it is outnumbered by squamous cell carcinoma."
+      },
+      "pearl": "After transplantation the most common cancer is skin cancer, and the most common skin cancer is squamous cell, not basal cell; it behaves more aggressively than in other patients.",
+      "highYield": [
+        "Most common malignancy after solid organ transplant: cutaneous squamous cell carcinoma; lymphoproliferative disorder is the classic non-skin one",
+        "General population: basal cell > squamous cell. Transplant recipients: squamous cell > basal cell",
+        "Post-transplant squamous cell carcinoma: multiple, faster growing, more recurrence and nodal metastasis",
+        "Management: complete excision, reduce immunosuppression where safe, consider converting to an mTOR inhibitor, which lowers the rate of new tumors",
+        "Prevention: sun protection and regular full skin examination, more often after a first cancer",
+        "Kaposi sarcoma (HHV-8) often regresses when immunosuppression is reduced or changed to sirolimus"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "On the street B beats S; in the transplant clinic S beats B",
+        "meaning": "In the general population Basal cell carcinoma outnumbers Squamous cell carcinoma. Immunosuppression flips the order: in organ recipients Squamous cell carcinoma is the common one, and it is more aggressive."
+      }
+    },
+    "refs": ["Review: malignancy after solid organ transplantation"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-023",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "complications",
+    "topic": "Urine leak and the transplant ureter",
+    "difficulty": 3,
+    "tags": ["kidney-transplant", "urine-leak", "ureter", "surgical-anatomy"],
+    "stem": "A 34-year-old man has a fall in urine output from 150 to 40 mL/h on postoperative day 5 after a living-donor kidney transplant with a ureteroneocystostomy. During back-table preparation of the graft a small lower-pole accessory artery was ligated. He now has suprapubic pain and clear yellow fluid draining from the lower end of the incision. Temperature is 37.4 C (99.3 F), pulse is 92/min and blood pressure is 138/84 mm Hg. Serum creatinine is 2.4 mg/dL, up from 1.6 mg/dL the day before. Duplex ultrasonography shows normal arterial and venous flow in the graft, no hydronephrosis and a 6-cm fluid collection between the graft and the bladder. Creatinine in the aspirated fluid is 41 mg/dL. Cystography shows extravasation of contrast at the ureterovesical anastomosis.",
+    "lead": "The segment of the urinary tract that has failed in this patient depends for its blood supply on which of the following arteries?",
+    "choices": [
+      { "id": "A", "text": "Gonadal artery" },
+      { "id": "B", "text": "Inferior epigastric artery" },
+      { "id": "C", "text": "Internal iliac artery" },
+      { "id": "D", "text": "Renal artery of the graft" },
+      { "id": "E", "text": "Superior vesical artery" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests recognition of an early urine leak after kidney transplantation and the anatomy behind it: the transplant ureter is supplied only by branches of the graft renal artery, so its distal end is the most ischemic.",
+      "correct": "Falling urine output, wound drainage and a perigraft collection whose creatinine is many times the serum value is a urine leak, and cystography localizes it to the ureterovesical anastomosis. A native ureter has a segmental supply from the renal, gonadal, iliac and vesical arteries. Procurement divides all but the first, so the transplant ureter lives on small ureteral branches of the graft renal artery, often from a lower-pole vessel, that run down in the periureteral tissue. The distal tip is farthest from this supply and is where ischemic necrosis and leak occur, here made more likely by loss of the lower-pole artery. Small leaks may heal with bladder catheter drainage and a nephrostomy or stent; large or early leaks with necrosis need re-exploration and reimplantation of healthy ureter or anastomosis to the native ureter.",
+      "distractors": {
+        "A": "The gonadal artery supplies the middle part of a native ureter. Those branches are divided at procurement and do not reach the graft ureter.",
+        "B": "The recipient's inferior epigastric artery is sometimes used to revascularize a lower-pole accessory artery, which would have protected this ureter, but it does not supply the transplant ureter by itself.",
+        "C": "The internal iliac artery and its branches supply the native pelvic ureter. The graft ureter has no connection to them.",
+        "E": "The superior vesical artery supplies the bladder and the native distal ureter. Collaterals do not cross a fresh ureterovesical anastomosis, so the graft ureter gains nothing from it in the early period."
+      },
+      "pearl": "The transplant ureter is fed only from above by the graft renal artery, so keep it short, keep its periureteral tissue and preserve lower-pole arteries; the distal tip is where it dies.",
+      "highYield": [
+        "Early fall in urine output with perigraft fluid: fluid creatinine far above serum = urine leak; equal to serum = lymphocele or seroma",
+        "Transplant ureter blood supply: ureteral branches of the graft renal artery only; distal end is most ischemic",
+        "Protect the tissue between the lower pole, hilum and ureter during donor nephrectomy and back-table work; preserve lower-pole arteries",
+        "Leak: early (first 2 weeks), usually distal ureteral necrosis. Stricture: later, hydronephrosis with a rising creatinine",
+        "Ureteral stricture: first percutaneous nephrostomy with antegrade study, then balloon dilation and stent or surgical reconstruction",
+        "A ligated upper-pole accessory artery costs a small wedge of cortex; a ligated lower-pole artery can cost the ureter"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A cut vine watered only from the top",
+        "meaning": "The transplant ureter is a vine cut away from its side roots (gonadal, iliac and vesical branches). Water now comes only from the top, through the graft renal artery, so the far tip that is sewn to the bladder dries out first. Strip the soil around the vine (the periureteral tissue) and it withers sooner."
+      }
+    },
+    "refs": ["Review: urologic complications of kidney transplantation and blood supply of the ureter"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-024",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "management",
+    "topic": "Delayed graft function",
+    "difficulty": 2,
+    "tags": ["delayed-graft-function", "kidney-transplant", "acute-tubular-necrosis"],
+    "stem": "A 59-year-old woman with end-stage renal disease from diabetic nephropathy, anuric on hemodialysis, receives a kidney from a 52-year-old donor after circulatory death. Cold ischemia time was 27 hours and the crossmatch was negative. The graft became pink and firm on reperfusion and made 100 mL of urine in the operating room. On postoperative day 2 urine output is 10 mL/h despite adequate volume replacement. The bladder catheter irrigates freely without clots. Pulse is 82/min and blood pressure is 142/78 mm Hg. The graft is not tender and there is no wound drainage. Laboratory studies are shown. Duplex ultrasonography shows a patent renal artery and vein with flow throughout the parenchyma, a resistive index of 0.82, no hydronephrosis and no perigraft collection.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Serum creatinine", "7.8 mg/dL (690 micromol/L); 8.1 mg/dL before transplant"],
+        ["Serum potassium", "6.0 mEq/L"],
+        ["Serum bicarbonate", "17 mEq/L"],
+        ["Hemoglobin", "9.8 g/dL (98 g/L), stable"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Dialysis as needed and supportive care" },
+      { "id": "B", "text": "Emergency re-exploration of the graft" },
+      { "id": "C", "text": "Percutaneous nephrostomy" },
+      { "id": "D", "text": "Pulse intravenous methylprednisolone" },
+      { "id": "E", "text": "Transplant nephrectomy" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests recognition of delayed graft function from ischemic acute tubular necrosis after the surgical causes of early oliguria have been excluded, and its supportive management.",
+      "correct": "Early oliguria after kidney transplantation is worked through in order: check volume status, irrigate the catheter, then obtain a duplex ultrasound to exclude arterial or venous thrombosis, obstruction and a compressing collection. Here all of these are excluded and the graft is perfused. With a donor after circulatory death and 27 hours of cold ischemia, the diagnosis is delayed graft function from ischemia-reperfusion injury (acute tubular necrosis), defined as the need for dialysis in the first week. It is managed by waiting: dialysis for hyperkalemia or volume, avoidance of hypotension and nephrotoxins, and continued immunosuppression, often with calcineurin inhibitor exposure minimized. Most grafts recover over days to weeks. Because rejection cannot be seen behind a nonfunctioning graft, a biopsy is done if function has not returned by about a week.",
+      "distractors": {
+        "B": "Re-exploration is for a vascular catastrophe: sudden anuria with absent arterial flow, or a swollen painful graft with absent venous flow and reversed diastolic arterial flow. Duplex shows a patent artery and vein.",
+        "C": "Nephrostomy decompresses an obstructed graft. There is no hydronephrosis and the catheter drains freely.",
+        "D": "Empiric treatment for rejection is not justified on day 2 with a negative crossmatch and an obvious ischemic cause. If function does not return, biopsy first and treat what it shows.",
+        "E": "Nephrectomy is for an infarcted or irreversibly failed graft that is causing symptoms. This graft is perfused and is expected to recover."
+      },
+      "pearl": "Oliguria after a kidney transplant: flush the catheter, check volume, get a duplex. If flow is present and nothing is blocked, it is delayed graft function: support with dialysis and wait, and biopsy at about a week.",
+      "highYield": [
+        "Delayed graft function = dialysis needed within the first week; cause is ischemia-reperfusion acute tubular necrosis",
+        "Risk factors: donation after circulatory death, long cold ischemia, older or hypotensive donor, donor acute kidney injury",
+        "Rare after living donation; if a living-donor kidney stops making urine, suspect a technical problem first",
+        "Renal artery thrombosis: sudden anuria, no flow. Renal vein thrombosis: swollen tender graft, hematuria, reversed diastolic flow",
+        "A raised resistive index is nonspecific: seen with tubular necrosis, rejection and venous compression alike",
+        "Delayed graft function raises the risk of acute rejection and shortens graft survival; biopsy if no recovery by 7-10 days"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Tube, tank, pipes, then patience",
+        "meaning": "For a transplanted kidney that stops making urine, check in order: the tube (irrigate the catheter), the tank (volume status), the pipes (duplex for artery, vein, ureter and collections). If all three are sound, the kidney is stunned, and the treatment is patience with dialysis."
+      }
+    },
+    "refs": ["Review: early oliguria after kidney transplantation and delayed graft function"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-025",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "complications",
+    "topic": "Anastomotic biliary stricture after liver transplant",
+    "difficulty": 2,
+    "tags": ["liver-transplant", "biliary-stricture", "ercp"],
+    "stem": "A 51-year-old man has had itching and dark urine for 3 weeks. Four months ago he received a whole liver from a brain-dead donor for hepatitis C cirrhosis with hepatocellular carcinoma; the bile duct was reconstructed duct to duct without a T-tube. He takes tacrolimus and the trough level is in the target range. Temperature is 36.9 C (98.4 F). He has scleral icterus and the abdomen is not tender. Laboratory studies are shown. Duplex ultrasonography shows a patent hepatic artery with a normal waveform and resistive index, and mild dilation of the intrahepatic ducts. Magnetic resonance cholangiography shows a single short stricture at the biliary anastomosis with a donor duct of 11 mm above it; the intrahepatic ducts are smooth.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Total bilirubin", "4.8 mg/dL (82 micromol/L)"],
+        ["Alkaline phosphatase", "612 U/L"],
+        ["AST / ALT", "88 / 96 U/L"],
+        ["Leukocyte count", "6,900/mm3"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Endoscopic balloon dilation and stenting" },
+      { "id": "B", "text": "Listing for retransplantation" },
+      { "id": "C", "text": "Liver biopsy and pulse corticosteroids" },
+      { "id": "D", "text": "Percutaneous transhepatic biliary drainage" },
+      { "id": "E", "text": "Revision to Roux-en-Y hepaticojejunostomy" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests management of an anastomotic biliary stricture after liver transplantation with a duct-to-duct reconstruction, once hepatic artery thrombosis has been excluded.",
+      "correct": "Biliary complications are the most common technical problem after liver transplantation. Any biliary problem in a liver graft is first assumed to be arterial, because the donor duct is supplied only by the hepatic artery; here the artery is patent. A single short stricture at the anastomosis with smooth intrahepatic ducts is an anastomotic stricture, caused by local scarring or ischemia of the duct ends. With a duct-to-duct reconstruction the papilla is reachable, so the first treatment is endoscopic retrograde cholangiography with balloon dilation and stenting, usually repeated over several months. Most patients are treated successfully this way.",
+      "distractors": {
+        "B": "Retransplantation is for diffuse nonanastomotic (ischemic-type) strictures or hepatic artery thrombosis with graft failure. A single anastomotic stricture with a patent artery is a local, treatable problem.",
+        "C": "Rejection raises cholestatic enzymes but does not cause a focal stricture with upstream dilation. Steroids would leave the obstruction in place and add infection risk.",
+        "D": "The percutaneous transhepatic route is used when the endoscope cannot reach the duct, as after a Roux-en-Y hepaticojejunostomy, or when endoscopy fails. It is more invasive and is not first choice here.",
+        "E": "Surgical revision to a hepaticojejunostomy is the durable answer when endoscopic treatment fails. It is not the first step."
+      },
+      "pearl": "Cholestasis after liver transplant: check the hepatic artery first. Patent artery plus a short anastomotic stricture in a duct-to-duct reconstruction is treated endoscopically; surgery is for failures.",
+      "highYield": [
+        "The donor bile duct is supplied only by the hepatic artery; every post-transplant biliary problem needs a duplex of the artery",
+        "Anastomotic stricture: single, short, at the suture line; endoscopic dilation and stenting succeeds in most",
+        "Nonanastomotic strictures: multiple, hilar or intrahepatic; from artery thrombosis, donation after circulatory death or long ischemia; often need retransplant",
+        "Duct-to-duct reconstruction -> endoscopic access. Roux-en-Y hepaticojejunostomy -> percutaneous transhepatic access",
+        "Bile leak: early, at the anastomosis or T-tube site; treat with endoscopic stent and drainage of any collection",
+        "Early hepatic artery thrombosis with graft necrosis: urgent revascularization or retransplantation"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Artery first, then count the strictures",
+        "meaning": "Step one for a jaundiced liver recipient is a duplex of the hepatic artery. Step two is to count: one stricture at the join is a scope problem (dilate and stent); many strictures up in the liver are a blood-supply problem and may cost the graft."
+      }
+    },
+    "refs": ["Review: biliary and vascular complications of liver transplantation"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-026",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "operative",
+    "topic": "Bladder-drained pancreas transplant",
+    "difficulty": 3,
+    "tags": ["pancreas-transplant", "bladder-drainage", "metabolic-acidosis", "enteric-conversion"],
+    "stem": "A 41-year-old woman with type 1 diabetes mellitus is admitted for the third time in 4 months with lightheadedness and weakness. Fourteen months ago she received a pancreas transplant after an earlier living-donor kidney transplant; the graft duodenum was anastomosed to the bladder so that urinary amylase could be followed. She takes sodium bicarbonate tablets four times daily as prescribed. She also has persistent dysuria and has twice had gross hematuria; urine cultures have been negative and cystoscopy showed diffuse mucosal inflammation. Pulse is 112/min and blood pressure is 94/58 mm Hg, falling to 78/50 mm Hg on standing. Laboratory studies are shown.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Serum sodium", "133 mEq/L"],
+        ["Serum chloride", "112 mEq/L"],
+        ["Serum bicarbonate", "13 mEq/L"],
+        ["Arterial pH", "7.24"],
+        ["Serum glucose", "96 mg/dL (5.3 mmol/L)"],
+        ["Hemoglobin A1c", "5.2%"],
+        ["Serum creatinine", "1.6 mg/dL (141 micromol/L); baseline 1.1 mg/dL"],
+        ["Serum lipase and urinary amylase", "Unchanged from baseline"]
+      ]
+    },
+    "lead": "After fluid resuscitation, which of the following is the most appropriate definitive management?",
+    "choices": [
+      { "id": "A", "text": "Chronic indwelling bladder catheter" },
+      { "id": "B", "text": "Conversion to enteric drainage" },
+      { "id": "C", "text": "Graft pancreatectomy" },
+      { "id": "D", "text": "Higher-dose oral bicarbonate alone" },
+      { "id": "E", "text": "Long-term octreotide" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the metabolic and urologic complications of bladder drainage of a pancreas graft and the operation that corrects them: conversion to enteric drainage.",
+      "correct": "A bladder-drained pancreas pours its exocrine secretion, rich in bicarbonate, sodium and water, into the urine. The result is a non-anion gap metabolic acidosis (the anion gap here is 8) with volume depletion, and activated enzymes inflame the bladder and urethra, causing sterile dysuria and hematuria. Endocrine function is excellent, so the graft is worth keeping. When these problems persist despite oral bicarbonate and fluid, the definitive treatment is enteric conversion: the graft duodenum is taken off the bladder and anastomosed to the recipient's small bowel, where the secretions are reabsorbed. A substantial minority of bladder-drained recipients eventually need this operation, which is one reason primary enteric drainage is now the usual technique.",
+      "distractors": {
+        "A": "Catheter drainage relieves reflux pancreatitis of a bladder-drained graft by keeping the bladder empty. It does nothing to stop bicarbonate and fluid loss and worsens urethral irritation and infection risk.",
+        "C": "Removing the graft is for thrombosis, uncontrolled leak or infection, or irreversible rejection. This graft has normal glucose control and stable enzymes.",
+        "D": "She is already adherent to oral bicarbonate and has been admitted three times. More tablets do not address the volume loss or the chemical cystitis and urethritis.",
+        "E": "Octreotide can reduce exocrine output as a temporizing measure, but it is not a durable solution and does not treat the cause."
+      },
+      "pearl": "Bladder-drained pancreas plus recurrent dehydration, non-anion gap acidosis or chemical cystitis that medical therapy cannot control means enteric conversion.",
+      "highYield": [
+        "Bladder drainage: lets urinary amylase be monitored for rejection (a fall suggests rejection), at the cost of bicarbonate loss, dehydration, cystitis, urethritis and reflux pancreatitis",
+        "Enteric drainage is now standard: more physiologic, but a leak causes intra-abdominal sepsis and amylase cannot be tracked",
+        "Simultaneous pancreas-kidney transplant: a rise in serum creatinine is the usual early warning of rejection, although the two grafts can reject separately",
+        "Graft thrombosis, usually venous, is the most common nonimmunologic cause of early pancreas graft loss",
+        "Hyperglycemia is a late sign of pancreas rejection; most of the islet mass is lost before glucose rises",
+        "Arterial inflow uses a donor iliac Y-graft joining the graft splenic and superior mesenteric arteries"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Pancreatic juice is baking soda with enzymes in it",
+        "meaning": "Pour the baking soda down the bladder every day and the body runs short of base and water: acidosis without a gap, and dehydration. The enzymes scald the bladder and urethra on the way out. Re-route the juice into the bowel, where it belongs, and both problems stop."
+      }
+    },
+    "refs": ["Review: pancreas transplantation, exocrine drainage techniques and their complications"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-027",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "management",
+    "topic": "Donation after circulatory death",
+    "difficulty": 2,
+    "tags": ["organ-donation", "circulatory-death", "warm-ischemia", "cold-ischemia"],
+    "stem": "A 36-year-old man has been in the intensive care unit for 6 days after a prolonged cardiac arrest from a severe asthma attack. He is comatose and MRI shows diffuse cortical injury, but his pupils react, he coughs with suctioning and he triggers the ventilator. His family, in keeping with his previously stated wishes and after meeting the palliative care team, decides to withdraw life-sustaining treatment. Only after that decision does the organ procurement organization meet them; he is a registered donor and the family supports donation. The on-call surgery resident is asked by the nursing staff how the recovery will proceed.",
+    "lead": "Which of the following is the most appropriate way to proceed with donation?",
+    "choices": [
+      { "id": "A", "text": "Begin organ recovery at extubation to limit warm ischemia" },
+      { "id": "B", "text": "Decline donation because he does not meet neurologic criteria for death" },
+      { "id": "C", "text": "Recover organs after the ICU team declares death and a waiting period passes" },
+      { "id": "D", "text": "Repeat apnea testing daily until neurologic criteria for death are met" },
+      { "id": "E", "text": "Transfer end-of-life care and the declaration of death to the recovery surgeon" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the process and safeguards of donation after circulatory death and how it differs from donation after brain death.",
+      "correct": "He has brainstem function, so he is not dead by neurologic criteria, but he can be a donor after circulatory death. The safeguards are specific. The decision to withdraw treatment is made first and independently of donation. Withdrawal and comfort care are run by the treating team. Death is declared on circulatory criteria by a physician who is not part of the recovery or transplant team, and a mandatory observation ('no-touch') period of a few minutes, its length set by the hospital protocol, is observed to exclude return of circulation before recovery begins. If he does not die within the time the protocol allows, donation is cancelled and comfort care continues. The organs suffer a period of warm ischemia that brain-dead donor organs do not.",
+      "distractors": {
+        "A": "At extubation the patient is alive. The dead donor rule requires that organ recovery never be the cause of death, so nothing begins until death is declared and the waiting period has passed.",
+        "B": "Neurologic death is not required. Donation after circulatory death exists for patients with devastating illness who do not meet brain death criteria and from whom treatment is being withdrawn.",
+        "D": "He has pupillary and cough reflexes and breathes spontaneously, so an apnea test is not indicated, and care should not be prolonged against the family's decision in order to reach a different pathway to donation.",
+        "E": "The recovery team must stay out of end-of-life care and the declaration of death. This separation protects against any conflict of interest."
+      },
+      "pearl": "Donation after circulatory death: decide to withdraw first, treating team withdraws and declares, then a no-touch period, then recovery. The transplant team stays out until death is declared.",
+      "highYield": [
+        "Brain death: irreversible loss of all brain function including the brainstem; heart beats, so organs are perfused until cold flush",
+        "Circulatory death donation: warm ischemia runs from withdrawal (functionally from hypotension or hypoxia) until cold perfusion",
+        "Kidneys after circulatory death: more delayed graft function, but long-term graft survival is similar to brain-dead donor kidneys",
+        "Livers after circulatory death: more ischemic cholangiopathy (nonanastomotic biliary strictures) and graft loss",
+        "Approximate cold ischemia limits: heart 4-6 h, lung 6-8 h, liver 8-12 h, pancreas 12-18 h, kidney 24-36 h",
+        "The transplant team never takes part in withdrawal decisions, end-of-life care or declaration of death"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Two teams, one wall, a quiet pause",
+        "meaning": "The treating team is on one side of the wall: it withdraws treatment, gives comfort care and declares death. The recovery team waits on the other side. Between them is the quiet no-touch pause after circulation stops. Only then does the wall open."
+      }
+    },
+    "refs": ["Review: donation after brain death versus circulatory death, warm and cold ischemia"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-onc-028",
+    "step": "absite",
+    "system": "onc-transplant",
+    "discipline": "diagnosis",
+    "topic": "Graft-versus-host disease after liver transplant",
+    "difficulty": 3,
+    "tags": ["graft-versus-host-disease", "liver-transplant", "pancytopenia"],
+    "stem": "A 66-year-old man is admitted 5 weeks after liver transplantation for cirrhosis from metabolic dysfunction-associated steatohepatitis; the donor was a 22-year-old man. For 5 days he has had fever, an itchy rash that began on the palms, soles and neck and has spread to the trunk, and eight watery stools a day. He takes tacrolimus, mycophenolate and prednisone, and the tacrolimus trough is in the target range. Temperature is 38.9 C (102 F), pulse is 110/min and blood pressure is 106/64 mm Hg. There is a confluent erythematous maculopapular rash. There is no lymphadenopathy. The incision is healing and the abdomen is not tender. Laboratory studies are shown. Skin biopsy shows vacuolar change at the dermoepidermal junction with apoptotic keratinocytes and a sparse lymphocytic infiltrate.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Leukocyte count", "900/mm3"],
+        ["Hemoglobin", "8.4 g/dL (84 g/L)"],
+        ["Platelet count", "41,000/mm3"],
+        ["AST / ALT", "24 / 28 U/L"],
+        ["Total bilirubin", "0.8 mg/dL (14 micromol/L)"],
+        ["Alkaline phosphatase", "96 U/L"],
+        ["Plasma cytomegalovirus PCR", "Not detected"],
+        ["Plasma Epstein-Barr virus PCR", "Not detected"],
+        ["Stool Clostridioides difficile toxin PCR", "Negative"]
+      ]
+    },
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      { "id": "A", "text": "Acute cellular rejection" },
+      { "id": "B", "text": "Cytomegalovirus disease" },
+      { "id": "C", "text": "Graft-versus-host disease" },
+      { "id": "D", "text": "Mycophenolate toxicity" },
+      { "id": "E", "text": "Post-transplant lymphoproliferative disorder" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests recognition of graft-versus-host disease after solid organ transplantation: rash, diarrhea and pancytopenia with normal function of the liver graft.",
+      "correct": "A liver graft carries a large load of donor lymphocytes. Rarely they engraft and attack the recipient, usually 2 to 8 weeks after transplantation. The targets are the recipient's skin, gut and bone marrow, giving fever, a rash that often starts on the palms and soles, profuse diarrhea and pancytopenia. The liver itself is donor tissue and is spared, so normal liver tests in a very sick liver recipient are the clue. Skin biopsy shows interface dermatitis with apoptotic keratinocytes, and the diagnosis is confirmed by showing donor lymphocyte chimerism in blood or marrow. An older recipient with a much younger donor and close HLA matching increase the risk. Mortality is very high, mostly from infection and bleeding due to marrow failure.",
+      "distractors": {
+        "A": "Rejection is the host attacking the graft, so it shows as abnormal liver tests. It does not cause rash, diarrhea or marrow failure, and this graft's tests are normal.",
+        "B": "Cytomegalovirus can cause fever, cytopenias and colitis, but the plasma PCR is negative and it does not produce a rash on the palms and soles with interface dermatitis.",
+        "D": "Mycophenolate causes diarrhea and leukopenia, which is why it is often blamed first. It does not explain high fever, a spreading rash with keratinocyte apoptosis or pancytopenia this severe.",
+        "E": "Lymphoproliferative disorder presents with fever, lymphadenopathy or a mass, often involving the graft or gut, and usually with Epstein-Barr viremia. None of these is present."
+      },
+      "pearl": "Rash, diarrhea and pancytopenia a few weeks after liver transplant with normal liver tests is graft-versus-host disease; confirm with biopsy and donor chimerism.",
+      "highYield": [
+        "Graft-versus-host disease needs immunocompetent donor T cells in a host that cannot reject them",
+        "Solid organ risk follows lymphoid content: small bowel and liver grafts highest; rare but usually fatal",
+        "After liver transplant: skin, gut and marrow are hit; the liver graft is donor tissue and is spared",
+        "After bone marrow transplant: skin, gut and liver (cholestasis) are hit; the marrow is donor tissue",
+        "Confirm with skin or gut biopsy (apoptotic epithelial cells) and donor lymphocyte chimerism in recipient blood",
+        "Transfusion-associated graft-versus-host disease is prevented by irradiating cellular blood products for at-risk recipients"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Rejection: only the graft is sick. Graft-versus-host: only the graft is well",
+        "meaning": "In rejection the host attacks the graft, so the graft's tests go bad while the rest of the patient is fine. In graft-versus-host disease the graft's lymphocytes attack the host, so skin, gut and marrow fail while the new liver, the one organ that belongs to the attacker, looks perfect."
+      }
+    },
+    "refs": ["Review: graft-versus-host disease after solid organ and hematopoietic cell transplantation"],
+    "status": "draft-ai"
+  }
+]

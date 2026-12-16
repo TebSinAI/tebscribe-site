@@ -1,0 +1,741 @@
+[
+  {
+    "id": "ab-skin-001",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "operative",
+    "topic": "Sentinel node biopsy with two draining basins",
+    "difficulty": 2,
+    "tags": ["melanoma", "sentinel-node", "lymphoscintigraphy"],
+    "stem": "A 51-year-old man has a punch biopsy of a pigmented lesion in the midline of the upper back, just below the level of the scapular spines. Pathology shows superficial spreading melanoma with a Breslow thickness of 1.4 mm, no ulceration and 2 mitoses per square millimeter. Skin examination shows no other suspicious lesions and no cervical, axillary or inguinal nodes are palpable. Lymphoscintigraphy on the morning of surgery shows tracer in one node in the right axilla and one node in the left axilla; the left-sided node has about one third of the counts of the right-sided node.",
+    "lead": "Which of the following is the most appropriate operation?",
+    "choices": [
+      { "id": "A", "text": "Wide excision alone" },
+      { "id": "B", "text": "Wide excision now, with sentinel node biopsy after final margins are reported" },
+      { "id": "C", "text": "Wide excision with sentinel node biopsy of the right axilla only" },
+      { "id": "D", "text": "Wide excision with sentinel node biopsy of both axillae" },
+      { "id": "E", "text": "Wide excision with bilateral axillary lymph node dissection" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests how sentinel node biopsy is carried out for a trunk melanoma: every basin that takes up tracer is sampled, and the mapping is done at the same operation as the wide excision.",
+      "correct": "A melanoma thicker than 1 mm with clinically negative nodes is an indication for sentinel node biopsy together with wide excision (ASCO and Society of Surgical Oncology guideline update, 2018); for a tumor between 1 and 2 mm thick the randomized margin trials support a margin of 1 to 2 cm. Trunk and head-and-neck melanomas, especially those near the midline, often drain to more than one basin, which is why lymphoscintigraphy is done first. A sentinel node is any node that receives direct drainage from the primary: every hot, blue or palpably abnormal node is removed, including nodes with counts above about 10% of the hottest node. Each basin shown on the scan is staged, so both axillae are explored.",
+      "distractors": {
+        "A": "Wide excision alone is appropriate for a thin melanoma (under 0.8 mm without ulceration, T1a). At 1.4 mm the chance of an occult positive node is high enough that nodal staging is recommended.",
+        "B": "Wide excision and any flap or graft closure disrupt the lymphatic channels from the primary site, so later mapping is less accurate. The tracer is injected around the intact biopsy site and the node biopsy is done at the same operation.",
+        "C": "The node with fewer counts is still a sentinel node because it receives direct drainage. Counts do not predict which node holds tumor; leaving a mapped basin unsampled understages the patient.",
+        "E": "Elective dissection of clinically negative basins adds lymphedema and wound morbidity without a survival benefit. Dissection is used for clinically evident nodal disease."
+      },
+      "pearl": "Stage every basin the lymphoscintigram lights up, and map before the wide excision, not after.",
+      "highYield": [
+        "Sentinel node biopsy (ASCO and Society of Surgical Oncology, 2018): recommended above 1 mm with clinically negative nodes; discussed for T1b (0.8-1 mm, or thinner with ulceration; AJCC 8th edition); not for T1a",
+        "Trunk, head and neck primaries often drain to more than one basin -> preoperative lymphoscintigraphy",
+        "Remove every node that is hot, blue or palpably abnormal; nodes above about 10% of the hottest node's count are sentinel nodes",
+        "Do the mapping at the same operation as the wide excision; prior wide excision or flap closure distorts drainage",
+        "Interval (ectopic) sentinel nodes, such as popliteal or epitrochlear nodes, are removed when the scan shows them",
+        "Palpable nodes -> needle biopsy and staging imaging, not sentinel node biopsy"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Every basin that glows gets a look",
+        "meaning": "If the lymphoscintigram shows tracer in two basins, both are explored. Within a basin, take every node that is hot (above about one tenth of the hottest), blue or hard."
+      }
+    },
+    "refs": ["Review: melanoma nodal staging, lymphoscintigraphy and sentinel node technique"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-002",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "management",
+    "topic": "Management after a positive sentinel node",
+    "difficulty": 2,
+    "tags": ["melanoma", "sentinel-node", "adjuvant-therapy"],
+    "stem": "A 49-year-old woman undergoes wide excision and sentinel lymph node biopsy for a 1.9-mm ulcerated melanoma of the right calf. Two right inguinal sentinel nodes are removed. One contains a 0.6-mm subcapsular deposit of melanoma without extracapsular extension; the other is negative. Margins of the wide excision are clear. She has recovered well and has no palpable inguinal nodes. Cross-sectional imaging of the chest, abdomen and pelvis and MRI of the brain show no metastatic disease.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Adjuvant radiation therapy to the right inguinal nodal basin" },
+      { "id": "B", "text": "Groin ultrasound surveillance and discussion of adjuvant therapy" },
+      { "id": "C", "text": "Completion superficial inguinal lymph node dissection alone" },
+      { "id": "D", "text": "Completion superficial and deep ilioinguinal dissection" },
+      { "id": "E", "text": "Hyperthermic isolated limb perfusion" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests management of a microscopically positive sentinel node in melanoma: nodal observation with ultrasound has replaced routine completion dissection, and adjuvant systemic therapy is considered.",
+      "correct": "She has a small-volume sentinel node metastasis with no clinical nodal disease (stage III). Two randomized trials (DeCOG-SLT, 2016 and MSLT-II, 2017) found that immediate completion dissection did not improve melanoma-specific survival compared with observation using serial nodal ultrasonography, and it caused far more lymphedema. Most patients have no further positive nodes. The standard approach is therefore regular examination and ultrasound of the basin, with dissection reserved for nodal recurrence, plus a discussion of adjuvant systemic therapy (anti-PD-1 therapy, or BRAF and MEK inhibitors if a BRAF V600 mutation is present).",
+      "distractors": {
+        "A": "Adjuvant nodal radiation is considered after therapeutic dissection of bulky disease with extracapsular extension. It has no role for a single microscopic sentinel node deposit.",
+        "C": "Completion dissection improves regional control slightly and adds staging information but gives no survival benefit, at the cost of lymphedema in roughly one in four patients. It is no longer routine.",
+        "D": "Deep (iliac and obturator) dissection is considered for clinically positive groin nodes with pelvic nodes on imaging or bulky femoral disease. It is not indicated for a microscopic sentinel node.",
+        "E": "Isolated limb perfusion treats unresectable in-transit disease confined to a limb. She has no in-transit lesions."
+      },
+      "pearl": "A positive sentinel node in melanoma now leads to ultrasound surveillance and a medical oncology referral, not an automatic completion dissection.",
+      "highYield": [
+        "Positive sentinel node, no clinical nodes -> nodal ultrasound surveillance is acceptable instead of completion dissection (MSLT-II, 2017; DeCOG-SLT, 2016)",
+        "Completion dissection: better regional control and staging, no melanoma-specific survival benefit, more lymphedema",
+        "Stage III -> consider adjuvant anti-PD-1 therapy, or dabrafenib plus trametinib when a BRAF V600 mutation is present",
+        "Clinically palpable or imaging-detected nodes -> needle biopsy, then therapeutic dissection, usually with systemic therapy first or after",
+        "Test stage III and IV melanoma for BRAF mutation; about half of cutaneous melanomas carry one"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Seen under the microscope: scan it. Felt with the hand: clear it.",
+        "meaning": "A node that is positive only on sentinel biopsy is followed with ultrasound. A node that is palpable or visible on imaging is treated with a therapeutic lymph node dissection."
+      }
+    },
+    "refs": ["Review: stage III melanoma, completion dissection trials and adjuvant therapy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-003",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "applied-science",
+    "topic": "In-transit melanoma and isolated limb perfusion",
+    "difficulty": 3,
+    "tags": ["melanoma", "in-transit", "regional-therapy", "pharmacology"],
+    "stem": "A 71-year-old man had wide excision of a 3.2-mm melanoma of the left heel 2 years ago, with one positive inguinal sentinel node. He now has more than 20 blue-black dermal and subcutaneous nodules scattered from the ankle to the mid-thigh of the same leg. Biopsy of one nodule shows metastatic melanoma without a BRAF mutation. The nodules have continued to appear during 6 months of pembrolizumab and after a course of intralesional therapy. PET-CT shows no disease outside the left leg. The tumor board recommends hyperthermic isolated limb perfusion.",
+    "lead": "Which of the following drugs is the standard agent delivered through the perfusion circuit?",
+    "choices": [
+      { "id": "A", "text": "Dacarbazine" },
+      { "id": "B", "text": "Doxorubicin" },
+      { "id": "C", "text": "Melphalan" },
+      { "id": "D", "text": "Methotrexate" },
+      { "id": "E", "text": "Paclitaxel" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the definition and regional treatment of in-transit melanoma, including the drug used for isolated limb perfusion.",
+      "correct": "In-transit metastases are intralymphatic deposits in the skin or subcutaneous tissue more than 2 cm from the primary site, between it and the regional nodal basin; they are regional (stage III) disease. When lesions are too many to excise or inject and are confined to a limb, the limb can be isolated from the systemic circulation: the main artery and vein are cannulated, a tourniquet is applied and the limb is perfused through a heated, oxygenated extracorporeal circuit. Melphalan, an alkylating agent, is the standard drug because it can be given regionally at many times the tolerated systemic dose; mild hyperthermia adds to its effect.",
+      "distractors": {
+        "A": "Dacarbazine is an alkylating agent that was the historical systemic chemotherapy for metastatic melanoma, with low response rates. It needs hepatic activation and is not the perfusion drug.",
+        "B": "Doxorubicin is the backbone of systemic chemotherapy for soft-tissue sarcoma. It causes severe local tissue toxicity in limb perfusion and is not used for melanoma.",
+        "D": "Methotrexate is an antimetabolite with no useful activity against melanoma and is not used in limb perfusion.",
+        "E": "Paclitaxel has modest systemic activity in melanoma, usually combined with carboplatin after other treatments fail. It is not used regionally."
+      },
+      "pearl": "Unresectable in-transit melanoma confined to a limb: think melphalan by isolated limb perfusion or infusion.",
+      "highYield": [
+        "Satellite lesions: within 2 cm of the primary; in-transit lesions: more than 2 cm away, toward the nodal basin; both are intralymphatic and stage III",
+        "Few resectable in-transit lesions -> excise to clear margins; wide margins are not needed",
+        "Unresectable disease: systemic immunotherapy or targeted therapy, intralesional talimogene laherparepvec, or regional limb therapy",
+        "Isolated limb perfusion: open cannulation, tourniquet, heated oxygenated circuit, melphalan; systemic leak is monitored during the perfusion",
+        "Isolated limb infusion: percutaneous catheters, low-flow hypoxic circuit, melphalan with dactinomycin; simpler and repeatable",
+        "Toxicity is regional: limb edema, blistering, myopathy and, rarely, compartment syndrome"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "MELanoma in the limb gets MELphalan",
+        "meaning": "The first three letters match: in-transit melanoma trapped in one limb is treated regionally with melphalan through a heated isolated circuit."
+      }
+    },
+    "refs": ["Review: satellite and in-transit melanoma, regional limb therapy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-004",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "diagnosis",
+    "topic": "Subungual melanoma",
+    "difficulty": 2,
+    "tags": ["melanoma", "acral", "nail", "biopsy"],
+    "stem": "A 58-year-old Black woman is referred because of a dark streak in the right thumbnail that she first noticed 2 years ago. It has widened from about 2 mm to 6 mm and is broader at the base of the nail than at the free edge. She recalls no injury. A 3-month course of an oral antifungal prescribed elsewhere made no difference. Examination shows a single brown-black longitudinal band with irregular shading; brown pigment extends onto the proximal nail fold. The other nails are normal. No epitrochlear or axillary nodes are palpable.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      { "id": "A", "text": "Biopsy of the nail matrix" },
+      { "id": "B", "text": "Nail clipping for fungal culture" },
+      { "id": "C", "text": "Oral terbinafine for 12 more weeks" },
+      { "id": "D", "text": "Reexamination with photographs in 6 months" },
+      { "id": "E", "text": "Thumb amputation at the interphalangeal joint" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests recognition of subungual (acral lentiginous) melanoma and where the biopsy must be taken: the nail matrix.",
+      "correct": "A single pigmented band in an adult that is wider than 3 mm, is widening, is broader proximally and spills onto the nail fold (Hutchinson sign) is subungual melanoma until proved otherwise. The pigment is made by melanocytes in the nail matrix, under the proximal nail fold, so the diagnosis requires a full-thickness biopsy of the matrix at the origin of the band, usually after the nail fold is reflected and the plate is removed. Acral lentiginous melanoma is the most common subtype in patients with darker skin and is often diagnosed late because it is taken for a bruise or fungal infection.",
+      "distractors": {
+        "B": "Fungal infection causes thickening, crumbling and yellow-brown discoloration, not a single widening band with pigment on the nail fold. A culture delays the diagnosis further.",
+        "C": "She has already failed antifungal treatment. More treatment for a presumed infection is the usual reason these tumors present late.",
+        "D": "Observation suits multiple narrow, uniform bands on several nails (physiologic longitudinal melanonychia) or a band with a clear cause. A solitary widening band with a Hutchinson sign needs tissue now.",
+        "E": "Amputation is treatment, not diagnosis. Thickness on the biopsy decides the operation: in situ disease can be treated by excision of the nail unit, and invasive disease by amputation at or just proximal to the nearest joint."
+      },
+      "pearl": "A solitary widening nail band with pigment on the nail fold needs a nail matrix biopsy, not another antifungal.",
+      "highYield": [
+        "Worrying longitudinal melanonychia: single digit, adult onset, wider than 3 mm, widening or irregular, nail dystrophy, pigment on the nail fold (Hutchinson sign)",
+        "Biopsy the nail matrix, where the pigment arises; clipping the plate or sampling only the distal bed misses it",
+        "Thumb and great toe are the most common sites",
+        "Acral lentiginous melanoma: palms, soles, nail unit; most common subtype in darker-skinned patients; not related to sun exposure; KIT mutations are more frequent than in other subtypes",
+        "Invasive subungual melanoma -> amputation at or just proximal to the distal joint (interphalangeal joint for the thumb) with sentinel node biopsy by the usual thickness criteria; more proximal amputation does not improve survival",
+        "Subungual hematoma grows out distally with the nail and has a clear proximal margin over weeks"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Ink that leaks past the page",
+        "meaning": "Picture a line of ink on the nail that runs off the nail and stains the cuticle. Pigment that leaves the nail plate and reaches the nail fold is the Hutchinson sign: biopsy the matrix where the ink is made."
+      }
+    },
+    "refs": ["Review: acral lentiginous and subungual melanoma, evaluation of longitudinal melanonychia"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-005",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "operative",
+    "topic": "Morpheaform basal cell carcinoma of the nose",
+    "difficulty": 2,
+    "tags": ["basal-cell-carcinoma", "mohs", "margins"],
+    "stem": "A 61-year-old man who works as a landscaper has a slowly enlarging lesion on the left nasal ala. It is a 1.2-cm flat, ivory-white, firm plaque that looks like a scar, with a few fine surface vessels and borders that cannot be clearly defined by inspection or palpation. He has had no previous surgery or injury at the site. Punch biopsy shows thin strands and cords of basaloid cells, one to two cells thick, embedded in a dense sclerotic stroma. There are no palpable cervical nodes. He is otherwise healthy.",
+    "lead": "Which of the following is the most appropriate treatment?",
+    "choices": [
+      { "id": "A", "text": "Cryotherapy with liquid nitrogen" },
+      { "id": "B", "text": "Electrodesiccation and curettage" },
+      { "id": "C", "text": "Mohs micrographic surgery" },
+      { "id": "D", "text": "Standard excision with 4-mm margins" },
+      { "id": "E", "text": "Topical imiquimod" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the high-risk subtypes and sites of basal cell carcinoma and the indication for excision with complete margin control.",
+      "correct": "The scar-like plaque with indistinct borders and thin infiltrating strands in sclerotic stroma is morpheaform (sclerosing, infiltrative) basal cell carcinoma. This subtype extends well beyond its visible edge, so clinical margins are unreliable and recurrence after standard treatment is high. It also sits in the central face, where recurrence is common and tissue is scarce. Mohs micrographic surgery examines the entire peripheral and deep margin in horizontal frozen sections while the patient waits, giving the highest cure rate with the least tissue removed.",
+      "distractors": {
+        "A": "Cryotherapy gives no specimen and no margin assessment. It is limited to small superficial low-risk lesions in patients who cannot have surgery.",
+        "B": "Electrodesiccation and curettage relies on the tumor being softer than normal dermis. It works for small nodular or superficial tumors on the trunk and limbs but fails in sclerotic, infiltrative tumors and on the central face.",
+        "D": "A 4-mm clinical margin clears about 95% of small, well-defined, low-risk basal cell carcinomas (Wolf and Zitelli, 1987). An infiltrative tumor on the nasal ala with borders that cannot be defined is likely to have positive margins with this approach.",
+        "E": "Imiquimod is an option for superficial basal cell carcinoma on low-risk sites. It does not reach infiltrative tumor in the deep dermis."
+      },
+      "pearl": "Scar-like basal cell carcinoma with no clear edge, or any basal cell carcinoma on the central face: choose Mohs surgery.",
+      "highYield": [
+        "Nodular: most common subtype; pearly papule with telangiectasia and rolled border; peripheral palisading with stromal retraction on histology",
+        "Superficial: thin red scaly plaque on the trunk; topical therapy or curettage can be used",
+        "Morpheaform, infiltrative and micronodular: aggressive growth patterns with subclinical spread -> Mohs or excision with complete margin assessment",
+        "High-risk sites: central face, eyelids, nose, lips, ears (the mask area of the face), also hands, feet and genitalia",
+        "Low-risk, well-defined basal cell carcinoma -> standard excision with a narrow (about 4-mm) clinical margin and postoperative margin assessment",
+        "Metastasis is very rare; locally advanced unresectable disease -> hedgehog pathway inhibitor (vismodegib) or radiation"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "An iceberg wearing a scar",
+        "meaning": "Morpheaform basal cell carcinoma looks like a small pale scar on the surface, but most of it lies hidden beyond the visible edge like an iceberg. Only complete margin mapping (Mohs) finds the edges."
+      }
+    },
+    "refs": ["Review: basal cell carcinoma subtypes, risk stratification and treatment choice"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-006",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "management",
+    "topic": "Squamous cell carcinoma in a transplant recipient",
+    "difficulty": 3,
+    "tags": ["squamous-cell-carcinoma", "transplant", "immunosuppression"],
+    "stem": "A 63-year-old man received a deceased-donor kidney transplant 11 years ago. Graft function is stable and he has never had a rejection episode. Medications are tacrolimus, mycophenolate mofetil and prednisone 5 mg daily. He has just had his fifth cutaneous squamous cell carcinoma in 18 months excised: a 2.3-cm poorly differentiated tumor of the right helix with invasion of a small dermal nerve and clear margins. There are no palpable parotid or cervical nodes. His dermatologist and surgeon ask the transplant team whether his regimen can be changed to lower the rate of new skin cancers.",
+    "lead": "Which of the following changes is most likely to reduce the development of new tumors?",
+    "choices": [
+      { "id": "A", "text": "Discontinue all immunosuppression" },
+      { "id": "B", "text": "Increase prednisone and stop mycophenolate" },
+      { "id": "C", "text": "Replace mycophenolate with azathioprine" },
+      { "id": "D", "text": "Replace tacrolimus with cyclosporine" },
+      { "id": "E", "text": "Replace tacrolimus with sirolimus" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the immunosuppression change that lowers the formation of new cutaneous squamous cell carcinomas in a transplant recipient: conversion from a calcineurin inhibitor to an mTOR inhibitor.",
+      "correct": "Solid-organ recipients have a greatly increased risk of cutaneous squamous cell carcinoma, and their tumors are more numerous and more aggressive. Calcineurin inhibitors promote these tumors beyond their immunosuppressive effect. Sirolimus, an mTOR inhibitor, has antiproliferative and antiangiogenic activity, and converting kidney recipients with skin cancers from a calcineurin inhibitor to sirolimus reduced new squamous cell carcinomas in randomized trials. Reducing overall immunosuppression where the graft allows, strict sun protection, frequent skin checks and oral retinoids are the other measures.",
+      "distractors": {
+        "A": "Stopping all immunosuppression would lead to rejection and loss of a well-functioning graft. Reduction is weighed carefully; complete withdrawal is reserved for life-threatening malignancy.",
+        "B": "Steroid dose does not protect against skin cancer, and this change leaves the calcineurin inhibitor in place while adding steroid toxicity.",
+        "C": "Azathioprine is the worst choice: its metabolites are incorporated into DNA and sensitize skin to ultraviolet A damage, and it carries the highest squamous cell carcinoma risk of the common agents.",
+        "D": "Cyclosporine is also a calcineurin inhibitor and is at least as strongly linked to skin cancer as tacrolimus. Switching within the class does not help."
+      },
+      "pearl": "Transplant recipient with multiplying skin cancers: the regimen change with evidence is calcineurin inhibitor to sirolimus.",
+      "highYield": [
+        "High-risk cutaneous squamous cell carcinoma: larger than 2 cm, deep invasion, poor differentiation, perineural invasion, ear or lip, recurrence, immunosuppression, origin in a scar or chronic wound",
+        "After transplant, squamous cell carcinoma becomes more common than basal cell carcinoma (reverse of the general population)",
+        "Azathioprine and calcineurin inhibitors raise skin cancer risk; mTOR inhibitors (sirolimus, everolimus) lower it",
+        "Sirolimus drawbacks: impaired wound healing, lymphocele, hyperlipidemia, proteinuria, mouth ulcers",
+        "Acitretin (oral retinoid) is chemoprevention for patients forming many tumors; the effect is lost when it is stopped",
+        "High-risk tumors: Mohs or wider excision, examination of the draining nodes, and consideration of adjuvant radiation for perineural invasion of named or large nerves"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Calcineurin feeds the crop; sirolimus starves it",
+        "meaning": "Tacrolimus and cyclosporine (and azathioprine most of all) encourage new squamous cell carcinomas in sun-damaged transplant skin. Switching to the mTOR inhibitor sirolimus slows tumor growth and new vessel formation."
+      }
+    },
+    "refs": ["Review: high-risk cutaneous squamous cell carcinoma and skin cancer after organ transplantation"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-007",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "diagnosis",
+    "topic": "Actinic keratosis that fails treatment",
+    "difficulty": 1,
+    "tags": ["actinic-keratosis", "squamous-cell-carcinoma", "biopsy"],
+    "stem": "A 72-year-old retired roofer with fair skin comes to clinic for a lesion on the back of his left hand. He has many rough, sandpaper-like, pink scaly papules 3 to 6 mm across on the scalp, forearms and hands that are easier to feel than to see. One lesion on the dorsum of the left hand was frozen with liquid nitrogen twice in the past year. It returned each time and is now a 1.2-cm thick, tender plaque with an indurated base that bleeds when the scale is rubbed off. There are no palpable epitrochlear or axillary nodes.",
+    "lead": "Which of the following is the most appropriate next step for the lesion on the left hand?",
+    "choices": [
+      { "id": "A", "text": "Photodynamic therapy" },
+      { "id": "B", "text": "Repeat cryotherapy with a longer freeze time" },
+      { "id": "C", "text": "Shave or punch biopsy extending into the dermis" },
+      { "id": "D", "text": "Topical fluorouracil for 4 weeks" },
+      { "id": "E", "text": "Wide excision with 1-cm margins and sentinel node biopsy" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests actinic keratosis as a squamous cell carcinoma precursor and the features that call for biopsy instead of more destructive treatment.",
+      "correct": "Actinic keratoses are partial-thickness dysplasia of sun-damaged epidermis and are treated without biopsy when they are thin and typical. This lesion is no longer typical: it is larger than 1 cm, thick, indurated, tender, bleeding and has come back after two treatments. Those are the signs of progression to invasive squamous cell carcinoma. Destructive and topical treatments leave no tissue, so the next step is a biopsy deep enough to include dermis; a superficial sample of scale alone cannot show invasion.",
+      "distractors": {
+        "A": "Photodynamic therapy is field treatment for many thin actinic keratoses. It should not be used on a lesion that may be invasive, because it destroys only superficial tissue and provides no histology.",
+        "B": "A third freeze repeats a treatment that has failed twice and delays diagnosis. Persistence after adequate cryotherapy is itself an indication for biopsy.",
+        "D": "Topical fluorouracil is good field therapy for his other lesions. It does not treat invasive carcinoma and would mask the lesion.",
+        "E": "Excision is planned once histology is known. A 1-cm margin with sentinel node biopsy is melanoma treatment; a low-risk squamous cell carcinoma is excised with a narrow margin of a few millimeters and no nodal staging."
+      },
+      "pearl": "An actinic keratosis that is thick, indurated, tender, bleeding or back after treatment gets a biopsy, not another freeze.",
+      "highYield": [
+        "Actinic keratosis: gritty scaly papule on sun-exposed skin; partial-thickness keratinocyte atypia; precursor of squamous cell carcinoma",
+        "Full-thickness atypia without invasion = squamous cell carcinoma in situ (Bowen disease)",
+        "Few discrete lesions -> cryotherapy; many lesions or field damage -> topical fluorouracil, imiquimod or photodynamic therapy",
+        "Biopsy when larger than 1 cm, indurated, tender, ulcerated, bleeding, rapidly growing or treatment-resistant",
+        "Cutaneous horn: biopsy must include the base, where squamous cell carcinoma may lie",
+        "Low risk of progression per lesion, but most cutaneous squamous cell carcinomas arise from an actinic keratosis"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Thin and gritty: freeze. Thick and sore: biopsy.",
+        "meaning": "A thin, rough, painless actinic keratosis can be destroyed without histology. Once it becomes thick, hard at the base, tender or bleeding, assume invasive squamous cell carcinoma and take tissue that includes dermis."
+      }
+    },
+    "refs": ["Review: actinic keratosis, squamous cell carcinoma in situ and indications for biopsy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-008",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "diagnosis",
+    "topic": "Giant congenital melanocytic nevus",
+    "difficulty": 3,
+    "tags": ["congenital-nevus", "melanoma-risk", "pediatric"],
+    "stem": "A plastic surgery consultation is requested for a 2-day-old girl born at term. A dark brown, slightly raised plaque with coarse hair covers the lower back, both buttocks and the upper posterior thighs; it measures about 22 cm in its greatest dimension. More than 20 smaller brown macules and papules of similar appearance, 0.5 to 3 cm across, are scattered over the scalp, trunk and limbs. The surface of the large lesion is uniform, without nodules or ulceration. She feeds well, and tone, reflexes and head circumference are normal.",
+    "lead": "Which of the following studies is most appropriate in the first months of life?",
+    "choices": [
+      { "id": "A", "text": "Echocardiography" },
+      { "id": "B", "text": "MRI of the brain and spine" },
+      { "id": "C", "text": "Renal ultrasonography" },
+      { "id": "D", "text": "Skeletal survey" },
+      { "id": "E", "text": "Slit-lamp examination of the eyes" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the two risks carried by a giant congenital melanocytic nevus: melanoma and neurocutaneous melanosis, and which infants need imaging of the central nervous system.",
+      "correct": "A congenital nevus projected to exceed 40 cm in adult size is a giant nevus; a 22-cm trunk lesion in a newborn easily meets that definition. When a giant nevus lies over the posterior axis (back, scalp) and especially when there are many satellite nevi, melanocytes may also have proliferated in the leptomeninges and brain (neurocutaneous melanosis). This can cause hydrocephalus, seizures and central nervous system melanoma. MRI of the brain and spine with gadolinium is the screening test, and it is most sensitive in the first months of life, before myelination hides the signal of melanin.",
+      "distractors": {
+        "A": "Congenital heart disease is not associated with congenital melanocytic nevi. Echocardiography is used for syndromes such as multiple lentigines with pulmonic stenosis.",
+        "C": "Renal anomalies are sought with certain ear and vertebral malformations, not with pigmented nevi.",
+        "D": "A skeletal survey is used for suspected inflicted injury or skeletal dysplasia. A hairy plaque present at birth is not a bruise.",
+        "E": "Slit-lamp examination looks for iris hamartomas in a child with cafe-au-lait macules and suspected neurofibromatosis type 1. These lesions are raised, hairy nevi, not cafe-au-lait macules."
+      },
+      "pearl": "Giant congenital nevus over the back with many satellites: image the brain and spine early for neurocutaneous melanosis.",
+      "highYield": [
+        "Congenital nevus size by projected adult diameter: small under 1.5 cm, medium 1.5-20 cm, large over 20 cm, giant over 40 cm",
+        "Giant nevi: lifetime melanoma risk of a few percent, highest in the first decade; melanoma may arise deep to the epidermis or in the central nervous system",
+        "Neurocutaneous melanosis risk factors: posterior axial location and multiple (especially more than 20) satellite nevi",
+        "Caused by postzygotic NRAS mutation; small and medium congenital nevi carry little added risk and are observed",
+        "Staged excision or tissue expansion is offered where feasible for appearance and function; it has not been shown to remove melanoma risk, so lifelong surveillance continues",
+        "Dysplastic (atypical) nevi are markers of melanoma risk; familial cases with CDKN2A mutation also carry pancreatic cancer risk"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The dark cape and its scattered buttons",
+        "meaning": "A baby wears a dark cape down the back (posterior axial giant nevus) with loose buttons scattered everywhere (satellites). A cape that large also lines the hood: look inside the head and spine with MRI."
+      }
+    },
+    "refs": ["Review: congenital melanocytic nevi, neurocutaneous melanosis and atypical nevi"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-009",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "operative",
+    "topic": "Unplanned excision of a soft-tissue sarcoma",
+    "difficulty": 3,
+    "tags": ["sarcoma", "re-excision", "margins"],
+    "stem": "A 44-year-old woman had a 6-cm mass removed from the posterior left upper arm at an outpatient surgery center 3 weeks ago. It was thought to be a lipoma, and no imaging or biopsy was done beforehand. The operative note describes a transverse incision and a mass beneath the fascia that was shelled out of the triceps in pieces. Pathology shows grade 2 myxofibrosarcoma with tumor at the inked margin. The wound has healed. Elbow extension and radial nerve function are normal. CT of the chest shows no nodules. MRI of the arm shows postoperative edema and a small seroma but no definite residual mass.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      { "id": "A", "text": "Observation with MRI of the arm every 3 months for 2 years" },
+      { "id": "B", "text": "Radiation therapy to the tumor bed without further surgery" },
+      { "id": "C", "text": "Doxorubicin-based chemotherapy without further surgery" },
+      { "id": "D", "text": "Re-excision of the scar and tumor bed with radiation therapy" },
+      { "id": "E", "text": "Amputation of the arm through the shoulder joint" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests management after an unplanned, margin-positive excision of a soft-tissue sarcoma: wide re-excision of the whole contaminated field, usually with radiation.",
+      "correct": "Sarcomas grow within a pseudocapsule of compressed tumor and reactive tissue, so shelling one out always leaves microscopic disease, and piecemeal removal seeds the whole wound. Residual tumor is found in a large share of re-excision specimens even when MRI shows no mass. The standard is to restage (chest CT, MRI) and then re-excise the entire previous field with a margin of normal tissue: the scar, any drain site, the seroma cavity and the tumor bed, taken as one block. For an intermediate- or high-grade deep tumor, radiation is added before or after the operation to improve local control while saving the limb.",
+      "distractors": {
+        "A": "A positive margin after an intralesional excision predicts local recurrence, and a clean MRI does not exclude residual disease. Waiting for a recurrence makes a later limb-sparing operation harder.",
+        "B": "Radiation does not make up for gross or microscopic tumor left at a positive margin when re-excision is feasible. It is an adjunct to an adequate resection.",
+        "C": "Chemotherapy has limited and debated benefit in adult soft-tissue sarcoma and never replaces local control by surgery.",
+        "E": "Limb-sparing resection with radiation gives survival equal to amputation. Amputation is reserved for tumors that cannot be removed while leaving a functional limb."
+      },
+      "pearl": "After a surprise sarcoma with a positive margin, do not trust a clean MRI: re-excise the scar and the whole bed.",
+      "highYield": [
+        "Soft-tissue mass that is deep to fascia, larger than 5 cm, enlarging or painful -> MRI and core needle biopsy before any excision",
+        "Pseudocapsule contains tumor; enucleation (shelling out) is an intralesional operation",
+        "Unplanned excision -> restage, then re-excise scar, drain tract and tumor bed as one block with negative margins",
+        "A transverse limb incision or a drain placed away from the wound enlarges the field that must be re-excised and may require flap coverage",
+        "Radiation for intermediate- and high-grade, deep or large tumors and for close margins; preoperative dosing is lower but causes more wound complications",
+        "Myxofibrosarcoma: older adults, limbs, spreads along fascial planes beyond the visible mass, high local recurrence"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The peel is part of the fruit",
+        "meaning": "The smooth plane around a sarcoma is not a safe capsule; it is made of tumor. If the mass was peeled out along that plane, tumor was left behind, so the surgeon goes back and removes the scar and the whole bed."
+      }
+    },
+    "refs": ["Review: soft-tissue sarcoma workup, unplanned excision and principles of re-resection"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-010",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "applied-science",
+    "topic": "Histologic grading of soft-tissue sarcoma",
+    "difficulty": 2,
+    "tags": ["sarcoma", "grade", "pathology", "staging"],
+    "stem": "A 60-year-old man has an 8-cm mass deep in the right posterior thigh. Core needle biopsy shows leiomyosarcoma, and CT of the chest shows three small bilateral pulmonary nodules that are too small to characterize. At the multidisciplinary conference the pathologist reports the tumor as grade 3 of 3 using the three-tier French federation (FNCLCC) system, and the team notes that grade is the strongest predictor of distant metastasis and survival in this disease.",
+    "lead": "Which of the following features is one of the components scored to assign this histologic grade?",
+    "choices": [
+      { "id": "A", "text": "Depth relative to the investing fascia" },
+      { "id": "B", "text": "Extent of tumor necrosis" },
+      { "id": "C", "text": "Lymphovascular invasion" },
+      { "id": "D", "text": "Regional lymph node status" },
+      { "id": "E", "text": "Tumor diameter" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests what histologic grade means in soft-tissue sarcoma (differentiation, mitotic count, necrosis) and how grade differs from the anatomic factors used in staging.",
+      "correct": "The FNCLCC system adds three scores from the microscope: tumor differentiation (how closely the tumor resembles normal mesenchymal tissue, partly set by histologic type), mitotic count per 10 high-power fields, and the percentage of tumor necrosis. The total gives grade 1, 2 or 3. Grade is the dominant predictor of metastasis, which is why sarcoma is one of the few solid tumors in which histologic grade is built into the stage grouping. High-grade tumors spread through the blood, chiefly to the lung, so small nodules in a patient with a grade 3 tumor need close follow-up or tissue.",
+      "distractors": {
+        "A": "Depth is an anatomic feature, not a histologic one. Deep tumors behave worse, but depth was removed from the stage groups for trunk and extremity sarcoma in the AJCC 8th edition (2017).",
+        "C": "Lymphovascular invasion is reported for many carcinomas. It is not part of sarcoma grading.",
+        "D": "Nodal status is the N category of staging. Nodal spread is uncommon in sarcoma except in a few histologic types.",
+        "E": "Size sets the T category (cut points of 5, 10 and 15 cm for trunk and extremity tumors in the AJCC 8th edition). It is an anatomic staging factor, not a component of grade."
+      },
+      "pearl": "Sarcoma grade comes from three things under the microscope: differentiation, mitoses and necrosis.",
+      "highYield": [
+        "Grade is the most important prognostic factor in soft-tissue sarcoma and is part of the stage group",
+        "Core biopsy can undergrade a heterogeneous tumor, and grade should not be assigned after preoperative radiation or chemotherapy",
+        "Hematogenous spread: extremity and trunk tumors to lung; retroperitoneal and visceral tumors to liver and lung",
+        "Nodal metastasis is uncommon; exceptions include synovial sarcoma, clear cell sarcoma, angiosarcoma, rhabdomyosarcoma and epithelioid sarcoma",
+        "Chest CT is part of staging for high-grade or large deep tumors; limited resectable lung metastases after a long disease-free interval can be resected in selected patients"
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "original",
+        "text": "DMN",
+        "meaning": [
+          "Differentiation of the tumor",
+          "Mitotic count",
+          "Necrosis"
+        ],
+        "note": "Read it as 'the DeMoN in the microscope': grade is histology only. Size, depth and nodes belong to stage."
+      }
+    },
+    "refs": ["Review: soft-tissue sarcoma grading, staging and patterns of spread"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-011",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "applied-science",
+    "topic": "Lipoma versus atypical lipomatous tumor",
+    "difficulty": 2,
+    "tags": ["lipoma", "liposarcoma", "molecular-pathology"],
+    "stem": "A 62-year-old woman has noticed fullness of the left thigh for 3 years. It is painless. Examination shows a soft, ill-defined mass in the anterior thigh that becomes firmer when she extends the knee against resistance. MRI shows a 14-cm mass deep to the fascia within the vastus intermedius. It follows fat signal on all sequences but contains several septa thicker than 2 mm that enhance with contrast; there is no solid non-fatty nodule. Core needle biopsy shows mature adipocytes that vary in size, with scattered enlarged hyperchromatic nuclei in the fibrous septa.",
+    "lead": "Which of the following molecular findings would confirm the most likely diagnosis?",
+    "choices": [
+      { "id": "A", "text": "COL1A1-PDGFB fusion" },
+      { "id": "B", "text": "EWSR1-FLI1 fusion" },
+      { "id": "C", "text": "FUS-DDIT3 fusion" },
+      { "id": "D", "text": "MDM2 amplification" },
+      { "id": "E", "text": "SS18-SSX fusion" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests how an atypical lipomatous tumor (well-differentiated liposarcoma) is told apart from a deep lipoma: clinical and MRI warning signs, and amplification of MDM2.",
+      "correct": "A fatty mass that is deep to fascia, larger than 10 cm, in an older adult, with thick enhancing septa and atypical stromal nuclei is an atypical lipomatous tumor, not a lipoma. These tumors carry supernumerary ring or giant marker chromosomes with amplified 12q13-15, which contains MDM2 and CDK4. Amplification of MDM2 on fluorescence in situ hybridization (or nuclear MDM2 and CDK4 staining) confirms the diagnosis; ordinary lipomas lack it. In a limb the tumor recurs locally but does not metastasize unless it dedifferentiates, so it is excised with its capsule intact while sparing nerves and vessels.",
+      "distractors": {
+        "A": "COL1A1-PDGFB from t(17;22) defines dermatofibrosarcoma protuberans, a CD34-positive spindle cell tumor of the dermis, not a deep fatty mass.",
+        "B": "EWSR1-FLI1 from t(11;22) defines Ewing sarcoma, a small round blue cell tumor of bone or soft tissue in children and young adults.",
+        "C": "FUS-DDIT3 from t(12;16) defines myxoid liposarcoma, which has a gelatinous myxoid matrix with a delicate branching capillary network and is bright on T2-weighted MRI with little fat.",
+        "E": "SS18-SSX from t(X;18) defines synovial sarcoma, a spindle cell tumor near joints in young adults that often calcifies."
+      },
+      "pearl": "Big, deep, septated fatty tumor in an older adult: ask for MDM2 testing before calling it a lipoma.",
+      "highYield": [
+        "Lipoma warning signs: deep to fascia, larger than 5-10 cm, growing, thick or nodular enhancing septa, non-fatty areas, age over 50, thigh or retroperitoneum",
+        "Atypical lipomatous tumor and well-differentiated liposarcoma are the same tumor; the first name is used in the limbs, the second in the retroperitoneum and mediastinum",
+        "MDM2 and CDK4 amplification (12q13-15) is present in well-differentiated and dedifferentiated liposarcoma, absent in lipoma",
+        "Limb tumors: marginal excision, local recurrence possible, no metastasis without dedifferentiation; a new solid non-fatty nodule suggests dedifferentiation",
+        "Retroperitoneal well-differentiated liposarcoma: resect en bloc; death is usually from local recurrence",
+        "Myxoid liposarcoma: FUS-DDIT3, radiosensitive, can spread to spine, retroperitoneum and other fat-bearing sites as well as lung"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Mature fat, Deep and Massive: MDM2",
+        "meaning": "The letters of MDM2 recall the picture: Mature-looking fat that is Deep to fascia and Massive should be tested for MDM2 amplification, which separates atypical lipomatous tumor from lipoma."
+      }
+    },
+    "refs": ["Review: lipomatous tumors, liposarcoma subtypes and their translocations"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-012",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "management",
+    "topic": "Inflamed epidermal inclusion cyst",
+    "difficulty": 1,
+    "tags": ["epidermal-cyst", "abscess", "incision-and-drainage"],
+    "stem": "A 33-year-old man comes to the emergency department because of a painful lump on his upper back. He has had a 2-cm lump there for 3 years; from time to time he has squeezed thick, white, foul-smelling material from a small dark opening at its center. Over the past 4 days it has become larger, red and too tender to lie on. Temperature is 99.1 F (37.3 C). Examination shows a 4-cm fluctuant mass with a central punctum and 2 cm of surrounding erythema. He has no diabetes and takes no medications.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      { "id": "A", "text": "Complete excision of the cyst with primary closure now" },
+      { "id": "B", "text": "Incision and drainage now, excision of the cyst wall later" },
+      { "id": "C", "text": "Intralesional triamcinolone injection and warm compresses" },
+      { "id": "D", "text": "Needle aspiration followed by oral cephalexin for 7 days" },
+      { "id": "E", "text": "Oral trimethoprim-sulfamethoxazole for 10 days" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the staged management of an acutely inflamed, fluctuant epidermal inclusion cyst: drain now, remove the wall when it is quiet.",
+      "correct": "The long-standing lump with a central punctum that discharges cheesy keratin is an epidermal inclusion (epidermoid) cyst. It is now fluctuant and inflamed, which means the wall has ruptured into the dermis or become infected. A fluctuant collection is treated by incision and drainage with expression of the keratin debris. The inflamed wall is friable and cannot be removed cleanly, and closing skin over an infected field invites wound breakdown, so definitive excision of the entire wall with an ellipse of skin around the punctum is done after the inflammation has settled, usually several weeks later.",
+      "distractors": {
+        "A": "Complete excision with primary closure is the right operation for a quiet cyst. In an acutely inflamed one the wall fragments, margins of the cyst are lost, and a closed wound is likely to become infected and open.",
+        "C": "Steroid injection can calm a small, inflamed, non-fluctuant cyst. It does not treat a fluctuant collection that needs drainage.",
+        "D": "Keratin debris is too thick to aspirate through a needle, so the collection is not emptied. Antibiotics add little once drainage is adequate in a healthy patient without spreading cellulitis.",
+        "E": "Antibiotics alone do not treat a fluctuant collection. Much of the inflammation is a foreign-body reaction to keratin, not bacterial infection."
+      },
+      "pearl": "Hot, fluctuant cyst: drain it today and take out the whole wall once it has cooled down.",
+      "highYield": [
+        "Epidermal inclusion cyst: lined by stratified squamous epithelium with a granular layer; filled with laminated keratin; central punctum",
+        "'Sebaceous cyst' is a misnomer; the contents are keratin, not sebum",
+        "Quiet cyst -> excise the entire wall with the punctum; any wall left behind causes recurrence",
+        "Inflamed and fluctuant -> incision and drainage first, delayed excision",
+        "Pilar (trichilemmal) cyst: scalp, no punctum, no granular layer, shells out easily, often familial",
+        "Multiple epidermoid cysts with osteomas or desmoid tumors -> consider familial adenomatous polyposis (Gardner variant)"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Hot cyst: lance. Cold cyst: lift out whole.",
+        "meaning": "An inflamed, fluctuant cyst is only opened and emptied. Once it is cold and quiet, the surgeon removes the sac intact with its punctum so that it cannot refill."
+      }
+    },
+    "refs": ["Review: epidermoid and pilar cysts, management of the inflamed cyst"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-013",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "operative",
+    "topic": "Surgery for severe hidradenitis suppurativa",
+    "difficulty": 2,
+    "tags": ["hidradenitis", "axilla", "wide-excision"],
+    "stem": "A 29-year-old woman has had recurrent painful, draining lesions in both axillae for 6 years. She smokes one pack of cigarettes daily; BMI is 36 kg/m2. She has had 11 incision and drainage procedures. Courses of doxycycline and of clindamycin with rifampin, and then 9 months of adalimumab, have not controlled the disease. Examination of the right axilla shows multiple interconnected sinus tracts that drain pus, rope-like scars and paired open comedones across the entire hair-bearing area. The left axilla is similar. She is afebrile. She asks for an operation that gives the best chance of lasting control.",
+    "lead": "Which of the following operations is most appropriate?",
+    "choices": [
+      { "id": "A", "text": "Deroofing of the single most active sinus tract" },
+      { "id": "B", "text": "Incision and drainage of the fluctuant areas" },
+      { "id": "C", "text": "Laser hair removal of both axillae" },
+      { "id": "D", "text": "Punch debridement of individual nodules" },
+      { "id": "E", "text": "Wide excision of all involved axillary skin" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the surgical ladder in hidradenitis suppurativa: diffuse disease with interconnected tracts and scarring (Hurley stage III) that fails medical therapy needs wide excision of the whole affected field.",
+      "correct": "Hidradenitis suppurativa starts with occlusion and rupture of hair follicles in apocrine gland-bearing skin (axilla, groin, perineum, inframammary fold), leading to abscesses, tunnels and scarring. She has Hurley stage III disease: confluent, interconnected tracts across an entire region, refractory to antibiotics and a tumor necrosis factor inhibitor. Limited procedures leave diseased skin and tunnels behind. Wide excision of all involved hair-bearing skin and subcutaneous tissue, down to healthy fat or fascia, has the lowest recurrence rate. The wound heals by secondary intention or is covered with a skin graft or local flap.",
+      "distractors": {
+        "A": "Deroofing lays a tunnel open and lets it heal from the base. It works well for limited, fixed tracts (Hurley I or II) but treating one tract does not control confluent disease.",
+        "B": "Incision and drainage relieves the pain of a tense abscess only. Recurrence at the same site is nearly universal, as her 11 procedures show.",
+        "C": "Laser hair removal reduces follicular units and can help mild disease. It does not remove established tunnels and scar.",
+        "D": "Punch debridement removes a single inflamed follicular unit in early disease. It is not adequate for interconnected sinus tracts."
+      },
+      "pearl": "Hidradenitis with tunnels across the whole axilla after failed biologic therapy: excise the entire affected field.",
+      "highYield": [
+        "Pathogenesis: follicular occlusion and rupture with secondary inflammation of apocrine-bearing skin; not a primary infection",
+        "Risk factors: smoking, obesity, female sex, family history; part of the follicular occlusion tetrad with acne conglobata, dissecting scalp cellulitis and pilonidal disease",
+        "Hurley I: abscesses without tracts or scars; II: recurrent abscesses with separate tracts and scars; III: diffuse interconnected tracts across a region",
+        "Medical: topical clindamycin, oral tetracyclines, clindamycin plus rifampin, adalimumab; stop smoking and lose weight",
+        "Surgery: deroofing for limited tracts; wide excision for stage III; secondary intention, graft or flap closure",
+        "Long-standing perineal or buttock disease can develop squamous cell carcinoma; biopsy non-healing or exophytic areas"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A rabbit warren under the lawn",
+        "meaning": "Stage III hidradenitis is a network of connected burrows under the skin. Filling in one hole (drainage or a single deroofing) leaves the warren; lasting control means lifting out the whole patch of lawn that covers it."
+      }
+    },
+    "refs": ["Review: hidradenitis suppurativa staging, medical therapy and operative options"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-014",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "complications",
+    "topic": "Pyoderma gangrenosum and pathergy",
+    "difficulty": 2,
+    "tags": ["pyoderma-gangrenosum", "pathergy", "wound"],
+    "stem": "A 37-year-old woman with ulcerative colitis is transferred for a leg wound that is getting larger. Three weeks ago she struck her right shin on a table; a tender pustule formed and broke down. At the referring hospital the wound was debrided in the operating room twice for presumed necrotizing infection, and each time it was larger within days. She has received 10 days of vancomycin and piperacillin-tazobactam. Temperature is 99.5 F (37.5 C); pulse is 88/min. The ulcer is 9 x 7 cm and very painful, with a purulent base and a dusky violet edge that overhangs the base. There is no crepitus and pedal pulses are normal. Leukocyte count is 12,400/mm3. Tissue cultures from both operations are negative. Biopsy of the ulcer edge shows a dense neutrophilic infiltrate of the dermis without organisms on special stains, vasculitis or malignancy.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Hyperbaric oxygen therapy" },
+      { "id": "B", "text": "Negative-pressure wound therapy after further debridement" },
+      { "id": "C", "text": "Radical debridement down to fascia" },
+      { "id": "D", "text": "Split-thickness skin graft" },
+      { "id": "E", "text": "Systemic corticosteroids" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests recognition of pyoderma gangrenosum by its response to surgery (pathergy) and its treatment with immunosuppression instead of debridement.",
+      "correct": "A painful ulcer that began as a pustule after minor injury, has a violet undermined border, enlarges after each debridement, grows no organisms and shows sterile neutrophilic inflammation in a patient with inflammatory bowel disease is pyoderma gangrenosum. It is a neutrophilic dermatosis, not an infection. The key feature is pathergy: any trauma, including surgery, triggers new or larger lesions. It is a diagnosis of exclusion made once infection, vasculitis and cancer are ruled out, as they have been here. Treatment is systemic immunosuppression, most often prednisone or cyclosporine, with tumor necrosis factor inhibitors such as infliximab for refractory disease, together with gentle wound care.",
+      "distractors": {
+        "A": "Hyperbaric oxygen is an adjunct for selected hypoxic or infected wounds after source control. It does not treat an immune-mediated ulcer.",
+        "B": "Another debridement will enlarge the ulcer again through pathergy. Negative-pressure dressings can help later, once the disease is controlled with immunosuppression.",
+        "C": "Radical debridement treats necrotizing fasciitis, which presents with systemic toxicity, rapidly spreading necrosis and positive cultures. Here it would make the wound much larger.",
+        "D": "A graft placed on active disease fails, and the donor site can develop a new lesion. Grafting is considered only after the disease is quiet on immunosuppression."
+      },
+      "pearl": "A culture-negative ulcer that grows every time it is debrided is pyoderma gangrenosum: put down the scalpel and start steroids.",
+      "highYield": [
+        "Pyoderma gangrenosum: pustule or nodule -> painful ulcer with violaceous undermined edge; legs most often",
+        "Associated disease in about half: inflammatory bowel disease, rheumatoid arthritis, hematologic disease (IgA gammopathy, myeloid neoplasms)",
+        "Pathergy: new or enlarging lesions at sites of trauma, including incisions, debridement, biopsy and stoma sites",
+        "Diagnosis of exclusion: biopsy the edge for histology and culture to rule out infection, vasculitis and malignancy; sterile neutrophilic infiltrate supports it",
+        "Treatment: systemic corticosteroids or cyclosporine; infliximab for refractory disease; avoid debridement",
+        "Surgical settings: peristomal ulcers and wounds after breast or abdominal operations that mimic infection but have negative cultures and no response to antibiotics"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "The wound that bites back",
+        "meaning": "Pyoderma gangrenosum answers every cut with a bigger ulcer (pathergy). When debridement makes a culture-negative, violet-edged wound larger, stop operating and suppress the immune response."
+      }
+    },
+    "refs": ["Review: pyoderma gangrenosum, pathergy and the differential of a postoperative wound that will not heal"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-015",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "applied-science",
+    "topic": "Anatomy of a felon",
+    "difficulty": 1,
+    "tags": ["hand-infection", "felon", "anatomy"],
+    "stem": "A 28-year-old line cook has had throbbing pain in the tip of his right index finger for 4 days, since a wooden splinter entered the pad. The pain now keeps him awake. Examination shows a tense, red, swollen and extremely tender distal pulp; the swelling stops at the distal interphalangeal flexion crease. The finger is not held in flexion, there is no tenderness along the volar surface of the middle or proximal phalanx, and passive extension of the finger is painless. The nail folds are normal. Radiographs show no foreign body and no bone changes.",
+    "lead": "Which of the following anatomic features best explains the severe pain and the risk of necrosis of the distal phalanx in this infection?",
+    "choices": [
+      { "id": "A", "text": "Fibrous septa running from the distal phalanx to the dermis" },
+      { "id": "B", "text": "Communication of the flexor tendon sheath with the radial bursa" },
+      { "id": "C", "text": "Eponychial fold overlying the germinal nail matrix" },
+      { "id": "D", "text": "Insertion of the flexor digitorum profundus on the distal phalanx" },
+      { "id": "E", "text": "Lumbrical canal connecting the web space to the palm" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the anatomy that makes a felon a closed-space infection, and how it is told apart from flexor tenosynovitis and paronychia.",
+      "correct": "A felon is an abscess of the fingertip pulp. The pulp is divided by vertical fibrous septa that run from the periosteum of the distal phalanx to the dermis, forming many small, unyielding compartments filled with fat. Pus in these compartments raises pressure quickly, which causes the severe throbbing pain and can cut off the blood supply to the pulp skin and the diaphysis of the distal phalanx, leading to skin slough and osteomyelitis. The septa attach at the distal flexion crease, which is why the swelling stops there. Treatment is incision over the point of greatest fluctuance, dividing the septa enough to drain the pus.",
+      "distractors": {
+        "B": "The thumb's flexor sheath continues as the radial bursa, which matters for the spread of flexor tenosynovitis to the wrist. He has none of the Kanavel signs of a sheath infection.",
+        "C": "Infection under the eponychial and lateral nail folds is a paronychia, the most common hand infection. His nail folds are normal and the pulp is the site of disease.",
+        "D": "The profundus insertion is the distal limit of the flexor sheath; a neglected felon can break into the sheath or the joint, but the tendon insertion does not explain pulp pressure.",
+        "E": "The lumbrical canals let a web space or midpalmar infection track between the palm and the dorsum of the hand. They are not related to the fingertip."
+      },
+      "pearl": "A felon hurts and destroys bone because the pulp is a set of sealed compartments: it is a compartment syndrome of the fingertip.",
+      "highYield": [
+        "Felon: abscess of the distal pulp, usually Staphylococcus aureus after a puncture; swelling stops at the distal flexion crease",
+        "Complications: skin necrosis, osteomyelitis of the distal phalanx, septic distal joint, flexor tenosynovitis",
+        "Drain through a longitudinal incision at the point of maximal fluctuance that does not cross the flexion crease; avoid fish-mouth incisions and the digital nerves",
+        "Pyogenic flexor tenosynovitis, four Kanavel signs: finger held in flexion, fusiform swelling, tenderness along the sheath, pain on passive extension -> urgent sheath irrigation in the operating room",
+        "Thumb and small finger sheaths connect through the radial and ulnar bursae at the wrist (Parona space) -> horseshoe abscess",
+        "Herpetic whitlow: grouped vesicles on the fingertip with a soft pulp; do not incise"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A honeycomb glued to the bone",
+        "meaning": "The fingertip pulp is a honeycomb whose walls (fibrous septa) are fixed to the distal phalanx and to the skin. Pus cannot spread out, so pressure rises inside the cells until skin and bone lose their blood supply."
+      }
+    },
+    "refs": ["Review: hand infections: paronychia, felon, flexor tenosynovitis and deep space infections"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-skin-016",
+    "step": "absite",
+    "system": "skin-soft",
+    "discipline": "management",
+    "topic": "Clenched-fist (fight) bite",
+    "difficulty": 1,
+    "tags": ["bite-wound", "hand-infection", "septic-arthritis"],
+    "stem": "A 24-year-old man comes to the emergency department because of pain and swelling of the right hand. Two days ago he punched another man in the mouth during an argument. Temperature is 100.6 F (38.1 C). There is a 4-mm laceration over the dorsum of the third metacarpophalangeal joint with cloudy drainage, and erythema and swelling extend over the dorsum of the hand. Any active or passive motion of the joint is very painful. Sensation and capillary refill in the finger are normal. Radiographs show no fracture and no retained tooth fragment. His last tetanus booster was 3 years ago.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      { "id": "A", "text": "Operative joint irrigation, intravenous ampicillin-sulbactam, wound left open" },
+      { "id": "B", "text": "Bedside irrigation, primary closure and oral amoxicillin-clavulanate" },
+      { "id": "C", "text": "Bedside irrigation, wound left open and oral cephalexin for 7 days" },
+      { "id": "D", "text": "Oral clindamycin, splinting of the hand and reexamination in 48 hours" },
+      { "id": "E", "text": "Intravenous vancomycin, hand elevation and reexamination in 24 hours" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests management of an infected clenched-fist injury: it is a human bite into the metacarpophalangeal joint and needs operative washout, a beta-lactam with a beta-lactamase inhibitor, and an open wound.",
+      "correct": "A small wound over a knuckle after a punch to the mouth is a human bite until proved otherwise. With the fist clenched, a tooth passes through skin, extensor tendon and joint capsule; when the fingers straighten, the layers slide apart and seal saliva inside the joint. Two days later he has fever, purulent drainage and pain with joint motion, which means septic arthritis of the metacarpophalangeal joint. He needs exploration and irrigation of the joint in the operating room, with the wound left open, hand elevation and splinting. Antibiotics must cover oral streptococci, Staphylococcus aureus, anaerobes and Eikenella corrodens: ampicillin-sulbactam intravenously, then amoxicillin-clavulanate.",
+      "distractors": {
+        "B": "Bite wounds of the hand are not closed primarily, and bedside irrigation cannot clean a joint that the tooth has entered. Amoxicillin-clavulanate is the right oral drug for an early, uninfected bite.",
+        "C": "Leaving the wound open is correct, but the joint is infected and needs formal washout. Eikenella corrodens is often resistant to first-generation cephalosporins.",
+        "D": "Eikenella corrodens is resistant to clindamycin, and antibiotics without drainage do not treat a septic joint. Delay risks cartilage destruction and osteomyelitis.",
+        "E": "Vancomycin with observation is not enough: it covers gram-positive cocci only, missing Eikenella and oral anaerobes, and it does not replace drainage of the joint."
+      },
+      "pearl": "A cut over a knuckle after a fist fight is a human bite into the joint: wash it out in the operating room, leave it open, and cover Eikenella.",
+      "highYield": [
+        "Clenched-fist injury: most often the third or fourth metacarpophalangeal joint; examine the wound with the fist clenched, because the tendon and capsule holes shift when the hand opens",
+        "Human bite flora: viridans streptococci, Staphylococcus aureus, oral anaerobes, Eikenella corrodens (resistant to clindamycin, metronidazole and often first-generation cephalosporins)",
+        "Antibiotic of choice for human, dog and cat bites: amoxicillin-clavulanate by mouth, ampicillin-sulbactam intravenously",
+        "Cat bites: deep punctures, high infection rate, Pasteurella multocida with cellulitis within 24 hours",
+        "Dog bites: Pasteurella species; Capnocytophaga canimorsus causes fulminant sepsis in asplenic patients and those with alcohol use disorder",
+        "Do not close hand bites or puncture bites; update tetanus and assess rabies risk for animal bites, and blood-borne virus exposure for human bites"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The tooth shuts the door behind it",
+        "meaning": "A tooth enters the knuckle while the fist is closed. When the hand opens, skin, tendon and capsule slide to different levels and shut the door, locking mouth bacteria in the joint. The surgeon has to reopen the door and wash the room."
+      }
+    },
+    "refs": ["Review: human and animal bite wounds, microbiology and antibiotic choice"],
+    "status": "draft-ai"
+  }
+]
