@@ -1,0 +1,784 @@
+[
+  {
+    "id": "ab-peri-035",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Energy device choice with an implanted defibrillator",
+    "difficulty": 2,
+    "tags": ["electrosurgery", "bipolar", "cardiac-device"],
+    "stem": "A 71-year-old man with ischemic cardiomyopathy is scheduled for total thyroidectomy for a multinodular goiter with compressive symptoms. He has a dual-chamber implantable cardioverter-defibrillator in the left infraclavicular region, and device interrogation last month showed that he is pacemaker dependent. The cardiology team will suspend tachyarrhythmia therapy and program asynchronous pacing for the operation, and external defibrillation pads will be applied. The attending asks the resident which plan for hemostasis during the neck dissection will produce the least electromagnetic interference with the device.",
+    "lead": "Which of the following plans is most appropriate?",
+    "choices": [
+      { "id": "A", "text": "Bipolar forceps for hemostasis throughout the dissection" },
+      { "id": "B", "text": "Monopolar blend mode with two return pads, one on each shoulder" },
+      { "id": "C", "text": "Monopolar coagulation mode with the return pad on the left upper back" },
+      { "id": "D", "text": "Monopolar coagulation mode in long, continuous activations" },
+      { "id": "E", "text": "Monopolar spray coagulation at high power to shorten activation time" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the difference between the monopolar and bipolar circuits and why bipolar energy is preferred near a cardiac implantable electronic device.",
+      "correct": "In a bipolar instrument both the active and the return electrode are in the tips of the forceps, so current crosses only the few millimeters of tissue held between them, at a lower voltage, and never travels through the patient's body to a dispersive pad. That makes the electromagnetic field around the generator and leads negligible. A monopolar circuit sends current from the pencil tip through the patient to a distant pad, and in an operation above the umbilicus that path lies close to the device, where it can be sensed as cardiac activity (inhibiting pacing or triggering a shock) or, rarely, reset the generator.",
+      "distractors": {
+        "B": "Return pads on the shoulders pull the current path from the neck straight across the upper chest and the generator pocket. More pads do not reduce interference; where the pad sits matters, and it should direct current away from the device.",
+        "C": "A pad on the left upper back places the generator and leads between the active electrode and the pad. If monopolar energy must be used, the pad is positioned so that the current path does not cross the device, and coagulation mode has a higher voltage than cut mode.",
+        "D": "Long activations give prolonged oversensing, which in a pacemaker-dependent patient means prolonged inhibition of pacing. When monopolar energy is unavoidable, it is used in short bursts of a few seconds with pauses, at the lowest effective power.",
+        "E": "Spray (fulguration) mode has the highest peak voltage of any monopolar setting and generates the most electromagnetic interference. High power increases the risk further rather than reducing it."
+      },
+      "pearl": "Bipolar keeps the whole circuit between the tips of the forceps; monopolar makes the patient part of the circuit.",
+      "highYield": [
+        "Bipolar: active and return electrodes are both in the instrument tip; no dispersive pad; lower voltage; least interference with cardiac devices",
+        "Monopolar: current flows from the active tip through the patient to the dispersive pad; interference is greatest for operations above the umbilicus",
+        "If monopolar is needed: short bursts, lowest effective power, cut rather than coagulation mode, and a pad site that keeps the current path away from the generator",
+        "Interference can inhibit pacing in a dependent patient or be read as ventricular fibrillation and trigger a shock",
+        "A magnet on a pacemaker gives asynchronous pacing; a magnet on a defibrillator suspends shock therapy but does not change the pacing mode",
+        "Cut waveform: continuous, low voltage. Coagulation waveform: interrupted, high voltage, more lateral thermal spread"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Bipolar: a two-lane bridge. Monopolar: a road through town.",
+        "meaning": "Bipolar current goes out one tine and back the other, crossing only the tissue between them. Monopolar current has to travel through the whole patient to reach the pad, and everything along that road, including a pacemaker or defibrillator, feels the traffic."
+      }
+    },
+    "refs": ["Review: electrosurgery circuits and perioperative management of cardiac implantable electronic devices"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-036",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Capacitive coupling in laparoscopy",
+    "difficulty": 3,
+    "tags": ["electrosurgery", "capacitive-coupling", "bowel-injury"],
+    "stem": "A 58-year-old woman has fever, tachycardia and diffuse abdominal tenderness 2 days after an uneventful laparoscopic cholecystectomy. At re-exploration there is a 6-mm full-thickness thermal injury of a loop of ileum in the right lower quadrant, far from the operative field. Review of the recorded video shows that this loop was never in view and rested against the shaft of the right lateral 5-mm port. Through that port the surgeon had used a monopolar hook in coagulation mode at a high power setting and had repeatedly activated it before the tip touched tissue. The port was a metal cannula held in the abdominal wall by a threaded plastic anchoring sleeve. The hook's insulation is tested after the case and is intact along its full length, and the hook was never activated near another instrument or the laparoscope.",
+    "lead": "Which of the following best explains the bowel injury?",
+    "choices": [
+      { "id": "A", "text": "Arcing of current through a break in the instrument insulation" },
+      { "id": "B", "text": "Conduction of residual heat from the tip of the hook after use" },
+      { "id": "C", "text": "Concentration of current at a poorly applied return electrode" },
+      { "id": "D", "text": "Capacitive coupling of current to the electrically isolated cannula" },
+      { "id": "E", "text": "Direct coupling of current from the hook to the laparoscope" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the mechanism of capacitive coupling and the equipment and technique that make it dangerous during laparoscopic monopolar electrosurgery.",
+      "correct": "A capacitor is two conductors separated by an insulator. The active electrode, its intact insulation and the surrounding metal cannula form exactly that, so alternating current in the hook induces a charge on the cannula even though nothing is broken. An all-metal cannula in contact with the abdominal wall bleeds that charge harmlessly over a large area back to the return pad. Here the plastic anchoring sleeve isolated the metal cannula from the abdominal wall, so the stored energy discharged at high current density into the only tissue touching it: the unseen loop of ileum. High-voltage coagulation mode and open-circuit activation (firing before touching tissue) both increase the coupled energy.",
+      "distractors": {
+        "A": "Insulation failure is a common cause of out-of-view burns, and a tiny defect is more dangerous than a large one because current density is higher. It was excluded here by testing the insulation along the whole shaft.",
+        "B": "Residual heat is the classic problem of ultrasonic shears and of a hook tip touched to bowel immediately after use. It injures tissue at the tip, in the field of view, not tissue lying against the cannula shaft.",
+        "C": "A partly detached return pad concentrates current and burns the skin under the pad. It does not cause a visceral burn at a port.",
+        "E": "Direct coupling occurs when the active electrode touches or arcs to another metal object such as the laparoscope, a clip or a grasper, which then carries current to tissue. The hook was never activated near another instrument."
+      },
+      "pearl": "Never mix metal and plastic in one port: a metal cannula in a plastic anchor is a charged capacitor with nowhere safe to discharge.",
+      "highYield": [
+        "Capacitive coupling: current induced across intact insulation into a nearby conductor; no equipment defect is needed",
+        "Highest risk: hybrid port (metal cannula with plastic anchor), coagulation mode, high voltage, open-circuit activation, long thin instruments in narrow ports",
+        "An all-metal cannula dissipates the charge through the abdominal wall; an all-plastic system stores little because there is no second conductor",
+        "Direct coupling: the active electrode touches another metal instrument, clip or the laparoscope",
+        "Insulation failure: often on the shaft outside the field of view; small defects give the highest current density",
+        "Thermal bowel injuries usually present late, 2-7 days after the operation, with peritonitis"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A metal pipe in a plastic collar is a battery pointed at the bowel",
+        "meaning": "Picture the metal cannula charging up like a battery each time the hook fires. Wrapped in a plastic collar it cannot leak that charge into the abdominal wall, so it empties into whatever loop of bowel leans on it."
+      }
+    },
+    "refs": ["Review: stray energy injuries in laparoscopy (capacitive coupling, direct coupling, insulation failure)"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-037",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Placement of the dispersive (return) electrode",
+    "difficulty": 2,
+    "tags": ["electrosurgery", "return-electrode", "burn-prevention"],
+    "stem": "A 68-year-old man is positioned supine for an open right inguinal hernia repair with mesh under general anesthesia. He has a single-chamber pacemaker in the left infraclavicular region for sick sinus syndrome and had a left total hip arthroplasty 6 years ago. He is thin, with prominent bony landmarks, and has a healed skin graft donor site over the right upper back. Monopolar electrosurgery will be used. The circulating nurse asks the resident where to apply the dispersive electrode. The skin at each of the sites being considered can be clipped and dried.",
+    "lead": "Which of the following is the most appropriate site for the dispersive electrode?",
+    "choices": [
+      { "id": "A", "text": "Left buttock" },
+      { "id": "B", "text": "Right anterior mid-thigh" },
+      { "id": "C", "text": "Left lateral thigh" },
+      { "id": "D", "text": "Right upper back over the scapula" },
+      { "id": "E", "text": "Sacrum" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the principles of safe return electrode placement: a large, well-perfused muscle mass close to the operative site, away from bone, scar and metal, with a current path that avoids implanted devices.",
+      "correct": "The dispersive electrode is safe only because its large surface area keeps current density, and therefore heating, low. It should lie on clean, dry, hair-free skin over a well-vascularized muscle mass, as close to the operative site as practical and on the same side, so the current path is short. The right anterior thigh meets all of these conditions, and current flowing from the right groin to the right thigh passes nowhere near the left chest pacemaker or the left hip prosthesis.",
+      "distractors": {
+        "A": "A pad on the left buttock lies over the hip prosthesis and pulls current across the pelvis through the implant. Metal concentrates current, and the pad should not be placed over an implant or with an implant between it and the operative site.",
+        "C": "The left lateral thigh overlies the femoral stem of the prosthesis and is on the opposite side from the operation, so the current path again crosses the implant.",
+        "D": "Scar and grafted skin conduct poorly and adhere unevenly, which raises current density, and the scapula is a bony prominence. A pad on the upper back also draws current from the groin up through the trunk toward the pacemaker.",
+        "E": "The sacrum is a bony prominence and a pressure point in a supine patient, with little underlying muscle. Poor contact and pooled fluid there concentrate current and add pressure injury to the risk of a burn."
+      },
+      "pearl": "Return pad: big muscle, same side, close to the incision, never over bone, scar, hair, metal or a pressure point.",
+      "highYield": [
+        "Heating is proportional to current density: the same current that cuts at a pencil tip is harmless when spread over a large pad",
+        "A pad that is partly peeled off, wet or tented has a smaller contact area, so current density rises and the skin burns",
+        "Place the pad over well-perfused muscle (thigh, buttock, flank), close to and on the same side as the operation",
+        "Avoid bony prominences, scars, hair, tattoos with metallic pigment, metal implants, and sites distal to a tourniquet",
+        "Choose a site that keeps the current path away from pacemakers and defibrillators",
+        "Split (dual-foil) pads with contact quality monitoring shut the generator off when contact impedance rises"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Meat, near, same side, nothing metal in between",
+        "meaning": "Four checks for the return pad: over muscle rather than bone or scar, near the incision, on the same side of the body, and with no implant or cardiac device lying in the path between the pencil and the pad."
+      }
+    },
+    "refs": ["Review: dispersive electrode placement and prevention of return electrode burns"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-038",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Airway fire during tracheostomy",
+    "difficulty": 1,
+    "tags": ["operating-room-fire", "airway-fire", "tracheostomy"],
+    "stem": "A 59-year-old man with respiratory failure after a prolonged course of pneumonia is undergoing an open tracheostomy in the operating room. He is ventilated through an oral endotracheal tube with an inspired oxygen fraction of 1.0 because of earlier desaturation. The resident uses the monopolar pencil to control bleeding from the thyroid isthmus and then to incise the anterior tracheal wall. There is a sudden flash and a popping sound, and flame and black smoke come out of the tracheal opening. The anesthesiologist sees soot inside the endotracheal tube.",
+    "lead": "Which of the following is the most appropriate immediate action?",
+    "choices": [
+      { "id": "A", "text": "Clamp the endotracheal tube and leave it in place to preserve the airway" },
+      { "id": "B", "text": "Continue ventilation and advance the tube past the tracheal opening" },
+      { "id": "C", "text": "Cover the neck wound with dry surgical towels to smother the flame" },
+      { "id": "D", "text": "Discharge a carbon dioxide fire extinguisher into the neck wound" },
+      { "id": "E", "text": "Remove the endotracheal tube and stop the flow of all airway gases" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the immediate response to an airway fire and the fire triad (oxidizer, ignition source, fuel) that the surgical team controls.",
+      "correct": "An airway fire is a blowtorch: oxygen-enriched gas flowing through a burning plastic tube. The first two actions, done together, are to pull the tube out and to stop all gas flow by disconnecting the circuit, which removes both the fuel and the oxidizer. Saline is then poured into the airway, burning fragments are removed, the patient is ventilated by mask and reintubated, and the airway is examined with a bronchoscope for burns and retained tube fragments.",
+      "distractors": {
+        "A": "A tube left in place keeps burning and melts onto the airway mucosa, deepening the injury, even if gas flow has stopped. The tube is the fuel and must come out.",
+        "B": "Continued ventilation with oxygen feeds the fire and blows flame and toxic combustion products into the distal airway. Ventilation resumes only after the fire is out and the tube has been removed.",
+        "C": "Dry towels are fuel in an oxygen-enriched field. For a fire on the patient away from the airway, drapes are removed and the fire is doused with saline or smothered with wet towels.",
+        "D": "A carbon dioxide extinguisher is the correct choice for a fire on or in the patient that persists after first measures, but in an airway fire it comes after the tube is out and gas flow is off."
+      },
+      "pearl": "Airway fire: tube out and gas off at the same moment, then saline in, then mask and reintubate.",
+      "highYield": [
+        "Fire triad: oxidizer (oxygen, nitrous oxide), ignition source (electrosurgery, laser, fiberoptic light cord), fuel (tube, drapes, alcohol prep, hair, bowel gas)",
+        "Enter the trachea with a scalpel or scissors, not electrosurgery, and lower the inspired oxygen to the minimum tolerated (ideally 0.3 or less) first",
+        "Highest-risk cases: head, neck and upper chest procedures with open oxygen delivery under sedation",
+        "Let alcohol-based skin prep dry completely, with no pooling, before draping",
+        "After an airway fire: saline into the airway, mask ventilate, reintubate, then bronchoscopy to assess injury",
+        "Nitrous oxide supports combustion as well as oxygen does"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Pull, stop, pour, peek",
+        "meaning": "The order of actions in an airway fire: pull the endotracheal tube, stop all gas flow, pour saline into the airway, then look with a bronchoscope after the patient has been reintubated."
+      }
+    },
+    "refs": ["Review: operating room fire prevention and the airway fire algorithm"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-039",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Mechanism of ultrasonic shears",
+    "difficulty": 2,
+    "tags": ["ultrasonic-device", "energy-devices", "hemostasis"],
+    "stem": "A 63-year-old woman is undergoing laparoscopic sigmoid colectomy for adenocarcinoma. The surgeon divides the mesocolon with ultrasonic shears, sealing and cutting small mesenteric vessels without placing a dispersive pad on the patient. A medical student notes that no return electrode is connected and asks how this instrument achieves hemostasis. The surgeon also warns the student that, immediately after a long activation, the active jaw must not be allowed to rest against the bowel.",
+    "lead": "Which of the following best describes how this device seals vessels?",
+    "choices": [
+      { "id": "A", "text": "Alternating current passes between the two jaws, with impedance feedback ending the cycle" },
+      { "id": "B", "text": "A stream of ionized argon gas carries current to the tissue surface without contact" },
+      { "id": "C", "text": "A blade vibrating at about 55,000 cycles per second denatures protein into a coagulum" },
+      { "id": "D", "text": "Light energy at a single wavelength is absorbed by tissue water and vaporizes cells" },
+      { "id": "E", "text": "Radiofrequency current passes from one jaw through the patient to the generator" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the physics of ultrasonic dissection and how it differs from monopolar, bipolar, argon beam and laser energy.",
+      "correct": "In an ultrasonic device a piezoelectric crystal in the handpiece converts electrical energy into longitudinal mechanical vibration of the active blade at roughly 55,000 Hz. Tissue compressed against the blade is subjected to friction and shear that break hydrogen bonds, so collagen and other proteins denature into a sticky coagulum that seals the vessel while the blade cuts. No electrical current enters the patient, so no return electrode is needed, and it works at lower temperatures than electrosurgery with little smoke. The active blade stays hot for several seconds after activation, which is the reason for the surgeon's warning.",
+      "distractors": {
+        "A": "This describes an advanced bipolar vessel sealer, which fuses collagen and elastin in the vessel wall under pressure and reliably seals vessels up to 7 mm. It uses electrical current confined between the jaws.",
+        "B": "This describes argon beam coagulation, a non-contact form of monopolar energy used for surface oozing on liver and spleen. It requires a dispersive pad.",
+        "D": "This describes a laser. The carbon dioxide laser, for example, is absorbed by water and vaporizes superficial tissue.",
+        "E": "This describes monopolar electrosurgery, which requires a dispersive pad to complete the circuit through the patient."
+      },
+      "pearl": "Ultrasonic shears use motion, not current: no pad, no stray current, but a hot blade after firing.",
+      "highYield": [
+        "Ultrasonic device: piezoelectric transducer, blade vibration near 55,000 Hz, mechanical protein denaturation forming a coagulum",
+        "No current passes through the patient: no return pad and no risk of capacitive or direct coupling",
+        "Reliable for vessels up to about 5 mm with standard shears; advanced bipolar sealers are rated to 7 mm",
+        "The active blade remains hot after activation and can burn bowel, bile duct or ureter if it touches them",
+        "Lower power setting: slower cutting with more coagulation. Higher setting: faster cutting with less hemostasis",
+        "Lateral thermal spread is generally smaller than with monopolar energy but increases with long activations"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A tuning fork that welds",
+        "meaning": "Imagine a tuning fork humming far above the range of hearing. It carries no electricity into the patient; the rubbing itself cooks protein into glue, and the fork stays hot after it stops ringing."
+      }
+    },
+    "refs": ["Review: energy devices in surgery (ultrasonic, advanced bipolar, argon beam, laser)"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-040",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Carbon dioxide laser and eye injury",
+    "difficulty": 2,
+    "tags": ["laser-safety", "eye-protection", "laser-physics"],
+    "stem": "A 34-year-old man is undergoing carbon dioxide laser ablation of extensive perianal condylomata under general anesthesia. The patient's eyes are taped and covered with moist pads, a smoke evacuator is in use, and the staff in the room are wearing eyewear rated for the laser wavelength. A nurse from another room walks in without protective eyewear to borrow equipment, despite the warning sign on the door. At that moment the beam reflects off a polished metal retractor and strikes her in the left eye. She reports immediate pain and tearing.",
+    "lead": "Which of the following structures is most likely to have been injured?",
+    "choices": [
+      { "id": "A", "text": "Cornea" },
+      { "id": "B", "text": "Iris" },
+      { "id": "C", "text": "Lens" },
+      { "id": "D", "text": "Optic nerve" },
+      { "id": "E", "text": "Retina" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests how laser wavelength determines tissue absorption and depth of penetration, and therefore which part of the eye is at risk.",
+      "correct": "The carbon dioxide laser emits in the far infrared (10,600 nm), a wavelength absorbed almost completely by water within the first fraction of a millimeter of tissue. That is why it vaporizes superficial lesions precisely with little deep damage, and why a stray beam is stopped at the water-rich front surface of the eye, burning the cornea. The beam does not reach the retina. Even clear glass or plastic lenses block this wavelength, but wraparound eyewear rated for the laser is required.",
+      "distractors": {
+        "B": "The iris lies behind the cornea and aqueous humor, which absorb the far-infrared beam before it arrives. Pigmented structures are at more risk from visible wavelengths.",
+        "C": "Lens opacity (cataract) is associated with chronic exposure to ultraviolet and near-infrared radiation, not with a single exposure to a carbon dioxide laser.",
+        "D": "The optic nerve head can be injured only by wavelengths transmitted through the clear media of the eye and focused on the fundus, which far-infrared light is not.",
+        "E": "Visible and near-infrared lasers (argon, potassium titanyl phosphate, neodymium-doped yttrium aluminum garnet) pass through the cornea and lens and are focused onto the retina, where they can cause a permanent blind spot without pain."
+      },
+      "pearl": "Carbon dioxide laser: absorbed by water, stops at the surface, burns the cornea. Visible and near-infrared lasers pass through and burn the retina.",
+      "highYield": [
+        "Carbon dioxide laser: 10,600 nm, absorbed by water, penetration about 0.1 mm; precise superficial vaporization",
+        "Neodymium-doped yttrium aluminum garnet laser: 1,064 nm, poorly absorbed by water, penetrates several millimeters; deep coagulation",
+        "Argon and potassium titanyl phosphate lasers (green light) are absorbed by hemoglobin and melanin",
+        "Eyewear must be specific to the wavelength and optical density of the laser in use; the patient's eyes are protected too",
+        "Laser plume from condylomata can carry viable human papillomavirus DNA: use a smoke evacuator and fitted masks",
+        "Airway laser cases: laser-resistant tube, cuff filled with saline, lowest inspired oxygen tolerated, no nitrous oxide"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Far infrared stops at the front; visible light goes to the back",
+        "meaning": "The carbon dioxide laser (far infrared) is soaked up by water at the front of the eye, the cornea. Lasers in or near the visible range travel the same route as ordinary light, through the cornea and lens to the back of the eye, the retina."
+      }
+    },
+    "refs": ["Review: laser physics, tissue interaction by wavelength, and laser safety in the operating room"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-041",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "operative",
+    "topic": "Staple height and tissue thickness",
+    "difficulty": 2,
+    "tags": ["stapler", "anastomosis", "staple-line-bleeding"],
+    "stem": "A 64-year-old man is undergoing laparoscopic resection of a 30-cm segment of mid-jejunum for a bleeding gastrointestinal stromal tumor. The bowel is thin walled, pink and not dilated or edematous. For the side-to-side anastomosis the scrub technician loads the linear cutting stapler with the only cartridge on the table, one designed for thick tissue such as the gastric antrum, with a closed staple height of about 2.0 mm. The resident closes the jaws, waits 15 seconds and fires. Inside the lumen the staples are seen to be fully formed in a B shape, but the tissue sits loosely within them and blood oozes briskly along the entire length of both staple lines.",
+    "lead": "Which of the following is the most likely cause of the bleeding?",
+    "choices": [
+      { "id": "A", "text": "Cartridge with too few rows of staples" },
+      { "id": "B", "text": "Closed staple height too tall for the tissue" },
+      { "id": "C", "text": "Closed staple height too short for the tissue" },
+      { "id": "D", "text": "Compression time before firing too long" },
+      { "id": "E", "text": "Staples formed in a B shape rather than flat" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the principle that the staple cartridge is matched to tissue thickness, and the opposite failures caused by staples that are too tall or too short.",
+      "correct": "A staple line is hemostatic only if the closed staple compresses the tissue enough to occlude the small vessels in the cut edge while still allowing perfusion through the B. A staple with a 2.0-mm closed height is meant for thick tissue; thin, normal jejunum compresses to far less than that, so the staples formed perfectly but did not squeeze the tissue. The result is a loose staple line that bleeds along its whole length and may leak. The line is oversewn or the oozing points are controlled with sutures, and a cartridge suited to thin bowel is used for the next firing.",
+      "distractors": {
+        "A": "Linear cutting staplers lay two or three staggered rows on each side of the cut, and the number of rows is fixed by the cartridge design. Fewer rows was not the variable here; inadequate compression was.",
+        "C": "Staples too short for thick or edematous tissue fail the opposite way: the tissue is crushed and ischemic, the staples cannot form a complete B, and the line splits or leaks. This is the error when a thin-tissue cartridge is fired across a thick stomach or obstructed bowel.",
+        "D": "Pausing with the jaws closed before firing lets tissue fluid be squeezed out so the tissue thins evenly. It improves staple formation and hemostasis; a 15-second wait is recommended practice, not a cause of bleeding.",
+        "E": "The B shape is the intended configuration. It holds the tissue while leaving small channels for blood flow to the cut edge, which is why a correctly sized staple line heals."
+      },
+      "pearl": "Too tall bleeds and leaks; too short crushes and tears. Match the cartridge to the tissue, not to what is on the table.",
+      "highYield": [
+        "Closed staple height is chosen for tissue thickness: roughly 1.0 mm for vessels and thin tissue, 1.5 mm for normal bowel, 2.0 mm for thick tissue such as stomach",
+        "Staple too tall for the tissue: poor compression, staple line bleeding, possible leak",
+        "Staple too short for the tissue: crush injury, ischemia, incomplete staple formation, staple line disruption",
+        "A properly formed staple is B shaped, which preserves perfusion of the cut edge",
+        "Close the jaws and wait about 15 seconds before firing to let tissue fluid redistribute",
+        "After a circular stapled anastomosis, inspect for two complete tissue rings and perform an air leak test"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Tall staple, thin tissue: it trickles. Short staple, thick tissue: it tears.",
+        "meaning": "The two mismatches fail in opposite directions. A tall staple on thin bowel does not compress, so the line bleeds. A short staple on thick or swollen tissue crushes it and cannot close, so the line tears and leaks."
+      }
+    },
+    "refs": ["Review: surgical stapler mechanics, staple height selection and staple line failure"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-042",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "operative",
+    "topic": "Suture choice for repair of the urinary bladder",
+    "difficulty": 1,
+    "tags": ["suture", "bladder-injury", "absorbable-suture"],
+    "stem": "A 55-year-old woman is undergoing open sigmoid colectomy for recurrent diverticulitis. Dense inflammatory adhesions fix the sigmoid colon to the pelvis. While the colon is being separated from the bladder, clear fluid appears in the field and a 2-cm full-thickness laceration is found in the dome of the bladder, well away from the trigone. The urinary catheter balloon is visible through the defect, and both ureteral orifices are seen to be intact and effluxing urine. The surgeon plans a two-layer closure with a taper needle and continued catheter drainage after the operation.",
+    "lead": "Which of the following suture materials is most appropriate for the bladder repair?",
+    "choices": [
+      { "id": "A", "text": "Nylon" },
+      { "id": "B", "text": "Polyester" },
+      { "id": "C", "text": "Polyglactin" },
+      { "id": "D", "text": "Polypropylene" },
+      { "id": "E", "text": "Silk" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the rule that the urinary and biliary tracts are closed with absorbable suture, and the basic properties that guide suture and needle selection.",
+      "correct": "Any permanent foreign body exposed to urine becomes a nidus on which salts precipitate, so suture in the urinary tract must be absorbable. The bladder heals quickly and regains most of its strength within about 2 weeks, well within the period over which polyglactin holds useful tensile strength before it is hydrolyzed. A dome injury away from the trigone is closed in two layers with absorbable suture on a taper needle, which spreads rather than cuts the tissue, and the bladder is decompressed with a catheter for about a week.",
+      "distractors": {
+        "A": "Nylon is a nonabsorbable monofilament used mainly for skin closure. In the bladder wall it would persist and act as a nidus for stone formation and infection.",
+        "B": "Braided polyester is permanent and is used where lasting strength is required, such as valve and prosthesis fixation. It would cause stone formation if exposed to urine.",
+        "D": "Polypropylene is the standard for vascular anastomoses and is used in some fascial closures because it is permanent, smooth and nearly inert. Permanence is the problem in the urinary tract.",
+        "E": "Silk is braided and highly reactive and, although it slowly loses strength, it behaves as a permanent suture. It is the classic cause of suture-line stones in the bladder and bile duct."
+      },
+      "pearl": "Urine and bile get absorbable suture; anything permanent in those lumens grows a stone.",
+      "highYield": [
+        "Urinary tract and biliary tract: absorbable suture only, because permanent suture becomes a nidus for stones",
+        "Synthetic absorbable sutures are degraded by hydrolysis; gut sutures are degraded by proteolytic enzymes and cause more inflammation",
+        "Polyglactin loses most of its tensile strength within about 3-4 weeks; polydioxanone keeps useful strength for about 6 weeks",
+        "Taper needle for viscera, vessels and fascia; cutting needle for skin and other tough tissue",
+        "Vascular anastomosis: permanent monofilament polypropylene on a taper needle",
+        "Braided suture handles and ties well but harbors bacteria; monofilament is preferred in contaminated wounds"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "If it carries urine or bile, the stitch must dissolve",
+        "meaning": "Fluids that precipitate salts (urine and bile) will crust onto any suture that stays, so repairs of the bladder, ureter and bile duct use absorbable material."
+      }
+    },
+    "refs": ["Review: suture materials, needle types and repair of intraoperative bladder injury"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-043",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "operative",
+    "topic": "Choice and placement of a surgical drain",
+    "difficulty": 1,
+    "tags": ["drains", "seroma", "closed-suction"],
+    "stem": "A 47-year-old woman has just undergone a left modified radical mastectomy for invasive ductal carcinoma. Hemostasis is satisfactory. The skin flaps are thin and viable, and there is a large potential space beneath them and in the axilla after the level I and II lymph node dissection. No reconstruction is planned today. Before closing, the attending asks the resident how the dead space should be drained to limit seroma formation while keeping the risk of wound infection as low as possible.",
+    "lead": "Which of the following is the most appropriate drainage plan?",
+    "choices": [
+      { "id": "A", "text": "Closed-suction drain brought out through a separate stab incision" },
+      { "id": "B", "text": "Closed-suction drain brought out through the end of the incision" },
+      { "id": "C", "text": "Open passive rubber drain brought out through a separate stab incision" },
+      { "id": "D", "text": "Open passive rubber drain brought out through the end of the incision" },
+      { "id": "E", "text": "Sump drain on continuous wall suction brought out through the incision" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the principles of surgical drainage: closed suction for dead space, exit through a separate stab incision, and removal guided by output.",
+      "correct": "Under large flaps the goal is to collapse the dead space so the flaps adhere to the chest wall, and only active suction does that. A closed system keeps the tract sealed from the outside, so bacteria cannot track inward as they do along an open drain. Bringing the drain out through a separate stab incision in dependent, healthy skin keeps a foreign body out of the healing wound, which lowers the risk of wound infection and dehiscence. The drain is removed when output falls to a low daily volume, commonly below about 30 mL in 24 hours.",
+      "distractors": {
+        "B": "The type of drain is right but the exit site is wrong. A drain passing through the incision holds part of the wound open, contaminates it and increases wound infection and breakdown.",
+        "C": "An open passive drain relies on gravity and capillary action, cannot collapse a large dead space, and is a two-way street that lets skin bacteria travel into the wound. It suits a small contaminated cavity such as a drained abscess.",
+        "D": "This combines both errors: a passive open drain that cannot obliterate the space and an exit through the incision itself.",
+        "E": "Sump drains have an air vent that stops surrounding tissue from occluding the drain during continuous high-volume suction, as in a pancreatic or enteric fistula. They are bulky, not closed, and unnecessary for a subcutaneous space."
+      },
+      "pearl": "Dead space under flaps: closed suction, separate stab incision, out when the daily output is low.",
+      "highYield": [
+        "Closed-suction drains collapse dead space and have a lower rate of retrograde infection than open passive drains",
+        "Bring drains out through a separate stab incision, never through the wound",
+        "Remove a flap drain when output is low (commonly below about 30 mL per day); infection risk rises the longer a drain stays",
+        "Drains do not prevent anastomotic leak; routine drainage after uncomplicated colectomy, appendectomy or cholecystectomy has no proven benefit",
+        "Sump drains are vented for continuous suction of high-volume output such as fistula effluent",
+        "A drain is not a substitute for hemostasis and may fail to show bleeding if it clots"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Closed, sucking, and out its own door",
+        "meaning": "Three features of the right drain for dead space: a closed system, active suction, and an exit through its own stab incision instead of through the wound."
+      }
+    },
+    "refs": ["Review: types of surgical drains, indications and principles of drain management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-044",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Reducing radiation dose during fluoroscopy",
+    "difficulty": 2,
+    "tags": ["radiation-safety", "fluoroscopy", "c-arm"],
+    "stem": "A 36-year-old resident is placing a tunneled dialysis catheter through the right internal jugular vein in a 60-year-old man, using a mobile C-arm. The x-ray tube is beneath the table and the image detector is about 40 cm above the patient's chest. Fluoroscopy is in pulsed mode at 7.5 pulses per second, the beam is collimated to the right hemithorax, and no magnification is in use. The resident wears a lead apron and thyroid shield and has kept fluoroscopy time short. A medical physicist observing the procedure says that one simple change to the setup would lower both the patient's skin dose and the scattered radiation reaching the team.",
+    "lead": "Which of the following changes is the physicist most likely recommending?",
+    "choices": [
+      { "id": "A", "text": "Switch to electronic magnification of the image" },
+      { "id": "B", "text": "Invert the C-arm so the x-ray tube is above the patient" },
+      { "id": "C", "text": "Lower the table so the patient is nearer the x-ray tube" },
+      { "id": "D", "text": "Increase the pulse rate to 30 pulses per second" },
+      { "id": "E", "text": "Lower the image detector to just above the patient" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests practical fluoroscopy geometry: patient far from the tube, detector close to the patient, and the other controls that lower dose.",
+      "correct": "The machine adjusts tube output automatically to deliver a set exposure at the detector. With an air gap of 40 cm, radiation falls off before reaching the detector (inverse square law), so the generator drives the tube harder and the patient's entrance skin dose rises. Bringing the detector down to the patient shortens the source-to-detector distance, lets the output fall, and gives a sharper, less magnified image. Because scatter from the patient is the main source of dose to the team and is proportional to the dose the patient receives, staff exposure falls as well, and a detector close to the chest also intercepts some of the scatter directed upward.",
+      "distractors": {
+        "A": "Electronic magnification uses a smaller field of the detector, and the system raises the dose rate to keep the image bright. Collimation, not magnification, is the way to narrow the field.",
+        "B": "With the tube above the table, the beam enters the patient's upper surface and backscatter is directed at the operator's head, eyes and hands. Keeping the tube under the table sends most scatter toward the floor and legs.",
+        "C": "Moving the patient closer to the tube raises the entrance skin dose steeply by the inverse square law. The patient should be as far from the tube as practical.",
+        "D": "Dose rises with pulse rate. Low-rate pulsed fluoroscopy, already in use here, is a dose-saving measure compared with continuous or high-rate imaging."
+      },
+      "pearl": "Tube far, detector near, beam narrow, pedal off: scatter from the patient is what irradiates the team.",
+      "highYield": [
+        "Staff exposure comes mainly from scatter off the patient, which is greatest on the side where the beam enters",
+        "Inverse square law: doubling the distance from the source cuts exposure to one quarter",
+        "Keep the x-ray tube under the table and far from the patient; keep the detector as close to the patient as possible",
+        "In a lateral projection, stand on the detector side, not the tube side",
+        "Dose-saving controls: short beam-on time, pulsed mode at a low rate, tight collimation, last-image hold, no unnecessary magnification",
+        "A 0.5-mm lead-equivalent apron blocks well over 90% of scattered radiation; add a thyroid shield and leaded eyewear"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Tube at your toes, detector on the nose",
+        "meaning": "Keep the x-ray tube low, under the table and far from the patient, and bring the detector down until it almost touches the patient. That geometry lowers both the patient's skin dose and the scatter reaching the team."
+      }
+    },
+    "refs": ["Review: radiation safety and dose reduction in fluoroscopy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-045",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Ultrasound frequency, penetration and resolution",
+    "difficulty": 2,
+    "tags": ["ultrasound-physics", "transducer", "point-of-care-ultrasound"],
+    "stem": "A 52-year-old woman with a body mass index of 44 kg/m2 is in the surgical intensive care unit 6 days after a laparoscopic cholecystectomy that was converted to an open operation. She has a new fever, and the resident performs a bedside ultrasound to look for a subhepatic fluid collection. The only transducer at hand is the 12-MHz linear probe used for central venous access. The skin, subcutaneous fat and anterior rectus sheath are displayed in sharp detail, but below a depth of about 4 cm the image is uniformly dark and no organs can be identified, even after the depth setting and the gain are increased.",
+    "lead": "Which of the following changes is most likely to allow the deep structures to be seen?",
+    "choices": [
+      { "id": "A", "text": "Activate color Doppler over the area of interest" },
+      { "id": "B", "text": "Change to a 15-MHz small-footprint linear transducer" },
+      { "id": "C", "text": "Move the focal zone to a shallower position" },
+      { "id": "D", "text": "Change to a 2- to 5-MHz curvilinear transducer" },
+      { "id": "E", "text": "Reduce the amount of coupling gel on the skin" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the trade-off between ultrasound frequency, depth of penetration and axial resolution, and transducer selection for common bedside examinations.",
+      "correct": "Attenuation of an ultrasound beam increases in proportion to both its frequency and the distance traveled. A 12-MHz beam has a short wavelength and excellent axial resolution, which is why superficial layers look sharp, but it is absorbed within a few centimeters, so no echoes return from deeper tissue however high the gain is set. A low-frequency (2- to 5-MHz) curvilinear transducer gives up some resolution in exchange for penetration of 15 cm or more and a wide field of view, which is why it is the standard probe for abdominal and trauma examinations.",
+      "distractors": {
+        "A": "Color Doppler displays frequency shifts from moving blood. It relies on the same returning echoes and is attenuated in the same way, so it shows nothing where the gray-scale image is empty.",
+        "B": "A higher frequency improves resolution of superficial structures further but penetrates even less. It would suit a thyroid nodule or a superficial abscess.",
+        "C": "The focal zone should be placed at the depth of the target to narrow the beam there and improve lateral resolution. Moving it more superficially does not help a deep target and does not restore lost penetration.",
+        "E": "Gel eliminates the air gap between transducer and skin; air reflects almost all of the beam. Too little gel degrades the whole image rather than only the deep part."
+      },
+      "pearl": "High frequency sees detail near the skin; low frequency sees deep but less sharply. Choose the probe by the depth of the target.",
+      "highYield": [
+        "Higher frequency: shorter wavelength, better axial resolution, greater attenuation, less penetration",
+        "Linear high-frequency probe (7-15 MHz): vessels, thyroid, breast, soft tissue, pleural line",
+        "Curvilinear low-frequency probe (2-5 MHz): abdomen, trauma examination, aorta, pelvis",
+        "Posterior acoustic shadowing: strong reflectors or absorbers such as gallstones and bone",
+        "Posterior acoustic enhancement: fluid-filled structures such as cysts, the bladder and the gallbladder",
+        "Anechoic means black (simple fluid); hyperechoic means bright (fat, stone, air interface)"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Flute for the surface, bass drum for the depths",
+        "meaning": "A high note like a flute is crisp but fades within a short distance; a bass drum is blurry but is heard through walls. High-frequency probes are for superficial detail and low-frequency probes are for deep organs."
+      }
+    },
+    "refs": ["Review: ultrasound physics, transducer selection and common imaging artifacts"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-046",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Refractory contrast anaphylaxis in a beta-blocked patient",
+    "difficulty": 3,
+    "tags": ["contrast-reaction", "anaphylaxis", "beta-blocker"],
+    "stem": "A 66-year-old man with coronary artery disease and atrial fibrillation undergoes computed tomographic angiography for abdominal pain out of proportion to examination. His medications include metoprolol, apixaban and atorvastatin. Three minutes after injection of iodinated contrast he develops diffuse urticaria, lip swelling and audible wheezing. Blood pressure is 72/40 mm Hg and pulse is 58/min. He is laid flat with his legs raised, high-flow oxygen is applied, and a rapid infusion of isotonic crystalloid is started through a large-bore catheter. Epinephrine 0.5 mg is injected into the anterolateral thigh and repeated 5 minutes later. Five minutes after the second dose, blood pressure is 74/42 mm Hg, pulse is 60/min and he is still wheezing. An epinephrine infusion is being prepared.",
+    "lead": "Which of the following drugs is most appropriate to give now?",
+    "choices": [
+      { "id": "A", "text": "Atropine" },
+      { "id": "B", "text": "Diphenhydramine" },
+      { "id": "C", "text": "Glucagon" },
+      { "id": "D", "text": "Hydrocortisone" },
+      { "id": "E", "text": "Sodium bicarbonate" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the treatment of a severe contrast reaction and the rescue drug for anaphylaxis that does not respond to epinephrine in a patient taking a beta blocker.",
+      "correct": "Epinephrine reverses anaphylaxis largely through beta receptors (bronchodilation, inotropy, stabilization of mast cells), and metoprolol blocks them. The clues are hypotension and bronchospasm that persist after two correct intramuscular doses, with a heart rate that stays near 60/min when it should be fast. Glucagon activates adenylate cyclase through its own receptor, raising cyclic AMP in the heart and bronchial smooth muscle without using the beta receptor, so it works despite the blockade. It is given intravenously as a slow bolus followed by an infusion, with the airway protected because it commonly causes vomiting, while fluids and intravenous epinephrine are continued.",
+      "distractors": {
+        "A": "Atropine treats vagally mediated bradycardia with hypotension, the vasovagal reaction that is the main mimic of anaphylaxis in the scanner. Urticaria, angioedema and wheezing mark this as anaphylaxis, and atropine does not reverse vasodilation or bronchospasm.",
+        "B": "An H1 antihistamine relieves itching and hives but has no effect on hypotension or airway obstruction and acts slowly. It is an adjunct after the patient is stable and must never delay or replace epinephrine.",
+        "D": "Corticosteroids take hours to act and have no role in the first minutes of resuscitation. They are used for premedication of patients with a prior contrast reaction and sometimes to blunt late-phase symptoms.",
+        "E": "Sodium bicarbonate is used for severe metabolic acidosis with specific indications and for certain poisonings. It has no place in the treatment of anaphylaxis."
+      },
+      "pearl": "Anaphylaxis that ignores epinephrine in a patient on a beta blocker: give glucagon, which raises cyclic AMP by its own receptor.",
+      "highYield": [
+        "First-line for anaphylaxis: intramuscular epinephrine (1 mg/mL) 0.3-0.5 mg into the anterolateral thigh, repeated every 5-15 minutes, plus oxygen and fluids",
+        "Beta blockade blunts the response to epinephrine; glucagon bypasses the beta receptor by activating adenylate cyclase directly",
+        "Glucagon causes vomiting and hyperglycemia: position the patient and protect the airway",
+        "Vasovagal reaction: hypotension with bradycardia and no urticaria or wheeze; treat with leg elevation, fluids and atropine",
+        "Reactions to iodinated contrast are not IgE mediated in most cases and are not predicted by shellfish allergy",
+        "Prior contrast reaction and elective study: corticosteroid premedication started hours ahead plus an antihistamine, or an alternative imaging method"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The front door is locked, so glucagon uses the side door",
+        "meaning": "Epinephrine knocks at the beta receptor, but metoprolol has locked that door. Glucagon walks in through its own side door and switches on the same machinery inside the cell (adenylate cyclase and cyclic AMP), so the heart and airways respond."
+      }
+    },
+    "refs": ["Review: acute management of iodinated contrast reactions and refractory anaphylaxis"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-047",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Capnothorax during laparoscopic hiatal dissection",
+    "difficulty": 3,
+    "tags": ["capnothorax", "laparoscopy", "paraesophageal-hernia"],
+    "stem": "A 61-year-old woman is undergoing laparoscopic repair of a large paraesophageal hernia with insufflation at 15 mm Hg. Seventy minutes into the operation, while the hernia sac is being dissected out of the posterior mediastinum, the anesthesiologist reports that peak airway pressure has risen from 22 to 36 cm H2O, end-tidal carbon dioxide from 38 to 52 mm Hg, and oxygen saturation has fallen from 99% to 93% on an inspired oxygen fraction of 0.5. Blood pressure is 118/70 mm Hg and pulse is 88/min, both unchanged. Breath sounds are diminished on the left. Fiberoptic examination shows the tip of the endotracheal tube 3 cm above the carina. On the monitor the left hemidiaphragm billows downward into the operative field, and a small tear in the left parietal pleura is visible.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      { "id": "A", "text": "Apply positive end-expiratory pressure, raise minute ventilation and lower insufflation pressure" },
+      { "id": "B", "text": "Convert to an upper midline laparotomy and complete the repair open" },
+      { "id": "C", "text": "Insert a left tube thoracostomy in the fifth intercostal space" },
+      { "id": "D", "text": "Perform needle decompression of the left chest in the second intercostal space" },
+      { "id": "E", "text": "Withdraw the endotracheal tube by 2 cm and reassess breath sounds" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests recognition of capnothorax from a pleural tear during hiatal dissection and its conservative management in a hemodynamically stable patient.",
+      "correct": "A pleural tear during mediastinal dissection lets insufflated carbon dioxide enter the pleural space: airway pressure rises, the end-tidal value climbs because carbon dioxide is absorbed across the pleura, breath sounds fall on that side, and the flaccid hemidiaphragm bulges into the abdomen. Unlike a pneumothorax from lung injury, there is no ongoing air leak, and carbon dioxide is so soluble that it is absorbed within about an hour once insufflation stops. With stable hemodynamics the treatment is supportive: positive end-expiratory pressure to re-expand the lung and oppose the pressure gradient, higher minute ventilation and inspired oxygen, and a lower insufflation pressure, and the operation continues. Many surgeons evacuate the pleural space through the tear with a catheter under positive-pressure breaths before the pneumoperitoneum is released.",
+      "distractors": {
+        "B": "Conversion is not required for a pleural tear in a stable patient and adds the morbidity of a laparotomy. Releasing the pneumoperitoneum, and conversion if needed, are reserved for instability that does not respond to ventilator changes.",
+        "C": "A chest tube is rarely needed because the gas is carbon dioxide without a lung leak and resorbs quickly. It is placed if a pneumothorax persists or enlarges after desufflation, or if a lung injury is suspected.",
+        "D": "Needle decompression treats tension physiology: hypotension, tachycardia and obstructed venous return. Her blood pressure and heart rate are unchanged, and a needle risks puncturing the lung and creating a true air leak.",
+        "E": "Pneumoperitoneum pushes the carina cephalad and can cause right mainstem intubation with absent left breath sounds, high airway pressure and desaturation. That was excluded by seeing the tube tip above the carina, and it would not raise end-tidal carbon dioxide or make the diaphragm billow."
+      },
+      "pearl": "Capnothorax in a stable patient: add positive end-expiratory pressure, turn the insufflator down and keep operating; carbon dioxide absorbs on its own.",
+      "highYield": [
+        "Capnothorax: pleural tear during hiatal or mediastinal dissection; high airway pressure, rising end-tidal carbon dioxide, a billowing hemidiaphragm",
+        "Stable patient: positive end-expiratory pressure, hyperventilation, lower insufflation pressure, continue the operation",
+        "Carbon dioxide in the pleural space is absorbed rapidly after desufflation; a chest tube is seldom required",
+        "Unstable patient: release the pneumoperitoneum first; decompress the chest if tension physiology persists",
+        "Subcutaneous emphysema with carbon dioxide: crepitus and rising end-tidal values; usually benign, but confirm that the airway is not compromised before extubation",
+        "Sudden fall in end-tidal carbon dioxide with hypotension suggests gas embolism instead: stop insufflation, left side down, head down"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Rising carbon dioxide: gas in the wrong space. Falling: gas in the vein.",
+        "meaning": "When end-tidal carbon dioxide climbs during laparoscopy, think of gas being absorbed from the pleura or subcutaneous tissue (capnothorax, emphysema). When it suddenly drops along with the blood pressure, think of gas embolism blocking pulmonary blood flow."
+      }
+    },
+    "refs": ["Review: complications of pneumoperitoneum (capnothorax, subcutaneous emphysema, gas embolism)"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-048",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Hemodynamic effects of pneumoperitoneum in heart failure",
+    "difficulty": 3,
+    "tags": ["pneumoperitoneum", "physiology", "heart-failure"],
+    "stem": "A 72-year-old man with ischemic cardiomyopathy and a left ventricular ejection fraction of 25% requires laparoscopic cholecystectomy for acute cholecystitis that has not improved with antibiotics. After induction of general anesthesia, an arterial line and a minimally invasive cardiac output monitor are placed and baseline values are recorded with the patient supine. The abdomen is then insufflated with carbon dioxide to 15 mm Hg and the table is placed in steep reverse Trendelenburg position. Ventilator settings are not changed. Measurements are repeated 10 minutes later.",
+    "lead": "Compared with baseline, which of the following sets of changes is most likely?",
+    "choices": [
+      { "id": "A", "text": "Cardiac output decreased; systemic vascular resistance decreased; lung compliance decreased" },
+      { "id": "B", "text": "Cardiac output decreased; systemic vascular resistance increased; lung compliance decreased" },
+      { "id": "C", "text": "Cardiac output decreased; systemic vascular resistance increased; lung compliance increased" },
+      { "id": "D", "text": "Cardiac output increased; systemic vascular resistance decreased; lung compliance increased" },
+      { "id": "E", "text": "Cardiac output increased; systemic vascular resistance increased; lung compliance decreased" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the cardiovascular and respiratory physiology of carbon dioxide pneumoperitoneum and why it is poorly tolerated by a failing ventricle.",
+      "correct": "At 15 mm Hg the pneumoperitoneum compresses the inferior vena cava and the splanchnic bed, and the head-up position pools blood in the legs, so venous return falls. At the same time systemic vascular resistance rises, from compression of the aorta and abdominal vessels and from release of vasopressin and catecholamines, with a further sympathetic push from absorbed carbon dioxide. Mean arterial pressure usually rises even though flow falls. A healthy heart tolerates less preload and more afterload; a ventricle with an ejection fraction of 25% cannot, and cardiac output drops further. The raised diaphragm stiffens the respiratory system, so compliance and functional residual capacity fall and peak airway pressure rises.",
+      "distractors": {
+        "A": "The fall in cardiac output and compliance is right, but resistance rises rather than falls. A drop in all three would suggest vasodilatory collapse, as in anaphylaxis, not the response to insufflation.",
+        "C": "The hemodynamic changes are right, but upward displacement of the diaphragm reduces compliance by a third or more at this pressure. Compliance does not increase.",
+        "D": "This is the reverse of the expected pattern on every count. It resembles desufflation at the end of the operation, when afterload falls and the lungs re-expand.",
+        "E": "A modest rise in cardiac output can occur at low insufflation pressures in a well-filled patient, as blood is squeezed out of the splanchnic bed. At 15 mm Hg in the head-up position, and with a failing ventricle facing higher afterload, output falls."
+      },
+      "pearl": "Pneumoperitoneum means less preload, more afterload and stiffer lungs; blood pressure can look reassuring while cardiac output falls.",
+      "highYield": [
+        "Pneumoperitoneum at 15 mm Hg: venous return and cardiac output fall, systemic vascular resistance and mean arterial pressure rise",
+        "Reverse Trendelenburg lowers venous return further; Trendelenburg raises filling but worsens lung mechanics",
+        "Respiratory effects: lower compliance and functional residual capacity, higher peak airway pressure, hypercarbia from absorbed carbon dioxide",
+        "Other effects: reduced renal blood flow and urine output, raised intracranial pressure, reduced splanchnic flow",
+        "Poor cardiac reserve: insufflate slowly, use the lowest workable pressure (about 8-12 mm Hg), limit head-up tilt, and desufflate if the patient deteriorates",
+        "Severe obstructive lung disease: the end-tidal value underestimates arterial carbon dioxide, so follow arterial blood gases"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A tight belt on a tired heart",
+        "meaning": "Picture a belt cinched around the abdomen: it squeezes the vena cava so less blood returns, squeezes the aorta so the heart pushes against more resistance, and shoves the diaphragm up so the lungs stiffen. A weak ventricle cannot cope with all three."
+      }
+    },
+    "refs": ["Review: cardiopulmonary physiology of carbon dioxide pneumoperitoneum"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-049",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Hypotension during laparoscopy in pregnancy",
+    "difficulty": 2,
+    "tags": ["pregnancy", "laparoscopy", "aortocaval-compression"],
+    "stem": "A 29-year-old woman at 27 weeks of gestation is taken to the operating room for laparoscopic appendectomy after magnetic resonance imaging showed acute uncomplicated appendicitis. Fetal heart rate was normal before the operation. General anesthesia is induced and she is positioned flat and supine with both arms tucked. Initial access is obtained by an open technique in the midline above the uterine fundus, and the abdomen is insufflated to 12 mm Hg. Over the next 3 minutes her blood pressure falls from 112/68 to 78/44 mm Hg and her pulse rises from 84 to 118/min. Oxygen saturation is 99%, end-tidal carbon dioxide is 32 mm Hg (34 mm Hg before insufflation), and airway pressures are unchanged. The laparoscope shows no blood in the abdomen.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      { "id": "A", "text": "Administer intravenous terbutaline" },
+      { "id": "B", "text": "Convert to a midline laparotomy" },
+      { "id": "C", "text": "Increase insufflation pressure to 20 mm Hg" },
+      { "id": "D", "text": "Rotate the table to bring her left side down" },
+      { "id": "E", "text": "Start a phenylephrine infusion and proceed" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the positioning and other modifications required for safe laparoscopy in the second half of pregnancy.",
+      "correct": "After about 20 weeks the gravid uterus compresses the inferior vena cava and aorta when the woman lies flat, and pneumoperitoneum adds to the compression. Venous return falls, producing hypotension with a compensatory tachycardia and reduced uterine blood flow. The cause is positional, so the treatment is to take the weight of the uterus off the vena cava by rotating the table left side down (or displacing the uterus manually), which should have been done at the outset. If pressure does not recover promptly, the abdomen is desufflated. Normal oxygenation, a nearly unchanged end-tidal value and a dry abdomen make gas embolism and hemorrhage unlikely.",
+      "distractors": {
+        "A": "Tocolytic drugs are not given prophylactically for nonobstetric surgery; they are used only if preterm labor develops. Terbutaline also causes vasodilation and tachycardia and would worsen her hemodynamics.",
+        "B": "Laparoscopy is safe in any trimester and is preferred to open appendectomy. Opening the abdomen does not relieve compression of the vena cava by the uterus in a supine patient.",
+        "C": "Higher intra-abdominal pressure reduces venous return and uteroplacental flow further. Pressures of 10 to 15 mm Hg are used in pregnancy, with the lowest pressure that gives adequate exposure.",
+        "E": "A vasopressor raises the measured pressure without restoring venous return and leaves the cause in place. It may be used as a bridge, but only after the uterus has been displaced."
+      },
+      "pearl": "A pregnant patient in the second half of gestation is never operated on flat on her back: left side down first, then everything else.",
+      "highYield": [
+        "Laparoscopy is safe in every trimester; do not delay an indicated operation such as appendectomy or cholecystectomy",
+        "Left lateral tilt after about 20 weeks relieves aortocaval compression",
+        "Place the first port by any standard technique with the site adjusted to fundal height; insufflate to 10-15 mm Hg",
+        "Monitor maternal end-tidal carbon dioxide; check fetal heart rate before and after the operation",
+        "No prophylactic tocolysis; treat only if there are signs of preterm labor",
+        "Pregnancy is a hypercoagulable state: use pneumatic compression devices and early ambulation"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Left, low, and listen",
+        "meaning": "Three adjustments for laparoscopy in pregnancy: tilt her to the left to free the vena cava, keep the insufflation pressure low (10-15 mm Hg), and listen to the fetal heart before and after the operation."
+      }
+    },
+    "refs": ["Review: nonobstetric surgery and laparoscopy during pregnancy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-050",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Physiologic changes after tourniquet deflation",
+    "difficulty": 2,
+    "tags": ["pneumatic-tourniquet", "reperfusion", "end-tidal-carbon-dioxide"],
+    "stem": "A 38-year-old man undergoes debridement of a chronic wound of the left calf with split-thickness skin grafting under general anesthesia with controlled ventilation. He has no fracture. A pneumatic tourniquet on the left thigh has been inflated to 300 mm Hg for 115 minutes. Cefazolin was given before incision, 2 hours ago. Within 2 minutes of tourniquet deflation, blood pressure falls from 124/76 to 88/50 mm Hg, pulse rises from 84 to 104/min, and end-tidal carbon dioxide rises from 36 to 49 mm Hg with no change in ventilator settings. Oxygen saturation remains 99%, peak airway pressure is unchanged, and esophageal temperature falls from 36.1 C to 35.6 C. There is no rash or muscle rigidity. Ten minutes later all values have returned to near baseline with a fluid bolus alone.",
+    "lead": "Which of the following best explains these findings?",
+    "choices": [
+      { "id": "A", "text": "Anaphylaxis to the antibiotic" },
+      { "id": "B", "text": "Fat embolism syndrome" },
+      { "id": "C", "text": "Malignant hyperthermia" },
+      { "id": "D", "text": "Pulmonary thromboembolism" },
+      { "id": "E", "text": "Reperfusion of the ischemic limb" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the expected, transient systemic effects of releasing a limb tourniquet and how to tell them from intraoperative emergencies.",
+      "correct": "During two hours of ischemia the limb accumulates carbon dioxide, lactate and potassium, cools, and its vessels dilate. Deflation returns that cold, acidic blood to the circulation and opens a vasodilated bed that refills with blood, so blood pressure and core temperature drop while end-tidal carbon dioxide, lactate and potassium rise. The changes peak within the first few minutes and resolve in about 10 to 15 minutes, as they did here. Treatment is anticipation: fluids before release, a temporary increase in minute ventilation, and staged deflation when two limbs are involved.",
+      "distractors": {
+        "A": "Anaphylaxis causes hypotension with bronchospasm, raised airway pressure and usually skin signs, and it follows drug exposure by minutes, not 2 hours. It does not resolve with a fluid bolus alone or raise end-tidal carbon dioxide in this way.",
+        "B": "Fat embolism follows long bone fractures and intramedullary instrumentation and causes hypoxemia, a fall in end-tidal carbon dioxide, and later confusion and petechiae. He has no fracture and his oxygenation is normal.",
+        "C": "Malignant hyperthermia does raise end-tidal carbon dioxide, but progressively and without relief from ventilation, with rigidity, tachycardia and, later, a rising temperature. A falling temperature and spontaneous recovery in 10 minutes exclude it.",
+        "D": "Embolism of thrombus from the leg can occur at deflation, but obstruction of pulmonary blood flow increases dead space, so end-tidal carbon dioxide falls abruptly and oxygenation worsens. The rise seen here points the other way."
+      },
+      "pearl": "Tourniquet down: pressure and temperature fall, carbon dioxide and potassium rise, and it is over in about ten minutes.",
+      "highYield": [
+        "Deflation: transient hypotension, rise in end-tidal carbon dioxide, lactate and potassium, and a fall in core temperature",
+        "End-tidal carbon dioxide rises after deflation; a sudden fall suggests pulmonary embolism instead",
+        "Tourniquet pain: a slow rise in blood pressure and heart rate after about 45-60 minutes of inflation that resists deeper anesthesia",
+        "Keep inflation time as short as possible; about 2 hours is the commonly taught upper limit before a reperfusion interval",
+        "Nerve injury comes from compression under the edges of the cuff; use a wide cuff and the lowest pressure that occludes arterial flow",
+        "Use caution with severe peripheral arterial disease, a bypass graft in the limb, and sickle cell disease"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "Opening the door of a cold, stuffy room",
+        "meaning": "The limb behind the tourniquet is a closed room that has grown cold and stale. Open the door and the house briefly gets colder (temperature falls), the air turns stale (carbon dioxide, acid and potassium rise) and the pressure drops as the empty room fills. A few minutes of ventilation clears it."
+      }
+    },
+    "refs": ["Review: pneumatic tourniquet physiology, complications and safe use"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peri-051",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Unresolved sponge count at closure",
+    "difficulty": 1,
+    "tags": ["retained-surgical-item", "patient-safety", "surgical-count"],
+    "stem": "A 49-year-old woman with a body mass index of 41 kg/m2 undergoes emergency laparotomy at 2 a.m. for a perforated duodenal ulcer with diffuse peritonitis. The operation is prolonged by bleeding from an unexpected splenic capsular tear, and the scrub and circulating nurses change shift during the case. At closure the count of laparotomy sponges is short by one. The count is repeated by two nurses and is again short. The surgeon explores all four quadrants, the pelvis and the lesser sac by hand, and the staff search the drapes, floor, kick buckets and waste bags without finding the sponge. The patient is hemodynamically stable on no vasopressors.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      { "id": "A", "text": "Close the abdomen and obtain computed tomography if she develops fever or pain" },
+      { "id": "B", "text": "Close the abdomen and record the count discrepancy in the operative note" },
+      { "id": "C", "text": "Obtain an abdominal radiograph in the operating room before she leaves" },
+      { "id": "D", "text": "Place a temporary abdominal closure and plan re-exploration in 24 hours" },
+      { "id": "E", "text": "Close the fascia and leave the skin open for later wound exploration" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the response to an unreconciled surgical count and the risk factors for a retained surgical item.",
+      "correct": "When a count cannot be reconciled after a recount and a methodical search of the field and the room, the item is presumed to be in the patient until imaging shows otherwise. Surgical sponges carry a radiopaque marker for this purpose, so a radiograph covering the whole operative field is obtained in the operating room and read before the patient leaves, ideally before the fascia is closed, so that a retained sponge can be removed under the same anesthetic. She is stable, so there is no reason to defer it. This case also has the classic risk factors: emergency operation, unexpected change in the procedure, high body mass index and a change of nursing staff.",
+      "distractors": {
+        "A": "Waiting for symptoms accepts a preventable abscess, fistula or obstruction and a second operation. A retained sponge may stay silent for months or years.",
+        "B": "Documentation and later disclosure are required but do not address the problem. The discrepancy must be resolved, or imaging obtained, before the patient leaves the room.",
+        "D": "An open abdomen is a damage control strategy for a patient who is too unstable to tolerate further operating time, in whom imaging is deferred to the intensive care unit. It is not a method of looking for a sponge in a stable patient.",
+        "E": "A laparotomy sponge is lost in the peritoneal cavity, not in the subcutaneous wound. Leaving the skin open is reasonable for this contaminated wound but does nothing about the missing sponge."
+      },
+      "pearl": "An unreconciled count means the item is in the patient until a radiograph, read before leaving the room, proves it is not.",
+      "highYield": [
+        "Incorrect count: stop closing, recount, search the field and the room, then obtain an intraoperative radiograph",
+        "Risk factors for a retained item: emergency operation, unplanned change in procedure, high body mass index, multiple teams or staff handoffs",
+        "Sponges are the most commonly retained item, and the abdomen and pelvis are the most common site",
+        "Most retained items occur in cases where the final count was recorded as correct: do a methodical wound sweep in every case",
+        "Counts are done before the operation, when items are added, before closing a cavity, and at skin closure",
+        "If a patient is too unstable for imaging in the room, obtain it as soon as possible afterward and disclose the event"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Count wrong twice, picture once, before the door",
+        "meaning": "If the recount is still wrong and the search is empty, take one radiograph of the operative field and have it read before the patient goes through the operating room door."
+      }
+    },
+    "refs": ["Review: prevention and management of retained surgical items"],
+    "status": "draft-ai"
+  }
+]
