@@ -150,6 +150,7 @@
     // state: intro | item | paused | review | between | break
     var state = "item", ended = false, cleanups = [], opened = [], warned = remaining <= CONFIG.warnMs, warnPending = false;
     var pref = lsPrefs(), qst = null, cur = null, timedOut = 0, introStep = 0, breakUsedUp = false;
+    var endTried = 0;
     var rv = null;   // stepping through a review list: { kind, label, list: [positions], at }
     var title = ses.label || "Practice exam";
 
@@ -222,7 +223,7 @@
       var sq = el("span.tbs-ib__sq", { "aria-hidden": "true" }, typeof glyph === "string" ? sicon(glyph, 22) : glyph);
       var lab = el("span.tbs-ib__l", null, label);
       var b = el("button.tbs-ib" + (cls ? "." + cls : ""), a, sq, lab);
-      b._sq = sq; b._lab = lab;
+      b._sq = sq; b._lab = lab; b._k = cls;
       return b;
     }
     var helpBtn = ibtn("tbs-helpbtn", "help", "Help", toggleHelp, { "aria-expanded": "false", "aria-controls": "tbs-help" });
@@ -242,7 +243,7 @@
     var bottom = el("footer.tbs-bottom", null, grpL, el("div.tbs-brand", null, BRAND), grpR);
     var barNow = "";
     function setBar(left, right) {
-      var key = left.concat(["|"], right).map(function (b) { return b === "|" ? b : b.className; }).join(" ");
+      var key = left.concat(["|"], right).map(function (b) { return b === "|" ? b : b._k; }).join(" ");
       if (key === barNow) return;
       barNow = key;
       var had = bottom.contains(doc.activeElement) ? doc.activeElement : null;
@@ -812,6 +813,8 @@
       flush(); closeModals(); closeAll();
       liveTick = null; rv = null; cur = null;
       var doneIdx = x.blockIndex;
+      if (auto && Date.now() - endTried < 5000) return;   // a failed automatic close is tried again every 5 s, not every tick
+      endTried = Date.now();
       var r = K.track(S.nextBlock(sid));
       if (!r.ok && r.persisted !== false) { ui.toast(r.message || "The session could not be closed.", { kind: "warning" }); return; }
       if (!r.done) {
