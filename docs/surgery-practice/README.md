@@ -41,6 +41,10 @@ Every question is original and stays `"status": "draft-ai"` until a surgeon has 
 decision pathways, common traps). `surgery/js/guides.js` shows them at `#/guides` and `#/guides/<system>`, with
 buttons that start a test of that subject, of its unseen questions, or of only the ones answered wrong.
 
+Ticks on must-know facts are saved by position, so add new facts at the end of a guide's list and do not reorder
+or delete existing ones. Version 2 of the file (524 facts, 194 memory aids, 134 tables and pathways, 205 traps)
+covers the 817-question bank.
+
 ## Not switched on
 
 Email sign-up and sync across devices are off here until the tebIQ service has a list for this app. Progress is
