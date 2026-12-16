@@ -67,15 +67,15 @@
       "correct": "This patient has an adhesive small-bowel obstruction with no clinical, laboratory or CT sign of strangulation, so a trial of nonoperative management is appropriate. Water-soluble contrast reaching the colon within 24 hours reliably predicts that the obstruction will resolve without an operation. With contrast in the colon and return of flatus, the nasogastric tube can be removed and the diet advanced, which shortens the hospital stay.",
       "distractors": {
         "A": "Laparoscopic adhesiolysis is an option when nonoperative management fails or contrast does not reach the colon; it is not needed in a patient whose obstruction is resolving.",
-        "B": "Prolonging decompression after contrast has reached the colon only lengthens the stay. Continued observation applies when the picture is still unclear, and generally not beyond 3 to 5 days.",
+        "B": "Prolonging decompression after contrast has reached the colon only lengthens the stay. Continued observation applies when the picture is still unclear, and generally not beyond about 72 hours (World Society of Emergency Surgery Bologna guideline, 2017 update).",
         "C": "Laparotomy is indicated for peritonitis, signs of strangulation or closed-loop obstruction, or failure of contrast to reach the colon by 24 hours.",
         "E": "Repeat CT is useful if the patient worsens (fever, rising leukocyte count or lactate, increasing pain). This patient is improving."
       },
-      "pearl": "Water-soluble contrast in the colon within 24 hours predicts nonoperative resolution of adhesive small-bowel obstruction; no contrast in the colon by 24 hours predicts the need for operation.",
+      "pearl": "Water-soluble contrast in the colon within 24 hours predicts nonoperative resolution of adhesive small-bowel obstruction; no contrast in the colon by 24 hours predicts failure of nonoperative management.",
       "highYield": [
-        "Adhesions are the most common cause of small-bowel obstruction in adults with prior abdominal surgery; hernia is most common in a virgin abdomen worldwide.",
+        "Adhesions are the most common cause of small-bowel obstruction where abdominal surgery is common; hernia leads in regions where few patients have had an operation.",
         "Operate now for peritonitis, fever with leukocytosis and lactate rise, closed loop, mesenteric edema, reduced wall enhancement or pneumatosis.",
-        "Contrast in the colon within 24 hours -> feed; no contrast in the colon at 24 hours -> operate.",
+        "Contrast in the colon within 24 hours -> feed; no contrast in the colon at 24 hours -> nonoperative management has very likely failed, plan the operation.",
         "Hyperosmolar water-soluble contrast is given only after gastric decompression to limit aspiration risk.",
         "Small-bowel obstruction in a patient with no prior surgery and no hernia needs a cause found: think tumor, Crohn disease, internal hernia."
       ],
@@ -204,10 +204,10 @@
       "distractors": {
         "A": "Cytotoxic chemotherapy is used for advanced or progressive neuroendocrine tumors, mostly of pancreatic origin, not as adjuvant treatment of a resectable localized appendiceal tumor.",
         "B": "Somatostatin analogs control hormone symptoms and slow growth of unresectable or metastatic disease; they do not replace nodal clearance.",
-        "C": "Appendectomy alone is enough for a tumor under 1 cm confined to the appendix with clear margins, typically at the tip.",
+        "C": "Appendectomy alone is enough for a tumor under 1 cm with clear margins, typically at the tip, and for most tumors of 1 to 2 cm that have no adverse features. This tumor is larger and has two adverse features.",
         "D": "Cecectomy clears a positive margin but does not remove the ileocolic lymph nodes, which is the purpose of the second operation."
       },
-      "pearl": "Appendiceal neuroendocrine tumor: under 1 cm at the tip, appendectomy is curative; over 2 cm or base or mesoappendix involved, right hemicolectomy.",
+      "pearl": "Appendiceal neuroendocrine tumor: under 1 cm at the tip, appendectomy is curative; over 2 cm, or smaller with the base, margin or mesoappendix (over 3 mm) involved, right hemicolectomy.",
       "highYield": [
         "Most appendiceal neuroendocrine tumors are found incidentally, are at the tip, are under 1 cm and are cured by appendectomy.",
         "Right hemicolectomy: size over 2 cm, base or margin involved, mesoappendiceal invasion over 3 mm, lymphovascular invasion, high grade or positive nodes.",
@@ -219,7 +219,7 @@
         "type": "rule",
         "source": "original",
         "text": "Under one, you are done; over two, the right colon too",
-        "meaning": "An appendiceal neuroendocrine tumor under 1 cm is cured by appendectomy; one over 2 cm needs a right hemicolectomy. In between, base, mesoappendix and vessel invasion decide."
+        "meaning": "An appendiceal neuroendocrine tumor under 1 cm is cured by appendectomy; one over 2 cm needs a right hemicolectomy. In between, appendectomy is usually enough unless the base, margin, mesoappendix or vessels are involved."
       }
     },
     "refs": ["Review: appendiceal tumors (neuroendocrine tumor, mucocele, adenocarcinoma) and indications for right hemicolectomy"],
@@ -234,9 +234,9 @@
     "difficulty": 3,
     "tags": ["mesenteric-ischemia", "nomi", "vasopressors"],
     "stem": "A 71-year-old man is in the intensive care unit 3 days after coronary artery bypass grafting complicated by cardiogenic shock. He is receiving norepinephrine and vasopressin infusions and takes digoxin for atrial fibrillation. Over 12 hours he develops abdominal distension, diffuse abdominal pain and intolerance of tube feeds. Pulse is 108/min and blood pressure is 98/56 mm Hg. The abdomen is distended and mildly tender without guarding or rebound. Lactate is 4.2 mmol/L. CT angiography shows patent celiac and superior mesenteric artery origins, diffuse narrowing and beading of the superior mesenteric artery branches with pruning of the distal arcades, no filling defect, a patent superior mesenteric vein, and thickened small-bowel wall without pneumatosis or free air.",
-    "lead": "In addition to fluid resuscitation and optimization of cardiac output, which of the following is the most appropriate management?",
+    "lead": "In addition to fluid resuscitation, optimization of cardiac output and weaning of vasoconstrictors, which of the following is the most appropriate management?",
     "choices": [
-      { "id": "A", "text": "Catheter-directed vasodilator infusion into the superior mesenteric artery with weaning of vasoconstrictors" },
+      { "id": "A", "text": "Catheter-directed papaverine infusion into the superior mesenteric artery" },
       { "id": "B", "text": "Endovascular stenting of the superior mesenteric artery origin" },
       { "id": "C", "text": "Open superior mesenteric artery embolectomy through a transverse arteriotomy" },
       { "id": "D", "text": "Retrograde bypass from the iliac artery to the superior mesenteric artery" },
@@ -342,7 +342,7 @@
         "D": "The junction of the last sigmoid artery and the superior rectal artery is the other classic watershed (Sudeck point) at the rectosigmoid, not the splenic flexure.",
         "E": "The superior rectal (inferior mesenteric) and middle rectal (internal iliac) arteries overlap in the rectum; this dual supply is why the rectum is rarely ischemic."
       },
-      "pearl": "Two colonic watersheds: splenic flexure (Griffiths, superior meets inferior mesenteric) and rectosigmoid (Sudeck, inferior mesenteric meets hypogastric supply).",
+      "pearl": "Two colonic watersheds: splenic flexure (Griffiths, superior meets inferior mesenteric) and rectosigmoid (Sudeck, last sigmoid branch meets the superior rectal artery).",
       "highYield": [
         "Superior mesenteric artery: ileocolic, right colic, middle colic. Inferior mesenteric artery: left colic, sigmoid branches, superior rectal.",
         "Marginal artery of Drummond runs along the mesenteric border; the arc of Riolan is a more central superior-to-inferior mesenteric collateral.",
@@ -539,7 +539,7 @@
         "Indications for urgent colectomy in ulcerative colitis: perforation, massive hemorrhage, toxic megacolon, failure of medical rescue.",
         "Avoid antimotility agents, opioids and barium enema in severe colitis; they can precipitate megacolon.",
         "Elective curative operation: total proctocolectomy with ileal pouch-anal anastomosis; most common long-term pouch complication is pouchitis.",
-        "Dysplasia or cancer in ulcerative colitis is an indication for total proctocolectomy."
+        "Cancer, or dysplasia that cannot be completely removed endoscopically, in ulcerative colitis is an indication for total proctocolectomy."
       ],
       "mnemonic": {
         "type": "phrase",
@@ -625,7 +625,7 @@
       },
       "pearl": "A pedunculated malignant polyp removed in one piece with a clear margin, favorable grade and no lymphovascular invasion needs no colectomy.",
       "highYield": [
-        "Carcinoma above the muscularis mucosae (high-grade dysplasia, intramucosal) cannot metastasize in the colon: no lymphatics in the mucosa above that level.",
+        "Carcinoma confined above the muscularis mucosae (high-grade dysplasia, intramucosal carcinoma) has essentially no metastatic potential in the colon, because the colonic mucosa has very few lymphatics.",
         "Unfavorable features -> colectomy: positive or unknown margin, piecemeal excision, poor differentiation, lymphovascular invasion.",
         "Sessile malignant polyps carry a higher nodal risk than pedunculated ones at the same depth.",
         "Tattoo the site at the first colonoscopy so that it can be found at surgery or surveillance.",
@@ -671,7 +671,7 @@
       "pearl": "Rectal adenocarcinoma that is T3, T4 or node-positive on MRI gets neoadjuvant therapy before total mesorectal excision.",
       "highYield": [
         "Local staging of rectal cancer: pelvic MRI (endorectal ultrasound is an alternative for distinguishing T1 from T2).",
-        "The circumferential (mesorectal fascia) margin is the strongest predictor of local recurrence.",
+        "An involved circumferential (mesorectal fascia) margin is one of the strongest predictors of local recurrence.",
         "Total mesorectal excision is sharp dissection in the plane between the mesorectal fascia and the presacral fascia, preserving the hypogastric nerves.",
         "Low pelvic anastomosis after radiation is usually protected with a diverting loop ileostomy.",
         "T1 or T2, node-negative rectal cancer goes to resection without neoadjuvant therapy."
@@ -806,7 +806,7 @@
       "pearl": "Fistulotomy for simple low fistulas; a tract through more than about 30% of the external sphincter needs a sphincter-preserving approach (seton, ligation of the tract, advancement flap).",
       "highYield": [
         "Parks types: intersphincteric (most common), transsphincteric, suprasphincteric, extrasphincteric.",
-        "Goodsall rule: anterior external openings track radially to the nearest crypt; posterior openings curve to the posterior midline.",
+        "Goodsall rule: anterior external openings track radially to the nearest crypt; posterior openings curve to the posterior midline. Anterior openings more than about 3 cm from the verge may also track to the posterior midline.",
         "Fistulas come from cryptoglandular infection; the internal opening is at the dentate line.",
         "Avoid fistulotomy for anterior fistulas in women, Crohn disease, prior sphincter injury and existing incontinence.",
         "Perianal abscess is treated by drainage; antibiotics are added for cellulitis, immunosuppression, diabetes or prosthetic valves."
