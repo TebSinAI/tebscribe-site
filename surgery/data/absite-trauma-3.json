@@ -95,46 +95,57 @@
     "id": "ab-trma-038",
     "step": "absite",
     "system": "trauma-burns",
-    "discipline": "diagnosis",
-    "topic": "Knee dislocation: screening for popliteal artery injury",
-    "difficulty": 2,
-    "tags": ["knee-dislocation", "popliteal-artery", "extremity-vascular"],
-    "stem": "A 52-year-old man is brought to the emergency department after a head-on car crash in which his right knee struck the dashboard. The knee is deformed, and radiographs show a posterior tibiofemoral dislocation without fracture. The knee is reduced under sedation and splinted. After reduction the foot is warm, capillary refill is 2 seconds, and the dorsalis pedis and posterior tibial pulses are palpable but weaker than on the left. There is no expanding hematoma, bruit or thrill. He can dorsiflex the ankle. The ankle-brachial index is 0.82 on the right and 1.08 on the left. Pulse is 88/min and blood pressure is 134/80 mm Hg.",
-    "lead": "Which of the following is the most appropriate next step in management?",
+    "discipline": "management",
+    "topic": "Femoral shaft fractures in an unresuscitated polytrauma patient",
+    "difficulty": 3,
+    "tags": ["damage-control-orthopedics", "femur-fracture", "polytrauma"],
+    "stem": "A 27-year-old man is in the operating room 2 hours after a motorcycle crash. A splenectomy for a shattered spleen has just been completed and the abdomen is dry. He also has bilateral pulmonary contusions and closed, displaced fractures of both femoral shafts, which are in traction splints; both feet are warm with palpable pulses. He has received 8 units of red blood cells with plasma and platelets and is still being transfused. Temperature is 34.6 C (94.3 F), pulse is 124/min and blood pressure is 94/58 mm Hg. The ratio of arterial PO2 to inspired oxygen fraction is 180.",
+    "table": {
+      "caption": "Laboratory studies at the end of the laparotomy",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Arterial pH", "7.21"],
+        ["Base deficit", "10 mEq/L"],
+        ["Lactate", "6.1 mmol/L"],
+        ["INR", "1.8"],
+        ["Hemoglobin", "8.4 g/dL (84 g/L)"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate management of the femoral fractures?",
     "choices": [
-      { "id": "A", "text": "CT angiography of the right lower extremity" },
-      { "id": "B", "text": "Immediate operative exploration of the popliteal artery" },
-      { "id": "C", "text": "Magnetic resonance imaging of the knee ligaments" },
-      { "id": "D", "text": "Admission for hourly pulse examinations for 24 hours" },
-      { "id": "E", "text": "Knee immobilizer and outpatient orthopedic follow-up" }
+      { "id": "A", "text": "External fixation now, intramedullary nailing after resuscitation" },
+      { "id": "B", "text": "Reamed intramedullary nailing of both femurs now" },
+      { "id": "C", "text": "Open reduction and plate fixation of both femurs now" },
+      { "id": "D", "text": "Skeletal traction for 2 weeks, then intramedullary nailing" },
+      { "id": "E", "text": "Bilateral hip spica casts without operative fixation" }
     ],
     "answer": "A",
     "explanation": {
-      "summary": "Tests the workup of the popliteal artery after knee dislocation: palpable pulses do not exclude injury, and an ankle-brachial index below 0.9 calls for arterial imaging.",
-      "correct": "The popliteal artery is tethered above at the adductor hiatus and below at the soleus arch, so it is stretched or torn when the tibia dislocates. Intimal tears and partial thrombosis can leave a palpable pulse at first and occlude hours later. With no hard signs but an ankle-brachial index below 0.9, the artery must be imaged; CT angiography is the usual study in a stable patient. A delay to revascularization beyond about 6 to 8 hours sharply raises the amputation rate, which is why a soft finding is pursued rather than watched.",
+      "summary": "Tests the choice between early definitive fixation and damage-control orthopedics for long-bone fractures, which is decided by the patient's physiology rather than by the fracture.",
+      "correct": "Femoral shaft fractures should be stabilized early, because an unstable femur keeps bleeding, hurts, feeds marrow fat and inflammatory mediators into the circulation and keeps the patient flat in bed. In a patient who is warm, perfused and clotting, that means reamed intramedullary nailing within about the first day. This patient is the opposite: he is cold, acidotic, coagulopathic, still in shock and has contused lungs. Two nailing procedures would add hours of operating time and blood loss, and reaming pushes marrow contents into lungs that are already injured. External fixators can be placed quickly with almost no blood loss; they restore length, control fracture bleeding and pain, and allow him to be nursed upright in the intensive care unit. The fixators are exchanged for nails once temperature, lactate and clotting have normalized, usually within days and preferably before the pin sites become colonized.",
       "distractors": {
-        "B": "Operative exploration without imaging is for hard signs: absent pulses, a cold ischemic foot, pulsatile bleeding, an expanding hematoma or a bruit or thrill. This limb is perfused.",
-        "C": "MRI defines the ligament injuries for later reconstruction but says nothing useful about the artery and must not delay the vascular evaluation.",
-        "D": "Serial pulse examinations with repeat ankle-brachial indices are appropriate when the pulses are normal and the index is 0.9 or higher. An index of 0.82 has already failed that screen.",
-        "E": "Discharge misses a limb-threatening injury. A dislocated knee that has been reduced, or has reduced on its own, needs a documented vascular assessment before anything else."
+        "B": "Reamed nailing is the definitive treatment and the right first operation in a resuscitated patient. Done now, it is a long second hit of bleeding, cooling and marrow embolization in a patient with shock, coagulopathy and lung contusions.",
+        "C": "Plating needs wide exposure of both thighs and loses more blood than nailing. It is not the standard fixation for adult shaft fractures and is even less suitable in a coagulopathic patient.",
+        "D": "Prolonged traction leaves the fractures mobile and the patient supine, which raises the risk of pneumonia, respiratory failure, venous thromboembolism and pressure injury. Traction is a bridge of hours, not weeks.",
+        "E": "Spica casting is a treatment for femoral fractures in young children. It cannot hold adult femoral fractures and would block access to the abdomen and groins."
       },
-      "pearl": "After knee dislocation: hard signs go to the operating room, an ankle-brachial index under 0.9 goes to CT angiography, and a normal index gets serial examinations.",
+      "pearl": "Fix the femur early in every patient; the patient's physiology decides whether that means a nail (resuscitated) or an external fixator (cold, acidotic, coagulopathic).",
       "highYield": [
-        "Popliteal artery is fixed at the adductor hiatus and the soleus arch -> vulnerable in knee dislocation",
-        "A palpable pulse does not exclude an intimal injury that can thrombose later",
-        "Ankle-brachial index under 0.9 without hard signs -> CT angiography",
-        "Index 0.9 or higher with normal pulses -> observation with serial examinations",
-        "Common peroneal nerve injury (foot drop) is the usual nerve injury, especially with posterolateral corner disruption",
-        "A multi-ligament knee injury with a normal radiograph may be a dislocation that reduced spontaneously"
+        "Resuscitated patient with a femoral shaft fracture -> early reamed intramedullary nailing; fewer pulmonary complications and shorter stay than delayed fixation",
+        "Persistent shock, hypothermia, acidosis, coagulopathy or severe chest or head injury -> temporary external fixation, definitive nailing later",
+        "Convert the external fixator to a nail once lactate, temperature and clotting are normal, ideally within about 2 weeks to limit pin-site infection of the nail",
+        "A closed femoral shaft fracture can hide 1 to 1.5 L of blood in the thigh",
+        "Reaming and canal pressurization embolize marrow fat; fat embolism syndrome is hypoxemia, confusion and petechiae 1 to 3 days after a long-bone fracture",
+        "Traction splints are a temporary measure to reduce pain and bleeding, not a definitive treatment in adults"
       ],
       "mnemonic": {
         "type": "image",
         "source": "original",
-        "text": "A garden hose stapled to the wall at two points",
-        "meaning": "The popliteal artery is a hose stapled above (adductor hiatus) and below (soleus arch). Shift the wall between the staples and the hose kinks or tears even though water may still trickle out the end for a while."
+        "text": "Scaffolding in the storm, renovation in fair weather",
+        "meaning": "While the storm of shock, cold and coagulopathy is still blowing, put up scaffolding (external fixators) in minutes. The full renovation (intramedullary nails) waits for fair weather: a warm, perfused, clotting patient."
       }
     },
-    "refs": ["Review: knee dislocation, ankle-brachial index thresholds and popliteal artery injury"],
+    "refs": ["Review: timing of long-bone fixation in polytrauma, early definitive care versus damage-control orthopedics"],
     "status": "draft-ai"
   },
   {
@@ -188,55 +199,54 @@
     "step": "absite",
     "system": "trauma-burns",
     "discipline": "management",
-    "topic": "Warfarin reversal in traumatic intracranial hemorrhage",
+    "topic": "Multiple rib fractures in an older adult: failing analgesia",
     "difficulty": 1,
-    "tags": ["geriatric-trauma", "anticoagulation", "reversal"],
-    "stem": "A 79-year-old woman is brought to the emergency department after falling from standing height in her kitchen and striking her head. She takes warfarin for atrial fibrillation and furosemide and carvedilol for heart failure with an ejection fraction of 30%. Pulse is 74/min and blood pressure is 152/84 mm Hg. Glasgow Coma Scale score is 14 for confusion; pupils are equal and reactive. CT scan of the head shows a 9-mm acute right convexity subdural hematoma with 3 mm of midline shift.",
+    "tags": ["geriatric-trauma", "rib-fractures", "regional-analgesia"],
+    "stem": "An 81-year-old woman is on hospital day 2 after falling down three steps. CT scan showed fractures of the right fourth through eighth ribs without flail segment, pneumothorax, hemothorax or spinal fracture. She has hypertension and stage 3 chronic kidney disease and takes amlodipine; she takes no antiplatelet or anticoagulant drugs. She is receiving scheduled acetaminophen, lidocaine patches and patient-controlled intravenous hydromorphone. She rates her pain as 8 of 10 with each breath, is drowsy but arousable and has a weak cough. Incentive spirometry volume has fallen from 1,250 mL on admission to 500 mL, and she now needs 5 L/min of oxygen to keep a saturation of 91%. Pulse is 92/min and blood pressure is 148/82 mm Hg.",
     "table": {
       "caption": "Laboratory studies",
       "headers": ["Test", "Result"],
       "rows": [
-        ["Hemoglobin", "12.1 g/dL (121 g/L)"],
-        ["Platelet count", "198,000/mm3"],
-        ["INR", "3.6"],
-        ["Creatinine", "1.1 mg/dL (97 micromol/L)"]
+        ["Platelet count", "212,000/mm3"],
+        ["INR", "1.0"],
+        ["Creatinine", "1.7 mg/dL (150 micromol/L)"]
       ]
     },
-    "lead": "In addition to intravenous vitamin K, which of the following is the most appropriate agent to reverse her anticoagulation?",
+    "lead": "Which of the following is the most appropriate next step in pain management?",
     "choices": [
-      { "id": "A", "text": "Andexanet alfa" },
-      { "id": "B", "text": "Four-factor prothrombin complex concentrate" },
-      { "id": "C", "text": "Fresh frozen plasma" },
-      { "id": "D", "text": "Idarucizumab" },
-      { "id": "E", "text": "Protamine sulfate" }
+      { "id": "A", "text": "Add a continuous basal infusion to the hydromorphone pump" },
+      { "id": "B", "text": "Thoracic epidural catheter with local anesthetic infusion" },
+      { "id": "C", "text": "Scheduled intravenous ketorolac" },
+      { "id": "D", "text": "Circumferential elastic chest binder" },
+      { "id": "E", "text": "Oral extended-release oxycodone" }
     ],
     "answer": "B",
     "explanation": {
-      "summary": "Tests urgent reversal of a vitamin K antagonist in life-threatening bleeding, and matching each anticoagulant to its specific reversal agent.",
-      "correct": "Warfarin lowers the functional levels of factors II, VII, IX and X. Four-factor prothrombin complex concentrate replaces all four in a small volume and corrects the INR within minutes, which matters for an expanding intracranial hematoma and for a patient with a weak ventricle who would not tolerate liters of plasma. The infused factors have short half-lives (factor VII about 6 hours), so intravenous vitamin K is given at the same time to restore the patient's own synthesis over the next 6 to 24 hours and prevent the INR from rebounding.",
+      "summary": "Tests escalation to regional analgesia when systemic analgesia is failing in an older adult with multiple rib fractures, before splinting leads to pneumonia and respiratory failure.",
+      "correct": "Rib fractures kill older adults through pain: shallow breaths and a suppressed cough lead to atelectasis, retained secretions, pneumonia and respiratory failure, and the risk climbs with age and with each additional broken rib. This patient is failing multimodal systemic therapy in both directions at once. Her pain is uncontrolled and her spirometry volumes are falling, yet the opioid is already making her drowsy. Regional analgesia breaks that trade-off by blocking the fractured segments without sedation or respiratory depression, so she can breathe deeply and cough. A thoracic epidural infusion is the classic choice for multiple unilateral or bilateral fractures, and she has no contraindication: clotting is normal, she takes no antithrombotic drugs, the spine is intact and she is not hypotensive. A paravertebral catheter or a fascial plane block gives similar relief on one side and is the alternative when an epidural is unsafe.",
       "distractors": {
-        "A": "Andexanet alfa is a decoy factor Xa that binds apixaban and rivaroxaban. It has no effect on the factor deficiencies caused by warfarin.",
-        "C": "Plasma does correct warfarin, but it must be thawed and matched for blood group, is slow to give and requires a large volume (about 10 to 15 mL/kg or more), which risks pulmonary edema in this patient. It is the fallback when the concentrate is not available.",
-        "D": "Idarucizumab is a monoclonal antibody fragment that binds dabigatran, a direct thrombin inhibitor. It does not reverse warfarin.",
-        "E": "Protamine neutralizes unfractionated heparin fully and low-molecular-weight heparin partly. It has no role in warfarin reversal."
+        "A": "A basal opioid infusion in an opioid-naive 81-year-old with reduced renal clearance deepens sedation and hypoventilation, the same problems that are developing now, and still treats movement pain poorly.",
+        "C": "Nonsteroidal drugs are useful components of multimodal rib fracture analgesia in patients with normal kidneys. With a creatinine of 1.7 mg/dL in an elderly patient, ketorolac risks acute kidney injury and bleeding.",
+        "D": "Binding or strapping the chest reduces pain by restricting chest wall motion, which lowers tidal volume and promotes atelectasis and pneumonia. It is no longer used.",
+        "E": "A long-acting oral opioid has the same sedating and respiratory depressant effects as the pump, with slower titration and accumulation in renal impairment and old age."
       },
-      "pearl": "Life-threatening bleeding on warfarin: prothrombin complex concentrate for the next few minutes, intravenous vitamin K for the next day. Give both.",
+      "pearl": "Older adult with several rib fractures, uncontrolled pain and falling spirometry volumes: move to regional analgesia early rather than adding more opioid.",
       "highYield": [
-        "Warfarin with major bleeding -> four-factor prothrombin complex concentrate plus intravenous vitamin K",
-        "Four-factor concentrate holds factors II, VII, IX and X with proteins C and S; small volume, fast correction",
-        "Dabigatran -> idarucizumab; apixaban or rivaroxaban -> andexanet alfa or prothrombin complex concentrate",
-        "Unfractionated heparin -> protamine (about 1 mg per 100 units); only partial reversal of enoxaparin",
-        "Older adults: lower threshold for head CT after a fall, and normal vital signs can hide shock because of beta-blockers and baseline hypertension",
-        "Subdural hematoma is more common than epidural in the elderly: atrophy stretches bridging veins and the dura adheres to the skull"
+        "Rib fractures in older adults: pneumonia and mortality rise with age and with each additional fracture; admit to a monitored bed with a low threshold",
+        "First line is multimodal: scheduled acetaminophen, a nonsteroidal drug if kidneys and bleeding risk allow, topical lidocaine, small opioid doses, incentive spirometry and early mobilization",
+        "Failure of systemic analgesia or a falling vital capacity -> thoracic epidural or paravertebral catheter",
+        "Epidural contraindications: coagulopathy or recent anticoagulant dose, unstable spinal fracture, hypovolemia or shock, infection at the site; time heparin prophylaxis around placement and removal",
+        "Epidural local anesthetic causes sympathetic block: hypotension and urinary retention",
+        "Chest binders are obsolete; operative rib fixation is considered mainly for flail chest with respiratory failure"
       ],
       "mnemonic": {
-        "type": "contrast",
+        "type": "phrase",
         "source": "original",
-        "text": "Concentrate is the bucket, vitamin K is the tap",
-        "meaning": "Prothrombin complex concentrate is a bucket of ready-made factors: it works in minutes but drains within hours. Vitamin K turns the liver's tap back on: slow to start but lasting. A bleeding warfarin patient needs the bucket now and the tap for later."
+        "text": "Numb the ribs, not the brain",
+        "meaning": "Opioids quiet the pain by dulling the brain, and the breathing goes with it. A regional block numbs only the broken ribs, so the older patient stays awake, breathes deeply and coughs."
       }
     },
-    "refs": ["Review: reversal of warfarin, direct oral anticoagulants and heparins in the bleeding trauma patient"],
+    "refs": ["Review: analgesia for multiple rib fractures in older adults, multimodal therapy and regional techniques"],
     "status": "draft-ai"
   },
   {
@@ -562,55 +572,54 @@
     "step": "absite",
     "system": "trauma-burns",
     "discipline": "complications",
-    "topic": "Methemoglobinemia from silver nitrate burn dressings",
-    "difficulty": 3,
-    "tags": ["topical-antimicrobials", "methemoglobinemia", "burn-care"],
-    "stem": "A 38-year-old woman is on hospital day 5 after flame burns to 28% of her body surface. Because of a documented severe sulfonamide allergy, her wounds are covered with gauze kept continuously wet with 0.5% silver nitrate solution. She becomes short of breath and dusky. Pulse is 112/min, blood pressure is 118/70 mm Hg and respirations are 26/min. Pulse oximetry reads 86% and does not change on 100% oxygen by nonrebreather mask. The lungs are clear and a chest radiograph is normal. Arterial blood drawn for gas analysis is chocolate brown.",
+    "topic": "Invasive burn wound infection",
+    "difficulty": 2,
+    "tags": ["burn-wound-infection", "burn-sepsis", "pseudomonas"],
+    "stem": "A 44-year-old man is on hospital day 9 after flame burns to 35% of his body surface. The full-thickness burns of his chest and arms were excised and grafted on day 3; deep partial-thickness burns of both thighs have been dressed twice daily with silver sulfadiazine while awaiting a second operation. Over the past 12 hours he has become confused and has stopped tolerating tube feeds, and he now needs an insulin infusion. Temperature is 35.7 C (96.3 F), pulse is 128/min and blood pressure is 88/50 mm Hg after a 2-L crystalloid bolus. The thigh wounds, previously pink and moist, are now dry with black and violaceous patches, green exudate and a sweet odor; the eschar is lifting at the edges, and the unburned skin around them is swollen and red. Blood cultures and a wound biopsy are sent, and broad-spectrum intravenous antibiotics are started.",
     "table": {
-      "caption": "Arterial blood on 100% oxygen",
-      "headers": ["Test", "Result"],
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Day 8", "Day 9"],
       "rows": [
-        ["pH", "7.41"],
-        ["PCO2", "33 mm Hg"],
-        ["PO2", "328 mm Hg"],
-        ["Carboxyhemoglobin", "1%"]
+        ["Leukocyte count", "11,400/mm3", "3,100/mm3"],
+        ["Platelet count", "246,000/mm3", "88,000/mm3"],
+        ["Glucose", "132 mg/dL (7.3 mmol/L)", "286 mg/dL (15.9 mmol/L)"]
       ]
     },
-    "lead": "In addition to stopping the silver nitrate, which of the following is the most appropriate treatment?",
+    "lead": "Which of the following is the most appropriate additional management?",
     "choices": [
-      { "id": "A", "text": "Hydroxocobalamin" },
-      { "id": "B", "text": "Hyperbaric oxygen" },
-      { "id": "C", "text": "Inhaled nitric oxide" },
-      { "id": "D", "text": "Methylene blue" },
-      { "id": "E", "text": "Sodium thiosulfate" }
+      { "id": "A", "text": "Collagenase ointment for enzymatic debridement" },
+      { "id": "B", "text": "Hyperbaric oxygen therapy" },
+      { "id": "C", "text": "Negative-pressure wound therapy over the eschar" },
+      { "id": "D", "text": "Urgent operative excision to viable tissue" },
+      { "id": "E", "text": "Surface swab cultures with continued current dressings" }
     ],
     "answer": "D",
     "explanation": {
-      "summary": "Tests recognition and treatment of methemoglobinemia as a complication of silver nitrate burn dressings.",
-      "correct": "Bacteria colonizing the burn wound reduce nitrate to nitrite, which is absorbed and oxidizes the iron of hemoglobin from the ferrous to the ferric state. Methemoglobin cannot carry oxygen and shifts the dissociation curve of the remaining hemoglobin to the left. The clues are cyanosis with a pulse oximeter reading stuck in the mid-80s despite oxygen, a high arterial PO2 (dissolved oxygen is normal) and chocolate-brown blood; co-oximetry confirms it by measuring the methemoglobin fraction directly. Symptomatic patients, or levels above roughly 20% to 30%, are treated with intravenous methylene blue, which is reduced by NADPH to leukomethylene blue and in turn reduces ferric iron back to ferrous.",
+      "summary": "Tests recognition of invasive burn wound infection and its treatment: systemic antibiotics plus urgent surgical excision of the infected burn.",
+      "correct": "A burn that changes colour to black or violet, converts from partial to full thickness, separates its eschar early and inflames the surrounding unburned skin has been invaded, and the systemic picture confirms it: hypothermia, new glucose intolerance, feeding intolerance, confusion, falling leukocyte and platelet counts and hypotension. Green pigment and a sweet odor point to Pseudomonas aeruginosa, the classic gram-negative invader after the first week. Eschar is avascular, so intravenous antibiotics reach the infected tissue poorly; the mass of dead, heavily colonized tissue has to be removed. Treatment is antibiotics that cover Pseudomonas and resistant staphylococci together with prompt excision down to bleeding, viable tissue, followed by temporary or definitive coverage. The biopsy, showing organisms in viable tissue beneath the eschar, confirms the diagnosis but does not delay the operation in a septic patient.",
       "distractors": {
-        "A": "Hydroxocobalamin binds cyanide to form cyanocobalamin. Cyanide toxicity follows smoke inhalation at the scene and causes lactic acidosis with a normal oxygen saturation, not a late saturation gap.",
-        "B": "Hyperbaric oxygen is used for severe carbon monoxide poisoning. Her carboxyhemoglobin is normal, and extra dissolved oxygen does not convert methemoglobin back.",
-        "C": "Inhaled nitric oxide is itself an oxidant that produces methemoglobin and would make this worse. It is a pulmonary vasodilator for hypoxemia from lung disease, which she does not have.",
-        "E": "Sodium thiosulfate donates sulfur to convert cyanide to thiocyanate. It has no effect on oxidized hemoglobin."
+        "A": "Enzymatic debridement works over days and suits small burns in stable patients. It cannot control a necrotizing infection that is already causing shock.",
+        "B": "Hyperbaric oxygen has no established role in invasive burn wound infection and would delay source control in an unstable patient.",
+        "C": "Negative-pressure dressings help secure skin grafts and manage clean wound beds. Sealing a dressing over infected dead tissue leaves the source in place.",
+        "E": "Surface swabs grow whatever colonizes the eschar and cannot separate colonization from invasion. Continuing silver sulfadiazine, which penetrates eschar poorly, lets the infection advance."
       },
-      "pearl": "Burn patient on silver nitrate soaks with a saturation fixed near 85%, a high PO2 and brown blood: methemoglobinemia; give methylene blue.",
+      "pearl": "Burn wound turning black or violet with early eschar separation and new sepsis: invasive infection; give systemic antibiotics and excise it now.",
       "highYield": [
-        "Silver nitrate 0.5%: hypotonic, leaches sodium and chloride (hyponatremia, hypochloremia), stains black, poor eschar penetration, rare methemoglobinemia",
-        "Methemoglobinemia: ferric iron, oximeter reads about 85% regardless of oxygen, normal PO2, chocolate-brown blood",
-        "Treatment: stop the agent; methylene blue 1 to 2 mg/kg intravenously for symptoms or high levels",
-        "Methylene blue needs NADPH from the pentose pathway: ineffective and hemolytic in G6PD deficiency",
-        "Other surgical causes: benzocaine and prilocaine, dapsone, nitrites, inhaled nitric oxide",
-        "Silver sulfadiazine: transient leukopenia; mafenide: painful, penetrates eschar, metabolic acidosis"
+        "Signs of invasion: black, violet or green discoloration, partial-thickness burn converting to full thickness, early eschar separation, cellulitis of unburned skin",
+        "Burn sepsis clues: hypothermia or fever, new hyperglycemia, feeding intolerance, confusion, thrombocytopenia, leukopenia",
+        "Colonization versus invasion: surface swabs cannot tell; biopsy showing organisms in viable subeschar tissue is diagnostic",
+        "Treatment: systemic antibiotics plus urgent excision to viable tissue; mafenide is the topical agent that penetrates eschar",
+        "Timeline: gram-positive cocci in the first days, gram-negative rods such as Pseudomonas after about a week, fungi later after broad-spectrum antibiotics",
+        "Fever, tachycardia and leukocytosis alone are part of the hypermetabolic burn response and do not prove infection"
       ],
       "mnemonic": {
-        "type": "story",
+        "type": "rule",
         "source": "original",
-        "text": "Nitrate rusts the iron; blue paint restores it",
-        "meaning": "Silver nitrate soaks feed wound bacteria nitrate, which they turn into nitrite that rusts hemoglobin iron from ferrous to ferric. The blood turns brown and the oximeter sticks at 85%. The repair is blue paint: methylene blue brings the iron back to ferrous."
+        "text": "Colour change plus early lifting eschar plus a crashing patient: cut it out",
+        "meaning": "Three warnings in a burn wound: it changes colour (black, violet or green), the eschar lifts ahead of schedule, and the patient turns septic. Together they mean invasion of living tissue, and the answer is excision, not a new cream."
       }
     },
-    "refs": ["Review: adverse effects of topical burn antimicrobials and management of acquired methemoglobinemia"],
+    "refs": ["Review: burn wound colonization versus invasive infection, diagnosis by biopsy and surgical management"],
     "status": "draft-ai"
   },
   {
