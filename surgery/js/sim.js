@@ -1,39 +1,52 @@
-/* sim.js — the exam-simulation screen (session mode "exam") for /IMG/practice/. Classic deferred script, loaded right
+/* sim.js — the exam-simulation screen (session mode "exam") for /surgery/. Classic deferred script, loaded right
  * after exam.js. exam.js hands every exam-mode session to TBQ.sim.render(root, params, ctx, ses, kit) (kit = TBQ.examKit).
  * Styles: sim.css (tbs-*).
  *
- * The screen reproduces the LAYOUT and WORKFLOW of the computer-based exam interface the USMLE introduced in 2026
- * (spec: docs kept by the team; items tagged "official (tutorial)"), with the app's own name, icons and colours. Nothing
- * here may use an exam owner's name, logo or wording that suggests the simulation is official.
+ * The screen reproduces the LAYOUT and WORKFLOW of the computer-based surgery in-training exam (two timed sessions, one
+ * optional break between them) with the app's own name, wording, icons and colours. It is a practice tool: nothing here
+ * may use the exam owner's name, seal or wording in a way that suggests the simulation is official. Where the real
+ * screen shows a seal, this one shows the plain text "TebScribe · ABSITE practice".
+ * The store calls a session of the exam a "block"; this screen calls it a "session".
  *
- *   Left:   "Question Status" column (one row per item of the current block: dot = unanswered, flag = marked, pencil =
- *           note; current row highlighted; "Key" opens the legend). Navigation is by this column; there is no review
- *           screen.
- *   Top:    Item / Block box (opens the overview of the blocks) · Previous · "k / n" · Next · Lab Values · Notes ·
- *           Calculator | Settings (text size 100-200 %, Default / Dark theme, show or hide strikeout, Help, Save and Exit).
- *   Bottom: Block Time Remaining / Total Time Remaining box (opens the time details) · Lock · End Block (red x while items
- *           are unanswered, an arrow when every item has an answer).
- *   Item:   Mark Question, stem (drag to highlight in yellow, click a highlight to remove it), answer box with radio
- *           buttons, "A." labels and an "ab" strikeout button per choice (right-click strikes too; choosing a struck
- *           option clears its strike; an answer cannot be cleared back to unanswered), Proceed to Next Item.
- *           A long stem with a table uses the split layout (passage left, question right) on wide screens.
+ *   Before the first question of a new exam (never on resume): Welcome -> "Are you ready?" (Yes / No; No goes Home) ->
+ *           practice notice (I Agree / I Disagree; Disagree goes Home) -> Tutorial ("Key Features" table) -> Next opens
+ *           question 1 and starts the clock. The clock does not run and nothing is saved during these screens.
+ *   Top:    "Time Remaining: H:MM:SS" · exam title and "Session k of n" · "Question: i of N" (numbered within the
+ *           session) with the "Go to Question" drop-down (a native select: "7 - Answered", "8 - Answered (Marked)",
+ *           "9 - Unanswered", "10 - Unanswered (Marked)", "11 - Not seen"). With a mouse, choosing opens the question;
+ *           with the keyboard, choose with the arrow keys and press Enter.
+ *   Item:   stem, lead-in, any table, then radio buttons labelled "A)", "B)" ... Right-click or Ctrl + click strikes an
+ *           option out (again to undo); Shift + the letter does the same; a small strike button per option can be shown
+ *           from Help (shown by default on touch screens). Choosing a struck option clears its strike. An answer can be
+ *           changed but not cleared. No highlighter, notes or calculator.
+ *   Bottom: gold square buttons with a label under each. Left: Help, Pause, Lab Values. Right: Review, Mark (shows "M"
+ *           and the label "Unmark" when marked), Previous (hidden on the first question), Next.
+ *   Help:   the Tutorial as a pop-up over the item, plus display options (text size, light / dark, strike buttons), the
+ *           keyboard table and "Save and exit". Help again, Close or Esc closes it.
+ *   Pause:  hides the question behind a "Paused" screen. The session time keeps running. Resume returns.
  *   Lab Values: right-docked panel (search, SI column, Serum / Cerebrospinal / Blood / Urine and BMI tabs).
- *   Notes / Calculator: small non-modal pop-ups at the bottom right.
- *   Lock:   the store has no free pause in exam mode, so Lock is an unscheduled break: the screen is hidden and the block
- *           clock keeps running. Five minutes without any input lock the screen the same way (30-second notice first).
- *   End Block: the two warning dialogs (all answered / incomplete with the count), then the between-blocks screen
- *           ("You have ended the block", Start Next Block / Take a Break, a 30-second countdown that starts a break,
- *           tables of break time, total time and the blocks). A break that runs past the pool is taken from the next
- *           block ("This block has reduced time"). Under 5 minutes left: one warning. At 0:00 the answer on screen is kept
- *           and the block closes.
+ *   Review: opened by Review, and by Next on the last question. Lists only the questions that are unanswered and / or
+ *           marked ("Unanswered", "Unanswered and Marked", "Marked"; each row opens that question). "Review Unanswered",
+ *           "Review Marked" and "Review All" step through just those questions with Next / Previous (after the last one
+ *           the review screen returns). Bottom bar: Help, Previous (back to the last question), End.
+ *   End:    confirmation with the number of unanswered questions; a closed session cannot be reopened. After a session
+ *           that is not the last: "Start session k" or "Take a break". The break counts down from the break allowance
+ *           by the wall clock while the page is open (also in a background tab) and ends when the learner starts the
+ *           next session; when the allowance is used up the break is over, and the next session still starts only when
+ *           the learner presses Start (no time is taken from it). After the last session the exam is finished and the
+ *           results open.
+ *   Time:   one warning when 5 minutes remain. At 0:00 the session closes and the answers are kept.
  *
- * Data: everything goes through TBQ.store exactly as in the other modes (answer, elapsedMs, struck, highlights, flag,
- * note, position, tick every 5 s and on visibilitychange / pagehide, nextBlock, setBreak, finishSession). The display
- * preferences of this screen (text size, theme, strikeout buttons, SI column) are a per-device convenience kept in
- * localStorage "tbsg.v1.ui.sim" ({ text, theme, strike, si }; theme missing = follow the app theme); losing them changes nothing else.
- * Keyboard (TBQ.sim.keys, shown in the in-exam Help): Tab / Shift+Tab, Enter / Space, arrow keys within the answers,
- * letter keys answer, Esc closes a pop-up or menu, Page Up / Page Down scroll the item. No Alt shortcuts.
- * TBQ.sim.config { idleMs, idleWarnMs, autoBreakMs } exists so tests can shorten the timers.
+ * Data: everything goes through TBQ.store exactly as in the other modes (answer, elapsedMs, struck, flag, position, tick
+ * every 5 s and on visibilitychange / pagehide, nextBlock, setBreak, finishSession). A question counts as "seen" once it
+ * has any time, answer or mark; opening a question gives it 1 ms so the status survives a reload. Between sessions
+ * exam.onBreak is true: with the whole break allowance left the between-sessions screen is shown on resume, otherwise
+ * the break. The display preferences of this screen are a per-device convenience kept in localStorage "tbsg.v1.ui.sim"
+ * ({ text, theme, strike, si }; theme missing = follow the app theme; strike missing = on for touch screens); losing
+ * them changes nothing else.
+ * Keyboard (TBQ.sim.keys, shown in Help): Tab / Shift+Tab, Enter / Space, arrow keys within the answers, letter keys
+ * answer, Shift + letter strikes out, Esc closes Help or Lab Values, Page Up / Page Down scroll. No Alt shortcuts.
+ * TBQ.sim.config { warnMs } (when the time warning appears) exists so tests can shorten it.
  */
 (function () {
   "use strict";
@@ -42,56 +55,55 @@
   if (!ui) return;
   var el = ui.el;
   var PREF_KEY = "tbsg.v1.ui.sim";
+  var BRAND = "TebScribe · ABSITE practice";
   var SIZES = [1, 1.25, 1.5, 2];
-  var CONFIG = { idleMs: 300000, idleWarnMs: 30000, autoBreakMs: 30000 };
+  var CONFIG = { warnMs: 300000 };
   var KEYS = [
     ["Tab / Shift + Tab", "Go to the next or previous button, link or field"],
     ["Enter or Space", "Press the button or link that has focus"],
     ["Arrow keys", "Move between the answer options (this also selects the option)"],
-    ["Space", "Tick or untick a checkbox, or select a radio button"],
     ["A, B, C …", "Select that answer option"],
-    ["Enter or Space on \"ab\"", "Strike the option out, or bring it back"],
-    ["Esc", "Close a pop-up, panel or menu (a note you typed is kept)"],
-    ["Enter in the Calculator", "Equals (digits and + − × ÷ can be typed)"],
-    ["Page Up / Page Down", "Scroll the item"],
+    ["Shift + A, B, C …", "Strike that option out, or bring it back"],
+    ["Arrow keys, then Enter in \"Go to Question\"", "Choose a question in the list, then open it"],
+    ["Esc", "Close Help or Lab Values"],
+    ["Page Up / Page Down", "Scroll the question"],
     ["Ctrl + / Ctrl − (Mac: Cmd)", "Make everything bigger or smaller (browser zoom)"]
   ];
+  var STATUSES = ["Answered", "Answered (Marked)", "Unanswered", "Unanswered (Marked)", "Not seen"];
 
-  /* Own icons (24 px grid, stroke). */
+  /* Own icons (24 px grid). "f:" = filled shape, otherwise a stroke. */
   var P = {
-    prev: "M14.5 6.5L9 12l5.5 5.5",
-    next: "M9.5 6.5L15 12l-5.5 5.5",
+    help: "M8.6 9a3.5 3.5 0 1 1 5.2 3.1c-1 .6-1.8 1.3-1.8 2.6M12 18.6v.2",
+    pause: "f:M7 5h3.6v14H7zM13.4 5H17v14h-3.6z",
     flask: "M9.5 3h5M10.5 3v6.2L5.6 17.6A2.3 2.3 0 0 0 7.6 21h8.8a2.3 2.3 0 0 0 2-3.4L13.5 9.2V3M7.8 14.5h8.4",
-    pencil: "M15.5 4.5l4 4L9 19H5v-4zM13.5 6.5l4 4",
-    calc: "M6.5 3h11a1.5 1.5 0 0 1 1.5 1.5v15a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-15A1.5 1.5 0 0 1 6.5 3zM8 6.5h8v3H8zM8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01",
-    gear: "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 2.8l1.6 2.3 2.7-.6.6 2.7 2.3 1.6-1.2 2.5 1.2 2.5-2.3 1.6-.6 2.7-2.7-.6L12 21.2l-1.6-2.3-2.7.6-.6-2.7-2.3-1.6L6 12.7 4.8 10.2 7.1 8.6l.6-2.7 2.7.6z",
-    caret: "M7 10l5 5 5-5",
-    lock: "M7 11V8a5 5 0 0 1 10 0v3M5.5 11h13v10h-13zM12 15v2.5",
-    endx: "M8.5 8.5l7 7M15.5 8.5l-7 7",
-    endgo: "M9.5 7l7 5-7 5z",
-    flag: "M6 21V4M6 4.5h11l-2.6 4 2.6 4H6",
-    note: "M15.5 4.5l4 4L9 19H5v-4z",
-    check: "M5 12.5l4.5 4.5L19 7.5",
-    x: "M6 6l12 12M18 6L6 18"
+    check: "M5 12.5l4.5 4.5L19 7",
+    prev: "f:M16.5 5v14L6 12z",
+    next: "f:M7.5 5v14L18 12z",
+    x: "M6.5 6.5l11 11M17.5 6.5l-11 11",
+    plus: "M12 5.5v13M5.5 12h13",
+    minus: "M5.5 12h13",
+    blank: ""
   };
-  function sicon(name, size, cls) {
-    var NS = "http://www.w3.org/2000/svg", svg = doc.createElementNS(NS, "svg"), p = doc.createElementNS(NS, "path");
+  function sicon(name, size) {
+    var NS = "http://www.w3.org/2000/svg", svg = doc.createElementNS(NS, "svg"), p = doc.createElementNS(NS, "path"), d = P[name] || "", fill = d.indexOf("f:") === 0;
     svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("width", size || 22); svg.setAttribute("height", size || 22);
-    svg.setAttribute("fill", "none"); svg.setAttribute("stroke", "currentColor"); svg.setAttribute("stroke-width", "2");
+    svg.setAttribute("fill", fill ? "currentColor" : "none"); svg.setAttribute("stroke", fill ? "none" : "currentColor"); svg.setAttribute("stroke-width", "3");
     svg.setAttribute("stroke-linecap", "round"); svg.setAttribute("stroke-linejoin", "round");
     svg.setAttribute("aria-hidden", "true"); svg.setAttribute("focusable", "false");
-    svg.setAttribute("class", "tbs-ic tbs-ic--" + name + (cls ? " " + cls : ""));
-    p.setAttribute("d", P[name] || ""); svg.appendChild(p);
+    svg.setAttribute("class", "tbs-ic tbs-ic--" + name);
+    p.setAttribute("d", fill ? d.slice(2) : d); svg.appendChild(p);
     return svg;
   }
 
+  function coarse() { try { return !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches); } catch (e) { return false; } }
   function lsPrefs() {
     var v = {};
     try { v = JSON.parse(localStorage.getItem(PREF_KEY)) || {}; } catch (e) { v = {}; }
     if (!v || typeof v !== "object") v = {};
-    // theme: "dark" | "default" when chosen in the screen's Settings; null = follow the app's theme (Settings > Theme),
-    // which itself follows the device when set to automatic.
-    return { text: SIZES.indexOf(v.text) > -1 ? v.text : 1, theme: v.theme === "dark" || v.theme === "default" ? v.theme : null, strike: v.strike !== false, si: v.si === true };
+    // theme: "dark" | "default" when chosen in Help; null = follow the app's theme (Settings > Theme), which itself
+    // follows the device when set to automatic. strike: the per-option strike buttons (null = on for touch screens).
+    return { text: SIZES.indexOf(v.text) > -1 ? v.text : 1, theme: v.theme === "dark" || v.theme === "default" ? v.theme : null,
+      strike: v.strike === true || v.strike === false ? v.strike : null, si: v.si === true };
   }
   function appTheme() {
     var t = document.documentElement.getAttribute("data-theme");
@@ -101,13 +113,22 @@
   }
   function lsSave(p) { try { localStorage.setItem(PREF_KEY, JSON.stringify(p)); } catch (e) { /* per-device convenience only */ } }
 
-  function minSec(ms) {
-    var s = Math.max(0, Math.round((ms || 0) / 1000)), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
-    return (h ? h + " hr " : "") + m + " min " + r + " sec";
+  function two(n) { return (n < 10 ? "0" : "") + n; }
+  /* H:MM:SS, rounded up to the next second so the last second on screen is 0:00:01. */
+  function clockText(ms) {
+    var s = Math.ceil(Math.max(0, ms || 0) / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60);
+    return h + ":" + two(m) + ":" + two(s % 60);
   }
-  function clockText(ms) { return ui.fmtTime(Math.ceil(Math.max(0, ms) / 1000) * 1000); }
+  function spoken(ms) {
+    var s = Math.round(Math.max(0, ms || 0) / 1000), h = Math.floor(s / 3600), m = Math.round((s % 3600) / 60), out = [];
+    if (m === 60) { h++; m = 0; }
+    if (h) out.push(h + (h === 1 ? " hour" : " hours"));
+    if (m || !h) out.push(m + (m === 1 ? " minute" : " minutes"));
+    return out.join(" ");
+  }
+  function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
 
-  /* Lab tabs: data/labs.json groups mapped onto the four categories of the reference panel. */
+  /* Lab tabs: data/labs.json groups mapped onto four categories. */
   var TABS = [{ id: "serum", label: "Serum", head: "Serum" }, { id: "csf", label: "Cerebrospinal", head: "Cerebrospinal fluid" },
     { id: "blood", label: "Blood", head: "Blood" }, { id: "urine", label: "Urine and BMI", head: "Urine and BMI" }];
   function labTab(group, row) {
@@ -124,16 +145,20 @@
   function render(root, params, ctx, ses, K) {
     var S = ctx.store || TBQ.store;
     var sid = ses.id, x = ses.exam, items = ses.items, pos = ses.position;
-    var limit = ses.timer.limitMs, remaining = ses.timer.remainingMs, elapsed = ses.timer.elapsedMs || 0;
-    var breakLeft = x.breakRemainingMs || 0, over = 0;
-    var state = "item", ended = false, cleanups = [], opened = [], warned5 = remaining <= 300000, warnPending = false;
-    var pref = lsPrefs(), qst = null, cur = null, lastInput = Date.now(), idleNote = null, autoAt = 0, timedOutBlock = 0;
+    var remaining = ses.timer.remainingMs, elapsed = ses.timer.elapsedMs || 0;
+    var breakLeft = x.breakRemainingMs || 0;
+    // state: intro | item | paused | review | between | break
+    var state = "item", ended = false, cleanups = [], opened = [], warned = remaining <= CONFIG.warnMs, warnPending = false;
+    var pref = lsPrefs(), qst = null, cur = null, timedOut = 0, introStep = 0, breakUsedUp = false;
+    var rv = null;   // stepping through a review list: { kind, label, list: [positions], at }
+    var title = ses.label || "Practice exam";
 
     function blk() { return x.blocks[x.blockIndex]; }
     function qid() { return ses.qids[pos]; }
     function item(id) { return items[id] || (items[id] = { selected: null, first: null, changes: 0, elapsedMs: 0, confidence: null }); }
     function has(id) { var it = items[id]; return !!it && it.selected != null; }
-    function noteOf(id) { try { return S.questionStatus(id).note || ""; } catch (e) { return ""; } }
+    function marked(id) { var it = items[id]; return !!(it && it.flag); }
+    function seen(id) { var it = items[id]; return !!it && (it.elapsedMs > 0 || it.selected != null || !!it.flag); }
     function say(m) { ctx.announce(m); }
     function modal(m) { opened.push(m); m.then(function () { var i = opened.indexOf(m); if (i > -1) opened.splice(i, 1); }); return m; }
     function closeModals() { opened.slice().forEach(function (m) { m.close(null); }); }
@@ -144,25 +169,31 @@
       return r;
     }
     function range() { var b = blk(), a = [], i; for (i = b.start; i < b.end; i++) a.push(i); return a; }
-    function unanswered() { return range().filter(function (i) { return !has(ses.qids[i]); }).length; }
-    function laterBlocksMs(from) { var t = 0, i; for (i = from; i < x.blocks.length; i++) t += x.blocks[i].limitMs || 0; return t; }
-    function dayLeft() { return (state === "ended" || state === "break" ? laterBlocksMs(x.blockIndex) : remaining + laterBlocksMs(x.blockIndex + 1)) + breakLeft; }
-    function dayTotal() { return laterBlocksMs(0) + (x.breakTotalMs || 0); }
-    function dayUsed() { return elapsed + Math.max(0, (x.breakTotalMs || 0) - breakLeft) + over; }
+    function num(i) { return i - blk().start + 1; }
+    function count() { var b = blk(); return b.end - b.start; }
+    function unansweredList() { return range().filter(function (i) { return !has(ses.qids[i]); }); }
+    function markedList() { return range().filter(function (i) { return marked(ses.qids[i]); }); }
+    function sessionName(k) { return "Session " + (k + 1) + " of " + x.blocks.length; }
+    function statusOf(i) {
+      var id = ses.qids[i], m = marked(id);
+      if (has(id)) return m ? STATUSES[1] : STATUSES[0];
+      if (m) return STATUSES[3];
+      return seen(id) || (i === pos && state !== "intro") ? STATUSES[2] : STATUSES[4];
+    }
+    function timed() { return state === "item" || state === "paused" || state === "review"; }
 
-    /* ── dialogs in the exam style (ui.modal with a coloured header) ── */
-    function dlg(title, body, actions, tone, extra) {
-      var m = modal(ui.modal({ title: title, body: body, actions: actions, wide: true }));
+    /* ── dialogs in the screen's style (ui.modal with a navy header) ── */
+    function theme() { return pref.theme || appTheme(); }
+    function dlg(ttl, body, actions, tone) {
+      var m = modal(ui.modal({ title: ttl, body: body, actions: actions, wide: true }));
       var back = m.el.parentNode;
       back.classList.add("tbs-dlgwrap");
       if (theme() === "dark") back.classList.add("tbs-dlgwrap--dark");
-      m.el.classList.add("tbs-dlg", "tbs-dlg--" + (tone || "blue"));
-      if (extra) m.el.classList.add(extra);
+      m.el.classList.add("tbs-dlg", "tbs-dlg--" + (tone || "navy"));
       return m;
     }
 
     /* ── frame ── */
-    function theme() { return pref.theme || appTheme(); }
     var shell = el("div.tbs", { dataset: { state: "item", theme: theme() } });
     // While no theme is chosen in this screen, follow the device / app theme as it changes.
     var mqDark = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
@@ -170,49 +201,64 @@
     if (mqDark) { if (mqDark.addEventListener) mqDark.addEventListener("change", followTheme); else if (mqDark.addListener) mqDark.addListener(followTheme); }
     cleanups.push(function () { if (mqDark) { if (mqDark.removeEventListener) mqDark.removeEventListener("change", followTheme); else if (mqDark.removeListener) mqDark.removeListener(followTheme); } });
     shell.style.setProperty("--tbs-text", String(pref.text));
-    shell.classList.toggle("tbs--nostrike", !pref.strike);
+    function strikeBtns() { return pref.strike === null ? coarse() : pref.strike; }
+    shell.classList.toggle("tbs--strikebtns", strikeBtns());
 
-    var navList = el("ol.tbs-nav__list");
-    var keyBtn = el("button.tbs-nav__key", { type: "button", onclick: openKey }, "Key");
-    var nav = el("nav.tbs-nav", { "aria-label": "Question Status" }, el("h2.tbs-nav__h", null, "Question Status"), navList, keyBtn);
+    // top bar
+    var timeVal = el("span.tbs-val.tbs-time");
+    var topL = el("div.tbs-top__l", null, el("span.tbs-lab", null, "Time Remaining: "), timeVal);
+    var subLine = el("div.tbs-sub");
+    var topC = el("div.tbs-top__c", null, el("div.tbs-title", null, title), subLine);
+    var qnoVal = el("span.tbs-val");
+    var qno = el("div.tbs-qno", null, el("span.tbs-lab", null, "Question: "), qnoVal);
+    var gotoSel = el("select.tbs-goto", { "aria-label": "Go to Question" });
+    var topR = el("div.tbs-top__r", null, qno, gotoSel);
+    var top = el("header.tbs-top", null, topL, topC, topR);
 
-    function barBtn(cls, ic, label, fn, attrs) {
-      var a = { type: "button", onclick: fn };
-      for (var k in attrs || {}) a[k] = attrs[k];
-      return el("button.tbs-btn" + (cls ? "." + cls : ""), a, el("span.tbs-btn__ic", null, sicon(ic, 24)), el("span.tbs-btn__l", null, label));
+    // bottom bar: gold square buttons with a label under each
+    function ibtn(cls, glyph, label, fn, attrs) {
+      var a = { type: "button", onclick: fn }, k;
+      for (k in attrs || {}) a[k] = attrs[k];
+      var sq = el("span.tbs-ib__sq", { "aria-hidden": "true" }, typeof glyph === "string" ? sicon(glyph, 22) : glyph);
+      var lab = el("span.tbs-ib__l", null, label);
+      var b = el("button.tbs-ib" + (cls ? "." + cls : ""), a, sq, lab);
+      b._sq = sq; b._lab = lab;
+      return b;
     }
-    var infoItem = el("span"), infoBlock = el("span");
-    var infoBtn = el("button.tbs-box.tbs-info", { type: "button", onclick: openOverview, "aria-haspopup": "dialog" }, el("span.tbs-box__l", null, infoItem), el("span.tbs-box__l", null, infoBlock));
-    var prevBtn = barBtn("tbs-prev", "prev", "Previous", function () { go(pos - 1, false); });
-    var nextBtn = barBtn("tbs-next", "next", "Next", function () { go(pos + 1, false); });
-    var counter = el("span.tbs-count", { "aria-hidden": "true" });
-    var labsBtn = barBtn("tbs-labsbtn", "flask", "Lab Values", toggleLabs, { "aria-expanded": "false", "aria-controls": "tbs-labs" });
-    var notesBtn = barBtn("tbs-notesbtn", "pencil", "Notes", toggleNotes, { "aria-expanded": "false" });
-    var calcBtn = barBtn("tbs-calcbtn", "calc", "Calculator", toggleCalc, { "aria-expanded": "false" });
-    var setBtn = el("button.tbs-btn.tbs-setbtn", { type: "button", "aria-haspopup": "menu", "aria-expanded": "false", onclick: function () { menuOpen ? closeMenu(true) : openMenu(); } },
-      el("span.tbs-btn__ic", null, sicon("gear", 24), sicon("caret", 14, "tbs-caret")), el("span.tbs-btn__l", null, "Settings"));
-    var menu = el("div.tbs-menu", { role: "menu", "aria-label": "Settings", hidden: true });
-    var top = el("header.tbs-top", null, infoBtn,
-      el("div.tbs-top__mid", null, prevBtn, counter, nextBtn),
-      el("div.tbs-top__tools", { role: "group", "aria-label": "Tools" }, labsBtn, notesBtn, calcBtn, el("span.tbs-div", { "aria-hidden": "true" }),
-        el("div.tbs-setwrap", null, setBtn, menu)));
-
-    var timeBlock = el("span"), timeDay = el("span"), timeWarn = el("span.tbs-box__warn", { hidden: true }, "!");
-    var timeBtn = el("button.tbs-box.tbs-time", { type: "button", onclick: openTime, "aria-haspopup": "dialog" }, el("span.tbs-box__l", null, timeBlock), el("span.tbs-box__l", null, timeDay), timeWarn);
-    var lockBtn = barBtn("tbs-lockbtn", "lock", "Lock", openLock);
-    var endIc = el("span.tbs-btn__ic.tbs-endic");
-    var endBtn = el("button.tbs-btn.tbs-end", { type: "button", onclick: openEnd }, endIc, el("span.tbs-btn__l", null, "End Block"));
-    var bottom = el("footer.tbs-bottom", null, timeBtn, el("div.tbs-bottom__mid", null, lockBtn), endBtn);
+    var helpBtn = ibtn("tbs-helpbtn", "help", "Help", toggleHelp, { "aria-expanded": "false", "aria-controls": "tbs-help" });
+    var pauseBtn = ibtn("tbs-pausebtn", "pause", "Pause", pause);
+    var labsBtn = ibtn("tbs-labsbtn", "flask", "Lab Values", toggleLabs, { "aria-expanded": "false", "aria-controls": "tbs-labs" });
+    var reviewBtn = ibtn("tbs-reviewbtn", "check", "Review", function () { openReview(true); });
+    var markGlyph = el("span.tbs-ib__m");
+    var markBtn = ibtn("tbs-markbtn", markGlyph, "Mark", toggleMark, { "aria-pressed": "false" });
+    var prevBtn = ibtn("tbs-prev", "prev", "Previous", goPrev);
+    var nextBtn = ibtn("tbs-next", "next", "Next", goNext);
+    var endBtn = ibtn("tbs-endbtn", "x", "End", openEnd);
+    var noBtn = ibtn("tbs-nobtn", "x", "No", leaveIntro);
+    var yesBtn = ibtn("tbs-yesbtn", "check", "Yes", function () { drawIntro(2); });
+    var disagreeBtn = ibtn("tbs-disagreebtn", "minus", "I Disagree", leaveIntro);
+    var agreeBtn = ibtn("tbs-agreebtn", "plus", "I Agree", function () { drawIntro(3); });
+    var grpL = el("div.tbs-grp.tbs-grp--l"), grpR = el("div.tbs-grp.tbs-grp--r");
+    var bottom = el("footer.tbs-bottom", null, grpL, el("div.tbs-brand", null, BRAND), grpR);
+    var barNow = "";
+    function setBar(left, right) {
+      var key = left.concat(["|"], right).map(function (b) { return b === "|" ? b : b.className; }).join(" ");
+      if (key === barNow) return;
+      barNow = key;
+      var had = bottom.contains(doc.activeElement) ? doc.activeElement : null;
+      grpL.textContent = ""; grpR.textContent = "";
+      left.forEach(function (b) { grpL.appendChild(b); });
+      right.forEach(function (b) { grpR.appendChild(b); });
+      if (had && bottom.contains(had)) K.focus(had);
+    }
 
     var warn = K.saveBanner();
     cleanups.push(warn.off);
     var content = el("main.tbs-content", { tabindex: "-1" });
+    var helpBox = el("section.tbs-help#tbs-help", { role: "dialog", "aria-label": "Help", hidden: true });
     var labs = el("aside.tbs-labs#tbs-labs", { "aria-label": "Lab Values", hidden: true });
-    var body = el("div.tbs-body", null, content, labs);
-    var frame = el("div.tbs-frame", null, top, body, bottom);
-    var pops = el("div.tbs-pops");
-    var idleBar = el("div.tbs-idle", { role: "status", hidden: true });
-    shell.appendChild(nav); shell.appendChild(frame); shell.appendChild(pops); shell.appendChild(idleBar);
+    var body = el("div.tbs-body", null, content, helpBox, labs);
+    shell.appendChild(top); shell.appendChild(body); shell.appendChild(bottom);
     root.appendChild(shell);
     doc.documentElement.classList.add("tbs-on");
     cleanups.push(function () { doc.documentElement.classList.remove("tbs-on"); });
@@ -224,163 +270,211 @@
       if (window.ResizeObserver) { ro = new ResizeObserver(measure); ro.observe(bottom); }
       cleanups.push(function () { if (ro) ro.disconnect(); html.style.removeProperty("--tbq-viewbar"); });
     })();
+    function setState(s) { state = s; shell.dataset.state = s; }
+    function panel(cls, kids) {
+      content.textContent = "";
+      content.appendChild(warn.el);
+      var p = el("div.tbs-panel" + (cls || ""), null, kids);
+      content.appendChild(p);
+      content.scrollTop = 0;
+      return p;
+    }
 
     /* ── clock ── */
     var lastT = Date.now(), lastSave = Date.now(), shown = "";
-    var holdClock = 0;   // > 0 while the "Leave this simulation?" question is open: the clock waits
+    var holdClock = 0;   // > 0 while the "Leave this exam?" question is open: the clock waits
+    var liveTick = null; // redraws the pause / break countdown
     function running() { return !ended && !holdClock && doc.visibilityState !== "hidden" && ses.status !== "finished"; }
-    function catchUp() {
-      var now = Date.now(), dt = Math.max(0, Math.min(now - lastT, 1500));
-      if (!running() || (state !== "item" && state !== "locked") || !dt) return;
-      lastT = now; elapsed += dt;
-      var ci = item(qid()); ci.elapsedMs = (ci.elapsedMs || 0) + dt; ci._dirty = 1;
+    function spend(dt) {
+      elapsed += dt;
+      if (state === "item") { var it = item(qid()); it.elapsedMs = (it.elapsedMs || 0) + dt; it._dirty = 1; }
       remaining = Math.max(0, remaining - dt);
     }
+    function catchUp() {
+      var now = Date.now(), dt = Math.max(0, Math.min(now - lastT, 1500));
+      if (!running() || !timed() || !dt) return;
+      lastT = now; spend(dt);
+    }
     function flush() {
-      if (ended) return;
+      if (ended || state === "intro") return;
       catchUp();
       var id = qid(), it = items[id];
-      if ((state === "item" || state === "locked") && it && it._dirty) { delete it._dirty; var r = K.track(S.recordAnswer(sid, id, { elapsedMs: it.elapsedMs })); if (r.item) items[id] = r.item; }
+      if (timed() && it && it._dirty) { delete it._dirty; var r = K.track(S.recordAnswer(sid, id, { elapsedMs: it.elapsedMs })); if (r.item) items[id] = r.item; }
       K.track(S.tick(sid, { elapsedMs: elapsed, remainingMs: remaining, blockIndex: x.blockIndex, breakRemainingMs: breakLeft }), true);
       lastSave = Date.now();
     }
     function drawClock() {
-      var b, d, t;
-      if (state === "ended" || state === "break") { b = "Break Time Remaining: " + clockText(breakLeft); }
-      else b = "Block Time Remaining: " + clockText(remaining);
-      d = "Total Time Remaining: " + clockText(dayLeft());
-      t = b + "|" + d;
-      if (t !== shown) { shown = t; timeBlock.textContent = b; timeDay.textContent = d; }
-      timeBtn.classList.toggle("is-low", state === "item" && remaining <= 300000);
-      if (breakTick) breakTick();
+      var t = clockText(remaining);
+      if (t !== shown) { shown = t; timeVal.textContent = t; }
+      topL.classList.toggle("is-low", timed() && remaining <= CONFIG.warnMs);
+      if (liveTick) liveTick();
     }
-    var breakTick = null;
     function clock() {
-      var now = Date.now(), dt = Math.max(0, Math.min(now - lastT, 1500));
+      var now = Date.now(), raw = Math.max(0, now - lastT), dt = Math.min(raw, 1500);
       lastT = now;
-      if (!running()) return;
-      if (state === "ended" || state === "break") {
-        if (breakLeft > 0) breakLeft = Math.max(0, breakLeft - dt); else over += dt;
-        if (state === "ended" && autoAt && now >= autoAt) { autoAt = 0; takeBreak(); }
-      } else {
-        elapsed += dt;
-        var it = item(qid()); it.elapsedMs = (it.elapsedMs || 0) + dt; it._dirty = 1;
-        remaining = Math.max(0, remaining - dt);
-        if (remaining <= 0) { drawClock(); endNow(true); return; }
-        if (!warned5 && remaining <= 300000) { warned5 = true; if (state === "locked") warnPending = true; else timeWarning(); }
-        idleCheck(now);
+      if (ended || ses.status === "finished") return;
+      if (state === "break") {
+        // the break is measured by the wall clock, also while the tab is in the background
+        breakLeft = Math.max(0, breakLeft - raw);
+        drawClock();
+        if (breakLeft <= 0) { breakOver(); return; }
+        if (now - lastSave >= 5000) flush();
+        return;
       }
+      if (!running() || !timed()) return;
+      spend(dt);
+      if (remaining <= 0) { drawClock(); endNow(true); return; }
+      if (!warned && remaining <= CONFIG.warnMs) { warned = true; if (state === "paused") warnPending = true; else timeWarning(); }
       drawClock();
       if (now - lastSave >= 5000) flush();
     }
     var timerId = setInterval(clock, 250);
-    function onVis() { if (doc.visibilityState === "hidden") flush(); else { lastT = Date.now(); lastInput = Date.now(); } }
+    function onVis() { if (doc.visibilityState === "hidden") flush(); else if (state !== "break") lastT = Date.now(); else clock(); }
     doc.addEventListener("visibilitychange", onVis);
     window.addEventListener("pagehide", flush);
     cleanups.push(function () { clearInterval(timerId); doc.removeEventListener("visibilitychange", onVis); window.removeEventListener("pagehide", flush); });
 
-    /* ── inactivity: notice 30 s before, then the screen locks (the clock keeps running) ── */
-    function onInput() { lastInput = Date.now(); if (idleNote) { idleNote = null; idleBar.hidden = true; } }
-    ["pointermove", "pointerdown", "keydown", "wheel", "touchstart"].forEach(function (ev) { doc.addEventListener(ev, onInput, { passive: true, capture: true }); });
-    cleanups.push(function () { ["pointermove", "pointerdown", "keydown", "wheel", "touchstart"].forEach(function (ev) { doc.removeEventListener(ev, onInput, { passive: true, capture: true }); }); });
-    function idleCheck(now) {
-      if (state !== "item") return;
-      var idle = now - lastInput, warnAt = CONFIG.idleMs - CONFIG.idleWarnMs;
-      if (idle >= CONFIG.idleMs) { idleNote = null; idleBar.hidden = true; closeModals(); lockScreen(true); return; }
-      if (idle >= warnAt) {
-        var s = Math.ceil((CONFIG.idleMs - idle) / 1000);
-        idleNote = s; idleBar.hidden = false;
-        idleBar.textContent = "The screen will lock in " + s + " second" + (s === 1 ? "" : "s") + " because nothing was pressed. Move the mouse or press a key to stay in the block.";
+    /* ── bars ── */
+    function drawGoto() {
+      var keep = doc.activeElement === gotoSel;
+      gotoSel.textContent = "";
+      gotoSel.appendChild(el("option", { value: "" }, "Go to Question"));
+      if (state !== "intro") range().forEach(function (i) { gotoSel.appendChild(el("option", { value: String(i) }, num(i) + " - " + statusOf(i))); });
+      gotoSel.value = "";
+      if (keep) K.focus(gotoSel);
+    }
+    function drawBars() {
+      var n = count(), inExam = state === "item" || state === "review", first;
+      if (state === "intro") subLine.textContent = introStep === 3 ? "Tutorial" : "Welcome";
+      else if (state === "between" || state === "break") subLine.textContent = state === "break" ? "Break" : "Between sessions";
+      else subLine.textContent = sessionName(x.blockIndex) + (state === "review" ? " · Review" : state === "paused" ? " · Paused" : rv ? " · " + rv.label + " (" + (rv.at + 1) + " of " + rv.list.length + ")" : "");
+      topR.hidden = !inExam;
+      topL.hidden = state === "between" || state === "break";
+      if (inExam) { qnoVal.textContent = (state === "review" ? "1-" + n : num(pos)) + " of " + n; drawGoto(); }
+      if (state === "intro") setBar([], introStep === 1 ? [noBtn, yesBtn] : introStep === 2 ? [disagreeBtn, agreeBtn] : [nextBtn]);
+      else if (state === "item") setBar([helpBtn, pauseBtn, labsBtn], [reviewBtn, markBtn, prevBtn, nextBtn]);
+      else if (state === "review") setBar([helpBtn], [prevBtn, endBtn]);
+      else setBar([], []);
+      if (state === "item") {
+        first = rv ? rv.at === 0 : pos <= blk().start;
+        if (first && doc.activeElement === prevBtn) K.focus(nextBtn);
+        prevBtn.hidden = first;
+        prevBtn.setAttribute("aria-label", "Previous question");
+        nextBtn.setAttribute("aria-label", "Next question");
+        var m = marked(qid());
+        markGlyph.textContent = m ? "M" : "";
+        markBtn._lab.textContent = m ? "Unmark" : "Mark";
+        markBtn.setAttribute("aria-pressed", m ? "true" : "false");
+        markBtn.setAttribute("aria-label", m ? "Unmark this question (it is marked)" : "Mark this question for review");
+        markBtn.classList.toggle("is-on", m);
+      } else if (state === "review") {
+        prevBtn.hidden = false;
+        prevBtn.setAttribute("aria-label", "Previous: back to the last question");
+        endBtn.setAttribute("aria-label", "End this session");
+      } else if (state === "intro") {
+        nextBtn.setAttribute("aria-label", introStep === 3 ? "Next: open the first question and start the clock" : "Next");
+        noBtn.setAttribute("aria-label", "No, go back to Home");
+        disagreeBtn.setAttribute("aria-label", "I disagree, go back to Home");
       }
     }
 
-    /* ── status column ── */
-    function drawNav() {
-      var b = blk(), keep = nav.contains(doc.activeElement) && doc.activeElement.dataset ? doc.activeElement.dataset.i : null;
-      navList.textContent = "";
-      range().forEach(function (i, k) {
-        var id = ses.qids[i], it = items[id] || {}, ans = has(id), note = noteOf(id), parts = ["Item " + (k + 1), ans ? "answered" : "unanswered"];
-        if (it.flag) parts.push("marked");
-        if (note) parts.push("has a note");
-        var b2 = el("button.tbs-row" + (k % 2 ? ".is-alt" : "") + (i === pos ? ".is-cur" : ""), { type: "button", dataset: { i: String(i) }, "aria-label": parts.join(", "), "aria-current": i === pos ? "true" : null, onclick: function () { go(i, true); } },
-          el("span.tbs-row__dot", { "aria-hidden": "true" }, ans ? "" : "•"),
-          el("span.tbs-row__n", null, String(k + 1)),
-          el("span.tbs-row__ic", { "aria-hidden": "true" }, it.flag ? sicon("flag", 15, "tbs-flagic") : null, note ? sicon("note", 15, "tbs-noteic") : null));
-        if (note) b2.title = "Note: " + note;
-        navList.appendChild(el("li", null, b2));
-      });
-      if (keep != null) { var again = navList.querySelector('[data-i="' + keep + '"]'); if (again) K.focus(again); }
-      void b;
+    /* ── before the first question: welcome, ready, practice notice, tutorial (the clock is not running) ── */
+    function featuresTable() {
+      function row(a, b) { return el("tr", null, el("td", null, a), el("td.tbs-feat__pic", { "aria-hidden": "true" }, b)); }
+      function mini(glyph, label) { return el("span.tbs-mini", null, el("span.tbs-ib__sq", null, typeof glyph === "string" ? sicon(glyph, 18) : glyph), el("span.tbs-ib__l", null, label)); }
+      function b(t) { return el("strong", null, t); }
+      return el("table.tbs-feat", null,
+        el("caption", null, "Key Features"),
+        el("tbody", null,
+          row(el("p", null, b("Mark"), " a question you want to come back to, or ", b("Unmark"), " it. A marked question shows an M on the button."),
+            el("span.tbs-minis", null, mini("blank", "Mark"), mini(el("span.tbs-ib__m", null, "M"), "Unmark"))),
+          row(el("p", null, b("Pause"), " hides the question. Your session time keeps running while the exam is paused."), mini("pause", "Pause")),
+          row(el("p", null, b("Lab Values"), " opens a table of reference ranges."), mini("flask", "Lab Values")),
+          row(el("p", null, b("Review"), " opens the review screen, which lists the questions you marked or left unanswered."), mini("check", "Review")),
+          row(el("div", null, el("p", null, "The ", b("Go to Question"), " drop-down menu at the top right lists every question of the session. Choose one to open it. Each question has one of these labels:"),
+            el("ul", null, STATUSES.map(function (s) { return el("li", null, s); }))),
+            el("span.tbs-fakesel", null, el("span.tbs-fakesel__h", null, "Go to Question"), el("span", null, "1 - Answered"), el("span", null, "2 - Answered (Marked)"), el("span", null, "3 - Unanswered"), el("span", null, "4 - Unanswered (Marked)"), el("span", null, "5 - Not seen"))),
+          row(el("p", null, b("Strike out"), " an answer option you have ruled out: right-click it, or hold Ctrl and click it. Do the same again to bring it back. On a touch screen or with the keyboard, use the small strike button beside each option (turn it on in Help) or press Shift and the option's letter."),
+            el("span.tbs-fakestrike", null, "Strikeout"))));
     }
-
-    /* ── bars ── */
-    function drawBars() {
-      var b = blk(), n = b.end - b.start, k = pos - b.start + 1, open = unanswered();
-      infoItem.textContent = "Item: " + k + " of " + n;
-      infoBlock.textContent = "Block: " + (x.blockIndex + 1) + " of " + x.blocks.length;
-      infoBtn.setAttribute("aria-label", "Item " + k + " of " + n + ", block " + (x.blockIndex + 1) + " of " + x.blocks.length + ". Open the exam overview");
-      counter.textContent = k + " / " + n;
-      prevBtn.disabled = state !== "item" || pos <= b.start;
-      nextBtn.disabled = state !== "item" || pos >= b.end - 1;
-      prevBtn.setAttribute("aria-label", "Previous item");
-      nextBtn.setAttribute("aria-label", "Next item. Item " + k + " of " + n);
-      endIc.textContent = "";
-      endIc.appendChild(sicon(open ? "endx" : "endgo", 24));
-      endBtn.classList.toggle("is-done", !open);
-      endBtn.setAttribute("aria-label", "End Block" + (open ? ", " + open + " unanswered" : ", every item answered"));
-      [labsBtn, notesBtn, calcBtn, endBtn, lockBtn, infoBtn].forEach(function (bt) { bt.disabled = state !== "item"; });
-      setBtn.disabled = state === "locked";
+    function introHead(t) { return el("h1.tbs-intro__h", { tabindex: "-1", "data-tbq-focus": "" }, t); }
+    function drawIntro(step) {
+      var b0 = x.blocks[0], n = ses.qids.length, nb = x.blocks.length, h, kids;
+      setState("intro"); introStep = step;
+      var facts = plural(n, "question") + " in " + (nb === 1 ? "one session of " + spoken(b0.limitMs) : nb + " sessions (" + x.blocks.map(function (b) { return spoken(b.limitMs); }).join(" and ") + ")") + "." +
+        (nb > 1 ? " When a session ends you cannot go back to it. Between sessions you may take one optional break of up to " + spoken(x.breakTotalMs) + "." : "");
+      if (step === 0) {
+        h = introHead("Welcome");
+        kids = [el("p.tbs-brandline", null, BRAND), h, el("p.tbs-intro__exam", null, title), el("p.tbs-intro__facts", null, facts),
+          el("p.tbs-intro__fine", null, "This is a free practice tool. It follows the layout and workflow of the computer-based in-training exam so that the real screen feels familiar. Press Next to continue.")];
+      } else if (step === 1) {
+        h = introHead("Are you ready to begin?");
+        kids = [el("p.tbs-brandline", null, BRAND), h, el("p.tbs-intro__exam", null, "Exam: " + title),
+          el("p", null, "Set aside the full time before you start: " + facts),
+          el("p", null, "Press Yes to continue. Press No to go back to Home; no time is used and the exam stays ready to start later.")];
+      } else if (step === 2) {
+        h = introHead("About these practice questions");
+        kids = [el("p.tbs-brandline", null, BRAND), h,
+          el("p", null, "These are original practice questions written for TebScribe. They were drafted with AI and are waiting for review by a surgeon, so they can contain errors. They are not real exam questions."),
+          el("p", null, "This practice exam is independent. It is not affiliated with, endorsed by or provided by the American Board of Surgery."),
+          el("p", null, "Use it to practise, not as a source for patient care. Press I Agree to continue, or I Disagree to go back to Home.")];
+      } else {
+        h = introHead("Tutorial");
+        kids = [h, featuresTable(), el("p.tbs-intro__start", null, "When you press Next, the first question opens and the clock starts.")];
+      }
+      panel(".tbs-intro.tbs-intro--" + step, kids);
+      drawBars(); drawClock();
+      K.focus(h); say(h.textContent);
+    }
+    function leaveIntro() { ctx.go("/home"); }
+    function startExam() {
+      if (state !== "intro") return;
+      elapsed = Math.max(1, elapsed);   // from now on a reload resumes the exam instead of showing the welcome screens
+      lastT = Date.now();
+      drawItem(true);
+      flush();
+      say("The exam has started. " + sessionName(x.blockIndex) + ", question 1 of " + count() + ". Time remaining: " + spoken(remaining) + ".");
     }
 
     /* ── the item ── */
-    var hlStart = null;
     function drawItem(moveFocus) {
-      var id = qid(), q = S.getQuestion(id), it = items[id] || {}, b = blk();
-      state = "item"; shell.dataset.state = "item";
+      var id = qid(), q = S.getQuestion(id), it = item(id);
+      setState("item"); liveTick = null;
+      if (!(it.elapsedMs > 0)) { it.elapsedMs = 1; it._dirty = 1; }   // "seen" from now on
       content.textContent = "";
       content.appendChild(warn.el);
-      var head = el("h1.tbq-vh.tbs-qhead", { tabindex: "-1", "data-tbq-focus": "" }, "Block " + (x.blockIndex + 1) + " of " + x.blocks.length + ", item " + (pos - b.start + 1) + " of " + (b.end - b.start));
+      var head = el("h1.tbq-vh.tbs-qhead", { tabindex: "-1", "data-tbq-focus": "" }, sessionName(x.blockIndex) + ", question " + num(pos) + " of " + count());
       content.appendChild(head);
       if (!q) {
-        content.appendChild(el("div.tbs-item", null, el("p", null, "This question is no longer in the question bank on this device. Go to the next item.")));
+        content.appendChild(el("div.tbs-item", null, el("p", null, "This question is no longer in the question bank on this device. Go to the next question.")));
         cur = null;
       } else {
-        qst = { selected: it.selected == null ? null : it.selected, struck: (it.struck || []).slice(), highlights: (it.highlights || []).slice() };
+        qst = { selected: it.selected == null ? null : it.selected, struck: (it.struck || []).slice() };
         cur = buildItem(q, id);
         content.appendChild(cur.el);
       }
-      drawBars(); drawNav(); drawClock();
+      drawBars(); drawClock();
       content.scrollTop = 0;
-      if (cur && cur.passage) cur.passage.scrollTop = 0;
       if (moveFocus) K.focus(head);
     }
     function buildItem(q, id) {
-      var paras = K.splitParas(q.stem), split = !!q.table && paras.join(" ").length > 500;
-      var stemBox = el("div.tbx-stem.tbs-stem"), leadBox = el("div.tbs-leadbox"), name = "tbs-c" + id.replace(/[^\w-]/g, ""), leadId = name + "-lead";
-      function drawText() {
-        stemBox.textContent = ""; leadBox.textContent = "";
-        paras.forEach(function (t, i) { stemBox.appendChild(K.paraNode("p.tbx-para", t, i, qst.highlights, unmark)); });
-        if (q.table) stemBox.appendChild(K.tableNode(q.table));
-        var lead = K.paraNode("p.tbx-para.tbx-lead", q.lead, paras.length, qst.highlights, unmark);
-        lead.id = leadId;
-        leadBox.appendChild(lead);
-      }
-      var mark = el("input", { type: "checkbox", id: name + "-mark" });
-      mark.checked = !!(items[id] && items[id].flag);
-      mark.addEventListener("change", function () { setMark(mark.checked); });
-      var markRow = el("div.tbs-markrow", null, el("label.tbs-mark", { for: name + "-mark" }, mark, sicon("flag", 18, "tbs-flagic"), el("span", null, "Mark Question")));
+      var name = "tbs-c" + id.replace(/[^\w-]/g, ""), leadId = name + "-lead";
+      var stem = el("div.tbs-stem", null, K.splitParas(q.stem).map(function (t) { return el("p.tbs-para", null, t); }));
+      var lead = el("p.tbs-para.tbs-lead", { id: leadId }, q.lead);
       var rows = [];
       var box = el("div.tbs-answers", { role: "radiogroup", "aria-labelledby": leadId });
       q.choices.forEach(function (c) {
         var input = el("input", { type: "radio", name: name, value: c.id, id: name + "-" + c.id });
         var sr = el("span.tbq-vh");
-        var lab = el("label.tbs-opt__main", { for: name + "-" + c.id }, input, el("span.tbs-opt__letter", null, c.id + "."), sr, el("span.tbs-opt__text", null, c.text));
-        var ab = el("button.tbs-ab", { type: "button", "aria-pressed": "false", "aria-label": "Strike out option " + c.id, title: "Strikeout" }, el("span.tbs-ab__g", { "aria-hidden": "true" }, "ab"));
-        var row = el("div.tbs-opt", { dataset: { id: c.id } }, lab, ab);
+        var lab = el("label.tbs-opt__main", { for: name + "-" + c.id }, input, el("span.tbs-opt__letter", null, c.id + ")"), sr, el("span.tbs-opt__text", null, c.text));
+        var so = el("button.tbs-so", { type: "button", "aria-pressed": "false", "aria-label": "Strike out option " + c.id, title: "Strikeout" }, el("span.tbs-so__g", { "aria-hidden": "true" }, "ab"));
+        var row = el("div.tbs-opt", { dataset: { id: c.id } }, lab, so);
         input.addEventListener("change", function () { if (input.checked) select(c.id); });
-        ab.addEventListener("click", function () { strike(c.id); });
+        so.addEventListener("click", function () { strike(c.id); });
+        // right-click, or Ctrl + click (on a Mac Ctrl + click arrives as a right-click)
         lab.addEventListener("contextmenu", function (e) { e.preventDefault(); strike(c.id); });
-        rows.push({ id: c.id, row: row, input: input, ab: ab, sr: sr });
+        lab.addEventListener("click", function (e) { if (e.ctrlKey && !e.metaKey) { e.preventDefault(); strike(c.id); } });
+        rows.push({ id: c.id, row: row, input: input, so: so, sr: sr });
         box.appendChild(row);
       });
       function sync() {
@@ -390,75 +484,152 @@
           r.row.classList.toggle("is-selected", sel);
           r.row.classList.toggle("is-struck", st);
           r.sr.textContent = st ? "(struck out) " : "";
-          r.ab.setAttribute("aria-pressed", st ? "true" : "false");
+          r.so.setAttribute("aria-pressed", st ? "true" : "false");
         });
       }
-      var proceed = el("button.tbs-proceed", { type: "button", onclick: function () { if (pos >= blk().end - 1) openEnd(); else go(pos + 1, true); } }, "Proceed to Next Item");
-      drawText(); sync();
-      var qpart = el("div.tbs-qpart", null, markRow, split ? null : stemBox, leadBox, box, el("div.tbs-proceedrow", null, proceed));
-      var passage = split ? el("div.tbs-passage", { tabindex: "0", role: "region", "aria-label": "Passage for this item" }, stemBox) : null;
-      var root2 = el("div.tbx-q.tbs-item" + (split ? ".is-split" : ""), null, passage, qpart);
-      return { el: root2, sync: sync, drawText: drawText, rows: rows, mark: mark, passage: passage, textBox: root2 };
+      sync();
+      var root2 = el("div.tbs-item", null, stem, q.table ? K.tableNode(q.table) : null, lead, box);
+      return { el: root2, sync: sync, rows: rows };
     }
     function select(id) {
       if (state !== "item" || !cur || qst.selected === id) { if (cur) cur.sync(); return; }
       var patch = { selected: id, elapsedMs: item(qid()).elapsedMs };
       if (qst.struck.indexOf(id) > -1) { qst.struck = qst.struck.filter(function (s) { return s !== id; }); patch.struck = qst.struck; }
       save(patch);
-      qst.selected = id; cur.sync(); drawNav(); drawBars();
+      qst.selected = id; cur.sync(); drawGoto();
       say("Option " + id + " selected.");
     }
     function strike(id) {
       if (state !== "item" || !cur) return;
-      if (qst.selected === id) { say("Option " + id + " is your answer. Choose another option before striking it out."); return; }
+      if (qst.selected === id) { cur.sync(); say("Option " + id + " is your answer. Choose another option before striking it out."); return; }
       var on = qst.struck.indexOf(id) < 0;
       qst.struck = on ? qst.struck.concat([id]) : qst.struck.filter(function (s) { return s !== id; });
       save({ struck: qst.struck });
       cur.sync();
       say("Option " + id + (on ? " struck out." : " restored."));
     }
-    function setMark(on) {
-      var id = qid(), r = K.track(S.setFlag(sid, id, on));
-      if (!r.ok && r.persisted !== false) { ui.toast(r.message || "That could not be saved.", { kind: "warning" }); if (cur) cur.mark.checked = !on; return; }
-      item(id).flag = on;
-      drawNav();
-      say(on ? "Item marked." : "Mark removed.");
+    function toggleMark() {
+      if (state !== "item") return;
+      var id = qid(), on = !marked(id), r = K.track(S.setFlag(sid, id, on));
+      if (!r.ok && r.persisted !== false) { ui.toast(r.message || "That could not be saved.", { kind: "warning" }); return; }
+      if (on) item(id).flag = true; else delete item(id).flag;
+      drawBars();
+      say(on ? "Question marked." : "Mark removed.");
     }
-    function unmark(p, s) {
-      if (state !== "item" || !cur) return;
-      qst.highlights = qst.highlights.filter(function (h) { return !(h.p === p && h.s === s); });
-      save({ highlights: qst.highlights });
-      cur.drawText();
-      say("Highlight removed.");
-    }
-    // Drag over the text: highlighted in yellow when the mouse button is released.
-    function onUp(e) {
-      if (state !== "item" || !cur || (e && e.button > 0)) return;
-      var r = K.captureSelection(cur.textBox);
-      if (!r) return;
-      qst.highlights = K.mergeHl(qst.highlights.concat(r));
-      save({ highlights: qst.highlights });
-      try { window.getSelection().removeAllRanges(); } catch (err) { /* ignore */ }
-      cur.drawText();
-      say("Text highlighted.");
-    }
-    content.addEventListener("mousedown", function (e) { hlStart = e.button === 0; });
-    doc.addEventListener("mouseup", onUpDoc);
-    function onUpDoc(e) { if (hlStart) { hlStart = false; setTimeout(function () { onUp(e); }, 0); } }
-    content.addEventListener("touchend", function () { setTimeout(function () { onUp(null); }, 0); }, { passive: true });
-    cleanups.push(function () { doc.removeEventListener("mouseup", onUpDoc); });
 
     function go(i, focusItem) {
       var b = blk();
-      if (state !== "item" || i < b.start || i >= b.end || i === pos) return;
-      saveNoteIfOpen();
-      flush();
-      var r = K.track(S.setPosition(sid, i));
-      if (!r.ok && r.persisted !== false) { ui.toast(r.message || "That item cannot be opened.", { kind: "warning" }); return; }
-      pos = i;
+      if ((state !== "item" && state !== "review") || i < b.start || i >= b.end) return false;
+      if (i === pos && state === "item") return false;
+      closeAll(); flush();
+      if (i !== pos) {
+        var r = K.track(S.setPosition(sid, i));
+        if (!r.ok && r.persisted !== false) { ui.toast(r.message || "That question cannot be opened.", { kind: "warning" }); return false; }
+        pos = i;
+      }
       drawItem(!!focusItem);
-      if (notesOpen) fillNotes();
-      say("Item " + (pos - b.start + 1) + " of " + (b.end - b.start) + ".");
+      say("Question " + num(pos) + " of " + count() + ", " + statusOf(pos).toLowerCase() + "." + (rv ? " " + rv.label + ", " + (rv.at + 1) + " of " + rv.list.length + "." : ""));
+      return true;
+    }
+    function goNext() {
+      if (state === "intro") { if (introStep === 0) drawIntro(1); else if (introStep === 3) startExam(); return; }
+      if (state !== "item") return;
+      if (rv) {
+        if (rv.at >= rv.list.length - 1) { openReview(true); return; }
+        rv.at++; if (!go(rv.list[rv.at], false)) drawBars();
+        return;
+      }
+      if (pos >= blk().end - 1) openReview(true); else go(pos + 1, false);
+    }
+    function goPrev() {
+      if (state === "review") { rv = null; go(blk().end - 1, true); return; }
+      if (state !== "item") return;
+      if (rv) { if (rv.at > 0) { rv.at--; if (!go(rv.list[rv.at], false)) drawBars(); } return; }
+      go(pos - 1, false);
+    }
+    // Go to Question. A mouse or touch choice opens the question at once; with the keyboard the arrow keys only move in
+    // the list (most browsers report every arrow press as a choice) and Enter opens the question.
+    var gotoKeys = false;
+    function gotoNow() {
+      var v = gotoSel.value, i = parseInt(v, 10);
+      gotoKeys = false;
+      if (v === "" || isNaN(i)) return;
+      gotoSel.value = "";
+      rv = null;
+      if (i === pos && state === "item") { say("Question " + num(pos) + " is already on screen."); return; }
+      go(i, true);
+    }
+    gotoSel.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { if (gotoSel.value !== "") { e.preventDefault(); gotoNow(); } }
+      else if (e.key === "Escape") { gotoKeys = false; gotoSel.value = ""; }
+      else if (e.key !== "Tab" && e.key !== "Shift") gotoKeys = true;
+    });
+    gotoSel.addEventListener("pointerdown", function () { gotoKeys = false; });
+    gotoSel.addEventListener("change", function () { if (!gotoKeys) gotoNow(); });
+    gotoSel.addEventListener("blur", function () { if (gotoKeys) { gotoKeys = false; gotoSel.value = ""; } });
+
+    /* ── Review screen ── */
+    var rvStatus = null;
+    function startReview(kind) {
+      var list = kind === "unanswered" ? unansweredList() : kind === "marked" ? markedList() : range();
+      if (!list.length) { if (rvStatus) rvStatus.textContent = kind === "marked" ? "No question is marked." : "Every question has an answer."; say(kind === "marked" ? "No question is marked." : "Every question has an answer."); return; }
+      rv = { kind: kind, label: kind === "unanswered" ? "Reviewing unanswered" : kind === "marked" ? "Reviewing marked" : "Reviewing all", list: list, at: 0 };
+      go(list[0], true);
+    }
+    function openReview(moveFocus) {
+      if (state !== "item" && state !== "review") return;
+      closeAll(); flush();
+      rv = null; cur = null;
+      setState("review");
+      var un = unansweredList(), mk = markedList(), n = count();
+      var rows = range().filter(function (i) { return un.indexOf(i) > -1 || mk.indexOf(i) > -1; });
+      var h = el("h1.tbs-review__h", { tabindex: "-1", "data-tbq-focus": "" }, "Questions you skipped or marked");
+      function rbtn(label, kind, off) { return el("button.tbs-rbtn", { type: "button", disabled: off, onclick: function () { startReview(kind); } }, label); }
+      rvStatus = el("p.tbs-review__count", { role: "status" }, sessionName(x.blockIndex) + ": " + plural(n, "question") + ", " + un.length + " unanswered, " + mk.length + " marked.");
+      var table = rows.length ? el("table.tbs-rtable", null,
+        el("caption.tbq-vh", null, "Unanswered and marked questions"),
+        el("thead", null, el("tr", null, el("th", { scope: "col" }, "Question"), el("th", { scope: "col" }, "Status"))),
+        el("tbody", null, rows.map(function (i) {
+          var u = un.indexOf(i) > -1, m = mk.indexOf(i) > -1, st = u && m ? "Unanswered and Marked" : u ? "Unanswered" : "Marked";
+          return el("tr", null, el("th", { scope: "row" }, String(num(i))),
+            el("td", null, el("button.tbs-rlink", { type: "button", "aria-label": "Question " + num(i) + ": " + st + ". Open this question", onclick: function () { rv = null; go(i, true); } }, st)));
+        }))) : el("p.tbs-review__none", null, "Every question in this session has an answer and none is marked.");
+      panel(".tbs-review", [h,
+        el("ul.tbs-review__how", null,
+          el("li", null, "To open one question, choose it in the table below."),
+          el("li", null, el("strong", null, "Review Unanswered"), " steps through the questions that have no answer."),
+          el("li", null, el("strong", null, "Review Marked"), " steps through the questions you marked."),
+          el("li", null, el("strong", null, "Review All"), " steps through every question of the session."),
+          el("li", null, "From a question, ", el("strong", null, "Review"), " brings you back here. ", el("strong", null, "Previous"), " opens the last question."),
+          el("li", null, el("strong", null, "End"), " closes this session. A closed session cannot be opened again.")),
+        el("div.tbs-review__btns", null, rbtn("Review Unanswered", "unanswered", !un.length), rbtn("Review Marked", "marked", !mk.length), rbtn("Review All", "all", false)),
+        rvStatus, table]);
+      drawBars(); drawClock();
+      if (moveFocus) K.focus(h);
+      say("Review screen. " + un.length + " unanswered, " + mk.length + " marked.");
+    }
+
+    /* ── Pause: the question is hidden, the session time keeps running ── */
+    function pause() {
+      if (state !== "item") return;
+      closeAll(); flush();
+      setState("paused"); cur = null;
+      var left = el("strong.tbs-pause__clock"), h = el("h1.tbs-pause__h", { tabindex: "-1", "data-tbq-focus": "" }, "Paused");
+      panel(".tbs-pause", [h,
+        el("p.tbs-pause__msg", null, "You have paused the exam. Your session time keeps running while it is paused."),
+        el("p", null, "Time remaining: ", left),
+        el("button.tbs-rbtn.tbs-rbtn--lg", { type: "button", onclick: resume }, "Resume")]);
+      liveTick = function () { left.textContent = clockText(remaining); };
+      drawBars(); drawClock();
+      K.focus(h);
+      say("Exam paused. Your session time keeps running.");
+    }
+    function resume() {
+      if (state !== "paused") return;
+      liveTick = null;
+      drawItem(true);
+      say("Exam resumed. Question " + num(pos) + " of " + count() + ".");
+      if (warnPending) { warnPending = false; timeWarning(); }
     }
 
     /* ── Lab Values panel ── */
@@ -482,7 +653,7 @@
       labOut = el("div.tbs-labs__panel#tbs-labs-panel", { role: "tabpanel", tabindex: "0" });
       labStatus = el("p.tbs-labs__status", { role: "status" });
       labs.appendChild(el("div.tbs-labs__head", null, el("h2.tbs-labs__title", null, "Lab Values"),
-        el("button.tbs-x", { type: "button", "aria-label": "Close Lab Values", onclick: function () { toggleLabs(); } }, sicon("x", 18))));
+        el("button.tbs-x", { type: "button", "aria-label": "Close Lab Values", onclick: function () { toggleLabs(); } }, sicon("x", 16))));
       labs.appendChild(el("div.tbs-labs__bar", null,
         el("label.tbq-vh", { for: "tbs-labs-q" }, "Search lab values"), labSearch,
         el("label.tbs-labs__si", { for: "tbs-labs-si" }, labSI, el("span", null, "SI Reference Intervals"))));
@@ -543,7 +714,8 @@
       });
     }
     function toggleLabs() {
-      if (state !== "item") return;
+      if (!labOpen && state !== "item") return;
+      if (!labOpen && helpOpen) closeHelp(false);
       labOpen = !labOpen;
       if (labOpen && !labSearch) buildLabs();
       labs.hidden = !labOpen;
@@ -551,404 +723,210 @@
       labsBtn.setAttribute("aria-expanded", labOpen ? "true" : "false");
       labsBtn.classList.toggle("is-active", labOpen);
       if (labOpen) { if (!labData) loadLabs(); else drawLabs(); K.focus(labSearch); say("Lab Values open."); }
-      else { K.focus(labsBtn); say("Lab Values closed."); }
+      else { if (state === "item") K.focus(labsBtn); say("Lab Values closed."); }
     }
 
-    /* ── Notes pop-up (per item) ── */
-    var notesOpen = false, notesBox = null, notesTa = null, notesFor = null, notesStatus = null, notesLater = null;
-    function buildNotes() {
-      notesTa = el("textarea.tbs-notes__ta", { id: "tbs-note", maxlength: "4000", rows: "5" });
-      // Autosave: the note is written half a second after typing stops, so Esc or closing never loses it.
-      notesLater = ui.debounce(function () { if (notesOpen && notesTa.value !== noteOf(notesFor)) { writeNote(notesTa.value); if (notesStatus) notesStatus.textContent = "Saved."; } }, 500);
-      notesTa.addEventListener("input", function () { if (notesStatus) notesStatus.textContent = "Saving…"; notesLater(); });
-      notesBox = el("section.tbs-pop.tbs-notes", { role: "dialog", "aria-label": "Notes", hidden: true },
-        el("div.tbs-pop__head", null, el("h2.tbs-pop__title", null, "Notes"), el("button.tbs-x", { type: "button", "aria-label": "Close Notes (your note is kept)", onclick: function () { closeNotes(true); } }, sicon("x", 16))),
-        el("label.tbq-vh", { for: "tbs-note" }, "Note for this item"), notesTa,
-        notesStatus = el("p.tbs-notes__status", { role: "status" }, "Saved on this device as you type."),
-        el("div.tbs-pop__row", null,
-          el("button.tbs-pbtn.tbs-pbtn--blue", { type: "button", onclick: function () { closeNotes(true); } }, "Save and Close"),
-          el("button.tbs-pbtn", { type: "button", onclick: deleteNote }, "Delete Note")));
-      pops.appendChild(notesBox);
-    }
-    function fillNotes() { notesFor = qid(); notesTa.value = noteOf(notesFor); if (notesStatus) notesStatus.textContent = "Saved on this device as you type."; }
-    function toggleNotes() { if (notesOpen) closeNotes(true); else openNotes(); }
-    function openNotes() {
-      if (state !== "item") return;
-      if (!notesBox) buildNotes();
-      fillNotes();
-      notesOpen = true; notesBox.hidden = false; popOrder(notesBox);
-      notesBtn.setAttribute("aria-expanded", "true"); notesBtn.classList.add("is-active");
-      K.focus(notesTa);
-    }
-    function writeNote(text) {
-      var r = K.track(S.setQuestionNote(notesFor, text));
-      if (!r.ok && r.persisted !== false) ui.toast(r.message || "The note could not be saved.", { kind: "warning" });
-      drawNav();
-    }
-    function saveNoteIfOpen() { if (notesLater) notesLater.cancel(); if (notesOpen && notesTa.value !== noteOf(notesFor)) writeNote(notesTa.value); }
-    function closeNotes(doSave) {
-      if (!notesOpen) return;
-      if (notesLater) notesLater.cancel();
-      if (doSave && notesTa.value !== noteOf(notesFor)) { writeNote(notesTa.value); say(notesTa.value.trim() ? "Note saved." : "Note removed."); }
-      notesOpen = false; notesBox.hidden = true;
-      notesBtn.setAttribute("aria-expanded", "false"); notesBtn.classList.remove("is-active");
-      K.focus(notesBtn);
-    }
-    function deleteNote() { if (notesLater) notesLater.cancel(); notesTa.value = ""; writeNote(""); say("Note deleted."); closeNotes(false); }
-
-    /* ── Calculator pop-up ── */
-    var calcOpen = false, calcBox = null, calcScreen = null, calc = { cur: "0", acc: null, op: null, fresh: true, mem: 0 };
-    function cfmt(v) { if (!isFinite(v)) return "Error"; var s = String(parseFloat(v.toPrecision(12))); return s.length > 14 ? v.toExponential(6) : s; }
-    function cval() { var v = parseFloat(calc.cur); return isNaN(v) ? 0 : v; }
-    function ccalc() { var a = calc.acc, b = cval(); return calc.op === "+" ? a + b : calc.op === "-" ? a - b : calc.op === "*" ? a * b : b === 0 ? NaN : a / b; }
-    function press(k) {
-      var c = calc;
-      if (c.cur === "Error" && k !== "C") { c.cur = "0"; c.acc = null; c.op = null; c.fresh = true; }
-      if (/^\d$/.test(k)) { if (c.fresh) { c.cur = k; c.fresh = false; } else if (c.cur.replace(/\D/g, "").length < 12) c.cur = c.cur === "0" ? k : c.cur + k; }
-      else if (k === ".") { if (c.fresh) { c.cur = "0."; c.fresh = false; } else if (c.cur.indexOf(".") < 0) c.cur += "."; }
-      else if (k === "C") { c.cur = "0"; c.acc = null; c.op = null; c.fresh = true; }
-      else if (k === "back") { if (!c.fresh) { c.cur = c.cur.length > 1 && c.cur !== "-0" ? c.cur.slice(0, -1) : "0"; if (c.cur === "-") c.cur = "0"; } }
-      else if (k === "neg") { if (c.cur !== "0") c.cur = c.cur.charAt(0) === "-" ? c.cur.slice(1) : "-" + c.cur; }
-      else if (k === "sqrt") { c.cur = cfmt(Math.sqrt(cval())); c.fresh = true; }
-      else if (k === "inv") { c.cur = cfmt(cval() === 0 ? NaN : 1 / cval()); c.fresh = true; }
-      else if (k === "M+") { c.mem += cval(); c.fresh = true; }
-      else if (k === "MR") { c.cur = cfmt(c.mem); c.fresh = true; }
-      else if (k === "MC") { c.mem = 0; }
-      else if (k === "=") { if (c.op !== null) { c.cur = cfmt(ccalc()); c.acc = null; c.op = null; c.fresh = true; } }
-      else { if (c.op !== null && !c.fresh) { c.acc = ccalc(); c.cur = cfmt(c.acc); } else c.acc = cval(); c.op = k; c.fresh = true; }
-      calcScreen.textContent = c.cur;
-    }
-    function buildCalc() {
-      calcScreen = el("output.tbs-calc__screen", { tabindex: "0", "aria-live": "polite", "aria-atomic": "true", "aria-label": "Calculator display" }, "0");
-      var KEYS2 = [["M+", "M+", "Add to memory", "mem"], ["MR", "MR", "Recall memory", "mem"], ["MC", "MC", "Clear memory", "mem"], ["C", "C", "Clear", "clr"],
-        ["neg", "±", "Change sign", "op"], ["sqrt", "√", "Square root", "op"], ["inv", "1/x", "Reciprocal", "op"], ["/", "÷", "Divide", "op"],
-        ["7"], ["8"], ["9"], ["*", "×", "Multiply", "op"], ["4"], ["5"], ["6"], ["-", "−", "Subtract", "op"],
-        ["1"], ["2"], ["3"], ["+", "+", "Add", "op"], ["0", "0", null, "wide"], [".", ".", "Decimal point"], ["=", "=", "Equals", "eq"]];
-      var pad = el("div.tbs-calc__keys", null, KEYS2.map(function (k) {
-        return el("button.tbs-calc__key" + (k[3] ? ".tbs-calc__key--" + k[3] : ""), { type: "button", "aria-label": k[2] || null, onclick: function () { press(k[0]); } }, k[1] || k[0]);
-      }));
-      calcBox = el("section.tbs-pop.tbs-calc", { role: "dialog", "aria-label": "Calculator", hidden: true },
-        el("div.tbs-pop__head", null, el("h2.tbs-pop__title", null, "Calculator"), el("button.tbs-x", { type: "button", "aria-label": "Close Calculator", onclick: function () { toggleCalc(); } }, sicon("x", 16))),
-        calcScreen, pad);
-      // Typing on the keyboard moves the focus to the display, so Enter then means "equals" (not the button that
-      // happened to have focus, such as C). Enter on a button still presses that button.
-      calcBox.addEventListener("keydown", function (e) {
-        if (e.ctrlKey || e.metaKey || e.altKey) return;
-        var k = e.key, onBtn = e.target && e.target.tagName === "BUTTON";
-        if (/^\d$/.test(k) || k === "." || k === "+" || k === "-" || k === "*" || k === "/" || k === "x" || k === "X") press(k === "x" || k === "X" ? "*" : k);
-        else if (k === ",") press(".");
-        else if (k === "=" || (k === "Enter" && !onBtn)) press("=");
-        else if (k === "Backspace") press("back");
-        else if (k === "c" || k === "C" || k === "Delete") press("C");
-        else if (k === "(" || k === ")") { say("This calculator has no brackets. Work out the part in brackets first, then use the result."); }
-        else return;
-        e.preventDefault(); e.stopPropagation();
-        if (onBtn && k !== "Enter") K.focus(calcScreen);
-      });
-      pops.appendChild(calcBox);
-    }
-    function toggleCalc() {
-      if (!calcOpen && state !== "item") return;
-      if (!calcBox) buildCalc();
-      calcOpen = !calcOpen;
-      calcBox.hidden = !calcOpen;
-      calcBtn.setAttribute("aria-expanded", calcOpen ? "true" : "false"); calcBtn.classList.toggle("is-active", calcOpen);
-      if (calcOpen) { popOrder(calcBox); K.focus(calcScreen); } else K.focus(calcBtn);
-    }
-    var popStack = [];
-    function popOrder(n) { popStack = popStack.filter(function (p) { return p !== n; }); popStack.push(n); }
-
-    /* ── Settings menu ── */
-    var menuOpen = false;
-    function menuItem(label, role, fn, o) {
-      o = o || {};
-      var a = { type: "button", role: role || "menuitem", tabindex: "-1", onclick: fn };
-      if (o.checked != null) a["aria-checked"] = o.checked ? "true" : "false";
-      if (o.sub) { a["aria-haspopup"] = "menu"; a["aria-expanded"] = "false"; }
-      return el("button.tbs-menu__item" + (o.sub ? ".has-sub" : ""), a, el("span", null, label), o.sub ? el("span.tbs-menu__arrow", { "aria-hidden": "true" }, "▸") : o.checked ? el("span.tbs-menu__mark", { "aria-hidden": "true" }, "✓") : null);
-    }
-    function drawMenu() {
-      menu.textContent = "";
-      function sub(label, kids) {
-        var list = el("div.tbs-menu__sub", { role: "menu", "aria-label": label, hidden: true }, kids);
-        var b = menuItem(label, "menuitem", function () { var open = list.hidden; closeSubs(); list.hidden = !open; b.setAttribute("aria-expanded", open ? "true" : "false"); if (open) K.focus(list.querySelector("button")); }, { sub: true });
-        return el("div.tbs-menu__grp", null, b, list);
-      }
-      menu.appendChild(sub("Resize Text", SIZES.map(function (s) {
-        return menuItem(Math.round(s * 100) + "%" + (s === 1 ? " (default)" : ""), "menuitemradio", function () { setText(s); }, { checked: pref.text === s });
-      })));
-      menu.appendChild(sub("Color Theme", [
-        menuItem("Same as the app (" + (appTheme() === "dark" ? "dark" : "light") + ")", "menuitemradio", function () { setTheme(null); }, { checked: !pref.theme }),
-        menuItem("Default", "menuitemradio", function () { setTheme("default"); }, { checked: pref.theme === "default" }),
-        menuItem("Dark Theme", "menuitemradio", function () { setTheme("dark"); }, { checked: pref.theme === "dark" })]));
-      menu.appendChild(menuItem("Show/Hide Strikeout", "menuitemcheckbox", function () { pref.strike = !pref.strike; lsSave(pref); shell.classList.toggle("tbs--nostrike", !pref.strike); closeMenu(true); say(pref.strike ? "Strikeout buttons shown." : "Strikeout buttons hidden. Right-click still strikes out."); }, { checked: pref.strike }));
-      menu.appendChild(menuItem("Help", "menuitem", function () { closeMenu(false); openHelp(); }));
-      menu.appendChild(el("div.tbs-menu__sep", { role: "separator" }));
-      menu.appendChild(menuItem("Save and Exit", "menuitem", function () { closeMenu(false); ctx.go("/home"); }));
-    }
-    function closeSubs() { Array.prototype.forEach.call(menu.querySelectorAll(".tbs-menu__sub"), function (s) { s.hidden = true; }); Array.prototype.forEach.call(menu.querySelectorAll(".has-sub"), function (b) { b.setAttribute("aria-expanded", "false"); }); }
-    function openMenu() {
-      if (state === "locked") return;
-      drawMenu(); menu.hidden = false; menuOpen = true;
-      setBtn.setAttribute("aria-expanded", "true"); setBtn.classList.add("is-active");
-      K.focus(menu.querySelector("button"));
-    }
-    function closeMenu(refocus) {
-      if (!menuOpen) return;
-      menu.hidden = true; menuOpen = false;
-      setBtn.setAttribute("aria-expanded", "false"); setBtn.classList.remove("is-active");
-      if (refocus) K.focus(setBtn);
-    }
-    menu.addEventListener("keydown", function (e) {
-      var list = Array.prototype.filter.call(menu.querySelectorAll("button"), function (b) { return b.offsetParent !== null; }), i = list.indexOf(doc.activeElement);
-      if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); var n = list[(i + (e.key === "ArrowDown" ? 1 : list.length - 1)) % list.length]; K.focus(n); }
-      else if (e.key === "ArrowRight" && doc.activeElement.classList.contains("has-sub")) { e.preventDefault(); doc.activeElement.click(); }
-      else if (e.key === "ArrowLeft") { var s = doc.activeElement.closest(".tbs-menu__sub"); if (s) { e.preventDefault(); s.hidden = true; var b = s.previousSibling; b.setAttribute("aria-expanded", "false"); K.focus(b); } }
-      else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); closeMenu(true); }
-      else if (e.key === "Tab") closeMenu(false);
-    });
-    function outside(e) {
-      if (menuOpen && !menu.contains(e.target) && !setBtn.contains(e.target)) closeMenu(false);
-    }
-    doc.addEventListener("pointerdown", outside, true);
-    cleanups.push(function () { doc.removeEventListener("pointerdown", outside, true); });
-    function setText(s) {
-      pref.text = s; lsSave(pref); shell.style.setProperty("--tbs-text", String(s));
-      closeMenu(true); say("Text size " + Math.round(s * 100) + " percent.");
-    }
+    /* ── Help: the tutorial as a pop-up over the item, display options, keyboard ── */
+    var helpOpen = false;
+    function setText(s) { pref.text = s; lsSave(pref); shell.style.setProperty("--tbs-text", String(s)); say("Text size " + Math.round(s * 100) + " percent."); }
     function setTheme(t) {
       pref.theme = t; lsSave(pref); shell.dataset.theme = theme();
-      closeMenu(true); say(!t ? "Theme follows the app: " + (theme() === "dark" ? "dark." : "light.") : t === "dark" ? "Dark theme." : "Default theme.");
+      say(!t ? "Colours follow the app: " + (theme() === "dark" ? "dark." : "light.") : t === "dark" ? "Dark colours." : "Light colours.");
     }
-
-    /* ── information pop-ups ── */
-    function infoTable(rows) { return el("table.tbs-itable", null, el("tbody", null, rows.map(function (r) { return el("tr", null, el("th", { scope: "row" }, r[0]), el("td", null, r[1])); }))); }
-    function overviewTable() {
-      return el("table.tbs-otable", null, el("caption.tbq-vh", null, "Blocks of this simulation"),
-        el("thead.tbq-vh", null, el("tr", null, el("th", { scope: "col" }, "Done"), el("th", { scope: "col" }, "Block"), el("th", { scope: "col" }, "Type"), el("th", { scope: "col" }, "Length"), el("th", { scope: "col" }, "Items"))),
-        el("tbody", null, x.blocks.map(function (b, i) {
-          var done = b.status === "done";
-          return el("tr" + (i === x.blockIndex && state === "item" ? ".is-cur" : ""), null,
-            el("td.tbs-otable__ok", null, done ? sicon("check", 16) : null, el("span.tbq-vh", null, done ? "Completed" : i === x.blockIndex && state === "item" ? "Current" : "Not started")),
-            el("td", null, String(i + 1)), el("td", null, "Exam Block"), el("td", null, minSec(b.limitMs)), el("td", null, (b.end - b.start) + " items"));
-        })));
+    function choice(label, opts, isOn, pick) {
+      var btns = [];
+      function sync() { btns.forEach(function (b, i) { b.setAttribute("aria-pressed", isOn(opts[i][0]) ? "true" : "false"); }); }
+      opts.forEach(function (o) { btns.push(el("button.tbs-chip", { type: "button", onclick: function () { pick(o[0]); sync(); } }, o[1])); });
+      sync();
+      return el("div.tbs-choice", { role: "group", "aria-label": label }, el("span.tbs-choice__l", { "aria-hidden": "true" }, label), el("span.tbs-choice__b", null, btns));
     }
-    function openOverview() { if (state !== "item") return; dlg("Exam Overview", overviewTable(), [{ label: "Close", kind: "primary" }], "info"); }
-    function openTime() {
-      if (state !== "item") return;
-      var b = blk();
-      dlg("Time Information", el("div.tbs-timeinfo", null,
-        el("h3", null, "Block Time Information"),
-        infoTable([["Block:", (x.blockIndex + 1) + " of " + x.blocks.length], ["Time Remaining:", minSec(remaining)], ["Elapsed Time:", minSec(Math.max(0, (b.limitMs || 0) - remaining))], ["Length of Block:", minSec(b.limitMs)]]),
-        el("h3", null, "Total Time Information"),
-        infoTable([["Time Remaining:", minSec(dayLeft())], ["Elapsed Time:", minSec(dayUsed())], ["Total Time:", minSec(dayTotal())], ["Break Time Remaining:", minSec(breakLeft)]])),
-        [{ label: "Close", kind: "primary" }], "info");
-    }
-    function openKey() {
-      if (state !== "item") return;
-      dlg("Key", el("ul.tbs-legend", null,
-        el("li", null, el("span.tbs-legend__ic", null, "•"), "Unanswered item"),
-        el("li", null, el("span.tbs-legend__ic", null, sicon("flag", 16, "tbs-flagic")), "Marked item"),
-        el("li", null, el("span.tbs-legend__ic", null, sicon("note", 16, "tbs-noteic")), "Item with a note (point at the pencil to read it)"),
-        el("li", null, el("span.tbs-legend__ic.tbs-legend__cur", null, "3"), "The item on screen")),
-        [{ label: "Close", kind: "primary" }], "info");
-    }
-    function openHelp() {
-      dlg("Help: using the simulation screen", el("div.tbs-help", null,
-        el("p", null, "This screen follows the layout of the computer-based USMLE exams so you can practise the workflow. It is TebScribe's own practice tool, not the official software. Your answers, marks, highlights and notes are saved on this device as you go; if the page reloads, the block opens on the same item with the same time left."),
-        el("ul", null,
-          el("li", null, "Question Status (left): select a number to go to that item. A dot means unanswered, a flag means marked, a pencil means a note."),
-          el("li", null, "Highlight: drag over text in the item. Click highlighted text to remove it."),
-          el("li", null, "Strikeout: right-click an option, or use its \"ab\" button. Choosing an option clears its strikeout."),
-          el("li", null, "Once you choose an answer you can change it, but you cannot return the item to unanswered."),
-          el("li", null, "End Block closes the block for good. Time left over in a block is not added to your break."),
-          el("li", null, "Lock hides the screen. The block clock keeps running, as in an unscheduled break.")),
-        el("table.tbs-itable.tbs-keys", null, el("caption", null, "Keyboard"),
+    function drawHelp() {
+      var sb = el("input", { type: "checkbox", id: "tbs-strikebtns" });
+      sb.checked = strikeBtns();
+      sb.addEventListener("change", function () {
+        pref.strike = sb.checked; lsSave(pref); shell.classList.toggle("tbs--strikebtns", sb.checked);
+        say(sb.checked ? "Strike buttons shown beside the options." : "Strike buttons hidden. Right-click, Ctrl + click and Shift + letter still strike out.");
+      });
+      var h = el("h2.tbs-help__h", { tabindex: "-1" }, "Help");
+      helpBox.textContent = "";
+      helpBox.appendChild(el("div.tbs-help__head", null, h, el("button.tbs-x", { type: "button", "aria-label": "Close Help", onclick: function () { closeHelp(true); } }, sicon("x", 16))));
+      helpBox.appendChild(el("div.tbs-help__body", null,
+        el("p.tbs-help__note", null, "The clock keeps running while Help is open. Press Help again, Close or Esc to return to the question."),
+        featuresTable(),
+        el("h3.tbs-help__sub", null, "Display"),
+        choice("Text size", SIZES.map(function (s) { return [s, Math.round(s * 100) + "%"]; }), function (v) { return pref.text === v; }, setText),
+        choice("Colours", [[null, "Same as the app"], ["default", "Light"], ["dark", "Dark"]], function (v) { return pref.theme === v; }, setTheme),
+        el("label.tbs-check", { for: "tbs-strikebtns" }, sb, el("span", null, "Show a strike button beside each answer option")),
+        el("h3.tbs-help__sub", null, "About this exam"),
+        el("p", null, "This is TebScribe's own practice tool, not official exam software. The questions are original, were drafted with AI and are waiting for review by a surgeon. Your answers, marks and the time left are saved on this device as you go; if the page reloads, the session opens on the same question with the same time left."),
+        el("p", null, "Once you choose an answer you can change it, but you cannot return the question to unanswered. End (on the review screen) closes the session for good."),
+        el("table.tbs-keys", null, el("caption", null, "Keyboard"),
           el("thead", null, el("tr", null, el("th", { scope: "col" }, "Key"), el("th", { scope: "col" }, "What it does"))),
-          el("tbody", null, KEYS.map(function (k) { return el("tr", null, el("th", { scope: "row" }, el("kbd", null, k[0])), el("td", null, k[1])); })))),
-        [{ label: "Close", kind: "primary" }], "info", "tbs-dlg--help");
+          el("tbody", null, KEYS.map(function (k) { return el("tr", null, el("th", { scope: "row" }, el("kbd", null, k[0])), el("td", null, k[1])); }))),
+        el("div.tbs-help__foot", null,
+          el("button.tbs-rbtn", { type: "button", onclick: function () { closeHelp(true); } }, "Close Help"),
+          el("button.tbs-rbtn.tbs-rbtn--quiet", { type: "button", onclick: function () { closeHelp(false); ctx.go("/home"); } }, "Save and exit"))));
+      return h;
     }
-    function timeWarning() {
-      dlg("Block Time Warning", el("p", null, "This block will end in less than 5 minutes."), [{ label: "Return to Exam", kind: "primary", autofocus: true }], "red");
-      say("Warning: this block will end in less than 5 minutes.");
+    function toggleHelp() { if (helpOpen) closeHelp(true); else openHelp(); }
+    function openHelp() {
+      if (state !== "item" && state !== "review") return;
+      if (labOpen) toggleLabs();
+      var h = drawHelp();
+      helpOpen = true; helpBox.hidden = false; helpBox.scrollTop = 0;
+      content.setAttribute("inert", "");
+      helpBtn.setAttribute("aria-expanded", "true"); helpBtn.classList.add("is-active");
+      K.focus(h); say("Help open. The clock keeps running.");
     }
-
-    /* ── Lock: an unscheduled break, the clock keeps running ── */
-    function openLock() {
-      if (state !== "item") return;
-      dlg("Unscheduled Break Warning", el("div", null,
-        el("p", null, "You are about to lock the screen and take a break that is not one of the scheduled breaks between blocks."),
-        el("p", null, el("strong", null, "The block clock keeps running while the screen is locked."))),
-        [{ label: "Lock Screen", value: "lock", kind: "danger" }, { label: "Return to Exam", value: null, kind: "secondary", autofocus: true }], "red")
-        .then(function (v) { if (v === "lock") lockScreen(false); });
-    }
-    var lockClock = null;
-    function lockScreen(idle) {
-      if (state !== "item") return;
-      saveNoteIfOpen(); closeAll();
-      flush();
-      state = "locked"; shell.dataset.state = "locked";
-      lockClock = el("strong.tbs-lock__clock");
-      var h = el("h1.tbs-lock__h", { tabindex: "-1", "data-tbq-focus": "" }, "Screen locked");
-      content.textContent = "";
-      content.appendChild(el("div.tbs-panel.tbs-lock", null, el("div.tbs-lock__ic", null, sicon("lock", 40)), h,
-        el("p", null, idle ? "The screen locked because nothing was pressed for 5 minutes." : "You locked the screen."),
-        el("p", null, "The block clock is still running. Block time remaining: ", lockClock),
-        el("button.tbs-pbtn.tbs-pbtn--blue.tbs-pbtn--lg", { type: "button", onclick: unlock }, "Continue")));
-      breakTick = function () { if (lockClock) lockClock.textContent = clockText(remaining); };
-      drawBars(); drawClock();
-      K.focus(h);
-      say("Screen locked. The block clock keeps running.");
-    }
-    function unlock() {
-      breakTick = null; lockClock = null; lastInput = Date.now();
-      drawItem(true);
-      if (warnPending) { warnPending = false; timeWarning(); }
+    function closeHelp(refocus) {
+      if (!helpOpen) return;
+      helpOpen = false; helpBox.hidden = true; helpBox.textContent = "";
+      content.removeAttribute("inert");
+      helpBtn.setAttribute("aria-expanded", "false"); helpBtn.classList.remove("is-active");
+      if (refocus) { K.focus(helpBtn); say("Help closed."); }
     }
     function closeAll() {
-      closeMenu(false);
-      if (notesOpen) closeNotes(true);
-      if (calcOpen) toggleCalc();
+      if (helpOpen) closeHelp(false);
       if (labOpen) toggleLabs();
     }
 
-    /* ── End Block ── */
+    function timeWarning() {
+      var t = CONFIG.warnMs >= 60000 ? plural(Math.round(CONFIG.warnMs / 60000), "minute") : plural(Math.round(CONFIG.warnMs / 1000), "second");
+      dlg("Time warning", el("p", null, "Less than " + t + " remain in this session. When the time runs out the session closes and your answers are kept."), [{ label: "Return to the exam", kind: "primary", autofocus: true }], "red");
+      say("Warning: less than " + t + " remain in this session.");
+    }
+
+    /* ── End ── */
     function openEnd() {
-      if (state !== "item") return;
-      saveNoteIfOpen(); flush();
-      var open = unanswered(), m;
-      if (open) m = dlg("Warning - This block is incomplete!", el("div", null, el("p", null, "Number of unanswered items in this block: " + open), el("p", null, "If you end this block you will not be able to return.")),
-        [{ label: "End Block", value: "end", kind: "primary" }, { label: "Remain in Block", value: null, kind: "secondary", autofocus: true }], "red");
-      else m = dlg("Warning - You are about to end the block.", el("p", null, "If you end this block you will not be able to return."),
-        [{ label: "End Block", value: "end", kind: "primary" }, { label: "Remain in Block", value: null, kind: "secondary", autofocus: true }], "blue");
-      m.then(function (v) { if (v === "end") endNow(false); });
+      if (state !== "review") return;
+      flush();
+      var open = unansweredList().length, k = x.blockIndex + 1, last = x.blockIndex >= x.blocks.length - 1;
+      dlg(last && x.blocks.length === 1 ? "End the exam?" : "End session " + k + "?", el("div", null,
+        el("p", null, open ? el("strong", null, (open === 1 ? "1 question has" : open + " questions have") + " no answer.") : "Every question in this session has an answer."),
+        el("p", null, last ? "If you end now, the exam is finished and scored. You cannot reopen this session." : "If you end now, session " + k + " is closed. You cannot reopen it or change its answers.")),
+        [{ label: last ? "End the exam" : "End session " + k, value: "end", kind: "primary" }, { label: "Go back", value: null, kind: "secondary", autofocus: true }], open ? "red" : "navy")
+        .then(function (v) { if (v === "end") endNow(false); });
     }
     function endNow(auto) {
-      if (ended || (state !== "item" && state !== "locked")) return;
-      saveNoteIfOpen(); flush(); closeModals(); closeAll();
-      breakTick = null;
+      if (ended || !timed()) return;
+      flush(); closeModals(); closeAll();
+      liveTick = null; rv = null; cur = null;
       var doneIdx = x.blockIndex;
       var r = K.track(S.nextBlock(sid));
-      if (!r.ok && r.persisted !== false) { ui.toast(r.message || "The block could not be closed.", { kind: "warning" }); return; }
+      if (!r.ok && r.persisted !== false) { ui.toast(r.message || "The session could not be closed.", { kind: "warning" }); return; }
       if (!r.done) {
         var fresh = S.getSession(sid);
         K.track(S.setBreak(sid, true));
         x = ses.exam = fresh.exam; x.onBreak = true;
-        pos = fresh.position; limit = fresh.timer.limitMs; remaining = fresh.timer.remainingMs; warned5 = remaining <= 300000;
-        timedOutBlock = auto ? doneIdx + 1 : 0;
-        drawEnded(true);
+        pos = fresh.position; remaining = fresh.timer.remainingMs; warned = remaining <= CONFIG.warnMs; warnPending = false;
+        timedOut = auto ? doneIdx + 1 : 0;
+        drawBetween(true);
         return;
       }
       ses.items = items;
       var f = K.track(S.finishSession(sid));
-      if (!f.ok && !f.results) { ui.toast(f.message || "The simulation could not be finished. Try again.", { kind: "error" }); return; }
+      if (!f.ok && !f.results) { ui.toast(f.message || "The exam could not be finished. Try again.", { kind: "error" }); return; }
       ended = true;
-      if (auto) ui.toast("Time ran out for the last block. Your answers were saved.", { kind: "info", timeout: 8000 });
+      if (auto) ui.toast("Time ran out for the last session. Your answers were saved.", { kind: "info", timeout: 8000 });
       ctx.go("/results/" + sid, { replace: true });
     }
 
-    /* ── between blocks ── */
-    function tables() {
-      var nextB = blk();
-      return el("div.tbs-btables", null,
-        el("section", null, el("h2.tbs-th", null, "Break Time Information"), infoTable([["Length of Next Block:", minSec(remaining < nextB.limitMs ? remaining : nextB.limitMs)], ["Break Time Remaining:", el("span.tbs-live-break", null, minSec(breakLeft))]])),
-        el("section", null, el("h2.tbs-th", null, "Total Time Information"), infoTable([["Time Remaining:", el("span.tbs-live-day", null, minSec(dayLeft()))], ["Elapsed Time:", el("span.tbs-live-used", null, minSec(dayUsed()))], ["Total Time:", minSec(dayTotal())]])),
-        el("section", null, el("h2.tbs-th", null, "Exam Overview"), overviewTable()));
+    /* ── between sessions ── */
+    function nextFacts() {
+      var b = blk();
+      return "Session " + (x.blockIndex + 1) + " has " + plural(b.end - b.start, "question") + " and " + spoken(remaining) + ". Its clock starts when you press Start.";
     }
-    function liveTables(box) {
-      var a = box.querySelector(".tbs-live-break"), b = box.querySelector(".tbs-live-day"), c = box.querySelector(".tbs-live-used");
-      if (a) a.textContent = minSec(breakLeft) + (over ? " (over by " + clockText(over) + ")" : "");
-      if (b) b.textContent = minSec(dayLeft());
-      if (c) c.textContent = minSec(dayUsed());
-    }
-    function drawEnded(moveFocus) {
-      state = "ended"; shell.dataset.state = "ended";
-      var k = x.blockIndex, h = el("h1.tbs-break__h", { tabindex: "-1", "data-tbq-focus": "" }, "You have ended the block");
-      var cd = el("strong"), startB = el("button.tbs-pbtn.tbs-pbtn--blue", { type: "button", onclick: startNext }, "Start Next Block");
-      var breakB = el("button.tbs-pbtn.tbs-pbtn--amber", { type: "button", onclick: takeBreak }, "Take a Break");
-      autoAt = Date.now() + CONFIG.autoBreakMs;
-      var box = el("div.tbs-panel.tbs-break", null, h,
-        timedOutBlock ? el("p.tbs-break__note", null, "Time ran out for block " + timedOutBlock + ". The answers on screen were saved.") : null,
-        el("div.tbs-break__btns", null, startB, breakB),
-        el("p.tbs-break__auto", { role: "timer" }, "If you do not make a selection in ", cd, " the system will start a break."),
-        tables());
-      content.textContent = ""; content.appendChild(box);
-      breakTick = function () { var s = Math.max(0, Math.ceil((autoAt - Date.now()) / 1000)); cd.textContent = s + (s === 1 ? " second," : " seconds,"); liveTables(box); };
-      drawBars(); drawClock(); content.scrollTop = 0;
-      if (moveFocus) { K.focus(h); say("You have ended block " + k + ". Start the next block or take a break. A break starts by itself in 30 seconds."); }
+    function drawBetween(moveFocus) {
+      setState("between"); liveTick = null;
+      var k = x.blockIndex, canBreak = !breakUsedUp && breakLeft > 1000;
+      var h = el("h1.tbs-break__h", { tabindex: "-1", "data-tbq-focus": "" }, "Session " + k + " is closed");
+      panel(".tbs-break", [el("p.tbs-brandline", null, BRAND), h,
+        timedOut ? el("p.tbs-break__note", null, "Time ran out for session " + timedOut + ". Your answers were saved.") : null,
+        breakUsedUp ? el("p.tbs-break__note", null, "Your break time is used up.") : null,
+        el("p", null, "You cannot go back to session " + k + ". " + nextFacts()),
+        canBreak ? el("p", null, "You may take one optional break first, of any length up to " + spoken(breakLeft) + ".") : null,
+        el("div.tbs-break__btns", null,
+          el("button.tbs-rbtn.tbs-rbtn--lg", { type: "button", onclick: startNext }, "Start session " + (k + 1)),
+          canBreak ? el("button.tbs-rbtn.tbs-rbtn--lg.tbs-rbtn--gold", { type: "button", onclick: takeBreak }, "Take a break") : null)]);
+      drawBars(); drawClock();
+      if (moveFocus) { K.focus(h); say("Session " + k + " is closed. Start session " + (k + 1) + (canBreak ? " or take a break." : ".")); }
     }
     function takeBreak() {
-      if (state !== "ended" && state !== "break") return;
-      autoAt = 0;
-      state = "break"; shell.dataset.state = "break";
-      var big = el("p.tbs-break__big", { role: "timer", "aria-live": "off" }), h = el("h1.tbs-break__h", { tabindex: "-1", "data-tbq-focus": "" }, "Break");
-      var box = el("div.tbs-panel.tbs-break", null, h,
+      if (state !== "between" && state !== "break") return;
+      setState("break");
+      lastT = Date.now();
+      var k = x.blockIndex, big = el("p.tbs-break__big", { role: "timer", "aria-live": "off" }), h = el("h1.tbs-break__h", { tabindex: "-1", "data-tbq-focus": "" }, "Break");
+      panel(".tbs-break", [el("p.tbs-brandline", null, BRAND), h,
         el("p", null, "Break time remaining"), big,
-        el("p.tbs-break__fine", null, "Break time is one pool for the whole simulation and counts down only while this screen is open. If you go over it, the extra time is taken from the next block."),
-        el("div.tbs-break__btns", null, el("button.tbs-pbtn.tbs-pbtn--blue", { type: "button", onclick: startNext }, "Start Next Block")),
-        tables());
-      content.textContent = ""; content.appendChild(box);
-      breakTick = function () { big.textContent = breakLeft > 0 ? clockText(breakLeft) : "0:00 (over by " + clockText(over) + ")"; big.classList.toggle("is-over", breakLeft <= 0); liveTables(box); };
-      drawBars(); drawClock(); content.scrollTop = 0;
-      K.focus(h); say("Break started. " + clockText(breakLeft) + " of break time left.");
+        el("p.tbs-break__fine", null, "The break is optional and ends when you start session " + (k + 1) + ". It counts down while this page stays open, also in a background tab. " + nextFacts()),
+        el("div.tbs-break__btns", null, el("button.tbs-rbtn.tbs-rbtn--lg", { type: "button", onclick: startNext }, "Start session " + (k + 1)))]);
+      liveTick = function () { big.textContent = clockText(breakLeft); };
+      drawBars(); drawClock();
+      flush();
+      K.focus(h); say("Break started. " + spoken(breakLeft) + " of break time left.");
+    }
+    function breakOver() {
+      if (state !== "break") return;
+      breakUsedUp = true; breakLeft = 0;
+      flush();
+      drawBetween(true);
+      say("Your break time is used up. Start session " + (x.blockIndex + 1) + " when you are ready.");
     }
     function startNext() {
-      if (state !== "ended" && state !== "break") return;
-      autoAt = 0; breakTick = null;
+      if (state !== "between" && state !== "break") return;
+      liveTick = null;
       K.track(S.setBreak(sid, false)); x.onBreak = false;
-      var cut = 0;
-      if (over > 0) { cut = Math.min(over, remaining - 1000); remaining = Math.max(1000, remaining - over); over = 0; warned5 = remaining <= 300000; }
-      flush(); lastT = Date.now(); lastInput = Date.now();
-      timedOutBlock = 0;
+      timedOut = 0; rv = null;
+      setState("item");
+      lastT = Date.now();
+      flush();
       drawItem(true);
-      say("Block " + (x.blockIndex + 1) + " started.");
-      if (cut > 0) dlg("This block has reduced time!", el("p", null, "You went over your break time. The extra " + clockText(cut) + " was taken from this block: you have " + clockText(remaining) + " for this block."),
-        [{ label: "Return to Exam", kind: "primary", autofocus: true }], "red");
-      timeWarn.hidden = cut <= 0;
+      say("Session " + (x.blockIndex + 1) + " started. Question 1 of " + count() + ". Time remaining: " + spoken(remaining) + ".");
     }
 
     /* ── keyboard ── */
     var LET = "abcdefgh", map = {};
     LET.split("").forEach(function (L, i) {
-      map[L] = function () {
-        if (state !== "item" || !cur || menuOpen) return false;
+      map[L] = function (e) {
+        if (state !== "item" || !cur || helpOpen) return false;
         var c = cur.rows[i];
         if (!c) return false;
+        if (e && e.shiftKey) { strike(c.id); return; }
         select(c.id); K.focus(c.input);
-        try { c.row.scrollIntoView({ block: "nearest" }); } catch (e) { /* old browser */ }
+        try { c.row.scrollIntoView({ block: "nearest" }); } catch (err) { /* old browser */ }
       };
     });
-    map.PageDown = function () { if (state === "item" && cur && cur.passage && cur.passage.contains(doc.activeElement)) return false; content.scrollBy(0, content.clientHeight * 0.85); };
-    map.PageUp = function () { if (state === "item" && cur && cur.passage && cur.passage.contains(doc.activeElement)) return false; content.scrollBy(0, -content.clientHeight * 0.85); };
+    map.PageDown = function () { (helpOpen ? helpBox : content).scrollBy(0, content.clientHeight * 0.85); };
+    map.PageUp = function () { (helpOpen ? helpBox : content).scrollBy(0, -content.clientHeight * 0.85); };
     cleanups.push(ui.onKey(map));
     function onEsc(e) {
       if (e.key !== "Escape" && e.key !== "Esc") return;
       if (K.modalOpen()) return;
-      if (menuOpen) { e.preventDefault(); closeMenu(true); return; }
-      var inPop = popStack.filter(function (p) { return !p.hidden && p.contains(doc.activeElement); })[0];
-      var target = inPop || (labOpen && labs.contains(doc.activeElement) ? labs : null) || popStack.filter(function (p) { return !p.hidden; }).slice(-1)[0] || (labOpen ? labs : null);
-      if (!target) return;
-      e.preventDefault();
-      if (target === notesBox) closeNotes(true); else if (target === calcBox) toggleCalc(); else if (target === labs) toggleLabs();
+      if (helpOpen) { e.preventDefault(); closeHelp(true); }
+      else if (labOpen) { e.preventDefault(); toggleLabs(); }
     }
     doc.addEventListener("keydown", onEsc);
     cleanups.push(function () { doc.removeEventListener("keydown", onEsc); });
 
     /* ── leaving ── */
     ctx.beforeLeave = function () {
-      if (ended) return true;
-      saveNoteIfOpen(); flush(); closeModals(); closeMenu(false);
+      if (ended || state === "intro") return true;
+      flush(); closeModals(); closeAll();
       holdClock++;
       var release = function (v) { holdClock = Math.max(0, holdClock - 1); lastT = Date.now(); return v; };
-      return ui.confirm("Your answers and the time left are saved on this device. You can continue this simulation later from Home. The block clock does not run while you are away.", { title: "Leave this simulation?", okLabel: "Leave", cancelLabel: "Stay", focusCancel: true })
+      return ui.confirm("Your answers and the time left are saved on this device. You can continue this exam later from Home. The session clock does not run while you are away.", { title: "Leave this exam?", okLabel: "Leave", cancelLabel: "Stay", focusCancel: true })
         .then(release, function () { release(); return true; });
     };
 
     /* ── first paint ── */
     try { K.loadLabs().catch(function () { /* fetched again when the panel opens */ }); } catch (e) { /* no fetch */ }
-    var b0 = blk();
+    var b0 = blk(), fresh0 = !elapsed && x.blockIndex === 0 && !x.onBreak && !ses.qids.some(function (id) { return seen(id); });
     if (pos < b0.start || pos >= b0.end) pos = b0.start;
-    if (x.onBreak) { state = "break"; takeBreak(); }
+    if (x.onBreak) {
+      // between sessions: the break has started once some of its allowance is gone
+      if (breakLeft <= 0 && x.breakTotalMs > 0) breakUsedUp = true;
+      if (breakLeft > 0 && breakLeft < (x.breakTotalMs || 0)) { setState("between"); takeBreak(); } else drawBetween(false);
+    } else if (fresh0) drawIntro(0);
     else drawItem(false);
     if (state === "item" && remaining <= 0) setTimeout(function () { if (ctx.isCurrent()) endNow(true); }, 0);
 
