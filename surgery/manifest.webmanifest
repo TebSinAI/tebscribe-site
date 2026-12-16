@@ -1,0 +1,24 @@
+{
+  "name": "ABSITE Practice by TebScribe",
+  "short_name": "ABSITE Practice",
+  "description": "Free ABSITE practice questions for general surgery residents. Exam-style timing, an explanation for every choice, weak-subject drills and memory aids. Works offline. No ads.",
+  "id": "/surgery/",
+  "start_url": "/surgery/?utm_source=pwa&utm_medium=homescreen#/home",
+  "scope": "/surgery/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B1B33",
+  "theme_color": "#0B1B33",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "medical"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Start a test", "short_name": "New test", "url": "/surgery/?utm_source=pwa&utm_medium=shortcut#/test", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "My results", "short_name": "Results", "url": "/surgery/?utm_source=pwa&utm_medium=shortcut#/stats", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
