@@ -14,7 +14,7 @@
       { "id": "B", "text": "Monopolar blend mode with two return pads, one on each shoulder" },
       { "id": "C", "text": "Monopolar coagulation mode with the return pad on the left upper back" },
       { "id": "D", "text": "Monopolar coagulation mode in long, continuous activations" },
-      { "id": "E", "text": "Monopolar spray coagulation at high power to shorten activation time" }
+      { "id": "E", "text": "Argon beam coagulation at high power to shorten activation time" }
     ],
     "answer": "A",
     "explanation": {
@@ -24,7 +24,7 @@
         "B": "Return pads on the shoulders pull the current path from the neck straight across the upper chest and the generator pocket. More pads do not reduce interference; where the pad sits matters, and it should direct current away from the device.",
         "C": "A pad on the left upper back places the generator and leads between the active electrode and the pad. If monopolar energy must be used, the pad is positioned so that the current path does not cross the device, and coagulation mode has a higher voltage than cut mode.",
         "D": "Long activations give prolonged oversensing, which in a pacemaker-dependent patient means prolonged inhibition of pacing. When monopolar energy is unavoidable, it is used in short bursts of a few seconds with pauses, at the lowest effective power.",
-        "E": "Spray (fulguration) mode has the highest peak voltage of any monopolar setting and generates the most electromagnetic interference. High power increases the risk further rather than reducing it."
+        "E": "Argon beam coagulation is a monopolar modality: current travels through the ionized gas to the tissue and then through the patient to the dispersive pad, at the high voltage of a spray (fulguration) waveform. It generates as much interference as any monopolar setting, and high power increases it."
       },
       "pearl": "Bipolar keeps the whole circuit between the tips of the forceps; monopolar makes the patient part of the circuit.",
       "highYield": [
@@ -53,7 +53,7 @@
     "topic": "Capacitive coupling in laparoscopy",
     "difficulty": 3,
     "tags": ["electrosurgery", "capacitive-coupling", "bowel-injury"],
-    "stem": "A 58-year-old woman has fever, tachycardia and diffuse abdominal tenderness 2 days after an uneventful laparoscopic cholecystectomy. At re-exploration there is a 6-mm full-thickness thermal injury of a loop of ileum in the right lower quadrant, far from the operative field. Review of the recorded video shows that this loop was never in view and rested against the shaft of the right lateral 5-mm port. Through that port the surgeon had used a monopolar hook in coagulation mode at a high power setting and had repeatedly activated it before the tip touched tissue. The port was a metal cannula held in the abdominal wall by a threaded plastic anchoring sleeve. The hook's insulation is tested after the case and is intact along its full length, and the hook was never activated near another instrument or the laparoscope.",
+    "stem": "A 58-year-old woman has fever, tachycardia and diffuse abdominal tenderness 3 days after an uneventful laparoscopic cholecystectomy. At re-exploration there is a 6-mm full-thickness thermal injury of a loop of ileum in the right lower quadrant, far from the operative field. Review of the recorded video shows that this loop was never in view and rested against the shaft of the right lateral 5-mm port. Through that port the surgeon had used a monopolar hook in coagulation mode at a high power setting and had repeatedly activated it before the tip touched tissue. The port was a metal cannula held in the abdominal wall by a threaded plastic anchoring sleeve. The hook's insulation is tested after the case and is intact along its full length, and the hook was never activated near another instrument or the laparoscope.",
     "lead": "Which of the following best explains the bowel injury?",
     "choices": [
       { "id": "A", "text": "Arcing of current through a break in the instrument insulation" },
@@ -79,13 +79,13 @@
         "An all-metal cannula dissipates the charge through the abdominal wall; an all-plastic system stores little because there is no second conductor",
         "Direct coupling: the active electrode touches another metal instrument, clip or the laparoscope",
         "Insulation failure: often on the shaft outside the field of view; small defects give the highest current density",
-        "Thermal bowel injuries usually present late, 2-7 days after the operation, with peritonitis"
+        "Thermal bowel injuries are often unrecognized at operation and present several days later with peritonitis"
       ],
       "mnemonic": {
         "type": "image",
         "source": "original",
-        "text": "A metal pipe in a plastic collar is a battery pointed at the bowel",
-        "meaning": "Picture the metal cannula charging up like a battery each time the hook fires. Wrapped in a plastic collar it cannot leak that charge into the abdominal wall, so it empties into whatever loop of bowel leans on it."
+        "text": "A metal pipe in a plastic collar: charged, with nowhere to ground",
+        "meaning": "Picture the metal cannula picking up charge each time the hook fires. Wrapped in a plastic collar it cannot leak that charge into the abdominal wall, so it empties into whatever loop of bowel leans on it."
       }
     },
     "refs": ["Review: stray energy injuries in laparoscopy (capacitive coupling, direct coupling, insulation failure)"],
@@ -157,7 +157,7 @@
     "answer": "E",
     "explanation": {
       "summary": "Tests the immediate response to an airway fire and the fire triad (oxidizer, ignition source, fuel) that the surgical team controls.",
-      "correct": "An airway fire is a blowtorch: oxygen-enriched gas flowing through a burning plastic tube. The first two actions, done together, are to pull the tube out and to stop all gas flow by disconnecting the circuit, which removes both the fuel and the oxidizer. Saline is then poured into the airway, burning fragments are removed, the patient is ventilated by mask and reintubated, and the airway is examined with a bronchoscope for burns and retained tube fragments.",
+      "correct": "An airway fire is a blowtorch: oxygen-enriched gas flowing through a burning plastic tube. The first two actions, done together, are to pull the tube out and to stop all gas flow by disconnecting the circuit, which removes both the fuel and the oxidizer. Saline is then poured into the airway, burning fragments are removed, the patient is ventilated by mask and the airway is re-established (by reintubation or through the tracheal opening), and the airway is examined with a bronchoscope for burns and retained tube fragments.",
       "distractors": {
         "A": "A tube left in place keeps burning and melts onto the airway mucosa, deepening the injury, even if gas flow has stopped. The tube is the fuel and must come out.",
         "B": "Continued ventilation with oxygen feeds the fire and blows flame and toxic combustion products into the distal airway. Ventilation resumes only after the fire is out and the tube has been removed.",
@@ -167,7 +167,7 @@
       "pearl": "Airway fire: tube out and gas off at the same moment, then saline in, then mask and reintubate.",
       "highYield": [
         "Fire triad: oxidizer (oxygen, nitrous oxide), ignition source (electrosurgery, laser, fiberoptic light cord), fuel (tube, drapes, alcohol prep, hair, bowel gas)",
-        "Enter the trachea with a scalpel or scissors, not electrosurgery, and lower the inspired oxygen to the minimum tolerated (ideally 0.3 or less) first",
+        "Enter the trachea with a scalpel or scissors, not electrosurgery, and first lower the inspired oxygen to the minimum the patient tolerates",
         "Highest-risk cases: head, neck and upper chest procedures with open oxygen delivery under sedation",
         "Let alcohol-based skin prep dry completely, with no pooling, before draping",
         "After an airway fire: saline into the airway, mask ventilate, reintubate, then bronchoscopy to assess injury",
@@ -260,7 +260,7 @@
       "highYield": [
         "Carbon dioxide laser: 10,600 nm, absorbed by water, penetration about 0.1 mm; precise superficial vaporization",
         "Neodymium-doped yttrium aluminum garnet laser: 1,064 nm, poorly absorbed by water, penetrates several millimeters; deep coagulation",
-        "Argon and potassium titanyl phosphate lasers (green light) are absorbed by hemoglobin and melanin",
+        "Argon and potassium titanyl phosphate lasers (blue-green and green light) are absorbed by hemoglobin and melanin",
         "Eyewear must be specific to the wavelength and optical density of the laser in use; the patient's eyes are protected too",
         "Laser plume from condylomata can carry viable human papillomavirus DNA: use a smoke evacuator and fitted masks",
         "Airway laser cases: laser-resistant tube, cuff filled with saline, lowest inspired oxygen tolerated, no nitrous oxide"
@@ -304,7 +304,7 @@
       },
       "pearl": "Too tall bleeds and leaks; too short crushes and tears. Match the cartridge to the tissue, not to what is on the table.",
       "highYield": [
-        "Closed staple height is chosen for tissue thickness: roughly 1.0 mm for vessels and thin tissue, 1.5 mm for normal bowel, 2.0 mm for thick tissue such as stomach",
+        "Closed staple height is chosen for tissue thickness: roughly 1.0 mm for vessels and thin tissue, 1.5 mm for normal bowel, 2.0 mm for thick tissue such as stomach (exact values vary by manufacturer)",
         "Staple too tall for the tissue: poor compression, staple line bleeding, possible leak",
         "Staple too short for the tissue: crush injury, ischemia, incomplete staple formation, staple line disruption",
         "A properly formed staple is B shaped, which preserves perfusion of the cut edge",
@@ -387,7 +387,7 @@
     "answer": "A",
     "explanation": {
       "summary": "Tests the principles of surgical drainage: closed suction for dead space, exit through a separate stab incision, and removal guided by output.",
-      "correct": "Under large flaps the goal is to collapse the dead space so the flaps adhere to the chest wall, and only active suction does that. A closed system keeps the tract sealed from the outside, so bacteria cannot track inward as they do along an open drain. Bringing the drain out through a separate stab incision in dependent, healthy skin keeps a foreign body out of the healing wound, which lowers the risk of wound infection and dehiscence. The drain is removed when output falls to a low daily volume, commonly below about 30 mL in 24 hours.",
+      "correct": "Under large flaps the goal is to collapse the dead space so the flaps adhere to the chest wall, and only active suction does that. A closed system keeps the tract sealed from the outside, so bacteria cannot track inward as they do along an open drain. Bringing the drain out through a separate stab incision in dependent, healthy skin keeps a foreign body out of the healing wound, which lowers the risk of wound infection and dehiscence. The drain is removed when output falls to a low daily volume, commonly about 30 mL in 24 hours, although the threshold varies between surgeons.",
       "distractors": {
         "B": "The type of drain is right but the exit site is wrong. A drain passing through the incision holds part of the wound open, contaminates it and increases wound infection and breakdown.",
         "C": "An open passive drain relies on gravity and capillary action, cannot collapse a large dead space, and is a two-way street that lets skin bacteria travel into the wound. It suits a small contaminated cavity such as a drained abscess.",
@@ -398,7 +398,7 @@
       "highYield": [
         "Closed-suction drains collapse dead space and have a lower rate of retrograde infection than open passive drains",
         "Bring drains out through a separate stab incision, never through the wound",
-        "Remove a flap drain when output is low (commonly below about 30 mL per day); infection risk rises the longer a drain stays",
+        "Remove a flap drain when output is low (commonly about 30 mL per day; thresholds vary); infection risk rises the longer a drain stays",
         "Drains do not prevent anastomotic leak; routine drainage after uncomplicated colectomy, appendectomy or cholecystectomy has no proven benefit",
         "Sump drains are vented for continuous suction of high-volume output such as fistula effluent",
         "A drain is not a substitute for hemostasis and may fail to show bleeding if it clots"
@@ -452,7 +452,7 @@
       "mnemonic": {
         "type": "phrase",
         "source": "original",
-        "text": "Tube at your toes, detector on the nose",
+        "text": "Tube far below, detector close above",
         "meaning": "Keep the x-ray tube low, under the table and far from the patient, and bring the detector down until it almost touches the patient. That geometry lowers both the patient's skin dose and the scatter reaching the team."
       }
     },
@@ -525,7 +525,7 @@
     "answer": "C",
     "explanation": {
       "summary": "Tests the treatment of a severe contrast reaction and the rescue drug for anaphylaxis that does not respond to epinephrine in a patient taking a beta blocker.",
-      "correct": "Epinephrine reverses anaphylaxis largely through beta receptors (bronchodilation, inotropy, stabilization of mast cells), and metoprolol blocks them. The clues are hypotension and bronchospasm that persist after two correct intramuscular doses, with a heart rate that stays near 60/min when it should be fast. Glucagon activates adenylate cyclase through its own receptor, raising cyclic AMP in the heart and bronchial smooth muscle without using the beta receptor, so it works despite the blockade. It is given intravenously as a slow bolus followed by an infusion, with the airway protected because it commonly causes vomiting, while fluids and intravenous epinephrine are continued.",
+      "correct": "Much of the benefit of epinephrine in anaphylaxis comes through beta receptors (bronchodilation, inotropy, chronotropy, reduced mediator release from mast cells), and metoprolol blocks them, leaving mainly its alpha effect. The clues are hypotension and bronchospasm that persist after two correct intramuscular doses, with a heart rate that stays near 60/min when it should be fast. Glucagon activates adenylate cyclase through its own receptor, raising cyclic AMP in the heart and bronchial smooth muscle without using the beta receptor, so it works despite the blockade. It is given intravenously as a slow bolus followed by an infusion, with the airway protected because it commonly causes vomiting, while fluids and intravenous epinephrine are continued.",
       "distractors": {
         "A": "Atropine treats vagally mediated bradycardia with hypotension, the vasovagal reaction that is the main mimic of anaphylaxis in the scanner. Urticaria, angioedema and wheezing mark this as anaphylaxis, and atropine does not reverse vasodilation or bronchospasm.",
         "B": "An H1 antihistamine relieves itching and hives but has no effect on hypotension or airway obstruction and acts slowly. It is an adjunct after the patient is stable and must never delay or replace epinephrine.",
@@ -562,7 +562,7 @@
     "stem": "A 61-year-old woman is undergoing laparoscopic repair of a large paraesophageal hernia with insufflation at 15 mm Hg. Seventy minutes into the operation, while the hernia sac is being dissected out of the posterior mediastinum, the anesthesiologist reports that peak airway pressure has risen from 22 to 36 cm H2O, end-tidal carbon dioxide from 38 to 52 mm Hg, and oxygen saturation has fallen from 99% to 93% on an inspired oxygen fraction of 0.5. Blood pressure is 118/70 mm Hg and pulse is 88/min, both unchanged. Breath sounds are diminished on the left. Fiberoptic examination shows the tip of the endotracheal tube 3 cm above the carina. On the monitor the left hemidiaphragm billows downward into the operative field, and a small tear in the left parietal pleura is visible.",
     "lead": "Which of the following is the most appropriate next step?",
     "choices": [
-      { "id": "A", "text": "Apply positive end-expiratory pressure, raise minute ventilation and lower insufflation pressure" },
+      { "id": "A", "text": "Add positive end-expiratory pressure and lower the insufflation pressure" },
       { "id": "B", "text": "Convert to an upper midline laparotomy and complete the repair open" },
       { "id": "C", "text": "Insert a left tube thoracostomy in the fifth intercostal space" },
       { "id": "D", "text": "Perform needle decompression of the left chest in the second intercostal space" },
@@ -602,45 +602,45 @@
     "step": "absite",
     "system": "periop",
     "discipline": "applied-science",
-    "topic": "Hemodynamic effects of pneumoperitoneum in heart failure",
+    "topic": "End-tidal to arterial carbon dioxide gradient during laparoscopy in emphysema",
     "difficulty": 3,
-    "tags": ["pneumoperitoneum", "physiology", "heart-failure"],
-    "stem": "A 72-year-old man with ischemic cardiomyopathy and a left ventricular ejection fraction of 25% requires laparoscopic cholecystectomy for acute cholecystitis that has not improved with antibiotics. After induction of general anesthesia, an arterial line and a minimally invasive cardiac output monitor are placed and baseline values are recorded with the patient supine. The abdomen is then insufflated with carbon dioxide to 15 mm Hg and the table is placed in steep reverse Trendelenburg position. Ventilator settings are not changed. Measurements are repeated 10 minutes later.",
-    "lead": "Compared with baseline, which of the following sets of changes is most likely?",
+    "tags": ["pneumoperitoneum", "capnography", "dead-space"],
+    "stem": "A 69-year-old man with severe emphysema (forced expiratory volume in 1 second 35% of predicted) is undergoing laparoscopic right colectomy for adenocarcinoma. Ninety minutes after insufflation with carbon dioxide to 14 mm Hg, end-tidal carbon dioxide is 39 mm Hg, as it has been throughout, and the capnogram shows a slowly rising expiratory plateau that returns to zero with each inspiration. Pulse is 82/min, blood pressure is 128/74 mm Hg, temperature is 36.4 C, and oxygen saturation is 97% on an inspired oxygen fraction of 0.5. Peak airway pressure is unchanged since insufflation, breath sounds are present on both sides, and there is no muscle rigidity. An arterial blood gas shows pH 7.23, PCO2 64 mm Hg and PO2 142 mm Hg.",
+    "lead": "Which of the following best explains the difference between the end-tidal and arterial carbon dioxide values?",
     "choices": [
-      { "id": "A", "text": "Cardiac output decreased; systemic vascular resistance decreased; lung compliance decreased" },
-      { "id": "B", "text": "Cardiac output decreased; systemic vascular resistance increased; lung compliance decreased" },
-      { "id": "C", "text": "Cardiac output decreased; systemic vascular resistance increased; lung compliance increased" },
-      { "id": "D", "text": "Cardiac output increased; systemic vascular resistance decreased; lung compliance increased" },
-      { "id": "E", "text": "Cardiac output increased; systemic vascular resistance increased; lung compliance decreased" }
+      { "id": "A", "text": "Carbon dioxide embolism in the pulmonary arteries" },
+      { "id": "B", "text": "Increased alveolar dead space in diseased lung" },
+      { "id": "C", "text": "Malignant hyperthermia with excess carbon dioxide production" },
+      { "id": "D", "text": "Rebreathing from exhausted carbon dioxide absorbent" },
+      { "id": "E", "text": "Right mainstem migration of the endotracheal tube" }
     ],
     "answer": "B",
     "explanation": {
-      "summary": "Tests the cardiovascular and respiratory physiology of carbon dioxide pneumoperitoneum and why it is poorly tolerated by a failing ventricle.",
-      "correct": "At 15 mm Hg the pneumoperitoneum compresses the inferior vena cava and the splanchnic bed, and the head-up position pools blood in the legs, so venous return falls. At the same time systemic vascular resistance rises, from compression of the aorta and abdominal vessels and from release of vasopressin and catecholamines, with a further sympathetic push from absorbed carbon dioxide. Mean arterial pressure usually rises even though flow falls. A healthy heart tolerates less preload and more afterload; a ventricle with an ejection fraction of 25% cannot, and cardiac output drops further. The raised diaphragm stiffens the respiratory system, so compliance and functional residual capacity fall and peak airway pressure rises.",
+      "summary": "Tests why end-tidal carbon dioxide underestimates the arterial value during laparoscopy in a patient with obstructive lung disease, and what that means for monitoring.",
+      "correct": "End-tidal gas is a mixture from all ventilated alveoli. Units that receive air but little blood exhale gas containing almost no carbon dioxide and dilute the sample, so the end-tidal value falls below the arterial value by an amount that reflects alveolar dead space. In a healthy anesthetized patient the difference is only a few mm Hg. Emphysema destroys capillary bed and empties lung units unevenly (the sloping plateau), and pneumoperitoneum with positive-pressure ventilation worsens the mismatch, while carbon dioxide absorbed from the peritoneum adds a load he cannot clear. The monitor therefore looks normal while he develops a respiratory acidosis. Such patients need an arterial line and serial blood gases, ventilation adjusted to the arterial value, and a lower insufflation pressure or desufflation if the acidosis cannot be controlled.",
       "distractors": {
-        "A": "The fall in cardiac output and compliance is right, but resistance rises rather than falls. A drop in all three would suggest vasodilatory collapse, as in anaphylaxis, not the response to insufflation.",
-        "C": "The hemodynamic changes are right, but upward displacement of the diaphragm reduces compliance by a third or more at this pressure. Compliance does not increase.",
-        "D": "This is the reverse of the expected pattern on every count. It resembles desufflation at the end of the operation, when afterload falls and the lungs re-expand.",
-        "E": "A modest rise in cardiac output can occur at low insufflation pressures in a well-filled patient, as blood is squeezed out of the splanchnic bed. At 15 mm Hg in the head-up position, and with a failing ventricle facing higher afterload, output falls."
+        "A": "Gas embolism also creates dead space, but it is sudden: end-tidal carbon dioxide drops abruptly with hypotension and hypoxemia, usually at initial insufflation. A steady tracing with stable hemodynamics for 90 minutes does not fit.",
+        "C": "Malignant hyperthermia raises both the arterial and the end-tidal value, and the end-tidal rise is its earliest sign. Tachycardia, rigidity and a climbing temperature would follow; none is present.",
+        "D": "Exhausted absorbent lets exhaled carbon dioxide be rebreathed, so the capnogram does not return to zero during inspiration and the end-tidal value rises along with the arterial one. It does not open a gap between them.",
+        "E": "Pneumoperitoneum can push the carina up onto the tube, giving one-lung ventilation with high airway pressure, absent breath sounds on the left and a fall in oxygenation. Airway pressure, breath sounds and oxygenation are unchanged here."
       },
-      "pearl": "Pneumoperitoneum means less preload, more afterload and stiffer lungs; blood pressure can look reassuring while cardiac output falls.",
+      "pearl": "In severe obstructive lung disease the capnograph reads low during laparoscopy: trust the arterial blood gas, not the end-tidal number.",
       "highYield": [
-        "Pneumoperitoneum at 15 mm Hg: venous return and cardiac output fall, systemic vascular resistance and mean arterial pressure rise",
-        "Reverse Trendelenburg lowers venous return further; Trendelenburg raises filling but worsens lung mechanics",
-        "Respiratory effects: lower compliance and functional residual capacity, higher peak airway pressure, hypercarbia from absorbed carbon dioxide",
-        "Other effects: reduced renal blood flow and urine output, raised intracranial pressure, reduced splanchnic flow",
-        "Poor cardiac reserve: insufflate slowly, use the lowest workable pressure (about 8-12 mm Hg), limit head-up tilt, and desufflate if the patient deteriorates",
-        "Severe obstructive lung disease: the end-tidal value underestimates arterial carbon dioxide, so follow arterial blood gases"
+        "The arterial to end-tidal carbon dioxide difference is normally only a few mm Hg and widens as alveolar dead space increases",
+        "Severe obstructive lung disease plus laparoscopy: end-tidal underestimates arterial carbon dioxide, so place an arterial line and follow blood gases",
+        "Carbon dioxide absorbed from the peritoneum is cleared by raising minute ventilation; obstructed lungs need a long expiratory time to do so",
+        "Hypercarbic acidosis that cannot be corrected: lower the insufflation pressure, level the table, then desufflate or convert",
+        "Abrupt fall in end-tidal carbon dioxide with hypotension: gas embolism or loss of cardiac output",
+        "Hypercarbia causes sympathetic stimulation, arrhythmias, pulmonary vasoconstriction and a rise in intracranial pressure"
       ],
       "mnemonic": {
         "type": "image",
         "source": "original",
-        "text": "A tight belt on a tired heart",
-        "meaning": "Picture a belt cinched around the abdomen: it squeezes the vena cava so less blood returns, squeezes the aorta so the heart pushes against more resistance, and shoves the diaphragm up so the lungs stiffen. A weak ventricle cannot cope with all three."
+        "text": "Alveoli with no blood breathe out blanks",
+        "meaning": "Picture each alveolus handing a card to the capnograph. Alveoli that get air but no blood hand over a blank card, and the monitor averages the blanks with the real ones. The more blanks, the lower the end-tidal reading sits below the true arterial value."
       }
     },
-    "refs": ["Review: cardiopulmonary physiology of carbon dioxide pneumoperitoneum"],
+    "refs": ["Review: carbon dioxide absorption, capnography and ventilation during laparoscopy"],
     "status": "draft-ai"
   },
   {
@@ -667,7 +667,7 @@
       "distractors": {
         "A": "Tocolytic drugs are not given prophylactically for nonobstetric surgery; they are used only if preterm labor develops. Terbutaline also causes vasodilation and tachycardia and would worsen her hemodynamics.",
         "B": "Laparoscopy is safe in any trimester and is preferred to open appendectomy. Opening the abdomen does not relieve compression of the vena cava by the uterus in a supine patient.",
-        "C": "Higher intra-abdominal pressure reduces venous return and uteroplacental flow further. Pressures of 10 to 15 mm Hg are used in pregnancy, with the lowest pressure that gives adequate exposure.",
+        "C": "Higher intra-abdominal pressure reduces venous return and uteroplacental flow further. Society of American Gastrointestinal and Endoscopic Surgeons guidance accepts 10 to 15 mm Hg in pregnancy, using the lowest pressure that gives adequate exposure.",
         "E": "A vasopressor raises the measured pressure without restoring venous return and leaves the cause in place. It may be used as a bridge, but only after the uterus has been displaced."
       },
       "pearl": "A pregnant patient in the second half of gestation is never operated on flat on her back: left side down first, then everything else.",
