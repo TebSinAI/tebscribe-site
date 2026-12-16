@@ -1,9 +1,9 @@
 /*
- * TBQ.store: data layer for /IMG/practice/ (question bank, sessions, history, spaced review, analytics, plan,
+ * TBQ.store: data layer for /surgery/, ABSITE Practice (question bank, sessions, history, spaced review, analytics, plan,
  * backup). Classic script, ES2018, no dependencies, no DOM access. Everything is stored on this device only.
  *
  *   Browser:  <script src="js/store.js"></script>   then use  TBQ.store  (the default instance)
- *   Node:     const store = createRequire(import.meta.url)("../IMG/practice/js/store.js").create({storage, now, fetchJson})
+ *   Node:     const store = createRequire(import.meta.url)("../surgery/js/store.js").create({storage, now, fetchJson})
  *
  * ============================================================================================================
  * CONVENTIONS (read these first)
@@ -30,7 +30,7 @@
  *   including questions later answered right: the first attempt was wrong, or any later attempt was wrong.
  *   Label the two "Wrong on my last try" (incorrect) and "Ever answered wrong" (missed).
  * - Filter object (used by counts, stats, createSession, dueCount): every field optional,
- *     { step: "step1"|"step2ck"|"step3" (any id in taxonomy().steps), systems: [ids], disciplines: [ids], tags: [any-of], difficulty: [1,2,3],
+ *     { step: "absite" (any id in taxonomy().steps), systems: [ids], disciplines: [ids], tags: [any-of], difficulty: [1,2,3],
  *       fileId: "<file name or custom:<setId>>",
  *       areas: ["system:cardio", "discipline:pathology"] }   any-of: a question matches when its system OR its discipline
  *                                                              is listed (weakestFilter builds this)
@@ -66,7 +66,7 @@
  *     fails you get manifest:null and only custom questions). Structurally broken or duplicate-id questions
  *     are skipped and reported in errors. The promise is cached; pass {force:true} to fetch again.
  * bank() -> the same object synchronously, or null before loadBank resolved.
- * getQuestion(id) -> question object (shape in docs/usmle-practice/AUTHORING.md) or null.
+ * getQuestion(id) -> question object (shape in docs/usmle-practice/AUTHORING.md, with step "absite" and the systems / disciplines below) or null.
  * files() -> [{ id, file, title, step, count, custom:boolean }] : manifest files then custom sets. id is what
  *     createSession({fileId}) and the filter's fileId take. count is the number of questions of that file
  *     itself (a built-in file never includes imported questions; custom sets are their own entries).
@@ -74,16 +74,16 @@
  *     each a list of { id, label } (systems / disciplines / steps also carry count = questions in the loaded
  *     bank INCLUDING imported custom sets, customCount = how many of those are imported, builtInCount = the
  *     rest; say "134 + 3 imported" rather than a bare 137). Labels: cardio "Cardiovascular", ethics "Ethics, communication & patient safety", ...
- *     steps: the built-in exams (step1, step2ck, step3) plus any the manifest declares in manifest.steps
+ *     steps: the built-in exam (absite) plus any the manifest declares in manifest.steps
  *     ([{ id, label, page }]); each entry also carries page = that exam's own page relative to the app
  *     ("step-3/") or null. A step can have count 0 (no questions loaded yet): show "no questions yet".
  * examConfig(step, dayId) -> null | { step, label, blocks, blockSize, blockSeconds, breakSeconds, note, excludes,
  *     days: [{ id, label, short, tag, tagLabel, blocks, blockSize, blockSeconds, breakSeconds, items|null,
  *              count (questions of this step carrying `tag`) }], day: the chosen day | null }
  *     The exam layout from manifest.exam[step]. `days` is empty for a one-day exam. For an exam with days
- *     (Step 3) pass dayId to get that day's layout in the top-level blocks / blockSize / ... fields (an unknown
- *     id gives the first day). `excludes` is a plain sentence about what the simulation leaves out (Step 3:
- *     the CCS case simulations); show it wherever the simulation is offered.
+ *     (none in this app: the ABSITE layout has no days) pass dayId to get that day's layout in the top-level blocks / blockSize / ... fields (an unknown
+ *     id gives the first day). `excludes` is a plain sentence about what the simulation leaves out, when the
+ *     manifest gives one (the ABSITE layout gives none); show it wherever the simulation is offered.
  * modeLabel(mode, timed) -> short name of a kind of test: "Tutor", "Tutor, timed", "Timed", "Untimed, answers at the
  *     end", "Exam simulation". createSession uses it for the default label.
  * listQuestions(filter, { pool = "all", sort }) -> [qid] matching the filter and pool (pools as in createSession), in bank
@@ -284,8 +284,8 @@
  * ============================================================================================================
  * getPlan() -> null | { step, examDate: "YYYY-MM-DD"|null, daysPerWeek: 1..7, dailyGoal: n|null, createdAt,
  *     eligibilityEnd: "YYYY-MM-DD"|null, attemptsUsed: 0..4|null, timelineNotes: string (plain text, <= 1000) }
- *     The last three are the learner's own optional record of their USMLE timeline (end of the eligibility
- *     period, attempts already used for this Step, free notes). They are stored and backed up, nothing more:
+ *     The last three are an optional licensing-exam timeline (end of the eligibility period, attempts
+ *     already used, free notes) kept from the app this file was copied from; the ABSITE views do not show or set them. They are stored and backed up, nothing more:
  *     no calculation reads them. Render timelineNotes with textContent.
  * setPlan({ step, examDate, daysPerWeek, dailyGoal, eligibilityEnd, attemptsUsed, timelineNotes }) -> { ok, plan }
  *     Send only what changed; other fields keep their value. A malformed examDate / eligibilityEnd or an
@@ -799,7 +799,7 @@
         daysPerWeek: Number.isInteger(p.daysPerWeek) && p.daysPerWeek >= 1 && p.daysPerWeek <= 7 ? p.daysPerWeek : 6,
         dailyGoal: Number.isInteger(p.dailyGoal) && p.dailyGoal >= 1 && p.dailyGoal <= 500 ? p.dailyGoal : null,
         createdAt: isNum(p.createdAt) ? p.createdAt : now(),
-        // Optional "your USMLE timeline" fields: the learner's own record, never used in any calculation.
+        // Optional timeline fields (not shown in the ABSITE views): a plain record, never used in any calculation.
         eligibilityEnd: typeof p.eligibilityEnd === "string" && DAY_RE.test(p.eligibilityEnd) && parseDay(p.eligibilityEnd) ? p.eligibilityEnd : null,
         attemptsUsed: Number.isInteger(p.attemptsUsed) && p.attemptsUsed >= 0 && p.attemptsUsed <= 4 ? p.attemptsUsed : null,
         timelineNotes: typeof p.timelineNotes === "string" ? p.timelineNotes.replace(/\r\n?/g, "\n").slice(0, 1000) : ""
@@ -1251,7 +1251,7 @@
       if (requested === null) {
         if (mode === "exam") {
           requested = (Number.isInteger(opts.blocks) && opts.blocks > 0 ? Math.min(opts.blocks, ex.blocks) : ex.blocks) * ex.blockSize;
-          // a day with a published item count (Step 3 Day 1: 232 in 12 blocks) never asks for more than that
+          // a day with a published item count (a manifest day with `items`; the ABSITE has none) never asks for more than that
           if (xday && xday.items) requested = Math.min(requested, xday.items);
         }
         else requested = f.fileId || explicit ? cands.length : 20;
@@ -1260,7 +1260,7 @@
       const seed = Number.isInteger(opts.seed) ? opts.seed >>> 0 : Math.floor(random() * 4294967296) >>> 0;
       const rnd = mulberry32(seed);
       let chosen, dayInfo = null;
-      // Exam day (e.g. Step 3 Day 1): draw from the questions carrying that day's tag. When the tag has too few to
+      // Exam day (only for a manifest layout with days; the ABSITE has none): draw from the questions carrying that day's tag. When the tag has too few to
       // fill the test, the rest comes from the other questions that match (the whole step, unless filters narrow it).
       const prefer = opts.prefer === "missed" ? "missed" : null;
       const draw = (list, n) => {
@@ -1307,7 +1307,7 @@
       if (timed && mode !== "exam") s.timer.limitMs = s.timer.remainingMs = Math.round(n * set.secondsPerQuestion * mult * 1000);
       if (mode === "exam") {
         const blocks = [];
-        // Blocks of blockSize, the last one shorter. A full day form with a published item count (Step 3 Day 1:
+        // Blocks of blockSize, the last one shorter. A full day form with a published item count (for example
         // 232 in 12 blocks) instead spreads the items evenly, larger blocks first (4 x 20 + 8 x 19), as on the real
         // exam. A block within 5% of full size gets the full block time; a shorter one gets proportional time.
         const nb = Math.ceil(n / ex.blockSize), even = !!(xday && xday.items && n === xday.items && nb === ex.blocks);

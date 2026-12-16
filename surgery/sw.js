@@ -1,20 +1,22 @@
-/* sw.js — offline support for /IMG/practice/ (scope: this directory).
+/* sw.js — offline support for /surgery/, ABSITE Practice by TebScribe (scope: this directory).
  *
  * - Install: fetch index.html, read the script/stylesheet URLs it references and precache them
  *   (so the list never drifts from the page). Files that 404 are skipped, not fatal.
- *   The exam pages that index.html links to (step-1/, step-2-ck/, step-3/: any in-scope link to a
- *   sub-folder) are precached the same way, with the scripts and stylesheets they reference.
- * - Shell files and data/*.json: stale-while-revalidate (answer from cache at once, refresh in
- *   the background). First request for something not cached goes to the network.
- * - Navigations: network first (4 s limit), then the cached copy OF THAT PAGE. The app (this
- *   folder's index.html) falls back to the cached index.html; an exam page falls back to its own
- *   cached copy and to nothing else, so it is never answered with the app shell. A page that is
- *   not cached fails the normal way when offline.
+ *   Today that list is: the site scripts /tb-nav.js, /tb-consent.js, /tb-beacon.js; practice.css, exam.css, sim.css,
+ *   views.css, report.css, learn.css, guides.css; js/store.js, report.js, analytics.js, app.js, grow.js, exam.js, sim.js, views.js,
+ *   report-ui.js, learn.js, guides.js, memorize.js, feedback.js; manifest.webmanifest and the icons.
+ *   (There is no js/signup.js or js/sync.js in this app, and no exam sub-pages.)
+ * - Shell files and data/*.json (the manifest, the absite-*.json question files, labs.json and the study guides in
+ *   guides.json): stale-while-revalidate (answer from cache at once, refresh in the background). First request for
+ *   something not cached goes to the network. The page also asks for labs.json and guides.json to be stored after the
+ *   first load (CACHE_DATA below), so a first test or guide opened offline works.
+ * - Navigations: network first (4 s limit), then the cached index.html. Only the app page itself is handled.
  * - Only same-origin GET requests are touched, and only for paths inside this directory plus
  *   the three site scripts the page loads. Everything else goes straight to the network.
  *
  * Bump SHELL when shell files change in a way that should prompt open tabs with
- * "Update available". Bump DATA only if the question-file format changes incompatibly.
+ * "Update available" (and APP_VERSION in js/feedback.js with it). Bump DATA only if the question-file format
+ * changes incompatibly.
  */
 "use strict";
 var SHELL = "tbsg-shell-v1";
@@ -25,15 +27,12 @@ var SITE = { "/tb-nav.js": 1, "/tb-consent.js": 1, "/tb-beacon.js": 1 };
 
 function inScope(u) { return u.origin === SCOPE.origin && u.pathname.indexOf(SCOPE.pathname) === 0; }
 function allowed(u) { return u.origin === SCOPE.origin && (inScope(u) || SITE[u.pathname] === 1); }
-// data/config.json (the review service address) is never cached here: report.js reads it network first and keeps
+// data/config.json (the review service address; empty in this app, so reports go by email) is never cached here: report.js reads it network first and keeps
 // its own copy for offline use, so a changed address takes effect on the next load.
 function isConfig(u) { return inScope(u) && /\/data\/config\.json$/.test(u.pathname); }
 function isData(u) { return inScope(u) && /\/data\/[^/]+\.json$/.test(u.pathname) && !isConfig(u); }
 function good(r) { return r && r.ok && r.type === "basic"; }
 function isApp(u) { return u.pathname === SCOPE.pathname || u.pathname === SCOPE.pathname + "index.html"; }
-// A static page in a sub-folder of this directory ("step-3/" or "step-3/index.html"), i.e. an exam page.
-function isSubPage(u) { return inScope(u) && !isApp(u) && /^(?:[a-z0-9-]+\/)+(?:index\.html)?$/.test(u.pathname.slice(SCOPE.pathname.length)); }
-function pageKey(u) { return u.origin + u.pathname.replace(/index\.html$/, ""); }
 function assetUrls(html, base, into) {
   var m, re = /<(?:script|link)\b[^>]*?\b(?:src|href)=["']([^"']+\.(?:js|css|webmanifest|png)(?:\?[^"']*)?)["']/gi;
   while ((m = re.exec(html))) {
@@ -51,25 +50,14 @@ self.addEventListener("install", function (e) {
     fetch(INDEX, { cache: "reload" }).then(function (res) {
       if (!good(res)) throw new Error("index " + res.status);
       return res.clone().text().then(function (html) {
-        var urls = {}, pages = {}, m, link = /<a\b[^>]*?\bhref=["']([^"'#?]+)["']/gi;
+        var urls = {};
         assetUrls(html, INDEX, urls);
         // Home-screen icons named only inside the manifest
         ["icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png"].forEach(function (f) { urls[new URL(f, INDEX).href] = 1; });
-        while ((m = link.exec(html))) {
-          try { var u = new URL(m[1], INDEX); if (isSubPage(u)) pages[pageKey(u)] = 1; } catch (err) {}
-        }
         return caches.open(SHELL).then(function (c) {
-          // exam pages first: their own scripts and stylesheets join the list
-          return Promise.all(Object.keys(pages).slice(0, 12).map(function (href) {
-            return fetch(href, { cache: "reload" }).then(function (r) {
-              if (!good(r)) return;
-              return r.clone().text().then(function (t) { assetUrls(t, href, urls); return c.put(href, r); });
-            }).catch(function () {});
-          })).then(function () {
-            return Promise.all([c.put(INDEX, res)].concat(Object.keys(urls).map(function (href) {
-              return fetch(href, { cache: "reload" }).then(function (r) { if (good(r)) return c.put(href, r); }).catch(function () {});
-            })));
-          });
+          return Promise.all([c.put(INDEX, res)].concat(Object.keys(urls).map(function (href) {
+            return fetch(href, { cache: "reload" }).then(function (r) { if (good(r)) return c.put(href, r); }).catch(function () {});
+          })));
         });
       });
     })
@@ -90,7 +78,7 @@ self.addEventListener("message", function (e) {
   var d = e.data || {};
   if (d.type === "SKIP_WAITING") self.skipWaiting();
   // The first page load happens before this worker controls the page, so the page tells us
-  // which question files it already fetched and we store them for offline use.
+  // which question files it already fetched (plus labs.json and guides.json) and we store them for offline use.
   if (d.type === "CACHE_DATA" && Array.isArray(d.urls)) {
     var port = e.ports && e.ports[0];
     var jobs = d.urls.slice(0, 200).map(function (href) {
@@ -151,7 +139,6 @@ self.addEventListener("fetch", function (event) {
   if (!allowed(url)) return;
   if (req.mode === "navigate") {
     if (isApp(url)) event.respondWith(navigate(event, INDEX));
-    else if (isSubPage(url)) event.respondWith(navigate(event, pageKey(url)));
     return;
   }
   if (url.pathname === SCOPE.pathname + "sw.js" || isConfig(url)) return;

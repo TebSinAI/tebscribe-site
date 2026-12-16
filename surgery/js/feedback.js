@@ -1,45 +1,46 @@
-/* feedback.js — "Tell us what you need" (#/feedback) for /IMG/practice/, plus the small links to it from other views.
+/* feedback.js — "Tell us what you need" (#/feedback) for /surgery/ (ABSITE Practice), plus the small links to it from other views.
  * Classic deferred script, loaded after app.js, analytics.js and views.js. No dependencies. Styles: views.css (tbqf-*).
  * All text goes through textContent (ui.el). No innerHTML.
  *
  * WHAT IS SENT, AND WHEN
  * - There is no feedback server. Nothing is sent automatically.
- * - "Send by email" is a mailto: link to support@tebscribe.com with the subject "USMLE practice feedback" and a plain-text
+ * - "Send by email" is a mailto: link to support@tebscribe.com with the subject "ABSITE practice feedback" and a plain-text
  *   body built from the answers (buildBody below), the app version and, for each exam practised on this device, counts
  *   only (finished tests, questions answered). No ids, notes or progress details. The learner's own email app sends it.
  * - "Copy feedback" copies the same text, for browsers where mailto: does nothing. The address is shown as text too.
  * - Usage event (js/analytics.js, consent-gated, allowlisted): practice_feedback { exam, needs, action } when the learner
- *   presses Send by email (action "email") or Copy feedback (action "copy"). exam is one id from EXAMS, needs is a
+ *   presses Send by email (action "email") or Copy feedback (action "copy"). exam is one id from EXAMS (here: the
+ *   learner's training level, pgy1 ... pgy5 or other; the parameter keeps the name "exam"), needs is a
  *   comma-separated list of ids from NEEDS. Never the written text (analyticsParams below only reads ids).
  * - The unsent answers are kept in sessionStorage ("tbsg.feedback.draft") for this tab only, so leaving the page and coming
  *   back does not lose them. Closing the tab clears them.
  *
  *   TBQ.feedback.link(text, cls) -> <a href="#/feedback">   TBQ.feedback.line(lead, placement) -> <p> with that link
- * Node (tests): require("../IMG/practice/js/feedback.js") -> { CONTACT, SUBJECT, APP_VERSION, EXAMS, NEEDS, MAX,
+ * Node (tests): require("../surgery/js/feedback.js") -> { CONTACT, SUBJECT, APP_VERSION, EXAMS, NEEDS, MAX,
  *   buildBody, analyticsParams, mailtoHref, practised }
  */
 (function (root) {
   "use strict";
 
   var CONTACT = "support@tebscribe.com";
-  var SUBJECT = "USMLE practice feedback";
-  // Keep in step with SHELL in ../sw.js (tests/feedback.test.mjs checks it).
+  var SUBJECT = "ABSITE practice feedback";
+  // Keep in step with SHELL in ../sw.js.
   var APP_VERSION = "tbsg-shell-v1";
   var MAX = 1500;
-  var EXAMS = [["step1", "Step 1"], ["step2ck", "Step 2 CK"], ["step3", "Step 3"], ["several", "More than one"], ["other", "Other"]];
+  // Training level (one exam here, so the first question asks the year instead). Ids are sent as the "exam" parameter.
+  var EXAMS = [["pgy1", "PGY-1"], ["pgy2", "PGY-2"], ["pgy3", "PGY-3"], ["pgy4", "PGY-4"], ["pgy5", "PGY-5"], ["other", "Other"]];
   var NEEDS = [
-    ["more_questions", "More questions for my exam"],
+    ["more_questions", "More questions"],
     ["explanations", "Clearer explanations or more high-yield points"],
-    ["images", "Images (ECGs, X-rays, photos)"],
-    ["full_exams", "Full-length timed exams"],
-    ["ccs", "Step 3 CCS cases"],
-    ["interview", "U.S. patient-interview practice"],
-    ["notes", "U.S.-style note-writing practice"],
-    ["residency", "Residency interview practice"],
+    ["guides", "More in the study guides"],
+    ["images", "Images (CT, X-rays, operative photos)"],
+    ["full_exams", "A full-length timed exam simulation"],
+    ["operative", "More on operative steps and anatomy"],
+    ["senior", "Harder questions for senior residents"],
     ["other", "Something else"]
   ];
   var Q = {
-    exam: "Which exam are you preparing for?",
+    exam: "What year of training are you in?",
     needs: "What would help you most next?",
     problems: "Anything that did not work or felt wrong?",
     more: "Anything else you want us to know?"
@@ -219,7 +220,7 @@
       h("details.tbqf-details", null, h("summary", null, "See the message"), preview)));
 
     pg.appendChild(h("p.tbq-small.tbq-muted.tbqf-fine", null,
-      "If you send it by email, it comes from your own address, so we can reply. Besides your answers the message includes the app version and, for each exam you practised on this device, how many tests you finished and how many questions you answered. Only if you accepted analytics on the site's cookie banner, the app also counts which choices you ticked here (the exam and the boxes above, never what you write) anonymously in Google Analytics when you press Send by email or Copy feedback. ",
+      "If you send it by email, it comes from your own address, so we can reply. Besides your answers the message includes the app version and how many tests you finished and how many questions you answered on this device. Only if you accepted analytics on the site's cookie banner, the app also counts which choices you ticked here (your training year and the boxes above, never what you write) anonymously in Google Analytics when you press Send by email or Copy feedback. ",
       h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."));
     refresh();
   }

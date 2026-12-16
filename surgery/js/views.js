@@ -494,7 +494,7 @@
   var MODE_HELP = {
     tutor: "You see the answer and the explanation after each question.",
     timed: "Answers and explanations come after you finish the test, like the real exam.",
-    exam: "Blocks with a clock and break time, like test day. You cannot pause, and a finished block is locked."
+    exam: "Timed sessions with a break between them, as on test day. The clock does not stop, and a finished session cannot be reopened."
   };
   var POOL_LIST = ["all", "unused", "incorrect", "missed", "flagged", "due"];
   function csv(v) { return v ? String(v).split(",").map(function (s) { return s.trim(); }).filter(Boolean) : []; }
@@ -1603,7 +1603,7 @@
         ["Explanations at the end of the test", "You answer every question first, then see your results and all explanations, as on the real exam. Good for practicing test conditions."],
         ["Timer on", "One clock for the whole test: your time per question (Settings, 72 seconds unless you change it, which is the ABSITE's pace) times the number of questions, times your extra time. When it reaches zero, the test ends and your answers are saved."],
         ["Timer off", "No countdown. The clock counts the time you have used; you can hide it. The time you spend on each question is still recorded, so Performance can show your pace."],
-        ["Exam simulation", "Always timed. Blocks in a row (the ABSITE calls them sessions), each with its own clock, and break time between them. You cannot pause, and you cannot return to a block after you end it. The screen has a Question Status column on the left, tools along the top, the block clock, and Lock and End Block along the bottom. It is TebScribe's own practice screen, the same one TebScribe's other practice app uses: it is not the American Board of Surgery's exam software and is not meant to look like it."]]),
+        ["Exam simulation", "Always timed. Sessions in a row (other pages of this app call them blocks), each with its own clock, and one optional break between them. The clock does not stop: Pause only hides the question. You cannot return to a session after you end it. The screen shows the time remaining and a Go to Question list at the top, and Help, Pause, Lab Values, Review, Mark, Previous and Next along the bottom. It is TebScribe's own practice screen, not the American Board of Surgery's exam software."]]),
       p("Any mix works: explanations after each question with a timer, or at the end without one. There is no good evidence that one way is better than another. Use what fits the day. As your exam date gets closer, do more timed tests with explanations at the end, so the pace is familiar.")]);
 
     sec("ways", "Ways to practice", [

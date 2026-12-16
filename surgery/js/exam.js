@@ -378,8 +378,9 @@
         el("p", null, d[c.id])));
     });
     if (list.children.length) part("Why the other options are wrong", list);
-    /* explanation.imgNote (a note for international graduates in the app this one was copied from) is not shown here:
-       the ABSITE bank does not use it. */
+    /* explanation.imgNote is an optional extra note (the field name comes from the app this one was copied from, where it
+       held a note for international graduates). The ABSITE bank does not use it; if a set has one it shows as a plain note. */
+    part("Note", ex.imgNote, "tbx-exp__img");
     if (q.glossary && q.glossary.length) {
       var dl = el("dl.tbx-terms__list");
       q.glossary.forEach(function (g) { dl.appendChild(el("dt", null, g.term)); dl.appendChild(el("dd", null, g.plain)); });

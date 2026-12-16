@@ -1,11 +1,13 @@
 /*
- * TBQ.track: anonymous usage events for /IMG/practice/, sent to the site's Google Analytics 4 property
+ * TBQ.track: anonymous usage events for /surgery/ (ABSITE Practice), sent to the site's Google Analytics 4 property
  * (G-1XZK7XBL67, loaded by /tb-consent.js) ONLY while the visitor has accepted analytics on the cookie banner.
  * Classic script, ES2018, no dependencies, no new third-party script. Load after store.js and report.js, before app.js.
- * Owner's guide (every event, the custom dimensions to register, the reports): docs/usmle-practice/analytics.md
+ * Owner's guide (every event, the custom dimensions to register, the reports): docs/usmle-practice/analytics.md and
+ * docs/analytics-events.md. Same events as the USMLE practice app this file was copied from, minus the sign-up ones;
+ * the step value is "absite".
  *
  *   Browser:  TBQ.track(name, params)     TBQ.analytics (the instance)
- *   Node:     require("../IMG/practice/js/analytics.js").create({ win, store, report, route })   (tests)
+ *   Node:     require("../surgery/js/analytics.js").create({ win, store, report, route })   (tests)
  *
  * RULES (enforced here, not by callers)
  * - An event is sent only if, at that moment: localStorage "tb_consent" parses to { analytics: true }, Global Privacy
@@ -21,7 +23,7 @@
  * HOW IT HOOKS IN (no calls scattered through the views)
  * - Wraps store methods: createSession -> practice_test_start, submitQuestion -> practice_question_answered (tutor),
  *   createSession / nextBlock -> practice_start { step, mode, timed, block }, nextBlock / finishSession -> practice_complete
- *   (one per block; step is "1", "2ck", "3" or "mixed"; practice_complete is a key event in GA),
+ *   (one per block; step is "absite", or "mixed" for a test with no single exam; practice_complete is a key event in GA),
  *   finishSession -> practice_question_answered for each answer not yet sent + practice_test_finish,
  *   setFlag / setQuestionFlag -> practice_flag, exportAll / importAll -> practice_backup.
  * - Wraps report.submit -> practice_report_submit; report.onChange (reply/status) -> practice_report_result.
@@ -29,25 +31,24 @@
  *   missed (SOURCES); otherwise retry / file / start_link / builder / quickstart / plan / other from the options and route.
  * - Listens for the "tbq:route" window event that app.js dispatches on each render -> practice_view
  *   (+ practice_highyield_view). report-ui.js calls TBQ.track for practice_report_open / practice_report_fallback.
- * - signup.js calls TBQ.track for practice_signup { placement, result }, practice_academy_click { link, placement } and
- *   GA's recommended generate_lead { form: "practice_app" } and sign_up { method: "practice_app" } (a new email subscriber;
- *   sign_up is the name shared with tebiq.com). The email address is never passed.
+ * - There is no email sign-up in this app, so practice_signup, practice_academy_click, generate_lead and sign_up are not
+ *   in EVENTS and can never be sent from here.
  * - feedback.js calls TBQ.track for practice_feedback { exam, needs, action } (Send by email / Copy feedback): category ids
- *   only. needs must be a comma-separated list of lower-case ids; the written answers are never passed.
+ *   only (exam carries the training-year id, pgy1 ... pgy5 or other). needs must be a comma-separated list of lower-case ids; the written answers are never passed.
  */
 (function (root) {
   "use strict";
 
   const EVENTS = ["practice_view", "practice_test_start", "practice_question_answered", "practice_test_finish",
     "practice_report_open", "practice_report_submit", "practice_report_fallback", "practice_report_result",
-    "practice_highyield_view", "practice_backup", "practice_flag", "practice_signup", "practice_academy_click", "generate_lead",
-    "practice_feedback", "sign_up", "practice_start", "practice_complete"];
+    "practice_highyield_view", "practice_backup", "practice_flag",
+    "practice_feedback", "practice_start", "practice_complete"];
   const PARAMS = ["view", "step", "mode", "timed", "question_count", "pool", "source", "file", "day", "blocks",
     "question_id", "system", "discipline", "correct", "first_attempt", "confidence", "seconds",
     "answered", "unanswered", "percent_correct", "minutes", "kind", "route", "keep_out", "action", "outcome",
-    "on", "group", "merge", "ok", "placement", "result", "link", "form", "exam", "needs", "method", "block", "transport_type", "page_location"];
+    "on", "group", "merge", "ok", "exam", "needs", "block", "transport_type", "page_location"];
   const VIEWS = ["home", "build", "exam", "results", "review", "question", "stats", "plan", "browse", "settings", "help",
-    "messages", "highyield", "start", "exam_page", "feedback", "memorize"];
+    "messages", "highyield", "start", "feedback", "memorize", "guides"];
   // practice_test_start "source" values a caller may name itself (createSession opts.source), from the "How do you want to
   // practise?" chooser on Home and in the builder. Anything else falls back to the route-based source.
   const SOURCES = ["simulation", "system", "subject", "weakest", "missed"];
@@ -56,7 +57,7 @@
   // practice_feedback "needs": a comma-separated list of checkbox ids (feedback.js NEEDS), nothing else.
   const LIST_RE = /^[a-z_]{1,20}(?:,[a-z_]{1,20}){0,11}$/;
   const MAX_NUM = 1e7;
-  const BEACON = { practice_question_answered: 1, practice_test_finish: 1, practice_report_fallback: 1, practice_academy_click: 1, practice_feedback: 1, practice_complete: 1 };
+  const BEACON = { practice_question_answered: 1, practice_test_finish: 1, practice_report_fallback: 1, practice_feedback: 1, practice_complete: 1 };
 
   function isObj(v) { return v !== null && typeof v === "object" && !Array.isArray(v); }
 
@@ -111,11 +112,10 @@
     if (s && s.step) out.step = s.step;
     return out;
   }
-  // practice_start / practice_complete: one per block. step is "1", "2ck" or "3" ("mixed" for a test with no single
-  // exam, such as an imported set); block is 1 for an ordinary test and 1..n in an exam simulation.
+  // practice_start / practice_complete: one per block. step is "absite" ("mixed" for a test with no single exam, such
+  // as an imported set); block is 1 for an ordinary test and 1..n in an exam simulation.
   function shortStep(step) {
-    const m = /^step(1|2ck|3)$/.exec(String(step || ""));
-    return m ? m[1] : "mixed";
+    return step === "absite" ? "absite" : "mixed";
   }
   function blockParams(s, blockIndex) {
     return { step: shortStep(s && s.step), mode: s && s.mode, timed: !!(s && s.timed), block: (Number(blockIndex) || 0) + 1 };

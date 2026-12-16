@@ -167,7 +167,7 @@ fieldset.tbq-field[hidden],.tbq-field[hidden]{display:none}
 /* an exam that has no questions yet (home quick starts) */
 .tbqv-none{grid-column:1/-1}
 
-/* ---------- optional email updates and the tebIQ Academy card (js/signup.js) ---------- */
+/* ---------- card styles kept from the app this one was copied from (its email sign-up; not used in /surgery/) ---------- */
 .tbqs-card{border-color:var(--tbq-line)}
 .tbqs-card>.tbq-card__title{margin-block-start:0}
 .tbqs-card .tbq-row--end{margin-block-start:-.25rem}
@@ -200,7 +200,7 @@ fieldset.tbq-field[hidden],.tbq-field[hidden]{display:none}
 .tbq-intro .tbq-premed{font-size:var(--tbq-fs-sm);color:var(--tbq-fg2)}
 .tbq-intro .tbq-premed a{font-weight:600}
 
-/* grow.js: install card, save-your-progress card, Save / Install / More pages */
+/* grow.js: install card, Install / More pages (the tbqg-save rules are unused here: this app has no sign-up card) */
 .tbqg-card{display:flex;gap:14px;align-items:flex-start}
 .tbqg-card .tbq-card__title{margin:0}
 .tbqg-card__icon img{display:block;width:48px;height:48px;border-radius:12px}
@@ -231,14 +231,14 @@ fieldset.tbq-field[hidden],.tbq-field[hidden]{display:none}
 @media (max-width:420px){.tbqg-install .tbqg-card__icon{display:none}}
 
 /* ---------- wide screens: use the width instead of one long column ---------- */
-/* static intro (first visit): hero text + start card on the left, how-to + save + install on the right,
+/* static intro (first visit): hero text + start card + install on the left, how-to + study guides on the right,
    then the three "about" sections side by side. Phones and tablets keep one column in the same order. */
 .tbq-intro__hero>*+*,.tbq-intro__main>*+*,.tbq-intro__side>*+*,.tbq-intro__more>*+*,.tbq-intro__part>*+*{margin-block-start:1rem}
 .tbq-intro__part h2{margin-block-start:1.75rem}
 .tbqv-grow0>*+*{margin-block-start:1rem}
 .tbq-intro .tbqv-grow0 .tbqg-save--compact{margin-block-start:0}
 .tbqv-how h2{margin:0;font-size:var(--tbq-fs-md)}
-/* returning learner: rail (resume, today, save, install) beside the practice choices */
+/* returning learner: rail (resume, today, study guides, install) beside the practice choices */
 .tbqv-home>*+*{margin-block-start:1.75rem}
 @media (min-width:1000px){
   .tbq-intro{max-width:78rem}

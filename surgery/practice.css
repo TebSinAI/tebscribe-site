@@ -1,4 +1,4 @@
-/* practice.css — design system and shell for /IMG/practice/ (TebScribe USMLE Practice).
+/* practice.css — design system and shell for /surgery/ (ABSITE Practice by TebScribe).
  * No images, no web fonts. exam.css and views.css load after this file and may add to it.
  *
  * TOKENS (on :root; dark navy by default, light via prefers-color-scheme, or forced with
@@ -168,10 +168,10 @@ html[data-tbq-motion=reduce] *,html[data-tbq-motion=reduce] *::before,html[data-
 .tbq-intro li+li{margin-block-start:.5rem}
 .tbq-crumb{font-size:var(--tbq-fs-sm)}
 .tbq-crumb a{display:inline-flex;align-items:center;min-height:44px}
-/* phones: the static intro's crumb keeps to one line (the app header already links to the IMG roadmap), so the first-visit
+/* phones: the static intro's crumb keeps to one line (the site bar already links to TebScribe), so the first-visit
    start button sits higher and clear of the consent banner */
 @media (max-width:559px){.tbq-intro{padding-block-start:1rem}.tbq-intro .tbq-crumb__back{display:none}}
-/* row of links to the three exam pages (static intro, home, help, exam pages) */
+/* row of links to exam pages (unused in /surgery/: the ABSITE has no separate exam page) */
 .tbq-exams{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;font-size:var(--tbq-fs-sm)}
 .tbq-exams a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border-radius:999px;border:1px solid var(--tbq-line2);background:var(--tbq-panel);color:var(--tbq-fg);font-weight:650;text-decoration:none}
 .tbq-exams a:hover{border-color:var(--tbq-accent);background:var(--tbq-panel2)}
