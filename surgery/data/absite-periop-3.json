@@ -1,0 +1,1214 @@
+[
+ {
+  "id": "ab-peri-018",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "management",
+  "topic": "Induction agent with severe aortic stenosis and low ejection fraction",
+  "difficulty": 2,
+  "tags": [
+   "induction-agents",
+   "etomidate",
+   "aortic-stenosis"
+  ],
+  "stem": "A 78-year-old man is brought to the operating room for emergency repair of a strangulated right femoral hernia. He has severe calcific aortic stenosis (valve area 0.7 cm2) and ischemic cardiomyopathy with a left ventricular ejection fraction of 30%. He vomited twice in the emergency department. His pulse is 92/min and regular, blood pressure is 98/60 mm Hg, and oxygen saturation is 96% on 2 L/min by nasal cannula. An arterial line has been placed and a phenylephrine infusion is prepared. The anesthesiologist plans a rapid sequence induction with a single intravenous hypnotic agent followed by a paralytic.",
+  "lead": "Which of the following induction agents is most appropriate for this patient?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Etomidate"
+   },
+   {
+    "id": "B",
+    "text": "Midazolam"
+   },
+   {
+    "id": "C",
+    "text": "Propofol"
+   },
+   {
+    "id": "D",
+    "text": "Sevoflurane"
+   },
+   {
+    "id": "E",
+    "text": "Thiopental"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Tests choosing an induction agent by its hemodynamic profile in a patient whose coronary perfusion depends on maintained systemic vascular resistance.",
+   "correct": "With severe aortic stenosis the left ventricle faces a fixed outflow obstruction, so cardiac output cannot rise to compensate for vasodilation, and coronary perfusion of the hypertrophied ventricle depends on diastolic pressure. Etomidate produces hypnosis within one arm-brain circulation time with almost no change in systemic vascular resistance, contractility or heart rate, which makes it the standard choice for a rapid sequence induction when hypotension would be dangerous. Its main drawbacks are myoclonus, nausea and transient adrenocortical suppression from inhibition of 11-beta-hydroxylase.",
+   "distractors": {
+    "B": "Midazolam has a slow and variable onset, which makes it unreliable as the sole agent for a rapid sequence induction, and induction doses still lower vascular tone. It is used for anxiolysis and as an adjunct.",
+    "C": "Propofol lowers systemic vascular resistance and preload and depresses contractility. It is the usual agent in a stable patient, but here the fall in diastolic pressure could cause myocardial ischemia and arrest.",
+    "D": "An inhalational induction is slow, leaves the airway unprotected in a patient with a full stomach, and causes dose-dependent vasodilation. It suits children without intravenous access, not this patient.",
+    "E": "Thiopental causes venodilation and myocardial depression with a fall in blood pressure. Its historical niche was induction when a rapid fall in intracranial pressure was wanted in a hemodynamically stable patient."
+   },
+   "pearl": "When the blood pressure cannot be allowed to fall at induction, reach for etomidate; its price is adrenal suppression, not hypotension.",
+   "highYield": [
+    "Etomidate: GABA-A agonist, minimal cardiovascular effect, inhibits 11-beta-hydroxylase -> transient adrenal suppression, myoclonus",
+    "Propofol: vasodilation and myocardial depression -> hypotension; antiemetic; rapid clear-headed recovery",
+    "Ketamine: NMDA antagonist, sympathetic stimulation, bronchodilation, preserved airway reflexes; the tachycardia is undesirable in aortic stenosis and coronary disease",
+    "Aortic stenosis goals: keep sinus rhythm, a slow-normal rate, full preload and a high afterload",
+    "Hypotension in severe aortic stenosis is treated with an alpha agonist such as phenylephrine"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Etomidate keeps the pressure steady, but steals the cortisol",
+    "meaning": "Etomidate leaves blood pressure and cardiac output almost unchanged at induction, and its signature adverse effect is adrenal suppression through 11-beta-hydroxylase inhibition."
+   }
+  },
+  "refs": [
+   "Review: intravenous induction agents, hemodynamic effects and adverse effects"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-019",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "applied-science",
+  "topic": "Partition coefficients, onset and MAC of volatile agents",
+  "difficulty": 2,
+  "tags": [
+   "inhaled-anesthetics",
+   "mac",
+   "pharmacokinetics"
+  ],
+  "stem": "During a teaching session, a resident is shown the physical properties of two volatile anesthetics. Both are delivered through the same circuit to healthy adults of the same age, at the same fresh gas flow and minute ventilation. The resident is asked to predict how agent 1 will behave compared with agent 2, in terms of the speed with which anesthesia is induced and the minimum alveolar concentration (MAC).",
+  "table": {
+   "caption": "Properties at 37 C",
+   "headers": [
+    "Property",
+    "Agent 1",
+    "Agent 2"
+   ],
+   "rows": [
+    [
+     "Blood:gas partition coefficient",
+     "0.45",
+     "1.4"
+    ],
+    [
+     "Oil:gas partition coefficient",
+     "19",
+     "98"
+    ]
+   ]
+  },
+  "lead": "Compared with agent 2, agent 1 is expected to have which of the following?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Slower onset and a higher MAC"
+   },
+   {
+    "id": "B",
+    "text": "Slower onset and a lower MAC"
+   },
+   {
+    "id": "C",
+    "text": "Faster onset and a lower MAC"
+   },
+   {
+    "id": "D",
+    "text": "Faster onset and a higher MAC"
+   },
+   {
+    "id": "E",
+    "text": "The same onset and a higher MAC"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Tests the two partition coefficients of inhaled anesthetics: blood:gas solubility sets speed of onset and oil:gas solubility sets potency (MAC).",
+   "correct": "Anesthetic depth follows the partial pressure of the agent in the brain, which equilibrates with alveolar partial pressure. An agent with a low blood:gas partition coefficient is poorly soluble in blood, so little of it is carried away from the alveoli and alveolar partial pressure rises quickly: induction and emergence are fast. Potency rises with lipid solubility, so the agent with the lower oil:gas coefficient is less potent and needs a higher alveolar concentration to prevent movement, that is, a higher MAC. The values shown approximate desflurane (agent 1) and isoflurane (agent 2).",
+   "distractors": {
+    "A": "Slower onset would require a higher blood solubility, because a soluble agent is taken up by blood and alveolar partial pressure climbs slowly. Agent 1 is the less soluble agent.",
+    "B": "This describes a highly blood-soluble and highly lipid-soluble agent such as halothane compared with a modern agent: slow, but potent.",
+    "C": "The onset is right, but a lower MAC means greater potency, which goes with a higher oil:gas coefficient. Agent 1 is less lipid soluble.",
+    "E": "Onset would be the same only if blood solubility were the same. The blood:gas coefficients differ threefold."
+   },
+   "pearl": "Blood:gas tells you how fast; oil:gas tells you how strong. Low blood solubility = fast on, fast off. High lipid solubility = low MAC.",
+   "highYield": [
+    "MAC = alveolar concentration at 1 atmosphere that prevents movement to incision in 50% of patients; potency is the inverse of MAC",
+    "Low blood:gas coefficient (desflurane, sevoflurane, nitrous oxide) -> rapid induction and emergence",
+    "MAC falls with age, hypothermia, pregnancy, acute alcohol intoxication, opioids, benzodiazepines and other sedatives",
+    "MAC rises in infancy, with hyperthermia, chronic alcohol use and acute stimulant intoxication",
+    "Nitrous oxide has a MAC above 100%, so it cannot produce surgical anesthesia alone at atmospheric pressure",
+    "All volatile agents vasodilate, depress ventilation, raise cerebral blood flow and can trigger malignant hyperthermia"
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Blood is the speed limit, oil is the strength",
+    "meaning": "Blood:gas solubility sets speed (less soluble in blood = faster). Oil:gas solubility sets potency (more soluble in fat = lower MAC)."
+   }
+  },
+  "refs": [
+   "Review: inhaled anesthetic uptake, partition coefficients and determinants of MAC"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-020",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "management",
+  "topic": "Prolonged apnea after succinylcholine",
+  "difficulty": 1,
+  "tags": [
+   "pseudocholinesterase",
+   "succinylcholine",
+   "neuromuscular-blockade"
+  ],
+  "stem": "A 29-year-old woman undergoes laparoscopic appendectomy for acute appendicitis. Anesthesia is induced with propofol, fentanyl 100 mcg and succinylcholine, and maintained with sevoflurane. No other muscle relaxant is given. The operation takes 35 minutes. Sixty minutes after induction she has made no respiratory effort, the end-tidal sevoflurane concentration is 0.1%, and a peripheral nerve stimulator at the ulnar nerve shows no twitches on train-of-four stimulation. Her temperature is 36.7 C (98.1 F), pulse is 104/min and blood pressure is 148/90 mm Hg. Pupils are 4 mm and reactive. End-tidal carbon dioxide is 38 mm Hg on controlled ventilation. Her mother reports that the patient's brother \"took hours to breathe on his own\" after a tonsillectomy.",
+  "lead": "Which of the following is the most appropriate management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Dantrolene"
+   },
+   {
+    "id": "B",
+    "text": "Mechanical ventilation with sedation until twitches return"
+   },
+   {
+    "id": "C",
+    "text": "Naloxone"
+   },
+   {
+    "id": "D",
+    "text": "Neostigmine with glycopyrrolate"
+   },
+   {
+    "id": "E",
+    "text": "Sugammadex"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests recognition of pseudocholinesterase (butyrylcholinesterase) deficiency as the cause of prolonged paralysis after succinylcholine, and its supportive management.",
+   "correct": "Succinylcholine is normally hydrolyzed within minutes by plasma pseudocholinesterase. A patient who is homozygous for an atypical enzyme stays paralyzed for hours; the absent twitches, the family history and the lack of any other relaxant make the diagnosis. There is no reliable reversal agent. The patient is paralyzed but may be aware (note the tachycardia and hypertension), so she is kept sedated and ventilated until neuromuscular function returns spontaneously as the drug is cleared. She and her relatives should later have plasma cholinesterase activity and a dibucaine number measured.",
+   "distractors": {
+    "A": "Dantrolene treats malignant hyperthermia, which presents with rising end-tidal carbon dioxide, rigidity, tachycardia and later fever. Her carbon dioxide and temperature are normal.",
+    "C": "Naloxone reverses opioid-induced apnea, which comes with small pupils and intact twitches. A single 100 mcg dose of fentanyl an hour ago does not abolish the train-of-four response.",
+    "D": "Neostigmine reverses nondepolarizing blockers by raising acetylcholine at the junction. It also inhibits pseudocholinesterase, so it can prolong a succinylcholine block.",
+    "E": "Sugammadex encapsulates the steroidal relaxants rocuronium and vecuronium. It has no affinity for succinylcholine."
+   },
+   "pearl": "No twitches long after succinylcholine alone = pseudocholinesterase deficiency: keep the patient asleep and ventilated and wait.",
+   "highYield": [
+    "Succinylcholine is broken down by plasma pseudocholinesterase; normal duration is under 10 minutes",
+    "Dibucaine number: about 80 normal, 40-60 heterozygous, about 20 homozygous atypical (paralysis for hours)",
+    "Acquired low enzyme activity: liver disease, pregnancy, malnutrition, organophosphates",
+    "Sugammadex reverses rocuronium and vecuronium only; neostigmine needs some return of twitches and is paired with glycopyrrolate",
+    "Cisatracurium is cleared by Hofmann elimination, independent of liver and kidney function",
+    "Extubate after a nondepolarizing blocker only when the train-of-four ratio is 0.9 or greater"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Sux that will not stop: sedate, ventilate, wait, then test the family",
+    "meaning": "Prolonged block after succinylcholine has no antidote. Support ventilation under sedation until twitches return, then check cholinesterase activity and dibucaine number in the patient and relatives."
+   }
+  },
+  "refs": [
+   "Review: neuromuscular blockers, reversal agents and pseudocholinesterase deficiency"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-021",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "complications",
+  "topic": "Spinal epidural hematoma with an indwelling epidural catheter",
+  "difficulty": 2,
+  "tags": [
+   "epidural",
+   "neuraxial",
+   "anticoagulation"
+  ],
+  "stem": "A 68-year-old man is recovering 2 days after an open transthoracic esophagectomy. A thoracic epidural catheter placed at T7 before the operation has been infusing 0.1% bupivacaine with fentanyl. Enoxaparin 30 mg subcutaneously every 12 hours was started on postoperative day 1. This morning he reports severe new pain in the middle of his back and heaviness in both legs. The epidural infusion was stopped 3 hours ago, and the weakness has progressed. His temperature is 37.2 C (99 F), pulse is 96/min and blood pressure is 134/78 mm Hg. Hip flexion and knee extension are 2/5 bilaterally, pinprick sensation is reduced below the umbilicus, and rectal tone is decreased. The catheter site is clean and dry.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Computed tomography of the head"
+   },
+   {
+    "id": "B",
+    "text": "Epidural blood patch"
+   },
+   {
+    "id": "C",
+    "text": "Magnetic resonance imaging of the spine now"
+   },
+   {
+    "id": "D",
+    "text": "Removal of the epidural catheter and observation"
+   },
+   {
+    "id": "E",
+    "text": "Resumption of the infusion at a lower rate"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Tests recognition of spinal epidural hematoma in an anticoagulated patient with an epidural catheter and the need for immediate imaging and decompression.",
+   "correct": "New severe back pain with a progressive motor and sensory deficit and sphincter dysfunction in a patient with a neuraxial catheter who is receiving low-molecular-weight heparin is an epidural hematoma until proved otherwise. Dilute thoracic bupivacaine should not cause dense leg weakness, and a block from local anesthetic recedes after the infusion is stopped rather than progressing. Emergency MRI confirms the diagnosis, and surgical decompression follows at once: neurologic recovery falls sharply when decompression is delayed beyond about 8 to 12 hours from the onset of symptoms.",
+   "distractors": {
+    "A": "A head scan looks for an intracranial cause, which would not explain bilateral leg weakness with a sensory level on the trunk and back pain. The lesion localizes to the spinal cord.",
+    "B": "A blood patch treats postdural puncture headache, a positional headache after a dural puncture with no focal deficit. Injecting blood into this epidural space would add to the compression.",
+    "D": "Pulling the catheter while low-molecular-weight heparin is active can worsen bleeding, and observation wastes the window for decompression. The catheter is removed once coagulation allows, and imaging comes first.",
+    "E": "Restarting the infusion masks the examination. Stopping the infusion to see whether a block recedes is reasonable as a first move, but that test has already failed here."
+   },
+   "pearl": "Back pain plus new leg weakness with an epidural in place: stop the infusion, get an MRI now, and decompress within hours.",
+   "highYield": [
+    "Epidural hematoma: back pain, progressive weakness or numbness, bladder or bowel dysfunction; risk rises with anticoagulants, antiplatelet drugs and traumatic placement",
+    "Catheter placement and removal are both high-risk moments for bleeding",
+    "ASRA guidance (2018): wait at least 12 hours after a prophylactic low-molecular-weight heparin dose before placing or removing a catheter; twice-daily dosing is avoided while a catheter is in place",
+    "Epidural abscess presents later (days), with fever and back pain; also MRI and decompression",
+    "Hypotension after neuraxial block is sympathectomy: fluids and a vasopressor; a block above T4 adds bradycardia",
+    "Postdural puncture headache is positional (worse upright); persistent cases are treated with an epidural blood patch"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Epidural plus a new weak leg: image before the eighth hour",
+    "meaning": "Unexpected or progressing motor block with a neuraxial catheter is a hematoma until MRI says otherwise, and decompression within about 8 hours gives the best chance of recovery."
+   }
+  },
+  "refs": [
+   "Review: complications of neuraxial anesthesia and anticoagulation timing with epidural catheters"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-022",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "diagnosis",
+  "topic": "ASA physical status with dialysis and emergency surgery",
+  "difficulty": 2,
+  "tags": [
+   "asa-class",
+   "preoperative-assessment",
+   "risk-stratification"
+  ],
+  "stem": "A 61-year-old man comes to the emergency department with 10 hours of a painful, irreducible umbilical bulge and vomiting. He has end-stage renal disease from hypertensive nephrosclerosis and undergoes hemodialysis three times weekly through a left arm fistula; he has not missed a session, and his last treatment was yesterday. He also has hypertension controlled with amlodipine. He has no history of coronary disease or stroke, and he walks 1 mile daily. His pulse is 98/min and blood pressure is 142/84 mm Hg. Examination shows a tender, erythematous, irreducible umbilical hernia. Serum potassium is 4.6 mEq/L. CT shows a small-bowel obstruction at the hernia. He is taken directly to the operating room.",
+  "lead": "Which of the following is this patient's American Society of Anesthesiologists (ASA) physical status?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "II"
+   },
+   {
+    "id": "B",
+    "text": "II E"
+   },
+   {
+    "id": "C",
+    "text": "III"
+   },
+   {
+    "id": "D",
+    "text": "III E"
+   },
+   {
+    "id": "E",
+    "text": "IV E"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Tests assignment of ASA physical status: severe but not constantly life-threatening systemic disease is class III, and the suffix E marks an emergency operation.",
+   "correct": "ASA class describes the patient's systemic disease before the operation, not the operation itself. End-stage renal disease treated with regularly scheduled dialysis is severe systemic disease with substantive functional limitation, which the ASA lists as an example of class III. The operation is an emergency, meaning that delay would significantly increase the threat to life or to a body part (here, strangulated bowel), so the letter E is added: III E.",
+   "distractors": {
+    "A": "Class II is mild systemic disease without substantive functional limitation, such as well-controlled hypertension or diabetes, a current smoker, pregnancy, or a body mass index of 30 to 40.",
+    "B": "The emergency suffix is right, but dialysis-dependent renal failure is severe systemic disease and moves him past class II.",
+    "C": "Class III is the right class, but an operation that cannot wait without added risk to life or bowel takes the E suffix.",
+    "E": "Class IV is severe systemic disease that is a constant threat to life: end-stage renal disease without regularly scheduled dialysis, a myocardial infarction or stroke or coronary stent within 3 months, sepsis, or a severely reduced ejection fraction."
+   },
+   "pearl": "Dialysis on schedule is ASA III; dialysis missed or not established is ASA IV. Add E whenever delay would threaten life or a body part.",
+   "highYield": [
+    "ASA I healthy; II mild systemic disease; III severe systemic disease; IV severe disease that is a constant threat to life; V moribund, not expected to survive without the operation; VI brain-dead organ donor",
+    "ASA III examples: poorly controlled diabetes or hypertension, COPD, body mass index of 40 or more, dialysis on schedule, infarction or stroke or stent more than 3 months ago",
+    "ASA V examples: ruptured aortic aneurysm, massive trauma, ischemic bowel with multiple organ dysfunction",
+    "The class reflects the patient, not the size of the operation; E is added for emergencies",
+    "Higher ASA class correlates with perioperative morbidity and mortality but has notable inter-observer variation"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Mild, Severe, Threat, Moribund: II, III, IV, V",
+    "meaning": "ASA II is mild systemic disease, III is severe systemic disease, IV is severe disease that constantly threatens life, and V is a moribund patient who will not survive without the operation."
+   }
+  },
+  "refs": [
+   "Review: ASA physical status classification and preoperative risk assessment"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-023",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "management",
+  "topic": "Anticipated difficult airway with a full stomach",
+  "difficulty": 2,
+  "tags": [
+   "difficult-airway",
+   "rapid-sequence-induction",
+   "awake-intubation"
+  ],
+  "stem": "A 59-year-old man requires urgent laparotomy for a closed-loop small-bowel obstruction. Three years ago he had a partial glossectomy and bilateral neck dissection followed by radiation for squamous cell carcinoma of the tongue. He has vomited bilious fluid several times; a nasogastric tube has returned 900 mL. He is alert and cooperative. His pulse is 102/min, blood pressure is 128/76 mm Hg and oxygen saturation is 97% on room air. The neck is firm and woody with almost no extension. Mouth opening is 1.5 cm between the incisors, only the hard palate is visible with the tongue protruded, and the thyromental distance is 4 cm. There is no stridor.",
+  "lead": "Which of the following is the most appropriate way to secure this patient's airway?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Awake fiberoptic intubation with topical anesthesia"
+   },
+   {
+    "id": "B",
+    "text": "Inhalational induction with sevoflurane by face mask"
+   },
+   {
+    "id": "C",
+    "text": "Laryngeal mask airway after induction with propofol"
+   },
+   {
+    "id": "D",
+    "text": "Rapid sequence induction with propofol and succinylcholine"
+   },
+   {
+    "id": "E",
+    "text": "Standard induction with rocuronium after mask ventilation"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Tests airway planning when a difficult laryngoscopy is predicted in a patient at high risk of aspiration: keep the patient breathing until the tube is in.",
+   "correct": "Several findings predict that direct laryngoscopy will fail: mouth opening under 3 cm, Mallampati class IV, a thyromental distance under 6 cm, and a fixed, irradiated neck. The same changes make mask ventilation and a rescue front-of-neck airway difficult. He also has a full stomach. Inducing anesthesia and paralysis would remove spontaneous breathing and airway reflexes before the airway is secured. In a cooperative patient, the safe plan is to topicalize the airway and pass the tube over a flexible bronchoscope while he breathes on his own and protects his airway, then induce anesthesia.",
+   "distractors": {
+    "B": "Inhalational induction keeps spontaneous breathing but abolishes protective reflexes slowly in a patient with an obstructed, full gut, inviting aspiration. It is used for a difficult airway in a child with an empty stomach.",
+    "C": "A laryngeal mask needs mouth opening to insert and does not seal the trachea from regurgitated gastric contents. It is a rescue device in a cannot-intubate situation, not a plan for a bowel obstruction.",
+    "D": "Rapid sequence induction is the right technique for a full stomach when the airway looks normal. Here it risks a paralyzed patient who can be neither intubated nor ventilated.",
+    "E": "Mask ventilation before intubation insufflates the stomach and is avoided with a bowel obstruction, and a long-acting relaxant in a predicted difficult airway removes the fallback of spontaneous breathing."
+   },
+   "pearl": "Full stomach with a normal airway: rapid sequence induction. Full stomach with a predicted difficult airway: intubate awake.",
+   "highYield": [
+    "Predictors of difficult laryngoscopy: mouth opening under 3 cm, Mallampati III-IV, thyromental distance under 6 cm, limited neck extension, prior neck radiation",
+    "Rapid sequence induction: preoxygenate, give the hypnotic and a fast paralytic together, no mask ventilation, intubate at about 60 seconds",
+    "Fast paralytics: succinylcholine 1-1.5 mg/kg or rocuronium 1.2 mg/kg (reversible with sugammadex)",
+    "Preoxygenation replaces nitrogen in the functional residual capacity with oxygen and extends safe apnea time",
+    "Cannot intubate, cannot oxygenate -> emergency cricothyroidotomy through the cricothyroid membrane"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "If the look scares you, keep them breathing",
+    "meaning": "When examination predicts a difficult intubation, do not take away spontaneous ventilation: secure the tube awake with topical anesthesia and a flexible scope, then induce."
+   }
+  },
+  "refs": [
+   "Review: airway assessment, difficult airway planning and rapid sequence induction"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-024",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "complications",
+  "topic": "Sudden fall in end-tidal carbon dioxide during insufflation",
+  "difficulty": 2,
+  "tags": [
+   "capnography",
+   "gas-embolism",
+   "laparoscopy"
+  ],
+  "stem": "A 31-year-old woman undergoes laparoscopic cholecystectomy under general endotracheal anesthesia. A Veress needle is placed at the umbilicus and carbon dioxide insufflation is started. Ninety seconds later the end-tidal carbon dioxide falls abruptly from 36 mm Hg to 11 mm Hg with a preserved waveform. Blood pressure falls from 122/70 mm Hg to 64/32 mm Hg, pulse rises to 132/min and oxygen saturation falls to 86%. Peak airway pressure is unchanged at 19 cm H2O. Breath sounds are equal bilaterally without wheezing, the trachea is midline and there is no rash. A loud churning murmur is heard over the precordium. The anesthesiologist switches to 100% oxygen.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Dantrolene"
+   },
+   {
+    "id": "B",
+    "text": "Epinephrine"
+   },
+   {
+    "id": "C",
+    "text": "Needle decompression of the chest"
+   },
+   {
+    "id": "D",
+    "text": "Release of the pneumoperitoneum and left lateral head-down positioning"
+   },
+   {
+    "id": "E",
+    "text": "Withdrawal of the endotracheal tube by 2 cm"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Tests interpretation of a sudden fall in end-tidal carbon dioxide with hypotension at the start of laparoscopy as carbon dioxide embolism, and its immediate treatment.",
+   "correct": "Capnography reflects both ventilation and pulmonary blood flow. An abrupt fall in end-tidal carbon dioxide with a normal waveform, hypotension and hypoxemia means that blood is no longer reaching ventilated alveoli. Immediately after Veress needle insufflation, with unchanged airway pressures and a mill-wheel murmur, the cause is gas entering a vein or solid organ and forming a gas lock in the right ventricle and pulmonary outflow tract. Insufflation is stopped and the abdomen deflated, 100% oxygen is given, and the patient is placed left side down and head down so that the gas rises to the right ventricular apex away from the outflow tract. Gas can be aspirated through a central venous catheter, and chest compressions are started if output is lost.",
+   "distractors": {
+    "A": "Malignant hyperthermia raises end-tidal carbon dioxide because of hypermetabolism, with tachycardia and rigidity. A sudden fall is the opposite pattern.",
+    "B": "Anaphylaxis also causes hypotension and a falling capnogram, but usually with bronchospasm, raised airway pressures and flushing or urticaria, and not timed to insufflation with a churning murmur.",
+    "C": "Tension pneumothorax or capnothorax raises peak airway pressure and gives unilateral absent breath sounds. Both are normal here.",
+    "E": "Endobronchial migration of the tube after pneumoperitoneum causes desaturation with high airway pressures and reduced breath sounds on the left, without circulatory collapse."
+   },
+   "pearl": "End-tidal carbon dioxide falls off a cliff with the blood pressure at insufflation: gas embolism. Deflate, 100% oxygen, left side down and head down.",
+   "highYield": [
+    "Sudden fall in end-tidal carbon dioxide with hypotension: massive pulmonary or gas embolism, cardiac arrest, severe hypovolemia; to zero with a flat trace: disconnection or esophageal intubation",
+    "Gradual rise in end-tidal carbon dioxide during laparoscopy is expected from peritoneal absorption; treat by raising minute ventilation",
+    "Carbon dioxide is used for insufflation because it is highly soluble and noncombustible, so small emboli are absorbed quickly",
+    "Desaturation with high peak pressures after insufflation or head-down tilt -> check for right mainstem intubation",
+    "Transesophageal echocardiography is the most sensitive monitor for intravascular gas"
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "A bubble corking the right heart: tip the patient so the cork floats to the apex",
+    "meaning": "Left lateral decubitus with the head down lets gas rise into the right ventricular apex and right atrium, uncovering the pulmonary outflow tract so that blood can pass."
+   }
+  },
+  "refs": [
+   "Review: capnography interpretation and complications of pneumoperitoneum"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-025",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "complications",
+  "topic": "Acute kidney injury during postoperative ketorolac therapy",
+  "difficulty": 2,
+  "tags": [
+   "ketorolac",
+   "multimodal-analgesia",
+   "acute-kidney-injury"
+  ],
+  "stem": "A 69-year-old man is evaluated on postoperative day 3 after an open right hemicolectomy because of low urine output. As part of an opioid-sparing regimen he has received acetaminophen and ketorolac 30 mg intravenously every 6 hours since the operation. Lisinopril for hypertension was restarted on day 1. He has an ileus with 1.3 L of nasogastric output daily, and maintenance fluids were stopped yesterday. His pulse is 106/min and blood pressure is 102/60 mm Hg. Mucous membranes are dry. The abdomen is distended and nontender. Urine output has been 15 mL/h for 8 hours. Renal ultrasonography shows no hydronephrosis.",
+  "table": {
+   "caption": "Laboratory studies",
+   "headers": [
+    "Test",
+    "Preoperative",
+    "Today"
+   ],
+   "rows": [
+    [
+     "Creatinine",
+     "0.9 mg/dL (80 micromol/L)",
+     "2.3 mg/dL (203 micromol/L)"
+    ],
+    [
+     "Urea nitrogen",
+     "16 mg/dL",
+     "52 mg/dL"
+    ],
+    [
+     "Potassium",
+     "4.1 mEq/L",
+     "4.9 mEq/L"
+    ],
+    [
+     "Fractional excretion of sodium",
+     "-",
+     "0.4%"
+    ],
+    [
+     "Urine sediment",
+     "-",
+     "Hyaline casts, no cells"
+    ]
+   ]
+  },
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Furosemide infusion"
+   },
+   {
+    "id": "B",
+    "text": "Isotonic crystalloid and discontinuation of ketorolac and lisinopril"
+   },
+   {
+    "id": "C",
+    "text": "Methylprednisolone"
+   },
+   {
+    "id": "D",
+    "text": "Renal biopsy"
+   },
+   {
+    "id": "E",
+    "text": "Urgent hemodialysis"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests recognition of hemodynamic (prerenal) kidney injury from an NSAID combined with volume depletion and an ACE inhibitor, and its treatment.",
+   "correct": "When renal perfusion falls, glomerular filtration is defended by prostaglandin-mediated dilation of the afferent arteriole and angiotensin II-mediated constriction of the efferent arteriole. This volume-depleted patient has lost both: ketorolac blocks prostaglandin synthesis and lisinopril blocks angiotensin II. The low fractional excretion of sodium, high urea-to-creatinine ratio and bland sediment show a prerenal state without tubular or interstitial injury. Treatment is to restore volume and stop both drugs; function usually recovers. He also received a dose above that recommended for his age: ketorolac is limited to 15 mg per dose at 65 years or older and to 5 days in all patients.",
+   "distractors": {
+    "A": "A loop diuretic would deepen the volume depletion that is driving the injury. It is used for volume overload, not to convert oliguria in a dry patient.",
+    "C": "Glucocorticoids are considered for drug-induced acute interstitial nephritis, which NSAIDs can cause after days to weeks, with white cells or white cell casts in the urine and a fractional excretion of sodium above 1%.",
+    "D": "Biopsy is reserved for unexplained intrinsic renal disease that does not recover. The cause here is evident and reversible.",
+    "E": "Dialysis is indicated for refractory hyperkalemia, acidosis, volume overload or uremic complications, none of which are present."
+   },
+   "pearl": "NSAID plus ACE inhibitor plus a dry patient removes both of the kidney's defenses of filtration: stop the drugs and fill the tank.",
+   "highYield": [
+    "Prostaglandins dilate the afferent arteriole; angiotensin II constricts the efferent arteriole; NSAIDs and ACE inhibitors remove these in turn",
+    "Ketorolac: maximum 5 days; halve the dose at age 65 or older, weight under 50 kg or reduced renal function",
+    "Avoid ketorolac with renal impairment, hypovolemia, active bleeding or peptic ulcer disease; it reversibly inhibits platelet cyclooxygenase",
+    "Multimodal analgesia: scheduled acetaminophen, an NSAID when safe, regional or neuraxial block, gabapentinoids selectively; opioids for breakthrough pain",
+    "Prerenal pattern: fractional excretion of sodium under 1%, urea-to-creatinine ratio above 20, bland sediment"
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Prostaglandins hold the front door open; angiotensin squeezes the back door",
+    "meaning": "Afferent dilation depends on prostaglandins (lost with NSAIDs) and efferent constriction on angiotensin II (lost with ACE inhibitors). Lose both in a volume-depleted patient and filtration pressure collapses."
+   }
+  },
+  "refs": [
+   "Review: multimodal analgesia, NSAID adverse effects and prerenal acute kidney injury"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-026",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "management",
+  "topic": "Recurrent sedation after naloxone reversal",
+  "difficulty": 3,
+  "tags": [
+   "naloxone",
+   "opioid-toxicity",
+   "renal-failure"
+  ],
+  "stem": "A 77-year-old woman with stage 4 chronic kidney disease is found unresponsive on the ward 20 hours after open repair of an incisional hernia. She has been using a morphine patient-controlled analgesia pump that was programmed with a continuous background infusion. Her respiratory rate is 5/min, oxygen saturation is 82% on room air, and pupils are 1 mm. After bag-mask ventilation and naloxone given in 0.04-mg increments to a total of 0.2 mg, she wakes and breathes 14 times per minute. The pump is discontinued. Fifty minutes later she is again difficult to arouse, with a respiratory rate of 6/min and pinpoint pupils. Pulse is 88/min and blood pressure is 126/70 mm Hg. Fingerstick glucose is 112 mg/dL (6.2 mmol/L). She moves all limbs to sternal rub.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Computed tomography of the head"
+   },
+   {
+    "id": "B",
+    "text": "Emergency hemodialysis"
+   },
+   {
+    "id": "C",
+    "text": "Flumazenil"
+   },
+   {
+    "id": "D",
+    "text": "Noninvasive positive-pressure ventilation"
+   },
+   {
+    "id": "E",
+    "text": "Repeat naloxone followed by a naloxone infusion"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Tests the mismatch between the short action of naloxone and the long action of morphine and its active metabolite in renal failure, and how to manage renarcotization.",
+   "correct": "Naloxone is a competitive opioid antagonist whose effect lasts roughly 30 to 90 minutes. Morphine lasts longer, and its active metabolite morphine-6-glucuronide is cleared by the kidney and accumulates for many hours in renal failure. When the naloxone wears off, the opioid still at the receptor produces sedation and respiratory depression again. The response to the first dose proved the diagnosis, so the treatment is to repeat the effective dose and maintain it with a continuous infusion (a common starting rate is about two-thirds of the dose that produced reversal, per hour) with continuous monitoring in a high-acuity unit.",
+   "distractors": {
+    "A": "Imaging would be considered for a focal deficit or for coma that does not respond to naloxone. A recurrence of the same opioid picture after a clear response needs treatment, not a scan.",
+    "B": "Morphine-6-glucuronide is dialyzable, but dialysis is slow to arrange and does not treat apnea now. Antagonism and airway support come first.",
+    "C": "Flumazenil reverses benzodiazepines. Miosis with slow breathing and a prior response to naloxone point to an opioid.",
+    "D": "Noninvasive ventilation needs an awake patient who can protect the airway; it is unsafe in an obtunded patient. If naloxone fails, the airway is secured by intubation."
+   },
+   "pearl": "Naloxone wears off before morphine does, and long before morphine's metabolite does in renal failure: watch, redose and infuse.",
+   "highYield": [
+    "Naloxone: competitive mu antagonist, onset 1-2 minutes, duration about 30-90 minutes; resedation is expected with long-acting opioids",
+    "Postoperative reversal is titrated in small doses (0.04 mg) to restore breathing without abrupt pain, hypertension, tachycardia or pulmonary edema",
+    "Morphine-6-glucuronide (active) and morphine-3-glucuronide (neuroexcitatory) accumulate in renal failure",
+    "Normeperidine, the metabolite of meperidine, accumulates in renal failure and causes seizures that naloxone does not reverse",
+    "Background infusions on patient-controlled pumps increase respiratory depression in opioid-naive patients"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "The antidote leaves the party before the opioid does",
+    "meaning": "Naloxone lasts about an hour, shorter than morphine and far shorter than its renally cleared active metabolite, so respiratory depression returns unless naloxone is repeated or infused."
+   }
+  },
+  "refs": [
+   "Review: opioid pharmacology in renal failure and naloxone dosing"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-027",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "complications",
+  "topic": "Risk of flumazenil in long-term benzodiazepine use",
+  "difficulty": 3,
+  "tags": [
+   "flumazenil",
+   "benzodiazepines",
+   "procedural-sedation"
+  ],
+  "stem": "A 54-year-old woman undergoes upper endoscopy for dysphagia under moderate sedation given by the proceduralist. She has taken clonazepam 2 mg twice daily for panic disorder for 11 years and takes no other medications. She receives midazolam in divided doses to a total of 9 mg and no opioid. At the end of the procedure she responds only to a vigorous jaw thrust. Her respiratory rate is 9/min and oxygen saturation is 91% on 4 L/min by nasal cannula, rising to 98% with a jaw thrust and a nasal airway. Pulse is 74/min and blood pressure is 108/64 mm Hg. Pupils are 4 mm and reactive. A nurse draws up the specific antagonist for the sedative she received.",
+  "lead": "Giving this antagonist places this patient at greatest risk of which of the following?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Bronchospasm"
+   },
+   {
+    "id": "B",
+    "text": "Generalized seizures"
+   },
+   {
+    "id": "C",
+    "text": "Methemoglobinemia"
+   },
+   {
+    "id": "D",
+    "text": "Serotonin syndrome"
+   },
+   {
+    "id": "E",
+    "text": "Torsades de pointes"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests the principal hazard of flumazenil: precipitated withdrawal seizures in a patient who is physically dependent on benzodiazepines.",
+   "correct": "Flumazenil is a competitive antagonist at the benzodiazepine site of the GABA-A receptor. In a patient who has taken a benzodiazepine daily for years, abruptly displacing the drug from its receptor precipitates acute withdrawal, which can include generalized seizures, and the seizures are then hard to treat because the benzodiazepine site is blocked. Her airway and oxygenation are maintained with simple maneuvers, so the safer course is supportive care and monitoring until the midazolam wears off. If reversal were unavoidable, very small titrated doses would be used.",
+   "distractors": {
+    "A": "Bronchospasm is not a recognized effect of flumazenil. It is a concern with nonselective beta blockers, histamine-releasing drugs and neostigmine.",
+    "C": "Methemoglobinemia follows oxidizing drugs such as benzocaine, prilocaine, dapsone and nitrites, not benzodiazepine antagonists.",
+    "D": "Serotonin syndrome needs serotonergic agents in combination, for example an SSRI with tramadol, meperidine, linezolid or methylene blue.",
+    "E": "QT prolongation with torsades is linked to droperidol, haloperidol, ondansetron and methadone. Flumazenil does not prolong the QT interval."
+   },
+   "pearl": "Flumazenil in a long-term benzodiazepine user trades sedation for seizures. If the airway can be supported, wait it out.",
+   "highYield": [
+    "Flumazenil: competitive antagonist at the benzodiazepine site on the GABA-A receptor; given in 0.2-mg intravenous increments",
+    "Its duration (about 1 hour) is shorter than most benzodiazepines -> resedation; observe after reversal",
+    "Avoid with long-term benzodiazepine use, seizure disorders controlled by benzodiazepines and tricyclic antidepressant co-ingestion",
+    "Benzodiazepines increase the frequency of chloride channel opening; they cause anterograde amnesia but no analgesia",
+    "Benzodiazepine plus opioid depresses ventilation synergistically; reverse the opioid first with naloxone"
+   ],
+   "mnemonic": {
+    "type": "story",
+    "source": "original",
+    "text": "Pull the brake pad off a car that has driven with it for years",
+    "meaning": "A brain used to daily benzodiazepine braking loses its inhibition all at once when flumazenil displaces the drug, and it seizes. In a naive patient the same dose simply wakes them up."
+   }
+  },
+  "refs": [
+   "Review: benzodiazepine pharmacology, flumazenil and complications of procedural sedation"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-028",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "applied-science",
+  "topic": "Loading and maintenance dosing in renal failure",
+  "difficulty": 2,
+  "tags": [
+   "pharmacokinetics",
+   "volume-of-distribution",
+   "clearance"
+  ],
+  "stem": "A 58-year-old man who weighs 80 kg and is anuric from end-stage renal disease is admitted with fever and purulent drainage from a prosthetic arteriovenous graft in the left arm. Blood cultures grow methicillin-resistant Staphylococcus aureus, and vancomycin is ordered. He is at his dry weight with no edema or ascites. Vancomycin is hydrophilic, distributes mainly in extracellular water and is eliminated almost entirely unchanged by glomerular filtration. The pharmacist is asked how the dosing should differ from that of an 80-kg patient with normal renal function, with the same target serum concentration.",
+  "lead": "Which of the following adjustments to the loading dose and the maintenance dosing is most appropriate?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Loading dose decreased; maintenance dosing decreased"
+   },
+   {
+    "id": "B",
+    "text": "Loading dose decreased; maintenance dosing unchanged"
+   },
+   {
+    "id": "C",
+    "text": "Loading dose increased; maintenance dosing decreased"
+   },
+   {
+    "id": "D",
+    "text": "Loading dose unchanged; maintenance dosing decreased"
+   },
+   {
+    "id": "E",
+    "text": "Loading dose unchanged; maintenance dosing unchanged"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Tests the principle that the loading dose depends on volume of distribution while the maintenance dose depends on clearance.",
+   "correct": "A loading dose fills the volume of distribution to the target concentration: loading dose = volume of distribution x target concentration. Renal failure without fluid overload does not change the volume into which vancomycin distributes, so the first dose is the same weight-based dose. A maintenance dose replaces what is eliminated: maintenance rate = clearance x target steady-state concentration. With almost no renal clearance, the half-life (0.693 x volume of distribution / clearance) is greatly prolonged, so later doses are given far less often, guided by serum levels and timed with dialysis.",
+   "distractors": {
+    "A": "Reducing the first dose because of renal failure is a common error that leaves the patient under-treated for days. Clearance does not determine the concentration reached by a single loading dose.",
+    "B": "This reverses the principle. Giving normal maintenance doses to an anuric patient causes accumulation and toxicity.",
+    "C": "A larger loading dose is needed when the volume of distribution is expanded, for example in sepsis after large-volume resuscitation, burns, ascites or anasarca. This patient is at dry weight.",
+    "E": "Unchanged maintenance dosing ignores the loss of the only route of elimination. The drug would accumulate with each dose."
+   },
+   "pearl": "Loading dose follows volume of distribution; maintenance dose follows clearance. Renal failure changes the second, not the first.",
+   "highYield": [
+    "Loading dose = volume of distribution x target concentration; maintenance rate = clearance x steady-state concentration",
+    "Half-life = 0.693 x volume of distribution / clearance; steady state is reached after 4-5 half-lives",
+    "Hydrophilic drugs (aminoglycosides, beta-lactams, vancomycin) have an expanded volume of distribution in sepsis, burns and edema -> larger loading doses",
+    "First-order kinetics: a constant fraction is eliminated per unit time; zero-order: a constant amount (ethanol, phenytoin, high-dose aspirin)",
+    "Lipophilic drugs have a large volume of distribution and are dosed by total body weight for loading in obesity"
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Fill the tub by its size; keep it full by the size of the drain",
+    "meaning": "The tub is the volume of distribution, which sets the loading dose. The drain is clearance, which sets the maintenance dose. A blocked drain (renal failure) does not shrink the tub."
+   }
+  },
+  "refs": [
+   "Review: clinical pharmacokinetics, volume of distribution, clearance and half-life"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-029",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "diagnosis",
+  "topic": "Postoperative serotonin syndrome",
+  "difficulty": 2,
+  "tags": [
+   "serotonin-syndrome",
+   "drug-interactions",
+   "postoperative-fever"
+  ],
+  "stem": "A 46-year-old woman becomes agitated 14 hours after an uncomplicated laparoscopic ventral hernia repair under sevoflurane anesthesia. She takes sertraline 150 mg daily for depression and does not drink alcohol. End-tidal carbon dioxide and temperature were normal throughout the operation. In the recovery unit she was given meperidine for shivering, and on the ward she has received three doses of tramadol. Her temperature is 39.0 C (102.2 F), pulse is 128/min, respirations are 22/min and blood pressure is 168/96 mm Hg. She is restless and drenched in sweat. Pupils are 7 mm and reactive. Bowel sounds are hyperactive. There is a coarse tremor, patellar reflexes are 4+, and ankle dorsiflexion elicits sustained clonus bilaterally. Muscle tone is mildly increased in the legs. Creatine kinase is 310 U/L.",
+  "lead": "Which of the following is the most likely diagnosis?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Alcohol withdrawal"
+   },
+   {
+    "id": "B",
+    "text": "Anticholinergic toxicity"
+   },
+   {
+    "id": "C",
+    "text": "Malignant hyperthermia"
+   },
+   {
+    "id": "D",
+    "text": "Neuroleptic malignant syndrome"
+   },
+   {
+    "id": "E",
+    "text": "Serotonin syndrome"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Tests recognition of serotonin syndrome from perioperative serotonergic drugs added to an SSRI, and its separation from other hyperthermic syndromes.",
+   "correct": "Serotonin syndrome is the triad of altered mental status, autonomic instability and neuromuscular hyperactivity, beginning within hours of adding a serotonergic drug. Tramadol and meperidine both inhibit serotonin reuptake, and here they were added to sertraline. Clonus and hyperreflexia, most marked in the legs, are the most specific findings; mydriasis, diaphoresis and hyperactive bowel sounds complete the picture. Treatment is to stop the offending drugs, sedate with benzodiazepines, cool actively, and give cyproheptadine when benzodiazepines and supportive care are not enough.",
+   "distractors": {
+    "A": "Withdrawal causes agitation, tremor, tachycardia and sweating 6 to 72 hours after the last drink, but she does not drink, and sustained clonus is not part of it.",
+    "B": "Anticholinergic toxicity also gives fever, mydriasis and agitation, but with dry skin, absent bowel sounds, urinary retention and normal reflexes.",
+    "C": "Malignant hyperthermia occurs during or shortly after exposure to a volatile agent or succinylcholine, with rising carbon dioxide, generalized rigidity and a very high creatine kinase, not clonus many hours later.",
+    "D": "Neuroleptic malignant syndrome follows dopamine antagonists (antipsychotics, metoclopramide) or withdrawal of dopaminergic drugs, develops over days, and shows lead-pipe rigidity with hyporeflexia."
+   },
+   "pearl": "Fever with clonus and hyperreflexia in a patient on an SSRI who just received tramadol, meperidine, linezolid or methylene blue is serotonin syndrome.",
+   "highYield": [
+    "Serotonin syndrome: onset within hours; clonus, hyperreflexia, tremor, mydriasis, diaphoresis, diarrhea",
+    "Neuroleptic malignant syndrome: onset over days; lead-pipe rigidity, bradykinesia, hyporeflexia; treat with dantrolene or bromocriptine",
+    "Perioperative serotonergic drugs: tramadol, meperidine, methadone, fentanyl, linezolid and methylene blue (both inhibit monoamine oxidase)",
+    "Treatment: stop the drugs, benzodiazepines, cooling; cyproheptadine (5-HT2A antagonist); paralysis and intubation for temperature above 41 C",
+    "Antipyretics do not help: the fever is from muscle activity, not a hypothalamic set point"
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Serotonin shakes fast; neuroleptic stiffens slow",
+    "meaning": "Serotonin syndrome starts within hours with clonus and brisk reflexes. Neuroleptic malignant syndrome builds over days with lead-pipe rigidity and reduced reflexes."
+   }
+  },
+  "refs": [
+   "Review: serotonin syndrome, neuroleptic malignant syndrome and perioperative drug interactions"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-030",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "management",
+  "topic": "Anaphylaxis after induction of anesthesia",
+  "difficulty": 1,
+  "tags": [
+   "anaphylaxis",
+   "epinephrine",
+   "neuromuscular-blockers"
+  ],
+  "stem": "A 44-year-old woman is brought to the operating room for elective laparoscopic cholecystectomy. She has no known allergies and had an uneventful cesarean delivery under spinal anesthesia 10 years ago. Anesthesia is induced with propofol, fentanyl and rocuronium, the trachea is intubated without difficulty, and a cefazolin infusion is started. Three minutes later her blood pressure falls from 126/78 mm Hg to 58/30 mm Hg and pulse rises to 138/min. Peak airway pressure rises from 18 to 44 cm H2O with diffuse expiratory wheezing, and oxygen saturation falls to 88%. Blotchy erythema is seen over the chest and arms. The cefazolin is stopped, 100% oxygen is given and crystalloid is infused wide open. No incision has been made.",
+  "lead": "Which of the following drugs should be given next?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Diphenhydramine"
+   },
+   {
+    "id": "B",
+    "text": "Epinephrine"
+   },
+   {
+    "id": "C",
+    "text": "Hydrocortisone"
+   },
+   {
+    "id": "D",
+    "text": "Phenylephrine"
+   },
+   {
+    "id": "E",
+    "text": "Vasopressin"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests recognition of intraoperative anaphylaxis and the primacy of epinephrine over second-line agents.",
+   "correct": "Sudden hypotension with bronchospasm and cutaneous flushing minutes after exposure to a neuromuscular blocker and an antibiotic is anaphylaxis. Epinephrine is the only first-line drug: its alpha-1 effect reverses vasodilation, beta-1 supports cardiac output, and beta-2 relaxes bronchial smooth muscle and stabilizes mast cells. In a monitored anesthetized patient it is titrated intravenously in small boluses (about 10 to 100 mcg), followed by an infusion if needed, together with removal of the trigger, large-volume crystalloid and 100% oxygen. The operation is postponed.",
+   "distractors": {
+    "A": "An H1 antihistamine relieves urticaria and itching but does not reverse shock or bronchospasm. It is an adjunct after epinephrine.",
+    "C": "Glucocorticoids take hours to act and are given, with limited evidence, to blunt a protracted or biphasic reaction. They do nothing for the collapse now.",
+    "D": "A pure alpha agonist raises vascular tone but does not treat bronchospasm or mast cell mediator release. It treats vasodilation from anesthetics or a neuraxial block.",
+    "E": "Vasopressin is a rescue vasopressor for anaphylactic shock that is refractory to epinephrine and fluids, not the first drug."
+   },
+   "pearl": "Hypotension plus bronchospasm after induction is anaphylaxis: epinephrine first, everything else second.",
+   "highYield": [
+    "Leading causes of perioperative anaphylaxis: neuromuscular blockers and antibiotics, then chlorhexidine, latex and dyes",
+    "Skin signs may be absent or hidden by drapes; hypotension, high airway pressure and a falling end-tidal carbon dioxide may be the only clues",
+    "Send serum tryptase within about 1-3 hours of the reaction to confirm mast cell degranulation",
+    "Epinephrine intramuscularly 0.3-0.5 mg outside the operating room; titrated intravenous boluses under monitoring",
+    "Refer for allergy testing about 4-6 weeks later before another anesthetic",
+    "Patients taking beta blockers may respond poorly to epinephrine: add glucagon"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Pressure down, airway pressure up: epinephrine before anything else",
+    "meaning": "The pairing of sudden hypotension with bronchospasm after a new drug means anaphylaxis, and no antihistamine or steroid substitutes for epinephrine."
+   }
+  },
+  "refs": [
+   "Review: perioperative anaphylaxis, causes, recognition and treatment"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-031",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "management",
+  "topic": "Benzocaine-induced methemoglobinemia",
+  "difficulty": 1,
+  "tags": [
+   "methemoglobinemia",
+   "local-anesthetics",
+   "pulse-oximetry"
+  ],
+  "stem": "A 63-year-old man undergoes transesophageal echocardiography before an elective mitral valve repair. His oropharynx is sprayed several times with 20% benzocaine because of a strong gag reflex. Twenty-five minutes later he is dyspneic with a headache, and his lips and nail beds are dusky blue. He takes lisinopril and atorvastatin only and has no history of anemia or hemolysis. Pulse is 114/min, respirations are 24/min and blood pressure is 138/82 mm Hg. Oxygen saturation by pulse oximetry is 85% and does not change with 100% oxygen by non-rebreather mask. Lungs are clear. Arterial blood is dark brown and shows a PaO2 of 318 mm Hg. Co-oximetry shows a methemoglobin level of 34%.",
+  "lead": "Which of the following is the most appropriate treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Hydroxocobalamin"
+   },
+   {
+    "id": "B",
+    "text": "Hyperbaric oxygen"
+   },
+   {
+    "id": "C",
+    "text": "Methylene blue"
+   },
+   {
+    "id": "D",
+    "text": "Naloxone"
+   },
+   {
+    "id": "E",
+    "text": "Sodium thiosulfate"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Tests recognition and treatment of acquired methemoglobinemia after a topical local anesthetic.",
+   "correct": "Benzocaine oxidizes heme iron from the ferrous to the ferric state. Ferric heme cannot bind oxygen, and it increases the oxygen affinity of the remaining normal hemes, shifting the dissociation curve to the left. The clues are cyanosis with a pulse oximeter reading stuck near 85% despite a high PaO2 (the saturation gap) and chocolate-brown blood. Symptomatic patients, or those with a level above about 20 to 30%, receive methylene blue 1 to 2 mg/kg intravenously. It is reduced by NADPH-dependent methemoglobin reductase to leukomethylene blue, which reduces ferric iron back to ferrous.",
+   "distractors": {
+    "A": "Hydroxocobalamin binds cyanide to form cyanocobalamin. Cyanide poisoning gives lactic acidosis with bright venous blood and a normal oximeter reading.",
+    "B": "Hyperbaric oxygen is used for severe carbon monoxide poisoning. It does not restore ferric heme, although it is a fallback when methylene blue fails or cannot be used.",
+    "D": "Naloxone reverses opioid hypoventilation, which would lower the PaO2 and respond to oxygen. His PaO2 is very high.",
+    "E": "Sodium thiosulfate donates sulfur so that rhodanese can convert cyanide to thiocyanate. It has no role in methemoglobinemia."
+   },
+   "pearl": "Oximeter stuck at 85%, PaO2 high, blood brown after benzocaine: methemoglobinemia; give methylene blue.",
+   "highYield": [
+    "Causes: benzocaine, prilocaine, dapsone, nitrites and nitroglycerin, sulfonamides, nitric oxide",
+    "Methemoglobin absorbs red and infrared light almost equally, so the oximeter trends toward 85% whatever the true saturation",
+    "Arterial PaO2 and the calculated saturation are normal; co-oximetry gives the diagnosis",
+    "Methylene blue needs NADPH from the pentose phosphate pathway: ineffective and hemolytic in G6PD deficiency -> ascorbic acid or exchange transfusion",
+    "Methylene blue inhibits monoamine oxidase A and can cause serotonin syndrome in patients taking SSRIs"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Brown blood, blue patient, blue cure",
+    "meaning": "Chocolate-brown arterial blood and cyanosis that oxygen does not fix mean methemoglobinemia, and the treatment is methylene blue."
+   }
+  },
+  "refs": [
+   "Review: methemoglobinemia, causes, pulse oximetry findings and treatment"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-032",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "applied-science",
+  "topic": "Mechanism of the early fall in core temperature under anesthesia",
+  "difficulty": 3,
+  "tags": [
+   "hypothermia",
+   "thermoregulation",
+   "general-anesthesia"
+  ],
+  "stem": "A 52-year-old man undergoes open sigmoid colectomy under general anesthesia with sevoflurane. He waited for 90 minutes in a thin gown in a cool holding area and was not warmed before the operation. His esophageal temperature is 36.9 C (98.4 F) immediately after induction. The operating room is kept at 21 C (70 F). Positioning, catheter placement and skin preparation take 40 minutes, during which he is covered with cotton blankets, and intravenous fluid totals 300 mL. When the skin incision is made, before the peritoneum is opened, his esophageal temperature is 35.6 C (96.1 F).",
+  "lead": "Which of the following is the main mechanism of this fall in core temperature?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Conduction of heat to the operating table"
+   },
+   {
+    "id": "B",
+    "text": "Convection of heat to moving room air"
+   },
+   {
+    "id": "C",
+    "text": "Evaporation of water from the skin and airway"
+   },
+   {
+    "id": "D",
+    "text": "Radiation of heat to the walls of the room"
+   },
+   {
+    "id": "E",
+    "text": "Redistribution of heat from the core to the periphery"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Tests the physiology of perioperative hypothermia: the first-hour fall in core temperature is an internal redistribution of heat caused by anesthetic vasodilation.",
+   "correct": "Awake, the body keeps a core-to-periphery temperature gradient of several degrees through tonic thermoregulatory vasoconstriction. General anesthesia lowers the threshold for vasoconstriction and dilates vessels directly, so warm core blood flows into the cooler arms and legs. Core temperature falls by about 1 to 1.5 C in the first 30 to 60 minutes even though the total heat content of the body has barely changed. Because this is a transfer inside the body, covering the patient after induction does little; the effective prevention is to warm the periphery with forced air for 10 to 30 minutes before induction, which narrows the gradient.",
+   "distractors": {
+    "A": "Conduction to a padded table is the smallest route of heat loss. It matters with direct contact with cold surfaces or cold irrigation and infused fluids.",
+    "B": "Convection contributes to the slower, linear loss of heat to the environment over the following hours. It cannot remove enough heat to drop the core 1.3 C in 40 minutes under blankets.",
+    "C": "Evaporative loss becomes important from exposed viscera and wet skin preparation, but the peritoneum is not yet open and respiratory losses are small.",
+    "D": "Radiation is the largest route of true heat loss to the environment during the linear second phase, driven by the gap between skin and room temperature. It does not explain the rapid first-hour drop."
+   },
+   "pearl": "The first degree lost after induction is moved, not lost: redistribution from core to limbs. Prewarming is the only way to prevent it.",
+   "highYield": [
+    "Three phases: redistribution (first hour), linear loss exceeding heat production (hours 1-3), plateau when vasoconstriction returns",
+    "Routes of loss to the environment in order: radiation, convection, evaporation, conduction",
+    "Mild hypothermia (under 36 C) increases surgical site infection, bleeding and transfusion, cardiac events, and prolongs drug action and recovery",
+    "Hypothermic coagulopathy: platelet dysfunction and slowed enzymes; standard coagulation tests are run at 37 C and can look normal",
+    "Forced-air warming is the most effective intraoperative method; warm fluids when large volumes are given",
+    "Neuraxial anesthesia causes the same redistribution below the level of the block"
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Opening the doors of a warm room into a cold hallway",
+    "meaning": "Anesthetic vasodilation opens the doors between the warm core and the cool limbs. The core cools as heat spreads out, although the house as a whole has lost almost none. Warm the hallway first (prewarming) and the room stays warm."
+   }
+  },
+  "refs": [
+   "Review: perioperative thermoregulation, mechanisms and consequences of inadvertent hypothermia"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-033",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "complications",
+  "topic": "Foot drop after prolonged lithotomy position",
+  "difficulty": 1,
+  "tags": [
+   "positioning",
+   "nerve-injury",
+   "lithotomy"
+  ],
+  "stem": "A 57-year-old man reports that he cannot lift his left foot on the morning after a 6-hour robotic low anterior resection for rectal cancer. He was in the lithotomy position with his legs in stirrups that supported the calves and lateral knees. He had no epidural catheter and has no back pain. He walks with a high-stepping gait on the left. Dorsiflexion of the left ankle and toes is 1/5 and eversion is 2/5. Plantar flexion and inversion with the foot plantar flexed are 5/5, and knee flexion, knee extension and hip abduction are full. Sensation is reduced over the lateral leg and the dorsum of the foot and is normal on the sole. Knee and ankle reflexes are normal. The calf is soft and nontender, passive toe movement is painless and pedal pulses are palpable.",
+  "lead": "Which of the following nerves was most likely injured?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Common peroneal"
+   },
+   {
+    "id": "B",
+    "text": "Femoral"
+   },
+   {
+    "id": "C",
+    "text": "Obturator"
+   },
+   {
+    "id": "D",
+    "text": "Sciatic"
+   },
+   {
+    "id": "E",
+    "text": "Tibial"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Tests localization of the commonest lower-limb positioning injury: compression of the common peroneal nerve at the fibular neck in lithotomy stirrups.",
+   "correct": "The common peroneal (fibular) nerve winds superficially around the neck of the fibula, where it is pressed between bone and a stirrup or leg holder. Its deep branch supplies the dorsiflexors of the ankle and toes and its superficial branch supplies the evertors and the skin of the lateral leg and dorsum of the foot, so injury gives foot drop with weak eversion and that sensory loss. Preserved inversion, plantar flexion, sole sensation and ankle reflex show that the tibial nerve and the L5 and S1 roots are intact. Most compression injuries are neurapraxia and recover over weeks to months; an ankle-foot orthosis is used meanwhile.",
+   "distractors": {
+    "B": "The femoral nerve can be compressed under the inguinal ligament by extreme hip flexion or by retractor blades on the psoas. It gives weak knee extension, a lost knee reflex and numbness of the anterior thigh and medial leg.",
+    "C": "Obturator injury, seen in pelvic sidewall dissection, weakens hip adduction and numbs the medial thigh. It does not affect the foot.",
+    "D": "A sciatic stretch injury from hip flexion with knee extension would add weakness of knee flexion and of the tibial muscles, with sensory loss on the sole and a reduced ankle reflex.",
+    "E": "The tibial nerve supplies plantar flexion, inversion and sensation of the sole, all of which are normal here."
+   },
+   "pearl": "Foot drop with weak eversion but strong inversion after lithotomy = common peroneal nerve at the fibular neck. Pad the lateral knee.",
+   "highYield": [
+    "Common peroneal: deep branch = dorsiflexion and first web space; superficial branch = eversion and dorsum of foot",
+    "L5 radiculopathy also causes foot drop but weakens inversion and hip abduction as well",
+    "Ulnar neuropathy at the elbow is the most common perioperative neuropathy overall: pad the elbow and keep the forearm supinated on the arm board",
+    "Brachial plexus stretch: arm abducted beyond 90 degrees, or shoulder braces in steep head-down position",
+    "Prolonged lithotomy also risks lower-leg compartment syndrome: calf pain out of proportion and pain on passive stretch"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "The peroneal nerve hugs the fibula's neck, and stirrups hug it back",
+    "meaning": "The common peroneal nerve lies against the fibular neck with almost no padding, exactly where a lithotomy stirrup presses, producing foot drop with weak eversion."
+   }
+  },
+  "refs": [
+   "Review: perioperative peripheral nerve injuries and patient positioning"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-peri-034",
+  "step": "absite",
+  "system": "periop",
+  "discipline": "applied-science",
+  "topic": "Nitrous oxide and cobalamin inactivation",
+  "difficulty": 3,
+  "tags": [
+   "nitrous-oxide",
+   "vitamin-b12",
+   "inhaled-anesthetics"
+  ],
+  "stem": "A 38-year-old woman has 2 weeks of tingling in both feet and hands and unsteadiness when walking in the dark. Three weeks ago she had a 5-hour reconstruction of a complex perianal fistula under general anesthesia maintained with sevoflurane in 60% nitrous oxide. She has Crohn disease, and 60 cm of terminal ileum was resected 5 years ago; she takes no vitamin supplements. Vibration and joint position sense are absent at the toes, the Romberg sign is positive, knee reflexes are brisk and plantar responses are extensor.",
+  "table": {
+   "caption": "Laboratory studies",
+   "headers": [
+    "Test",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Hemoglobin",
+     "10.9 g/dL (109 g/L)"
+    ],
+    [
+     "Mean corpuscular volume",
+     "109 fL"
+    ],
+    [
+     "Serum homocysteine",
+     "Elevated"
+    ],
+    [
+     "Serum methylmalonic acid",
+     "Elevated"
+    ],
+    [
+     "Serum folate",
+     "Normal"
+    ]
+   ]
+  },
+  "lead": "Which of the following effects of the anesthetic best explains the onset of her neurologic deficits after the operation?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Autoimmune destruction of gastric parietal cells"
+   },
+   {
+    "id": "B",
+    "text": "Chelation of dietary cobalamin in the intestinal lumen"
+   },
+   {
+    "id": "C",
+    "text": "Inactivation of methionine synthase by oxidation of the cobalt in cobalamin"
+   },
+   {
+    "id": "D",
+    "text": "Inhibition of dihydrofolate reductase"
+   },
+   {
+    "id": "E",
+    "text": "Inhibition of intrinsic factor binding in the ileum"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Tests the mechanism by which nitrous oxide unmasks vitamin B12 deficiency and causes subacute combined degeneration of the spinal cord.",
+   "correct": "Nitrous oxide irreversibly oxidizes the cobalt atom of cobalamin from the active +1 state, which inactivates methionine synthase, the enzyme that uses methylcobalamin to convert homocysteine to methionine. Methionine is needed for methylation reactions that maintain myelin, and the trapped methyltetrahydrofolate impairs DNA synthesis. Loss of the terminal ileum had already depleted her stores, so a single long exposure was enough to cause megaloblastic change and dorsal column and corticospinal tract dysfunction. Treatment is parenteral vitamin B12, and nitrous oxide is avoided in patients with known or likely deficiency.",
+   "distractors": {
+    "A": "Parietal cell destruction is pernicious anemia, a chronic cause of deficiency through loss of intrinsic factor. It is not an effect of an anesthetic.",
+    "B": "No anesthetic chelates cobalamin in the gut. Reduced absorption here comes from her ileal resection and explains the low reserve, not the sudden onset.",
+    "D": "Dihydrofolate reductase is inhibited by methotrexate and trimethoprim, giving megaloblastic anemia with a normal methylmalonic acid and no cord disease.",
+    "E": "Uptake of the intrinsic factor-cobalamin complex fails after ileal resection or ileal Crohn disease. That is her background problem, and the anesthetic does not act there."
+   },
+   "pearl": "Nitrous oxide knocks out vitamin B12 by oxidizing its cobalt: in a patient with low stores, one anesthetic can precipitate cord degeneration.",
+   "highYield": [
+    "Nitrous oxide inactivates methionine synthase -> raised homocysteine, megaloblastic marrow, subacute combined degeneration with heavy or repeated exposure or low B12 stores",
+    "At-risk groups: ileal resection, pernicious anemia, gastric bypass or gastrectomy, strict vegan diet, recreational nitrous oxide use",
+    "Nitrous oxide is far more soluble in blood than nitrogen, so it expands closed air spaces: avoid with pneumothorax, bowel obstruction, air embolism, middle ear surgery and intraocular gas",
+    "Diffusion hypoxia at emergence: nitrous oxide floods the alveoli and dilutes oxygen -> give 100% oxygen when it is turned off",
+    "Nitrous oxide increases postoperative nausea and vomiting and is not a trigger for malignant hyperthermia",
+    "Folate corrects the anemia of B12 deficiency but not the neurologic damage"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Laughing gas rusts the cobalt",
+    "meaning": "Nitrous oxide oxidizes the cobalt in vitamin B12, switching off methionine synthase, so a patient with low B12 stores can develop megaloblastic anemia and spinal cord degeneration after exposure."
+   }
+  },
+  "refs": [
+   "Review: nitrous oxide pharmacology, contraindications and vitamin B12 metabolism"
+  ],
+  "status": "draft-ai"
+ }
+]
