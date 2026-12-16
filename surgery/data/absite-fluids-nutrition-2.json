@@ -3,15 +3,15 @@
     "id": "ab-fluid-021",
     "step": "absite",
     "system": "fluids-nutrition",
-    "discipline": "management",
-    "topic": "Hypocalcemia that will not correct: hypomagnesemia",
-    "difficulty": 1,
+    "discipline": "diagnosis",
+    "topic": "Functional hypoparathyroidism from magnesium depletion",
+    "difficulty": 2,
     "tags": [
       "hypomagnesemia",
       "hypocalcemia",
-      "ileostomy"
+      "parathyroid-hormone"
     ],
-    "stem": "A 54-year-old woman is readmitted 3 weeks after total proctocolectomy with end ileostomy because of perioral numbness and painful spasms of both hands. Ileostomy output has been 1.8 to 2.2 L/day. She takes omeprazole and loperamide. Her pulse is 96/min and blood pressure is 104/66 mm Hg. Inflating a blood pressure cuff on the arm produces carpal spasm. An ECG shows a prolonged QT interval. She receives two 2-g doses of intravenous calcium gluconate over 6 hours; the spasms ease for about an hour after each dose and then return. Repeat studies are shown.",
+    "stem": "A 54-year-old woman is readmitted 3 weeks after total proctocolectomy with end ileostomy because of perioral numbness and painful spasms of both hands. She has been emptying a full ileostomy appliance 9 or 10 times a day. She takes omeprazole and loperamide and no diuretics, and she has never had a neck operation. Her pulse is 96/min and blood pressure is 104/66 mm Hg. Inflating a blood pressure cuff on the arm produces carpal spasm. An ECG shows a prolonged QT interval. She receives two 2-g doses of intravenous calcium gluconate over 6 hours; the spasms ease for about an hour after each dose and then return. Repeat studies are shown.",
     "table": {
       "caption": "Laboratory studies",
       "headers": [
@@ -36,8 +36,8 @@
           "3.3 mEq/L"
         ],
         [
-          "Magnesium",
-          "0.8 mg/dL (normal 1.7-2.2)"
+          "Creatinine",
+          "0.9 mg/dL (80 micromol/L)"
         ],
         [
           "Parathyroid hormone",
@@ -45,56 +45,57 @@
         ]
       ]
     },
-    "lead": "Which of the following is the most appropriate next step in management?",
+    "lead": "Which of the following is the most likely cause of this patient's persistent hypocalcemia?",
     "choices": [
       {
         "id": "A",
-        "text": "Calcitriol"
+        "text": "Calcium-phosphate precipitation from hyperphosphatemia"
       },
       {
         "id": "B",
-        "text": "Calcium chloride through a central venous catheter"
+        "text": "Decreased intestinal calcium absorption from vitamin D deficiency"
       },
       {
         "id": "C",
-        "text": "Hydrochlorothiazide"
+        "text": "Low total calcium from hypoalbuminemia with a normal ionized calcium"
       },
       {
         "id": "D",
-        "text": "Magnesium sulfate"
+        "text": "Magnesium depletion impairing parathyroid hormone release"
       },
       {
         "id": "E",
-        "text": "Recombinant parathyroid hormone"
+        "text": "Renal calcium wasting from a loop diuretic"
       }
     ],
     "answer": "D",
     "explanation": {
-      "summary": "Hypocalcemia that does not respond to calcium should prompt a search for hypomagnesemia, which must be corrected first.",
-      "correct": "This patient loses magnesium in a high-output ileostomy and takes a proton pump inhibitor, which reduces intestinal magnesium absorption. Severe hypomagnesemia impairs release of parathyroid hormone and makes bone and kidney resistant to it, which is why her PTH is inappropriately low-normal in the face of a calcium of 6.6 mg/dL. Infused calcium is not retained until magnesium is replaced, so the symptoms return after each dose. Intravenous magnesium sulfate restores PTH secretion within hours and allows the calcium (and the low potassium) to correct. Because about half of an intravenous dose is lost in the urine, repletion takes several days.",
+      "summary": "Hypocalcemia with a low or inappropriately normal parathyroid hormone level in a patient with large intestinal losses is functional hypoparathyroidism from magnesium depletion.",
+      "correct": "A calcium of 6.6 mg/dL with tetany should drive parathyroid hormone (PTH) far above normal. Her PTH of 14 pg/mL is inappropriately low, so the parathyroids are not responding, yet she has had no neck operation. The explanation is magnesium depletion: she loses magnesium in a high-output ileostomy and takes a proton pump inhibitor, which reduces intestinal magnesium absorption, and her low potassium is a further clue. Severe hypomagnesemia impairs release of PTH and makes bone and kidney resistant to it. Infused calcium is not retained, so the symptoms return after each dose. The next steps are to measure serum magnesium and give intravenous magnesium sulfate, which restores PTH secretion within hours and allows the calcium and potassium to correct. Because much of an intravenous dose is lost in the urine, repletion takes several days.",
       "distractors": {
-        "A": "Calcitriol treats hypocalcemia from permanent hypoparathyroidism, for example after total thyroidectomy. Here the low PTH is functional and reverses with magnesium, so vitamin D does not address the cause.",
-        "B": "Calcium chloride delivers about three times as much elemental calcium as the same volume of calcium gluconate, but calcium gluconate has already failed for a reason that more calcium will not fix.",
-        "C": "A thiazide reduces urinary calcium loss and is an adjunct in chronic hypoparathyroidism. It also increases renal magnesium and potassium wasting, which would make this patient worse.",
-        "E": "Recombinant PTH is reserved for chronic hypoparathyroidism that is not controlled with calcium and active vitamin D. Her parathyroid glands are intact and will respond once magnesium is repleted."
+        "A": "A high phosphate (kidney failure, tumor lysis, rhabdomyolysis) binds calcium and lowers it. Her phosphate is 3.0 mg/dL and her kidney function is normal.",
+        "B": "Vitamin D deficiency lowers calcium absorption, but the parathyroids respond with a high PTH and the phosphate is usually low. A PTH of 14 pg/mL at this calcium points to the glands, not to vitamin D.",
+        "C": "A low albumin lowers total calcium without symptoms, because ionized calcium is normal. Her albumin is 3.8 g/dL and she has tetany and a long QT interval, so ionized calcium is truly low.",
+        "E": "Loop diuretics increase urinary calcium (and magnesium) loss, but she takes none, and diuretic-related calcium loss alone would be met by a raised PTH."
       },
-      "pearl": "Hypocalcemia or hypokalemia that will not correct: check and replace magnesium first.",
+      "pearl": "Low calcium with a PTH that is not high and no neck operation: measure magnesium.",
       "highYield": [
         "Severe hypomagnesemia -> impaired PTH secretion and PTH resistance -> hypocalcemia with a low or inappropriately normal PTH",
+        "Hypocalcemia with a high PTH: vitamin D deficiency, chronic kidney disease, pancreatitis, hungry bone syndrome",
         "Surgical causes of magnesium loss: high-output stoma or fistula, chronic diarrhea, short bowel, alcohol use, loop and thiazide diuretics, proton pump inhibitors, refeeding",
         "Signs mirror hypocalcemia: tetany, hyperreflexia, Chvostek and Trousseau signs, long QT, torsades de pointes",
-        "Magnesium sulfate is first-line treatment of torsades de pointes even when the serum magnesium is normal",
+        "Correct total calcium for albumin (add about 0.8 mg/dL per 1 g/dL of albumin below 4) or measure ionized calcium",
         "Serum magnesium is a poor guide to total body stores; replace over days and reduce the dose in renal failure"
       ],
       "mnemonic": {
         "type": "phrase",
         "source": "original",
         "text": "No magnesium, no message",
-        "meaning": "Without magnesium the parathyroid cannot send its message (PTH is not released) and bone and kidney cannot hear it (PTH resistance). Calcium and potassium will not hold until magnesium is replaced."
+        "meaning": "Without magnesium the parathyroid cannot send its message (PTH is not released) and bone and kidney cannot hear it (PTH resistance). A low calcium with a quiet PTH and an untouched neck means the message is blocked: look for magnesium."
       }
     },
     "refs": [
-      "Review: hypomagnesemia, causes in surgical patients and its effect on calcium and potassium"
+      "Review: hypomagnesemia, causes in surgical patients and its effect on parathyroid hormone and calcium"
     ],
     "status": "draft-ai"
   },
@@ -354,7 +355,7 @@
         "Anion gap = sodium - (chloride + bicarbonate); normal about 8-12; add about 2.5 for each 1 g/dL the albumin is below 4",
         "Rise in gap / fall in bicarbonate: about 1-2 pure gap acidosis; below 1 added non-gap acidosis; above 2 added metabolic alkalosis",
         "Metabolic alkalosis: PCO2 rises about 0.7 mm Hg for each 1 mEq/L rise in bicarbonate",
-        "Compensation never overshoots and never fully normalizes the pH; a normal pH with two abnormal values means a mixed disorder"
+        "Compensation does not overshoot and rarely returns the pH fully to normal; a normal pH with two abnormal values suggests a mixed disorder"
       ],
       "mnemonic": {
         "type": "rule",
@@ -694,7 +695,7 @@
       "rows": [
         [
           "Sodium",
-          "122 mEq/L"
+          "127 mEq/L"
         ],
         [
           "Potassium",
@@ -710,46 +711,46 @@
         ],
         [
           "Triglycerides",
-          "5,200 mg/dL"
+          "6,400 mg/dL"
         ],
         [
           "Measured serum osmolality",
-          "289 mOsm/kg (normal 275-295)"
+          "291 mOsm/kg (normal 275-295)"
         ]
       ]
     },
-    "lead": "Which of the following is the most appropriate next step in the evaluation of this patient's serum sodium?",
+    "lead": "Which of the following best explains this patient's reported serum sodium concentration?",
     "choices": [
       {
         "id": "A",
-        "text": "Fluid restriction to 1 L/day"
+        "text": "Antidiuretic hormone-mediated retention of free water"
       },
       {
         "id": "B",
-        "text": "Hypertonic (3%) saline bolus"
+        "text": "Dilution of plasma by hypotonic intravenous fluid"
       },
       {
         "id": "C",
-        "text": "Repeat sodium on a blood gas analyzer"
+        "text": "Displacement of plasma water by lipid in the analyzed sample"
       },
       {
         "id": "D",
-        "text": "Sodium chloride tablets"
+        "text": "Osmotic shift of water out of cells into the plasma"
       },
       {
         "id": "E",
-        "text": "Tolvaptan"
+        "text": "Renal sodium loss exceeding sodium intake"
       }
     ],
     "answer": "C",
     "explanation": {
       "summary": "Hyponatremia with a normal measured osmolality in a lipemic or hyperproteinemic sample is a laboratory artifact (pseudohyponatremia) and needs no sodium-directed treatment.",
-      "correct": "True hypotonic hyponatremia lowers the measured serum osmolality. Here the sodium is 122 mEq/L but the measured osmolality is normal at 289 mOsm/kg, and the calculated value (2 x 122 + 148/18 + 14/2.8 = about 257) leaves a wide gap. Main laboratory analyzers dilute the sample before measuring sodium (indirect ion-selective electrode) and assume that plasma is about 93% water. With triglycerides above 5,000 mg/dL, lipid displaces plasma water, so each diluted aliquot contains less water and less sodium, and the result is falsely low; the sodium concentration in plasma water is normal. A blood gas analyzer uses a direct ion-selective electrode on undiluted blood and gives the true value. No treatment of the sodium is needed; treating it would cause hypernatremia.",
+      "correct": "True hypotonic hyponatremia lowers the measured serum osmolality. Here the reported sodium is 127 mEq/L but the measured osmolality is normal at 291 mOsm/kg, and the calculated value (2 x 127 + 148/18 + 14/2.8 = about 267) leaves a gap of more than 20. Main laboratory analyzers dilute the sample before measuring sodium (indirect ion-selective electrode) and assume that plasma is about 93% water. With triglycerides this high, lipid displaces plasma water, so each diluted aliquot contains less water and less sodium, and the result is falsely low; the sodium concentration in plasma water, which is what cells see, is normal. Repeating the sodium on a blood gas analyzer, which uses a direct ion-selective electrode on undiluted blood, gives the true value. No treatment of the sodium is needed; fluid restriction or hypertonic saline would be harmful.",
       "distractors": {
-        "A": "Fluid restriction treats euvolemic hypotonic hyponatremia such as SIADH. This patient is isotonic and needs generous fluid for pancreatitis.",
-        "B": "Hypertonic saline is for severe symptomatic hypotonic hyponatremia with seizures or coma. He has no symptoms and his tonicity is normal; giving it would make him truly hypernatremic.",
-        "D": "Salt tablets add solute in chronic SIADH when fluid restriction alone fails. There is no real sodium deficit to replace here.",
-        "E": "Tolvaptan blocks the V2 receptor to produce a water diuresis in euvolemic or hypervolemic hypotonic hyponatremia. It has no role when plasma tonicity is normal."
+        "A": "Excess antidiuretic hormone (pain, nausea, SIADH) causes true hypotonic hyponatremia. The measured osmolality would be low, about 265 to 270 mOsm/kg at this sodium, not 291.",
+        "B": "Lactated Ringer solution is close to isotonic, and 2 L could not lower the sodium this far. Dilutional hyponatremia would also lower the measured osmolality.",
+        "D": "Translocational hyponatremia occurs when glucose or mannitol draws water out of cells; the measured osmolality is then high. A glucose of 148 mg/dL changes the sodium by less than 1 mEq/L.",
+        "E": "Sodium depletion with water replacement (diuretics, salt-wasting states, gastrointestinal loss) gives a truly low sodium with a low measured osmolality and signs of volume depletion."
       },
       "pearl": "Low sodium with normal measured osmolality: think lipid or protein artifact and recheck with a direct electrode.",
       "highYield": [
@@ -1025,7 +1026,7 @@
     "answer": "C",
     "explanation": {
       "summary": "In hyperglycemic crises, fluid comes first and insulin is withheld until the serum potassium is safe, because insulin drives potassium into cells.",
-      "correct": "Glucose above 600 mg/dL, effective osmolality above 320 mOsm/kg, a near-normal pH and bicarbonate, and no significant ketosis define the hyperosmolar hyperglycemic state, here precipitated by infection. Osmotic diuresis has caused a deficit of many liters of water and a large total body potassium deficit. Insulin moves potassium into cells, and falling glucose and volume expansion lower it further, so starting insulin at a potassium of 3.0 mEq/L risks fatal arrhythmia and respiratory muscle weakness. Insulin is held and potassium is replaced until the level is at least 3.3 to 3.5 mEq/L (American Diabetes Association consensus statements); urine output is present, so potassium can be given. Insulin then follows, with potassium added to the fluids to keep the level between 4 and 5 mEq/L.",
+      "correct": "Severe hyperglycemia (1,060 mg/dL) with marked hyperosmolality (effective osmolality 2 x 139 + 1,060/18 = about 337 mOsm/kg), a near-normal pH and bicarbonate, and no significant ketosis is the hyperosmolar hyperglycemic state, here precipitated by infection. Osmotic diuresis has caused a deficit of many liters of water and a large total body potassium deficit. Insulin moves potassium into cells, and falling glucose and volume expansion lower it further, so starting insulin at a potassium of 3.0 mEq/L risks fatal arrhythmia and respiratory muscle weakness. Insulin is held and potassium is replaced until the level is at least 3.3 to 3.5 mEq/L (American Diabetes Association consensus statements); urine output is present, so potassium can be given. Insulin then follows, with potassium added to the fluids to keep the level between 4 and 5 mEq/L.",
       "distractors": {
         "A": "Dextrose is added to the fluids later, when glucose has fallen to about 250 to 300 mg/dL, so that insulin can be continued without hypoglycemia. Free water alone now would not restore his circulating volume.",
         "B": "Intravenous insulin is the right drug at the wrong time. It is started after initial fluid and only once the potassium is at least 3.3 to 3.5 mEq/L.",
@@ -1034,7 +1035,7 @@
       },
       "pearl": "Hyperglycemic crisis: saline first, potassium before insulin if the level is low, then insulin.",
       "highYield": [
-        "Hyperosmolar hyperglycemic state: glucose above 600 mg/dL, effective osmolality above 320 mOsm/kg, pH above 7.30, little or no ketosis, large water deficit",
+        "Hyperosmolar hyperglycemic state: glucose usually above 600 mg/dL, effective osmolality above about 320 mOsm/kg, pH above 7.30, little or no ketosis, large water deficit",
         "Effective osmolality = 2 x sodium + glucose/18; urea is not an effective osmole",
         "Corrected sodium: add about 1.6 mEq/L for each 100 mg/dL of glucose above 100; a normal measured sodium means severe water loss",
         "Total body potassium is depleted even when the serum level is normal or high; hold insulin if potassium is low",
@@ -1070,38 +1071,38 @@
     "choices": [
       {
         "id": "A",
-        "text": "700 kcal and 56 g of protein"
-      },
-      {
-        "id": "B",
         "text": "700 kcal and 105 g of protein"
       },
       {
-        "id": "C",
+        "id": "B",
         "text": "1,750 kcal and 56 g of protein"
       },
       {
-        "id": "D",
+        "id": "C",
         "text": "1,750 kcal and 105 g of protein"
       },
       {
-        "id": "E",
+        "id": "D",
         "text": "3,500 kcal and 105 g of protein"
+      },
+      {
+        "id": "E",
+        "text": "3,500 kcal and 175 g of protein"
       }
     ],
-    "answer": "D",
+    "answer": "C",
     "explanation": {
       "summary": "Estimate energy and protein needs of a critically ill, non-obese surgical patient from body weight.",
-      "correct": "When indirect calorimetry is not available, weight-based estimates are used: about 25 to 30 kcal/kg/day of energy and 1.2 to 2.0 g/kg/day of protein for a critically ill adult who is not obese (ASPEN and SCCM critical care nutrition guideline, 2016). For 70 kg that is 1,750 to 2,100 kcal and 84 to 140 g of protein; 1,750 kcal with 105 g of protein (25 kcal/kg and 1.5 g/kg) falls within both ranges. Protein needs rise in injury because of accelerated muscle breakdown and wound and acute-phase protein synthesis, whereas energy expenditure rises only modestly, so feeds for such patients are relatively protein-dense.",
+      "correct": "When indirect calorimetry is not available, weight-based estimates are used: about 25 to 30 kcal/kg/day of energy and 1.2 to 2.0 g/kg/day of protein for a critically ill adult who is not obese (ASPEN and SCCM critical care nutrition guideline, 2016). The 2022 ASPEN update accepts a lower energy range of 12 to 25 kcal/kg/day during the first 7 to 10 days and keeps the same protein range. For 70 kg, 1,750 kcal with 105 g of protein (25 kcal/kg and 1.5 g/kg) satisfies both documents. Protein needs rise in injury because of accelerated muscle breakdown and wound and acute-phase protein synthesis, whereas energy expenditure rises only modestly, so feeds for such patients are relatively protein-dense.",
       "distractors": {
-        "A": "700 kcal (10 kcal/kg) and 56 g of protein (0.8 g/kg) is a trophic amount of energy with the protein allowance of a healthy unstressed adult. Both are too low as a goal.",
-        "B": "Low-calorie, high-protein feeding is a strategy for critically ill obese patients (about 11 to 14 kcal/kg actual weight with generous protein). This patient has a normal body mass index.",
-        "C": "The energy is right, but 0.8 g/kg/day of protein is the requirement of a healthy adult and does not cover the catabolism of major injury.",
-        "E": "3,500 kcal is 50 kcal/kg. Overfeeding causes hyperglycemia, hepatic steatosis, excess carbon dioxide production and difficulty weaning from the ventilator."
+        "A": "Low-calorie, high-protein feeding (here 10 kcal/kg with 1.5 g/kg of protein) is a strategy for critically ill obese patients. This patient has a normal body mass index, and 700 kcal is only a trophic amount of energy for him.",
+        "B": "The energy is right, but 56 g is 0.8 g/kg/day, the requirement of a healthy adult. It does not cover the catabolism of major injury.",
+        "D": "The protein is right, but 3,500 kcal is 50 kcal/kg. Overfeeding causes hyperglycemia, hepatic steatosis, excess carbon dioxide production and difficulty weaning from the ventilator.",
+        "E": "Both values are excessive: 50 kcal/kg of energy and 2.5 g/kg of protein. Protein at that level is reserved for exceptional losses, and the calorie load is harmful."
       },
       "pearl": "Critically ill, non-obese adult: about 25 kcal/kg and 1.5 g/kg of protein per day.",
       "highYield": [
-        "Energy: about 25-30 kcal/kg/day in critical illness; indirect calorimetry is the most accurate measure when available",
+        "Energy: about 25-30 kcal/kg/day in critical illness (lower intakes are acceptable in the first week); indirect calorimetry is the most accurate measure when available",
         "Protein: healthy adult 0.8-1 g/kg/day; surgical stress and critical illness 1.2-2.0; major burns, open abdomen and continuous renal replacement need the upper end or more",
         "Obese critically ill patients: hypocaloric, high-protein feeding",
         "Fever raises energy expenditure by roughly 10% for each degree Celsius",
@@ -1199,38 +1200,38 @@
       "dermatitis"
     ],
     "stem": "A 46-year-old woman with short bowel syndrome after resection for midgut volvulus has received parenteral nutrition as her only nutrition for 7 weeks. Intravenous lipid emulsion was never started because she has had anaphylaxis to egg and soy. The formula provides dextrose and amino acids by continuous infusion with the standard daily multivitamin and trace element additives. She now has dry, flaking, scaly skin over the trunk, arms and legs, diffuse thinning of scalp hair, and a laparotomy wound that has been slow to heal. Platelet count is 96,000/mm3 and aminotransferases are mildly elevated. Serum zinc is normal.",
-    "lead": "Which of the following laboratory findings is most likely in this patient?",
+    "lead": "Measurement of which of the following is most likely to confirm the diagnosis?",
     "choices": [
       {
         "id": "A",
-        "text": "Elevated plasma triene-to-tetraene ratio"
+        "text": "Plasma triene-to-tetraene ratio"
       },
       {
         "id": "B",
-        "text": "Low erythrocyte transketolase activity"
+        "text": "Serum ceruloplasmin concentration"
       },
       {
         "id": "C",
-        "text": "Low plasma glutathione peroxidase activity"
+        "text": "Serum retinol concentration"
       },
       {
         "id": "D",
-        "text": "Low serum alkaline phosphatase activity"
+        "text": "Serum selenium concentration"
       },
       {
         "id": "E",
-        "text": "Low serum ceruloplasmin concentration"
+        "text": "Whole-blood thiamine diphosphate concentration"
       }
     ],
     "answer": "A",
     "explanation": {
       "summary": "Fat-free parenteral nutrition causes essential fatty acid deficiency, confirmed by an elevated triene-to-tetraene ratio.",
-      "correct": "Humans cannot synthesize linoleic acid (omega-6) or alpha-linolenic acid (omega-3). On fat-free parenteral nutrition, the continuous dextrose infusion keeps insulin high and blocks release of stored linoleic acid from adipose tissue, so deficiency can appear within a few weeks: dry scaly dermatitis, alopecia, thrombocytopenia, impaired wound healing and fatty liver. Without linoleic acid the body cannot make enough arachidonic acid (a tetraene, four double bonds) and instead desaturates oleic acid to Mead acid (a triene, three double bonds). A plasma triene-to-tetraene ratio above 0.2 is the biochemical marker. Prevention requires only a small amount of lipid, about 2% to 4% of total calories as linoleic acid; for this patient a lipid emulsion without soybean oil and egg, or enteral or topical vegetable oil, is sought.",
+      "correct": "Humans cannot synthesize linoleic acid (omega-6) or alpha-linolenic acid (omega-3). On fat-free parenteral nutrition, the continuous dextrose infusion keeps insulin high and blocks release of stored linoleic acid from adipose tissue, so deficiency can appear within a few weeks: dry scaly dermatitis, alopecia, thrombocytopenia, impaired wound healing and fatty liver. Without linoleic acid the body cannot make enough arachidonic acid (a tetraene, four double bonds) and instead desaturates oleic acid to Mead acid (a triene, three double bonds). An elevated plasma triene-to-tetraene ratio (above 0.2 by the classic definition) is the biochemical marker. Prevention requires only a small amount of lipid, about 2% to 4% of total calories as linoleic acid; for this patient a lipid emulsion without soybean oil and egg, or enteral or topical vegetable oil, is sought.",
       "distractors": {
-        "B": "Reduced transketolase activity indicates thiamine deficiency, which presents with lactic acidosis, heart failure or encephalopathy with eye signs. Her multivitamin supplies thiamine.",
-        "C": "Low glutathione peroxidase reflects selenium deficiency, which causes cardiomyopathy and muscle pain and weakness, not a scaly rash. She receives trace elements.",
-        "D": "Alkaline phosphatase is a zinc-dependent enzyme and falls in zinc deficiency, whose rash is crusted and concentrated around the mouth, perineum and hands and feet. Her zinc is normal and replaced daily.",
-        "E": "Low ceruloplasmin indicates copper deficiency, which causes anemia, neutropenia and a myeloneuropathy. Thrombocytopenia with scaly skin and no lipid intake points elsewhere."
+        "B": "Low ceruloplasmin indicates copper deficiency, which causes anemia, neutropenia and a myeloneuropathy. Thrombocytopenia with scaly skin and no lipid intake points elsewhere, and she receives trace elements.",
+        "C": "Vitamin A deficiency causes night blindness, dry eyes, follicular hyperkeratosis and poor wound healing. Her daily multivitamin supplies vitamin A, and it would not explain the thrombocytopenia.",
+        "D": "Selenium deficiency causes cardiomyopathy and muscle pain and weakness, not a scaly rash. She receives selenium in the trace element additive.",
+        "E": "Thiamine deficiency presents with lactic acidosis, heart failure or encephalopathy with eye signs, not with skin changes. Her multivitamin supplies thiamine."
       },
       "pearl": "No lipid in the bag for weeks plus dry scaly skin and low platelets: essential fatty acid deficiency, triene-to-tetraene ratio above 0.2.",
       "highYield": [
@@ -1239,7 +1240,7 @@
         "Marker: triene-to-tetraene (Mead acid to arachidonic acid) ratio above 0.2",
         "Continuous dextrose -> high insulin -> lipolysis suppressed, so body fat stores do not protect",
         "Prevent with lipid emulsion supplying about 2-4% of calories as linoleic acid (in practice, lipid at least twice a week)",
-        "Zinc deficiency looks similar but the rash is perioral and acral with diarrhea and altered taste"
+        "Zinc deficiency looks similar but the rash is perioral and acral with diarrhea and altered taste; alkaline phosphatase, a zinc-dependent enzyme, is low"
       ],
       "mnemonic": {
         "type": "phrase",
@@ -1473,7 +1474,7 @@
       },
       {
         "id": "B",
-        "text": "Hormone- and cytokine-driven muscle proteolysis that feeding does not suppress"
+        "text": "Stress-mediated muscle proteolysis that feeding does not suppress"
       },
       {
         "id": "C",
