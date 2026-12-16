@@ -724,7 +724,7 @@
     navLinks.feedback = fb;
     var more = el("a.tbq-head__more", { href: "#/more" }, "Apps by Dr. C");
     navLinks.more = more;
-    var guides = el("a.tbq-head__guides", { href: "#/guides" }, icon("book", { size: 20 }), el("span", null, "Study guides"));
+    var guides = el("a.tbq-head__guides", { href: "#/guides" }, "Study guides");
     navLinks.guides = guides;
     var head = el("header.tbq-head", null,
       el("a.tbq-brand", { href: "#/home" }, "ABSITE Practice", el("span.tbq-tag", { title: "Questions are drafts until a physician has reviewed them" }, "Beta")),
