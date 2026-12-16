@@ -1,4 +1,4 @@
-/* exam.js — test-taking and review screens for /IMG/practice/. Classic deferred script, loaded after
+/* exam.js — test-taking and review screens for /surgery/ (ABSITE Practice). Classic deferred script, loaded after
  * store.js and app.js. Registers four views: exam, results, review, question. Styles: exam.css (tbx-*).
  *
  * - All bank / learner text goes through textContent (ui.el / text nodes). No innerHTML anywhere.
@@ -350,7 +350,7 @@
 
   // The explanation, laid out for learning. `selected` is the learner's choice (or null).
   // Order: (verdict, drawn by the caller) bottom line, high-yield points, memory aid, why the answer is right, why each
-  // other answer is wrong (the learner's own wrong choice first), then the IMG note, terms and what to review.
+  // other answer is wrong (the learner's own wrong choice first), then terms and what to review.
   // o.inTest: drawn inside a running test, so in-app links open in a new tab instead of leaving the test.
   function buildExplanation(q, selected, o) {
     var ex = q.explanation || {}, d = ex.distractors || {}, box = el("section.tbx-exp", { "aria-label": "Explanation" });
@@ -378,7 +378,8 @@
         el("p", null, d[c.id])));
     });
     if (list.children.length) part("Why the other options are wrong", list);
-    part("For international graduates", ex.imgNote, "tbx-exp__img");
+    /* explanation.imgNote (a note for international graduates in the app this one was copied from) is not shown here:
+       the ABSITE bank does not use it. */
     if (q.glossary && q.glossary.length) {
       var dl = el("dl.tbx-terms__list");
       q.glossary.forEach(function (g) { dl.appendChild(el("dt", null, g.term)); dl.appendChild(el("dd", null, g.plain)); });
@@ -530,7 +531,7 @@
   // fallback below is used only if that script did not load.
   function reportBox(q, o) {
     if (TBQ.reportUI) { try { return TBQ.reportUI.box(q, o || {}); } catch (e) { /* fall back to email */ } }
-    var subject = "USMLE practice: problem with question " + q.id;
+    var subject = "ABSITE practice: problem with question " + q.id;
     var body = "Question ID: " + q.id + "\nTopic: " + (q.topic || "") + "\n\nWhat looks wrong:\n";
     var copied = el("span.tbq-hint", { role: "status" });
     return el("details.tbx-report", null,
@@ -1229,7 +1230,7 @@
       score.appendChild(el("p", null, plural(nScored, "question") + (partial ? " answered" : "") + " is a small sample. If you took many tests like this one, your accuracy would most likely fall between ",
         el("strong", null, lo + "% and " + hi + "%"), " (95% interval). " + (nScored < 40 ? "Short tests are noisy: one or two questions move the number a lot." : "")));
     }
-    score.appendChild(el("p.tbq-small.tbq-muted", null, "This is your result on these practice questions. It is not a predicted USMLE score or a pass estimate."));
+    score.appendChild(el("p.tbq-small.tbq-muted", null, "This is your result on these practice questions. It is not a predicted ABSITE score (percent correct or standard score)."));
     if (partial) score.appendChild(el("p.tbq-small", null, "If the unanswered " + (res.omitted === 1 ? "question counts" : "questions count") + " as wrong, as on a real exam: " + res.correct + " of " + res.total + " (" + ui.fmtPct(res.accuracy) + "). Unanswered questions stay unused in your question bank."));
     page.appendChild(score);
 
@@ -1240,11 +1241,8 @@
       link("tbq-btn tbq-btn--secondary", "#/build", "New test"), link("tbq-btn tbq-btn--quiet", "#/home", "Home")));
 
     page.appendChild(TBQ.learn ? TBQ.learn.resultsAreas(sid, res) : el("section.tbq-stack", { "aria-labelledby": "tbx-r-area" }, el("h2.tbq-h2#tbx-r-area", null, "By area"),
-      el("div.tbq-grid.tbq-grid--2", null, breakdown("By system", res.bySystem), breakdown("By discipline", res.byDiscipline)),
+      el("div.tbq-grid.tbq-grid--2", null, breakdown("By subject", res.bySystem), breakdown("By question type", res.byDiscipline)),
       el("p.tbq-small.tbq-muted", null, "Areas with only a few questions say little on their own. The Performance page adds up all your tests.")));
-    // tebIQ Academy card (js/signup.js): below the score and the area tables, at most once per finished test
-    var academy = TBQ.signup && typeof TBQ.signup.academyCard === "function" ? TBQ.signup.academyCard(sid) : null;
-    if (academy) page.appendChild(academy);
     // "Tell us what you need" (js/feedback.js): one quiet line, on every results page
     if (TBQ.feedback && typeof TBQ.feedback.line === "function") page.appendChild(TBQ.feedback.line("Free, with no sign-up. All we ask is honest feedback on what works and what you need next.", "results"));
     // time
@@ -1349,7 +1347,7 @@
     S = ctx.store || TBQ.store;
     var sid = params.args[0], res = sid ? S.getResults(sid) : null;
     if (!res) { unfinished(root, ctx, sid); return; }
-    // ?f=incorrect|flagged|guessed ("wrong" = incorrect); ?area=system:cardio keeps Previous / Next inside one area
+    // ?f=incorrect|flagged|guessed ("wrong" = incorrect); ?area=system:hpb keeps Previous / Next inside one area
     var fq = params.query.f === "wrong" ? "incorrect" : params.query.f;
     var filter = FILTERS.some(function (f) { return f[0] === fq; }) ? fq : "all";
     var area = params.query.area && TBQ.learn ? TBQ.learn.parseArea(params.query.area) : null;
@@ -1448,7 +1446,7 @@
     root.appendChild(page);
   }
 
-  /* #/question/<id>?from=stats|highyield&area=system:cardio&step=step1 : the learner's most recent attempt at a question
+  /* #/question/<id>?from=stats|highyield&area=system:hpb&step=absite : the learner's most recent attempt at a question
      answered outside one test (Performance drill-down, High-yield review), with Previous / Next through that list. */
   function renderLastAttempt(root, params, ctx, q) {
     var L = TBQ.learn, ctxList = L.listContext(params.query), ids = ctxList.ids, at = ids.indexOf(q.id);

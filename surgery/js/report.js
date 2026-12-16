@@ -1,10 +1,12 @@
 /*
- * TBQ.report: "report a problem / contest the answer" data and networking for /IMG/practice/.
+ * TBQ.report: "report a problem / contest the answer" data and networking for /surgery/ (ABSITE Practice).
+ * In this app the review service is OFF: data/config.json has an empty reviewApi, so nothing is ever posted and the UI
+ * offers an email to support@tebscribe.com instead (js/report-ui.js fallbackBody). No request leaves for any API.
  * Classic script, ES2018, no dependencies, no DOM. Load after store.js and before app.js. The dialog and the
- * Messages view live in js/report-ui.js. Contract with the review service: docs/usmle-practice/review-api.md.
+ * Messages view live in js/report-ui.js. Contract with the review service (not deployed for this app; written for the USMLE practice app this file was copied from): docs/usmle-practice/review-api.md.
  *
  *   Browser:  TBQ.report (the default instance, bound to TBQ.store, started by report-ui.js once the bank loads)
- *   Node:     require("../IMG/practice/js/report.js").create({ storage, fetch, now, random, store, online, configUrl })
+ *   Node:     require("../surgery/js/report.js").create({ storage, fetch, now, random, store, online, configUrl })
  *
  * WHAT IT DOES
  * - Reads data/config.json { reviewApi } (network first, 4 s limit, then the copy saved in tbsg.v1.report.config).

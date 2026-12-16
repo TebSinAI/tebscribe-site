@@ -1,5 +1,5 @@
 /* report-ui.js — "Report a problem / contest the answer" dialog, the Messages view (#/messages), the header
- * badge and the "corrected after a learner report" note, for /IMG/practice/. Classic deferred script, loaded
+ * badge and the "corrected after a learner report" note, for /surgery/ (ABSITE Practice). Classic deferred script, loaded
  * after views.js. Data and networking: js/report.js (TBQ.report). Styles: report.css (tbr-*).
  *
  * TBQ.reportUI
@@ -100,7 +100,7 @@
 
   /* ───────────── the dialog ───────────── */
   function fallbackBody(q, reason) {
-    var subject = "USMLE practice: problem with question " + q.id;
+    var subject = "ABSITE practice: problem with question " + q.id;
     var body = "Question ID: " + q.id + "\nTopic: " + (q.topic || "") + "\n\nWhat looks wrong:\n\n\nThe answer I think is correct (if any):\n";
     var copied = h("span.tbq-hint", { role: "status" });
     var why = reason === "custom"

@@ -79,7 +79,7 @@
     var first = steps.filter(function (s) { return s.count > 0; })[0];
     return first ? first.id : ids[0];
   }
-  /* the learner (or an exam page link) picked an exam: Home, New test, Performance and Plan follow it */
+  /* the learner (or a ?step= / #/start link) picked an exam: Home, New test, Performance and Plan follow it */
   function chooseExam(step) { if (stepIds().indexOf(step) > -1) { savePrefs({ step: step, statsStep: step }); return true; } return false; }
   /* /surgery/?step=absite : read once, drop it from the address, apply when the first view renders (bank loaded) */
   var pendingExam = null;
@@ -916,7 +916,7 @@
   function areaTable(caption, rows, kind, step) {
     var areaKind = kind === "systems" ? "system" : "subject";
     return sortableTable(caption, [
-      { key: "label", label: kind === "systems" ? "System" : "Subject", sort: function (r) { return r.label.toLowerCase(); }, cell: function (r) {
+      { key: "label", label: kind === "systems" ? "Subject" : "Question type", sort: function (r) { return r.label.toLowerCase(); }, cell: function (r) {
         if (!T.learn) return r.label;
         return h("a.tbqv-arealink", { href: "#/stats?area=" + areaKind + ":" + r.id + "&step=" + (step || "all"), "aria-label": r.label + ": show your questions in this area" }, r.label);
       } },
@@ -931,7 +931,12 @@
         return h("div.tbqv-acc", null, h("span", null, h("strong", null, pct(r.accuracy)), " · range " + rangeText(r.interval)), meter(r.interval, r.accuracy, r.label));
       } },
       { key: "time", label: "Mean time", num: true, first: -1, sort: function (r) { return r.n ? r.meanSeconds : null; }, cell: function (r) { return r.n ? secs(r.meanSeconds) : "–"; } },
-      { key: "go", label: "Practice", cell: function (r) { var q = { step: step }; q[kind] = r.id; return h("a.tbq-btn.tbq-btn--quiet.tbq-btn--sm", { href: buildHref(q), "aria-label": "Practice " + r.label }, "Practice"); } }
+      { key: "go", label: kind === "systems" ? "Practice and study" : "Practice", cell: function (r) {
+        var q = { step: step }; q[kind] = r.id;
+        var go = h("a.tbq-btn.tbq-btn--quiet.tbq-btn--sm", { href: buildHref(q), "aria-label": "Practice " + r.label }, "Practice");
+        /* each subject (store "system") has a study guide: #/guides/<system id> (js/guides.js) */
+        return kind === "systems" ? h("span.tbq-row.tbqv-golinks", null, go, h("a.tbq-btn.tbq-btn--quiet.tbq-btn--sm", { href: guideHref(r.id), "data-tbqv-guide": r.id, "aria-label": "Study guide: " + r.label }, "Study guide")) : go;
+      } }
     ], rows.filter(function (r) { return r.total > 0; }), "n");
   }
   function trendChart(points, what) {
@@ -975,14 +980,16 @@
       h("tbody", null, rows.map(function (r) { return h("tr", null, r.map(function (c, i) { return i ? h("td", { class: i >= (numFrom || 1) ? "tbq-num" : null, "data-label": head[i] }, c) : h("th", { scope: "row" }, c); })); }))));
   }
   function renderStats(root, params, ctx) {
-    /* #/stats?area=system:cardio&step=step1 : one area's questions (learn.js) */
+    /* #/stats?area=system:hpb&step=absite : one area's questions (learn.js) */
     if (params.query && params.query.area && T.learn) { var areaOut = T.learn.renderStatsArea(root, params, ctx); if (areaOut !== false) return areaOut; }
     if (params.query && params.query.step) chooseExam(params.query.step);
     var pg = page(root), step = (params.query && params.query.step) || prefs().statsStep || defaultStep(), body = h("div.tbq-stack--lg"), cleanups = [];
     if (step !== "all" && stepIds().indexOf(step) < 0) step = defaultStep();
+    var oneExam = stepIds().length < 2;   /* one exam (ABSITE): no "All / exam" choice, the page is always about it */
+    if (oneExam) step = stepIds()[0];
     pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "Performance"),
       p("How your practice is going, from the answers saved on this device. Ranges are shown instead of single numbers, because a few questions cannot give an exact figure.", "tbq-muted")));
-    pg.appendChild(seg("Show", [{ id: "all", label: "All" }].concat(stepOpts(false)), step, function (v) { step = v; savePrefs({ statsStep: v }); draw(); ctx.announce("Showing " + (v === "all" ? "all exams" : S.label("step", v)) + "."); }));
+    if (!oneExam) pg.appendChild(seg("Show", [{ id: "all", label: "All" }].concat(stepOpts(false)), step, function (v) { step = v; savePrefs({ statsStep: v }); draw(); ctx.announce("Showing " + (v === "all" ? "all exams" : S.label("step", v)) + "."); }));
     pg.appendChild(body);
 
     function draw() {
@@ -992,7 +999,7 @@
       if (!fa.n) {
         body.appendChild(h("div.tbq-card.tbq-card--flat.tbqv-emptycard", null, h("div.tbq-empty__icon", null, ui.icon("chart", { size: 28 })), h("h2.tbq-h2", null, "No answers yet for " + name),
           p("Answer a few questions and this page fills in: accuracy as a range, your weaker areas, your pace and how well your confidence matches your answers.", "tbq-muted"),
-          one && !S.counts({ step: step }).total ? p(noQs(step) + " Choose another exam above.") : h("div.tbq-row", null, link("Start a test", buildHref(one ? { step: step } : {}), "primary", "play"))));
+          one && !S.counts({ step: step }).total ? p(noQs(step) + (oneExam ? "" : " Choose another exam above.")) : h("div.tbq-row", null, link("Start a test", buildHref(one ? { step: step } : {}), "primary", "play"))));
         return;
       }
       /* headline */
@@ -1024,7 +1031,7 @@
         }
         ready.appendChild(h("div.tbq-grid.tbq-grid--2", null,
           h("div", null, h("h3.tbq-h3", null, "What this tells you"), h("ul.tbq-small", null, h("li", null, "How often you were right on a first try in this question set."), h("li", null, "How wide the uncertainty still is."), h("li", null, "Which content areas you have not practiced yet."))),
-          h("div", null, h("h3.tbq-h3", null, "What it does not tell you"), h("ul.tbq-small", null, h("li", null, "It is not a score and not a chance of passing. This tool has no data linking these questions to real exam results."), h("li", null, "These are draft practice questions, not official ones."), h("li", null, "For a real estimate, use an official self-assessment from the NBME before you book or sit the exam.")))));
+          h("div", null, h("h3.tbq-h3", null, "What it does not tell you"), h("ul.tbq-small", null, h("li", null, "It is not a predicted ABSITE score: not a percent correct and not a standard score. This tool has no data linking these questions to real exam results."), h("li", null, "These are draft practice questions, not official ones."), h("li", null, "Your real result comes from the American Board of Surgery through your program, as percent correct and a standard score. The ABSITE has no passing score.")))));
       }
       body.appendChild(ready);
 
@@ -1035,10 +1042,11 @@
         weak.appendChild(h("ul.tbqv-list", null, st.weakest.map(function (w) {
           var q = one ? { step: step } : {}; q[w.kind === "system" ? "systems" : "disciplines"] = w.id;
           return h("li.tbqv-item", null, h("div.tbqv-item__main.tbq-stack--sm", null,
-            h("div.tbqv-item__title", null, w.label, " ", h("span.tbq-chip", null, w.kind === "system" ? "System" : "Discipline"), w.belowOverall ? h("span.tbq-chip.tbq-chip--warn", null, "Below your overall range") : null),
+            h("div.tbqv-item__title", null, w.label, " ", h("span.tbq-chip", null, w.kind === "system" ? "Subject" : "Question type"), w.belowOverall ? h("span.tbq-chip.tbq-chip--warn", null, "Below your overall range") : null),
             meter(w.interval, w.accuracy, w.label),
             h("div.tbq-small.tbq-muted", null, pct(w.accuracy) + " · range " + rangeText(w.interval) + " · " + plural(w.n, "question"))),
-            h("a.tbq-btn.tbq-btn--secondary.tbq-btn--sm", { href: buildHref(q), "aria-label": "Practice this: " + w.label }, "Practice this"));
+            h("div.tbq-row", null, h("a.tbq-btn.tbq-btn--secondary.tbq-btn--sm", { href: buildHref(q), "aria-label": "Practice this: " + w.label }, "Practice this"),
+              w.kind === "system" ? h("a.tbq-btn.tbq-btn--quiet.tbq-btn--sm", { href: guideHref(w.id), "data-tbqv-guide": w.id, "aria-label": "Study guide: " + w.label }, "Study guide") : null));
         })));
         if (one) weak.appendChild(h("div.tbq-row", null, link("Practice my weakest areas together", buildHref({ step: step, preset: "weakest" }), "secondary", "play")));
       } else weak.appendChild(p("Not enough questions in any one area yet. An area is listed after " + MIN_N + " first attempts in it. Mixed blocks will get you there.", "tbq-muted"));
@@ -1046,9 +1054,9 @@
 
       /* tables */
       var missedN = S.counts(f || {}).incorrect;
-      body.appendChild(h("section.tbq-stack", null, h("h2.tbq-h2", null, "By subject and by system"),
-        small("First attempts only. \"few\" = fewer than " + MIN_N + " answered, too few to judge. Select an area to see the questions you missed."),
-        areaTable("By subject", st.byDiscipline, "disciplines", one ? step : null), areaTable("By system", st.bySystem, "systems", one ? step : null),
+      body.appendChild(h("section.tbq-stack", null, h("h2.tbq-h2", null, "By subject and by question type"),
+        small("First attempts only. \"few\" = fewer than " + MIN_N + " answered, too few to judge. Select an area to see the questions you missed. Each subject has a study guide."),
+        areaTable("By subject", st.bySystem, "systems", one ? step : null), areaTable("By question type", st.byDiscipline, "disciplines", one ? step : null),
         T.learn ? h("div.tbq-card.tbq-card--flat.tbqv-hylink", null, h("div.tbq-stack--sm", null, h("h3.tbq-h3", null, "High-yield review"),
           p(missedN ? "The high-yield points and memory aids from the " + plural(missedN, "question") + " you got wrong on your most recent try, in one printable page." : "When you miss a question, its high-yield points and memory aids collect here, in one printable page.", "tbq-small")),
           h("a.tbq-btn.tbq-btn--secondary", { href: "#/highyield?step=" + step }, "Open High-yield review")) : null));
@@ -1057,9 +1065,9 @@
       var cov = h("section.tbq-card.tbq-card--flat.tbq-stack", null, h("h2.tbq-card__title", null, "Coverage against the exam outline"));
       var rc = one ? S.readiness(step).blueprintCoverage : null, bp = one && manifest().blueprint ? manifest().blueprint[step] : null;
       if (!one) cov.appendChild(p("Choose one exam above to compare your practice with that exam's content outline.", "tbq-muted"));
-      else if (!rc || !rc.areas.length) cov.appendChild(p("This site has no content-outline weights for " + name + ", so this comparison is not shown. The official content outline is at usmle.org.", "tbq-muted"));
+      else if (!rc || !rc.areas.length) cov.appendChild(p("This site has no content-outline weights for " + name + ", so this comparison is not shown. The official content outline is on the American Board of Surgery's website (absurgery.org).", "tbq-muted"));
       else {
-        cov.appendChild(h("p.tbq-small", null, h("span.tbq-chip.tbq-chip--warn", null, "Approximate"), " The exam weights are an approximate mapping of the published USMLE content outline onto this site's systems. Confirm at usmle.org."));
+        cov.appendChild(h("p.tbq-small", null, h("span.tbq-chip.tbq-chip--warn", null, "Approximate"), " The exam weights are an approximate mapping of the published ABSITE content outline onto this site's subjects. Confirm against the ", h("a", { href: OUTLINE_URL, rel: "noopener" }, "official content outline (PDF)"), "."));
         cov.appendChild(plainTable("Share of your first attempts compared with the exam weight", ["Content area", "Exam weight", "Your practice", "Questions"], rc.areas.map(function (a) {
           return [a.label, a.weight[0] != null ? a.weight[0] + "–" + a.weight[1] + "%" : "–", a.n ? pct(a.share) : "None yet", a.status === "thin" ? a.n + " (few)" : String(a.n)];
         })));
@@ -1160,39 +1168,15 @@
     });
     var clearRow = h("div.tbq-row", null, clear), unsaved = small("Nothing is saved until you change something above.");
     pg.appendChild(card("Your plan", [
-      seg("Exam", stepOpts(false), o.step, function (v) { o.step = v; save(); }),
-      h("div.tbq-field", null, h("label.tbq-label", { for: dateId }, "Exam date"), date, h("span.tbq-hint", { id: "tbqv-date-hint" }, "Optional. Leave it empty if you have not booked yet."), dateErr),
+      stepIds().length > 1 ? seg("Exam", stepOpts(false), o.step, function (v) { o.step = v; save(); }) : null,
+      h("div.tbq-field", null, h("label.tbq-label", { for: dateId }, "Exam date"), date, h("span.tbq-hint", { id: "tbqv-date-hint" }, "Optional. The ABSITE is usually given in late January, and your program sets the date. Leave it empty if you do not know it yet."), dateErr),
       stepper("Study days per week", o.daysPerWeek, 1, 7, 1, function (v) { o.daysPerWeek = v; save(); }, { unit: "days", hint: "Any days. A rest day each week is a good idea." }),
       stepper("Daily goal", o.dailyGoal, 1, 500, 5, function (v) { o.dailyGoal = v; save(); }, { unit: "questions", hint: "A goal you can keep on a working day is better than a large one you cannot." }),
       clearRow, unsaved
     ]));
 
-    /* optional: the learner's own record of their USMLE timeline. Stored with the plan; no calculation uses it. */
-    var tl = { eligibilityEnd: (plan && plan.eligibilityEnd) || "", attemptsUsed: plan && plan.attemptsUsed != null ? plan.attemptsUsed : null, timelineNotes: (plan && plan.timelineNotes) || "" };
-    var tlMsg = h("span.tbq-hint", { role: "status" }), tlErr = h("span.tbq-hint.tbq-hint--error", { id: "tbqv-elig-err" });
-    function saveTimeline(patch, msg) {
-      var r = S.setPlan(patch);
-      if (!r.ok) { tlErr.textContent = r.message || "That could not be saved."; return; }
-      tlErr.textContent = ""; tlMsg.textContent = msg;
-      draw();
-      ctx.announce(msg);
-    }
-    var elig = h("input.tbq-input", { type: "date", id: "tbqv-elig", value: tl.eligibilityEnd, "aria-describedby": "tbqv-elig-hint tbqv-elig-err" });
-    elig.addEventListener("change", function () { saveTimeline({ eligibilityEnd: elig.value || null }, elig.value ? "Eligibility end date saved." : "Eligibility end date removed."); });
-    var attempts = select("Attempts already used for this Step", [{ id: "", label: "Not recorded" }].concat([0, 1, 2, 3, 4].map(function (n) { return { id: String(n), label: n + " of 4" }; })),
-      tl.attemptsUsed == null ? "" : String(tl.attemptsUsed), function (v) { saveTimeline({ attemptsUsed: v === "" ? null : Number(v) }, v === "" ? "Attempts removed." : "Attempts saved."); },
-      "Four attempts per Step: confirm current rules at usmle.org.");
-    var notes = h("textarea.tbq-textarea", { id: "tbqv-tlnotes", rows: "3", maxlength: "1000" });
-    notes.value = tl.timelineNotes;
-    notes.addEventListener("change", function () { saveTimeline({ timelineNotes: notes.value }, "Notes saved."); });
-    pg.appendChild(h("section.tbq-card.tbq-card--flat", null, h("details.tbqv-details.tbqv-timeline", { open: !!(tl.eligibilityEnd || tl.attemptsUsed != null || tl.timelineNotes) },
-      h("summary", null, h("h2.tbq-card__title", null, "Your USMLE timeline (optional)")),
-      h("div.tbq-stack", null,
-        small("A place to keep your own dates. The app only stores them: it does not check them and they change nothing else. They are saved with your study plan and in your backup file."),
-        h("div.tbq-field", null, h("label.tbq-label", { for: "tbqv-elig" }, "Eligibility period ends"), elig, h("span.tbq-hint", { id: "tbqv-elig-hint" }, "The last day of the period in which you may take this Step. It is on your scheduling permit."), tlErr),
-        attempts,
-        h("div.tbq-field", null, h("label.tbq-label", { for: "tbqv-tlnotes" }, "Notes"), notes, h("span.tbq-hint", null, "For example: permit received, test center booked, documents still needed. Up to 1000 characters.")),
-        tlMsg))));
+    /* The store's plan can also hold eligibilityEnd / attemptsUsed / timelineNotes (a licensing-exam timeline from the app
+       this one was copied from). The ABSITE has no eligibility period or attempt limit, so nothing here shows or edits them. */
     pg.appendChild(out);
 
     function draw() {
@@ -1238,7 +1222,7 @@
       var weeksLeft = ps.daysLeft != null ? ps.daysLeft / 7 : null, stage = weeksLeft == null ? -1 : weeksLeft > 8 ? 0 : weeksLeft > 4 ? 1 : 2;
       var stages = [{ when: "More than 8 weeks before the exam", m: 1.5 }, { when: "4 to 8 weeks before", m: 1.25 }, { when: "The last 4 weeks", m: 1 }];
       var ramp = h("section.tbq-card.tbq-card--flat.tbq-stack", null, h("h2.tbq-card__title", null, "Optional: start with extra time, then tighten"),
-        p("If reading long English vignettes is still slow, you can begin with extra time and move toward standard time as the exam gets closer. This is a suggestion, not a rule. Nothing changes unless you choose it."),
+        p("If long vignettes are still slow for you, you can begin with extra time and move toward standard time as the exam gets closer. This is a suggestion, not a rule. Nothing changes unless you choose it."),
         h("ul.tbqv-list", null, stages.map(function (sg, i) {
           var on = cur.timeMultiplier === sg.m;
           return h("li.tbqv-item" + (i === stage ? ".tbqv-item--now" : ""), null, h("div.tbqv-item__main", null, h("div.tbqv-item__title", null, sg.when, i === stage ? h("span.tbq-chip.tbq-chip--accent", null, "You are here") : null),
@@ -1254,7 +1238,7 @@
 
   /* ───────────── browse ───────────── */
   /* Other names for the same condition, so a disease name finds the questions filed under its cause and the other way
-     round ("beriberi" finds the thiamine items). Each group is one idea; U.K. spellings are included for IMGs.
+     round ("beriberi" finds the thiamine items). Each group is one idea; U.K. spellings are included.
      Terms of 3 letters or fewer only match as whole words. */
   var SYNONYMS = [
     ["beriberi", "thiamine", "vitamin b1", "wernicke", "korsakoff"], ["scurvy", "vitamin c", "ascorbic"], ["pellagra", "niacin", "vitamin b3"],
@@ -1331,7 +1315,7 @@
     pg.appendChild(h("section.tbq-card.tbq-card--flat.tbq-stack", { "aria-label": "Filters" },
       h("div.tbq-field", null, h("label.tbq-label", { for: searchId }, "Search questions"), search),
       h("div.tbqv-filters", null,
-        sel("Exam", "step", opt("All exams", tax.steps)), sel("System", "system", opt("All systems", tax.systems)), sel("Discipline", "discipline", opt("All disciplines", tax.disciplines)),
+        sel("Exam", "step", opt("All exams", tax.steps)), sel("Subject", "system", opt("All subjects", tax.systems)), sel("Question type", "discipline", opt("All question types", tax.disciplines)),
         sel("Status", "status", [{ id: "", label: "Any status" }, { id: "unused", label: "Unused" }, { id: "correct", label: "Correct" }, { id: "incorrect", label: "Incorrect" }, { id: "flagged", label: "Flagged" }, { id: "note", label: "Has a note" }, { id: "due", label: "Due for review" }])),
       hide,
       h("div.tbq-row", null, btn("Clear filters", "quiet", function () { b.step = b.system = b.discipline = b.status = b.q = ""; b.page = 0; ctx.go(params.name); }))));
@@ -1421,26 +1405,27 @@
       seg("Motion", [{ id: "auto", label: "Match my device" }, { id: "on", label: "Reduce motion" }, { id: "off", label: "Allow motion" }], set.reducedMotion, function (v) { put({ reducedMotion: v }, "Motion setting changed."); }),
       h("fieldset.tbq-field", null, h("legend", null, "Reading"), h("div.tbq-choices", null,
         check("Easier reading: more space between letters, words and lines", set.easyRead === true, function (v) { put({ easyRead: v }, v ? "Easier reading spacing is on." : "Easier reading spacing is off."); })),
-        h("span.tbq-hint", null, "Helps with dyslexia and with reading long questions in a second language."))
+        h("span.tbq-hint", null, "Helps with dyslexia and with reading long questions."))
     ]));
-    /* the phone app: install, save, more (js/grow.js) */
-    if (T.grow) pg.appendChild(card("App and account", [
-      p(T.grow.installed() ? "You are using the installed app." : "Add USMLE Practice to your home screen: one tap to open, works offline."),
-      h("div.tbq-row", null, T.grow.installed() ? null : link("Add to home screen", "#/install", "secondary", "download"), link("Save your progress free", "#/save", "secondary"), link("Apps by Dr. C", "#/more", "quiet"))
+    /* the phone app: install, more (js/grow.js). No account: this app has no sign-up and no sync. */
+    if (T.grow) pg.appendChild(card("The app", [
+      p(T.grow.installed() ? "You are using the installed app." : "Add ABSITE Practice to your home screen: one tap to open, works offline."),
+      p("There is no account. Your progress lives on this device; to move it to another one, export a backup file under Your data below and import it there.", "tbq-small tbq-muted"),
+      h("div.tbq-row", null, T.grow.installed() ? null : link("Add to home screen", "#/install", "secondary", "download"), link("Study guides", guideHref(), "secondary", "book"), link("Apps by Dr. C", "#/more", "quiet"))
     ]));
 
     var plan = S.getPlan();
     pg.appendChild(card("Test defaults", [
-      stepper("Time per question", set.secondsPerQuestion, 30, 600, 15, function (v) { put({ secondsPerQuestion: v }); }, { unit: "seconds", hint: "Used when a test's timer is on. The exam allows about " + perQuestion(defaultStep()) + " seconds per question (a 30-minute block of up to 20 questions)." }),
-      seg("Extra time", MULTS.map(function (m) { return { id: m, label: multLabel(m) }; }), set.timeMultiplier, function (v) { put({ timeMultiplier: v }); }, "Extra time: for approved accommodations, or while you build reading speed in English. Applies to tests with the timer on and to exam simulations."),
+      stepper("Time per question", set.secondsPerQuestion, 30, 600, 15, function (v) { put({ secondsPerQuestion: v }); }, { unit: "seconds", hint: "Used when a test's timer is on. The ABSITE allows about " + perQuestion(defaultStep()) + " seconds per question (about 125 questions in a 2.5-hour session)." }),
+      seg("Extra time", MULTS.map(function (m) { return { id: m, label: multLabel(m) }; }), set.timeMultiplier, function (v) { put({ timeMultiplier: v }); }, "Extra time: for approved accommodations, or while you build speed. Applies to tests with the timer on and to exam simulations."),
       h("fieldset.tbq-field", null, h("legend", null, "During a test"), h("div.tbq-choices", null,
         check("Ask how sure I am after each answer", set.confidencePrompt, function (v) { put({ confidencePrompt: v }); }),
-        check("Explain U.S. terms and abbreviations (glossary)", set.showGlossary, function (v) { put({ showGlossary: v }); }),
+        check("Explain terms and abbreviations when a question has a glossary", set.showGlossary, function (v) { put({ showGlossary: v }); }),
         check("Show the timer", set.showTimer !== false, function (v) { put({ showTimer: v }, v ? "The timer will be shown." : "The timer will be hidden."); }),
         check("Show the pace hint under the timer (ahead of pace, on pace, behind pace)", set.showPace !== false, function (v) { put({ showPace: v }); }),
         check("Keyboard shortcuts", set.keyboardShortcuts, function (v) { put({ keyboardShortcuts: v }); })),
         h("span.tbq-hint", null, "With the timer hidden, time is still counted and you are still told when 5 minutes and 1 minute are left. You can also switch the timer and the pace hint during a test.")),
-      seg("Lab units", [{ id: "us", label: "U.S. conventional" }, { id: "si", label: "SI" }], set.units, function (v) { put({ units: v }); }, "USMLE questions usually give values in U.S. conventional units (confirm at usmle.org). SI is there if you trained with it; the lab values reference shows the unit you choose first."),
+      seg("Lab units", [{ id: "us", label: "U.S. conventional" }, { id: "si", label: "SI" }], set.units, function (v) { put({ units: v }); }, "U.S. conventional units are the ones used in most U.S. hospitals. SI is there if you prefer it; the lab values reference shows the unit you choose first."),
       stepper("Daily goal", set.dailyGoal, 1, 500, 5, function (v) { put({ dailyGoal: v }); }, { unit: "questions", hint: plan && plan.dailyGoal ? "Your study plan has its own daily goal (" + plan.dailyGoal + "), which is used while the plan exists." : "Used for today's progress on the home screen." })
     ]));
 
@@ -1475,20 +1460,20 @@
       });
     }
     var scope = "all", rStep = stepIds()[0], rSys = tax.systems[0].id, opt = { notes: false, flags: false, tests: false };
-    var stepSel = select("Which exam", tax.steps, rStep, function (v) { rStep = v; }), sysSel = select("Which system", tax.systems.filter(function (s) { return s.count > 0; }), rSys, function (v) { rSys = v; });
+    var stepSel = select("Which exam", tax.steps, rStep, function (v) { rStep = v; }), sysSel = select("Which subject", tax.systems.filter(function (s) { return s.count > 0; }), rSys, function (v) { rSys = v; });
     stepSel.hidden = sysSel.hidden = true;
     var resetBox = h("fieldset.tbq-field.tbq-stack", null, h("legend", null, "Reset question history"),
       small("Start again as often as you like. There is no limit. Notes and flags are kept unless you choose to delete them."),
-      seg("What to reset", [{ id: "all", label: "All questions" }, { id: "step", label: "One exam" }, { id: "system", label: "One system" }], scope, function (v) { scope = v; stepSel.hidden = v !== "step"; sysSel.hidden = v !== "system"; }),
+      seg("What to reset", [{ id: "all", label: "All questions" }, { id: "step", label: "One exam" }, { id: "system", label: "One subject" }].filter(function (x) { return x.id !== "step" || stepIds().length > 1; }), scope, function (v) { scope = v; stepSel.hidden = v !== "step"; sysSel.hidden = v !== "system"; }),
       stepSel, sysSel,
       h("div.tbq-choices", null, check("Also delete my notes", false, function (v) { opt.notes = v; }), check("Also remove my flags", false, function (v) { opt.flags = v; }), check("Also delete finished tests", false, function (v) { opt.tests = v; })),
       h("div.tbq-row", null, btn("Reset history…", "danger", function () {
         var f = scope === "step" ? { step: rStep } : scope === "system" ? { system: rSys } : null, c = S.counts(f);
-        var where = scope === "step" ? S.label("step", rStep) : scope === "system" ? S.label("system", rSys) + " (all exams)" : "all questions";
+        var where = scope === "step" ? S.label("step", rStep) : scope === "system" ? S.label("system", rSys) : "all questions";
         var gone = ["Answers, the review schedule and the causes you marked for " + (scope === "all" ? "all " + plural(c.used, "answered question") : plural(c.used, "answered question") + " in " + where) + "."];
         if (opt.notes) gone.push("Your notes on those questions.");
         if (opt.flags) gone.push("Your flags on those questions (" + c.flagged + " flagged).");
-        if (opt.tests) gone.push(scope === "system" ? "All finished tests, for every system (tests cannot be split by system)." : "Finished tests" + (scope === "step" ? " for " + where : "") + " and their results.");
+        if (opt.tests) gone.push(scope === "system" ? "All finished tests, for every subject (tests cannot be split by subject)." : "Finished tests" + (scope === "step" ? " for " + where : "") + " and their results.");
         var kept = [];
         if (!opt.notes) kept.push("notes"); if (!opt.flags) kept.push("flags"); if (!opt.tests) kept.push("finished tests and their scores");
         kept.push("settings", "study plan", "study streak");
@@ -1517,15 +1502,14 @@
         });
       })));
     pg.appendChild(card("Your data", [
-      p("Your answers, notes and plan are stored in this browser on this device. They are not sent to a server, so there is no account that can lose your progress, and also no automatic copy. Export a backup now and then, and before you clear your browser data."),
+      p("Your answers, notes and plan are stored in this browser on this device. They are not sent to a server, so there is no account that can lose your progress, and also no automatic copy. Export a backup now and then, and before you clear your browser data. A backup file is also how you move your progress to another phone or computer: export it here, then import it there."),
       p(USAGE_NOTE, "tbq-muted"),
       small("On this device now: history for " + plural(used.used, "answered question") + ", " + plural(nTests, "test") + (info.usedBytes != null ? ", about " + Math.max(1, Math.round(info.usedBytes / 1024)) + " KB" : "") + "." + (info.persistent ? "" : " This browser is not saving to disk, so it will be lost when the tab closes.")),
       h("div.tbq-row", null, btn("Export a backup file", "primary", function () {
-        download("tebscribe-usmle-practice-" + today() + ".json", JSON.stringify(S.exportAll()));
+        download("tebscribe-absite-practice-" + today() + ".json", JSON.stringify(S.exportAll()));
         ui.toast("Backup file saved to your downloads. Keep it somewhere safe.", { kind: "success" });
       }, "download"), filePicker("Import a backup…", "secondary", doImport)),
-      importMsg, h("hr.tbqv-hr"), resetBox, h("hr.tbqv-hr"), eraseBox,
-      T.signup ? h("hr.tbqv-hr") : null, T.signup ? T.signup.settingsBlock() : null
+      importMsg, h("hr.tbqv-hr"), resetBox, h("hr.tbqv-hr"), eraseBox
     ]));
 
     /* custom sets */
@@ -1563,17 +1547,16 @@
     /* about */
     var total = S.counts(), reviewed = ((S.bank() && S.bank().questions) || []).filter(function (q) { return q.status === "physician-reviewed"; }).length;
     pg.appendChild(card("About this tool", [
-      p("TebScribe USMLE Practice is a free practice tool for international medical graduates preparing for USMLE " + listWords(S.taxonomy().steps.map(function (x) { return x.label; })) + ". It is part of the IMG roadmap. It needs no account and it has no paid tier."),
-      examLinks("A page about each exam:"),
+      p("ABSITE Practice by TebScribe is a free practice tool for U.S. general surgery residents preparing for the ABSITE, the American Board of Surgery In-Training Examination. It has practice questions and a study guide for each subject. It needs no account and it has no paid tier."),
       h("p", null, h("strong", null, "Question status. "), REVIEW_NOTE + " Physician reviewed now: " + reviewed + " of " + total.total + ". The others are marked \"Draft\" and can contain mistakes. ", h("a", { href: "#/help?s=quality" }, "How the questions are made"), "."),
-      h("p", null, h("strong", null, "Not official. "), "This tool is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. The questions are original and are not taken from any examination. The tool does not predict a score or a chance of passing."),
-      h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. " + USAGE_NOTE + " " + SIGNUP_NOTE + " The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
+      h("p", null, h("strong", null, "Not official. "), TRADEMARK + " The questions are original and are not taken from any examination. The exam simulation is TebScribe's own practice screen, not the official exam software. The tool does not predict an ABSITE score."),
+      h("p", null, h("strong", null, "Privacy. "), "Your answers, notes, plan and settings are stored in this browser on this device and are never sent to us. We cannot see them and we cannot restore them. There is no sign-up and no sync. " + USAGE_NOTE + " The website itself uses the same ordinary visit analytics as the rest of tebscribe.com, and those follow the choice you made in the site's consent banner. ", h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), "."),
       reviewOn()
-        ? h("p", null, h("strong", null, "Reporting a question. "), "Apart from those counts and an email address you choose to sign up with, the one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), ".")
+        ? h("p", null, h("strong", null, "Reporting a question. "), "Apart from those counts, the one exception is a report you choose to send with \"Report a problem or contest the answer\". It sends the question ID, your answer to it and what you write, with a random number that identifies this browser (no name, no email, no account) to our review service. An AI model, Claude Sonnet, reviews each report, and the physician who runs this site can see every report and every reply. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), ".")
         : h("p", null, h("strong", null, "Reporting a question. "), "\"Report a problem\" under an explanation opens an email to support@tebscribe.com from your own email app, with the question ID filled in. Nothing is sent automatically. A person reads every report. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), "."),
       h("p", null, h("strong", null, "Feedback. "), "The tool is free, with no sign-up. All we ask is honest feedback: tell us what works, what doesn't and what you need next. It goes by email from your own email app; nothing is sent automatically."),
       h("p", null, "For study practice only. Not medical advice."),
-      h("div.tbq-row", null, link("Tell us what you need", "#/feedback", "secondary", "note"), link("Help", "#/help", "secondary", "help"), link("How to memorize", "#/memorize", "quiet", "book"), link("IMG roadmap", "/IMG/", "quiet"))
+      h("div.tbq-row", null, link("Tell us what you need", "#/feedback", "secondary", "note"), link("Help", "#/help", "secondary", "help"), link("Study guides", guideHref(), "secondary", "book"), link("How to memorize", "#/memorize", "quiet", "book"), link("TebScribe", "/", "quiet"))
     ]));
   }
 
@@ -1596,7 +1579,7 @@
   }
   function renderHelp(root, params, ctx) {
     var pg = page(root, "narrow"), set = S.getSettings(), toc = h("ul.tbqv-toc"), secsBox = h("div.tbq-stack--lg"), want = params.query && params.query.s, target = null;
-    pg.appendChild(h("header.tbq-stack--sm", null, h("p.tbq-crumb", null, h("a", { href: "/IMG/" }, "← IMG roadmap")), h("h1.tbq-h1", null, "Help"), p("Short answers about how this practice tool works.", "tbq-muted"),
+    pg.appendChild(h("header.tbq-stack--sm", null, h("p.tbq-crumb", null, h("a", { href: "/" }, "← TebScribe")), h("h1.tbq-h1", null, "Help"), p("Short answers about how this practice tool works.", "tbq-muted"),
       fbLine("Something missing, unclear or wrong?", "help")));
     pg.appendChild(h("nav", { "aria-label": "On this page" }, toc));
     pg.appendChild(secsBox);
@@ -1610,7 +1593,7 @@
 
     sec("quality", "How the questions are made and checked", [
       p(REVIEW_NOTE),
-      p("\"Draft: awaiting physician review\" on a question means exactly this: drafted with AI assistance, checked by an independent AI second reader, and not yet reviewed by a physician. Drafts can contain mistakes. Use them for practice, and check anything that looks wrong against a current reference such as a guideline or textbook."),
+      p("\"Draft: awaiting physician review\" on a question means exactly this: drafted with AI assistance, and not yet reviewed by a surgeon or any other physician. Drafts can contain mistakes. Use them for practice, and check anything that looks wrong against a current reference such as a guideline or textbook."),
       p("None of the questions is copied or recalled from a real exam."),
       h("p", null, "If a question looks wrong, choose \"Report a problem or contest the answer\" under its explanation. ", h("a", { href: "#/help?s=report" }, "How reports are handled"), ".")]);
 
@@ -1618,35 +1601,35 @@
       p("For a practice test you make two separate choices. The exam simulation has its own fixed rules."),
       dl([["Explanations after each question (tutor)", "After each answer you see whether it was right and the full explanation. Good for learning new material."],
         ["Explanations at the end of the test", "You answer every question first, then see your results and all explanations, as on the real exam. Good for practicing test conditions."],
-        ["Timer on", "One clock for the whole test: your time per question (Settings, 90 seconds unless you change it) times the number of questions, times your extra time. When it reaches zero, the test ends and your answers are saved."],
+        ["Timer on", "One clock for the whole test: your time per question (Settings, 72 seconds unless you change it, which is the ABSITE's pace) times the number of questions, times your extra time. When it reaches zero, the test ends and your answers are saved."],
         ["Timer off", "No countdown. The clock counts the time you have used; you can hide it. The time you spend on each question is still recorded, so Performance can show your pace."],
-        ["Exam simulation", "Always timed. Several blocks in a row, each with its own clock, and a shared pool of break time. You cannot pause, and you cannot return to a block after you end it. The screen follows the layout of the computer-based USMLE exams: a Question Status column on the left, tools along the top, the block clock, Lock and End Block along the bottom. It is TebScribe's own practice screen, not the official software."]]),
+        ["Exam simulation", "Always timed. Blocks in a row (the ABSITE calls them sessions), each with its own clock, and break time between them. You cannot pause, and you cannot return to a block after you end it. The screen has a Question Status column on the left, tools along the top, the block clock, and Lock and End Block along the bottom. It is TebScribe's own practice screen, the same one TebScribe's other practice app uses: it is not the American Board of Surgery's exam software and is not meant to look like it."]]),
       p("Any mix works: explanations after each question with a timer, or at the end without one. There is no good evidence that one way is better than another. Use what fits the day. As your exam date gets closer, do more timed tests with explanations at the end, so the pace is familiar.")]);
 
     sec("ways", "Ways to practice", [
       p("Home and New test start with \"How do you want to practice?\". Each choice fills in the test builder for you; you can still change anything before you start."),
-      dl([["Full simulated exam", "Timed 30-minute blocks of up to 20 questions with break time, from all systems. It has as many blocks as the question bank can fill, up to the length of the real exam."],
-        ["By body system, or by subject", "Opens the builder with the systems (or subjects) ready to choose. Pick one or more. Under \"Kind of test\" you can make it a practice test or an exam simulation of only those questions; a simulation with fewer questions has fewer blocks and a smaller share of break time."],
-        ["My weakest areas", "Up to three systems or subjects where your first-try accuracy is lowest, counting only areas with at least " + MIN_N + " answers so a few unlucky questions do not decide. New questions and ones you missed come first. It starts with your last choices for explanations and timer."],
+      dl([["Full simulated exam", "Timed blocks of up to 125 questions, 2.5 hours each, with break time, from all subjects. It has as many blocks as the question bank can fill, up to the two sessions of the real exam."],
+        ["By subject, or by question type", "Opens the builder with the subjects (such as Breast or Vascular) or the question types (such as Applied science or Clinical management) ready to choose. Pick one or more. Under \"Kind of test\" you can make it a practice test or an exam simulation of only those questions; a simulation with fewer questions has fewer blocks and a smaller share of break time."],
+        ["My weakest areas", "Up to three subjects or question types where your first-try accuracy is lowest, counting only areas with at least " + MIN_N + " answers so a few unlucky questions do not decide. New questions and ones you missed come first. It starts with your last choices for explanations and timer."],
         ["Everything I got wrong", "Every question you have ever answered wrong, even if you got it right later. \"Only wrong on my last try\" keeps just the ones whose most recent answer was wrong."]])]);
 
     var fmt = S.taxonomy().steps.map(function (st) { return { s: st, e: examCfg(st.id) }; }).filter(function (x) { return x.e; });
     var paces = fmt.map(function (x) { return Math.round(x.e.blockSeconds / x.e.blockSize); }).filter(function (v, i, a) { return a.indexOf(v) === i; });
     sec("format", "Exam format", [
+      p(ABSITE_FACTS),
+      p("In this app's exam simulation:"),
       h("ul", null, fmt.map(function (x) {
         var e = x.e;
-        if (e.days.length) return h("li", null, h("strong", null, x.s.label + ": "), "two days. ", e.days.map(function (d) {
-          return d.label + ": " + d.blocks + " blocks of up to " + d.blockSize + " multiple-choice questions" + (d.items ? " (" + d.items + " in total)" : "") + ", " + mins(d.blockSeconds) + " per block. ";
-        }), e.excludes);
-        return h("li", null, h("strong", null, x.s.label + ": "), e.blocks + " blocks of up to " + e.blockSize + " questions, " + mins(e.blockSeconds) + " per block, and " + mins(e.breakSeconds) + " of break time for the day.");
+        return h("li", null, h("strong", null, x.s.label + ": "), e.blocks + " blocks of up to " + e.blockSize + " questions, " + mins(e.blockSeconds) + " per block, and up to " + mins(e.breakSeconds) + " of break time between them.");
       })),
       paces.length ? p("That is about " + paces.join(" or ") + " seconds per question.") : null,
-      formatSource("These numbers come from usmle.org, " + FORMAT_CHECKED + ". The format can change, so look again close to your exam:"),
-      p("A timed test of 20 questions here (timer on, explanations at the end) is one block at exam length. The exam simulation uses the same block size, time and break rules, for as many blocks as you choose."),
-      fmt.filter(function (x) { return x.e.excludes; }).map(function (x) {
-        return h("p", null, h("strong", null, x.s.label + " case simulations (CCS). "), CCS_TEXT + " For " + x.s.label + " you choose which day to simulate, and the simulation draws the multiple-choice questions written for that day. Practice CCS with the official software: ", h("a", { href: CCS_URL, rel: "noopener" }, "Step 3 question formats and CCS practice cases on usmle.org"), ".");
-      }),
-      examLinks("More about each exam:")]);
+      formatSource("These facts come from the American Board of Surgery, " + FORMAT_CHECKED + ". The format can change, so confirm with your program before the exam:"),
+      p("The simulation has as many blocks as the question bank can fill, so it can be shorter than the real exam. A shorter timed test (timer on, explanations at the end) uses your own time per question from Settings.")]);
+
+    sec("guides", "Study guides", [
+      p(GUIDES_TEXT + " Use a guide before a block on a new subject, or after one to fix what you missed."),
+      p("On the Performance page, each subject in \"By subject\" and each subject under \"Weakest areas\" has a \"Study guide\" link that opens the guide for that subject. The guides are written the same way as the questions: drafted with AI assistance and not yet reviewed by a surgeon, so check anything that looks wrong against a current reference."),
+      h("div.tbq-row", null, link("Open the study guides", guideHref(), "secondary", "book"))]);
 
     sec("keys", "Keyboard shortcuts", [
       p("On a computer you can answer and move between questions with the keyboard during a test. Press ? during a test to see this list again. Shortcuts are " + (set.keyboardShortcuts ? "on" : "off") + " now; you can change this in Settings."),
@@ -1656,8 +1639,8 @@
       p("Everything also works by touch and by mouse. No part of the app needs a keyboard.")]);
 
     sec("memorize", "How to memorize", [
-      p("A short guide to the study methods with the best support from learning research, such as testing yourself, spacing your reviews and mixing topics, and how to use memory aids without relying on them too much. It ends with a sample week for a working doctor."),
-      h("div.tbq-row", null, link("How to memorize for the USMLE", "#/memorize", "secondary", "book"))]);
+      p("A short guide to the study methods with the best support from learning research, such as testing yourself, spacing your reviews and mixing topics, and how to use memory aids without relying on them too much. It ends with a sample week for a resident on a busy service."),
+      h("div.tbq-row", null, link("How to memorize for the ABSITE", "#/memorize", "secondary", "book"))]);
 
     sec("review", "Spaced review", [
       p("Each question you answer is given a date to come back. A question you missed comes back the next day. A question you got right comes back after a week, then after longer and longer gaps. A lucky guess comes back after three days."),
@@ -1665,7 +1648,7 @@
 
     sec("range", "Why accuracy is shown as a range", [
       p("If you answer 10 questions and get 7 right, your true level could be much lower or higher than 70%. The range shows where it probably is (a 95% interval). With more questions the range gets narrower."),
-      p("Only your first try at each question counts toward the main number. Second tries are easier, so they are shown apart. The app never shows a three-digit score, a percentile or a chance of passing, because it has no data that could support one.")]);
+      p("Only your first try at each question counts toward the main number. Second tries are easier, so they are shown apart. The app never shows a predicted ABSITE percent correct or standard score, because it has no data that could support one.")]);
 
     sec("devices", "Moving your progress to another device", [
       h("ol", null, h("li", null, "On the old device, open Settings and choose \"Export a backup file\"."), h("li", null, "Send the file to the new device (email it to yourself, or use a cloud drive or a cable)."), h("li", null, "On the new device, open Settings and choose \"Import a backup\". \"Add to this device\" keeps what is already there.")),
@@ -1675,21 +1658,13 @@
     sec("privacy", "Privacy: what stays on this device", [
       p("Your answers, notes, flags, plan and settings are saved in this browser only and are never sent to us. There is no account."),
       p(USAGE_NOTE + " These counts follow the choice you made in the cookie banner; you can change it at any time, and Do Not Track or Global Privacy Control turns them off."),
-      p(SIGNUP_NOTE + " Signing up is optional; the form is in Settings, under Your data."),
+      p("There is no sign-up and no sync across devices in this app, so no email address or copy of your progress is sent anywhere. To move your progress, use a backup file (Settings, Your data)."),
       h("p", null, h("a", { href: "#", "data-tb-consent-open": "" }, "Your privacy choices"), ". Apart from that, a report you choose to send about a question is the one other thing that leaves this device; see \"Reporting a problem with a question\" below.")]);
 
     sec("offline", "Using it offline, and adding it to your home screen", [
       p("After the first full load, the app and the questions are kept on your device, so you can practice without a connection. When you see the message \"Ready to use offline\", it is done. This also saves mobile data: later visits download very little."),
       dl([["iPhone or iPad (Safari)", "Tap the Share button, then \"Add to Home Screen\"."], ["Android (Chrome)", "Open the browser menu (three dots), then \"Add to Home screen\" or \"Install app\"."], ["Computer (Chrome or Edge)", "Use the install icon in the address bar, or just bookmark this page."]]),
       p("Offline use needs a browser that supports it, and it does not work in private windows.")]);
-
-    var img = S.taxonomy().steps.map(function (s) { return s.label + ": " + S.counts({ step: s.id, tags: ["img-focus"] }).total; }).join(", ");
-    sec("img", "For international graduates", [
-      dl([["The IMG focus set", "Questions on ethics, communication, patient safety, the U.S. health system and biostatistics (" + img + " questions now). These are the areas international graduates most often report as weak, because they depend on U.S. practice and law more than on medical science."],
-        ["Extra time early is fine", "Reading long vignettes in a second language is slower at first. You can start at 1.25× or 1.5× time and move to 1× as you get faster. The Study plan page shows one way to do this. Aim to practice at standard time for the last weeks."],
-        ["U.S. and SI units", "USMLE questions usually give values in U.S. conventional units, for example glucose in mg/dL (confirm at usmle.org). If you trained with SI units, switch the lab units setting to SI while you learn, and back to U.S. units before the exam."],
-        ["Terms glossary", "U.S. abbreviations and everyday terms in a question, such as ED, PCP or Medicaid, can be explained in plain words. Turn this on or off in Settings."]]),
-      h("p", null, "The exams are one part of the road. The ", h("a", { href: "/IMG/" }, "IMG roadmap"), " covers ECFMG certification, U.S. clinical experience, the Match and visas.")]);
 
     sec("report", "Reporting a problem with a question", reviewOn() ? [
       p("Under every explanation there is \"Report a problem or contest the answer\". Say what is wrong (for example, the answer key, two correct answers, an outdated guideline or a typo), which answer you think is right, and why."),
@@ -1701,23 +1676,23 @@
       p("If your email app does not open, copy the question ID with the \"Copy question ID\" button and write to support@tebscribe.com from any email account.")]);
 
     sec("feedback", "Feedback: tell us what you need", [
-      p("The tool is free and needs no sign-up. All we ask is honest feedback: what works, what doesn't and what you need next, for example more questions for your exam, images, full-length exams, or practice for U.S. patient interviews and notes."),
+      p("The tool is free and needs no sign-up. All we ask is honest feedback: what works, what doesn't and what you need next, for example more questions in one subject, images, a longer exam simulation, or more in the study guides."),
       p("The feedback page asks a few optional questions and builds an email for you. Your own email app sends it to support@tebscribe.com, so nothing is sent automatically, and we read every message. For a problem with one question, \"Report a problem\" under its explanation is quicker."),
       h("div.tbq-row", null, link("Tell us what you need", "#/feedback", "secondary", "note"))]);
 
     sec("question-format", "Question format for your own sets", [
       p("A question file is a JSON array of questions (or an object with a name and a questions array). Text is plain text; HTML is rejected. Each question needs these fields:"),
-      h("pre.tbqv-pre", { tabindex: "0", "aria-label": "Example question in JSON" }, JSON.stringify({ id: "my-set-001", step: "step2ck", system: "cardio", discipline: "medicine", topic: "Aortic stenosis", difficulty: 2, tags: ["murmurs"], stem: "A 72-year-old man comes to the office because of ... (at least 120 characters)", lead: "Which of the following is the most likely diagnosis?", choices: [{ id: "A", text: "..." }, { id: "B", text: "..." }, { id: "C", text: "..." }, { id: "D", text: "..." }], answer: "C", explanation: { summary: "What the question tests (30+ characters).", correct: "Why C is right (150+ characters).", distractors: { A: "Why A is wrong.", B: "Why B is wrong.", D: "Why D is wrong." }, pearl: "One takeaway to remember.", highYield: ["Optional: 3 to 6 short facts worth memorizing (15 to 240 characters each).", "Crescendo-decrescendo murmur louder with Valsalva -> HCM, not aortic stenosis.", "Syncope, angina or heart failure in aortic stenosis -> valve replacement."], mnemonic: { type: "acronym", source: "classic", text: "SAD", meaning: ["Syncope", "Angina", "Dyspnea (heart failure)"], note: "Optional, one line." } }, refs: ["What to review"], status: "draft-ai" }, null, 1)),
-      dl([["step", stepIds().join(", ")], ["system", S.taxonomy().systems.map(function (x) { return x.id; }).join(", ")], ["discipline", S.taxonomy().disciplines.map(function (x) { return x.id; }).join(", ")], ["difficulty", "1 (easier), 2 or 3 (harder)"], ["choices", "4 to 8, with ids A, B, C and so on; one explanation for every wrong choice"], ["status", "draft-ai or physician-reviewed"], ["id", "3 to 41 lower-case letters, digits or hyphens; must not repeat an id already in the bank"],
+      h("pre.tbqv-pre", { tabindex: "0", "aria-label": "Example question in JSON" }, JSON.stringify({ id: "my-set-001", step: "absite", system: "trauma-burns", discipline: "management", topic: "Primary survey", difficulty: 2, tags: ["atls"], stem: "A 30-year-old man is brought to the emergency department after a motorcycle crash ... (at least 120 characters)", lead: "Which of the following is the most appropriate next step in management?", choices: [{ id: "A", text: "..." }, { id: "B", text: "..." }, { id: "C", text: "..." }, { id: "D", text: "..." }], answer: "C", explanation: { summary: "What the question tests (30+ characters).", correct: "Why C is right (150+ characters).", distractors: { A: "Why A is wrong.", B: "Why B is wrong.", D: "Why D is wrong." }, pearl: "One takeaway to remember.", highYield: ["Optional: 3 to 6 short facts worth memorizing (15 to 240 characters each).", "Primary survey order: airway, breathing, circulation, disability, exposure.", "Hypotension after trauma is hemorrhage until proven otherwise."], mnemonic: { type: "acronym", source: "classic", text: "ABCDE", meaning: ["Airway with cervical spine protection", "Breathing", "Circulation with hemorrhage control", "Disability", "Exposure"], note: "Optional, one line." } }, refs: ["What to review"], status: "draft-ai" }, null, 1)),
+      dl([["step", stepIds().join(", ")], ["system (the subject)", S.taxonomy().systems.map(function (x) { return x.id; }).join(", ")], ["discipline (the question type)", S.taxonomy().disciplines.map(function (x) { return x.id; }).join(", ")], ["difficulty", "1 (easier), 2 or 3 (harder)"], ["choices", "4 to 8, with ids A, B, C and so on; one explanation for every wrong choice"], ["status", "draft-ai or physician-reviewed"], ["id", "3 to 41 lower-case letters, digits or hyphens; must not repeat an id already in the bank"],
         ["explanation.highYield", "Optional. A list of 3 to 6 different points, each 15 to 240 characters. Shown as \"High-yield points\" and collected in the High-yield review."],
         ["explanation.mnemonic", "Optional memory aid: type (acronym, phrase or image), source (classic or original), text (2 to 90 characters), meaning and an optional note (5 to 200 characters). For an acronym, meaning is a list with one entry per letter, and the first letters must spell the text. For a phrase or an image, meaning is one sentence (15 to 400 characters) that explains it."]]),
       p("If a file has problems, the import lists them by question so you can fix them.")]);
-    secsBox.appendChild(small("TebScribe USMLE Practice is not affiliated with or endorsed by the USMLE program, the NBME or the FSMB. " + draftNote()));
+    secsBox.appendChild(small("ABSITE Practice by TebScribe is for study only and is not medical advice. " + TRADEMARK + " " + draftNote()));
     if (target) setTimeout(function () { if (ctx.isCurrent()) { target.scrollIntoView({ block: "start" }); target.focus({ preventScroll: true }); } }, 60);
   }
 
-  /* #/start/<step> : the "Start 10 practice questions" link on an exam page. Remembers the exam, creates the test and
-     replaces this address with the test's, so Back returns to the exam page and a reload does not start a second test. */
+  /* #/start/<step> (e.g. #/start/absite): a link that starts 10 practice questions. Remembers the exam, creates the test and
+     replaces this address with the test's, so Back returns to where the link was and a reload does not start a second test. */
   function renderStart(root, params, ctx) {
     var step = params.args && params.args[0], known = chooseExam(step), n = known ? Math.min(10, S.counts({ step: step }).total) : 0;
     if (n) {
@@ -1730,7 +1705,7 @@
     }
     var pg = page(root, "narrow");
     pg.appendChild(h("div.tbq-card.tbq-card--flat.tbqv-emptycard", null, h("h1.tbq-h2", null, known ? noQs(step) : "That exam is not in this app"),
-      p(known ? "Questions for this exam are still being added. You can practice another exam now, or import your own question set in Settings." : "Choose an exam on the home screen.", "tbq-muted"),
+      p(known ? "Questions are still being added. You can import your own question set in Settings." : "This app has one exam, the ABSITE. Start from the home screen.", "tbq-muted"),
       h("div.tbq-row", null, link("Practice home", "#/home", "primary", "home"), link("Build a test", "#/build", "secondary", "plus")), examLinks()));
   }
 

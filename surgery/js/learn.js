@@ -1,13 +1,15 @@
-/* learn.js — learning tools for /IMG/practice/: results by subject and by system with a drill-down into one area,
+/* learn.js — learning tools for /surgery/ (ABSITE Practice): results by subject and by question type with a drill-down into one area,
  * the "Try these again" dialog, the Performance drill-down, and the High-yield review view.
  * Classic deferred script, loaded after store.js, app.js, exam.js and views.js. Styles: learn.css (tbl-*).
  * All bank / learner text goes through textContent (ui.el). No innerHTML.
  *
  * TBQ.learn
- *   parseArea("system:cardio" | "subject:pathology" | "discipline:pathology") -> { kind: "system"|"subject",
- *       storeKind: "system"|"discipline", id, key ("system:cardio" / "subject:pathology"), label, field, noun } | null
+ * WORDS ON SCREEN: the store's "system" is shown as "Subject" and its "discipline" as "Question type" (see views.js).
+ * The area keys in addresses keep the older names: "system:<id>" = a subject, "subject:<id>" = a question type.
+ *   parseArea("system:hpb" | "subject:management" | "discipline:management") -> { kind: "system"|"subject",
+ *       storeKind: "system"|"discipline", id, key ("system:hpb" / "subject:management"), label, field, noun } | null
  *   inArea(question, area) -> boolean
- *   resultsAreas(sid, results) -> <section> with the "By subject" and "By system" tables of one finished test
+ *   resultsAreas(sid, results) -> <section> with the "By subject" and "By question type" tables of one finished test
  *   renderResultsArea(root, params, ctx, results)   #/results/<sid>?area=<key>   (false = no such area: show results)
  *   renderStatsArea(root, params, ctx)              #/stats?area=<key>&step=<step|all>  (false = no such area)
  *   tryAgain(ctx, qids, { label, title })    asks for explanations (after each / at the end) and timer (on / off),
@@ -15,6 +17,8 @@
  *   listContext(query) -> { ids, label, query, back, backLabel }   for #/question/<id>?from=stats|highyield
  *   timerChoice(value, onChange, hint) -> a "Timer: On / Off" segmented control; timerHint(n, on) -> its hint text
  * Views: highyield  #/highyield?step=<step|all>&g=system|subject  (links to the How to memorize guide, js/memorize.js)
+ * Subject pages (#/results/<sid>?area=system:<id>, #/stats?area=system:<id>) and the High-yield review's subject groups
+ * link to that subject's study guide, #/guides/<system id> (js/guides.js).
  */
 (function () {
   "use strict";
@@ -42,9 +46,14 @@
     if (!m) return null;
     var sys = m[1] === "system", storeKind = sys ? "system" : "discipline", tax = S().taxonomy();
     if (!(sys ? tax.systems : tax.disciplines).some(function (x) { return x.id === m[2]; })) return null;
-    return { kind: sys ? "system" : "subject", storeKind: storeKind, id: m[2], key: (sys ? "system:" : "subject:") + m[2], label: lab(storeKind, m[2]), field: sys ? "systems" : "disciplines", noun: sys ? "System" : "Subject" };
+    return { kind: sys ? "system" : "subject", storeKind: storeKind, id: m[2], key: (sys ? "system:" : "subject:") + m[2], label: lab(storeKind, m[2]), field: sys ? "systems" : "disciplines", noun: sys ? "Subject" : "Question type" };
   }
   function inArea(q, a) { return !!(q && a && q[a.storeKind] === a.id); }
+  /* the study guide of a subject (store "system"); null for a question type, which has no guide */
+  function guideLink(area, kind) {
+    if (!area || area.kind !== "system") return null;
+    return link("Study guide: " + area.label, "#/guides/" + enc(area.id), kind || "secondary", "book");
+  }
 
   /* rows of one test: [{ id, label, key, n, correct, missed, accuracy }] sorted weakest first */
   function sessionRows(res, kind) {
@@ -79,26 +88,12 @@
   }
   function resultsAreas(sid, res) {
     var subj = sessionRows(res, "subject"), sys = sessionRows(res, "system"), href = function (r) { return "#/results/" + sid + "?area=" + enc(r.key); };
-    var a = areaTable("By subject", subj, href, FEW), b = areaTable("By system", sys, href, FEW);
-    return h("section.tbq-stack", { "aria-labelledby": "tbl-r-area" }, h("h2.tbq-h2#tbl-r-area", null, "By subject and by system"),
-      h("p.tbq-small.tbq-muted", null, "Weakest areas first. Select an area to see its questions, review your answers or try the missed ones again."),
+    var a = areaTable("By subject", sys, href, FEW), b = areaTable("By question type", subj, href, FEW);
+    return h("section.tbq-stack", { "aria-labelledby": "tbl-r-area" }, h("h2.tbq-h2#tbl-r-area", null, "By subject and by question type"),
+      h("p.tbq-small.tbq-muted", null, "Weakest areas first. Select an area to see its questions, review your answers or try the missed ones again. Each subject's page links to its study guide."),
       h("div.tbq-grid.tbq-grid--2.tbl-areas", null, a, b),
-      h("p.tbq-small.tbq-muted", null, (a.anyFew || b.anyFew ? "An area with fewer than " + FEW + " questions in one test says very little on its own. " : "") + "The Performance page adds up all your tests."),
-      ccsNote(sid));
+      h("p.tbq-small.tbq-muted", null, (a.anyFew || b.anyFew ? "An area with fewer than " + FEW + " questions in one test says very little on its own. " : "") + "The Performance page adds up all your tests."));
   }
-  /* After a Step 3 Day 2 simulation: the real Day 2 goes on with CCS cases, which this tool does not have */
-  var CCS_URL = "https://www.usmle.org/exam-resources/step-3-materials/step-3-formats-questions";
-  function ccsNote(sid) {
-    var ses = null;
-    try { ses = S().getSession(sid); } catch (e) { ses = null; }
-    if (!ses || ses.mode !== "exam" || ses.step !== "step3" || !ses.exam || !ses.exam.day || ses.exam.day.id !== "day2") return null;
-    return h("div.tbq-banner.tbq-banner--info.tbl-ccs", { role: "note" },
-      h("p", null, h("strong", null, "On the real Day 2, the exam is not over yet. "),
-        "After the multiple-choice blocks come 13 to 14 CCS cases, which this tool does not include. CCS (computer-based case simulations) are cases in which you manage a patient over simulated time: you write orders, follow the results and decide what to do next."),
-      h("p", null, "Practice them with the official software and sample cases on usmle.org: ",
-        h("a", { href: CCS_URL, rel: "noopener" }, "Step 3 question formats and CCS practice cases"), "."));
-  }
-
   function verdict(it) {
     return it.selected == null ? h("span.tbq-chip.tbq-chip--warn", null, "Not answered") : it.correct ? h("span.tbq-chip.tbq-chip--ok", null, "Correct") : h("span.tbq-chip.tbq-chip--bad", null, "Incorrect");
   }
@@ -129,6 +124,7 @@
       pg.appendChild(ui.banner("success", "You answered every " + area.label + " question in this test correctly."));
       actions.appendChild(link("Review all in this area", "#/review/" + sid + "/" + (items[0].index + 1) + "?area=" + key, "primary"));
     }
+    var g1 = guideLink(area, "secondary"); if (g1) actions.appendChild(g1);
     pg.appendChild(actions);
     if (missed.length) {
       pg.appendChild(h("section.tbq-stack--sm", { "aria-labelledby": "tbl-miss" }, h("h2.tbq-h2#tbl-miss", null, "Missed and not answered (" + missed.length + ")"),
@@ -185,6 +181,7 @@
     } else pg.appendChild(h("p.tbq-muted", null, "You have not answered any " + area.label + " questions yet."));
     if (c.unused) actions.appendChild(link("Practice this area", buildHref(startQ), missed.length || c.used ? "quiet" : "primary"));
     if (missed.length && c.used > missed.length) actions.appendChild(link("Review all in this area", "#/question/" + enc(answeredIds(f)[0]) + "?from=stats&f=all" + qs, "quiet"));
+    var g2 = guideLink(area, "secondary"); if (g2) actions.appendChild(g2);
     pg.appendChild(actions);
     function row(id, fq) {
       var q = S().getQuestion(id), l = lastOf(id);
@@ -276,11 +273,11 @@
     pg.appendChild(h("p.tbq-crumb", null, h("a", { href: "#/stats" }, "← Performance"), " · ", h("a", { href: "#/browse" }, "Browse")));
     pg.appendChild(h("header.tbq-stack--sm", null, h("h1.tbq-h1", null, "High-yield review"),
       h("p.tbq-muted", null, "The high-yield points and memory aids from the questions you got wrong on your most recent try. Read them, then try the questions again. When you answer a question correctly, it leaves this list."),
-      h("p.tbq-small.tbl-noprint", null, "Reading is not enough on its own: cover each point and try to recall it first. ", h("a", { href: "#/memorize" }, "How to memorize for the USMLE"), ".")));
+      h("p.tbq-small.tbl-noprint", null, "Reading is not enough on its own: cover each point and try to recall it first. ", h("a", { href: "#/memorize" }, "How to memorize for the ABSITE"), ".")));
     var steps = [{ id: "all", label: "All" }].concat(S().taxonomy().steps.filter(function (s) { return s.count > 0; }).map(function (s) { return { id: s.id, label: s.label }; }));
     var controls = h("div.tbl-hy__controls.tbl-noprint", null,
-      seg("Exam", steps, step, function (v) { step = v; ctx.go("/highyield?step=" + enc(step) + "&g=" + g, { replace: true }); }),
-      seg("Group by", [{ id: "system", label: "System" }, { id: "subject", label: "Subject" }], g, function (v) { g = v; ctx.go("/highyield?step=" + enc(step) + "&g=" + g, { replace: true }); }));
+      stepIds().length > 1 ? seg("Exam", steps, step, function (v) { step = v; ctx.go("/highyield?step=" + enc(step) + "&g=" + g, { replace: true }); }) : null,
+      seg("Group by", [{ id: "system", label: "Subject" }, { id: "subject", label: "Question type" }], g, function (v) { g = v; ctx.go("/highyield?step=" + enc(step) + "&g=" + g, { replace: true }); }));
     pg.appendChild(controls);
     var groups = hyGroups(step, g), total = groups.reduce(function (a, x) { return a + x.ids.length; }, 0), qs = "?from=highyield&step=" + enc(step) + "&g=" + g;
     if (!total) {
@@ -297,6 +294,8 @@
       h("span.tbq-small.tbq-muted", null, plural(total, "question") + " in " + plural(groups.length, "group"))));
     groups.forEach(function (gr) {
       var sec = h("section.tbl-hy__group.tbq-stack", { "aria-labelledby": "tbl-hy-" + gr.id }, h("h2.tbq-h2", { id: "tbl-hy-" + gr.id }, gr.label + " (" + gr.ids.length + ")"));
+      /* grouped by subject: each group links to that subject's study guide (js/guides.js) */
+      if (g === "system") sec.appendChild(h("p.tbq-small.tbl-noprint", null, h("a", { href: "#/guides/" + enc(gr.id), "aria-label": "Study guide: " + gr.label }, "Study guide for this subject")));
       gr.ids.forEach(function (id) {
         var qq = S().getQuestion(id), ex = (qq && qq.explanation) || {}, l = lastOf(id);
         var hy = parts.highYield ? parts.highYield(ex.highYield, "h4") : null, mn = parts.memoryAid ? parts.memoryAid(ex.mnemonic, "h4") : null;
@@ -310,7 +309,7 @@
       body.appendChild(sec);
     });
     pg.appendChild(body);
-    pg.appendChild(h("p.tbq-small.tbq-muted", null, "Every question here is a draft until a physician has reviewed it. If something looks wrong, check it against a current reference."));
+    pg.appendChild(h("p.tbq-small.tbq-muted", null, "Every question here is a draft until a surgeon or another physician has reviewed it. If something looks wrong, check it against a current reference."));
     root.appendChild(pg);
   }
 
