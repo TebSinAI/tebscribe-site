@@ -20,6 +20,8 @@
  *
  * HOW IT HOOKS IN (no calls scattered through the views)
  * - Wraps store methods: createSession -> practice_test_start, submitQuestion -> practice_question_answered (tutor),
+ *   createSession / nextBlock -> practice_start { step, mode, timed, block }, nextBlock / finishSession -> practice_complete
+ *   (one per block; step is "1", "2ck", "3" or "mixed"; practice_complete is a key event in GA),
  *   finishSession -> practice_question_answered for each answer not yet sent + practice_test_finish,
  *   setFlag / setQuestionFlag -> practice_flag, exportAll / importAll -> practice_backup.
  * - Wraps report.submit -> practice_report_submit; report.onChange (reply/status) -> practice_report_result.
@@ -28,7 +30,8 @@
  * - Listens for the "tbq:route" window event that app.js dispatches on each render -> practice_view
  *   (+ practice_highyield_view). report-ui.js calls TBQ.track for practice_report_open / practice_report_fallback.
  * - signup.js calls TBQ.track for practice_signup { placement, result }, practice_academy_click { link, placement } and
- *   GA's recommended generate_lead { form: "practice_app" } (a new email subscriber). The email address is never passed.
+ *   GA's recommended generate_lead { form: "practice_app" } and sign_up { method: "practice_app" } (a new email subscriber;
+ *   sign_up is the name shared with tebiq.com). The email address is never passed.
  * - feedback.js calls TBQ.track for practice_feedback { exam, needs, action } (Send by email / Copy feedback): category ids
  *   only. needs must be a comma-separated list of lower-case ids; the written answers are never passed.
  */
@@ -38,11 +41,11 @@
   const EVENTS = ["practice_view", "practice_test_start", "practice_question_answered", "practice_test_finish",
     "practice_report_open", "practice_report_submit", "practice_report_fallback", "practice_report_result",
     "practice_highyield_view", "practice_backup", "practice_flag", "practice_signup", "practice_academy_click", "generate_lead",
-    "practice_feedback"];
+    "practice_feedback", "sign_up", "practice_start", "practice_complete"];
   const PARAMS = ["view", "step", "mode", "timed", "question_count", "pool", "source", "file", "day", "blocks",
     "question_id", "system", "discipline", "correct", "first_attempt", "confidence", "seconds",
     "answered", "unanswered", "percent_correct", "minutes", "kind", "route", "keep_out", "action", "outcome",
-    "on", "group", "merge", "ok", "placement", "result", "link", "form", "exam", "needs", "transport_type", "page_location"];
+    "on", "group", "merge", "ok", "placement", "result", "link", "form", "exam", "needs", "method", "block", "transport_type", "page_location"];
   const VIEWS = ["home", "build", "exam", "results", "review", "question", "stats", "plan", "browse", "settings", "help",
     "messages", "highyield", "start", "exam_page", "feedback", "memorize"];
   // practice_test_start "source" values a caller may name itself (createSession opts.source), from the "How do you want to
@@ -53,7 +56,7 @@
   // practice_feedback "needs": a comma-separated list of checkbox ids (feedback.js NEEDS), nothing else.
   const LIST_RE = /^[a-z_]{1,20}(?:,[a-z_]{1,20}){0,11}$/;
   const MAX_NUM = 1e7;
-  const BEACON = { practice_question_answered: 1, practice_test_finish: 1, practice_report_fallback: 1, practice_academy_click: 1, practice_feedback: 1 };
+  const BEACON = { practice_question_answered: 1, practice_test_finish: 1, practice_report_fallback: 1, practice_academy_click: 1, practice_feedback: 1, practice_complete: 1 };
 
   function isObj(v) { return v !== null && typeof v === "object" && !Array.isArray(v); }
 
@@ -107,6 +110,15 @@
     const out = { mode: s && s.mode, timed: !!(s && s.timed) };
     if (s && s.step) out.step = s.step;
     return out;
+  }
+  // practice_start / practice_complete: one per block. step is "1", "2ck" or "3" ("mixed" for a test with no single
+  // exam, such as an imported set); block is 1 for an ordinary test and 1..n in an exam simulation.
+  function shortStep(step) {
+    const m = /^step(1|2ck|3)$/.exec(String(step || ""));
+    return m ? m[1] : "mixed";
+  }
+  function blockParams(s, blockIndex) {
+    return { step: shortStep(s && s.step), mode: s && s.mode, timed: !!(s && s.timed), block: (Number(blockIndex) || 0) + 1 };
   }
   function answeredParams(s, qid, it, store) {
     const m = questionMeta(qid, store);
@@ -176,7 +188,7 @@
   function create(opt) {
     opt = opt || {};
     const win = opt.win || (typeof window !== "undefined" ? window : null);
-    let store = null, lastView = null, lastViewAt = 0;
+    let store = null, lastView = null, lastViewAt = 0, openBlock = -1;
     const seenResults = Object.create(null);
     const now = opt.now || Date.now;
     const routeName = () => { try { const r = opt.route ? opt.route() : null; return r && r.name; } catch (e) { return null; } };
@@ -216,15 +228,38 @@
       if (!s || s.__tbqAnalytics) return;
       store = s;
       try { s.__tbqAnalytics = true; } catch (e) {}
-      wrap(s, "createSession", { after: (r, a) => { if (r && r.ok && r.session) safeTrack("practice_test_start", startParams(r.session, a[0], routeName())); } });
+      wrap(s, "createSession", { after: (r, a) => {
+        if (!r || !r.ok || !r.session) return;
+        safeTrack("practice_test_start", startParams(r.session, a[0], routeName()));
+        safeTrack("practice_start", blockParams(r.session, 0));
+      } });
+      // exam simulation: closing a block completes it; unless it was the last one, the next block starts
+      wrap(s, "nextBlock", {
+        before: (sid) => { const x = s.getSession(sid); return x && x.exam ? { ses: x, index: x.exam.blockIndex } : null; },
+        after: (r, a, b) => {
+          if (!r || !r.ok || !b) return;
+          safeTrack("practice_complete", blockParams(b.ses, b.index));
+          if (!r.done) safeTrack("practice_start", blockParams(b.ses, r.blockIndex));
+        }
+      });
       wrap(s, "submitQuestion", { after: (r, a) => {
         if (!r || !r.ok) return;
         const ses = s.getSession(a[0]), it = (ses && ses.items && ses.items[a[1]]) || {};
         safeTrack("practice_question_answered", answeredParams(ses, a[1], { correct: r.correct, firstTime: r.firstTime, confidence: it.confidence, ms: it.elapsedMs }, s));
       } });
       wrap(s, "finishSession", {
-        before: (sid) => { const x = s.getSession(sid); return x && x.status !== "finished" ? x : null; },
-        after: (r, a, before) => { if (r && r.ok && !r.already && before && r.results) finishEvents(before, r.results, s).forEach((e) => safeTrack(e[0], e[1])); }
+        before: (sid) => {
+          const x = s.getSession(sid); if (!x || x.status === "finished") return null;
+          // the block that is still open when the test is finished (an exam block closed by nextBlock was already reported)
+          const ex = x.exam, cur = ex && ex.blocks ? ex.blocks[ex.blockIndex] : null;
+          openBlock = ex ? (cur && cur.status !== "done" ? ex.blockIndex : -1) : 0;
+          return x;
+        },
+        after: (r, a, before) => {
+          if (!(r && r.ok && !r.already && before && r.results)) return;
+          finishEvents(before, r.results, s).forEach((e) => safeTrack(e[0], e[1]));
+          if (openBlock >= 0) safeTrack("practice_complete", blockParams(before, openBlock));
+        }
       });
       wrap(s, "setFlag", { after: (r, a) => { if (r && r.ok) safeTrack("practice_flag", { question_id: questionIdFor(a[1], s), on: !!a[2], step: questionMeta(a[1], s).step }); } });
       wrap(s, "setQuestionFlag", { after: (r, a) => { if (r && r.ok) safeTrack("practice_flag", { question_id: questionIdFor(a[0], s), on: !!a[1], step: questionMeta(a[0], s).step }); } });

@@ -245,6 +245,8 @@
             window.gtag("event", "generate_lead", { form: "img_roadmap",
               campaign_source: String(x.utm_source || "").slice(0, 40),
               campaign_name: String(x.utm_campaign || "").slice(0, 40) });
+            // the same moment under its own name, so it can be a key event in GA
+            window.gtag("event", "roadmap_signup", { form: "img_roadmap" });
           }
         })
         .catch(function () { m.textContent = t("m_fail"); });

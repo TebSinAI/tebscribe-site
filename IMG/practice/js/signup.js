@@ -112,7 +112,7 @@
         busy = false; go.disabled = false;
         say(r.message, r.ok ? "ok" : "bad");
         if (r.result) track("practice_signup", { placement: placement, result: r.result });
-        if (r.lead) track("generate_lead", { form: "practice_app" });
+        if (r.lead) { track("generate_lead", { form: "practice_app" }); track("sign_up", { method: "practice_app" }); }
         if (r.ok) {
           savePrefs({ signupDone: true });
           input.value = "";

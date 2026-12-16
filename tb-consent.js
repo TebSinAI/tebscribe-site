@@ -7,6 +7,7 @@
  * Consent Mode v2 defaults are pushed as 'denied' before anything else.
  *
  * Include (self-hosted, one line per page):
+ *   <script defer src="/tb-track.js?v=1"></script>      (first: it names the page's content group)
  *   <script defer src="/tb-consent.js" data-ga="G-XXXXXXXXXX"></script>
  * Footer link that reopens the choice:
  *   <a href="#" data-tb-consent-open>Your Privacy Choices</a>
@@ -78,7 +79,17 @@
     // page_location without the #fragment: app routes such as /IMG/practice/#/exam/<id> carry local ids.
     var loc = "";
     try { loc = location.href.split("#")[0]; } catch (e) {}
-    gtag("config", GA, loc ? { anonymize_ip: true, page_location: loc } : { anonymize_ip: true });
+    var cfg = { anonymize_ip: true };
+    if (loc) cfg.page_location = loc;
+    // content_group = the part of the site (home, tebiq, tebdictate, tebchart, img, usmle_practice, ...): GA's
+    // built-in "Content group" dimension, on page_view and every later event. /tb-track.js owns the mapping.
+    try {
+      cfg.content_group = window.TBTrack && window.TBTrack.group ? window.TBTrack.group(location.pathname)
+        : /^\/IMG\/practice/i.test(location.pathname) ? "usmle_practice" : "other";
+    } catch (e) {}
+    // ?ga_debug=1 on any page: this visit shows in GA's Admin > DebugView (for checking events; nothing else changes)
+    try { if (/[?&]ga_debug=1(&|$)/.test(location.search)) cfg.debug_mode = true; } catch (e) {}
+    gtag("config", GA, cfg);
   }
 
   var banner = null, opener = null;
