@@ -1,0 +1,992 @@
+[
+ {
+  "id": "ab-onc-001",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "applied-science",
+  "topic": "Cell cycle phase and radiosensitivity",
+  "difficulty": 1,
+  "tags": [
+   "radiation-biology",
+   "cell-cycle"
+  ],
+  "stem": "A 61-year-old man with a locally advanced mid-rectal adenocarcinoma is about to begin neoadjuvant chemoradiation. He asks the surgical team how radiation kills tumor cells. He is told that ionizing radiation produces oxygen-derived free radicals that cause double-strand DNA breaks, and that a cell's vulnerability to this damage changes as it moves through the cell cycle.",
+  "lead": "Cells in which phase of the cell cycle are most sensitive to ionizing radiation?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "G0"
+   },
+   {
+    "id": "B",
+    "text": "G1"
+   },
+   {
+    "id": "C",
+    "text": "Early S"
+   },
+   {
+    "id": "D",
+    "text": "Late S"
+   },
+   {
+    "id": "E",
+    "text": "G2 and M"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Tests the relationship between cell cycle phase and sensitivity to ionizing radiation: G2 and mitosis are the most sensitive, late S phase the most resistant.",
+   "correct": "Cells are most easily killed by radiation in late G2 and in mitosis. The chromatin is condensed, and there is little time to repair a double-strand break before the damaged chromosomes are pulled apart, so the cell dies a mitotic death. This is one reason that rapidly dividing tissues (mucosa, marrow, skin) and rapidly dividing tumors respond early, and why radiosensitizing drugs that hold cells in G2 and M, such as taxanes, increase the effect of radiation.",
+   "distractors": {
+    "A": "Quiescent G0 cells are not cycling and are relatively resistant. Slowly dividing tissues show their radiation injury late for this reason.",
+    "B": "G1 is of intermediate sensitivity. Cells with intact p53 arrest at the G1 checkpoint to repair damage before DNA synthesis.",
+    "C": "Sensitivity falls as the cell moves through S phase. Early S is less sensitive than G2 and M, although not as resistant as late S.",
+    "D": "Late S is the most resistant phase. A sister chromatid is present, so double-strand breaks are repaired accurately by homologous recombination."
+   },
+   "pearl": "Radiation: most lethal in G2 and M, least lethal in late S. Oxygen makes the damage permanent, so hypoxic tumor cells are radioresistant.",
+   "highYield": [
+    "Most radiosensitive phases: G2 and M; most radioresistant: late S",
+    "The lethal lesion is the double-strand DNA break, produced mostly indirectly by hydroxyl radicals from water",
+    "Oxygen fixes free-radical damage -> hypoxic (large, necrotic) tumors need a higher dose",
+    "Late S is resistant because homologous recombination has a sister chromatid to copy from",
+    "Fluorouracil and capecitabine are given with rectal radiation as radiosensitizers"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Caught mid-split, hit hardest; Safe in late S",
+    "meaning": "A cell that is dividing or about to divide (M and G2) has no time to mend a broken chromosome and dies. A cell late in S phase has a spare copy of its DNA beside the break and repairs it, so it is the hardest to kill."
+   }
+  },
+  "refs": [
+   "Review: radiation biology, cell cycle phase sensitivity and the oxygen effect"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-002",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "applied-science",
+  "topic": "Oncogene activation in gastrointestinal stromal tumor",
+  "difficulty": 2,
+  "tags": [
+   "oncogenes",
+   "tumor-suppressors",
+   "gist"
+  ],
+  "stem": "A 59-year-old man is evaluated for melena. Upper endoscopy shows a 6-cm submucosal mass on the greater curvature of the stomach with a central ulcer. Endoscopic ultrasound-guided fine-needle aspiration shows spindle cells that stain strongly for CD117 and DOG1. CT shows no metastases. Before resection, the tumor is sent for mutation testing.",
+  "lead": "Which of the following genetic mechanisms most likely drives this tumor?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Activating mutation of a receptor tyrosine kinase gene"
+   },
+   {
+    "id": "B",
+    "text": "Amplification of a nuclear transcription factor gene"
+   },
+   {
+    "id": "C",
+    "text": "Biallelic inactivation of a DNA mismatch repair gene"
+   },
+   {
+    "id": "D",
+    "text": "Loss of both alleles of a cell cycle checkpoint gene"
+   },
+   {
+    "id": "E",
+    "text": "Translocation creating a chimeric transcription factor"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Tests the difference between oncogene activation (dominant, one allele) and tumor suppressor loss (both alleles), using the KIT mutation of gastrointestinal stromal tumor.",
+   "correct": "A spindle cell tumor of the stomach wall that stains for CD117 (the KIT protein) and DOG1 is a gastrointestinal stromal tumor, which arises from the interstitial cells of Cajal. About three quarters carry a gain-of-function mutation in KIT, and most of the rest carry one in PDGFRA. Both genes encode receptor tyrosine kinases. The mutation makes the receptor signal without its ligand, and a single mutated allele is enough because the effect is dominant: this is the definition of an activated proto-oncogene. It is also why imatinib, which blocks the kinase, works.",
+   "distractors": {
+    "B": "Gene amplification is another way to activate an oncogene, as with MYCN in neuroblastoma or HER2 in breast cancer, but it is not the driver of this tumor.",
+    "C": "Loss of both copies of a mismatch repair gene (MLH1, MSH2, MSH6, PMS2) causes microsatellite instability, as in Lynch syndrome colorectal and endometrial cancer.",
+    "D": "This describes a classic tumor suppressor such as RB1 or TP53, which follows the two-hit model: the cell loses control only when both alleles are lost.",
+    "E": "Fusion transcription factors drive translocation sarcomas, such as EWSR1-FLI1 in Ewing sarcoma and SS18-SSX in synovial sarcoma, which do not stain for CD117 and DOG1."
+   },
+   "pearl": "Oncogene: one activated allele is enough (gain of function). Tumor suppressor: both alleles must be lost (two hits).",
+   "highYield": [
+    "GIST: interstitial cell of Cajal origin, CD117 (KIT) and DOG1 positive, activating KIT or PDGFRA mutation",
+    "Proto-oncogenes act dominantly: RET (MEN 2), KIT, RAS, MYC, HER2",
+    "Tumor suppressors need two hits: APC, TP53, RB1, PTEN, BRCA1/2, CDH1, VHL",
+    "KIT exon 11 mutation -> best response to imatinib; PDGFRA D842V -> imatinib resistant",
+    "Hereditary cancer syndromes are nearly all tumor suppressor defects; MEN 2 (RET) is the classic inherited oncogene"
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Oncogene = a stuck gas pedal; tumor suppressor = two brake lines",
+    "meaning": "One stuck pedal is enough to make the car run away, so a single activated allele (KIT, RET, RAS) drives a tumor. A car still stops with one brake line intact, so both alleles of a suppressor (APC, TP53, RB1) must be cut."
+   }
+  },
+  "refs": [
+   "Review: oncogenes versus tumor suppressor genes, the two-hit model, KIT and PDGFRA in GIST"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-003",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "management",
+  "topic": "Tumor lysis syndrome",
+  "difficulty": 2,
+  "tags": [
+   "tumor-lysis",
+   "oncologic-emergency",
+   "electrolytes"
+  ],
+  "stem": "A 19-year-old man underwent ileocecal resection 9 days ago for an intussusception. Pathology showed Burkitt lymphoma, and CT showed bulky retroperitoneal lymphadenopathy. He was started on allopurinol and intravenous fluids, and received his first cycle of chemotherapy 36 hours ago. Urine output has fallen to 15 mL/h over the past 6 hours. He has no tetany or paresthesias. Pulse is 96/min and blood pressure is 126/78 mm Hg. The lungs are clear and there is no edema. The electrocardiogram is normal. Glucose-6-phosphate dehydrogenase activity measured before treatment was normal.",
+  "table": {
+   "caption": "Laboratory studies",
+   "headers": [
+    "Test",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Potassium",
+     "5.4 mEq/L"
+    ],
+    [
+     "Phosphorus",
+     "8.6 mg/dL"
+    ],
+    [
+     "Calcium",
+     "7.0 mg/dL (1.75 mmol/L)"
+    ],
+    [
+     "Uric acid",
+     "14.2 mg/dL"
+    ],
+    [
+     "Creatinine",
+     "2.3 mg/dL (203 micromol/L); 0.8 mg/dL before chemotherapy"
+    ],
+    [
+     "Lactate dehydrogenase",
+     "2,900 U/L"
+    ]
+   ]
+  },
+  "lead": "In addition to continued aggressive intravenous hydration and cardiac monitoring, which of the following is the most appropriate treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Furosemide"
+   },
+   {
+    "id": "B",
+    "text": "Higher-dose allopurinol"
+   },
+   {
+    "id": "C",
+    "text": "Rasburicase"
+   },
+   {
+    "id": "D",
+    "text": "Sodium bicarbonate"
+   },
+   {
+    "id": "E",
+    "text": "Sodium polystyrene sulfonate"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Tests recognition of established tumor lysis syndrome and the choice of rasburicase, which removes uric acid that has already formed.",
+   "correct": "Hyperuricemia, hyperphosphatemia, hypocalcemia, a rising potassium and acute kidney injury within 3 days of chemotherapy for a bulky, fast-growing lymphoma is tumor lysis syndrome. The kidney is being injured by uric acid and calcium phosphate crystals. Rasburicase is a recombinant urate oxidase that converts existing uric acid to soluble allantoin and lowers the level within hours, so it is the treatment for established tumor lysis with marked hyperuricemia, together with vigorous hydration. Hemodialysis is used if oliguria, hyperkalemia or hyperphosphatemia does not respond.",
+   "distractors": {
+    "A": "A loop diuretic is used only to maintain urine flow once the patient is volume replete or is overloaded. He has no signs of overload, and furosemide does not lower uric acid.",
+    "B": "Allopurinol inhibits xanthine oxidase and prevents new uric acid from forming. It does not remove uric acid already present, and it lets xanthine accumulate, which can also precipitate in the tubules.",
+    "D": "Urinary alkalinization is no longer advised. It makes uric acid more soluble but promotes calcium phosphate precipitation in the kidney when phosphate is high, and it lowers ionized calcium further.",
+    "E": "A potassium-binding resin acts slowly and treats only one consequence. With a normal electrocardiogram and a mildly raised potassium, the priority is to remove uric acid and restore urine flow."
+   },
+   "pearl": "Allopurinol prevents uric acid; rasburicase destroys it. Check G6PD first, and do not alkalinize the urine.",
+   "highYield": [
+    "Tumor lysis labs: high potassium, high phosphate, high uric acid, LOW calcium (it binds phosphate)",
+    "Highest risk: Burkitt lymphoma, acute leukemias with high white cell counts, bulky chemosensitive tumors",
+    "Rasburicase is contraindicated in G6PD deficiency -> hemolysis and methemoglobinemia",
+    "Treat hypocalcemia only if symptomatic (tetany, arrhythmia, seizure); calcium given freely precipitates with phosphate",
+    "Dialysis for refractory hyperkalemia, hyperphosphatemia, volume overload or persistent oliguria"
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Allopurinol shuts the factory; rasburicase empties the warehouse",
+    "meaning": "Allopurinol blocks xanthine oxidase, so no new uric acid is made, which is prevention. Rasburicase breaks down the uric acid already stored in the blood to allantoin, which is treatment for established tumor lysis."
+   }
+  },
+  "refs": [
+   "Review: tumor lysis syndrome, prevention and treatment, rasburicase versus allopurinol"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-004",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "complications",
+  "topic": "Immune checkpoint inhibitor colitis",
+  "difficulty": 2,
+  "tags": [
+   "immunotherapy",
+   "checkpoint-inhibitor",
+   "colitis"
+  ],
+  "stem": "A 63-year-old man with metastatic melanoma comes to the emergency department with 5 days of cramping abdominal pain and nine watery stools a day, some with blood. He received his third dose of ipilimumab plus nivolumab 10 days ago. He has taken no antibiotics. Temperature is 37.6 C (99.7 F), pulse is 104/min and blood pressure is 112/70 mm Hg. The abdomen is soft and diffusely tender without guarding or rebound. Leukocyte count is 11,800/mm3. Stool testing for Clostridioides difficile toxin and enteric pathogens is negative. CT shows diffuse colonic wall thickening with mucosal enhancement and no dilation, pneumatosis or free air.",
+  "lead": "Which of the following is the most appropriate next step in management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Continue immunotherapy and add loperamide"
+   },
+   {
+    "id": "B",
+    "text": "Hold immunotherapy and start intravenous methylprednisolone"
+   },
+   {
+    "id": "C",
+    "text": "Oral vancomycin for 10 days"
+   },
+   {
+    "id": "D",
+    "text": "Subtotal colectomy with end ileostomy"
+   },
+   {
+    "id": "E",
+    "text": "Switch to a different checkpoint inhibitor"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests recognition of severe immune-mediated colitis from checkpoint inhibitors and its first-line treatment: stop the drug and give systemic corticosteroids, with surgery reserved for perforation or toxic megacolon.",
+   "correct": "Ipilimumab (anti-CTLA-4) and nivolumab (anti-PD-1) remove the brakes on T cells, and the freed T cells can attack normal tissue. Colitis is the most common serious toxicity of CTLA-4 blockade and typically begins weeks after starting treatment. Seven or more stools a day above baseline with blood and pain is severe (grade 3) colitis. After infection is excluded, the immunotherapy is held and high-dose systemic corticosteroids are given (methylprednisolone 1 to 2 mg/kg per day). If there is no response within a few days, infliximab or vedolizumab is added.",
+   "distractors": {
+    "A": "Loperamide while continuing treatment is acceptable only for mild diarrhea (fewer than four extra stools a day) without blood or pain. Continuing the drug in severe colitis risks perforation.",
+    "C": "Oral vancomycin treats Clostridioides difficile colitis, which was excluded by a negative toxin assay in a patient with no antibiotic exposure.",
+    "D": "Colectomy is for perforation, toxic megacolon or uncontrolled bleeding. This patient has none of these, and most cases settle with immunosuppression.",
+    "E": "Changing to another checkpoint inhibitor leaves the colitis untreated. After severe colitis, CTLA-4 blockade is usually stopped permanently."
+   },
+   "pearl": "Diarrhea on a checkpoint inhibitor is immune colitis until proven otherwise: rule out infection, hold the drug, give steroids, then infliximab. The surgeon is called for perforation.",
+   "highYield": [
+    "Checkpoint inhibitor toxicities are autoimmune: colitis, hepatitis, pneumonitis, dermatitis, thyroiditis, hypophysitis, adrenalitis",
+    "Colitis is most frequent with anti-CTLA-4 (ipilimumab), and more so in combination with anti-PD-1",
+    "Steroid-refractory colitis -> infliximab or vedolizumab; colectomy only for perforation, megacolon or hemorrhage",
+    "Bevacizumab (anti-VEGF): bowel perforation, bleeding, poor wound healing -> stop about 6 weeks before elective surgery",
+    "Trastuzumab: reversible cardiomyopathy; EGFR antibodies (cetuximab): acneiform rash and hypomagnesemia"
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Cut the leash and the guard dog bites the household",
+    "meaning": "CTLA-4 and PD-1 are the leashes on T cells. Checkpoint inhibitors cut them so the T cells attack the tumor, but they also bite the colon, liver, lung, skin and endocrine glands. The fix is to put the leash back with corticosteroids."
+   }
+  },
+  "refs": [
+   "Review: immune-related adverse events of checkpoint inhibitors; surgical relevance of bevacizumab and other targeted agents"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-005",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "operative",
+  "topic": "Operation for chronic radiation enteritis",
+  "difficulty": 3,
+  "tags": [
+   "radiation-late-effects",
+   "radiation-enteritis",
+   "small-bowel-obstruction"
+  ],
+  "stem": "A 64-year-old woman has had four admissions in 7 months for small-bowel obstruction and has lost 9 kg. She received pelvic radiation with chemotherapy for cervical cancer 9 years ago and has no evidence of recurrence. CT enterography shows a long segment of thick-walled, narrowed distal ileum in the pelvis with dilated bowel upstream. After 3 weeks of parenteral nutrition she undergoes laparotomy. About 35 cm of distal ileum, ending 5 cm from the ileocecal valve, is pale, thick and woody with three tight strictures; the terminal ileum beyond it is also thickened. These loops are freed from the pelvis without injury. The more proximal ileum and the ascending colon are soft and look normal. There is no tumor.",
+  "lead": "Which of the following is the most appropriate operation?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Adhesiolysis alone"
+   },
+   {
+    "id": "B",
+    "text": "Diverting loop ileostomy proximal to the strictures"
+   },
+   {
+    "id": "C",
+    "text": "Heineke-Mikulicz strictureplasty of each stricture"
+   },
+   {
+    "id": "D",
+    "text": "Limited resection of the tightest stricture with ileoileal anastomosis"
+   },
+   {
+    "id": "E",
+    "text": "Resection of the diseased ileum and cecum with ileo-ascending colon anastomosis"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Tests the operative principle for chronic radiation enteritis: resect the diseased bowel when it can be done safely and build the anastomosis with at least one end of healthy, non-irradiated bowel.",
+   "correct": "Chronic radiation enteritis appears months to years after treatment. Its lesion is an obliterative endarteritis of the small submucosal vessels with progressive fibrosis, so the bowel is ischemic, stiff and heals poorly. An anastomosis made between two irradiated ends has a high leak and fistula rate. When the diseased segment can be mobilized safely, as here, it is resected widely, and the anastomosis is made to bowel that lay outside the radiation field. The ascending colon is outside a pelvic field, so resecting the diseased ileum with the cecum and joining healthy ileum to ascending colon gives one well-perfused end and removes the terminal ileum that was also irradiated.",
+   "distractors": {
+    "A": "The obstruction is caused by fibrotic strictures in the bowel wall, not by adhesive bands. Lysis alone leaves the disease and risks enterotomy and fistula in irradiated bowel.",
+    "B": "An ileostomy above 35 cm of obstructed distal ileum relieves the obstruction but leaves a permanent stoma and the diseased bowel. It is a fallback for a hostile pelvis in an unfit patient.",
+    "C": "Strictureplasty places a suture line in ischemic, fibrotic bowel and leaves the diseased segment behind. It suits short fibrotic Crohn strictures, not radiation injury.",
+    "D": "A limited resection leaves two other strictures and joins irradiated ileum to irradiated ileum, which is the anastomosis most likely to leak."
+   },
+   "pearl": "Irradiated bowel heals badly: resect what is diseased if it comes out safely, and make sure at least one end of the anastomosis never saw the radiation.",
+   "highYield": [
+    "Chronic radiation injury = obliterative endarteritis + submucosal fibrosis -> stricture, fistula, bleeding, malabsorption",
+    "Acute radiation enteritis (during treatment) is mucosal and self-limited; chronic injury is vascular and progressive",
+    "Terminal ileum is the usual site after pelvic radiation because it is fixed in the pelvis",
+    "If the loops are frozen in the pelvis and dissection is unsafe -> bypass to non-irradiated bowel instead of resection",
+    "Late radiation effects elsewhere: fibrosis, lymphedema, poor wound healing, second cancers (sarcoma, typically after about 10 years)"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "One clean end, or do not join",
+    "meaning": "Radiation scars the small vessels for life. Never rely on an anastomosis between two irradiated ends: at least one side must be bowel from outside the field, such as proximal small bowel or ascending or transverse colon after pelvic radiation."
+   }
+  },
+  "refs": [
+   "Review: late effects of radiation, chronic radiation enteritis and its operative management"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-006",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "management",
+  "topic": "Local therapy for breast cancer in Li-Fraumeni syndrome",
+  "difficulty": 3,
+  "tags": [
+   "li-fraumeni",
+   "tp53",
+   "hereditary-cancer",
+   "radiation"
+  ],
+  "stem": "A 29-year-old woman has a 1.4-cm invasive ductal carcinoma of the left breast found on evaluation of a palpable mass. The axilla is clinically and sonographically negative, and breast MRI shows no other lesion. Her brother died of osteosarcoma at age 15, and her mother was treated for adrenocortical carcinoma at age 38. Multigene panel testing shows a pathogenic germline TP53 variant. She would like to keep her breast if it is safe to do so.",
+  "lead": "Which of the following is the most appropriate local therapy?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Lumpectomy and sentinel node biopsy with partial-breast irradiation"
+   },
+   {
+    "id": "B",
+    "text": "Lumpectomy and sentinel node biopsy with whole-breast irradiation"
+   },
+   {
+    "id": "C",
+    "text": "Mastectomy and sentinel node biopsy"
+   },
+   {
+    "id": "D",
+    "text": "Modified radical mastectomy"
+   },
+   {
+    "id": "E",
+    "text": "Primary radiation therapy without surgery"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Tests the surgical consequence of a germline TP53 variant (Li-Fraumeni syndrome): avoid therapeutic radiation when an equally effective operation exists, so mastectomy is preferred to breast conservation.",
+   "correct": "Very early breast cancer with a first-degree relative with sarcoma and another with adrenocortical carcinoma is the pattern of Li-Fraumeni syndrome, confirmed here by the germline TP53 variant. Cells without working p53 cannot arrest and repair or undergo apoptosis after DNA damage, so therapeutic radiation carries a high risk of radiation-induced second cancers, especially sarcoma in the treated field. Breast conservation requires radiation, whereas mastectomy for a small node-negative cancer usually does not. Mastectomy with sentinel node biopsy is therefore recommended, and contralateral risk-reducing mastectomy is discussed because her risk of a second breast cancer is high.",
+   "distractors": {
+    "A": "Partial-breast irradiation still irradiates breast and chest wall in a patient who cannot repair radiation damage, and it does not address her high risk of new primaries in the remaining breast.",
+    "B": "This is standard and equivalent to mastectomy for sporadic early breast cancer, but the adjuvant radiation it requires is the reason to avoid it in a TP53 carrier.",
+    "D": "Axillary dissection is not indicated for a clinically node-negative axilla; sentinel node biopsy stages it with far less lymphedema.",
+    "E": "Radiation alone is not curative local treatment for an operable breast cancer and exposes her to the very agent that should be avoided."
+   },
+   "pearl": "Germline TP53: choose the operation that avoids radiation. For breast cancer that means mastectomy, not lumpectomy with radiation.",
+   "highYield": [
+    "Li-Fraumeni (TP53, autosomal dominant): sarcoma, premenopausal breast cancer, brain tumors, adrenocortical carcinoma, leukemia",
+    "p53 halts the cycle at G1/S for repair or triggers apoptosis; without it, radiation damage becomes new cancers",
+    "Surveillance in carriers favors MRI (breast and whole body) over studies that use ionizing radiation",
+    "Cowden syndrome (PTEN): breast, follicular thyroid and endometrial cancer, hamartomatous polyps, trichilemmomas, macrocephaly",
+    "PTEN is a phosphatase that opposes PI3K-AKT signaling; its loss leaves that growth pathway switched on"
+   ],
+   "mnemonic": {
+    "type": "story",
+    "source": "original",
+    "text": "The guard is asleep, so do not start a fire",
+    "meaning": "p53 is the guard that stops a damaged cell at the gate or orders it to die. In Li-Fraumeni the guard is missing from every cell. Radiation is deliberate DNA damage, a fire with no one to put it out, so the surgeon removes the breast instead of irradiating it."
+   }
+  },
+  "refs": [
+   "Review: Li-Fraumeni syndrome (TP53) and Cowden syndrome (PTEN), cancer spectrum and surgical implications"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-007",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "diagnosis",
+  "topic": "Non-islet cell tumor hypoglycemia",
+  "difficulty": 3,
+  "tags": [
+   "paraneoplastic",
+   "hypoglycemia",
+   "solitary-fibrous-tumor"
+  ],
+  "stem": "A 58-year-old man is brought to the emergency department after he was found confused and sweating before breakfast. He recovers within minutes of intravenous dextrose. He has had similar early-morning episodes for 2 months and progressive exertional dyspnea. He does not have diabetes and takes no medications. Breath sounds are absent over the lower right chest. CT shows an 18-cm well-circumscribed, heterogeneously enhancing pleural-based mass filling the lower right hemithorax; the pancreas is normal. Core biopsy shows a solitary fibrous tumor. Laboratory studies from a supervised fast, drawn when he became symptomatic, are shown.",
+  "table": {
+   "caption": "Laboratory studies during symptoms",
+   "headers": [
+    "Test",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Glucose",
+     "41 mg/dL (2.3 mmol/L)"
+    ],
+    [
+     "Insulin",
+     "Undetectable"
+    ],
+    [
+     "C-peptide",
+     "Below the reference range"
+    ],
+    [
+     "Beta-hydroxybutyrate",
+     "Low"
+    ],
+    [
+     "Sulfonylurea screen",
+     "Negative"
+    ],
+    [
+     "Sodium",
+     "139 mEq/L"
+    ]
+   ]
+  },
+  "lead": "Which of the following tumor products is most likely responsible for this patient's episodes?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Antidiuretic hormone"
+   },
+   {
+    "id": "B",
+    "text": "Glucagon-like peptide 1"
+   },
+   {
+    "id": "C",
+    "text": "Insulin"
+   },
+   {
+    "id": "D",
+    "text": "Insulin-like growth factor 1"
+   },
+   {
+    "id": "E",
+    "text": "Insulin-like growth factor 2"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Tests the mechanism of non-islet cell tumor hypoglycemia: a large mesenchymal tumor secreting incompletely processed insulin-like growth factor 2, recognized by fasting hypoglycemia with suppressed insulin, C-peptide and ketones.",
+   "correct": "Fasting hypoglycemia with suppressed insulin and C-peptide excludes insulinoma and sulfonylurea use, and a low beta-hydroxybutyrate shows that something is still acting like insulin (insulin deficiency would allow ketosis). In a patient with a very large solitary fibrous tumor, that substance is incompletely processed insulin-like growth factor 2, which binds the insulin receptor, drives glucose into muscle and blocks hepatic glucose output. It also suppresses growth hormone, so IGF-1 is low. Resection of the tumor cures the hypoglycemia; glucocorticoids and glucose are used as a bridge or when the tumor cannot be removed.",
+   "distractors": {
+    "A": "Ectopic antidiuretic hormone, classically from small cell lung cancer, causes euvolemic hyponatremia. His sodium is normal, and it does not cause hypoglycemia.",
+    "B": "Glucagon-like peptide 1 lowers glucose by stimulating insulin release, so insulin and C-peptide would be high, as in the hypoglycemia that can follow gastric bypass.",
+    "C": "An insulin-secreting tumor gives inappropriately high insulin and C-peptide during hypoglycemia. Both are suppressed here, and the pancreas is normal.",
+    "D": "IGF-1 is low in this syndrome because the tumor product suppresses growth hormone. A high ratio of IGF-2 to IGF-1 supports the diagnosis."
+   },
+   "pearl": "Hypoglycemia with low insulin, low C-peptide and low ketones in a patient with a huge mesenchymal tumor is IGF-2. Take the tumor out.",
+   "highYield": [
+    "Low glucose + low insulin + low C-peptide + low ketones -> an insulin-like factor (IGF-2)",
+    "Tumors: large solitary fibrous tumor, retroperitoneal sarcoma, hepatocellular and adrenocortical carcinoma",
+    "Insulinoma or sulfonylurea: high insulin AND high C-peptide; injected insulin: high insulin, low C-peptide",
+    "Hypercalcemia of malignancy: PTHrP (squamous cancers, renal, breast) with a suppressed PTH",
+    "Small cell lung cancer: ectopic ADH (hyponatremia), ectopic ACTH, Lambert-Eaton syndrome"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Big tumor, low sugar, low insulin: think IGF-2",
+    "meaning": "A very large fibrous or sarcomatous tumor that causes fasting hypoglycemia while insulin and C-peptide are switched off is making IGF-2, an insulin look-alike. The 2 in IGF-2 is a reminder that it is the second, tumor-made insulin."
+   }
+  },
+  "refs": [
+   "Review: paraneoplastic syndromes, non-islet cell tumor hypoglycemia, PTHrP, ectopic ADH and ACTH"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-008",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "management",
+  "topic": "Malignant bowel obstruction with carcinomatosis",
+  "difficulty": 2,
+  "tags": [
+   "palliative-surgery",
+   "malignant-bowel-obstruction",
+   "carcinomatosis"
+  ],
+  "stem": "A 67-year-old woman with platinum-resistant ovarian cancer is admitted for the third time in 2 months with vomiting and abdominal distension. She has progressed on three lines of chemotherapy, spends most of the day in bed and needs help to dress. CT shows diffuse peritoneal and mesenteric nodularity, a small amount of ascites and dilated small bowel with at least three transition points; the colon is collapsed. After 6 days of nasogastric decompression, octreotide and dexamethasone, the tube still drains 1.4 L a day. Albumin is 2.1 g/dL. She has chosen hospice care and wants to go home without the nasal tube and be able to sip liquids.",
+  "lead": "Which of the following is the most appropriate intervention?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Diverting loop ileostomy"
+   },
+   {
+    "id": "B",
+    "text": "Exploratory laparotomy with intestinal bypass"
+   },
+   {
+    "id": "C",
+    "text": "Long-term nasogastric tube decompression"
+   },
+   {
+    "id": "D",
+    "text": "Percutaneous venting gastrostomy"
+   },
+   {
+    "id": "E",
+    "text": "Self-expanding duodenal stent"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Tests patient selection in malignant bowel obstruction: with multilevel obstruction from carcinomatosis, poor performance status and a short prognosis, a venting gastrostomy palliates better than laparotomy.",
+   "correct": "Palliative surgery is judged by whether it meets the patient's goal with acceptable risk in the time she has left. Diffuse carcinomatosis with several points of obstruction, ascites, hypoalbuminemia, poor performance status and chemoresistant disease all predict that laparotomy will fail to restore bowel function and will carry high morbidity and mortality. A venting gastrostomy, placed endoscopically or under imaging guidance, decompresses the stomach, stops the vomiting, removes the nasogastric tube and lets her drink for comfort at home. It directly achieves what she asked for.",
+   "distractors": {
+    "A": "A stoma helps only when there is a single point of obstruction with healthy bowel above it. With several transition points, an ileostomy would sit below at least one of them.",
+    "B": "Bypass can palliate a single focal obstruction in a fit patient with a prognosis of months. In multilevel disease with poor reserve it rarely works and often consumes her remaining time in hospital.",
+    "C": "A nasogastric tube decompresses but is uncomfortable, erodes the nose and pharynx and is what she has asked to be rid of. It is a short-term measure.",
+    "E": "A stent treats a single short stricture of the gastric outlet, duodenum or left colon. It cannot relieve several small-bowel obstructions."
+   },
+   "pearl": "In malignant obstruction ask three things: one site or many, how fit, how long. Many sites, frail and short time means a venting gastrostomy, not a laparotomy.",
+   "highYield": [
+    "Poor candidates for surgery: diffuse carcinomatosis, multilevel obstruction, ascites, low albumin, poor performance status",
+    "Medical palliation: octreotide (reduces secretions), dexamethasone, antiemetics such as haloperidol, opioids",
+    "Single-site obstruction in a fit patient -> resection, bypass, stoma or stent can be worthwhile",
+    "Venting gastrostomy lets the patient drink and go home; large-volume ascites is a relative contraindication and is drained first",
+    "Parenteral nutrition does not extend life when prognosis is weeks and is not routine in hospice care"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "One block: fix it. Many blocks: vent it.",
+    "meaning": "A single point of malignant obstruction in a fit patient can be resected, bypassed, diverted or stented. Obstruction at many levels from carcinomatosis cannot be bypassed, so the stomach is vented through a gastrostomy and symptoms are treated with drugs."
+   }
+  },
+  "refs": [
+   "Review: malignant bowel obstruction, selection for palliative surgery, venting gastrostomy and medical palliation"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-009",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "management",
+  "topic": "Malignant pleural effusion with non-expandable lung",
+  "difficulty": 2,
+  "tags": [
+   "malignant-effusion",
+   "pleural-catheter",
+   "palliation"
+  ],
+  "stem": "A 66-year-old woman with metastatic breast cancer has her third thoracentesis in 6 weeks for a right pleural effusion that causes dyspnea at rest. Each time, removal of about 1.4 L relieves her breathlessness for 10 to 14 days. Cytology shows adenocarcinoma. She walks independently and her oncologist estimates survival of several months. After today's drainage, chest radiography shows that the right lower lobe has not re-expanded: there is a basal hydropneumothorax, and CT shows a thickened visceral pleura encasing the lower lobe with no endobronchial obstruction.",
+  "lead": "Which of the following is the most appropriate management of this effusion?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Indwelling tunneled pleural catheter"
+   },
+   {
+    "id": "B",
+    "text": "Pleurectomy with decortication"
+   },
+   {
+    "id": "C",
+    "text": "Repeat thoracentesis as needed"
+   },
+   {
+    "id": "D",
+    "text": "Talc slurry through a chest tube"
+   },
+   {
+    "id": "E",
+    "text": "Thoracoscopic talc poudrage"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Tests the choice of palliation for a recurrent, symptomatic malignant pleural effusion when the lung does not re-expand: an indwelling pleural catheter, because pleurodesis needs the two pleural surfaces to touch.",
+   "correct": "A recurrent malignant effusion that causes dyspnea and improves with drainage deserves a definitive procedure. The choice turns on whether the lung expands. Pleurodesis works by inflaming the visceral and parietal pleura so that they fuse, which cannot happen when a tumor rind holds the lung away from the chest wall (non-expandable or trapped lung). A tunneled indwelling pleural catheter does not depend on apposition: she or a caregiver drains it at home when breathless, it avoids repeated procedures and admission, and a proportion of patients go on to spontaneous pleurodesis.",
+   "distractors": {
+    "B": "Decortication is a major operation with substantial morbidity. It is not appropriate palliation for metastatic disease with survival measured in months.",
+    "C": "Repeated thoracentesis is reasonable only for a very short prognosis or slow reaccumulation. Her fluid returns every 2 weeks and she has months to live.",
+    "D": "Talc slurry fails when the lung does not reach the chest wall, and it leaves her with a chest tube, pain and a persistent space.",
+    "E": "Thoracoscopic poudrage is an excellent choice when the lung expands fully. With trapped lung the talc has no apposed surfaces to fuse."
+   },
+   "pearl": "Before any pleurodesis, look at the film after drainage. Lung up: talc or catheter. Lung trapped: catheter.",
+   "highYield": [
+    "Malignant effusion: exudate; lung and breast cancer are the most common causes",
+    "Treat only if symptomatic and only if dyspnea improves with drainage",
+    "Expandable lung -> talc pleurodesis (slurry or poudrage) or indwelling catheter, by patient preference",
+    "Non-expandable lung or failed pleurodesis -> indwelling tunneled pleural catheter",
+    "Malignant pericardial effusion with tamponade -> pericardiocentesis with a drain, then pericardial window if it recurs"
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Glue only works when the two surfaces touch",
+    "meaning": "Talc is glue for the pleura. If the lung is trapped in a rind and cannot reach the chest wall, the glued surfaces never meet and pleurodesis fails. A tunneled catheter is a tap instead of glue, and a tap works whether or not the surfaces touch."
+   }
+  },
+  "refs": [
+   "Review: malignant pleural and pericardial effusions, pleurodesis versus indwelling pleural catheter"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-010",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "management",
+  "topic": "Neutropenic enterocolitis",
+  "difficulty": 1,
+  "tags": [
+   "neutropenic-enterocolitis",
+   "typhlitis",
+   "chemotherapy"
+  ],
+  "stem": "A 34-year-old woman with acute myeloid leukemia develops fever, right lower quadrant pain and watery diarrhea 12 days after induction chemotherapy with cytarabine and an anthracycline. Temperature is 38.9 C (102 F), pulse is 108/min and blood pressure is 114/68 mm Hg. The right lower quadrant is tender with mild guarding and no rebound or rigidity. Absolute neutrophil count is 80/mm3, hemoglobin is 8.1 g/dL (81 g/L) and platelet count is 18,000/mm3. Stool testing for Clostridioides difficile toxin is negative. CT shows circumferential thickening of the wall of the cecum and ascending colon with pericolic fat stranding. The appendix is not dilated, and there is no pneumatosis, free air or abscess.",
+  "lead": "Which of the following is the most appropriate management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Appendectomy"
+   },
+   {
+    "id": "B",
+    "text": "Bowel rest and broad-spectrum intravenous antibiotics"
+   },
+   {
+    "id": "C",
+    "text": "Colonoscopy with biopsy"
+   },
+   {
+    "id": "D",
+    "text": "Diverting loop ileostomy"
+   },
+   {
+    "id": "E",
+    "text": "Right hemicolectomy with end ileostomy"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests recognition of neutropenic enterocolitis (typhlitis) and its management: nonoperative treatment unless there is perforation, uncontrolled bleeding or deterioration.",
+   "correct": "Fever, right lower quadrant pain and cecal wall thickening at the neutrophil nadir after cytotoxic chemotherapy is neutropenic enterocolitis. Chemotherapy injures the mucosa, and without neutrophils, gut bacteria invade the bowel wall; the cecum is affected most because it is distensible and relatively poorly perfused. Without perforation, the treatment is bowel rest, intravenous fluids, broad-spectrum antibiotics covering gram-negative rods and anaerobes (such as piperacillin-tazobactam or a carbapenem), correction of cytopenias and serial examination. Most patients improve as the neutrophil count recovers.",
+   "distractors": {
+    "A": "The picture can mimic appendicitis, but CT shows a normal appendix and disease of the cecal wall. An operation in a patient with 80 neutrophils and 18,000 platelets needs a firm indication.",
+    "C": "Colonoscopy is avoided: insufflation and biopsy of a necrotic, thin-walled cecum in a neutropenic, thrombocytopenic patient risk perforation, bleeding and bacteremia.",
+    "D": "Diversion does not remove necrotic bowel and adds an operation. It has no role in uncomplicated disease.",
+    "E": "Resection of all necrotic bowel with an ileostomy and no anastomosis is the right operation when surgery is required: free perforation, bleeding that persists after correction of coagulopathy, or deterioration despite medical therapy."
+   },
+   "pearl": "Neutropenia plus right lower quadrant pain plus a thick cecum is typhlitis: antibiotics and bowel rest. Operate for perforation, persistent bleeding or failure to improve.",
+   "highYield": [
+    "Typhlitis occurs at the neutrophil nadir, usually 1 to 2 weeks after chemotherapy for leukemia or lymphoma",
+    "CT is the test of choice: cecal and right colon wall thickening, with or without pneumatosis",
+    "Avoid colonoscopy, barium enema, antimotility agents and laxatives",
+    "Add antifungal cover if fever persists after several days of antibiotics",
+    "If surgery is needed: resect all necrotic bowel, end ileostomy, no primary anastomosis"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "No neutrophils, no knife, unless the wall gives way",
+    "meaning": "Neutropenic enterocolitis is treated with bowel rest and antibiotics while the marrow recovers. The knife comes out only if the bowel wall fails: free perforation, bleeding that will not stop once clotting is corrected, or steady deterioration."
+   }
+  },
+  "refs": [
+   "Review: neutropenic enterocolitis, diagnosis, medical management and indications for operation"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-011",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "diagnosis",
+  "topic": "Superior vena cava syndrome without a tissue diagnosis",
+  "difficulty": 1,
+  "tags": [
+   "svc-syndrome",
+   "oncologic-emergency",
+   "mediastinal-mass"
+  ],
+  "stem": "A 54-year-old man with a 40-pack-year smoking history comes to the emergency department with 3 weeks of progressive swelling of the face, neck and right arm that is worse when he bends forward. He has no hoarseness, stridor, headache or confusion. Pulse is 88/min, blood pressure is 134/82 mm Hg and oxygen saturation is 96% on room air. There is facial plethora, distended neck veins and dilated veins over the upper chest. A firm 2-cm right supraclavicular lymph node is palpable. CT with contrast shows a 7-cm right paratracheal mass that compresses the superior vena cava, with collateral veins in the chest wall. The trachea is patent. He has no history of cancer.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Emergency mediastinal radiation therapy"
+   },
+   {
+    "id": "B",
+    "text": "Empiric combination chemotherapy"
+   },
+   {
+    "id": "C",
+    "text": "High-dose intravenous dexamethasone"
+   },
+   {
+    "id": "D",
+    "text": "Needle biopsy of the supraclavicular lymph node"
+   },
+   {
+    "id": "E",
+    "text": "Surgical bypass of the superior vena cava"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Tests the principle that superior vena cava syndrome in a stable patient is not a reason to treat before a tissue diagnosis, and that the least invasive accessible site is biopsied first.",
+   "correct": "Superior vena cava syndrome from malignancy develops over weeks, collaterals form, and it is rarely life-threatening in itself. This patient has no airway compromise, cerebral edema or hemodynamic instability, so there is time to find out what the tumor is. Treatment depends entirely on histology: small cell lung cancer and lymphoma are treated with chemotherapy, non-small cell lung cancer with radiation, chemotherapy or both, and germ cell tumors with platinum-based chemotherapy. A palpable supraclavicular node is the safest site for a needle biopsy and also stages the disease.",
+   "distractors": {
+    "A": "Radiation before biopsy can make the specimen uninterpretable and commits him to treatment that may be wrong for his tumor. Urgent treatment before diagnosis is for stridor, coma or shock, where endovascular stenting gives the fastest relief.",
+    "B": "Chemotherapy cannot be chosen without histology; the regimens for small cell cancer, lymphoma and germ cell tumor are different.",
+    "C": "Corticosteroids can cause rapid necrosis of lymphoma and obscure the diagnosis. They are held until tissue is obtained unless the airway is threatened.",
+    "E": "Surgical bypass is a major operation reserved for rare benign or refractory obstruction. Endovascular stenting has replaced it for palliation of malignant obstruction."
+   },
+   "pearl": "Stable superior vena cava syndrome: tissue first, then treatment by histology. Only stridor, cerebral edema or shock justifies treating first.",
+   "highYield": [
+    "Most common causes: lung cancer (small cell and non-small cell), then lymphoma; benign cases follow catheters and pacemaker leads",
+    "Elevate the head of the bed and avoid intravenous lines in the arms; biopsy the most accessible site",
+    "Life-threatening features (stridor, confusion, hypotension) -> endovascular stent, with radiation as appropriate",
+    "Malignant spinal cord compression IS an emergency: give dexamethasone at once and obtain MRI of the whole spine",
+    "Cord compression: surgical decompression then radiation for an unstable spine, a single level in a fit patient or a radioresistant tumor"
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "SVC can wait for a name; the cord cannot wait",
+    "meaning": "A stable patient with superior vena cava syndrome gets a biopsy before steroids, radiation or chemotherapy, because the diagnosis decides the treatment. Malignant cord compression gets dexamethasone immediately and urgent MRI, because hours of delay cost the ability to walk."
+   }
+  },
+  "refs": [
+   "Review: superior vena cava syndrome and malignant spinal cord compression, priorities in management"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-012",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "complications",
+  "topic": "Pinch-off syndrome of a subclavian port catheter",
+  "difficulty": 3,
+  "tags": [
+   "implanted-port",
+   "pinch-off",
+   "catheter-fracture"
+  ],
+  "stem": "A 57-year-old woman receiving adjuvant chemotherapy for colon cancer is referred because her implanted port has become difficult to use. It was placed 5 months ago through a percutaneous puncture of the left subclavian vein. For 3 weeks the nurses have been able to infuse and draw blood only when she raises her left arm and rolls her shoulder back; with the arm at her side the port will not flush. She has no fever, arm swelling or pain over the port. The pocket is clean and the needle is seated in the reservoir. Chest radiography with the arms at her sides shows the catheter tip at the cavoatrial junction and a focal narrowing of the catheter lumen where it passes between the clavicle and the first rib. The catheter is in continuity.",
+  "lead": "Which of the following is the most appropriate management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Explant the port and catheter"
+   },
+   {
+    "id": "B",
+    "text": "Instill alteplase into the catheter"
+   },
+   {
+    "id": "C",
+    "text": "Reposition the catheter tip with a snare"
+   },
+   {
+    "id": "D",
+    "text": "Start therapeutic anticoagulation"
+   },
+   {
+    "id": "E",
+    "text": "Use the port with the arm abducted"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Tests recognition of pinch-off syndrome, in which a subclavian catheter is compressed between the clavicle and first rib, and the need to remove the device before the catheter fractures and embolizes.",
+   "correct": "Occlusion that depends on arm and shoulder position, together with narrowing of the catheter in the costoclavicular space, is pinch-off syndrome. It happens when a subclavian catheter enters too medially and passes through the costoclavicular ligament and subclavius muscle before reaching the vein, so every shoulder movement grinds it between the clavicle and first rib. Once the lumen is visibly narrowed, the catheter is at real risk of transection, with the central fragment embolizing to the right heart or pulmonary artery. The device should be removed and, if still needed, replaced by a route that avoids the space, such as the internal jugular vein.",
+   "distractors": {
+    "B": "Alteplase treats a fibrin sheath or intraluminal clot, which gives occlusion that does not change with arm position and a normal-looking catheter on the radiograph.",
+    "C": "Snare repositioning is for a tip that has migrated, for example into the jugular or azygos vein. Here the tip is in the correct position; a snare would be used to retrieve a fragment after fracture.",
+    "D": "Anticoagulation treats catheter-related vein thrombosis, which presents with arm swelling and pain. There is no thrombosis, and it does nothing for mechanical compression.",
+    "E": "Continuing to use a visibly compressed catheter invites fracture and extravasation of vesicant chemotherapy into the chest wall."
+   },
+   "pearl": "A subclavian port that works only with the arm up is being pinched. A narrowed catheter on the film comes out before it breaks.",
+   "highYield": [
+    "Pinch-off: positional occlusion + catheter narrowing between clavicle and first rib on chest radiograph",
+    "Prevent it with a lateral subclavian or axillary puncture, or internal jugular access under ultrasound",
+    "Fractured, embolized fragment -> percutaneous endovascular snare retrieval",
+    "Withdrawal occlusion (infuses, no blood return, not positional) -> fibrin sheath -> alteplase",
+    "Port pocket infection or tunnel infection -> remove the device; antibiotics alone fail"
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Bolt cutters: clavicle and first rib",
+    "meaning": "Picture the clavicle and first rib as the two jaws of a bolt cutter that close with every shrug. A catheter placed too medially lies between the jaws. If the film shows a dent in it, take it out before the jaws finish the cut."
+   }
+  },
+  "refs": [
+   "Review: complications of implanted venous access ports, pinch-off syndrome, fibrin sheath, catheter embolization"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-013",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "applied-science",
+  "topic": "Mechanism of muscle loss in cancer cachexia",
+  "difficulty": 2,
+  "tags": [
+   "cachexia",
+   "cytokines",
+   "metabolism"
+  ],
+  "stem": "A 62-year-old man with unresectable adenocarcinoma of the pancreatic body has lost 14 kg in 4 months. A dietitian's records show that he eats about 2,400 kcal a day. He takes pancreatic enzymes with meals, has one formed stool a day, and his glucose values are normal. He has marked wasting of the temporal, shoulder girdle and thigh muscles and no edema. C-reactive protein is 86 mg/L and albumin is 2.8 g/dL. Indirect calorimetry shows a resting energy expenditure 25% above the predicted value.",
+  "lead": "Which of the following mechanisms best explains this patient's loss of skeletal muscle?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Anabolic failure from growth hormone deficiency"
+   },
+   {
+    "id": "B",
+    "text": "Cytokine-driven ubiquitin-proteasome proteolysis"
+   },
+   {
+    "id": "C",
+    "text": "Glucocorticoid excess from ectopic corticotropin"
+   },
+   {
+    "id": "D",
+    "text": "Malabsorption from pancreatic exocrine insufficiency"
+   },
+   {
+    "id": "E",
+    "text": "Simple starvation from reduced caloric intake"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests the biology of cancer cachexia: a cytokine-mediated inflammatory, hypermetabolic state that breaks down skeletal muscle through the ubiquitin-proteasome pathway and is not explained or reversed by caloric intake alone.",
+   "correct": "Weight and muscle loss despite adequate intake and absorption, with a raised C-reactive protein and raised resting energy expenditure, is cachexia, not starvation. Tumor and host immune cells release tumor necrosis factor alpha (once called cachectin), interleukin-1, interleukin-6 and interferon gamma. These cytokines switch on muscle-specific ubiquitin ligases, so contractile proteins are tagged and destroyed by the proteasome; they also drive lipolysis, hepatic acute-phase protein synthesis, insulin resistance and anorexia. Because the drive is inflammatory, feeding alone does not restore lean mass.",
+   "distractors": {
+    "A": "Growth hormone deficiency reduces lean mass slowly and lowers energy expenditure. It does not produce an acute-phase response or this rapid wasting.",
+    "C": "Ectopic corticotropin causes proximal myopathy with hypokalemia, hypertension and hyperglycemia, and is a feature of small cell lung cancer and neuroendocrine tumors. His glucose is normal.",
+    "D": "Exocrine insufficiency causes weight loss with steatorrhea. He is on enzyme replacement with formed stools, and malabsorption does not raise energy expenditure.",
+    "E": "In simple starvation, intake is low, the metabolic rate falls, ketones replace glucose as fuel and muscle protein is relatively spared. He has the opposite on every count."
+   },
+   "pearl": "Starvation: the body slows down and spares muscle. Cachexia: cytokines speed metabolism up and burn muscle, and calories alone do not fix it.",
+   "highYield": [
+    "Mediators of cachexia: TNF-alpha (cachectin), IL-1, IL-6, interferon gamma",
+    "Muscle protein is degraded mainly by the ATP-dependent ubiquitin-proteasome pathway",
+    "Cachexia: both fat and skeletal muscle lost, acute-phase response, insulin resistance, often raised energy expenditure",
+    "Starvation: fat used first, ketoadaptation spares protein, resting energy expenditure falls",
+    "Most frequent with pancreatic, gastric, esophageal and lung cancers; nutritional support alone does not reverse it"
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Starving turns the thermostat down; cachexia turns it up",
+    "meaning": "A starving body lowers its metabolic rate, burns fat and ketones and protects muscle. A cachectic body is driven by TNF-alpha and IL-6 to run hot, with a high resting energy expenditure, and feeds the fire with its own muscle."
+   }
+  },
+  "refs": [
+   "Review: cancer cachexia versus starvation, cytokine mediators and protein catabolism"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ab-onc-014",
+  "step": "absite",
+  "system": "onc-transplant",
+  "discipline": "diagnosis",
+  "topic": "Krukenberg tumor and transcoelomic spread",
+  "difficulty": 2,
+  "tags": [
+   "routes-of-metastasis",
+   "krukenberg",
+   "staging"
+  ],
+  "stem": "A 43-year-old woman is evaluated for pelvic pressure and bloating. Over 4 months she has also had early satiety, epigastric discomfort and an 8-kg weight loss. Hemoglobin is 9.4 g/dL (94 g/L) with a low ferritin. Pelvic ultrasonography and CT show bilateral solid ovarian masses, 7 cm on the right and 6 cm on the left, with a small amount of pelvic fluid. CA-125 is mildly elevated. At diagnostic laparoscopy the ovaries are enlarged, firm and smooth with intact capsules, and the right ovary is removed. Frozen section shows mucin-filled signet-ring cells infiltrating a cellular ovarian stroma.",
+  "lead": "Which of the following studies is most likely to identify the primary tumor?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Bronchoscopy"
+   },
+   {
+    "id": "B",
+    "text": "Cystoscopy"
+   },
+   {
+    "id": "C",
+    "text": "Esophagogastroduodenoscopy"
+   },
+   {
+    "id": "D",
+    "text": "Mammography"
+   },
+   {
+    "id": "E",
+    "text": "Thyroid ultrasonography"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Tests recognition of Krukenberg tumors (signet-ring cell metastases to the ovaries) and that the stomach is the most common primary site, reached by upper endoscopy.",
+   "correct": "Bilateral, solid, smooth-surfaced ovarian masses made of mucin-filled signet-ring cells are Krukenberg tumors: metastases, not primary ovarian cancer. The stomach is the most common source, usually a diffuse-type (signet-ring cell) adenocarcinoma, and her early satiety, epigastric discomfort, weight loss and iron deficiency point there. Upper endoscopy with biopsy is the test most likely to find it. Colon, appendix and breast (lobular) are the other sources. Tumor cells reach the ovaries across the peritoneal cavity and through retrograde lymphatic spread, which explains ovaries that are replaced by tumor yet have intact capsules.",
+   "distractors": {
+    "A": "Lung adenocarcinoma can contain signet-ring cells but rarely presents as bilateral ovarian metastases, and she has no respiratory symptoms.",
+    "B": "Signet-ring cell carcinoma of the bladder is very rare, and she has no hematuria or urinary symptoms.",
+    "D": "Invasive lobular breast cancer does metastasize to the ovaries and peritoneum and is a recognized source, but it is less common than the stomach and would not explain her upper abdominal symptoms and iron deficiency.",
+    "E": "Thyroid cancers spread to cervical nodes (papillary) or to lung and bone (follicular), not to the ovaries as signet-ring cell deposits."
+   },
+   "pearl": "Signet-ring cells in both ovaries: the primary is in the stomach until endoscopy proves otherwise.",
+   "highYield": [
+    "Krukenberg tumor: bilateral ovarian metastases of mucin-secreting signet-ring cells; stomach most common, then colon, appendix, breast",
+    "Other signs of spread from gastric cancer: Virchow node (left supraclavicular), umbilical nodule, rectal shelf, left axillary node",
+    "Carcinomas spread first by lymphatics; sarcomas spread by blood, mostly to lung",
+    "Portal drainage (colon, upper rectum, pancreas, stomach) -> liver first; lower rectum also drains systemically -> lung",
+    "Vertebral venous plexus links pelvis to spine -> prostate cancer to lumbar vertebrae"
+   ],
+   "mnemonic": {
+    "type": "story",
+    "source": "original",
+    "text": "Seeds fall from the stomach and take root in both ovaries",
+    "meaning": "Think of a diffuse gastric cancer shedding signet-ring cells like seeds. They travel down the peritoneal cavity and lymphatics and settle in the pelvis, growing in both ovaries (Krukenberg) and on the pelvic peritoneum in front of the rectum (a shelf felt on rectal examination)."
+   }
+  },
+  "refs": [
+   "Review: routes of metastasis (lymphatic, hematogenous, transcoelomic) and eponymous signs of gastric cancer spread"
+  ],
+  "status": "draft-ai"
+ }
+]
