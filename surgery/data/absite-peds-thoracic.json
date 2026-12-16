@@ -1,0 +1,943 @@
+[
+  {
+    "id": "ab-peds-001",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "management",
+    "topic": "Pyloric stenosis: resuscitation before pyloromyotomy",
+    "difficulty": 1,
+    "tags": ["pyloric-stenosis", "metabolic-alkalosis", "pediatric-surgery"],
+    "stem": "A 5-week-old boy is brought to the emergency department because of 6 days of forceful nonbilious vomiting after every feed. He is hungry immediately after vomiting. He has had two wet diapers in the past 24 hours. Pulse is 172/min. The fontanelle is sunken and capillary refill is 4 seconds. Ultrasonography shows a pyloric muscle thickness of 5 mm and a channel length of 19 mm.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Sodium", "134 mEq/L"],
+        ["Potassium", "3.0 mEq/L"],
+        ["Chloride", "84 mEq/L"],
+        ["Bicarbonate", "36 mEq/L"],
+        ["Urine pH", "5.0"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Acetazolamide to correct the alkalosis, then pyloromyotomy today" },
+      { "id": "B", "text": "Immediate laparoscopic pyloromyotomy" },
+      { "id": "C", "text": "Isotonic saline boluses, potassium once voiding, pyloromyotomy after correction" },
+      { "id": "D", "text": "Lactated Ringer solution at a maintenance rate and pyloromyotomy today" },
+      { "id": "E", "text": "Upper gastrointestinal contrast study to confirm the diagnosis" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests that hypertrophic pyloric stenosis is a medical emergency, not a surgical one: volume and chloride are restored before pyloromyotomy.",
+      "correct": "The infant has hypochloremic, hypokalemic metabolic alkalosis with volume depletion and an acid urine (paradoxical aciduria). The alkalosis is chloride-responsive, so the treatment is isotonic saline boluses (20 mL/kg), followed by dextrose-containing saline with potassium added once urine output is established. Pyloromyotomy is done electively after the chloride and bicarbonate have normalized, because an alkalotic infant hypoventilates and is at risk of apnea after anesthesia.",
+      "distractors": {
+        "A": "Acetazolamide wastes bicarbonate but worsens potassium and volume loss; the alkalosis here is corrected by giving chloride and volume, not a diuretic.",
+        "B": "Pyloromyotomy is never an emergency. Operating on an alkalotic, dry infant risks postoperative apnea and hemodynamic collapse at induction.",
+        "D": "Maintenance-rate fluid does not replace the deficit, and lactate is metabolized to bicarbonate, which is the wrong direction for an alkalotic patient. Lactated Ringer solution suits losses that cause acidosis.",
+        "E": "Ultrasound measurements already meet diagnostic criteria. A contrast study (string sign) is reserved for equivocal ultrasound and adds aspiration risk."
+      },
+      "pearl": "Pyloric stenosis: fix the chloride first; the operation waits until the bicarbonate comes down.",
+      "highYield": [
+        "Pyloric stenosis -> hypochloremic, hypokalemic metabolic alkalosis with paradoxical aciduria",
+        "Paradoxical aciduria: the kidney keeps sodium (aldosterone) by excreting hydrogen and potassium once chloride is depleted",
+        "Resuscitate with isotonic saline boluses; add potassium only after the infant is voiding",
+        "Operate after chloride and bicarbonate normalize; persistent alkalosis blunts respiratory drive -> postoperative apnea",
+        "Ultrasound criteria: muscle thickness about 3 to 4 mm or more and channel length about 15 mm or more",
+        "Pyloromyotomy splits muscle down to bulging submucosa; mucosal perforation is most likely at the duodenal end"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Salt before scalpel",
+        "meaning": "In pyloric stenosis the saline (chloride and volume) goes in first and the knife comes later; the baby is ready for pyloromyotomy only when the chloride is back up and the bicarbonate is back down."
+      }
+    },
+    "refs": ["Review: hypertrophic pyloric stenosis, chloride-responsive metabolic alkalosis and timing of pyloromyotomy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-002",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "operative",
+    "topic": "Malrotation with midgut volvulus",
+    "difficulty": 1,
+    "tags": ["malrotation", "volvulus", "ladd-procedure", "bilious-emesis"],
+    "stem": "A 9-day-old girl born at term is brought to the emergency department because of three episodes of green vomiting over 8 hours. She was feeding well until today. Pulse is 168/min and blood pressure is 62/38 mm Hg. The abdomen is soft and only mildly distended. An abdominal radiograph shows a paucity of distal bowel gas. An upper gastrointestinal contrast study shows the duodenojejunal junction to the right of the spine with a corkscrew appearance of the distal duodenum.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Emergency laparotomy with Ladd procedure" },
+      { "id": "B", "text": "Nasogastric decompression and repeat contrast study in 24 hours" },
+      { "id": "C", "text": "Pneumatic enema reduction" },
+      { "id": "D", "text": "Pyloromyotomy" },
+      { "id": "E", "text": "Suction rectal biopsy" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests recognition of malrotation with midgut volvulus in a neonate with bilious emesis and the need for immediate operation.",
+      "correct": "Bilious vomiting in a newborn is midgut volvulus until proven otherwise. A duodenojejunal junction that fails to cross to the left of the spine, with a corkscrew duodenum, is diagnostic. The entire midgut hangs on a narrow superior mesenteric pedicle and can infarct within hours, so the infant goes to the operating room immediately. The Ladd procedure is counterclockwise detorsion, division of Ladd bands over the duodenum, widening of the mesenteric base, appendectomy, and placement of the small bowel on the right and the colon on the left.",
+      "distractors": {
+        "B": "Observation risks loss of the whole midgut and lifelong short bowel syndrome. A soft abdomen is typical early and is not reassuring.",
+        "C": "Pneumatic enema reduces ileocolic intussusception, which presents in older infants with colicky pain and a target sign, not with a malpositioned duodenojejunal junction.",
+        "D": "Pyloromyotomy treats pyloric stenosis, which causes nonbilious projectile vomiting at 3 to 6 weeks because the obstruction is proximal to the ampulla.",
+        "E": "Suction rectal biopsy diagnoses Hirschsprung disease, which presents with delayed meconium passage and distal obstruction rather than an abnormal duodenal course."
+      },
+      "pearl": "Bilious emesis in a neonate is a surgical emergency: rule out midgut volvulus before anything else.",
+      "highYield": [
+        "Bilious emesis in a newborn -> midgut volvulus until proven otherwise; upper GI series is the study of choice if stable",
+        "Diagnostic finding: duodenojejunal junction right of midline and below the pylorus level, corkscrew duodenum",
+        "Volvulus twists clockwise, so the surgeon detorses counterclockwise",
+        "Ladd procedure: detorse, divide Ladd bands, widen the mesentery, appendectomy, small bowel right and colon left",
+        "The bowel is not fixed in place; adhesions and the broadened mesentery prevent recurrence",
+        "Peritonitis or shock with bilious emesis -> operating room without imaging"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Turn back the clock",
+        "meaning": "Midgut volvulus twists clockwise around the superior mesenteric artery, so the surgeon untwists it counterclockwise, like winding a clock backward, before dividing the Ladd bands."
+      }
+    },
+    "refs": ["Review: intestinal malrotation, midgut volvulus and the steps of the Ladd procedure"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-003",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "applied-science",
+    "topic": "Embryology of jejunoileal versus duodenal atresia",
+    "difficulty": 2,
+    "tags": ["intestinal-atresia", "embryology", "neonatal-obstruction"],
+    "stem": "A 1-day-old boy born at 37 weeks has bilious vomiting and abdominal distension. Prenatal ultrasonography showed polyhydramnios. He has no dysmorphic features and a karyotype obtained prenatally is normal. An abdominal radiograph shows three dilated air-filled loops with no distal gas. At laparotomy the proximal jejunum ends blindly and is separated from collapsed distal bowel by a V-shaped gap in the mesentery. The duodenum and the rotation of the bowel are normal.",
+    "lead": "Which of the following is the most likely mechanism of this infant's anomaly?",
+    "choices": [
+      { "id": "A", "text": "Arrested migration of neural crest cells" },
+      { "id": "B", "text": "Failed recanalization of the solid-stage gut lumen" },
+      { "id": "C", "text": "Incomplete rotation and fixation of the midgut" },
+      { "id": "D", "text": "Intrauterine mesenteric vascular accident" },
+      { "id": "E", "text": "Thickened meconium from defective chloride transport" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the different embryologic origins of jejunoileal atresia (vascular accident) and duodenal atresia (failed recanalization).",
+      "correct": "Jejunoileal atresia results from a late intrauterine vascular accident, such as a segmental volvulus, intussusception or internal hernia, that infarcts a length of already-formed bowel, which is then resorbed. The V-shaped mesenteric defect at the site of the gap is the footprint of the lost blood supply. Because it is an acquired event, associated chromosomal and extra-intestinal anomalies are uncommon, in contrast to duodenal atresia.",
+      "distractors": {
+        "A": "Failed craniocaudal neural crest migration causes Hirschsprung disease: a functional distal obstruction with intact bowel continuity and no mesenteric gap.",
+        "B": "Failure of recanalization explains duodenal atresia, which gives a double bubble and is linked to trisomy 21, annular pancreas and cardiac defects. Here the duodenum is normal.",
+        "C": "Malrotation produces Ladd bands and risk of volvulus with an abnormally placed duodenojejunal junction; rotation was normal at operation.",
+        "E": "Meconium ileus in cystic fibrosis obstructs the terminal ileum with inspissated pellets and a ground-glass radiograph; the bowel is in continuity."
+      },
+      "pearl": "Duodenal atresia is a recanalization failure with syndromic baggage; jejunoileal atresia is a vascular accident and usually isolated.",
+      "highYield": [
+        "Jejunoileal atresia -> intrauterine mesenteric vascular accident; V-shaped mesenteric defect; few associated anomalies",
+        "Duodenal atresia -> failed recanalization; double bubble; about one third have trisomy 21",
+        "Duodenal atresia repair: duodenoduodenostomy (diamond-shaped), not resection",
+        "Jejunoileal atresia repair: resect the dilated atretic end, primary anastomosis, and flush the distal bowel to exclude further atresias",
+        "Apple-peel (type IIIb) atresia: distal bowel spirals around a single ileocolic vessel; risk of short bowel",
+        "Polyhydramnios suggests a proximal obstruction because swallowed amniotic fluid cannot be absorbed"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Duodenum never opened; jejunum lost its blood",
+        "meaning": "Duodenal atresia is a lumen that never reopened (recanalization failure, travels with trisomy 21). Jejunoileal atresia is bowel that formed normally and then died from a vascular accident, leaving a V-shaped hole in the mesentery."
+      }
+    },
+    "refs": ["Review: neonatal intestinal atresia, embryology, classification and repair"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-004",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "diagnosis",
+    "topic": "Esophageal atresia with distal fistula: preoperative workup",
+    "difficulty": 2,
+    "tags": ["tracheoesophageal-fistula", "esophageal-atresia", "vacterl"],
+    "stem": "A 6-hour-old girl born at 38 weeks has copious oral secretions and coughs and becomes dusky with her first feed. An orogastric tube meets resistance at 10 cm; a chest radiograph shows the tube coiled in the upper mediastinum and gas throughout the stomach and intestine. She is placed head-up with a sump catheter on continuous suction in the upper pouch. She is breathing comfortably on room air. The anus is patent and the limbs are normal. Operative repair is planned for the next day.",
+    "lead": "Which of the following additional preoperative studies is most important for planning the operative approach?",
+    "choices": [
+      { "id": "A", "text": "Contrast esophagography" },
+      { "id": "B", "text": "Echocardiography" },
+      { "id": "C", "text": "Head ultrasonography" },
+      { "id": "D", "text": "Renal ultrasonography" },
+      { "id": "E", "text": "Voiding cystourethrography" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the workup of the most common type of esophageal atresia (proximal atresia with distal fistula) and why echocardiography precedes repair.",
+      "correct": "A coiled tube in a blind upper pouch with gas in the bowel is proximal esophageal atresia with a distal tracheoesophageal fistula (type C, about 85% of cases). Echocardiography is obtained before repair for two reasons: cardiac defects are the most common associated anomaly and the main determinant of survival, and the study defines the side of the aortic arch. The standard approach is a right thoracotomy or thoracoscopy; a right-sided arch makes that approach difficult and favors a left-sided approach.",
+      "distractors": {
+        "A": "Contrast in a blind upper pouch risks aspiration and is unnecessary; the coiled tube and distal gas already establish the diagnosis and the presence of a distal fistula.",
+        "C": "Head ultrasonography screens premature infants for intraventricular hemorrhage and does not influence repair in a stable term infant.",
+        "D": "Renal ultrasonography is part of the VACTERL screen and should be done, but it does not change the side or timing of the chest operation.",
+        "E": "Voiding cystourethrography is indicated only if renal ultrasonography shows hydronephrosis or another abnormality, and can wait until after repair."
+      },
+      "pearl": "Before repairing esophageal atresia, get an echocardiogram: it finds the heart defect and tells you which side the arch is on.",
+      "highYield": [
+        "Type C (proximal atresia, distal fistula) is the most common form: coiled tube plus gas in the abdomen",
+        "Gasless abdomen with a coiled tube -> pure atresia without distal fistula (type A); usually long gap, gastrostomy first",
+        "H-type fistula without atresia (type E) presents later with coughing on feeds and recurrent pneumonia",
+        "Repair: extrapleural right thoracotomy or thoracoscopy, fistula ligation and primary esophagoesophagostomy",
+        "Right-sided aortic arch on echocardiography -> consider a left-sided approach",
+        "Common late problems: anastomotic stricture, gastroesophageal reflux and tracheomalacia"
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "VACTERL",
+        "meaning": ["Vertebral anomalies", "Anorectal malformation", "Cardiac defects", "Tracheoesophageal fistula", "Esophageal atresia", "Renal anomalies", "Limb (radial) anomalies"],
+        "note": "Of the screening studies, the echocardiogram is the one needed before the chest is opened."
+      }
+    },
+    "refs": ["Review: esophageal atresia and tracheoesophageal fistula types, VACTERL screening and repair"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-005",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "management",
+    "topic": "Congenital diaphragmatic hernia: timing of repair",
+    "difficulty": 2,
+    "tags": ["diaphragmatic-hernia","pulmonary-hypertension", "neonatal-surgery"],
+    "stem": "A boy is born at 38 weeks with a prenatally diagnosed left congenital diaphragmatic hernia. He is intubated in the delivery room without bag-mask ventilation and an orogastric tube is placed to suction. A chest radiograph shows bowel loops in the left hemithorax with mediastinal shift to the right. At 4 hours of age, on pressure-limited ventilation, preductal oxygen saturation is 89% and postductal saturation is 78%. Arterial blood gas shows pH 7.27 and PaCO2 58 mm Hg. Echocardiography shows suprasystemic right ventricular pressure with right-to-left ductal shunting.",
+    "lead": "Which of the following is the most appropriate plan?",
+    "choices": [
+      { "id": "A", "text": "Chest tube placement in the left hemithorax" },
+      { "id": "B", "text": "Emergency thoracotomy with reduction of the hernia" },
+      { "id": "C", "text": "Hyperventilation to a PaCO2 below 30 mm Hg" },
+      { "id": "D", "text": "Immediate laparotomy with primary diaphragm repair" },
+      { "id": "E", "text": "Repair after cardiopulmonary stabilization" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests that congenital diaphragmatic hernia is a physiologic emergency (pulmonary hypoplasia and hypertension), and that repair is delayed until the infant is stable.",
+      "correct": "The threat to life is pulmonary hypoplasia with pulmonary hypertension, not compression by the herniated bowel, and reducing the hernia does not improve gas exchange acutely. Management is gentle, pressure-limited ventilation that accepts permissive hypercapnia and a preductal saturation of about 85% or more, gastric decompression, support of right heart function, and extracorporeal membrane oxygenation if these fail. The diaphragm is repaired, usually through a subcostal incision, once pulmonary hypertension has improved and the infant is stable.",
+      "distractors": {
+        "A": "A chest tube would injure herniated bowel or the hypoplastic lung; the lucencies in the left chest are bowel, not a pneumothorax.",
+        "B": "Emergency reduction does not treat the hypoplastic lung or its hypertensive vasculature, and early operation in an unstable infant worsens pulmonary hypertension.",
+        "C": "Aggressive hyperventilation causes barotrauma to hypoplastic lungs and worsens outcome; permissive hypercapnia with limited pressures is the standard.",
+        "D": "Laparotomy is the usual approach for repair, but its timing is elective after stabilization, not immediate. Large defects need a patch rather than primary closure."
+      },
+      "pearl": "In congenital diaphragmatic hernia, stabilize the lungs first; the diaphragm can wait.",
+      "highYield": [
+        "Bochdalek hernia: posterolateral, left-sided in about 85%; Morgagni hernia: anterior, retrosternal, often found later",
+        "Both lungs are hypoplastic; survival is determined by pulmonary hypoplasia and pulmonary hypertension",
+        "Intubate at delivery, avoid bag-mask ventilation, decompress the stomach",
+        "Gentle ventilation with permissive hypercapnia; ECMO for failure of conventional support",
+        "Preductal (right hand) saturation higher than postductal -> right-to-left ductal shunt from pulmonary hypertension",
+        "Poor prognostic signs: liver in the chest, low lung-to-head ratio, associated cardiac anomaly"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Bochdalek is Back and Left; Morgagni is Midline and forward",
+        "meaning": "Bochdalek hernias are posterolateral and usually on the left, presenting at birth with respiratory failure. Morgagni hernias are anterior and retrosternal, usually small and discovered later."
+      }
+    },
+    "refs": ["Review: congenital diaphragmatic hernia, gentle ventilation, ECMO criteria and delayed repair"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-006",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "applied-science",
+    "topic": "Gastroschisis versus omphalocele: associated anomalies",
+    "difficulty": 1,
+    "tags": ["gastroschisis", "omphalocele", "abdominal-wall-defect"],
+    "stem": "A girl is born at 36 weeks to a 19-year-old woman. At delivery, loops of thickened, matted small intestine protrude through a 3-cm full-thickness abdominal wall defect immediately to the right of a normally inserted umbilical cord. There is no covering membrane. The bowel is placed in a clear plastic bag, an orogastric tube is inserted, and intravenous fluids are started. The infant has no dysmorphic features.",
+    "lead": "Which of the following associated anomalies is most likely to be found in this infant?",
+    "choices": [
+      { "id": "A", "text": "Bladder exstrophy" },
+      { "id": "B", "text": "Congenital heart defect" },
+      { "id": "C", "text": "Intestinal atresia" },
+      { "id": "D", "text": "Macroglossia with visceromegaly" },
+      { "id": "E", "text": "Trisomy 18" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the distinction between gastroschisis (isolated defect with bowel complications) and omphalocele (syndromic, cardiac and chromosomal associations).",
+      "correct": "A defect to the right of an intact umbilical cord with no sac and exposed, inflamed bowel is gastroschisis. It is typically an isolated anomaly of young mothers; the associated problems are intestinal. About 10% to 15% of infants have an intestinal atresia from compression or volvulus of the bowel at the tight defect, and nearly all have prolonged dysmotility. Malrotation is also present because the bowel never returned for fixation.",
+      "distractors": {
+        "A": "Bladder exstrophy accompanies omphalocele in the cloacal exstrophy (OEIS) complex, a lower midline defect, not gastroschisis.",
+        "B": "Congenital heart defects occur in a large fraction of infants with omphalocele and drive its mortality; they are uncommon in gastroschisis.",
+        "D": "Macroglossia, visceromegaly and neonatal hypoglycemia with an omphalocele define Beckwith-Wiedemann syndrome.",
+        "E": "Trisomy 13, 18 and 21 are associated with omphalocele, particularly small defects containing only bowel."
+      },
+      "pearl": "Gastroschisis: sick bowel, healthy baby. Omphalocele: healthy bowel, look for a sick baby.",
+      "highYield": [
+        "Gastroschisis: right of the cord, no sac, bowel only, isolated; intestinal atresia in about 10% to 15%",
+        "Omphalocele: midline through the umbilical ring, membrane-covered, cord inserts on the sac, may contain liver",
+        "Omphalocele associations: cardiac defects, trisomies, Beckwith-Wiedemann, pentalogy of Cantrell",
+        "Gastroschisis first steps: bowel bag, warmth, gastric decompression, aggressive fluids (large evaporative loss)",
+        "Closure: primary if abdominal pressure allows, otherwise a silo with staged reduction",
+        "Outcome in gastroschisis depends on the bowel; outcome in omphalocele depends on the associated anomalies"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "O for Omphalocele: Overcoat and Other anomalies",
+        "meaning": "Omphalocele wears an overcoat (the sac) and brings other anomalies (heart, chromosomes). Gastroschisis has no coat and usually no other anomalies; its trouble is the exposed gut itself (atresia, dysmotility)."
+      }
+    },
+    "refs": ["Review: abdominal wall defects, gastroschisis versus omphalocele"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-007",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "management",
+    "topic": "Necrotizing enterocolitis: indications for operation",
+    "difficulty": 3,
+    "tags": ["necrotizing-enterocolitis", "prematurity", "pneumatosis"],
+    "stem": "A 12-day-old boy born at 28 weeks (birth weight 1,050 g) developed feeding intolerance, abdominal distension and bloody stools 36 hours ago. Feeds were stopped, an orogastric tube was placed to suction, and ampicillin, gentamicin and metronidazole were started. Today he requires no vasopressors and ventilator settings are unchanged. The abdomen is distended and mildly tender without erythema or a palpable mass. Platelet count is 96,000/mm3 (118,000/mm3 yesterday) and arterial pH is 7.31. Supine and left lateral decubitus radiographs show pneumatosis intestinalis in the right lower quadrant and branching lucencies over the liver; there is no free air, and the bowel gas pattern has changed since yesterday.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Continue bowel rest and antibiotics with serial examinations and radiographs" },
+      { "id": "B", "text": "Exploratory laparotomy with resection and stomas" },
+      { "id": "C", "text": "Primary peritoneal drain placement at the bedside" },
+      { "id": "D", "text": "Resume trophic enteral feeds with breast milk" },
+      { "id": "E", "text": "Water-soluble contrast enema" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests that pneumoperitoneum is the only absolute indication for operation in necrotizing enterocolitis; pneumatosis and portal venous gas alone are treated medically.",
+      "correct": "Pneumatosis intestinalis confirms necrotizing enterocolitis, and portal venous gas marks more severe disease, but neither proves full-thickness necrosis. In an infant who is hemodynamically stable, without free air, abdominal wall erythema, a fixed loop, or progressive acidosis and thrombocytopenia, treatment remains medical: bowel rest, gastric decompression, broad-spectrum antibiotics and fluid resuscitation, with examinations and radiographs every 6 to 8 hours to detect perforation. Most infants recover without operation.",
+      "distractors": {
+        "B": "Laparotomy is indicated for pneumoperitoneum, or for clinical deterioration despite maximal medical therapy (worsening acidosis, falling platelets, fixed loop, abdominal wall erythema). None is present.",
+        "C": "Peritoneal drainage is an alternative to laparotomy for perforation in very small, unstable infants; it has no role without perforation.",
+        "D": "Feeding inflamed bowel risks progression. Enteral feeds are held, typically for 7 to 14 days in confirmed disease, and restarted cautiously.",
+        "E": "A contrast enema risks perforating friable bowel in acute disease. It is used weeks later to look for strictures before feeding or stoma closure."
+      },
+      "pearl": "In necrotizing enterocolitis, free air sends the infant to the operating room; pneumatosis and portal venous gas alone do not.",
+      "highYield": [
+        "Pneumatosis intestinalis is the pathognomonic radiographic sign of necrotizing enterocolitis",
+        "Absolute indication for operation: pneumoperitoneum (best seen on left lateral decubitus or cross-table lateral film)",
+        "Relative indications: clinical deterioration, fixed loop, abdominal wall erythema, positive paracentesis, worsening acidosis or thrombocytopenia",
+        "Operation: resect only frankly necrotic bowel, preserve length, create stomas; preserve the ileocecal valve when possible",
+        "Late complication: intestinal stricture, most often in the colon near the splenic flexure",
+        "Most common site of disease: terminal ileum and right colon"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Gas in the wall: wait. Gas in the portal: watch harder. Gas that is free: operate.",
+        "meaning": "Pneumatosis confirms the diagnosis and is treated medically; portal venous gas signals severe disease but is not by itself an indication; pneumoperitoneum means perforation and is the absolute indication for surgery."
+      }
+    },
+    "refs": ["Review: necrotizing enterocolitis staging, medical management and operative indications"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-008",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "complications",
+    "topic": "Hirschsprung-associated enterocolitis after pull-through",
+    "difficulty": 3,
+    "tags": ["hirschsprung-disease", "enterocolitis", "pull-through"],
+    "stem": "A 14-month-old boy is brought to the emergency department because of fever, lethargy and abdominal distension for 1 day. He has had several episodes of explosive, foul-smelling liquid stool. He underwent a transanal endorectal pull-through for rectosigmoid Hirschsprung disease at 3 months of age. Temperature is 39.2 C (102.6 F), pulse is 178/min and capillary refill is 4 seconds. The abdomen is markedly distended and diffusely tender without rigidity. Digital rectal examination produces a gush of gas and foul liquid stool. An abdominal radiograph shows dilated colon with an abrupt cutoff at the pelvic brim and no free air.",
+    "lead": "In addition to intravenous fluid resuscitation, which of the following is the most appropriate management?",
+    "choices": [
+      { "id": "A", "text": "Contrast enema to evaluate the anastomosis" },
+      { "id": "B", "text": "Diverting ileostomy" },
+      { "id": "C", "text": "Loperamide and oral rehydration solution" },
+      { "id": "D", "text": "Rectal irrigations and broad-spectrum intravenous antibiotics" },
+      { "id": "E", "text": "Redo pull-through procedure" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests recognition and treatment of Hirschsprung-associated enterocolitis, the leading cause of death in Hirschsprung disease, which occurs before and after pull-through.",
+      "correct": "Fever, distension, explosive foul diarrhea and lethargy in any child with Hirschsprung disease, whether or not it has been repaired, is Hirschsprung-associated enterocolitis. Stasis behind a functionally obstructing anal canal allows bacterial overgrowth, mucosal injury and translocation, and children can die of sepsis within hours. Treatment is fluid resuscitation, broad-spectrum intravenous antibiotics that include anaerobic coverage such as metronidazole, and repeated warm saline rectal irrigations through a large catheter to decompress the colon.",
+      "distractors": {
+        "A": "A contrast enema during acute enterocolitis risks perforation of inflamed colon. It is useful later to look for a stricture or retained aganglionic segment in recurrent cases.",
+        "B": "Diversion is reserved for enterocolitis that fails irrigations and antibiotics, or for perforation; most episodes resolve with nonoperative treatment.",
+        "C": "This is not viral gastroenteritis. Antimotility agents worsen stasis and can precipitate toxic megacolon; the child needs intravenous therapy.",
+        "E": "Redo pull-through is considered electively for a proven retained aganglionic or transition-zone segment, never during acute enterocolitis."
+      },
+      "pearl": "A child with Hirschsprung disease and diarrhea has enterocolitis until proven otherwise, even years after pull-through: irrigate, resuscitate, give antibiotics.",
+      "highYield": [
+        "Hirschsprung-associated enterocolitis is the most common cause of death in Hirschsprung disease",
+        "It occurs both before diagnosis and after a technically good pull-through",
+        "Treatment: fluids, broad-spectrum antibiotics with anaerobic coverage, rectal irrigations; no antimotility drugs",
+        "Diagnosis of Hirschsprung disease: rectal biopsy showing absent ganglion cells and hypertrophied nerve trunks",
+        "Contrast enema in Hirschsprung disease: transition zone with rectosigmoid ratio below 1; avoid during enterocolitis",
+        "Failure to pass meconium in the first 48 hours of life should prompt evaluation for Hirschsprung disease"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A blocked drain that floods: flush it from below",
+        "meaning": "Picture the aganglionic or tight anal outlet as a blocked drain with foul water backing up behind it. You do not wait or plug it further (no loperamide); you flush from below with rectal irrigations while giving fluids and antibiotics."
+      }
+    },
+    "refs": ["Review: Hirschsprung disease, diagnosis by rectal biopsy and Hirschsprung-associated enterocolitis"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-009",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "diagnosis",
+    "topic": "Neuroblastoma versus Wilms tumor",
+    "difficulty": 2,
+    "tags": ["neuroblastoma", "wilms-tumor", "pediatric-oncology"],
+    "stem": "A 20-month-old girl is brought to the clinic because of 3 weeks of irritability, poor appetite and a limp. Her mother has noticed bruising around both eyes without any injury. Blood pressure is at the 97th percentile for age. There is bilateral periorbital ecchymosis with mild proptosis on the left. A firm, fixed, irregular mass fills the left upper abdomen and extends across the midline. CT of the abdomen shows a 9-cm suprarenal mass with stippled calcifications that encases the aorta and celiac axis and displaces the left kidney inferiorly without distorting its collecting system.",
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      { "id": "A", "text": "Hepatoblastoma" },
+      { "id": "B", "text": "Neuroblastoma" },
+      { "id": "C", "text": "Non-Hodgkin lymphoma" },
+      { "id": "D", "text": "Rhabdomyosarcoma" },
+      { "id": "E", "text": "Wilms tumor" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the clinical and imaging features that separate neuroblastoma from Wilms tumor in a young child with an abdominal mass.",
+      "correct": "A suprarenal mass in a child under 2 years that crosses the midline, contains stippled calcifications, encases rather than displaces the great vessels and pushes the kidney down without invading it is neuroblastoma. Periorbital ecchymosis and proptosis are from orbital bone metastases, and the limp suggests bone or marrow disease. The diagnosis is supported by elevated urinary homovanillic and vanillylmandelic acid and an MIBG scan; MYCN amplification predicts poor outcome.",
+      "distractors": {
+        "A": "Hepatoblastoma arises within the liver of a young child and is marked by a very high alpha-fetoprotein; it does not sit in the suprarenal fossa or metastasize to the orbits.",
+        "C": "Abdominal non-Hodgkin lymphoma (often Burkitt) usually presents in older children as an ileocecal mass or intussusception, without calcifications.",
+        "D": "Rhabdomyosarcoma in children favors the head and neck, genitourinary tract and extremities rather than the adrenal region.",
+        "E": "Wilms tumor arises from the kidney (claw sign, distorted collecting system), rarely calcifies, displaces vessels, usually stays on one side of the midline and spreads to the lungs. The child is typically 3 to 4 years old and looks well."
+      },
+      "pearl": "Neuroblastoma crosses the midline, calcifies and encases vessels in a sick toddler; Wilms tumor is a smooth renal mass in a well-appearing child.",
+      "highYield": [
+        "Neuroblastoma: most common extracranial solid tumor of childhood; adrenal medulla or sympathetic chain; usually under age 2",
+        "Neuroblastoma imaging: calcifications, crosses midline, encases vessels, displaces the kidney",
+        "Neuroblastoma markers: urinary HVA and VMA, MIBG-avid; MYCN amplification -> poor prognosis",
+        "Wilms tumor: intrarenal mass, hematuria or hypertension, lung metastases; nephrectomy plus chemotherapy, avoid capsular rupture",
+        "Wilms associations: WAGR (aniridia), Beckwith-Wiedemann (hemihypertrophy), Denys-Drash",
+        "Opsoclonus-myoclonus in a toddler -> look for neuroblastoma"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Neuroblastoma is rude; Wilms is polite",
+        "meaning": "Neuroblastoma is rude: it crosses the midline, wraps around the vessels, scatters calcium and makes the toddler look ill. Wilms tumor is polite: it stays in its own kidney on its own side, pushes vessels aside, and the child looks well."
+      }
+    },
+    "refs": ["Review: pediatric abdominal masses, neuroblastoma versus Wilms tumor"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-010",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "applied-science",
+    "topic": "Predicted postoperative FEV1 before lung resection",
+    "difficulty": 3,
+    "tags": ["pulmonary-function", "lung-resection", "thoracic-surgery"],
+    "stem": "A 68-year-old man with a 40-pack-year smoking history has a 2.6-cm squamous cell carcinoma in the left lower lobe. Staging shows no nodal or distant disease. Spirometry shows an FEV1 of 57% of predicted. Bronchoscopy shows that all segmental bronchi are patent. A left lower lobectomy is planned. The surgeon estimates postoperative lung function by the anatomic segment-counting method, using 19 total bronchopulmonary segments.",
+    "lead": "The predicted postoperative FEV1, as a percentage of predicted, is closest to which of the following?",
+    "choices": [
+      { "id": "A", "text": "30%" },
+      { "id": "B", "text": "38%" },
+      { "id": "C", "text": "45%" },
+      { "id": "D", "text": "51%" },
+      { "id": "E", "text": "57%" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests calculation of predicted postoperative FEV1 by segment counting and the thresholds that trigger further testing before lung resection.",
+      "correct": "Predicted postoperative FEV1 equals the preoperative value multiplied by the fraction of functioning segments that remain. With 19 segments (right: upper 3, middle 2, lower 5; left: upper 5 including the lingula, lower 4), a left lower lobectomy removes 4 segments, leaving 15 of 19. The estimate is 57% x 15/19 = 45%. Predicted postoperative FEV1 and diffusing capacity are both calculated; values below 60% call for exercise testing and values below 30% for formal cardiopulmonary exercise testing (American College of Chest Physicians, 2013).",
+      "distractors": {
+        "A": "A value of 30% corresponds to removing about 9 segments, as in a left pneumonectomy (57% x 10/19), not a lobectomy.",
+        "B": "A value near 38% would follow from assuming that a lobectomy removes one third of all lung function, which overestimates the loss from a 4-segment lobe.",
+        "D": "A value of 51% results from removing only 2 segments (57% x 17/19); the left lower lobe has 4.",
+        "E": "This is the preoperative value. Function falls after resection unless the resected lobe was already nonfunctioning or obstructed."
+      },
+      "pearl": "Predicted postoperative FEV1 = preoperative FEV1 x (segments remaining / 19); also calculate the predicted postoperative diffusing capacity.",
+      "highYield": [
+        "Segment counts: right upper 3, right middle 2, right lower 5, left upper 5 (with lingula), left lower 4; total 19",
+        "Predicted postoperative FEV1 and DLCO both above 60% -> low risk, no further testing (ACCP 2013)",
+        "Either value below 30% -> cardiopulmonary exercise testing to measure peak oxygen consumption",
+        "Peak VO2 above 20 mL/kg/min -> acceptable risk; below 10 mL/kg/min -> prohibitive risk for major resection",
+        "Use quantitative perfusion scanning instead of segment counting before pneumonectomy or when lobes are unevenly diseased",
+        "Diffusing capacity predicts complications even when spirometry is normal"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "3-2-5 on the right, 5-4 on the left",
+        "meaning": "Segments per lobe: right upper 3, middle 2, lower 5; left upper 5 (including the lingula), left lower 4; total 19. Multiply the preoperative FEV1 by the segments remaining over 19 to get the predicted postoperative value."
+      }
+    },
+    "refs": ["Review: physiologic evaluation before lung resection, predicted postoperative FEV1 and DLCO, exercise testing"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-011",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "diagnosis",
+    "topic": "Lung cancer: invasive mediastinal staging",
+    "difficulty": 2,
+    "tags": ["lung-cancer", "staging", "mediastinal-nodes"],
+    "stem": "A 63-year-old woman with a 30-pack-year smoking history has a 2.8-cm spiculated nodule in the right upper lobe found on screening CT. CT-guided biopsy shows adenocarcinoma. PET-CT shows intense uptake in the nodule and moderate uptake in a 1.2-cm right lower paratracheal (station 4R) lymph node; there is no other abnormal uptake. MRI of the brain is normal. Predicted postoperative FEV1 and diffusing capacity are both above 70%. She is otherwise healthy and wants an operation if it offers the best chance of cure.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Definitive concurrent chemoradiation" },
+      { "id": "B", "text": "Induction chemotherapy followed by lobectomy" },
+      { "id": "C", "text": "Repeat PET-CT in 3 months" },
+      { "id": "D", "text": "Right upper lobectomy with mediastinal lymph node dissection" },
+      { "id": "E", "text": "Tissue sampling of the 4R node by endobronchial ultrasound" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests that a PET-positive or enlarged mediastinal node must be confirmed pathologically before a patient with lung cancer is assigned a treatment pathway.",
+      "correct": "Ipsilateral mediastinal (N2) nodal disease makes the cancer stage IIIA and changes treatment from upfront resection to multimodality therapy. PET has a meaningful false-positive rate in mediastinal nodes because inflammation and granulomatous disease take up tracer, so no patient should be denied or given treatment on imaging alone. Tissue is obtained by endobronchial ultrasound-guided needle aspiration, with mediastinoscopy if that is nondiagnostic and suspicion remains high. Station 4R is accessible by both techniques.",
+      "distractors": {
+        "A": "Chemoradiation is appropriate for unresectable stage III disease, but committing to it without proof of nodal metastasis may deny her a curative resection.",
+        "B": "Induction (neoadjuvant) systemic therapy followed by resection is an option for proven resectable N2 disease, but the nodal status must be established by tissue first.",
+        "C": "Delaying 3 months in a patient with biopsy-proven cancer allows progression and does not resolve whether the node is malignant.",
+        "D": "Proceeding straight to lobectomy with unverified suspicious N2 nodes risks a noncurative operation; invasive staging comes before resection when mediastinal nodes are enlarged or PET-avid."
+      },
+      "pearl": "A PET-positive mediastinal node is a question, not an answer: biopsy it before choosing between resection and multimodality therapy.",
+      "highYield": [
+        "N1 = ipsilateral hilar or intrapulmonary nodes; N2 = ipsilateral mediastinal or subcarinal; N3 = contralateral or supraclavicular",
+        "Invasive mediastinal staging is indicated for enlarged or PET-avid nodes, central tumors, and tumors larger than 3 cm",
+        "Endobronchial ultrasound reaches stations 2, 4, 7, 10 and 11; cervical mediastinoscopy reaches 2, 4 and anterior 7",
+        "Aortopulmonary window nodes (stations 5 and 6) need anterior mediastinotomy or thoracoscopy",
+        "N3 disease and malignant pleural effusion are not treated with resection",
+        "Squamous cell carcinoma -> PTHrP hypercalcemia; small cell -> SIADH, ectopic ACTH, Lambert-Eaton"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "N1 hilum, N2 same-side middle, N3 across or above",
+        "meaning": "N1 nodes are at the ipsilateral hilum, N2 nodes are in the ipsilateral mediastinum or under the carina, and N3 nodes are across the midline or above the clavicle. Surgery alone is for N0 to N1; N2 needs proof and multimodality therapy; N3 is not resected."
+      }
+    },
+    "refs": ["Review: non-small cell lung cancer staging, invasive mediastinal staging and resectability"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-012",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "management",
+    "topic": "Anterior mediastinal nonseminomatous germ cell tumor",
+    "difficulty": 3,
+    "tags": ["mediastinal-mass", "germ-cell-tumor", "tumor-markers"],
+    "stem": "A 24-year-old man comes to the clinic because of 6 weeks of chest pressure, dry cough and dyspnea when lying flat. He has no fever, night sweats or muscle weakness. Examination shows no lymphadenopathy and normal testes. CT of the chest shows an 11-cm heterogeneous anterior mediastinal mass with areas of necrosis that abuts the pericardium and the innominate vein. Scrotal ultrasonography is normal.",
+    "table": {
+      "caption": "Serum studies",
+      "headers": ["Test", "Result", "Reference"],
+      "rows": [
+        ["Alpha-fetoprotein", "2,300 ng/mL", "below 10"],
+        ["Beta-hCG", "48 mIU/mL", "below 5"],
+        ["Lactate dehydrogenase", "610 U/L", "below 250"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate initial treatment?",
+    "choices": [
+      { "id": "A", "text": "Cisplatin-based chemotherapy, then resection of any residual mass" },
+      { "id": "B", "text": "Mediastinoscopy with excisional lymph node biopsy" },
+      { "id": "C", "text": "Primary resection through a median sternotomy" },
+      { "id": "D", "text": "Radiation therapy alone" },
+      { "id": "E", "text": "Surveillance with repeat CT in 3 months" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests that a markedly elevated alpha-fetoprotein in a young man with an anterior mediastinal mass establishes a nonseminomatous germ cell tumor, which is treated with chemotherapy first.",
+      "correct": "Alpha-fetoprotein is never produced by pure seminoma, thymoma or lymphoma, so a markedly elevated level in a young man with an anterior mediastinal mass is diagnostic of a nonseminomatous germ cell tumor. Treatment begins with cisplatin-based combination chemotherapy. After the markers fall, any residual mass is resected because it may contain viable tumor or teratoma, which does not respond to chemotherapy and can enlarge or degenerate.",
+      "distractors": {
+        "B": "Mediastinoscopy samples paratracheal and subcarinal nodes in the middle mediastinum, not an anterior mass, and tissue is not required when the markers are this high.",
+        "C": "Primary resection is the treatment for thymoma and mature teratoma (normal markers). Upfront surgery for a nonseminomatous tumor is morbid, often incomplete, and delays effective systemic therapy.",
+        "D": "Radiation has a role in pure seminoma, which has a normal alpha-fetoprotein and at most a mildly raised beta-hCG; it does not control nonseminomatous tumors.",
+        "E": "This is a rapidly growing malignancy with compressive symptoms; observation is inappropriate."
+      },
+      "pearl": "Young man, anterior mediastinal mass, high alpha-fetoprotein: nonseminomatous germ cell tumor. Chemotherapy first, then resect what is left.",
+      "highYield": [
+        "Anterior mediastinum: thymoma, teratoma and other germ cell tumors, lymphoma, substernal thyroid",
+        "Middle mediastinum: lymphadenopathy, bronchogenic and pericardial cysts; posterior: neurogenic tumors",
+        "Check alpha-fetoprotein and beta-hCG in every young man with an anterior mediastinal mass, and examine the testes",
+        "Elevated alpha-fetoprotein excludes pure seminoma",
+        "Thymoma: resect en bloc without biopsy if it appears resectable; associated with myasthenia gravis, red cell aplasia, hypogammaglobulinemia",
+        "Lymphoma: biopsy for diagnosis, then chemotherapy; resection is not the treatment"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "AFP up: chemo before the cut",
+        "meaning": "A raised alpha-fetoprotein in a young man with an anterior mediastinal mass means a nonseminomatous germ cell tumor: no biopsy needed, give cisplatin-based chemotherapy first and operate only on the residual mass."
+      }
+    },
+    "refs": ["Review: mediastinal masses by compartment and management of mediastinal germ cell tumors"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-013",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "operative",
+    "topic": "Organized (stage III) empyema with trapped lung",
+    "difficulty": 2,
+    "tags": ["empyema", "decortication", "pleural-disease"],
+    "stem": "A 54-year-old man with alcohol use disorder is transferred for a persistent right pleural collection. He was treated for pneumonia 5 weeks ago. Two weeks ago a chest tube drained 600 mL of pus that grew Streptococcus anginosus; three days of intrapleural alteplase and dornase alfa followed, with little further drainage. He remains febrile at 38.4 C (101.1 F) with a leukocyte count of 16,800/mm3. Contrast CT shows a multiloculated right basilar collection with a 6-mm enhancing visceral and parietal pleural rind, and the right lower lobe is compressed and fails to reach the chest wall. He is hemodynamically stable and his functional status is good.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Additional image-guided pigtail catheter" },
+      { "id": "B", "text": "Extended intravenous antibiotics alone" },
+      { "id": "C", "text": "Intrapleural fibrinolytic therapy for 3 more days" },
+      { "id": "D", "text": "Surgical decortication" },
+      { "id": "E", "text": "Window thoracostomy (open drainage)" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the stages of empyema and that an organized empyema with a fibrous peel and trapped lung requires decortication.",
+      "correct": "Empyema evolves from an exudative stage (free-flowing fluid), through a fibrinopurulent stage (loculations, weeks 1 to 3), to an organizing stage in which fibroblasts lay down a thick peel that traps the lung. Five weeks into the illness, with a thick enhancing pleural rind, failed tube drainage and fibrinolysis, ongoing sepsis and an unexpanded lobe, this patient has stage III disease. Decortication, by thoracoscopy or thoracotomy, removes the peel and infected material and allows the lung to re-expand and obliterate the space.",
+      "distractors": {
+        "A": "Another small catheter will not drain a multiloculated collection and cannot release a lung held by a fibrous rind.",
+        "B": "Antibiotics do not sterilize an undrained pleural space; persistent fever and leukocytosis reflect inadequate source control.",
+        "C": "Fibrinolytics help in the fibrinopurulent stage, before a collagenous peel forms. A course has already failed and repeating it delays definitive treatment.",
+        "E": "Open window thoracostomy is for patients too frail for decortication or with a chronic space, for example with a bronchopleural fistula after pneumonectomy. This patient is fit for decortication."
+      },
+      "pearl": "Empyema by stage: tube for free fluid, fibrinolytics or thoracoscopic debridement for loculations, decortication for a peel with trapped lung.",
+      "highYield": [
+        "Stage I exudative: thin free-flowing fluid -> antibiotics and tube thoracostomy",
+        "Stage II fibrinopurulent: loculations -> tube plus alteplase and dornase, or early thoracoscopic debridement",
+        "Stage III organizing: fibrous peel, trapped lung, usually after 3 to 4 weeks -> decortication",
+        "Pleural fluid that needs drainage: frank pus, positive Gram stain or culture, pH below 7.2, low glucose, loculation",
+        "Lung that does not expand after drainage means a peel or an endobronchial obstruction; bronchoscopy excludes the latter",
+        "Open window thoracostomy is the fallback for unfit patients or post-pneumonectomy empyema"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "Water, jelly, leather",
+        "meaning": "Empyema ages like a spill left on the floor. First it is water (drain it with a tube), then jelly (break it up with fibrinolytics or a thoracoscope), then leather (peel it off: decortication). Match the tool to the texture."
+      }
+    },
+    "refs": ["Review: parapneumonic effusion and empyema, stages and treatment"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-014",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "operative",
+    "topic": "Chylothorax after esophagectomy: thoracic duct ligation",
+    "difficulty": 2,
+    "tags": ["chylothorax", "thoracic-duct", "esophagectomy"],
+    "stem": "A 61-year-old man undergoes transthoracic esophagectomy for distal esophageal adenocarcinoma. On postoperative day 4, after jejunostomy feeds are started, the right chest tube output turns milky white and rises to 1,600 mL/day. Pleural fluid triglyceride concentration is 540 mg/dL. Feeds are stopped and parenteral nutrition and octreotide are started. Six days later the output is still 1,300 mL/day; serum albumin has fallen to 2.1 g/dL (21 g/L) and the absolute lymphocyte count is 400/mm3. Reoperation is planned.",
+    "lead": "At which of the following sites should the thoracic duct be ligated?",
+    "choices": [
+      { "id": "A", "text": "Abdomen, at the cisterna chyli anterior to L2" },
+      { "id": "B", "text": "Right chest, just above the diaphragm between the aorta and azygos vein" },
+      { "id": "C", "text": "Right chest, at the level of the azygos arch" },
+      { "id": "D", "text": "Left chest, at the level of the aortic arch" },
+      { "id": "E", "text": "Left neck, at the jugular-subclavian venous junction" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the course of the thoracic duct and the standard site of ligation for high-output chylothorax that fails nonoperative treatment.",
+      "correct": "The thoracic duct arises from the cisterna chyli, enters the chest through the aortic hiatus at T12, and ascends on the right side of the vertebral column between the aorta and the azygos vein. It crosses to the left at about T4 to T5 and empties at the junction of the left internal jugular and subclavian veins. High-output leaks (more than about 1 L/day) that persist despite bowel rest rarely close and cause malnutrition and lymphocyte loss. Mass ligation of all tissue between the aorta and azygos vein just above the diaphragm, through the right chest, controls the duct below any injury and captures duplicated channels.",
+      "distractors": {
+        "A": "The cisterna chyli lies deep in the retroperitoneum behind the aorta and right crus; it is not the standard surgical target, though percutaneous embolization accesses it.",
+        "C": "At the azygos arch the duct is already starting to cross to the left and may be above or at the injury; ligation here can miss the leak and accessory channels.",
+        "D": "A left thoracic approach at the arch is cranial to a typical esophagectomy injury and the duct is hard to find there; the lower duct lies in the right chest.",
+        "E": "Ligation in the neck is used for leaks after left neck dissection. It does nothing for a duct injured in the chest, which is caudal to that point."
+      },
+      "pearl": "The thoracic duct runs up the right chest and crosses left at T4 to T5: ligate it low on the right, between aorta and azygos, just above the diaphragm.",
+      "highYield": [
+        "Duct injury below T5 -> right chylothorax; injury above T5 -> left chylothorax",
+        "Chylothorax: milky fluid, triglycerides above 110 mg/dL, chylomicrons, lymphocyte predominance",
+        "Initial treatment: drainage, nothing by mouth with parenteral nutrition or a medium-chain triglyceride diet, octreotide",
+        "Persistent high output (more than about 1 L/day) -> early thoracic duct ligation or embolization",
+        "Ongoing chyle loss causes malnutrition, hypoalbuminemia, lymphopenia and immunosuppression",
+        "Medium-chain triglycerides are absorbed directly into the portal vein and bypass the lymphatics"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Enters at 12, crosses at 5, ends at the left neck",
+        "meaning": "The thoracic duct enters the chest through the aortic hiatus at T12, runs up the right side, crosses to the left near T5, and ends at the left jugular-subclavian junction. Injury below the crossing gives a right effusion; above it, a left effusion."
+      }
+    },
+    "refs": ["Review: thoracic duct anatomy and management of postoperative chylothorax"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-015",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "complications",
+    "topic": "Tracheoinnominate fistula",
+    "difficulty": 2,
+    "tags": ["tracheostomy", "tracheoinnominate-fistula", "airway-hemorrhage"],
+    "stem": "A 58-year-old woman in the intensive care unit underwent open tracheostomy 12 days ago for prolonged ventilation after a subarachnoid hemorrhage. Yesterday a nurse suctioned 15 mL of bright red blood from the tube, and the bleeding stopped on its own. This morning bright red blood suddenly pours from the tracheostomy tube and around the stoma. Oxygen saturation falls to 84% and blood pressure is 88/50 mm Hg. Overinflation of the tracheostomy cuff does not slow the bleeding. Blood products have been ordered and the operating room has been notified.",
+    "lead": "Which of the following is the most appropriate immediate next step?",
+    "choices": [
+      { "id": "A", "text": "Angiography with embolization of the bleeding vessel" },
+      { "id": "B", "text": "Bedside flexible bronchoscopy through the tracheostomy tube" },
+      { "id": "C", "text": "Orotracheal intubation and digital compression of the artery against the sternum through the stoma" },
+      { "id": "D", "text": "Packing of the stoma with hemostatic gauze around the tube" },
+      { "id": "E", "text": "Replacement with a smaller uncuffed tracheostomy tube" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the bedside sequence for massive hemorrhage from a tracheoinnominate fistula: cuff overinflation, then intubation from above with digital compression, then sternotomy.",
+      "correct": "Massive bleeding from a tracheostomy 1 to 3 weeks after placement, preceded by a sentinel bleed, is a tracheoinnominate fistula. The first maneuver is overinflation of the cuff to tamponade the artery. If that fails, the patient is intubated orally with the cuff advanced beyond the fistula to protect the airway, the tracheostomy tube is removed, and a finger is passed through the stoma into the pretracheal space to compress the innominate artery forward against the back of the sternum. Compression is held during transport to the operating room for median sternotomy with ligation and division of the artery.",
+      "distractors": {
+        "A": "A patient exsanguinating into the airway cannot be moved to an angiography suite; endovascular stenting is at most a bridge in a stable patient.",
+        "B": "Bronchoscopy in the operating room is appropriate for a sentinel bleed that has stopped. During massive hemorrhage it shows nothing and delays control.",
+        "D": "Packing around the tube does not compress an artery lying anterior to the trachea and behind the sternum, and blood continues to flood the airway.",
+        "E": "A smaller uncuffed tube removes any tamponade and leaves the airway unprotected from blood."
+      },
+      "pearl": "Tracheostomy bleed in the first few weeks: overinflate the cuff, then intubate from above and put a finger on the artery, then sternotomy.",
+      "highYield": [
+        "Tracheoinnominate fistula peaks 1 to 3 weeks after tracheostomy; any bleed after 48 hours is a sentinel bleed until proven otherwise",
+        "Risk factors: low tracheostomy (below the third ring), overinflated cuff, tube tip angulation, high-riding innominate artery",
+        "Sentinel bleed that has stopped -> bronchoscopy in the operating room with the team ready for sternotomy",
+        "Definitive repair: median sternotomy, ligation and division of the innominate artery without graft reconstruction",
+        "Prosthetic reconstruction is avoided because the field is contaminated",
+        "Place tracheostomy at the second to third tracheal ring to keep the tube away from the artery"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Inflate, intubate, index finger, incision",
+        "meaning": "Four steps in order for a bleeding tracheoinnominate fistula: overinflate the cuff; if it fails, intubate from above past the fistula; compress the artery against the sternum with a finger through the stoma; then sternotomy to ligate and divide the artery."
+      }
+    },
+    "refs": ["Review: complications of tracheostomy and management of tracheoinnominate fistula"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-016",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "operative",
+    "topic": "Pleomorphic adenoma of the parotid gland",
+    "difficulty": 1,
+    "tags": ["parotid", "salivary-gland", "facial-nerve"],
+    "stem": "A 44-year-old woman comes to the clinic because of a painless lump in front of her left ear that has grown slowly over 2 years. She does not smoke. Examination shows a 2.5-cm firm, mobile, nontender mass in the preauricular region. Facial nerve function is intact and there is no cervical lymphadenopathy. MRI shows a well-circumscribed lesion confined to the superficial lobe of the parotid gland. Fine-needle aspiration shows epithelial and myoepithelial cells in a chondromyxoid stroma.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      { "id": "A", "text": "Enucleation of the mass" },
+      { "id": "B", "text": "Observation with repeat ultrasonography in 1 year" },
+      { "id": "C", "text": "Radiation therapy" },
+      { "id": "D", "text": "Radical parotidectomy with facial nerve sacrifice" },
+      { "id": "E", "text": "Superficial parotidectomy with facial nerve preservation" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the operation for the most common parotid tumor, pleomorphic adenoma, and why enucleation is inadequate.",
+      "correct": "Mixed epithelial and myoepithelial cells in a chondromyxoid stroma are a pleomorphic adenoma, the most common salivary gland tumor. It is benign but has microscopic extensions through an incomplete capsule, so it must be removed with a cuff of normal gland. For a superficial lobe lesion this means superficial parotidectomy with identification and preservation of the facial nerve. Excision is recommended because the tumor continues to grow and carries a small cumulative risk of malignant change (carcinoma ex pleomorphic adenoma).",
+      "distractors": {
+        "A": "Enucleation leaves capsular extensions behind and spills tumor, giving a high rate of multifocal recurrence that is hard to treat without nerve injury.",
+        "B": "Observation allows continued growth, makes later surgery harder and leaves the risk of malignant transformation, which rises with time.",
+        "C": "Radiation is an adjunct for malignant or recurrent disease, not primary treatment of a resectable benign tumor.",
+        "D": "The facial nerve is sacrificed only when it is directly invaded by cancer. A working nerve and a benign tumor call for preservation."
+      },
+      "pearl": "Pleomorphic adenoma: superficial parotidectomy sparing the facial nerve. Never shell it out.",
+      "highYield": [
+        "Most common parotid tumor: pleomorphic adenoma (benign); most common malignant parotid tumor: mucoepidermoid carcinoma",
+        "Warthin tumor: older male smokers, may be bilateral, benign",
+        "The smaller the salivary gland, the more likely a tumor is malignant; adenoid cystic carcinoma spreads along nerves",
+        "Facial weakness or pain with a parotid mass suggests malignancy",
+        "Facial nerve landmarks: tragal pointer, tympanomastoid suture, posterior belly of the digastric",
+        "Frey syndrome (gustatory sweating) after parotidectomy: auriculotemporal fibers reinnervate sweat glands"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A fried egg with a ragged edge",
+        "meaning": "Picture pleomorphic adenoma as a fried egg whose white has thin ragged fingers reaching past the visible edge. Scooping out only the yolk (enucleation) leaves the fingers behind to regrow, so take the egg with a rim of the plate: superficial parotidectomy."
+      }
+    },
+    "refs": ["Review: salivary gland tumors and parotidectomy with facial nerve preservation"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-017",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "operative",
+    "topic": "Intraoperative distal ureteral transection",
+    "difficulty": 3,
+    "tags": ["ureteral-injury", "urology", "iatrogenic-injury"],
+    "stem": "A 57-year-old woman undergoes open low anterior resection for rectal cancer. She has had no pelvic radiation. During division of the left lateral rectal attachments, clear fluid wells up in the pelvis. Inspection shows that the left ureter has been sharply and completely transected 3 cm above the ureterovesical junction, and about 2 cm of the distal ureter has been stripped of its adventitia. The proximal ureter is healthy and bleeds from its cut edge. She is hemodynamically stable, the rest of the operation has gone well, and the bladder is normal and mobile.",
+    "lead": "Which of the following is the most appropriate repair?",
+    "choices": [
+      { "id": "A", "text": "Ileal ureter interposition" },
+      { "id": "B", "text": "Ligation of the ureter with percutaneous nephrostomy" },
+      { "id": "C", "text": "Primary ureteroureterostomy over a stent" },
+      { "id": "D", "text": "Reimplantation into the bladder with a psoas hitch" },
+      { "id": "E", "text": "Transureteroureterostomy" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests repair of ureteral injury by level: distal injuries are reimplanted into the bladder rather than repaired end to end.",
+      "correct": "Injuries of the distal third of the ureter, below the pelvic vessels, are repaired by ureteroneocystostomy. The pelvic ureter receives its blood supply from lateral branches and the short distal stump is easily devascularized, as it is here, so an end-to-end repair to it tends to leak or stricture. The healthy proximal ureter is spatulated and reimplanted into the bladder over a stent; a psoas hitch, which fixes the mobilized bladder to the psoas tendon, gains several centimeters and keeps the anastomosis free of tension.",
+      "distractors": {
+        "A": "An ileal ureter replaces a long segment when the bladder cannot reach; it is not needed for a 3-cm distal defect and adds a bowel anastomosis.",
+        "B": "Ligation with nephrostomy is a damage-control option for an unstable patient, with delayed reconstruction. This patient is stable and can be repaired now.",
+        "C": "Spatulated end-to-end ureteroureterostomy is the repair for upper and middle third injuries with healthy ends. Here the distal stump is short and devascularized.",
+        "E": "Transureteroureterostomy puts the uninjured contralateral ureter at risk and is reserved for cases in which the bladder cannot be brought to the proximal ureter."
+      },
+      "pearl": "Ureteral injury below the iliac vessels: reimplant into the bladder (add a psoas hitch or Boari flap for length). Above them: spatulated ureteroureterostomy.",
+      "highYield": [
+        "Upper and middle third ureteral injury -> debride, spatulate, tension-free ureteroureterostomy over a stent with absorbable suture",
+        "Distal third injury -> ureteroneocystostomy; psoas hitch for extra length, Boari flap for longer gaps",
+        "Blood supply: abdominal ureter from the medial side, pelvic ureter from the lateral side; mobilize accordingly",
+        "The ureter crosses the iliac bifurcation at the pelvic brim and passes under the uterine artery",
+        "Unstable patient: ligate or externalize the ureter, nephrostomy, delayed repair",
+        "Delayed recognition (flank pain, fever, drain creatinine above serum) -> CT urogram, stent or nephrostomy first"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Low goes to the bladder; high goes end to end",
+        "meaning": "A ureter cut low in the pelvis is reimplanted into the bladder, hitched up to the psoas if it needs length. A ureter cut higher is trimmed, spatulated and sewn end to end over a stent."
+      }
+    },
+    "refs": ["Review: iatrogenic ureteral injury, repair by level and ureteral blood supply"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-018",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "management",
+    "topic": "Ovarian torsion found at laparoscopy",
+    "difficulty": 2,
+    "tags": ["ovarian-torsion", "gynecology", "fertility-preservation"],
+    "stem": "A 23-year-old woman is taken to the operating room for presumed appendicitis after 10 hours of sudden right lower quadrant pain with nausea and vomiting. Urine pregnancy test is negative and leukocyte count is 11,200/mm3. Imaging was limited to a noncontrast CT that showed a 6-cm right adnexal cyst and did not visualize the appendix. At laparoscopy the appendix is normal. The right ovary contains a smooth, thin-walled 6-cm cyst and is twisted twice on its pedicle; the ovary and tube are swollen and dark blue-black. There are no excrescences, ascites or peritoneal implants. A gynecologist is not immediately available.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      { "id": "A", "text": "Closure and postoperative pelvic ultrasonography" },
+      { "id": "B", "text": "Detorsion and ovarian cystectomy with preservation of the ovary" },
+      { "id": "C", "text": "Right oophorectomy" },
+      { "id": "D", "text": "Right salpingo-oophorectomy" },
+      { "id": "E", "text": "Total hysterectomy with bilateral salpingo-oophorectomy" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests that a torsed ovary in a premenopausal woman is detorsed and preserved regardless of its color, with cystectomy for the lead point.",
+      "correct": "The appearance of a torsed ovary is a poor predictor of viability: the dark color reflects venous and lymphatic congestion, and most ovaries that look necrotic recover follicular function after untwisting. In a premenopausal patient the adnexa is therefore untwisted and conserved. A benign-appearing cyst that acted as the lead point is removed by cystectomy, at the same operation or after edema settles, to reduce recurrence. The feared complication of detorsion, embolism from the ovarian vein, has not been borne out in clinical series.",
+      "distractors": {
+        "A": "Leaving the ovary twisted guarantees infarction. Torsion is a time-sensitive surgical emergency and is treated when found.",
+        "C": "Oophorectomy for a dusky ovary sacrifices tissue that usually recovers; it is reserved for a frankly necrotic, disintegrating ovary or a suspicious mass.",
+        "D": "Salpingo-oophorectomy is appropriate in postmenopausal women with torsion or when malignancy is suspected, not for a young woman with a simple cyst.",
+        "E": "Hysterectomy with bilateral adnexectomy is a staging operation for ovarian cancer and has no place here."
+      },
+      "pearl": "A blue-black torsed ovary in a young woman is untwisted and kept; color does not predict viability.",
+      "highYield": [
+        "Ovarian torsion: sudden unilateral pain with nausea and an adnexal mass, usually 5 cm or larger; the right side is more common",
+        "Normal Doppler flow does not exclude torsion (dual blood supply, intermittent twisting)",
+        "Premenopausal: detorsion and ovarian conservation, with cystectomy for a benign cyst",
+        "Postmenopausal torsion or features of malignancy -> salpingo-oophorectomy",
+        "Ruptured ectopic pregnancy with instability -> operation (salpingectomy); always check beta-hCG in reproductive-age women",
+        "Incidental suspicious ovarian mass at laparotomy: do not rupture or biopsy; washings, document, and involve gynecologic oncology"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Untwist and trust",
+        "meaning": "In a premenopausal woman, untwist the torsed ovary and trust it to recover even if it looks blue-black; remove the cyst that caused the twist, not the ovary."
+      }
+    },
+    "refs": ["Review: adnexal torsion, ovarian conservation and gynecologic findings at general surgery operations"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-019",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "applied-science",
+    "topic": "Anterior compartment syndrome of the leg: nerve involved",
+    "difficulty": 1,
+    "tags": ["compartment-syndrome", "peroneal-nerve", "orthopedic-emergency"],
+    "stem": "A 27-year-old man has a closed fracture of the left tibial shaft after a motorcycle crash. Six hours after splinting, he reports severe, worsening leg pain that is not relieved by intravenous opioids. The front of the leg is tense and shiny. Passive plantar flexion of the ankle and great toe causes intense pain. Light touch is decreased over the dorsal web space between the first and second toes; sensation over the rest of the dorsum, the lateral border and the sole of the foot is normal. Dorsalis pedis and posterior tibial pulses are palpable.",
+    "lead": "Dysfunction of which of the following nerves best explains this patient's sensory deficit?",
+    "choices": [
+      { "id": "A", "text": "Deep peroneal nerve" },
+      { "id": "B", "text": "Saphenous nerve" },
+      { "id": "C", "text": "Superficial peroneal nerve" },
+      { "id": "D", "text": "Sural nerve" },
+      { "id": "E", "text": "Tibial nerve" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the contents of the leg compartments and the early neurologic sign of anterior compartment syndrome.",
+      "correct": "The anterior compartment of the leg is the one most often affected after tibial fracture. It contains the ankle and toe dorsiflexors, the anterior tibial artery and the deep peroneal nerve. Stretching the ischemic dorsiflexors by passive plantar flexion causes pain, and deep peroneal dysfunction produces numbness in the first dorsal web space, followed by weak dorsiflexion and foot drop. Palpable pulses do not exclude the diagnosis. Treatment is immediate four-compartment fasciotomy through two incisions.",
+      "distractors": {
+        "B": "The saphenous nerve is a subcutaneous branch of the femoral nerve supplying the medial leg and foot; it does not travel within a leg compartment.",
+        "C": "The superficial peroneal nerve runs in the lateral compartment and supplies most of the dorsum of the foot and the evertors; here the dorsum is spared except for the first web space.",
+        "D": "The sural nerve is associated with the superficial posterior compartment and supplies the lateral border of the foot, which is normal.",
+        "E": "The tibial nerve lies in the deep posterior compartment and supplies the sole and the toe flexors; involvement would cause plantar numbness and pain on passive toe extension."
+      },
+      "pearl": "First web space numbness after a tibial fracture is the deep peroneal nerve in a tight anterior compartment: fasciotomy, do not wait for pulses to disappear.",
+      "highYield": [
+        "Anterior compartment: deep peroneal nerve, anterior tibial artery; first web space sensation, dorsiflexion",
+        "Lateral compartment: superficial peroneal nerve; dorsum of foot sensation, eversion",
+        "Deep posterior compartment: tibial nerve, posterior tibial and peroneal arteries; plantar sensation, toe flexion",
+        "Earliest signs: pain out of proportion and pain on passive stretch; pulselessness is late",
+        "Fasciotomy when compartment pressure is within about 30 mm Hg of diastolic pressure, or on clinical grounds alone",
+        "The lateral incision of a leg fasciotomy puts the superficial peroneal nerve at risk"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The sandal thong sits on the deep peroneal nerve",
+        "meaning": "Picture the thong of a sandal between the first and second toes: that small patch of skin is the only sensory territory of the deep peroneal nerve, the nerve of the anterior compartment. Numb there after a tibial fracture means the anterior compartment is tight."
+      }
+    },
+    "refs": ["Review: compartment syndrome of the leg, compartment contents and fasciotomy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-peds-020",
+    "step": "absite",
+    "system": "peds-thoracic",
+    "discipline": "applied-science",
+    "topic": "Skin graft take: plasmatic imbibition",
+    "difficulty": 2,
+    "tags": ["skin-graft", "plastic-surgery", "wound-healing"],
+    "stem": "A 52-year-old man has a 10 x 14 cm granulating wound on the lateral leg after fasciotomy. A meshed split-thickness skin graft harvested from the thigh at 0.012 inch is applied and secured with a negative-pressure dressing. The dressing is briefly taken down 24 hours later to check the wound. The graft is pale pink, thin and lightly adherent to the bed, and there is no fluid collection beneath it.",
+    "lead": "Which of the following processes is the principal source of nutrition for the graft at this time?",
+    "choices": [
+      { "id": "A", "text": "Angiogenesis with new capillary ingrowth from the bed" },
+      { "id": "B", "text": "Arterial inflow through a preserved vascular pedicle" },
+      { "id": "C", "text": "Inosculation of graft and recipient capillaries" },
+      { "id": "D", "text": "Perforator perfusion from the underlying muscle" },
+      { "id": "E", "text": "Plasmatic imbibition from the wound bed" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the three phases of skin graft take and their timing, and why anything that separates graft from bed in the first days causes graft loss.",
+      "correct": "A skin graft is transferred without a blood supply. For the first 24 to 48 hours it survives by plasmatic imbibition, the passive diffusion of nutrients and oxygen from plasma in the wound bed across a fibrin layer that also holds the graft in place. From about 48 to 72 hours, cut graft vessels line up and connect with bed capillaries (inosculation), and over the following days new vessels grow in (revascularization). Because the early graft depends on diffusion over a short distance, hematoma, seroma and shear are the usual causes of failure.",
+      "distractors": {
+        "A": "Capillary ingrowth is the third phase and establishes durable circulation from roughly day 4 to day 7, not at 24 hours.",
+        "B": "A preserved pedicle defines a flap. A graft is by definition completely detached from its donor blood supply.",
+        "C": "Inosculation, the end-to-end linking of graft and bed vessels, begins at about 48 to 72 hours, after the imbibition phase.",
+        "D": "Perforators supply fasciocutaneous and musculocutaneous flaps; a graft has no vascular connection to the bed until inosculation occurs."
+      },
+      "pearl": "Skin grafts drink before they connect: imbibition for 2 days, inosculation by day 3, new vessels by the end of the week.",
+      "highYield": [
+        "Graft take phases: plasmatic imbibition (0 to 48 hours), inosculation (48 to 72 hours), revascularization (days 4 to 7)",
+        "Most common cause of skin graft loss: hematoma or seroma beneath the graft; then infection and shear",
+        "Grafts do not take on bare tendon, bare cortical bone, cartilage without perichondrium, or irradiated avascular beds",
+        "Split-thickness grafts: more secondary contraction, take more reliably; meshing lets fluid escape and expands coverage",
+        "Full-thickness grafts: more primary contraction (elastin recoil), less secondary contraction, better cosmesis; used on face and hands",
+        "Bacterial counts above 100,000 organisms per gram of tissue predict graft failure"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "Drink, kiss, grow",
+        "meaning": "A new graft first drinks from the bed (imbibition, days 0 to 2), then its vessels kiss the bed's vessels mouth to mouth (inosculation, days 2 to 3), then new vessels grow in (revascularization, days 4 to 7). A blood clot under the graft stops the drinking."
+      }
+    },
+    "refs": ["Review: skin graft physiology, phases of graft take and causes of graft failure"],
+    "status": "draft-ai"
+  }
+]

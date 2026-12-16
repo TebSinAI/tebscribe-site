@@ -63,7 +63,7 @@ test("group(): every part of the site has a content group", () => {
   assert.equal(g("/apps/tebintake.html"), "tebintake"); assert.equal(g("/apps/tebrounds.html"), "tebrounds");
   assert.equal(g("/free-medical-tools/"), "tools"); assert.equal(g("/bellody/support/"), "bellody");
   assert.equal(g("/IMG/"), "img"); assert.equal(g("/IMG/canada/"), "img"); assert.equal(g("/IMG/interview/thanks/"), "img_interview");
-  assert.equal(g("/IMG/practice/step-1/"), "usmle_practice"); assert.equal(g("/products-by-dr-c/"), "dr_c");
+  assert.equal(g("/IMG/practice/step-1/"), "usmle_practice"); assert.equal(g("/surgery/"), "absite_practice"); assert.equal(g("/surgery"), "absite_practice"); assert.equal(g("/products-by-dr-c/"), "dr_c");
   assert.equal(g("/404.html"), "other");
 });
 

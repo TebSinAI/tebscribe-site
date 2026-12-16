@@ -1,5 +1,5 @@
-/* app.js — shell for /IMG/practice/ (TebScribe USMLE Practice): router, chrome, UI helpers, boot.
- * Classic deferred script. Load order: store.js, report.js, analytics.js, app.js, signup.js, exam.js, sim.js, views.js, report-ui.js, learn.js, memorize.js, feedback.js. No dependencies.
+/* app.js — shell for /surgery/ (ABSITE Practice by TebScribe): router, chrome, UI helpers, boot.
+ * Classic deferred script. Load order: store.js, report.js, analytics.js, app.js, grow.js, exam.js, sim.js, views.js, report-ui.js, learn.js, guides.js, memorize.js, feedback.js. No dependencies.
  *
  * ── CONTRACT FOR VIEW AUTHORS ───────────────────────────────────────────────────────────────
  * Global: window.TBQ. This file never replaces TBQ.store.
@@ -32,8 +32,10 @@
  *
  * Routes (hash): #/home (default) #/build #/exam/<sessionId> #/results/<sessionId>
  *   #/review/<sessionId>/<index> #/question/<questionId> #/stats #/plan #/browse #/settings #/help
- *   #/start/<step>  (starts a 10-question test for that exam; linked from the exam pages step-1/ step-2-ck/ step-3/)
- *   #/sync  where the emailed sign-in link lands (js/sync.js; the one-time token is removed from the address at once)
+ *   #/start/<step>  (starts a 10-question test for that exam, e.g. #/start/absite)
+ *   #/guides  #/guides/<system id>   Study guides, one per subject (js/guides.js; data/guides.json)
+ *   #/install  #/more   Add to home screen, Apps by Dr. C (js/grow.js)
+ *   There is no sign-up and no sync in this app: no #/save or #/sync route, and no request to any account service.
  *   #/feedback  "Tell us what you need": optional feedback sent by the learner's own email app (js/feedback.js). The header
  *               link [data-tbq-feedback] "Feedback" (accessible name "Give feedback") shows from 860 px up; narrower screens reach it from Help and Home.
  *   #/messages  (replies to the learner's question reports; js/report-ui.js. The header link [data-tbq-messages] starts
@@ -43,12 +45,12 @@
  *   #/stats?area=<area>&step=<step|all>   one area of all practice so far (js/learn.js)
  *   #/question/<id>?from=stats|highyield&...   the learner's most recent attempt, with Previous / Next in that list
  *   #/highyield?step=<step|all>&g=system|subject   High-yield review: points and memory aids of missed questions
- *   #/memorize?s=<section>   "How to memorize for the USMLE" guide (js/memorize.js)
+ *   #/memorize?s=<section>   "How to memorize for the ABSITE" guide (js/memorize.js)
  *   #/build?preset=simulation|system|subject|weakest|missed   the builder with a "How do you want to practise?" choice applied (views.js)
- *   /IMG/practice/?step=<step> opens the app with that exam chosen (handled in views.js).
+ *   /surgery/?step=<step> opens the app with that exam chosen (handled in views.js; this app has one exam, absite).
  * Each render dispatches window "tbq:route" (detail: { name, args, query, path }) before the view runs; js/analytics.js
  *   turns it into the practice_view usage event (sent only with analytics consent).
- * NAV ids: home, build, stats, plan, browse, settings.
+ * NAV ids: home, build, stats, plan, browse, settings. Header links also carry: guides, help, messages, feedback, more.
  *
  * TBQ.go(path, {replace})   navigate: "/stats", "#/exam/abc", "review/abc/2". Same path re-renders.
  * TBQ.route()               current params, or null before the router starts.
@@ -92,7 +94,7 @@
 
   var doc = document, html = doc.documentElement;
   var HOME_TITLE = doc.title;
-  var SUFFIX = "USMLE Practice | TebScribe";
+  var SUFFIX = "ABSITE Practice | TebScribe";
   var ROUTES = {
     home: { title: "Home", nav: "home" },
     build: { title: "New test", nav: "build" },
@@ -108,10 +110,9 @@
     messages: { title: "Messages", nav: "messages" },
     feedback: { title: "Tell us what you need", nav: "feedback" },
     highyield: { title: "High-yield review", nav: "stats" },
-    memorize: { title: "How to memorize for the USMLE", nav: "help" },
+    memorize: { title: "How to memorize for the ABSITE", nav: "help" },
+    guides: { title: "Study guides", nav: "guides" },
     start: { title: "Starting a test" },
-    save: { title: "Save your progress", nav: "settings" },
-    sync: { title: "Sync", nav: "settings" },
     install: { title: "Add to home screen", nav: "settings" },
     more: { title: "Apps by Dr. C", nav: "more" }
   };
@@ -723,10 +724,12 @@
     navLinks.feedback = fb;
     var more = el("a.tbq-head__more", { href: "#/more" }, "Apps by Dr. C");
     navLinks.more = more;
+    var guides = el("a.tbq-head__guides", { href: "#/guides" }, icon("book", { size: 20 }), el("span", null, "Study guides"));
+    navLinks.guides = guides;
     var head = el("header.tbq-head", null,
-      el("a.tbq-brand", { href: "#/home" }, "USMLE Practice", el("span.tbq-tag", { title: "Questions are drafts until a physician has reviewed them" }, "Beta")),
+      el("a.tbq-brand", { href: "#/home" }, "ABSITE Practice", el("span.tbq-tag", { title: "Questions are drafts until a physician has reviewed them" }, "Beta")),
       el("nav.tbq-nav", { "aria-label": "Practice app" }, list),
-      el("div.tbq-head__links", null, el("a.tbq-head__exams", { href: "#/help?s=format" }, "Exams"), fb, help, msgs, more, el("a", { href: "/IMG/" }, "IMG roadmap")));
+      el("div.tbq-head__links", null, guides, el("a.tbq-head__exams", { href: "#/help?s=format" }, "Exam format"), fb, help, msgs, more));
     viewEl = el("div.tbq-view#tbq-view", { tabindex: "-1" });
     if (introEl && introEl.parentNode) introEl.parentNode.removeChild(introEl);
     appEl.textContent = "";
@@ -760,7 +763,7 @@
           ? "Connect to the internet once and open this page. After that first load the questions are kept on this device and the app works offline."
           : "This is usually a weak or interrupted connection. Your saved progress has not been changed. Check your connection and try again."),
         detail ? el("details", null, el("summary", null, "Technical details"), el("pre", null, String(detail).slice(0, 600))) : null),
-      actions: [retry, el("a.tbq-btn.tbq-btn--secondary", { href: "/IMG/" }, "Back to the IMG roadmap")]
+      actions: [retry, el("a.tbq-btn.tbq-btn--secondary", { href: "/" }, "TebScribe home")]
     }));
     announce(offline ? "You are offline and the questions are not saved on this device yet." : "The questions could not be loaded.");
     if (bankTries > 1) { try { retry.focus({ preventScroll: true }); } catch (e) {} }
@@ -816,9 +819,9 @@
       });
     }
     function cacheData(worker, quiet) {
-      // Hand the worker the question files this first page load already fetched, plus the lab values table,
-      // which is only fetched when a test opens (it must be there for a first test taken offline).
-      var urls = [new URL("data/labs.json", location.href).href];
+      // Hand the worker the question files this first page load already fetched, plus the lab values table and the
+      // study guides, which are only fetched when a test or a guide opens (they must be there for first use offline).
+      var urls = [new URL("data/labs.json", location.href).href, new URL("data/guides.json", location.href).href];
       try {
         performance.getEntriesByType("resource").forEach(function (r) { if (/\/data\/[^/?#]+\.json(?:[?#]|$)/.test(r.name)) urls.push(r.name); });
       } catch (e) {}

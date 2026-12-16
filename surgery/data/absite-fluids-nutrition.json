@@ -1,0 +1,979 @@
+[
+  {
+    "id": "ab-fluid-001",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "applied-science",
+    "topic": "Body fluid compartments",
+    "difficulty": 1,
+    "tags": ["fluid-compartments", "physiology"],
+    "stem": "A healthy 30-year-old man who weighs 70 kg (154 lb) is scheduled for an elective inguinal hernia repair. He has no medical problems, takes no medications, and has a normal body habitus. During a teaching conference, a resident is asked to estimate the size of each of this patient's body fluid compartments from his body weight alone.",
+    "lead": "Which of the following is the best estimate of this patient's plasma volume?",
+    "choices": [
+      { "id": "A", "text": "1.4 L" },
+      { "id": "B", "text": "3.5 L" },
+      { "id": "C", "text": "10.5 L" },
+      { "id": "D", "text": "14 L" },
+      { "id": "E", "text": "28 L" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Estimate body fluid compartments from body weight: total body water, intracellular, extracellular, interstitial and plasma volumes.",
+      "correct": "In a lean adult man, total body water is about 60% of body weight (42 L at 70 kg). Two thirds is intracellular (40% of weight, 28 L) and one third is extracellular (20% of weight, 14 L). The extracellular space is split into interstitial fluid (15% of weight, 10.5 L) and plasma (5% of weight, 3.5 L). Plasma volume is therefore about 3.5 L; with a normal hematocrit this corresponds to a blood volume of roughly 5 L (about 70 mL/kg).",
+      "distractors": {
+        "A": "1.4 L is about 2% of body weight and matches no major compartment. Plasma is about 5% of body weight, so this underestimates it by more than half.",
+        "C": "10.5 L (15% of body weight) is the interstitial volume, the larger part of the extracellular space. It would be correct if the question asked for interstitial fluid.",
+        "D": "14 L (20% of body weight) is the whole extracellular volume, which is interstitial fluid plus plasma. It would be correct for extracellular fluid, not plasma alone.",
+        "E": "28 L (40% of body weight) is the intracellular volume, the largest compartment. It would be correct if the question asked where most body water is found."
+      },
+      "pearl": "Body weight percentages: total water 60, intracellular 40, extracellular 20 (interstitial 15, plasma 5).",
+      "highYield": [
+        "Total body water is about 60% of weight in men, about 50% in women, and lower in obese and elderly patients because fat holds little water",
+        "Intracellular fluid is 2/3 of body water; extracellular fluid is 1/3",
+        "Extracellular fluid = interstitial (3/4) + plasma (1/4)",
+        "Adult blood volume is about 70 mL/kg (about 5 L at 70 kg)",
+        "Main cations: potassium and magnesium inside cells, sodium outside; main anions: phosphate and proteins inside, chloride and bicarbonate outside",
+        "Newborns have the highest proportion of body water (about 75-80% of weight)"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "classic",
+        "text": "60-40-20, then 15-5",
+        "meaning": "Percent of body weight: 60 total body water, 40 intracellular, 20 extracellular. The extracellular 20 splits into 15 interstitial and 5 plasma. Multiply by weight in kg to get liters."
+      }
+    },
+    "refs": ["Review: body fluid compartments and their composition"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-002",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "management",
+    "topic": "Maintenance fluid rate",
+    "difficulty": 1,
+    "tags": ["maintenance-fluids", "pediatric"],
+    "stem": "A 7-year-old boy who weighs 24 kg (53 lb) is admitted after laparoscopic appendectomy for perforated appendicitis. He was resuscitated before the operation and is now euvolemic, with a pulse of 92/min, blood pressure of 104/62 mm Hg, and urine output of 1.5 mL/kg/h. He will take nothing by mouth overnight. The team plans isotonic maintenance fluid containing dextrose and has no ongoing losses to replace.",
+    "lead": "Which of the following is the most appropriate hourly maintenance fluid rate?",
+    "choices": [
+      { "id": "A", "text": "44 mL/h" },
+      { "id": "B", "text": "54 mL/h" },
+      { "id": "C", "text": "64 mL/h" },
+      { "id": "D", "text": "84 mL/h" },
+      { "id": "E", "text": "96 mL/h" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Calculate an hourly maintenance fluid rate with the weight-based 4-2-1 rule.",
+      "correct": "The 4-2-1 rule gives 4 mL/kg/h for the first 10 kg, 2 mL/kg/h for the next 10 kg, and 1 mL/kg/h for each kilogram above 20 kg. For 24 kg: 40 + 20 + 4 = 64 mL/h. This is the hourly form of the daily 100-50-20 mL/kg rule (1,000 + 500 + 80 = 1,580 mL/day, about 66 mL/h). Maintenance covers insensible and urinary losses only; deficits and ongoing losses such as nasogastric output are replaced separately.",
+      "distractors": {
+        "A": "44 mL/h leaves out the 20 mL/h owed for the second 10 kg (40 + 4). It would be right only for a child of about 12 kg.",
+        "B": "54 mL/h results from giving only 1 mL/kg/h for the second 10 kg (40 + 10 + 4). The second 10 kg is given at 2 mL/kg/h.",
+        "D": "84 mL/h is the rate for a 44-kg patient (40 + 20 + 24). It overestimates this child's needs by about a third.",
+        "E": "96 mL/h applies 4 mL/kg/h to the entire weight. That rate is correct only up to 10 kg and would give this child 50% too much fluid."
+      },
+      "pearl": "4-2-1 per hour, 100-50-20 per day; for adults above 20 kg a quick shortcut is weight in kg plus 40 mL/h.",
+      "highYield": [
+        "4-2-1 rule: 4 mL/kg/h for the first 10 kg, 2 mL/kg/h for the next 10 kg, 1 mL/kg/h thereafter",
+        "Adult shortcut above 20 kg: weight (kg) + 40 = mL/h (70 kg -> 110 mL/h)",
+        "Daily basal needs: sodium about 1-2 mEq/kg, potassium about 0.5-1 mEq/kg",
+        "Hypotonic maintenance fluid in hospitalized children risks hyponatremia because of nonosmotic ADH release; the American Academy of Pediatrics (2018) recommends isotonic fluid with dextrose and potassium",
+        "Fever raises insensible loss by roughly 10% per degree Celsius above normal",
+        "Replace third-space and gastrointestinal losses with a fluid matched to what is lost, in addition to maintenance"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "classic",
+        "text": "4-2-1",
+        "meaning": "Hourly maintenance: 4 mL/kg for the first 10 kg, 2 mL/kg for the second 10 kg, 1 mL/kg for every kilogram after that. A 24-kg child gets 40 + 20 + 4 = 64 mL/h.",
+        "note": "Maintenance only. Add deficits and ongoing losses on top."
+      }
+    },
+    "refs": ["Review: maintenance fluid and electrolyte requirements, 4-2-1 rule"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-003",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "management",
+    "topic": "Severe symptomatic hyponatremia",
+    "difficulty": 2,
+    "tags": ["hyponatremia", "sodium", "hypertonic-saline"],
+    "stem": "A 54-year-old woman has a generalized tonic-clonic seizure 36 hours after an uncomplicated abdominal hysterectomy. Since the operation she has received 5% dextrose in 0.45% saline at 150 mL/h, with poorly controlled pain and nausea. She was alert yesterday evening and complained of headache this morning. The seizure stops after 1 minute, and she is now drowsy and vomiting. Her pulse is 88/min and blood pressure is 132/78 mm Hg; she is clinically euvolemic. Her serum sodium concentration is 114 mEq/L; it was 138 mEq/L before the operation.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Demeclocycline" },
+      { "id": "B", "text": "Fluid restriction to 1 L/day" },
+      { "id": "C", "text": "Hypertonic (3%) saline bolus" },
+      { "id": "D", "text": "Isotonic saline bolus" },
+      { "id": "E", "text": "Tolvaptan" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Treat acute hyponatremia with severe neurologic symptoms using hypertonic saline, then limit the total rise in sodium over 24 hours.",
+      "correct": "This patient has acute postoperative hyponatremia (pain, nausea and surgical stress release ADH, and hypotonic fluid supplied the free water) with seizure and depressed consciousness, which means cerebral edema. The treatment is a bolus of 3% saline (about 100 to 150 mL over 10 to 20 minutes, repeated if symptoms persist) to raise serum sodium by 4 to 6 mEq/L, which is enough to reverse impending herniation. The hypotonic fluid is stopped. After the urgent rise, correction is slowed: expert panel recommendations (United States 2013, Europe 2014) limit the total change to about 8 to 10 mEq/L in any 24 hours to avoid osmotic demyelination.",
+      "distractors": {
+        "A": "Demeclocycline blocks the renal action of ADH over days and is a seldom-used option for chronic SIADH. It has no role when a patient is seizing from cerebral edema.",
+        "B": "Fluid restriction is the first-line treatment of asymptomatic or mildly symptomatic euvolemic hyponatremia. It raises sodium far too slowly for a patient with a seizure.",
+        "D": "Isotonic saline treats hypovolemic hyponatremia. With high ADH and concentrated urine, the sodium is excreted and the water retained, so sodium may fall further.",
+        "E": "Tolvaptan is an oral vasopressin receptor antagonist for selected chronic euvolemic or hypervolemic hyponatremia. Its onset and unpredictable rate of correction make it wrong for an emergency."
+      },
+      "pearl": "Seizure or coma from hyponatremia: 3% saline bolus now, aim for a 4 to 6 mEq/L rise, then slow down.",
+      "highYield": [
+        "Severe symptoms (seizure, coma, respiratory arrest) -> 3% saline bolus regardless of cause",
+        "3% saline contains 513 mEq/L of sodium; 0.9% saline contains 154 mEq/L",
+        "A rise of 4-6 mEq/L is enough to reverse acute cerebral edema",
+        "Overcorrection of chronic hyponatremia -> osmotic demyelination (dysarthria, dysphagia, quadriparesis, locked-in state) 2-6 days later",
+        "Higher risk of demyelination: sodium below 105 mEq/L, alcohol use disorder, malnutrition, hypokalemia, liver disease",
+        "If sodium rises too fast, give desmopressin and 5% dextrose in water to re-lower it"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Fast for the first few, slow for the day",
+        "meaning": "Raise sodium quickly by the first few mEq/L (4 to 6) with 3% saline to stop the seizure, then keep the whole day's rise to about 8 to 10 mEq/L so the brain is not demyelinated."
+      }
+    },
+    "refs": ["Review: hyponatremia, emergency treatment and safe correction rates"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-004",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "diagnosis",
+    "topic": "Cerebral salt wasting versus SIADH",
+    "difficulty": 3,
+    "tags": ["hyponatremia", "cerebral-salt-wasting", "siadh"],
+    "stem": "A 49-year-old woman is in the intensive care unit 6 days after endovascular coiling of a ruptured anterior communicating artery aneurysm. Over the past 48 hours her urine output has been 250 to 300 mL/h and her fluid balance is negative by 3.2 L. She takes no diuretics and has received no mannitol. Her pulse is 114/min and blood pressure is 96/58 mm Hg, falling further when the head of the bed is raised. Mucous membranes are dry and central venous pressure is 2 mm Hg. Hematocrit has risen from 34% to 39%. Morning cortisol and thyroid-stimulating hormone concentrations are normal.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Serum sodium", "126 mEq/L"],
+        ["Serum osmolality", "262 mOsm/kg"],
+        ["Blood urea nitrogen", "28 mg/dL"],
+        ["Urine osmolality", "510 mOsm/kg"],
+        ["Urine sodium", "96 mEq/L"]
+      ]
+    },
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      { "id": "A", "text": "Central diabetes insipidus" },
+      { "id": "B", "text": "Cerebral salt wasting" },
+      { "id": "C", "text": "Nephrogenic diabetes insipidus" },
+      { "id": "D", "text": "Primary polydipsia" },
+      { "id": "E", "text": "Syndrome of inappropriate antidiuretic hormone secretion" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Separate cerebral salt wasting from SIADH by volume status, because their laboratory values overlap and their treatments are opposite.",
+      "correct": "After subarachnoid hemorrhage this patient has hypotonic hyponatremia with concentrated urine and high urine sodium, which fits both SIADH and cerebral salt wasting. What separates them is extracellular volume. She is clearly volume depleted: brisk natriuresis and diuresis with a negative balance, tachycardia, postural hypotension, low central venous pressure, and rising hematocrit and urea nitrogen. That is cerebral salt wasting, a renal loss of sodium and water after brain injury. Treatment is replacement of sodium and volume with isotonic or hypertonic saline, sometimes with fludrocortisone. Fluid restriction would worsen hypovolemia and raise the risk of vasospasm-related cerebral ischemia.",
+      "distractors": {
+        "A": "Central diabetes insipidus also causes polyuria after brain injury, but the urine is dilute (osmolality usually below 200 mOsm/kg) and serum sodium rises. This urine is concentrated and the sodium is low.",
+        "C": "Nephrogenic diabetes insipidus (lithium, hypercalcemia, hypokalemia) gives dilute polyuria with hypernatremia that does not respond to desmopressin. It does not produce hyponatremia with salt-rich urine.",
+        "D": "Primary polydipsia causes hyponatremia from water intake that exceeds excretion, with maximally dilute urine (osmolality below 100 mOsm/kg) and low urine sodium. Neither is present.",
+        "E": "SIADH gives the same serum and urine chemistry but the patient is euvolemic or slightly expanded, with stable weight, normal pressures, and low urea nitrogen and uric acid. It would be the answer if she had no signs of volume loss; it is treated with fluid restriction."
+      },
+      "pearl": "Same sodium, same urine: SIADH is euvolemic and gets fluid restriction; cerebral salt wasting is hypovolemic and gets salt and volume.",
+      "highYield": [
+        "SIADH and cerebral salt wasting both show low serum osmolality, urine osmolality above 100 mOsm/kg and urine sodium above 40 mEq/L",
+        "Cerebral salt wasting: hypovolemia, negative sodium and fluid balance, high urine output -> replace with saline; fludrocortisone can help",
+        "SIADH: euvolemia, low urea nitrogen and uric acid -> fluid restriction, salt tablets, treat the cause",
+        "After subarachnoid hemorrhage avoid fluid restriction: hypovolemia promotes delayed cerebral ischemia",
+        "Central diabetes insipidus: dilute polyuria with hypernatremia -> desmopressin",
+        "Exclude adrenal insufficiency and hypothyroidism before diagnosing SIADH"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Wet sponge versus leaky bucket",
+        "meaning": "SIADH is a wet sponge: it holds on to water, so the patient is full and you stop pouring water in. Cerebral salt wasting is a leaky bucket: salt and water run out through the kidney, so the patient is empty and you refill with saline."
+      }
+    },
+    "refs": ["Review: hyponatremia after brain injury, SIADH versus cerebral salt wasting"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-005",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "management",
+    "topic": "Central diabetes insipidus after head injury",
+    "difficulty": 2,
+    "tags": ["hypernatremia", "diabetes-insipidus", "sodium"],
+    "stem": "A 24-year-old man is in the intensive care unit 2 days after a motorcycle crash that caused a severe traumatic brain injury with a basilar skull fracture. For the past 4 hours his urine output has averaged 450 mL/h. He has received no mannitol or diuretics in the past 24 hours. His pulse is 108/min and blood pressure is 102/64 mm Hg. Serum sodium is 153 mEq/L (it was 141 mEq/L yesterday), serum osmolality is 318 mOsm/kg, and glucose is 112 mg/dL (6.2 mmol/L). Urine osmolality is 110 mOsm/kg and urine specific gravity is 1.002.",
+    "lead": "In addition to replacing the free water deficit, which of the following is the most appropriate treatment?",
+    "choices": [
+      { "id": "A", "text": "Desmopressin" },
+      { "id": "B", "text": "Fludrocortisone" },
+      { "id": "C", "text": "Fluid restriction" },
+      { "id": "D", "text": "Hydrochlorothiazide" },
+      { "id": "E", "text": "Hypertonic saline" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Recognise central diabetes insipidus after brain injury (dilute polyuria with rising sodium) and treat it with desmopressin and free water.",
+      "correct": "High-volume dilute urine (osmolality well below serum, specific gravity near 1.000) with rising serum sodium and osmolality after a brain injury is central diabetes insipidus: the injured hypothalamus or posterior pituitary no longer releases ADH, so the collecting duct cannot reabsorb water. With no mannitol, diuretic or glucosuria to explain the polyuria, treatment is desmopressin, a V2-selective vasopressin analog, together with replacement of the free water deficit using enteral water or hypotonic fluid. A rise in urine osmolality after desmopressin confirms a central rather than nephrogenic cause.",
+      "distractors": {
+        "B": "Fludrocortisone is a mineralocorticoid used for cerebral salt wasting or adrenal insufficiency, which cause hyponatremia with salt-rich urine. It would retain more sodium in a patient who is already hypernatremic.",
+        "C": "Fluid restriction treats SIADH. In diabetes insipidus the patient cannot conserve water, so restriction produces severe hypernatremia and hypovolemia.",
+        "D": "Hydrochlorothiazide with a low-solute diet reduces urine volume in nephrogenic diabetes insipidus, where the kidney does not respond to ADH. In central disease the missing hormone is simply replaced.",
+        "E": "Hypertonic saline is used for symptomatic hyponatremia or raised intracranial pressure. Giving it here would worsen hypernatremia that is already being driven by water loss."
+      },
+      "pearl": "Brain injury plus dilute polyuria plus rising sodium = central diabetes insipidus: desmopressin and free water.",
+      "highYield": [
+        "Diabetes insipidus: urine osmolality below 200 mOsm/kg, specific gravity below 1.005, serum sodium rising",
+        "Central (no ADH) responds to desmopressin; nephrogenic (no response to ADH) does not",
+        "Free water deficit (L) = total body water x (serum sodium / 140 - 1); total body water is about 0.6 x weight in men",
+        "Lower chronic hypernatremia slowly (about 10-12 mEq/L per day at most) to avoid cerebral edema",
+        "Other causes of polyuria in a neurosurgical patient: mannitol, hyperglycemia, diuretics, mobilisation of resuscitation fluid",
+        "Triphasic response after pituitary surgery: diabetes insipidus, then SIADH, then diabetes insipidus again"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "A garden hose with no nozzle",
+        "meaning": "Without ADH the kidney is a hose with the nozzle taken off: clear water pours out no matter how dry the patient is. Desmopressin puts the nozzle back; you still have to refill the tank with free water."
+      }
+    },
+    "refs": ["Review: hypernatremia, diabetes insipidus and free water deficit"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-006",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "management",
+    "topic": "Hyperkalemia with ECG changes",
+    "difficulty": 1,
+    "tags": ["hyperkalemia", "potassium", "ecg"],
+    "stem": "A 66-year-old man with stage 3 chronic kidney disease is in the recovery unit 3 hours after femoral embolectomy for acute ischemia of the right leg that had been present for 7 hours. He reports weakness and palpitations. His pulse is 58/min and blood pressure is 118/70 mm Hg. Urine output has been 15 mL/h and the urine is dark. An ECG shows tall, narrow T waves, loss of P waves, and a QRS duration of 150 ms. Serum potassium is 7.1 mEq/L on a specimen that is not hemolyzed.",
+    "lead": "Which of the following is the most appropriate first step in management?",
+    "choices": [
+      { "id": "A", "text": "Hemodialysis" },
+      { "id": "B", "text": "Inhaled albuterol" },
+      { "id": "C", "text": "Intravenous calcium gluconate" },
+      { "id": "D", "text": "Intravenous insulin with dextrose" },
+      { "id": "E", "text": "Oral sodium polystyrene sulfonate" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Order the treatment of severe hyperkalemia: stabilise the myocardium, shift potassium into cells, then remove it.",
+      "correct": "Reperfusion of ischemic muscle has released potassium and myoglobin into a patient with reduced renal reserve, and the ECG shows advanced hyperkalemia (peaked T waves, absent P waves, wide QRS). The first drug is intravenous calcium, which raises the threshold potential and restores the excitability of cardiac membranes within 1 to 3 minutes. It does not lower serum potassium and lasts only 30 to 60 minutes, so it is followed at once by insulin with dextrose and a beta-agonist to shift potassium into cells, and then by measures that remove potassium from the body.",
+      "distractors": {
+        "A": "Hemodialysis is the definitive way to remove potassium when the kidneys cannot and may well be needed here. It takes time to arrange and does nothing for the heart in the next few minutes.",
+        "B": "Inhaled albuterol shifts potassium into cells within about 30 minutes and adds to the effect of insulin. It is a second step because it offers no immediate membrane protection.",
+        "D": "Insulin with dextrose is the most reliable shifting agent, lowering potassium by roughly 0.5 to 1 mEq/L within 15 to 30 minutes. It is given immediately after calcium, not before it, when the QRS is wide.",
+        "E": "Sodium polystyrene sulfonate is a slow gastrointestinal exchange resin with an onset of hours and a risk of colonic necrosis, especially after surgery. It has no place in emergency treatment."
+      },
+      "pearl": "Hyperkalemia with ECG changes: calcium first. It protects the heart but does not lower potassium.",
+      "highYield": [
+        "ECG progression: peaked T waves -> long PR and flat P waves -> wide QRS -> sine wave -> ventricular fibrillation or asystole",
+        "Calcium works in minutes and lasts 30-60 minutes; repeat if the ECG does not improve",
+        "Shift: insulin with dextrose, beta-agonist, sodium bicarbonate if acidotic",
+        "Remove: loop diuretic if urine is being made, gastrointestinal binders, hemodialysis",
+        "Calcium chloride has about 3 times the elemental calcium of calcium gluconate and should be given through a central vein",
+        "Surgical causes: reperfusion and rhabdomyolysis, crush injury, succinylcholine in burns or denervation, massive transfusion, renal failure"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Stabilize, shift, remove",
+        "meaning": "Stabilize the heart with calcium (minutes), shift potassium into cells with insulin plus dextrose and albuterol (30 minutes), then remove it with diuretics, binders or dialysis (hours). Always in that order when the ECG is abnormal."
+      }
+    },
+    "refs": ["Review: hyperkalemia, ECG changes and stepwise treatment"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-007",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "management",
+    "topic": "Refractory hypokalemia and magnesium",
+    "difficulty": 2,
+    "tags": ["hypokalemia", "magnesium", "potassium"],
+    "stem": "A 57-year-old woman with alcohol use disorder is hospitalized 9 days after total colectomy with end ileostomy. Ileostomy output has been 1.8 to 2.2 L/day, and she is receiving furosemide for lower-extremity edema. Serum potassium has stayed between 2.8 and 3.0 mEq/L despite 140 mEq of potassium chloride given intravenously and orally over the past 36 hours. She has muscle cramps and a fine tremor. An ECG shows flattened T waves, prominent U waves, and frequent premature ventricular beats. Serum creatinine is 0.8 mg/dL (71 micromol/L).",
+    "lead": "Measurement and correction of which of the following serum values is most likely to allow her potassium to be repleted?",
+    "choices": [
+      { "id": "A", "text": "Bicarbonate" },
+      { "id": "B", "text": "Calcium" },
+      { "id": "C", "text": "Chloride" },
+      { "id": "D", "text": "Glucose" },
+      { "id": "E", "text": "Magnesium" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Hypokalemia that does not respond to replacement should prompt measurement and correction of magnesium.",
+      "correct": "This patient has three causes of magnesium loss: alcohol use, a high-output ileostomy and a loop diuretic. Intracellular magnesium normally blocks the potassium secretory channels (ROMK) in the distal nephron. When magnesium is depleted, the channels stay open and the kidney keeps excreting potassium however much is given, so the serum level will not rise until magnesium is replaced. Hypomagnesemia also explains her tremor and ventricular ectopy, and it causes hypocalcemia that is refractory for a similar reason (impaired release and action of parathyroid hormone).",
+      "distractors": {
+        "A": "Metabolic alkalosis shifts potassium into cells and increases renal loss, so bicarbonate is worth knowing. Correcting it is not what unlocks potassium repletion when magnesium is low, and ileostomy loss tends to cause acidosis instead.",
+        "B": "Hypocalcemia often accompanies this picture, but it is a consequence of magnesium depletion, not a cause of potassium wasting. Giving calcium would not stop the renal potassium leak.",
+        "C": "Chloride depletion maintains the alkalosis of vomiting and sustains potassium loss there. She has already received potassium as the chloride salt, so chloride is being replaced.",
+        "D": "Insulin and glucose loads shift potassium into cells and can lower the level briefly. Nothing here suggests hyperglycemia or an insulin infusion, and this would not cause a 36-hour failure of repletion."
+      },
+      "pearl": "Potassium (or calcium) that will not come up: check and replace magnesium first.",
+      "highYield": [
+        "Low magnesium opens distal ROMK channels -> renal potassium wasting -> refractory hypokalemia",
+        "Low magnesium impairs parathyroid hormone release and action -> refractory hypocalcemia",
+        "Causes: alcohol use, diarrhea and high-output stomas or fistulas, loop and thiazide diuretics, proton pump inhibitors, aminoglycosides, amphotericin, cisplatin, refeeding",
+        "Signs of hypomagnesemia: tremor, hyperreflexia, tetany, seizures, long QT and torsades de pointes",
+        "Hypermagnesemia (renal failure, magnesium infusions): loss of deep tendon reflexes, then respiratory depression, then cardiac arrest; treat with calcium",
+        "Hypokalemia ECG: flat T waves, U waves, ST depression"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Magnesium is the cork in the potassium bottle",
+        "meaning": "Magnesium sits in the kidney's potassium channel like a cork. Pull the cork (low magnesium) and potassium pours into the urine as fast as you give it. Put the cork back before you refill the bottle."
+      }
+    },
+    "refs": ["Review: hypokalemia and hypomagnesemia in surgical patients"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-008",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "management",
+    "topic": "Severe hypercalcemia of malignancy",
+    "difficulty": 1,
+    "tags": ["hypercalcemia", "calcium", "malignancy"],
+    "stem": "A 61-year-old woman with breast cancer metastatic to bone is brought to the emergency department because of 3 days of increasing confusion, constipation, nausea, and excessive urination. Her pulse is 112/min and blood pressure is 94/58 mm Hg. She is lethargic, with dry mucous membranes and poor skin turgor. Serum calcium is 15.4 mg/dL (3.85 mmol/L), albumin is 3.9 g/dL, and creatinine is 1.6 mg/dL (141 micromol/L); her creatinine was 0.8 mg/dL 1 month ago. An ECG shows a shortened QT interval.",
+    "lead": "Which of the following is the most appropriate initial step in management?",
+    "choices": [
+      { "id": "A", "text": "Intravenous furosemide" },
+      { "id": "B", "text": "Intravenous isotonic saline" },
+      { "id": "C", "text": "Intravenous zoledronic acid" },
+      { "id": "D", "text": "Subcutaneous calcitonin" },
+      { "id": "E", "text": "Urgent hemodialysis" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "The first treatment of severe symptomatic hypercalcemia is restoration of volume with isotonic saline.",
+      "correct": "Hypercalcemia causes a nephrogenic concentrating defect and natriuresis, so patients with a calcium this high are always volume depleted, and the falling glomerular filtration rate then prevents calcium excretion. This patient shows that cycle: polyuria, hypotension, tachycardia and acute kidney injury. Isotonic saline restores filtration and increases urinary calcium excretion, because calcium follows sodium in the proximal tubule. It is started first and at a high rate; calcitonin and an intravenous bisphosphonate are added afterwards to slow bone resorption.",
+      "distractors": {
+        "A": "Furosemide increases calcium excretion but worsens volume depletion and kidney injury if given before the patient is refilled. It is reserved for fluid overload after rehydration.",
+        "C": "Zoledronic acid inhibits osteoclasts and is the main longer-acting treatment, but it takes 2 to 4 days to work and is nephrotoxic in a dehydrated patient. It is given after saline has been started.",
+        "D": "Calcitonin lowers calcium within hours and is a useful bridge, but the effect is small (about 1 to 2 mg/dL) and fades in 48 hours from tachyphylaxis. It supplements saline; it does not replace it.",
+        "E": "Hemodialysis with a low-calcium bath is for hypercalcemia with renal failure or heart failure in which saline cannot be given safely. This patient should respond to volume first."
+      },
+      "pearl": "Severe hypercalcemia: saline first, then calcitonin for speed and a bisphosphonate for duration.",
+      "highYield": [
+        "Hypercalcemia -> polyuria and volume depletion -> lower filtration -> less calcium excreted: break the cycle with isotonic saline",
+        "Calcitonin: onset in hours, modest effect, tachyphylaxis within 48 hours",
+        "Intravenous bisphosphonate: onset 2-4 days, lasts weeks; denosumab if renal failure or refractory",
+        "ECG: short QT interval; hypocalcemia gives a long QT",
+        "Malignancy causes most inpatient hypercalcemia (PTH-related peptide, bone metastases); primary hyperparathyroidism causes most outpatient hypercalcemia",
+        "Corrected calcium = measured calcium + 0.8 x (4.0 - albumin in g/dL)"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Flood first, then quiet the bone",
+        "meaning": "Flood the kidney with saline so calcium can be excreted, then quiet the bone: calcitonin acts in hours but tires in 2 days, and a bisphosphonate takes 2 to 4 days but lasts for weeks."
+      }
+    },
+    "refs": ["Review: hypercalcemia, causes and emergency management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-009",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "complications",
+    "topic": "Refeeding syndrome",
+    "difficulty": 2,
+    "tags": ["refeeding", "phosphate", "parenteral-nutrition"],
+    "stem": "A 52-year-old man with alcohol use disorder is admitted with an obstructing esophageal cancer. He has lost 18 kg (40 lb) over 3 months and has eaten almost nothing for 2 weeks; his body mass index is 16 kg/m2. Total parenteral nutrition is started at the full calculated caloric goal. On the third day he develops profound generalized weakness, confusion, and shallow breathing that requires intubation. Examination shows new peripheral edema and bibasilar crackles. Laboratory studies show a falling hemoglobin with elevated lactate dehydrogenase and indirect bilirubin, and a creatine kinase of 4,800 U/L.",
+    "lead": "Which of the following electrolyte abnormalities is most likely responsible for this patient's deterioration?",
+    "choices": [
+      { "id": "A", "text": "Hypocalcemia" },
+      { "id": "B", "text": "Hypoglycemia" },
+      { "id": "C", "text": "Hypokalemia" },
+      { "id": "D", "text": "Hypomagnesemia" },
+      { "id": "E", "text": "Hypophosphatemia" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Recognise refeeding syndrome and its hallmark, severe hypophosphatemia, in a starved patient given full calories.",
+      "correct": "In starvation, total body phosphate, potassium and magnesium are depleted while serum levels stay near normal. A carbohydrate load releases insulin, which drives glucose and these ions into cells; phosphate is consumed to make ATP and other phosphorylated intermediates. Serum phosphate falls sharply, ATP and red-cell 2,3-diphosphoglycerate run out, and the result is respiratory and skeletal muscle failure, rhabdomyolysis, hemolysis, confusion and heart failure, usually within the first 2 to 5 days. Insulin also causes sodium and water retention, which explains the edema. Severe hypophosphatemia is the defining and most dangerous abnormality.",
+      "distractors": {
+        "A": "Hypocalcemia causes perioral numbness, tetany and a long QT interval. It is not a typical feature of refeeding and does not cause hemolysis or rhabdomyolysis.",
+        "B": "Refeeding with dextrose causes hyperglycemia. Hypoglycemia is seen when a concentrated dextrose infusion is stopped abruptly, not on the third day of a continuous infusion.",
+        "C": "Hypokalemia does occur in refeeding, from the same insulin-driven shift, and causes weakness and arrhythmia. It does not explain hemolysis, and phosphate depletion is the hallmark and the usual cause of respiratory failure.",
+        "D": "Hypomagnesemia also accompanies refeeding and causes tremor, tetany and torsades de pointes. It should be replaced, but it is not the cause of ATP-depletion muscle failure and hemolysis."
+      },
+      "pearl": "Starved patient, full feeds, weakness and respiratory failure on day 3: hypophosphatemia from refeeding.",
+      "highYield": [
+        "Refeeding syndrome: low phosphate, low potassium, low magnesium, thiamine deficiency, and sodium and water retention",
+        "Mechanism: insulin surge moves phosphate into cells for ATP synthesis",
+        "Severe hypophosphatemia -> respiratory muscle weakness and failure to wean, rhabdomyolysis, hemolysis, heart failure, leftward shift of the oxygen dissociation curve",
+        "At risk: prolonged starvation, alcohol use disorder, anorexia nervosa, cancer cachexia, low body mass index",
+        "Prevent: give thiamine before feeding, correct electrolytes, start at a fraction of goal calories and advance over several days with daily electrolyte checks",
+        "Thiamine given after glucose, not before, can precipitate Wernicke encephalopathy"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The power cut after the feast",
+        "meaning": "A starved city gets a sudden delivery of fuel (glucose). Insulin orders every factory to restart at once, and each one grabs phosphate to make ATP. The supply in the street (serum) runs out, and the lights go off in muscle, diaphragm, red cells and heart."
+      }
+    },
+    "refs": ["Review: refeeding syndrome and hypophosphatemia"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-010",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "applied-science",
+    "topic": "Contraction alkalosis and paradoxical aciduria",
+    "difficulty": 3,
+    "tags": ["metabolic-alkalosis", "paradoxical-aciduria", "acid-base"],
+    "stem": "A 63-year-old man comes to the emergency department after 8 days of repeated vomiting of undigested food. He has a long history of duodenal ulcer disease. His pulse is 118/min and blood pressure is 92/60 mm Hg. He has dry mucous membranes and a succussion splash. Arterial blood gas analysis and laboratory studies are shown. A urine specimen is concentrated, with a pH of 5.0.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Arterial pH", "7.56"],
+        ["Arterial PCO2", "50 mm Hg"],
+        ["Serum sodium", "133 mEq/L"],
+        ["Serum potassium", "2.6 mEq/L"],
+        ["Serum chloride", "80 mEq/L"],
+        ["Serum bicarbonate", "42 mEq/L"],
+        ["Urine chloride", "6 mEq/L"]
+      ]
+    },
+    "lead": "Which of the following best explains this patient's urine pH?",
+    "choices": [
+      { "id": "A", "text": "Aldosterone-driven distal sodium reabsorption in exchange for hydrogen ions" },
+      { "id": "B", "text": "Compensatory hypoventilation raising arterial carbon dioxide" },
+      { "id": "C", "text": "Impaired proximal tubular reabsorption of filtered bicarbonate" },
+      { "id": "D", "text": "Loss of pancreatic bicarbonate into the obstructed stomach" },
+      { "id": "E", "text": "Urinary excretion of lactic acid from tissue hypoperfusion" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Explain paradoxical aciduria in the hypochloremic, hypokalemic metabolic alkalosis of gastric outlet obstruction.",
+      "correct": "Vomiting gastric juice removes hydrogen, chloride and water. The kidney's first response is to excrete bicarbonate with sodium and potassium, but as volume falls, aldosterone rises and sodium conservation takes priority. With little chloride available to be reabsorbed alongside sodium, the distal nephron reabsorbs sodium in exchange for secreted potassium and hydrogen. Once potassium is depleted, hydrogen ions are secreted instead, so the urine becomes acidic even though the blood is alkaline, and the alkalosis is maintained. The low urine chloride marks it as chloride-responsive: isotonic saline with potassium chloride corrects the volume, chloride and potassium deficits and allows the kidney to excrete bicarbonate.",
+      "distractors": {
+        "B": "Hypoventilation is the expected respiratory compensation and explains the PCO2 of 50 mm Hg. It limits the rise in blood pH; it does not account for acid appearing in the urine.",
+        "C": "Impaired proximal bicarbonate reabsorption (proximal renal tubular acidosis, acetazolamide) produces alkaline urine and metabolic acidosis. Here bicarbonate reabsorption is increased, which is why the alkalosis persists.",
+        "D": "With outlet obstruction the vomitus is gastric and contains no pancreatic secretion. Loss of pancreatic bicarbonate causes a non-anion gap acidosis, as with a pancreatic fistula.",
+        "E": "Lactic acidosis from hypoperfusion would lower serum bicarbonate and widen the anion gap. This patient's bicarbonate is 42 mEq/L, and the urinary acid is secreted hydrogen ion, not lactate."
+      },
+      "pearl": "Vomiting: the kidney saves sodium at the cost of hydrogen. Fix it with saline plus potassium chloride.",
+      "highYield": [
+        "Gastric outlet obstruction -> hypochloremic, hypokalemic metabolic alkalosis with paradoxical aciduria",
+        "Potassium is lost mainly in the urine (aldosterone), not in the vomitus",
+        "Urine chloride below 20 mEq/L = chloride-responsive alkalosis (vomiting, nasogastric suction, prior diuretics); above 20 = chloride-resistant (mineralocorticoid excess, active diuretic use)",
+        "Treatment: 0.9% saline, then add potassium chloride once urine output is established",
+        "Avoid lactated Ringer's in this setting: lactate is metabolised to bicarbonate",
+        "Same picture in infants with hypertrophic pyloric stenosis: correct electrolytes before pyloromyotomy"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The kidney's last coin",
+        "meaning": "The dry kidney is ordered to buy back sodium at any price. It has no chloride to send along with the sodium, and it has already spent its potassium, so it pays with the last coin it has: hydrogen. Acid urine, alkaline blood. Hand it chloride and potassium and it stops paying in acid."
+      }
+    },
+    "refs": ["Review: metabolic alkalosis from gastric losses and paradoxical aciduria"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-011",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "diagnosis",
+    "topic": "Hyperchloremic acidosis after saline resuscitation",
+    "difficulty": 2,
+    "tags": ["anion-gap", "crystalloids", "acid-base"],
+    "stem": "A 58-year-old woman is in the intensive care unit 10 hours after cytoreductive surgery for ovarian cancer. During and after the 7-hour operation she received 9 L of 0.9% sodium chloride. She is awake, extubated, and comfortable on patient-controlled analgesia. Her pulse is 84/min, blood pressure is 122/70 mm Hg, and respiratory rate is 20/min. The abdomen is soft, and urine output is 70 mL/h. Laboratory studies are shown.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Arterial pH", "7.29"],
+        ["Arterial PCO2", "33 mm Hg"],
+        ["Serum sodium", "142 mEq/L"],
+        ["Serum chloride", "118 mEq/L"],
+        ["Serum bicarbonate", "16 mEq/L"],
+        ["Lactate", "1.2 mmol/L"],
+        ["Creatinine", "0.9 mg/dL (80 micromol/L)"],
+        ["Glucose", "118 mg/dL (6.5 mmol/L)"]
+      ]
+    },
+    "lead": "Which of the following is the most likely cause of this patient's acid-base disturbance?",
+    "choices": [
+      { "id": "A", "text": "Acute kidney injury with retained organic acids" },
+      { "id": "B", "text": "Intestinal ischemia with lactic acidosis" },
+      { "id": "C", "text": "Opioid-induced hypoventilation" },
+      { "id": "D", "text": "Resuscitation with 0.9% sodium chloride" },
+      { "id": "E", "text": "Starvation ketoacidosis" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Calculate the anion gap and recognise the non-anion gap hyperchloremic acidosis produced by large volumes of 0.9% saline.",
+      "correct": "The pH and bicarbonate show a metabolic acidosis with appropriate respiratory compensation (expected PCO2 = 1.5 x 16 + 8 = 32 mm Hg). The anion gap is 142 - (118 + 16) = 8 mEq/L, which is normal, so no unmeasured acid has been added; chloride has risen as bicarbonate fell. In a patient given 9 L of 0.9% saline, the cause is the fluid: it contains 154 mEq/L of chloride, about half as much again as plasma, and no buffer. The disturbance is usually mild and resolves when a balanced solution such as lactated Ringer's is used instead.",
+      "distractors": {
+        "A": "Renal failure causes an anion gap acidosis from retained sulfate, phosphate and organic acids. Her creatinine and urine output are normal and the gap is not raised.",
+        "B": "Intestinal ischemia gives a high anion gap with elevated lactate, usually with pain and hemodynamic instability. Her lactate is 1.2 mmol/L and the abdomen is soft.",
+        "C": "Hypoventilation causes respiratory acidosis with a high PCO2. Her PCO2 is low, which is the normal compensation for a metabolic acidosis.",
+        "E": "Starvation ketosis produces a mild high anion gap acidosis from ketoacids after prolonged fasting. The normal gap rules out a clinically important ketoacidosis."
+      },
+      "pearl": "Normal anion gap, high chloride, many liters of saline: hyperchloremic acidosis from the fluid itself.",
+      "highYield": [
+        "Anion gap = sodium - (chloride + bicarbonate); normal about 8-12 mEq/L; it falls about 2.5 mEq/L for each 1 g/dL fall in albumin",
+        "0.9% saline: sodium 154, chloride 154 mEq/L, about 308 mOsm/L, no buffer",
+        "Lactated Ringer's: sodium 130, potassium 4, calcium about 3, chloride 109, lactate 28 mEq/L, about 273 mOsm/L",
+        "Non-anion gap acidosis: saline, diarrhea, pancreatic or biliary or small-bowel fistula, ileostomy, ureteral diversion into bowel, renal tubular acidosis",
+        "Winter formula: expected PCO2 = 1.5 x bicarbonate + 8 (plus or minus 2)",
+        "Lactated Ringer's is slightly hypotonic: avoid large volumes in brain injury with raised intracranial pressure"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "154 is not normal",
+        "meaning": "So-called normal saline has 154 mEq/L of chloride against about 100 in plasma. Pour in liters of it and chloride climbs, bicarbonate falls, and the anion gap stays normal."
+      }
+    },
+    "refs": ["Review: anion gap, non-anion gap acidosis and crystalloid composition"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-012",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "applied-science",
+    "topic": "Electrolyte content of GI secretions",
+    "difficulty": 1,
+    "tags": ["gi-losses", "bicarbonate", "fistula"],
+    "stem": "A 55-year-old man has a persistent high-output external fistula 2 weeks after an abdominal operation, and he has developed a metabolic acidosis with a normal anion gap. The surgical team wants to choose a replacement fluid that matches the electrolyte content of the secretion he is losing, and a resident is asked to compare the composition of the major gastrointestinal secretions.",
+    "lead": "Which of the following gastrointestinal secretions has the highest concentration of bicarbonate?",
+    "choices": [
+      { "id": "A", "text": "Bile" },
+      { "id": "B", "text": "Gastric juice" },
+      { "id": "C", "text": "Ileal fluid" },
+      { "id": "D", "text": "Pancreatic juice" },
+      { "id": "E", "text": "Saliva" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Know the electrolyte content of gastrointestinal secretions by site so that losses can be predicted and replaced.",
+      "correct": "Pancreatic juice is the most alkaline secretion in the gut. Ductal cells secrete bicarbonate in exchange for chloride, reaching about 115 mEq/L at high flow rates, with sodium close to plasma (about 140 mEq/L) and a correspondingly low chloride (about 75 mEq/L). A high-output pancreatic fistula therefore causes a non-anion gap metabolic acidosis with volume depletion, and the loss is best replaced with a balanced, bicarbonate-generating fluid such as lactated Ringer's, with added bicarbonate if needed.",
+      "distractors": {
+        "A": "Bile is isotonic with a sodium of about 145 mEq/L and bicarbonate of about 35 mEq/L. It is alkaline, and biliary fistulas cause acidosis, but its bicarbonate is roughly a third of that in pancreatic juice.",
+        "B": "Gastric juice contains hydrogen and chloride (about 130 mEq/L) and essentially no bicarbonate. Its loss causes hypochloremic, hypokalemic metabolic alkalosis and is replaced with saline and potassium.",
+        "C": "Ileal fluid has sodium near 140 mEq/L and bicarbonate of about 30 mEq/L. High-output ileostomy causes volume depletion and a mild non-anion gap acidosis, but the bicarbonate concentration is much lower than in pancreatic juice.",
+        "E": "Saliva is hypotonic with low sodium, a relatively high potassium (about 25 mEq/L) and a bicarbonate of about 30 mEq/L. It is known for its potassium content, not for the highest bicarbonate."
+      },
+      "pearl": "Above the pylorus you lose acid and chloride; below it you lose bicarbonate, and the pancreas loses the most.",
+      "highYield": [
+        "Gastric loss: hydrogen and chloride -> hypochloremic, hypokalemic alkalosis -> replace with 0.9% saline plus potassium",
+        "Pancreatic juice: bicarbonate about 115 mEq/L, the highest in the gut -> non-anion gap acidosis",
+        "Bile and small-bowel fluid: near-isotonic sodium, bicarbonate about 30-35 mEq/L -> replace with lactated Ringer's",
+        "Saliva and colonic fluid have the highest potassium concentrations (roughly 25-30 mEq/L)",
+        "Daily volumes: saliva about 1-1.5 L, stomach 1-2 L, bile 0.5-1 L, pancreas 1-2 L, small bowel 2-3 L",
+        "Severe diarrhea: hypokalemia with non-anion gap acidosis"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Acid well above the pylorus, bicarbonate fountain below",
+        "meaning": "The stomach is an acid well: lose its fluid and you lose hydrogen and chloride (alkalosis, give saline and potassium). The pancreas is a bicarbonate fountain, with bile and small bowel as smaller springs: lose these and you lose base (acidosis, give lactated Ringer's)."
+      }
+    },
+    "refs": ["Review: composition of gastrointestinal secretions and replacement of losses"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-013",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "applied-science",
+    "topic": "Caloric content of parenteral nutrition",
+    "difficulty": 2,
+    "tags": ["parenteral-nutrition", "calories", "macronutrients"],
+    "stem": "A 60-year-old man who weighs 70 kg (154 lb) has a prolonged ileus and an anastomotic leak after low anterior resection and has been unable to take enteral nutrition for 9 days. Total parenteral nutrition is ordered through a central venous catheter. The daily prescription contains 300 g of dextrose and 100 g of amino acids in 1.75 L, with 250 mL of 20% intravenous lipid emulsion infused separately.",
+    "lead": "Which of the following is closest to the total number of kilocalories this prescription provides each day?",
+    "choices": [
+      { "id": "A", "text": "900 kcal" },
+      { "id": "B", "text": "1,420 kcal" },
+      { "id": "C", "text": "1,520 kcal" },
+      { "id": "D", "text": "1,700 kcal" },
+      { "id": "E", "text": "1,920 kcal" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Calculate the calories in a parenteral nutrition prescription from the caloric density of dextrose, amino acids and lipid emulsion.",
+      "correct": "Intravenous dextrose is a monohydrate and provides 3.4 kcal/g, so 300 g gives 1,020 kcal. Amino acids provide 4 kcal/g, so 100 g gives 400 kcal. A 20% lipid emulsion provides 2 kcal/mL (the fat at 9 kcal/g plus glycerol and phospholipid), so 250 mL gives 500 kcal. The total is 1,920 kcal, about 27 kcal/kg for this 70-kg patient, with 1.4 g/kg of protein; both are within the usual targets for a postoperative patient (about 25 to 30 kcal/kg and 1.2 to 2.0 g/kg of protein per day).",
+      "distractors": {
+        "A": "900 kcal counts only the amino acids and lipid and omits dextrose. Dextrose is the largest calorie source in this bag.",
+        "B": "1,420 kcal is dextrose plus amino acids with the lipid emulsion left out. Lipid infused separately still counts toward total calories.",
+        "C": "1,520 kcal is the non-protein calorie total (dextrose plus lipid). It is the right number for a non-protein calorie to nitrogen ratio, not for total calories.",
+        "D": "About 1,700 kcal results from treating the lipid as a 10% emulsion (1.1 kcal/mL). The order specifies 20% emulsion at 2 kcal/mL."
+      },
+      "pearl": "Dextrose 3.4, protein 4, fat 9 kcal/g; 20% lipid emulsion is 2 kcal/mL.",
+      "highYield": [
+        "Caloric density: intravenous dextrose 3.4 kcal/g, enteral carbohydrate 4, protein 4, fat 9, ethanol 7 kcal/g",
+        "Lipid emulsion: 10% = 1.1 kcal/mL, 20% = 2 kcal/mL",
+        "Usual adult needs: about 25-30 kcal/kg/day and 1.2-2.0 g/kg/day of protein when stressed (ASPEN and SCCM critical care guideline, 2016); healthy adults need about 0.8-1 g/kg/day of protein",
+        "Burns and severe trauma raise protein needs to about 2 g/kg/day or more",
+        "Give lipid at least twice weekly to prevent essential fatty acid deficiency; keep it to roughly 30% of calories or less",
+        "6.25 g of protein contains 1 g of nitrogen"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "3.4, 4, 9, and 2 per mL",
+        "meaning": "Intravenous dextrose 3.4 kcal/g, amino acids 4 kcal/g, fat 9 kcal/g, and the shortcut for the bag on the pole: 20% lipid emulsion gives 2 kcal for every milliliter."
+      }
+    },
+    "refs": ["Review: caloric and protein requirements and composition of parenteral nutrition"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-014",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "management",
+    "topic": "Respiratory quotient and overfeeding",
+    "difficulty": 2,
+    "tags": ["respiratory-quotient", "overfeeding", "ventilator-weaning"],
+    "stem": "A 63-year-old man who weighs 80 kg (176 lb) has been mechanically ventilated for 12 days because of infected pancreatic necrosis. He has failed three spontaneous breathing trials because of rising arterial PCO2 despite a high minute ventilation. He receives total parenteral nutrition that provides 38 kcal/kg/day, of which 75% is dextrose. Glucose concentrations are 150 to 170 mg/dL (8.3 to 9.4 mmol/L) on an insulin infusion. Liver enzyme and triglyceride concentrations have risen over the past week. Indirect calorimetry shows a respiratory quotient of 1.12.",
+    "lead": "Which of the following is the most appropriate change to this patient's nutrition?",
+    "choices": [
+      { "id": "A", "text": "Decrease the dextrose and total calorie load" },
+      { "id": "B", "text": "Increase the amino acid content" },
+      { "id": "C", "text": "Increase the dextrose content" },
+      { "id": "D", "text": "Replace the lipid calories with dextrose" },
+      { "id": "E", "text": "Stop the insulin infusion and continue the formula" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Interpret the respiratory quotient and correct overfeeding, which increases carbon dioxide production and delays ventilator weaning.",
+      "correct": "The respiratory quotient is carbon dioxide produced divided by oxygen consumed. Pure fat oxidation gives 0.7, protein about 0.8 and carbohydrate 1.0. A value above 1.0 means net lipogenesis: excess carbohydrate is being converted to fat, a process that releases carbon dioxide without using a matching amount of oxygen. This patient is being overfed (38 kcal/kg/day, mostly dextrose), and the extra carbon dioxide load is more than his lungs can clear, so he fails weaning. Hepatic steatosis and hypertriglyceridemia are part of the same picture. The treatment is to reduce total calories and the proportion from dextrose, guided by the measured energy expenditure.",
+      "distractors": {
+        "B": "Adequate protein matters in critical illness, but adding amino acids on top of an already excessive calorie load does not lower carbon dioxide production. Calories must come down first.",
+        "C": "More dextrose would increase lipogenesis, carbon dioxide production and hepatic steatosis. It would be considered only for a quotient below 0.7, which indicates underfeeding or ketosis.",
+        "D": "Replacing lipid with dextrose is the opposite of what is needed. Shifting some calories from dextrose to lipid lowers the quotient because fat oxidation produces less carbon dioxide per unit of oxygen.",
+        "E": "Stopping insulin while continuing an excessive dextrose load would produce hyperglycemia and its infectious complications and leave the overfeeding untouched."
+      },
+      "pearl": "Respiratory quotient above 1.0 means overfeeding with lipogenesis: cut calories and carbohydrate.",
+      "highYield": [
+        "Respiratory quotient = carbon dioxide produced / oxygen consumed",
+        "Fat 0.7, protein 0.8, carbohydrate 1.0, mixed diet about 0.82-0.85",
+        "Above 1.0: lipogenesis from overfeeding -> more carbon dioxide, difficult weaning, fatty liver",
+        "Below 0.7: starvation, ketosis or underfeeding -> increase calories",
+        "Indirect calorimetry measures resting energy expenditure and is more accurate than predictive equations in critical illness",
+        "Dextrose infusion above about 5 mg/kg/min exceeds oxidative capacity in stressed adults"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "0.7 fat, 0.8 protein, 1.0 sugar, over 1 = making fat",
+        "meaning": "Climb the ladder: burning fat gives 0.7, protein 0.8, carbohydrate 1.0. Step above 1.0 and the patient is no longer burning fuel but storing it as fat, breathing out the extra carbon dioxide."
+      }
+    },
+    "refs": ["Review: respiratory quotient, indirect calorimetry and overfeeding"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-015",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "operative",
+    "topic": "Choice of long-term enteral access",
+    "difficulty": 2,
+    "tags": ["enteral-nutrition", "gastrostomy", "feeding-access"],
+    "stem": "A 68-year-old man is evaluated for feeding access 16 days after a left middle cerebral artery stroke. He is awake and medically stable. A repeat videofluoroscopic swallow study shows persistent aspiration of all consistencies, and the rehabilitation team expects him to need tube feeding for several months. He has tolerated bolus feeds through a nasogastric tube at goal rate for 2 weeks with low gastric residual volumes and no reflux or vomiting. He has had no abdominal operations, takes no anticoagulants, and has no ascites.",
+    "lead": "Which of the following is the most appropriate method of nutritional support for this patient?",
+    "choices": [
+      { "id": "A", "text": "Continued nasogastric tube feeding" },
+      { "id": "B", "text": "Nasojejunal tube feeding" },
+      { "id": "C", "text": "Parenteral nutrition through a peripherally inserted central catheter" },
+      { "id": "D", "text": "Percutaneous endoscopic gastrostomy" },
+      { "id": "E", "text": "Surgical feeding jejunostomy" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Select enteral access by expected duration of feeding and by whether the stomach can be used.",
+      "correct": "This patient has a working gut and cannot swallow safely, so he needs enteral, not parenteral, nutrition. When tube feeding is expected to last longer than about 4 weeks, a nasal tube should be replaced by a tube through the abdominal wall. His stomach empties normally and he tolerates gastric bolus feeds, so gastric access is appropriate, and percutaneous endoscopic gastrostomy is the least invasive way to obtain it. He has none of the usual barriers (prior upper abdominal surgery, ascites, uncorrected coagulopathy, inability to pass the endoscope).",
+      "distractors": {
+        "A": "A nasogastric tube is suitable for short-term feeding. Over months it causes sinusitis, nasal and esophageal erosion and discomfort, and it is easily dislodged.",
+        "B": "A nasojejunal tube is used short term when the stomach cannot be fed, as in gastroparesis or severe pancreatitis. It is still a nasal tube, clogs easily, and is not a long-term solution.",
+        "C": "Parenteral nutrition is reserved for patients whose gut cannot be used. With a functional gut it adds line infection, thrombosis, hyperglycemia and liver dysfunction, and it lets the mucosa atrophy.",
+        "E": "A feeding jejunostomy is chosen when the stomach is unusable or absent: gastric outlet obstruction, severe gastroparesis or reflux with aspiration of feeds, or after esophagectomy or gastrectomy. It needs continuous pump feeding and offers no benefit here."
+      },
+      "pearl": "Working gut, feeding for more than about 4 weeks, working stomach: gastrostomy.",
+      "highYield": [
+        "If the gut works, use it: enteral feeding maintains mucosal integrity and has fewer infectious complications than parenteral nutrition",
+        "Nasal tubes for short-term feeding; gastrostomy or jejunostomy when feeding is expected beyond about 4 weeks",
+        "Post-pyloric or jejunal access for gastric outlet obstruction, gastroparesis, high aspiration risk from reflux, or after esophageal and gastric resection",
+        "The stomach tolerates bolus feeds; the jejunum needs continuous infusion (bolus or hyperosmolar feeds cause cramping and diarrhea)",
+        "A gastrostomy tube dislodged in the first weeks, before the tract matures, should not be blindly replaced: the stomach may have fallen away from the abdominal wall",
+        "Jejunal feeding in a hypotensive patient on vasopressors risks nonocclusive bowel necrosis"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Gut works: use it. Over 4 weeks: through the wall. Stomach fails: go past it",
+        "meaning": "Three questions pick the tube. Does the gut work? Then feed enterally. Will feeding last more than about 4 weeks? Then place a tube through the abdominal wall. Is the stomach unusable? Then deliver feeds beyond the pylorus into the jejunum."
+      }
+    },
+    "refs": ["Review: enteral access, gastrostomy versus jejunostomy, and indications for parenteral nutrition"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-016",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "complications",
+    "topic": "New hyperglycemia on stable parenteral nutrition",
+    "difficulty": 3,
+    "tags": ["parenteral-nutrition", "line-infection", "hyperglycemia"],
+    "stem": "A 47-year-old woman without diabetes mellitus has received total parenteral nutrition through a tunneled central venous catheter for 3 weeks because of a proximal enterocutaneous fistula. The formula, which includes lipid emulsion and a standard trace element additive, has not been changed, and her glucose concentrations have been 110 to 140 mg/dL (6.1 to 7.8 mmol/L) without insulin. Over the past 24 hours glucose values have been 290 to 340 mg/dL (16.1 to 18.9 mmol/L). She takes no corticosteroids. Her temperature is 37.9 C (100.2 F) and pulse is 104/min. The abdomen is soft and nontender, and fistula output is unchanged. Leukocyte count is 13,800/mm3; it was 8,200/mm3 4 days ago.",
+    "lead": "Which of the following is the most likely cause of this patient's hyperglycemia?",
+    "choices": [
+      { "id": "A", "text": "Acute pancreatitis" },
+      { "id": "B", "text": "Adrenal insufficiency" },
+      { "id": "C", "text": "Catheter-related bloodstream infection" },
+      { "id": "D", "text": "Chromium deficiency" },
+      { "id": "E", "text": "Essential fatty acid deficiency" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "New glucose intolerance in a patient on a stable parenteral nutrition regimen is an early sign of infection, most often of the central catheter.",
+      "correct": "A patient whose glucose has been controlled on an unchanged formula and who suddenly becomes hyperglycemic has developed a new source of insulin resistance. The commonest is sepsis: stress hormones and cytokines raise glucose production and block insulin action, often a day before fever and leukocytosis become obvious. With a central catheter carrying a dextrose- and lipid-rich solution, catheter-related bloodstream infection is the leading cause. The evaluation is paired blood cultures from the catheter and a peripheral vein, inspection of the exit site and tunnel, and a search for other sources, with insulin to control glucose and catheter removal if infection is confirmed or the patient is unstable.",
+      "distractors": {
+        "A": "Pancreatitis can cause hyperglycemia, and hypertriglyceridemia from lipid emulsion can trigger it. She has no abdominal pain or tenderness, which makes it much less likely than line sepsis.",
+        "B": "Adrenal insufficiency causes hypoglycemia, hypotension, hyponatremia and hyperkalemia. It would lower glucose, not raise it.",
+        "D": "Chromium is a cofactor for insulin action, and deficiency causes glucose intolerance and neuropathy after months of parenteral nutrition without trace elements. She receives a trace element additive, and the onset here is abrupt.",
+        "E": "Essential fatty acid deficiency appears after weeks of fat-free parenteral nutrition as a dry, scaly rash, hair loss and poor healing. It does not cause hyperglycemia, and she is receiving lipid emulsion."
+      },
+      "pearl": "Sudden hyperglycemia on a stable parenteral nutrition formula: look for sepsis, starting with the line.",
+      "highYield": [
+        "New glucose intolerance on stable parenteral nutrition is often the first sign of infection",
+        "Catheter-related bloodstream infection is the most frequent serious complication of long-term parenteral nutrition; common organisms are coagulase-negative staphylococci, Staphylococcus aureus, gram-negative rods and Candida",
+        "Remove the catheter for Staphylococcus aureus, Candida, tunnel infection, or septic shock",
+        "Metabolic complications: hyperglycemia, refeeding syndrome, hypertriglyceridemia, overfeeding with fatty liver",
+        "Long-term parenteral nutrition: cholestasis, gallstones and gallbladder sludge from lack of cholecystokinin stimulation, metabolic bone disease",
+        "Stopping a concentrated dextrose infusion abruptly can cause rebound hypoglycemia"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Sugar up on a steady bag, suspect the line",
+        "meaning": "If the bag has not changed but the glucose has, the patient has changed. The usual reason is infection, and in a patient fed through a central vein the first suspect is the catheter."
+      }
+    },
+    "refs": ["Review: complications of parenteral nutrition and catheter-related bloodstream infection"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-017",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "applied-science",
+    "topic": "Nitrogen balance calculation",
+    "difficulty": 3,
+    "tags": ["nitrogen-balance", "protein", "catabolism"],
+    "stem": "A 45-year-old man who weighs 70 kg (154 lb) is in the intensive care unit 8 days after a motor vehicle collision with multiple long-bone fractures and a splenectomy. He receives continuous enteral feeding that delivers 100 g of protein per day. Renal function is normal, and he has no diarrhea, fistula, or large open wound. To assess whether his protein intake is adequate, a 24-hour urine collection is obtained; it contains 14 g of urea nitrogen.",
+    "lead": "Which of the following is the best estimate of this patient's daily nitrogen balance?",
+    "choices": [
+      { "id": "A", "text": "-6 g/day" },
+      { "id": "B", "text": "-2 g/day" },
+      { "id": "C", "text": "0 g/day" },
+      { "id": "D", "text": "+2 g/day" },
+      { "id": "E", "text": "+6 g/day" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Calculate nitrogen balance from protein intake and 24-hour urinary urea nitrogen, and use it to judge protein delivery.",
+      "correct": "Protein is 16% nitrogen, so nitrogen intake is protein in grams divided by 6.25: 100 / 6.25 = 16 g. Nitrogen output is the 24-hour urinary urea nitrogen plus about 4 g to cover non-urea urinary nitrogen and losses in stool and skin: 14 + 4 = 18 g. Balance is 16 - 18 = -2 g/day. A negative balance means he is still breaking down more protein than he receives, which is expected in the catabolic phase after major trauma; protein delivery should be increased, aiming for a positive balance of a few grams per day during recovery.",
+      "distractors": {
+        "A": "-6 g/day would result from an error such as counting the insensible allowance twice or underestimating intake. With 16 g in and 18 g out, the deficit is 2 g.",
+        "C": "A balance of zero would require an output of 16 g, which means a urinary urea nitrogen of 12 g. It would indicate equilibrium, the goal in a stable adult.",
+        "D": "+2 g/day comes from subtracting only the urinary urea nitrogen (16 - 14) and forgetting the 4 g of non-urea and insensible nitrogen loss.",
+        "E": "+6 g/day would indicate strong anabolism. It could be reached here only with a much higher protein intake or a much lower urea nitrogen excretion."
+      },
+      "pearl": "Nitrogen balance = protein intake / 6.25 - (24-hour urinary urea nitrogen + 4).",
+      "highYield": [
+        "1 g of nitrogen = 6.25 g of protein",
+        "Add about 4 g/day to urinary urea nitrogen for non-urea urinary, stool and skin losses",
+        "Negative balance = catabolism (trauma, sepsis, burns, corticosteroids); positive balance = anabolism (the goal in recovery and growth)",
+        "The formula underestimates loss with burns, large wounds, fistulas, diarrhea or dialysis, and is unreliable in renal failure",
+        "After injury, skeletal muscle releases alanine and glutamine; glutamine is the main fuel of enterocytes, and alanine carries nitrogen to the liver for gluconeogenesis",
+        "Critically ill patients usually need 1.2-2.0 g/kg/day of protein (ASPEN and SCCM guideline, 2016)"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Divide by 6.25 going in, add 4 going out",
+        "meaning": "Nitrogen in is protein divided by 6.25. Nitrogen out is the urine urea nitrogen plus 4 g for what the collection misses (other urinary nitrogen, stool, skin). In minus out is the balance."
+      }
+    },
+    "refs": ["Review: nitrogen balance and protein requirements in the injured patient"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-018",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "diagnosis",
+    "topic": "Serum markers of nutritional status",
+    "difficulty": 2,
+    "tags": ["nutrition-markers", "prealbumin", "albumin"],
+    "stem": "A 71-year-old man with a 12% weight loss over 3 months from an obstructing gastric cancer is started on nasojejunal tube feeding for 10 days before a planned gastrectomy. His serum albumin is 2.6 g/dL. The team wants to follow a hepatic transport protein that will change within a few days if his protein and calorie intake has become adequate, and plans to measure C-reactive protein with it to judge how much inflammation is affecting the result.",
+    "lead": "Which of the following serum proteins is most appropriate for this purpose?",
+    "choices": [
+      { "id": "A", "text": "Albumin" },
+      { "id": "B", "text": "Ferritin" },
+      { "id": "C", "text": "Fibrinogen" },
+      { "id": "D", "text": "Prealbumin (transthyretin)" },
+      { "id": "E", "text": "Transferrin" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Know the half-lives of the serum proteins used as nutrition markers and the limits of each.",
+      "correct": "Prealbumin (transthyretin) has a half-life of about 2 days and a small body pool, so it responds to a change in protein and calorie intake within days. That makes it the most practical of the common markers for following the short-term response to feeding. Like albumin and transferrin it is a negative acute-phase protein: inflammation, infection and injury lower it regardless of intake, which is why a C-reactive protein is checked alongside it. It also rises in renal failure and with corticosteroids and falls in liver disease.",
+      "distractors": {
+        "A": "Albumin has a half-life of about 20 days and a large pool, and it shifts with fluid status, inflammation and liver disease. A low preoperative albumin predicts complications and death, but it cannot show a response to 10 days of feeding.",
+        "B": "Ferritin is an iron storage protein and a positive acute-phase reactant that rises with inflammation. It reflects iron stores, not protein and calorie intake.",
+        "C": "Fibrinogen is a clotting factor and a positive acute-phase reactant, so it rises with inflammation. It is not used to assess nutrition.",
+        "E": "Transferrin has a half-life of about 8 to 10 days, shorter than albumin but too long to follow changes over a few days. It also rises in iron deficiency, which confounds its use."
+      },
+      "pearl": "Half-lives: albumin about 20 days, transferrin about 8-10 days, prealbumin about 2 days.",
+      "highYield": [
+        "Prealbumin half-life about 2 days: best common marker of short-term response to feeding",
+        "Retinol-binding protein has the shortest half-life (about 12 hours) but is rarely used and is raised in renal failure",
+        "Albumin, transferrin and prealbumin are negative acute-phase proteins: all fall with inflammation whatever the intake",
+        "Preoperative albumin below about 3 g/dL is a strong predictor of postoperative morbidity and mortality",
+        "Unintentional weight loss of more than 10% in 6 months indicates significant malnutrition",
+        "Severely malnourished patients benefit from about 7-14 days of preoperative nutritional support before major elective surgery"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "20, 10, 2",
+        "meaning": "Half-lives in days, from slow to fast: albumin about 20, transferrin about 10 (8 to 10), prealbumin about 2. The shorter the half-life, the sooner it shows that feeding is working."
+      }
+    },
+    "refs": ["Review: nutritional assessment and serum protein markers"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-019",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "diagnosis",
+    "topic": "Trace element deficiency on parenteral nutrition",
+    "difficulty": 2,
+    "tags": ["trace-elements", "zinc", "parenteral-nutrition"],
+    "stem": "A 39-year-old man with Crohn disease has received home parenteral nutrition for 4 months because of a high-output enterocutaneous fistula. For the past 10 weeks the trace element additive was left out of his formula because of a supply shortage; lipid emulsion has been given daily. He now has a red, scaly, crusted rash around the mouth, nostrils, and perineum and on the hands and feet. He also reports hair loss, loss of taste, and looser fistula output, and a recent surgical wound has been slow to heal. Serum alkaline phosphatase activity is below the reference range.",
+    "lead": "Deficiency of which of the following is the most likely cause of these findings?",
+    "choices": [
+      { "id": "A", "text": "Chromium" },
+      { "id": "B", "text": "Copper" },
+      { "id": "C", "text": "Essential fatty acids" },
+      { "id": "D", "text": "Selenium" },
+      { "id": "E", "text": "Zinc" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Match the clinical picture of each trace element deficiency seen with long-term parenteral nutrition, here zinc.",
+      "correct": "Zinc is lost in large amounts in small-bowel and fistula fluid, so a patient with a high-output fistula whose parenteral nutrition lacks trace elements becomes deficient within weeks. The picture is distinctive: an erythematous, scaly, sometimes pustular rash around the body orifices and on the extremities, alopecia, altered taste, diarrhea, impaired immunity and delayed wound healing. Alkaline phosphatase is a zinc-dependent enzyme, so a low activity supports the diagnosis. Treatment is zinc replacement, with extra zinc for each liter of intestinal fluid lost.",
+      "distractors": {
+        "A": "Chromium deficiency causes glucose intolerance that responds poorly to insulin, with peripheral neuropathy and sometimes encephalopathy. It does not cause a rash or alopecia.",
+        "B": "Copper deficiency causes microcytic or sideroblastic anemia, neutropenia and a myeloneuropathy that resembles vitamin B12 deficiency. It is seen after gastric bypass and with excess zinc intake, which blocks copper absorption.",
+        "C": "Essential fatty acid deficiency gives a dry, scaly, generalized dermatitis with hair loss, thrombocytopenia and poor healing, and it can resemble this rash. It occurs with fat-free parenteral nutrition; he receives lipid daily and the low alkaline phosphatase points to zinc.",
+        "D": "Selenium deficiency causes cardiomyopathy and skeletal muscle pain and weakness, sometimes with whitened nail beds. Skin rash around the orifices is not a feature."
+      },
+      "pearl": "Rash around the mouth and perineum, hair loss, lost taste and poor healing on long-term parenteral nutrition: zinc.",
+      "highYield": [
+        "Zinc: perioral and acral dermatitis, alopecia, loss of taste, diarrhea, poor wound healing; lost in fistula and stoma effluent",
+        "Copper: anemia, neutropenia, myeloneuropathy; excess zinc causes it",
+        "Chromium: hyperglycemia with insulin resistance, neuropathy",
+        "Selenium: cardiomyopathy, myalgia and weakness",
+        "Essential fatty acids (linoleic acid): dry scaly dermatitis, alopecia, thrombocytopenia; prevented by lipid emulsion",
+        "Vitamins: A night blindness, C poor wound healing and bleeding gums, K coagulopathy, thiamine Wernicke encephalopathy and beriberi, B12 megaloblastic anemia with neuropathy"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Zinc's D-list",
+        "meaning": "Zinc deficiency is a list of Ds: Dermatitis (around the mouth, perineum, hands and feet), Diarrhea, Dysgeusia (loss of taste), Delayed wound healing and Depressed immunity, plus hair loss.",
+        "note": "A low alkaline phosphatase is a laboratory clue: the enzyme needs zinc."
+      }
+    },
+    "refs": ["Review: vitamin and trace element deficiencies in surgical nutrition"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-fluid-020",
+    "step": "absite",
+    "system": "fluids-nutrition",
+    "discipline": "diagnosis",
+    "topic": "D-lactic acidosis in short bowel syndrome",
+    "difficulty": 3,
+    "tags": ["short-gut", "d-lactic-acidosis", "anion-gap"],
+    "stem": "A 44-year-old woman is brought to the emergency department because of confusion, slurred speech, and an unsteady gait that began 3 hours after a large meal of pasta and dessert. She has had three similar episodes in the past 2 months, each resolving within a day. Two years ago she had a massive small-bowel resection for midgut volvulus, leaving 70 cm of jejunum anastomosed to an intact colon. She does not drink alcohol and takes no sedatives. She is afebrile and has no focal neurologic deficit or asterixis. Laboratory studies are shown.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Arterial pH", "7.24"],
+        ["Serum sodium", "139 mEq/L"],
+        ["Serum chloride", "104 mEq/L"],
+        ["Serum bicarbonate", "13 mEq/L"],
+        ["Lactate (standard assay)", "0.9 mmol/L"],
+        ["Glucose", "98 mg/dL (5.4 mmol/L)"],
+        ["Serum ketones", "Negative"],
+        ["Blood urea nitrogen", "14 mg/dL"],
+        ["Ammonia", "Normal"],
+        ["Serum osmolal gap", "Normal"],
+        ["Ethanol", "Undetectable"]
+      ]
+    },
+    "lead": "Which of the following is the most likely cause of this patient's condition?",
+    "choices": [
+      { "id": "A", "text": "D-lactic acidosis" },
+      { "id": "B", "text": "Hyperammonemic encephalopathy" },
+      { "id": "C", "text": "Methanol ingestion" },
+      { "id": "D", "text": "Thiamine deficiency" },
+      { "id": "E", "text": "Uremic encephalopathy" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Recognise D-lactic acidosis in a patient with short bowel and a colon in continuity: episodic encephalopathy with an anion gap acidosis and a normal measured lactate.",
+      "correct": "The anion gap is 139 - (104 + 13) = 22 mEq/L, yet lactate, ketones, renal function and osmolal gap are normal, so the unmeasured acid is something routine tests miss. In short bowel syndrome with the colon in continuity, unabsorbed carbohydrate reaches the colon, where an overgrowth of lactobacilli and other bacteria ferments it to D-lactate. Humans metabolise D-lactate slowly, and the standard laboratory assay detects only the L-isomer. The absorbed D-lactate produces an anion gap acidosis with confusion, slurred speech and ataxia after carbohydrate-rich meals. Treatment is bicarbonate and fluids, restriction of simple carbohydrates, and a course of oral antibiotics such as metronidazole to reduce the colonic flora; a specific D-lactate assay confirms the diagnosis.",
+      "distractors": {
+        "B": "Hyperammonemia causes encephalopathy with asterixis in liver failure or portosystemic shunting. Her ammonia is normal, and it would not explain an anion gap acidosis.",
+        "C": "Methanol causes an anion gap acidosis with visual symptoms and a raised osmolal gap early in the course. The normal osmolal gap and the repeated link to meals argue against it.",
+        "D": "Thiamine deficiency occurs in short bowel and causes confusion, ataxia and eye-movement abnormalities, and it can cause an L-lactic acidosis. The measured lactate here is normal, and the episodes resolve by themselves within a day.",
+        "E": "Uremia causes an anion gap acidosis and encephalopathy only with advanced renal failure. Her urea nitrogen is normal."
+      },
+      "pearl": "Short gut with a colon, carbohydrate meal, looks drunk, anion gap up, lactate normal: D-lactic acidosis.",
+      "highYield": [
+        "D-lactic acidosis needs a short small bowel plus a colon in continuity; the standard lactate assay measures only L-lactate",
+        "Treat with bicarbonate, low simple-carbohydrate diet and oral antibiotics",
+        "A colon in continuity also causes calcium oxalate kidney stones: unabsorbed fat binds calcium, leaving free oxalate to be absorbed in the colon",
+        "The terminal ileum absorbs vitamin B12 and bile salts: resection of less than 100 cm causes bile salt (choleretic) diarrhea treated with cholestyramine; more than 100 cm causes bile salt depletion and steatorrhea",
+        "Other consequences of short bowel: gastric acid hypersecretion (give acid suppression), gallstones, fat-soluble vitamin deficiency",
+        "The ileum adapts better than the jejunum; an intact colon and ileocecal valve improve the chance of independence from parenteral nutrition; teduglutide (a GLP-2 analog) promotes adaptation"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The brewery in the colon",
+        "meaning": "Sugar slips past the short bowel and lands in the colon, where bacteria brew it into D-lactate. The patient looks drunk after a sweet meal, the anion gap rises, and the laboratory, which tests only for L-lactate, reports nothing wrong."
+      }
+    },
+    "refs": ["Review: short bowel syndrome, physiology and metabolic complications"],
+    "status": "draft-ai"
+  }
+]

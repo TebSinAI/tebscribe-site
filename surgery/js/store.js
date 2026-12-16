@@ -370,28 +370,28 @@
   };
 
   // Built-in exams. A manifest may declare more in manifest.steps ([{ id, label, page }]); see stepIds() below.
-  const STEPS = ["step1", "step2ck", "step3"];
+  const STEPS = ["absite"];
   const STEP_RE = /^[a-z][a-z0-9]{2,15}$/;
-  const SYSTEMS = ["general", "immune-heme", "neuro-psych", "msk-skin", "cardio", "resp", "renal", "gi", "repro", "endo", "multisystem", "biostats", "ethics"];
-  const DISCIPLINES = ["anatomy", "physiology", "biochem-genetics", "pathology", "pharmacology", "microbiology", "immunology", "behavioral", "biostats", "ethics-communication", "patient-safety", "medicine", "surgery", "pediatrics", "obgyn", "psychiatry", "emergency", "preventive"];
+  const SYSTEMS = ["fluids-nutrition", "heme-wound", "infection", "periop", "critical-care", "trauma-burns", "onc-transplant", "stats-ethics", "abdomen-hernia", "hpb", "foregut", "colorectal", "breast", "skin-soft", "endocrine", "vascular", "peds-thoracic"];
+  const DISCIPLINES = ["applied-science", "diagnosis", "management", "operative", "complications"];
   const QSTATUS = ["draft-ai", "physician-reviewed"];
   const MODES = ["tutor", "timed", "exam"];
   const POOLS = ["all", "unused", "incorrect", "missed", "flagged", "due", "correct"];
   const CAUSES = ["knowledge", "misread", "timing", "changed-answer", "guess"];
   const LABELS = {
-    step: { step1: "Step 1", step2ck: "Step 2 CK", step3: "Step 3" },
+    step: { absite: "ABSITE" },
     system: {
-      general: "Foundational science", "immune-heme": "Blood & immune", "neuro-psych": "Nervous system & behavioral health",
-      "msk-skin": "Musculoskeletal & skin", cardio: "Cardiovascular", resp: "Respiratory", renal: "Renal & urinary",
-      gi: "Gastrointestinal", repro: "Reproductive & pregnancy", endo: "Endocrine", multisystem: "Multisystem",
-      biostats: "Biostatistics & epidemiology", ethics: "Ethics, communication & patient safety"
+      "fluids-nutrition": "Fluids, electrolytes & nutrition", "heme-wound": "Coagulation, transfusion & wound healing",
+      infection: "Infection & antibiotics", periop: "Perioperative care, anesthesia & pharmacology",
+      "critical-care": "Surgical critical care", "trauma-burns": "Trauma & burns",
+      "onc-transplant": "Oncology, immunology & transplant", "stats-ethics": "Biostatistics, outcomes & ethics",
+      "abdomen-hernia": "Abdomen, hernia & spleen", hpb: "Liver, biliary & pancreas", foregut: "Esophagus & stomach",
+      colorectal: "Small bowel, colon, rectum & anus", breast: "Breast", "skin-soft": "Skin & soft tissue",
+      endocrine: "Endocrine", vascular: "Vascular", "peds-thoracic": "Pediatric, thoracic & subspecialty surgery"
     },
     discipline: {
-      anatomy: "Anatomy", physiology: "Physiology", "biochem-genetics": "Biochemistry & genetics", pathology: "Pathology",
-      pharmacology: "Pharmacology", microbiology: "Microbiology", immunology: "Immunology", behavioral: "Behavioral science",
-      biostats: "Biostatistics", "ethics-communication": "Ethics & communication", "patient-safety": "Patient safety & quality",
-      medicine: "Internal medicine", surgery: "Surgery", pediatrics: "Pediatrics", obgyn: "Obstetrics & gynecology",
-      psychiatry: "Psychiatry", emergency: "Emergency medicine", preventive: "Preventive medicine"
+      "applied-science": "Applied science", diagnosis: "Diagnosis & workup", management: "Clinical management",
+      operative: "Operative decisions & technique", complications: "Complications"
     },
     difficulty: { 1: "Easier", 2: "Moderate", 3: "Harder" },
     confidence: { 1: "Guessing", 2: "Fairly sure", 3: "Certain" },
@@ -400,7 +400,7 @@
     pool: { all: "All questions", unused: "Unused", incorrect: "Wrong on my last try", missed: "Ever answered wrong", flagged: "Flagged", due: "Due for review", correct: "Correct" }
   };
   const SETTING_DEFAULTS = {
-    theme: "auto", fontScale: 1, timeMultiplier: 1, secondsPerQuestion: 90, confidencePrompt: true, showGlossary: true,
+    theme: "auto", fontScale: 1, timeMultiplier: 1, secondsPerQuestion: 72, confidencePrompt: true, showGlossary: true,
     units: "us", dailyGoal: 20, keyboardShortcuts: true, reducedMotion: "auto", showTimer: true, showPace: true, easyRead: false
   };
   const SETTING_CHECKS = {

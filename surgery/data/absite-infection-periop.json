@@ -1,0 +1,953 @@
+[
+  {
+    "id": "ab-infp-001",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Surgical site infection prevention",
+    "difficulty": 1,
+    "tags": ["ssi", "prevention", "hair-removal"],
+    "stem": "A 62-year-old man with type 2 diabetes mellitus is admitted the afternoon before an elective open sigmoid colectomy for recurrent diverticulitis. His hemoglobin A1c is 7.0%. He has completed a mechanical bowel preparation with oral antibiotics. The abdomen is covered with dense hair along the planned midline incision. Cefazolin and metronidazole are ordered for administration within 60 minutes before incision. The intern is writing the remaining preoperative and intraoperative orders and asks which additional measure will lower this patient's risk of a surgical site infection.",
+    "lead": "Which of the following orders is most appropriate?",
+    "choices": [
+      { "id": "A", "text": "Continue prophylactic antibiotics for 72 hours after skin closure" },
+      { "id": "B", "text": "Remove hair with electric clippers immediately before the operation" },
+      { "id": "C", "text": "Shave the abdomen with a razor on the evening before the operation" },
+      { "id": "D", "text": "Allow core temperature to drift to 35 C to lower tissue oxygen demand" },
+      { "id": "E", "text": "Prepare the skin with aqueous povidone-iodine rather than an alcohol-based agent" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the evidence-based bundle for preventing surgical site infection: hair clipping, alcohol-based skin preparation, normothermia, glucose control and short antibiotic prophylaxis.",
+      "correct": "If hair must be removed, it should be clipped with electric clippers as close to the time of the operation as possible. Razors create microscopic skin cuts that are colonized by bacteria within hours, and shaving the night before gives those organisms time to multiply, so razor shaving raises the infection rate compared with clipping or with leaving the hair alone.",
+      "distractors": {
+        "A": "Prophylaxis that continues after the incision is closed does not lower infection rates and promotes resistance and C. difficile infection. Postoperative antibiotics are appropriate only when an established infection is being treated.",
+        "C": "Razor shaving the evening before is the hair-removal method with the highest infection rate, because the skin nicks are colonized overnight. It was standard practice decades ago and is now avoided.",
+        "D": "Mild hypothermia causes cutaneous vasoconstriction, lowers tissue oxygen tension and impairs neutrophil killing, which raises wound infection rates. Active warming to keep the patient normothermic is the correct order.",
+        "E": "Alcohol-based preparations (chlorhexidine-alcohol in particular) lower infection rates compared with aqueous povidone-iodine. Aqueous agents are reserved for mucous membranes and open wounds, where alcohol cannot be used."
+      },
+      "pearl": "Hair is clipped, never shaved, and only if it interferes with the incision; the closer to incision time, the better.",
+      "highYield": [
+        "Hair removal: none or electric clippers just before surgery; razors raise the infection rate",
+        "Alcohol-based chlorhexidine skin preparation is preferred; let it dry fully to avoid operating room fires",
+        "Maintain normothermia and adequate oxygenation: hypothermia vasoconstricts the wound and impairs neutrophils",
+        "Keep perioperative glucose controlled (below about 180-200 mg/dL) in diabetic and nondiabetic patients",
+        "Prophylactic antibiotics: start within 60 minutes before incision and do not continue after closure",
+        "Staphylococcus aureus is the most common organism in surgical site infection overall"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Clip it, prep it with alcohol, keep it warm, keep it sweet-free, stop at closure",
+        "meaning": "Five habits that prevent wound infection: clippers instead of razors, alcohol-based chlorhexidine preparation, normothermia, glucose control, and no prophylactic antibiotics after the skin is closed."
+      }
+    },
+    "refs": ["Review: surgical site infection prevention measures and wound classification"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-002",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Intraoperative redosing of antibiotic prophylaxis",
+    "difficulty": 2,
+    "tags": ["antibiotic-prophylaxis", "cefazolin", "redosing"],
+    "stem": "A 54-year-old man who weighs 92 kg is undergoing an open distal gastrectomy for an obstructing antral adenocarcinoma. Cefazolin 2 g was given intravenously 30 minutes before the skin incision. Dense adhesions from a previous operation have made the dissection slow. It is now 4 hours and 15 minutes since the cefazolin dose, estimated blood loss is 1,700 mL, and the surgeon expects at least 2 more hours of operating time. The patient is hemodynamically stable after transfusion, renal function is normal, and there has been no gross spillage of gastric or intestinal contents.",
+    "lead": "Which of the following is the most appropriate antibiotic management now?",
+    "choices": [
+      { "id": "A", "text": "Add a single dose of vancomycin now" },
+      { "id": "B", "text": "Change to piperacillin-tazobactam now" },
+      { "id": "C", "text": "Give no further antibiotic during or after the operation" },
+      { "id": "D", "text": "Give a second dose of cefazolin now" },
+      { "id": "E", "text": "Start a 5-day postoperative course of cefazolin" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests when to redose a prophylactic antibiotic during an operation: after two half-lives of the drug or after major blood loss.",
+      "correct": "Prophylaxis works only while the tissue concentration stays above the inhibitory concentration for the whole time the wound is open. Cefazolin has a half-life of about 2 hours, so it is redosed every 4 hours measured from the preoperative dose, and also after blood loss greater than about 1,500 mL, which washes the drug out. Both triggers are met here (ASHP/IDSA/SIS/SHEA guideline, 2013).",
+      "distractors": {
+        "A": "Vancomycin is added to prophylaxis for known MRSA colonization or used alone for a serious beta-lactam allergy. It does nothing for the falling cefazolin level, and it needs to be infused before the incision to be useful.",
+        "B": "Broad-spectrum agents are for treating established infection or gross contamination, not for prophylaxis of a clean-contaminated gastric operation. The spectrum of cefazolin is adequate; the problem is its concentration.",
+        "C": "A single preoperative dose is enough for an operation that finishes within two half-lives with ordinary blood loss. This operation has passed 4 hours with 1,700 mL of blood loss, so the wound is no longer protected.",
+        "E": "Antibiotics continued after closure do not reduce wound infection and add resistance and C. difficile risk. A treatment course would be right only for an established infection such as a perforation with peritonitis."
+      },
+      "pearl": "Redose prophylaxis at two half-lives from the first dose (cefazolin every 4 hours) and after about 1,500 mL of blood loss.",
+      "highYield": [
+        "Give prophylaxis within 60 minutes before incision; vancomycin and fluoroquinolones within 120 minutes because they infuse slowly",
+        "Cefazolin 2 g (3 g at 120 kg or more); redose every 4 hours and after blood loss above about 1,500 mL",
+        "Stop prophylaxis at skin closure; continuing past 24 hours has no benefit",
+        "Colorectal operations need added anaerobic cover: cefazolin plus metronidazole, or cefoxitin or ertapenem",
+        "Clean operations without prosthetic material and low-risk laparoscopic cholecystectomy do not need prophylaxis"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "60 in, 4 again, 1,500 again, closure out",
+        "meaning": "Dose within 60 minutes before incision, repeat cefazolin at 4 hours, repeat after 1,500 mL of blood loss, and stop when the skin is closed."
+      }
+    },
+    "refs": ["Review: surgical antibiotic prophylaxis timing, choice and redosing"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-003",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "applied-science",
+    "topic": "Mechanism of vancomycin resistance in Enterococcus",
+    "difficulty": 2,
+    "tags": ["antibiotic-resistance", "vre", "pharmacology"],
+    "stem": "A 67-year-old man has been in the surgical intensive care unit for 3 weeks after a liver transplant complicated by a bile leak. He has received several courses of broad-spectrum antibiotics, including 12 days of intravenous vancomycin. He now has fever and two sets of blood cultures grow Enterococcus faecium that is resistant to ampicillin and to vancomycin. Linezolid is started.",
+    "lead": "Which of the following mechanisms best explains this organism's resistance to vancomycin?",
+    "choices": [
+      { "id": "A", "text": "Altered peptidoglycan precursor ending in D-alanyl-D-lactate" },
+      { "id": "B", "text": "Drug efflux pump in the cytoplasmic membrane" },
+      { "id": "C", "text": "Enzymatic hydrolysis of the antibiotic by a beta-lactamase" },
+      { "id": "D", "text": "Methylation of the 23S ribosomal RNA binding site" },
+      { "id": "E", "text": "Production of an altered penicillin-binding protein (PBP2a)" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the molecular mechanism of vancomycin resistance in enterococci and how it differs from the resistance mechanisms of other common surgical pathogens.",
+      "correct": "Vancomycin is a glycopeptide that binds the D-alanyl-D-alanine end of the peptidoglycan precursor and blocks cell wall cross-linking. Enterococci carrying the vanA or vanB gene cluster build the precursor with D-alanyl-D-lactate instead, which lowers vancomycin binding about a thousandfold. Prolonged vancomycin and broad-spectrum antibiotic exposure in a transplant patient selects for these strains.",
+      "distractors": {
+        "B": "Efflux pumps are a major resistance mechanism for tetracyclines, macrolides and fluoroquinolones, and contribute to multidrug resistance in Pseudomonas. They are not how enterococci resist vancomycin.",
+        "C": "Beta-lactamases hydrolyze penicillins and cephalosporins and explain resistance in many gram-negative rods and in penicillin-resistant staphylococci. Vancomycin has no beta-lactam ring to cleave.",
+        "D": "Methylation of 23S ribosomal RNA by erm genes blocks binding of macrolides and clindamycin (the basis of inducible clindamycin resistance on the D-test). Vancomycin acts on the cell wall, not the ribosome.",
+        "E": "PBP2a, encoded by mecA, has low affinity for beta-lactams and is the mechanism of methicillin resistance in Staphylococcus aureus. MRSA remains sensitive to vancomycin because its D-alanyl-D-alanine target is unchanged."
+      },
+      "pearl": "VRE changes the target of vancomycin (D-Ala-D-Ala to D-Ala-D-Lac); MRSA changes the target of beta-lactams (PBP2a from mecA).",
+      "highYield": [
+        "Vancomycin binds D-Ala-D-Ala on the cell wall precursor; VRE substitutes D-Ala-D-Lac (vanA, vanB)",
+        "MRSA: mecA gene -> PBP2a with low beta-lactam affinity; treat with vancomycin, linezolid or daptomycin",
+        "VRE treatment: linezolid or daptomycin",
+        "Daptomycin is inactivated by pulmonary surfactant, so it is not used for pneumonia",
+        "Extended-spectrum beta-lactamase producers (Klebsiella, E. coli) -> carbapenem is the drug of choice",
+        "Linezolid binds the 50S subunit; watch for thrombocytopenia and serotonin syndrome"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "VRE swaps the Ala for a Lac; MRSA swaps the PBP",
+        "meaning": "Vancomycin-resistant enterococci change the D-Ala-D-Ala target to D-Ala-D-Lac. Methicillin-resistant staphylococci make a new penicillin-binding protein (PBP2a) that beta-lactams cannot bind."
+      }
+    },
+    "refs": ["Review: antibiotic mechanisms of action and mechanisms of resistance"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-004",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Necrotizing soft tissue infection of the perineum",
+    "difficulty": 1,
+    "tags": ["nsti", "fournier", "debridement"],
+    "stem": "A 49-year-old man with poorly controlled type 2 diabetes mellitus comes to the emergency department because of 2 days of worsening scrotal and perineal pain and swelling. Temperature is 39.2 C (102.6 F), pulse is 124/min and blood pressure is 88/52 mm Hg. The scrotum is erythematous and edematous with a dusky gray patch at its base. There is crepitus extending toward the left groin, and he has severe tenderness several centimeters beyond the margin of erythema. Two large-bore intravenous lines are placed and crystalloid, vancomycin, piperacillin-tazobactam and clindamycin are started.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Leukocyte count", "24,000/mm3"],
+        ["Sodium", "128 mEq/L"],
+        ["Glucose", "410 mg/dL (22.8 mmol/L)"],
+        ["Creatinine", "1.9 mg/dL (168 micromol/L)"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Computed tomography of the pelvis with contrast" },
+      { "id": "B", "text": "Hyperbaric oxygen therapy" },
+      { "id": "C", "text": "Immediate operative debridement" },
+      { "id": "D", "text": "Magnetic resonance imaging of the pelvis" },
+      { "id": "E", "text": "Scrotal ultrasonography" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests recognition of necrotizing soft tissue infection on clinical grounds and the priority of immediate wide operative debridement over imaging.",
+      "correct": "Pain beyond the area of erythema, dusky skin, crepitus, shock, hyponatremia and marked leukocytosis in a diabetic patient make necrotizing infection of the perineum (Fournier gangrene) a clinical diagnosis. Survival depends on the time to debridement, so once resuscitation and broad-spectrum antibiotics are running the patient goes directly to the operating room for wide excision of all necrotic tissue, with a planned return in about 24 hours.",
+      "distractors": {
+        "A": "Computed tomography can show gas and fascial fluid and is reasonable when the diagnosis is uncertain in a stable patient. With crepitus, skin necrosis and shock the diagnosis is already made, and a scan only delays the operation.",
+        "B": "Hyperbaric oxygen is at most an adjunct after debridement and has no proven survival benefit. It must never delay or replace surgery.",
+        "D": "Magnetic resonance imaging is sensitive for deep fascial involvement but is slow and takes an unstable patient away from care. It has no role when the examination is diagnostic.",
+        "E": "Ultrasonography is the right test for testicular torsion or epididymo-orchitis, and it may show gas in the scrotal wall. It would not change the need for urgent debridement here."
+      },
+      "pearl": "Necrotizing soft tissue infection is diagnosed at the bedside and treated in the operating room; imaging is only for the equivocal, stable patient.",
+      "highYield": [
+        "Clues: pain out of proportion or beyond the erythema, bullae, dusky skin, crepitus, thin gray 'dishwater' drainage, sepsis",
+        "Type I is polymicrobial (diabetes, perineum, postoperative); type II is group A Streptococcus; Clostridium causes gas gangrene",
+        "Treatment: resuscitate, broad-spectrum antibiotics plus clindamycin to suppress toxin, wide debridement, re-look in 24 hours",
+        "At operation the fascia is gray and separates easily from the muscle with a finger, without bleeding",
+        "In Fournier gangrene the testes are usually spared because their blood supply comes from the gonadal arteries",
+        "Hyponatremia, high leukocyte count and elevated glucose and creatinine raise suspicion but do not replace examination"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Gas, gray, and pain beyond the red: knife, not scanner",
+        "meaning": "Crepitus, dusky gray skin and tenderness outside the erythema margin mean necrotizing infection; the next step is operative debridement, not imaging."
+      }
+    },
+    "refs": ["Review: necrotizing soft tissue infections, classification and management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-005",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "operative",
+    "topic": "Fulminant Clostridioides difficile colitis",
+    "difficulty": 2,
+    "tags": ["c-difficile", "toxic-megacolon", "colectomy"],
+    "stem": "A 71-year-old woman develops profuse watery diarrhea 6 days after fixation of a hip fracture, for which she received cefazolin and then clindamycin for a wound cellulitis. Stool toxin testing is positive for Clostridioides difficile. Despite 48 hours of oral vancomycin 500 mg every 6 hours, vancomycin enemas and intravenous metronidazole, her stool output has stopped and her abdomen has become distended and diffusely tender. She is now intubated and requires norepinephrine. Leukocyte count is 42,000/mm3 and serum lactate is 5.6 mmol/L. Computed tomography shows marked wall thickening of the entire colon with a transverse colon diameter of 8 cm, ascites and no free air.",
+    "lead": "Which of the following operations is most appropriate?",
+    "choices": [
+      { "id": "A", "text": "Cecostomy tube placement" },
+      { "id": "B", "text": "Right hemicolectomy with ileocolic anastomosis" },
+      { "id": "C", "text": "Sigmoid colectomy with end colostomy" },
+      { "id": "D", "text": "Total proctocolectomy with ileal pouch-anal anastomosis" },
+      { "id": "E", "text": "Total abdominal colectomy with end ileostomy" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the indications for surgery in fulminant C. difficile colitis and the standard operation: total abdominal colectomy with end ileostomy, leaving the rectum.",
+      "correct": "Shock requiring vasopressors, megacolon, a leukocyte count above 35,000 to 50,000/mm3, rising lactate and failure of maximal medical therapy define fulminant colitis that needs an operation. The disease involves the whole colon even when the serosa looks normal, so the standard procedure is total (subtotal) abdominal colectomy with end ileostomy and a closed rectal stump. Operating before the lactate climbs above about 5 mmol/L improves survival.",
+      "distractors": {
+        "A": "A cecostomy decompresses the cecum but leaves the entire toxin-producing, inflamed colon in place. It does not control the source of sepsis.",
+        "B": "Segmental resection is inadequate because pseudomembranous colitis is a pancolitis; residual colon continues to drive sepsis. An anastomosis in a patient on vasopressors is also unsafe.",
+        "C": "A Hartmann procedure is the operation for perforated sigmoid diverticulitis. In C. difficile colitis it would leave most of the diseased colon behind.",
+        "D": "Removing the rectum and building a pouch adds a long pelvic dissection and an anastomosis in a patient in septic shock. The rectum is left in place and intestinal continuity can be restored later."
+      },
+      "pearl": "Fulminant C. difficile colitis with shock or megacolon: total abdominal colectomy with end ileostomy, done early, rectum left in.",
+      "highYield": [
+        "Fulminant disease = hypotension or shock, ileus or megacolon; treat with oral vancomycin 500 mg every 6 hours plus intravenous metronidazole, and rectal vancomycin if ileus",
+        "Operate for perforation, peritonitis, shock, megacolon, or worsening despite maximal medical therapy",
+        "Standard operation: total abdominal colectomy with end ileostomy; the outside of the colon often looks normal",
+        "Alternative in selected patients: diverting loop ileostomy with colonic lavage and antegrade vancomycin",
+        "Initial non-fulminant episode: oral fidaxomicin or oral vancomycin (IDSA/SHEA 2021); metronidazole is no longer first line",
+        "Stop the inciting antibiotic and avoid antimotility agents"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The whole colon is the abscess",
+        "meaning": "Picture the entire colon as one continuous abscess: you cannot drain part of it. Take all of the abdominal colon, leave the rectum, and bring out the ileum."
+      }
+    },
+    "refs": ["Review: Clostridioides difficile infection, severity classes and surgical management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-006",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Antibiotic duration after source control",
+    "difficulty": 2,
+    "tags": ["intra-abdominal-infection", "source-control", "antibiotic-duration"],
+    "stem": "A 58-year-old man undergoes laparoscopic appendectomy for perforated appendicitis with a 5-cm periappendiceal abscess. The abscess is evacuated completely, the appendiceal stump is secure and the pelvis is irrigated. Piperacillin-tazobactam was started in the emergency department. On postoperative day 2 he is afebrile, his pulse is 84/min, he is tolerating a regular diet and his abdomen is soft with mild incisional tenderness. Leukocyte count has fallen from 19,000/mm3 to 12,500/mm3. Intraoperative cultures grew Escherichia coli and Bacteroides fragilis sensitive to the current regimen.",
+    "lead": "Which of the following is the most appropriate plan for antibiotic therapy?",
+    "choices": [
+      { "id": "A", "text": "Continue until 2 days after the leukocyte count is normal" },
+      { "id": "B", "text": "Stop after a fixed course of about 4 days" },
+      { "id": "C", "text": "Complete 14 days of intravenous therapy" },
+      { "id": "D", "text": "Convert to oral therapy to complete 10 days" },
+      { "id": "E", "text": "Stop today with no further doses" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the duration of antibiotics for complicated intra-abdominal infection once adequate source control has been achieved.",
+      "correct": "After adequate source control of a complicated intra-abdominal infection, a short fixed course of about 4 days gives the same rates of surgical site infection, recurrent abscess and death as treating until fever and leukocytosis resolve, with fewer antibiotic days (STOP-IT randomized trial, 2015; Surgical Infection Society guideline, 2017). This patient had complete drainage and is improving, so the course ends at about 4 days regardless of the leukocyte count.",
+      "distractors": {
+        "A": "Treating until 2 days after fever, leukocytosis and ileus resolve was the comparison arm of the trial and offered no advantage while roughly doubling antibiotic exposure. Persistent inflammation after 4 days should prompt a search for undrained infection, not more antibiotics.",
+        "C": "Two weeks of intravenous therapy is far longer than needed after source control and raises the risk of resistance, C. difficile infection and line complications. Long courses belong to infections without source control, such as some liver abscesses or bacteremia with endovascular foci.",
+        "D": "A 10-day course by any route exceeds what the evidence supports. Oral step-down is reasonable to finish a 4-day course, but the total duration stays short.",
+        "E": "Stopping within 24 hours is correct for uncomplicated (nonperforated) appendicitis, where the operation removes the whole infection. With perforation and abscess the peritoneum is already infected and a short treatment course is needed."
+      },
+      "pearl": "Source control first; then about 4 days of antibiotics. If the patient is not better by then, image for a residual collection rather than extending the drugs.",
+      "highYield": [
+        "Complicated intra-abdominal infection with adequate source control: about 4 days of antibiotics",
+        "Uncomplicated appendicitis or cholecystitis removed intact: prophylaxis only, stop within 24 hours",
+        "Persistent fever or leukocytosis after 4-7 days -> CT for abscess or leak, not a longer course",
+        "Accessible, sizable abscess in a stable patient -> percutaneous image-guided drainage",
+        "Diffuse peritonitis, uncontrolled leak or failed drainage -> operative source control",
+        "Common pathogens: E. coli (aerobe) and Bacteroides fragilis (anaerobe); enterococcal and candidal cover are for health care-associated or high-risk cases"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Drain it, then four and out the door",
+        "meaning": "Once the source is controlled, about four days of antibiotics is enough; extending the course does not prevent recurrent abscess."
+      }
+    },
+    "refs": ["Review: complicated intra-abdominal infection, source control and antibiotic duration"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-007",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Candidemia in the surgical ICU",
+    "difficulty": 2,
+    "tags": ["candidemia", "antifungal", "icu"],
+    "stem": "A 63-year-old man has been in the surgical intensive care unit for 12 days after operative debridement of infected pancreatic necrosis. He receives parenteral nutrition through a left subclavian central venous catheter and has been on meropenem and vancomycin for 10 days. Today his temperature is 39.0 C (102.2 F) and he requires low-dose norepinephrine to maintain a mean arterial pressure of 65 mm Hg. Blood cultures drawn yesterday are reported as growing yeast; species identification and susceptibility results are pending. He has not received any antifungal agent. The central venous catheter is being removed and replaced at a new site.",
+    "lead": "Which of the following is the most appropriate initial antifungal therapy?",
+    "choices": [
+      { "id": "A", "text": "Fluconazole" },
+      { "id": "B", "text": "Flucytosine" },
+      { "id": "C", "text": "Liposomal amphotericin B" },
+      { "id": "D", "text": "Micafungin" },
+      { "id": "E", "text": "Voriconazole" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the initial management of candidemia in a critically ill surgical patient: an echinocandin, removal of central lines and an eye examination.",
+      "correct": "Yeast in a blood culture is never a contaminant. In a hemodynamically unstable patient with unknown species, an echinocandin (micafungin, caspofungin or anidulafungin) is the first-line agent because it is fungicidal against Candida, covers fluconazole-resistant species such as C. glabrata and C. krusei, and has little toxicity (IDSA guideline, 2016). Therapy can be narrowed to fluconazole once a susceptible species is confirmed and the patient is stable.",
+      "distractors": {
+        "A": "Fluconazole is an acceptable first agent only in a stable patient with no recent azole exposure and a low risk of resistant species, and it is the usual step-down drug. C. krusei is intrinsically resistant and C. glabrata is often resistant, so it is not the choice in shock before the species is known.",
+        "B": "Flucytosine is never used alone because resistance develops rapidly. It is combined with amphotericin B for cryptococcal meningitis and selected Candida endocarditis or central nervous system infection.",
+        "C": "Liposomal amphotericin B is effective but nephrotoxic and is an alternative when echinocandins cannot be used. It is the first choice for mucormycosis, not for candidemia.",
+        "E": "Voriconazole is the drug of choice for invasive aspergillosis. It offers no advantage over fluconazole for Candida and shares cross-resistance in many azole-resistant isolates."
+      },
+      "pearl": "Candidemia: echinocandin, pull the central lines, dilated eye examination, and treat for 2 weeks after the first negative blood culture.",
+      "highYield": [
+        "Risk factors for candidemia: central line, parenteral nutrition, broad-spectrum antibiotics, abdominal surgery or pancreatitis, renal replacement therapy",
+        "First-line for candidemia: echinocandin (inhibits beta-1,3-glucan synthesis in the fungal cell wall)",
+        "Remove central venous catheters; obtain a dilated fundoscopic examination for endophthalmitis",
+        "Treat for 14 days after documented clearance of blood cultures when there is no metastatic focus",
+        "Candida in sputum or urine alone usually means colonization and is not treated",
+        "Invasive aspergillosis -> voriconazole; mucormycosis -> amphotericin B plus surgical debridement"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Yeast in the blood: 'fungin first, pull the line, look in the eye",
+        "meaning": "Start an echinocandin (names end in -fungin), remove the central venous catheter, and have the retina examined for candidal endophthalmitis."
+      }
+    },
+    "refs": ["Review: fungal infections in surgical and critically ill patients"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-008",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "complications",
+    "topic": "Staphylococcus aureus catheter-related bloodstream infection",
+    "difficulty": 3,
+    "tags": ["clabsi", "central-line", "staph-aureus"],
+    "stem": "A 60-year-old man is on postoperative day 9 after an esophagectomy. He has a right internal jugular central venous catheter placed at the time of the operation. He develops a temperature of 38.8 C (101.8 F); pulse is 96/min and blood pressure is 128/74 mm Hg. The catheter exit site is clean and nontender, the chest radiograph is unchanged and the incisions are healing well. Vancomycin is started. Blood drawn through the catheter and from a peripheral vein both grow methicillin-susceptible Staphylococcus aureus, with the catheter sample turning positive 3 hours earlier. He has no diabetes, no prosthetic heart valve and no implanted vascular device.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      { "id": "A", "text": "Keep the catheter and add antibiotic lock therapy to vancomycin" },
+      { "id": "B", "text": "Exchange the catheter over a guidewire and continue vancomycin" },
+      { "id": "C", "text": "Keep the catheter, continue vancomycin and repeat cultures in 72 hours" },
+      { "id": "D", "text": "Remove the catheter and observe without further antibiotics" },
+      { "id": "E", "text": "Remove the catheter and give cefazolin for at least 14 days" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests management of a central line-associated bloodstream infection caused by Staphylococcus aureus: catheter removal, a beta-lactam for susceptible strains and a defined minimum course.",
+      "correct": "A catheter culture that turns positive at least 2 hours before the peripheral culture identifies the line as the source. With S. aureus the catheter must be removed, because retained lines lead to relapse, endocarditis and metastatic infection. For a methicillin-susceptible isolate a beta-lactam such as cefazolin or nafcillin clears bacteremia better than vancomycin. The minimum course is 14 days, and only if echocardiography shows no endocarditis, blood cultures clear within 72 hours and there is no implanted device or metastatic focus; otherwise 4 to 6 weeks (IDSA guideline, 2009).",
+      "distractors": {
+        "A": "Antibiotic lock therapy is a salvage option for long-term tunneled catheters infected with low-virulence organisms such as coagulase-negative staphylococci. It is not acceptable for S. aureus or for a short-term catheter.",
+        "B": "Guidewire exchange places a new catheter through an infected tract and into a bacteremic bloodstream. It is used for a malfunctioning catheter without infection, not for proven catheter-related bacteremia.",
+        "C": "Catheter retention with systemic antibiotics can be tried for uncomplicated coagulase-negative staphylococcal infection of a needed long-term line. With S. aureus it carries a high rate of persistent bacteremia and endocarditis.",
+        "D": "Removal alone may be enough for a colonized catheter tip without bacteremia. S. aureus bacteremia always needs a full treatment course because of its tendency to seed heart valves, bone and joints."
+      },
+      "pearl": "S. aureus, Pseudomonas, Candida, or sepsis from a line: the line comes out, and S. aureus gets at least 2 weeks of therapy plus an echocardiogram.",
+      "highYield": [
+        "Differential time to positivity: catheter culture positive 2 or more hours before the peripheral culture -> line is the source",
+        "Remove the catheter for S. aureus, Pseudomonas and other gram-negative rods, Candida, tunnel or pocket infection, or hemodynamic instability",
+        "S. aureus bacteremia: echocardiography (transesophageal preferred) and repeat cultures to document clearance",
+        "Methicillin-susceptible S. aureus: cefazolin or nafcillin outperforms vancomycin",
+        "Coagulase-negative staphylococci are the most common cause of line infection overall",
+        "Prevention: hand hygiene, full barrier precautions, chlorhexidine prep, avoid the femoral site, remove lines when no longer needed"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Staph, Pseudomonas, yeast or shock: the line comes out, no lock",
+        "meaning": "Catheter salvage with lock therapy is never appropriate for S. aureus, Pseudomonas, Candida or a septic patient; remove the catheter."
+      }
+    },
+    "refs": ["Review: central line-associated bloodstream infection, diagnosis and catheter management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-009",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Tetanus prophylaxis for a contaminated wound",
+    "difficulty": 2,
+    "tags": ["tetanus", "wound-care", "immunization"],
+    "stem": "A 44-year-old landscape worker comes to the emergency department 8 hours after a rusted steel rod punctured his right forearm while he was digging. The wound is 3 cm deep and contains soil. He grew up in a rural area abroad, has no immunization records and recalls receiving 'one shot as a child'. He takes no medications and has no allergies. Vital signs are normal. Distal pulses, sensation and tendon function are intact, and a radiograph shows no foreign body or fracture. The wound is irrigated, debrided of devitalized tissue and left open.",
+    "lead": "Which of the following is the most appropriate tetanus prophylaxis?",
+    "choices": [
+      { "id": "A", "text": "No tetanus prophylaxis" },
+      { "id": "B", "text": "Tetanus immune globulin alone" },
+      { "id": "C", "text": "Tetanus toxoid vaccine and tetanus immune globulin" },
+      { "id": "D", "text": "Tetanus toxoid vaccine alone" },
+      { "id": "E", "text": "Tetanus toxoid vaccine and oral penicillin" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests tetanus prophylaxis by wound type and immunization history: an incompletely immunized patient with a tetanus-prone wound needs both active and passive immunization.",
+      "correct": "A deep puncture contaminated with soil is a tetanus-prone wound, and a patient with fewer than three documented toxoid doses (or an unknown history) has no reliable immunity. He needs tetanus immune globulin for immediate passive protection and a toxoid-containing vaccine to begin active immunization, given at separate sites with separate syringes, and then completion of the primary series (CDC/ACIP recommendations).",
+      "distractors": {
+        "A": "No prophylaxis is right only for a fully immunized patient whose last dose was within 5 years for a dirty wound or within 10 years for a clean minor wound. This patient has no reliable immunity.",
+        "B": "Immune globulin alone gives a few weeks of passive protection and no lasting immunity. It is always paired with vaccine unless the vaccine is contraindicated.",
+        "D": "Vaccine alone is correct for an under-immunized patient with a clean minor wound, or for a fully immunized patient who is due for a booster. Antibody takes days to weeks to appear after a first dose, which is too slow for a contaminated wound.",
+        "E": "Antibiotics do not neutralize tetanus toxin and are not a substitute for immune globulin. Penicillin or metronidazole is part of the treatment of established tetanus, alongside debridement and immune globulin."
+      },
+      "pearl": "Fewer than 3 doses or unknown history: every wound gets vaccine, and every wound that is not clean and minor also gets immune globulin.",
+      "highYield": [
+        "Three or more prior doses: vaccine only, if more than 10 years (clean minor wound) or more than 5 years (all other wounds); never immune globulin",
+        "Fewer than 3 doses or unknown: vaccine for all wounds, plus tetanus immune globulin for any wound that is not clean and minor",
+        "Give vaccine and immune globulin at different sites with different syringes",
+        "Tetanospasmin travels retrograde in motor neurons and blocks release of glycine and GABA from inhibitory interneurons",
+        "Human bites carry Eikenella; cat and dog bites carry Pasteurella; amoxicillin-clavulanate covers both"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Under three and dirty: one in each arm",
+        "meaning": "Fewer than three toxoid doses plus a contaminated wound means two injections at separate sites: toxoid vaccine in one arm, immune globulin in the other."
+      }
+    },
+    "refs": ["Review: tetanus prophylaxis in wound management, and bite wound organisms"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-010",
+    "step": "absite",
+    "system": "infection",
+    "discipline": "management",
+    "topic": "Needlestick exposure to hepatitis C",
+    "difficulty": 2,
+    "tags": ["needlestick", "hepatitis-c", "occupational-exposure"],
+    "stem": "A 29-year-old surgery resident sustains a deep puncture to the left index finger from a suture needle while closing fascia after a hepatic resection. She washes the wound with soap and water and reports to occupational health within the hour. The source patient has chronic hepatitis C with detectable HCV RNA; his hepatitis B surface antigen and HIV antigen/antibody tests, drawn this week, are negative. The resident completed the hepatitis B vaccine series in medical school and has a documented anti-HBs titer above 10 mIU/mL. She is healthy and takes no medications.",
+    "lead": "Which of the following is the most appropriate management of this exposure?",
+    "choices": [
+      { "id": "A", "text": "Hepatitis B immune globulin and a hepatitis B vaccine booster" },
+      { "id": "B", "text": "Intramuscular pooled immune globulin within 24 hours" },
+      { "id": "C", "text": "Baseline and follow-up hepatitis C testing without prophylaxis" },
+      { "id": "D", "text": "Prophylactic 8-week course of a direct-acting antiviral regimen" },
+      { "id": "E", "text": "Three-drug antiretroviral therapy for 28 days" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests management of occupational percutaneous exposure by virus: hepatitis C has no post-exposure prophylaxis and is managed by testing and early treatment of infection.",
+      "correct": "There is no vaccine, immune globulin or recommended antiviral prophylaxis for hepatitis C. The exposed worker is tested at baseline and then with HCV RNA at about 3 to 6 weeks and antibody at 4 to 6 months (CDC guidance, 2020); if infection occurs, direct-acting antivirals cure nearly all cases. The source is negative for hepatitis B and HIV, and the resident is a documented vaccine responder, so nothing is needed for those viruses.",
+      "distractors": {
+        "A": "Hepatitis B immune globulin plus vaccination is for a nonimmune or nonresponder worker exposed to a surface antigen-positive source. A documented responder (anti-HBs of 10 mIU/mL or more) needs no treatment whatever the source status.",
+        "B": "Pooled immune globulin is used for hepatitis A exposure. It contains no useful antibody against hepatitis C and has been shown not to prevent transmission.",
+        "D": "Giving direct-acting antivirals to everyone exposed is not recommended because transmission after a needlestick is uncommon and treatment of confirmed infection is highly effective. Treat if follow-up testing shows viremia.",
+        "E": "Three-drug antiretroviral prophylaxis for 28 days, started as soon as possible and within 72 hours, is the management of exposure to an HIV-positive source. This source tested negative."
+      },
+      "pearl": "After a needlestick: hepatitis B has a vaccine and immune globulin, HIV has 28 days of antiretrovirals, hepatitis C has only follow-up testing.",
+      "highYield": [
+        "Approximate transmission risk per needlestick: hepatitis B up to 30% (e antigen-positive source, nonimmune worker), hepatitis C about 2% or less, HIV about 0.3%",
+        "Hepatitis B: documented vaccine responder needs nothing; nonimmune worker gets immune globulin plus vaccine",
+        "HIV-positive source: start a three-drug regimen within hours (no later than 72 hours) and continue 28 days",
+        "Hepatitis C: no prophylaxis; test at baseline, HCV RNA at 3-6 weeks, antibody at 4-6 months",
+        "Hollow-bore needles, deep injury and visible blood on the device raise transmission risk"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "B has a shield, HIV has a pill, C has only a calendar",
+        "meaning": "Hepatitis B exposure is covered by vaccine and immune globulin, HIV exposure by 28 days of antiretrovirals, and hepatitis C exposure only by scheduled follow-up testing."
+      }
+    },
+    "refs": ["Review: occupational blood-borne pathogen exposure and post-exposure management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-011",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Elective surgery after recent coronary stent",
+    "difficulty": 1,
+    "tags": ["coronary-stent", "antiplatelet", "cardiac-risk"],
+    "stem": "A 66-year-old man is seen in clinic for a right inguinal hernia that he first noticed 4 months ago. It causes a mild ache at the end of the day, reduces easily and has never been incarcerated. Six weeks ago he underwent elective placement of a drug-eluting stent in the left anterior descending artery for stable angina, and he takes aspirin, clopidogrel, atorvastatin and metoprolol. He now walks 2 miles daily without chest pain. Vital signs are normal. Examination shows a reducible, nontender right inguinal hernia. He asks to have the hernia repaired as soon as possible.",
+    "lead": "Which of the following is the most appropriate recommendation?",
+    "choices": [
+      { "id": "A", "text": "Postpone the repair and continue dual antiplatelet therapy" },
+      { "id": "B", "text": "Repair now after holding clopidogrel for 5 days and continuing aspirin" },
+      { "id": "C", "text": "Repair now after holding both antiplatelet agents for 7 days" },
+      { "id": "D", "text": "Repair now with a heparin infusion in place of clopidogrel" },
+      { "id": "E", "text": "Repair now if a pharmacologic stress test is normal" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests timing of elective noncardiac surgery after coronary stenting and the danger of interrupting dual antiplatelet therapy early.",
+      "correct": "A stent is thrombogenic until it is covered by endothelium, and surgery creates a prothrombotic state. Interrupting dual antiplatelet therapy in the first weeks to months after stenting risks stent thrombosis, which commonly presents as a large infarction with high mortality. ACC/AHA guidance (2016 antiplatelet update and 2024 perioperative guideline) advises delaying elective surgery about 6 months after a drug-eluting stent placed for stable disease, and regards elective surgery within the first month after any stent as harmful. A minimally symptomatic reducible hernia can safely wait.",
+      "distractors": {
+        "B": "Holding clopidogrel while continuing aspirin is the usual plan once the minimum stent period has passed, or earlier for time-sensitive surgery such as a cancer resection after discussion with cardiology. It is not justified at 6 weeks for an elective hernia repair.",
+        "C": "Stopping both agents carries the highest risk of stent thrombosis. Aspirin is continued through nearly all operations in patients with stents, except where bleeding into a closed space would be catastrophic.",
+        "D": "Heparin is an anticoagulant and does not prevent platelet-mediated stent thrombosis, so bridging with it gives bleeding risk without protection. Short-acting intravenous antiplatelet agents are occasionally used for unavoidable surgery.",
+        "E": "A normal stress test shows no flow-limiting stenosis but says nothing about the risk of thrombosis in a newly placed stent. He also has good functional capacity, so testing would not change management."
+      },
+      "pearl": "Recent stent plus elective operation: wait. Bare-metal stent at least 30 days; drug-eluting stent about 6 months (3 months minimum if the operation is time-sensitive).",
+      "highYield": [
+        "Elective surgery: delay at least 30 days after a bare-metal stent and about 6 months after a drug-eluting stent",
+        "After balloon angioplasty without a stent, wait about 14 days",
+        "When surgery cannot wait, continue aspirin and restart the P2Y12 inhibitor as soon as bleeding risk allows",
+        "Clopidogrel is held 5-7 days before surgery when it must be stopped; it irreversibly blocks the platelet P2Y12 receptor",
+        "Functional capacity of 4 or more metabolic equivalents (climbing two flights of stairs) -> no preoperative stress testing"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "New stent, no elective knife: bare metal a month, drug-eluting half a year",
+        "meaning": "Elective operations wait about 30 days after a bare-metal stent and about 6 months after a drug-eluting stent so that dual antiplatelet therapy is not interrupted."
+      }
+    },
+    "refs": ["Review: perioperative cardiac risk assessment and management of antiplatelet therapy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-012",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Perioperative warfarin with a mechanical mitral valve",
+    "difficulty": 2,
+    "tags": ["anticoagulation", "bridging", "mechanical-valve"],
+    "stem": "A 59-year-old woman is scheduled for an elective open right colectomy in 10 days for a nonobstructing adenocarcinoma of the ascending colon. She has a mechanical mitral valve placed 8 years ago for rheumatic disease and has chronic atrial fibrillation. Her medications are warfarin, metoprolol and furosemide. Vital signs are normal and a crisp mechanical valve click is heard. Hemoglobin is 10.9 g/dL (109 g/L), platelet count is 240,000/mm3, creatinine is 0.8 mg/dL (71 micromol/L) and the international normalized ratio is 3.0.",
+    "lead": "Which of the following is the most appropriate plan for her anticoagulation before the operation?",
+    "choices": [
+      { "id": "A", "text": "Continue warfarin and operate at the current INR" },
+      { "id": "B", "text": "Stop warfarin 5 days before surgery and bridge with therapeutic heparin" },
+      { "id": "C", "text": "Stop warfarin 5 days before surgery without bridging" },
+      { "id": "D", "text": "Stop warfarin the day before surgery and give intravenous vitamin K" },
+      { "id": "E", "text": "Replace warfarin with apixaban and hold it for 2 days before surgery" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests which patients need heparin bridging when warfarin is interrupted for major surgery: those at highest thromboembolic risk, such as a mechanical mitral valve.",
+      "correct": "A colectomy has a high bleeding risk, so warfarin is stopped 5 days before (about five half-lives) to let the INR fall. A mechanical mitral valve, particularly with atrial fibrillation, carries a high risk of valve thrombosis and stroke during that gap, so therapeutic low-molecular-weight or unfractionated heparin is started when the INR becomes subtherapeutic. Low-molecular-weight heparin is last given about 24 hours before surgery, or an unfractionated heparin infusion is stopped 4 to 6 hours before, and anticoagulation is resumed once hemostasis is secure.",
+      "distractors": {
+        "A": "Operating at a therapeutic INR is acceptable for minor procedures with easily controlled bleeding, such as cataract surgery or simple dental extraction. It is unsafe for a major bowel resection.",
+        "C": "Interruption without bridging is correct for most patients with atrial fibrillation alone and for a bileaflet mechanical aortic valve with no other risk factors, because bridging in those groups adds bleeding without reducing embolism. A mechanical mitral valve is the classic exception.",
+        "D": "Vitamin K reversal is for urgent surgery or bleeding. Used electively it leaves no protected interval and makes it harder to restore a therapeutic INR after the operation.",
+        "E": "Direct oral anticoagulants are contraindicated with mechanical heart valves because they are associated with more valve thrombosis and embolic events than warfarin."
+      },
+      "pearl": "Bridge the mechanical mitral valve; do not bridge ordinary atrial fibrillation.",
+      "highYield": [
+        "Warfarin: stop 5 days before major surgery; check that the INR is below about 1.5 before incision",
+        "Bridge with heparin for a mechanical mitral valve, a mechanical aortic valve with added risk factors, or venous thromboembolism within the past 3 months",
+        "Atrial fibrillation without a mechanical valve: interrupt without bridging (randomized trial evidence, 2015)",
+        "Direct oral anticoagulants: hold 1-2 days (longer with renal impairment or high bleeding risk); no bridging; never for mechanical valves",
+        "Urgent warfarin reversal: four-factor prothrombin complex concentrate plus intravenous vitamin K",
+        "Warfarin blocks vitamin K epoxide reductase; factor VII falls first, and protein C falls early too"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Metal mitral gets a bridge; plain fibrillation walks across without one",
+        "meaning": "A mechanical mitral valve needs heparin bridging while warfarin is held. Atrial fibrillation alone does not, because bridging only adds bleeding."
+      }
+    },
+    "refs": ["Review: perioperative management of anticoagulants and bridging therapy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-013",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Postoperative adrenal crisis",
+    "difficulty": 3,
+    "tags": ["adrenal-insufficiency", "steroids", "shock"],
+    "stem": "A 61-year-old woman undergoes an emergency sigmoid colectomy with end colostomy for perforated diverticulitis with purulent peritonitis. She has taken prednisone 15 mg daily for 2 years for polymyalgia rheumatica; no corticosteroid was ordered around the operation. Eighteen hours later her temperature is 38.9 C (102.0 F), pulse is 122/min and blood pressure is 78/44 mm Hg despite 4 L of crystalloid and a rising norepinephrine dose. She is on piperacillin-tazobactam. The abdomen is soft with appropriate incisional tenderness, the stoma is pink and the drain output is serous. The electrocardiogram shows sinus tachycardia and troponin is normal.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Hemoglobin", "10.8 g/dL (108 g/L), unchanged"],
+        ["Sodium", "129 mEq/L"],
+        ["Potassium", "4.3 mEq/L"],
+        ["Glucose", "58 mg/dL (3.2 mmol/L)"],
+        ["Lactate", "2.1 mmol/L"]
+      ]
+    },
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      { "id": "A", "text": "Addition of vasopressin and an antifungal agent" },
+      { "id": "B", "text": "Computed tomographic pulmonary angiography" },
+      { "id": "C", "text": "Emergency re-laparotomy" },
+      { "id": "D", "text": "Intravenous hydrocortisone 100 mg" },
+      { "id": "E", "text": "Transfusion of 2 units of packed red blood cells" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests recognition of adrenal crisis from suppression of the hypothalamic-pituitary-adrenal axis in a patient on long-term corticosteroids who did not receive perioperative coverage.",
+      "correct": "Prednisone at more than about 5 mg daily for more than 3 weeks can suppress corticotropin release, so the atrophic adrenal cortex cannot raise cortisol output in response to major surgery and sepsis. The result is vasopressor-refractory hypotension with fever, hyponatremia and hypoglycemia. Potassium stays normal because aldosterone is controlled by the renin-angiotensin system and is preserved in secondary insufficiency. Treatment is immediate intravenous hydrocortisone 100 mg followed by continued dosing; a cortisol level can be drawn first but must not delay the dose.",
+      "distractors": {
+        "A": "Vasopressin and antifungal coverage are reasonable escalations in septic shock that persists after source control. They do not address the missing cortisol that explains the hypoglycemia, hyponatremia and catecholamine resistance.",
+        "B": "Pulmonary embolism can cause early postoperative shock, but it would present with hypoxemia and right heart strain rather than fever, hypoglycemia and hyponatremia.",
+        "C": "Re-exploration is for bleeding, a missed injury or ongoing contamination. The benign abdomen, serous drain output, stable hemoglobin and near-normal lactate argue against an abdominal catastrophe.",
+        "E": "Transfusion treats hemorrhagic shock. Her hemoglobin is unchanged and above the usual transfusion threshold of 7 g/dL."
+      },
+      "pearl": "Unexplained hypotension that does not respond to fluids and pressors in a patient who takes steroids is adrenal crisis until hydrocortisone has been given.",
+      "highYield": [
+        "Chronic steroid use causes secondary (really tertiary) adrenal insufficiency: low cortisol, preserved aldosterone, so no hyperkalemia",
+        "Primary adrenal insufficiency (for example bilateral adrenal hemorrhage) adds hyperkalemia and hyperpigmentation",
+        "Adrenal crisis: refractory hypotension, fever, abdominal pain, hyponatremia, hypoglycemia, eosinophilia",
+        "Treat with hydrocortisone 100 mg intravenously; dexamethasone does not interfere with a cortisol assay if testing is planned",
+        "Patients on long-term steroids take their usual dose and receive stress-dose hydrocortisone for major surgery",
+        "Etomidate inhibits 11-beta-hydroxylase and can suppress cortisol synthesis after a single dose"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The sleeping adrenal",
+        "meaning": "Picture the adrenal gland asleep after years of prednisone doing its job: when surgery rings the alarm it cannot wake, pressure and sugar fall, and only hydrocortisone answers the call."
+      }
+    },
+    "refs": ["Review: perioperative corticosteroid coverage and adrenal insufficiency"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-014",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "diagnosis",
+    "topic": "Euglycemic ketoacidosis after surgery",
+    "difficulty": 3,
+    "tags": ["sglt2-inhibitor", "ketoacidosis", "diabetes"],
+    "stem": "A 57-year-old man with type 2 diabetes mellitus has nausea, malaise and rapid breathing on the second day after a laparoscopic sleeve gastrectomy. His home medications are metformin and empagliflozin, both of which he took through the day before the operation. He has been on sips of clear liquids since surgery. Temperature is 37.1 C (98.8 F), pulse is 108/min, blood pressure is 124/76 mm Hg and respirations are 26/min. The abdomen is soft with mild tenderness at the port sites. An upper gastrointestinal contrast study shows no leak.",
+    "table": {
+      "caption": "Laboratory studies",
+      "headers": ["Test", "Result"],
+      "rows": [
+        ["Sodium", "138 mEq/L"],
+        ["Chloride", "100 mEq/L"],
+        ["Bicarbonate", "12 mEq/L"],
+        ["Glucose", "172 mg/dL (9.5 mmol/L)"],
+        ["Creatinine", "1.0 mg/dL (88 micromol/L)"],
+        ["Lactate", "1.2 mmol/L"],
+        ["Arterial pH", "7.21"],
+        ["Arterial PCO2", "26 mm Hg"],
+        ["Urinalysis", "Glucose 3+, ketones 3+"]
+      ]
+    },
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      { "id": "A", "text": "Euglycemic diabetic ketoacidosis" },
+      { "id": "B", "text": "Hyperchloremic metabolic acidosis" },
+      { "id": "C", "text": "Lactic acidosis from intestinal ischemia" },
+      { "id": "D", "text": "Metformin-associated lactic acidosis" },
+      { "id": "E", "text": "Starvation ketosis" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests recognition of euglycemic diabetic ketoacidosis caused by a sodium-glucose cotransporter-2 inhibitor continued too close to surgery.",
+      "correct": "The anion gap is 26 (138 - 100 - 12) with a normal lactate and heavy ketonuria, so this is ketoacidosis, yet the glucose is only 172 mg/dL. Empagliflozin forces glucose into the urine, which keeps the serum glucose near normal while low insulin, raised glucagon, fasting and surgical stress drive ketone production. Treatment is the same as for any ketoacidosis: fluids, an insulin infusion, and dextrose given alongside so that insulin can be continued until the gap closes. FDA labeling (2020) advises stopping these drugs at least 3 days before scheduled surgery.",
+      "distractors": {
+        "B": "Hyperchloremic acidosis from large volumes of saline or from bicarbonate loss has a normal anion gap and a high chloride. Here the chloride is normal and the gap is markedly raised.",
+        "C": "Intestinal ischemia or a leak with sepsis produces a high anion gap through lactate. The lactate is normal, the abdomen is benign and the contrast study shows no leak.",
+        "D": "Metformin-associated lactic acidosis occurs with renal failure or shock and shows a very high lactate. Normal creatinine and lactate exclude it.",
+        "E": "Fasting produces mild ketosis with a bicarbonate that rarely falls below about 18 mEq/L. A pH of 7.21 with a bicarbonate of 12 mEq/L is too severe for starvation alone."
+      },
+      "pearl": "High anion gap, normal lactate, near-normal glucose in a diabetic patient after surgery: ask about a drug whose name ends in -gliflozin.",
+      "highYield": [
+        "SGLT2 inhibitors block glucose reabsorption in the proximal tubule -> glycosuria with ketoacidosis at glucose below 250 mg/dL",
+        "Triggers: fasting, surgery, dehydration, reduced insulin dose, low-carbohydrate intake",
+        "Stop canagliflozin, dapagliflozin and empagliflozin at least 3 days before elective surgery (FDA labeling, 2020)",
+        "Treat with insulin infusion plus dextrose and fluids; follow the anion gap or beta-hydroxybutyrate, not the glucose",
+        "Metformin is held on the day of surgery and when renal function or perfusion is impaired",
+        "Always calculate the anion gap in a postoperative patient with unexplained tachypnea"
+      ],
+      "mnemonic": {
+        "type": "story",
+        "source": "original",
+        "text": "The flozin hides the sugar in the urine",
+        "meaning": "The drug pours glucose into the urine, so the blood sugar looks innocent while the fasting, stressed body burns fat and fills the blood with ketones. The gap tells the truth that the glucose conceals."
+      }
+    },
+    "refs": ["Review: perioperative management of diabetes medications and postoperative acid-base disorders"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-015",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Malignant hyperthermia and dantrolene",
+    "difficulty": 1,
+    "tags": ["malignant-hyperthermia", "dantrolene", "anesthesia"],
+    "stem": "A 19-year-old man undergoes laparoscopic appendectomy under general anesthesia induced with propofol and succinylcholine and maintained with sevoflurane. Thirty minutes after induction the end-tidal carbon dioxide rises to 78 mm Hg despite a doubling of minute ventilation. Pulse is 140/min, the jaw and limbs are rigid and esophageal temperature is 39.8 C (103.6 F). Serum potassium is 6.1 mEq/L. Sevoflurane is discontinued, the patient is ventilated with 100% oxygen at high flow, and the drug of choice for this condition is given intravenously.",
+    "lead": "Which of the following best describes the mechanism of action of this drug?",
+    "choices": [
+      { "id": "A", "text": "Blockade of nicotinic receptors at the motor end plate" },
+      { "id": "B", "text": "Central dopamine receptor agonism" },
+      { "id": "C", "text": "Enhancement of GABA-A receptor chloride conductance" },
+      { "id": "D", "text": "Inhibition of acetylcholinesterase" },
+      { "id": "E", "text": "Inhibition of calcium release from the sarcoplasmic reticulum" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the pathophysiology of malignant hyperthermia and the mechanism of dantrolene.",
+      "correct": "Malignant hyperthermia is an autosomal dominant disorder, usually of the skeletal muscle ryanodine receptor (RYR1). Volatile anesthetics and succinylcholine hold the channel open, calcium floods out of the sarcoplasmic reticulum, and sustained contraction consumes ATP and produces carbon dioxide, heat, acidosis, hyperkalemia and rhabdomyolysis. Dantrolene binds the ryanodine receptor and blocks that calcium release, which uncouples excitation from contraction. The initial dose is 2.5 mg/kg, repeated until the signs resolve.",
+      "distractors": {
+        "A": "Nondepolarizing blockers such as rocuronium act at the end plate. The defect in malignant hyperthermia is inside the muscle cell, beyond the receptor, so these drugs do not relieve the rigidity or the hypermetabolism.",
+        "B": "Dopamine agonism (bromocriptine) is used for neuroleptic malignant syndrome, which follows dopamine antagonists and develops over days, not minutes after an anesthetic trigger.",
+        "C": "Benzodiazepines act this way and are first-line for serotonin syndrome and stimulant-induced hyperthermia. They do not stop calcium release in muscle.",
+        "D": "Neostigmine inhibits acetylcholinesterase to reverse nondepolarizing blockade. It has no effect on the ryanodine receptor."
+      },
+      "pearl": "The earliest sign of malignant hyperthermia is a rising end-tidal carbon dioxide; fever comes late. Stop the trigger and give dantrolene.",
+      "highYield": [
+        "Triggers: all volatile anesthetics (sevoflurane, desflurane, isoflurane, halothane) and succinylcholine",
+        "Safe agents: propofol, opioids, nitrous oxide, ketamine, benzodiazepines, nondepolarizing blockers, local anesthetics",
+        "First sign: unexplained rise in end-tidal carbon dioxide; then tachycardia, rigidity (masseter spasm), late fever",
+        "Dantrolene 2.5 mg/kg intravenously, 100% oxygen, cooling, treat hyperkalemia; avoid calcium channel blockers with dantrolene",
+        "Inheritance is autosomal dominant: counsel and test first-degree relatives"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "The calcium floodgate jammed open",
+        "meaning": "Picture the ryanodine receptor as a floodgate in the sarcoplasmic reticulum that the anesthetic gas has jammed open; calcium pours out and the muscle burns. Dantrolene is the hand that forces the gate shut."
+      }
+    },
+    "refs": ["Review: malignant hyperthermia triggers, presentation and treatment"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-016",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Succinylcholine-induced hyperkalemia",
+    "difficulty": 3,
+    "tags": ["succinylcholine", "hyperkalemia", "neuromuscular-blockers"],
+    "stem": "A 34-year-old man with T6 paraplegia from a spinal cord injury 5 weeks ago is brought to the operating room for debridement of an infected sacral pressure ulcer. Preoperative potassium is 4.1 mEq/L and creatinine is 0.7 mg/dL (62 micromol/L). Anesthesia is induced with propofol and succinylcholine. Two minutes after intubation the electrocardiogram shows tall peaked T waves followed by a wide-complex rhythm, and he loses his pulse. Serum potassium during resuscitation is 7.9 mEq/L.",
+    "lead": "Which of the following best explains the cause of this complication?",
+    "choices": [
+      { "id": "A", "text": "Abnormal ryanodine receptor with uncontrolled calcium release" },
+      { "id": "B", "text": "Deficiency of plasma pseudocholinesterase" },
+      { "id": "C", "text": "Histamine release from mast cells" },
+      { "id": "D", "text": "Transcellular potassium shift from respiratory acidosis" },
+      { "id": "E", "text": "Upregulation of extrajunctional acetylcholine receptors" }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests the mechanism of life-threatening hyperkalemia after succinylcholine in denervated or injured muscle.",
+      "correct": "Succinylcholine depolarizes the motor end plate, and in a healthy person the potassium that leaves through the junctional receptors raises the serum level by only about 0.5 mEq/L. After denervation, the muscle stops confining its acetylcholine receptors to the end plate and expresses immature receptors over the entire membrane. Succinylcholine then opens channels across the whole muscle mass and potassium pours out, producing arrest within minutes. The risk begins within a few days of injury and lasts for months.",
+      "distractors": {
+        "A": "A ryanodine receptor defect causes malignant hyperthermia, which presents with rising carbon dioxide, rigidity and hyperthermia developing over minutes to hours. Hyperkalemia there follows muscle breakdown and is not the first event.",
+        "B": "Pseudocholinesterase deficiency slows breakdown of succinylcholine and causes paralysis lasting hours instead of minutes. It does not cause hyperkalemia.",
+        "C": "Histamine release is a feature of atracurium, mivacurium and morphine and causes flushing, hypotension and bronchospasm, not a potassium surge.",
+        "D": "Acute acidosis shifts some potassium out of cells, but the rise is modest. He was intubated and ventilated, and a rise of nearly 4 mEq/L in two minutes cannot be explained this way."
+      },
+      "pearl": "Burns, denervation, crush injury and prolonged immobility: use rocuronium, not succinylcholine.",
+      "highYield": [
+        "Succinylcholine normally raises potassium about 0.5 mEq/L; receptor upregulation makes the rise lethal",
+        "Avoid after burns, spinal cord injury, stroke with paralysis, crush injury, prolonged bed rest, and in muscular dystrophy or existing hyperkalemia",
+        "Risk starts a few days after the injury; the drug is acceptable in the first 24 hours after a burn or cord injury",
+        "Rocuronium is the alternative for rapid sequence intubation; sugammadex reverses it by encapsulating the drug",
+        "Treat the arrest as hyperkalemia: calcium, insulin with dextrose, bicarbonate, continued resuscitation",
+        "Cisatracurium undergoes Hofmann elimination, so it is safe in renal and hepatic failure"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Idle muscle grows doors everywhere",
+        "meaning": "Muscle that has lost its nerve sprouts acetylcholine receptors over its whole surface, like a house growing doors on every wall. Succinylcholine opens them all at once and potassium floods out."
+      }
+    },
+    "refs": ["Review: neuromuscular blocking agents, contraindications and reversal"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-017",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Maximum dose of lidocaine with epinephrine",
+    "difficulty": 2,
+    "tags": ["local-anesthetic", "dose-calculation", "lidocaine"],
+    "stem": "A 38-year-old woman who weighs 50 kg is scheduled for excision of several large subcutaneous lipomas of the back and both arms in the office under local anesthesia. She is healthy, takes no medications and has normal liver function. The surgeon plans to infiltrate 1% lidocaine with epinephrine 1:200,000 and asks the resident to calculate the largest total volume of this solution that can be given safely during the procedure.",
+    "lead": "Which of the following is the maximum recommended volume of this solution?",
+    "choices": [
+      { "id": "A", "text": "3.5 mL" },
+      { "id": "B", "text": "17.5 mL" },
+      { "id": "C", "text": "22.5 mL" },
+      { "id": "D", "text": "35 mL" },
+      { "id": "E", "text": "70 mL" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests calculation of the maximum dose of a local anesthetic from body weight, the per-kilogram limit and the concentration of the solution.",
+      "correct": "The maximum dose of lidocaine is about 7 mg/kg when it is mixed with epinephrine, because vasoconstriction slows absorption from the tissue. For 50 kg that is 350 mg. A 1% solution contains 1 g per 100 mL, which is 10 mg/mL, so 350 mg is 35 mL. Staying under this volume avoids systemic toxicity, which begins with perioral numbness, metallic taste and tinnitus and progresses to seizures and cardiovascular collapse.",
+      "distractors": {
+        "A": "This is a tenfold error that treats 1% as 100 mg/mL. A 1% solution holds 10 mg in each milliliter.",
+        "B": "This would be the limit for a 2% solution (20 mg/mL) with epinephrine. Doubling the concentration halves the allowable volume.",
+        "C": "This is the limit for plain lidocaine at about 4.5 mg/kg (225 mg). Epinephrine raises the ceiling to about 7 mg/kg.",
+        "E": "This would be correct for a 0.5% solution (5 mg/mL) with epinephrine. With 1% lidocaine it delivers 700 mg, twice the safe dose."
+      },
+      "pearl": "Percent times 10 gives mg/mL. Lidocaine: about 4.5 mg/kg plain, 7 mg/kg with epinephrine.",
+      "highYield": [
+        "Concentration: 1% = 10 mg/mL, 0.5% = 5 mg/mL, 0.25% = 2.5 mg/mL",
+        "Lidocaine maximum about 4.5 mg/kg plain and 7 mg/kg with epinephrine",
+        "Bupivacaine has a lower ceiling (about 2.5-3 mg/kg), lasts longer and is the most cardiotoxic",
+        "Toxicity: perioral numbness, tinnitus, metallic taste -> seizures -> arrhythmia and arrest; treat with 20% lipid emulsion",
+        "Local anesthetics block voltage-gated sodium channels from inside the cell; acidic infected tissue keeps the drug ionized and reduces its effect",
+        "Amides have two letter i's in the name (lidocaine, bupivacaine); esters have one (procaine, tetracaine) and cause true allergy through PABA"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Move the decimal, then seven with epi",
+        "meaning": "Multiply the percent by 10 to get mg/mL (1% = 10 mg/mL), then divide the weight-based limit (7 mg/kg for lidocaine with epinephrine) by it to get the volume."
+      }
+    },
+    "refs": ["Review: local anesthetic pharmacology, maximum doses and systemic toxicity"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-018",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "management",
+    "topic": "Opioid selection in end-stage renal disease",
+    "difficulty": 2,
+    "tags": ["opioids", "renal-failure", "analgesia"],
+    "stem": "A 68-year-old man with end-stage renal disease on hemodialysis is on postoperative day 2 after an open right colectomy. He has used a morphine patient-controlled analgesia pump since the operation, with scheduled acetaminophen. The nurse finds him difficult to arouse with a respiratory rate of 7/min, pinpoint pupils and intermittent myoclonic jerks of the arms. Oxygen saturation is 88% on room air. He wakes promptly after intravenous naloxone and the pump is stopped. Four hours later he is alert and reports incisional pain of 8 on a 10-point scale that is not controlled with acetaminophen.",
+    "lead": "Which of the following opioids is most appropriate for his ongoing analgesia?",
+    "choices": [
+      { "id": "A", "text": "Codeine" },
+      { "id": "B", "text": "Fentanyl" },
+      { "id": "C", "text": "Meperidine" },
+      { "id": "D", "text": "Morphine" },
+      { "id": "E", "text": "Tramadol" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests which opioids accumulate active or toxic metabolites in renal failure and which are safe to use.",
+      "correct": "Morphine is glucuronidated in the liver to morphine-6-glucuronide, a potent opioid agonist, and morphine-3-glucuronide, which is neuroexcitatory; both are cleared by the kidney and build up in renal failure, causing delayed sedation, respiratory depression and myoclonus. Fentanyl is metabolized by hepatic CYP3A4 to inactive products and has no clinically important renally cleared active metabolite, so it is a preferred opioid in dialysis patients.",
+      "distractors": {
+        "A": "Codeine is a prodrug converted by CYP2D6 to morphine, so it produces the same accumulating glucuronides. Its effect is also unpredictable in poor and ultrarapid metabolizers.",
+        "C": "Meperidine is metabolized to normeperidine, which is renally excreted and lowers the seizure threshold. It is avoided for analgesia in general and is contraindicated in renal failure.",
+        "D": "Restarting morphine, even at a lower dose, exposes him to the same metabolites that caused this event, and they are removed slowly because they redistribute after dialysis.",
+        "E": "Tramadol and its active metabolite are renally cleared, and it lowers the seizure threshold and can cause serotonin syndrome. It is a poor choice in dialysis patients."
+      },
+      "pearl": "In renal failure avoid morphine, codeine and meperidine; fentanyl is the safest strong opioid.",
+      "highYield": [
+        "Morphine-6-glucuronide (active) and morphine-3-glucuronide (neuroexcitatory) accumulate in renal failure",
+        "Meperidine -> normeperidine -> seizures; also dangerous with monoamine oxidase inhibitors",
+        "Fentanyl and methadone lack renally cleared active metabolites; hydromorphone is a cautious second choice",
+        "Naloxone has a shorter half-life than most opioids, so re-sedation can occur and monitoring must continue",
+        "Multimodal analgesia (acetaminophen, regional blocks, gabapentinoids) lowers opioid needs; avoid NSAIDs when residual renal function matters",
+        "Opioid tolerance does not develop to constipation or miosis"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Morphine and meperidine leave luggage at the kidney; fentanyl travels light",
+        "meaning": "Morphine and meperidine leave active metabolites that only the kidney can clear, so they pile up in renal failure. Fentanyl leaves no active metabolite behind."
+      }
+    },
+    "refs": ["Review: opioid pharmacology, metabolites and multimodal analgesia"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-019",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "complications",
+    "topic": "Postoperative delirium",
+    "difficulty": 1,
+    "tags": ["delirium", "geriatric", "benzodiazepines"],
+    "stem": "An 82-year-old man is on postoperative day 2 after an open sigmoid colectomy for cancer. During the night he becomes agitated, pulls at his intravenous line and does not know where he is; the evening before he was calm and oriented. He lives independently and has no history of dementia or alcohol use. Current medications include lorazepam at bedtime for sleep, diphenhydramine as needed for itching and low-dose hydromorphone. Temperature is 37.2 C (99.0 F), pulse is 88/min, blood pressure is 134/78 mm Hg and oxygen saturation is 96% on room air. He cannot recite the months backward and his attention drifts during the examination. The abdomen is soft, there is no focal neurologic deficit, and glucose, electrolytes, hemoglobin and urinalysis are normal.",
+    "lead": "Which of the following is the most appropriate initial management?",
+    "choices": [
+      { "id": "A", "text": "Stop lorazepam and diphenhydramine and begin reorientation measures" },
+      { "id": "B", "text": "Increase the bedtime dose of lorazepam" },
+      { "id": "C", "text": "Obtain noncontrast computed tomography of the head" },
+      { "id": "D", "text": "Place bilateral wrist restraints" },
+      { "id": "E", "text": "Start scheduled intravenous haloperidol" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests recognition of postoperative delirium and its first-line management: remove precipitating drugs, look for a medical cause and use nonpharmacologic measures.",
+      "correct": "Acute onset, fluctuation, inattention and disorientation define delirium. After hypoxia, infection, metabolic disturbance, urinary retention and uncontrolled pain have been excluded, the first step is to remove the precipitants, and benzodiazepines and anticholinergic drugs such as diphenhydramine are the most common avoidable ones in older patients. Reorientation, glasses and hearing aids, daytime mobilization, a normal sleep-wake cycle, family presence and removal of unnecessary lines and catheters are the core of treatment.",
+      "distractors": {
+        "B": "Benzodiazepines cause and prolong delirium in older patients. They are indicated only when delirium is due to alcohol or benzodiazepine withdrawal.",
+        "C": "Imaging the head is appropriate after a fall, with anticoagulation, or when there is a focal neurologic deficit. With a nonfocal examination and an obvious drug cause it has a very low yield.",
+        "D": "Physical restraints increase agitation, injury and the duration of delirium. They are a last resort for imminent harm when other measures have failed.",
+        "E": "Low-dose haloperidol is reserved for severe agitation that endangers the patient or staff after nonpharmacologic steps, and is given as needed rather than on a schedule. It does not shorten delirium and prolongs the QT interval."
+      },
+      "pearl": "In delirium, take drugs away before adding any: stop benzodiazepines and anticholinergics, treat the cause, reorient.",
+      "highYield": [
+        "Delirium: acute onset, fluctuating course, inattention, plus disorganized thinking or altered level of consciousness",
+        "Search for a cause first: hypoxia, infection (including an anastomotic leak), electrolytes, glucose, urinary retention, pain, alcohol withdrawal",
+        "Drugs to avoid in older adults: benzodiazepines, diphenhydramine and other anticholinergics, meperidine",
+        "Hypoactive delirium (quiet, withdrawn) is common and frequently missed",
+        "Haloperidol in low doses only for dangerous agitation; avoid it in Parkinson disease and with a prolonged QT interval",
+        "Alcohol withdrawal delirium peaks at 48-96 hours and is the one delirium treated with benzodiazepines"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Take away before you add",
+        "meaning": "The treatment of delirium starts with removing things (sedatives, anticholinergics, tethers, darkness by day and noise by night) and only rarely with adding a drug."
+      }
+    },
+    "refs": ["Review: postoperative delirium, risk factors, prevention and treatment"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "ab-infp-020",
+    "step": "absite",
+    "system": "periop",
+    "discipline": "applied-science",
+    "topic": "Cytochrome P450 induction and tacrolimus",
+    "difficulty": 3,
+    "tags": ["cytochrome-p450", "drug-interactions", "tacrolimus"],
+    "stem": "A 52-year-old man received a deceased-donor kidney transplant 8 months ago and has been stable on tacrolimus, mycophenolate mofetil and prednisone, with tacrolimus trough concentrations of 6 to 8 ng/mL. Four weeks ago he began rifampin together with a second agent for a staphylococcal infection of a prosthetic knee. He reports taking every dose of his immunosuppression. Serum creatinine has risen from 1.1 mg/dL (97 micromol/L) to 2.0 mg/dL (177 micromol/L), and the tacrolimus trough is now below 2 ng/mL. A biopsy of the allograft shows acute cellular rejection.",
+    "lead": "Which of the following best explains the change in this patient's tacrolimus concentration?",
+    "choices": [
+      { "id": "A", "text": "Chelation of tacrolimus in the intestinal lumen" },
+      { "id": "B", "text": "Displacement of tacrolimus from plasma proteins" },
+      { "id": "C", "text": "Induction of CYP3A4 in the liver and intestine" },
+      { "id": "D", "text": "Inhibition of CYP3A4 in the liver and intestine" },
+      { "id": "E", "text": "Reduced enterohepatic recirculation of tacrolimus" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests the effect of cytochrome P450 inducers on calcineurin inhibitor levels and the clinical consequence in a transplant recipient.",
+      "correct": "Tacrolimus and cyclosporine are metabolized by CYP3A4 in the intestinal wall and the liver and are pumped back into the gut lumen by P-glycoprotein. Rifampin is the most potent inducer of both, so within days to weeks first-pass and hepatic clearance rise sharply, the trough falls to subtherapeutic levels and rejection follows. The dose must be increased severalfold with close monitoring, or a non-inducing antibiotic chosen, and reduced again when rifampin is stopped.",
+      "distractors": {
+        "A": "Chelation by divalent cations in antacids, iron and calcium reduces absorption of fluoroquinolones, tetracyclines and levothyroxine. It is not how rifampin interacts with tacrolimus.",
+        "B": "Displacement from protein binding causes at most a brief change in free drug that is corrected by increased clearance. It does not produce a sustained fall in whole-blood trough.",
+        "D": "CYP3A4 inhibitors such as azole antifungals, clarithromycin, erythromycin, diltiazem, verapamil, ritonavir and grapefruit juice raise tacrolimus levels and cause nephrotoxicity, tremor and hyperkalemia, the opposite of this picture.",
+        "E": "Interruption of enterohepatic recirculation is the way cyclosporine and some antibiotics lower mycophenolic acid exposure. Tacrolimus does not depend on recirculation."
+      },
+      "pearl": "Rifampin, phenytoin, carbamazepine, phenobarbital and St John's wort lower calcineurin inhibitor levels and can precipitate rejection; azoles and macrolides raise them and cause toxicity.",
+      "highYield": [
+        "CYP3A4 inducers: rifampin, phenytoin, carbamazepine, phenobarbital, St John's wort -> lower tacrolimus, cyclosporine, warfarin effect",
+        "CYP3A4 inhibitors: azoles, clarithromycin and erythromycin, diltiazem and verapamil, protease inhibitors, amiodarone, grapefruit juice",
+        "Induction needs new enzyme synthesis (days to weeks to peak and to wear off); inhibition acts within a day or two",
+        "Tacrolimus toxicity: nephrotoxicity, tremor, hyperkalemia, hyperglycemia, hypomagnesemia",
+        "Metronidazole, fluconazole and trimethoprim-sulfamethoxazole inhibit CYP2C9 and raise the INR on warfarin",
+        "Azithromycin has little effect on CYP3A4 and is the macrolide of choice in transplant recipients"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Rifampin revs the engine; azoles jam the gears",
+        "meaning": "Rifampin speeds up CYP3A4 so tacrolimus levels fall and the graft rejects. Azole antifungals and macrolides block the enzyme so levels rise and the kidney is poisoned."
+      }
+    },
+    "refs": ["Review: cytochrome P450 inducers and inhibitors relevant to surgical patients"],
+    "status": "draft-ai"
+  }
+]
