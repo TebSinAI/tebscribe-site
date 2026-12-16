@@ -148,6 +148,9 @@ test("timed test: start, one answered event per answered question at the end, fi
   assert.equal(r.ok, true);
   const [start] = events(win, "practice_test_start");
   assert.deepEqual({ ...start, page_location: undefined }, { step: "step2ck", mode: "timed", timed: true, question_count: 4, pool: "all", source: "quickstart", page_location: undefined });
+  // practice_start: one per block, step as "1" / "2ck" / "3"
+  assert.deepEqual(events(win, "practice_start").map((p) => [p.step, p.mode, p.timed, p.block]), [["2ck", "timed", true, 1]]);
+  assert.equal(events(win, "practice_complete").length, 0);
   const s = r.session, q = s.qids;
   store.recordAnswer(s.id, q[0], { selected: s.key[q[0]], elapsedMs: 41400, confidence: 3 });
   store.recordAnswer(s.id, q[1], { selected: s.key[q[1]] === "A" ? "B" : "A", elapsedMs: 70000 });
@@ -165,9 +168,11 @@ test("timed test: start, one answered event per answered question at the end, fi
   const [fin] = events(win, "practice_test_finish");
   assert.equal(fin.question_count, 4); assert.equal(fin.answered, 3); assert.equal(fin.unanswered, 1); assert.equal(fin.correct, 2);
   assert.equal(fin.percent_correct, 50); assert.equal(fin.minutes, 3); assert.equal(fin.mode, "timed"); assert.equal(fin.timed, true);
+  assert.deepEqual(events(win, "practice_complete").map((p) => [p.step, p.mode, p.block, p.transport_type]), [["2ck", "timed", 1, "beacon"]]);
   // finishing again sends nothing
   store.finishSession(s.id);
   assert.equal(events(win, "practice_test_finish").length, 1);
+  assert.equal(events(win, "practice_complete").length, 1);
   assertClean(win, [s.id, "secret note", "Choice "]);
 });
 

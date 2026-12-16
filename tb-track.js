@@ -10,24 +10,24 @@
  * RULES
  * - An event is sent only if, at that moment: localStorage "tb_consent" parses to { analytics: true }, Global
  *   Privacy Control is off, Do Not Track is off and window.gtag exists. Nothing is queued before consent.
- * - No typed text ever leaves: form events carry the form's id only. Link text is the page's own static text,
+ * - No typed text ever leaves. Form events are left to GA's Enhanced measurement (form interactions). Link text is the page's own static text,
  *   cut to 60 characters, with anything that looks like an email address replaced. Link URLs are sent as
  *   origin + path (no query string); mailto: and tel: links are sent as "mailto" / "tel" only.
  * - Every handler is wrapped; tracking can never throw into the page.
  *
  * EVENTS (names shared with tebiq.com where it sends the same thing)
- *   click            { link_text, link_url, link_domain, outbound, link_section }   every link click
+ *   link_click       { link_text, link_url, link_domain, outbound, link_section }   every link click
+ *   signup_click     { cta_location, link_url }         a CTA to tebIQ sign-up (v2.tebiq.com/?signup=1, tebiq.com/get-started)
  *   button_click     { button_text, link_section }                                 every <button> click
  *   product_click    { product, link_section, outbound }      a link to a product page, product site or store
  *   app_store_click  { product, store, link_section }         apps.apple.com / play.google.com
  *   app_install_click{ link_section }                         "Get the free USMLE app" (…/IMG/practice/#/install)
  *   contact_click    { method, link_section }                 mailto: / tel:
- *   form_start       { form }                                 first input in a form
- *   form_submit      { form }                                 a form is submitted
  *   scroll_depth     { percent }                              25 / 50 / 75 / 90, once each per page
  *   page_exit        { engaged_seconds, max_scroll }          once, when the page is hidden or left
  * Every event also carries content_group (the part of the site, see group()) and page_location (origin + path).
- * On the 3D pages (/, /3d/, /bellody/) click, scroll_depth and page_exit come from the page's own bundle.
+ * On the 3D pages (/, /3d/, /bellody/) link_click, scroll_depth and page_exit come from the page's own bundle.
+ * "click" itself is left to GA's Enhanced measurement (outbound clicks), so nothing is counted twice.
  * Sections: the nearest [data-track-section], else nav / footer, else the nearest section id, else "content".
  */
 (function (root, factory) {
@@ -81,7 +81,7 @@
   }
   /* what may be sent about a link's address */
   function linkInfo(href, loc) {
-    var out = { url: "", domain: "", outbound: false, kind: "link", path: "", hash: "" };
+    var out = { url: "", domain: "", outbound: false, kind: "link", path: "", hash: "", signup: false };
     href = String(href || "");
     if (/^mailto:/i.test(href)) { out.url = "mailto"; out.kind = "email"; return out; }
     if (/^tel:/i.test(href)) { out.url = "tel"; out.kind = "phone"; return out; }
@@ -93,6 +93,9 @@
     out.path = u.pathname;
     /* keep a short, word-like #anchor (page sections, app routes such as #/install); drop anything else */
     out.hash = /^#\/?[A-Za-z][A-Za-z_\-\/]{0,40}$/.test(u.hash) ? u.hash : "";
+    /* a tebIQ sign-up CTA: v2.tebiq.com/?signup=1 (any path), or tebiq.com/get-started */
+    out.signup = (out.domain === "v2.tebiq.com" && u.searchParams.get("signup") === "1") ||
+      (out.domain === "tebiq.com" && /^\/get-started\/?$/.test(u.pathname));
     out.url = clean(u.origin + u.pathname + out.hash, 100);
     return out;
   }
@@ -116,22 +119,16 @@
     var id = sec && sec.id ? clean(sec.id, 40) : "";
     return /^[A-Za-z][A-Za-z0-9_\-]*$/.test(id) ? id : "content";
   }
-  function formName(f) {
-    var n = f && (f.getAttribute("data-track-form") || f.id || f.getAttribute("name") || f.getAttribute("data-placement")) || "form";
-    n = clean(n, 40);
-    return /^[A-Za-z][A-Za-z0-9_\-]*$/.test(n) ? n : "form";
-  }
-
   function start(win) {
     var doc = win && win.document;
     if (!doc || !doc.addEventListener || win.__tbTrack) return null;
     win.__tbTrack = true;
-    var here = group(win.location.pathname), sent = {}, started = {}, maxScroll = 0, exited = false;
+    var here = group(win.location.pathname), sent = {}, maxScroll = 0, exited = false;
     var visibleAt = doc.visibilityState === "hidden" ? 0 : Date.now(), engaged = 0;
 
     /* The 3D pages (/, /3d/, /bellody/) already send click, scroll_depth and page_exit from their own bundle
        (window.tqTrack). There this file adds only the named events, so nothing is counted twice. */
-    var BASE = { click: 1, scroll_depth: 1, page_exit: 1 };
+    var BASE = { link_click: 1, scroll_depth: 1, page_exit: 1 };
     function send(name, params, beacon) {
       try {
         if (BASE[name] && typeof win.tqTrack === "function") return false;
@@ -151,7 +148,8 @@
           var info = linkInfo(a.getAttribute("href"), win.location);
           if (!info) return;
           var sec = section(a), text = clean(a.getAttribute("aria-label") || a.textContent, 60);
-          send("click", { link_text: text, link_url: info.url, link_domain: info.domain, outbound: info.outbound, link_section: sec }, true);
+          send("link_click", { link_text: text, link_url: info.url, link_domain: info.domain, outbound: info.outbound, link_section: sec }, true);
+          if (info.signup) send("signup_click", { cta_location: sec, link_url: info.url }, true);
           if (info.kind !== "link") { send("contact_click", { method: info.kind, link_section: sec }, true); return; }
           var prod = clean(a.getAttribute("data-product") || "", 30) || product(info.domain, info.path, here);
           if (info.domain === "apps.apple.com" || info.domain === "play.google.com")
@@ -162,17 +160,6 @@
           send("button_click", { button_text: clean(b.getAttribute("aria-label") || b.textContent, 60), link_section: section(b) });
         }
       } catch (e) {}
-    }, true);
-
-    doc.addEventListener("input", function (ev) {
-      try {
-        var f = closest(ev.target, "form"); if (!f) return;
-        var n = formName(f); if (started[n]) return;
-        started[n] = true; send("form_start", { form: n });
-      } catch (e) {}
-    }, true);
-    doc.addEventListener("submit", function (ev) {
-      try { send("form_submit", { form: formName(ev.target) }, true); } catch (e) {}
     }, true);
 
     function onScroll() {
