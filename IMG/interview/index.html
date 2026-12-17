@@ -186,7 +186,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
   // Paste a Stripe payment link here to send people straight to checkout (pay first, then pick a time).
   // While empty, the form opens a pre-filled email request (request, we email times and a checkout link, pay to confirm).
   // The thanks page (/IMG/interview/thanks/, Stripe's after-payment page) fits both orders.
-  var BOOK_URL = "";
+  var BOOK_URL = "https://buy.stripe.com/14AcN5aGt5dPbo0fhEebu01";
   var $ = function (id) { return document.getElementById(id); };
   var form = $("ivform"), msg = $("msg"), fb = $("fallback"), fbText = $("fb-text");
   function v(id) { return $(id).value.trim(); }
@@ -248,7 +248,14 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--fg2);font-s
     msg.className = "msg";
     if (typeof window.gtag === "function") window.gtag("event", "generate_lead", { form: "img_interview", value: 149, currency: "USD" });
     // Stripe payment links accept ?prefilled_email= so the checkout starts with the address typed here.
-    if (BOOK_URL) { location.href = BOOK_URL + (BOOK_URL.indexOf("?") < 0 ? "?" : "&") + "prefilled_email=" + encodeURIComponent(v("email")); return; }
+    if (BOOK_URL) {
+      // Stripe only receives the email, so the rest of the form waits in this browser for the thanks page to send on.
+      try {
+        localStorage.setItem("tb_iv_request", JSON.stringify({ name: v("name"), email: v("email"), tz: v("tz"), spec: v("spec"), stage: v("stage"), worry: v("worry") }));
+      } catch (err) {}
+      location.href = BOOK_URL + (BOOK_URL.indexOf("?") < 0 ? "?" : "&") + "prefilled_email=" + encodeURIComponent(v("email"));
+      return;
+    }
     var body = "Mock residency interview request ($149)\n\nName: " + v("name") + "\nEmail: " + v("email") +
       "\nCountry and time zone: " + v("tz") + "\nSpecialty: " + v("spec") + "\nStage: " + v("stage") +
       "\nWhat worries me most: " + (v("worry") || "-") + "\nRecording consent: yes\n";
