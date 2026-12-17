@@ -447,6 +447,8 @@
     var save1 = T.grow ? T.grow.saveCard() : null, inst1 = T.grow ? T.grow.installCard() : null;
     if (save1) rail.appendChild(save1);
     if (inst1) rail.appendChild(inst1);
+    var next1 = T.signup && typeof T.signup.nextCard === "function" ? T.signup.nextCard("home") : null;
+    if (next1) rail.appendChild(next1);
 
     /* how do you want to practice? (the five ways in) + quick starts, both for the exam chosen here */
     var waysEl = h("div"), quickBox = h("div"), quick = h("section.tbq-stack", null, h("h2.tbq-h2", null, "Quick start"));

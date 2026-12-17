@@ -206,6 +206,23 @@
     return c;
   }
 
-  T.signup = { form: form, homeCard: homeCard, settingsBlock: settingsBlock, academyCard: academyCard,
+  /* Home: "Getting close to residency?" next-step links (interview practice, note-writing early access, tebIQ).
+   * Each click sends practice_academy_click { link, placement } (no personal data). */
+  function nextCard(placement) {
+    var id = "tbqs-n" + (++uid);
+    function go(text, href, link, sub) {
+      var a = h("a", { href: href }, text);
+      a.addEventListener("click", function () { track("practice_academy_click", { link: link, placement: placement || "home" }); });
+      return h("li", null, h("strong", null, a), h("br"), h("span.tbq-small.tbq-muted", null, sub));
+    }
+    return h("section.tbq-card.tbq-card--flat.tbq-stack--sm.tbqs-next", { "aria-labelledby": id, "data-tbqs": "next" },
+      h("h2.tbq-card__title#" + id, null, "Getting close to residency?"),
+      h("ul.tbq-stack--sm", { style: { listStyle: "none", padding: "0", margin: "0" } },
+        go("Getting ready for interviews?", "/IMG/interview/", "interview", "Live 20-minute mock residency interview with Dr. C. Rated, recorded and analyzed. $149."),
+        go("Getting ready for residency?", SPOTS, "spots", "Practice writing clinical notes the way U.S. programs expect. tebIQ Academy early access, free."),
+        go("See how U.S. notes are built", "/apps/tebiq.html", "tebiq", "tebIQ, the AI medical scribe Dr. C built for his emergency shifts.")));
+  }
+
+  T.signup = { form: form, nextCard: nextCard, homeCard: homeCard, settingsBlock: settingsBlock, academyCard: academyCard,
     ENDPOINT: ENDPOINT, DISCLOSURE: DISCLOSURE, validEmail: validEmail, requestBody: requestBody, outcome: outcome, MSG: MSG };
 })(typeof window !== "undefined" ? window : null);
