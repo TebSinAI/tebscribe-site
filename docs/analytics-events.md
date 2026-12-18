@@ -39,7 +39,7 @@ Control or Do Not Track on.
 | `link_click` | any link is clicked | `link_text`, `link_url`, `link_domain`, `outbound`, `link_section` |
 | `button_click` | any button is clicked (not the cookie banner's) | `button_text`, `link_section` |
 | `product_click` | a link leads to a product page, product site or store | `product`, `link_section`, `outbound` |
-| `app_store_click` | a link to the App Store or Google Play | `product`, `store` (`apple` / `google`), `link_section` |
+| `ai_referral` | the visit came from ChatGPT, Claude, Perplexity, Gemini or Copilot (referrer host or `utm_source`); once per page load, after analytics consent | `ai_source` (chatgpt.com, claude.ai, perplexity, gemini, copilot) || `app_store_click` | a link to the App Store or Google Play | `product`, `store` (`apple` / `google`), `link_section` |
 | `app_install_click` | "Get the free USMLE app" (`/IMG/practice/#/install`) | `link_section` |
 | `contact_click` | an email or phone link | `method` (`email` / `phone`), `link_section` |
 | `scroll_depth` | the visitor passes 25, 50, 75, 90% of the page (once each) | `percent` |

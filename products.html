@@ -34,7 +34,7 @@
      no analytics trackers" promise. See index.html for the full note. -->
 <script defer src="/tb-beacon.js" data-property="tebscribe"></script>
 <script defer src="/tb-track.js?v=1"></script>
-<script defer src="/tb-consent.js?v=3" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-consent.js?v=5" data-ga="G-1XZK7XBL67"></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -162,6 +162,7 @@ footer nav a:hover{color:var(--fg)}
 .fine{color:var(--fg-3);font-size:13px;max-width:820px}
 </style>
 <script src="/tb-nav.js?v=2"></script>
+<link rel="stylesheet" href="/tb-family.css?v=1" />
 </head>
 <body>
 
@@ -361,6 +362,15 @@ footer nav a:hover{color:var(--fg)}
     </nav>
     <div class="fine">© 2026 TebScribe LLC. tebIQ is a clinical documentation tool used by licensed clinicians; it does not provide medical advice, diagnosis, or treatment. tebChart organizes health information and does not provide medical advice. Apple, iPhone, Apple Watch, and the Apple logo are trademarks of Apple Inc.</div>
   </div>
+<div class="tb-family" data-tb-family>
+  <h2>The TebScribe family</h2>
+  <ul>
+    <li><a href="https://tebiq.com/?utm_source=tebscribe&amp;utm_medium=footer&amp;utm_campaign=family&amp;utm_content=tebiq" target="_blank" rel="noopener">tebIQ</a><span>AI scribe for clinicians</span></li>
+    <li><a href="https://tebdictate.com/?utm_source=tebscribe&amp;utm_medium=footer&amp;utm_campaign=family&amp;utm_content=tebdictate" target="_blank" rel="noopener">tebDictate</a><span>Free voice dictation</span></li>
+    <li><a href="https://tebchart.com/?utm_source=tebscribe&amp;utm_medium=footer&amp;utm_campaign=family&amp;utm_content=tebchart" target="_blank" rel="noopener">tebChart</a><span>Discharge instructions and health-records app for patients</span></li>
+    <li><a href="https://tebscribe.com/">TebScribe</a><span>The company, founded by an ER physician</span></li>
+  </ul>
+</div>
 </footer>
 
 <!-- ===================== STRUCTURED DATA =====================
@@ -377,6 +387,7 @@ footer nav a:hover{color:var(--fg)}
       "@type": "Organization",
       "@id": "https://tebscribe.com/#org",
       "name": "TebScribe LLC",
+      "logo": {"@type": "ImageObject", "url": "https://tebscribe.com/assets/logo.svg", "width": 512, "height": 512},
       "alternateName": "TebScribe",
       "url": "https://tebscribe.com",
       "description": "TebScribe LLC is a New York limited liability company founded by a practicing emergency medicine physician. It builds tebIQ (an AI clinical scribe), tebChart (a private health-records app for patients), and tebDictate (free QR-paired dictation).",

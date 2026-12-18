@@ -58,6 +58,7 @@
    "@type": "Organization",
    "@id": "https://tebscribe.com/#org",
    "name": "TebScribe LLC",
+   "logo": {"@type": "ImageObject", "url": "https://tebscribe.com/assets/logo.svg", "width": 512, "height": 512},
    "url": "https://tebscribe.com"
   },
   {
@@ -77,7 +78,7 @@
 <!-- Site analytics, same as every tebscribe.com page: GA4 + the first-party beacon (founder ruling
      2026-09-29: the websites get tracking; the apps do not). three.js is bundled locally (bellody-3d.js). -->
 <script defer src="/tb-track.js?v=1"></script>
-<script defer src="/tb-consent.js?v=3" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-consent.js?v=5" data-ga="G-1XZK7XBL67"></script>
 <style>
 html.j3d-on .bgwrap{display:none}
 html.j3d-on header.top{position:fixed;left:0;right:0;top:0;max-width:none;padding:18px 24px 12px;z-index:4;background:linear-gradient(#06070C 60%,transparent)}
@@ -113,6 +114,7 @@ html:not(.j3d-on) .j3d-block .app{justify-content:flex-start}
 [data-j3d-main][dir=rtl] .j3d-block ul,[data-j3d-main][dir=rtl] .j3d-block ol{text-align:right}
 </style>
 <script src="/tb-nav.js?v=2"></script>
+<link rel="stylesheet" href="/tb-family.css?v=1" />
 </head>
 <body>
 <div class="bgwrap"><div class="aurora a1"></div><div class="aurora a2"></div></div>
@@ -214,6 +216,15 @@ html:not(.j3d-on) .j3d-block .app{justify-content:flex-start}
   <a href="/bellody/privacy/">Privacy</a>
   <a href="/bellody/support/">Support</a>
   <a href="#" data-tb-consent-open>Your Privacy Choices</a>
+<div class="tb-family" data-tb-family>
+  <h2>The TebScribe family</h2>
+  <ul>
+    <li><a href="https://tebiq.com/?utm_source=tebscribe&amp;utm_medium=footer&amp;utm_campaign=family&amp;utm_content=tebiq" target="_blank" rel="noopener">tebIQ</a><span>AI scribe for clinicians</span></li>
+    <li><a href="https://tebdictate.com/?utm_source=tebscribe&amp;utm_medium=footer&amp;utm_campaign=family&amp;utm_content=tebdictate" target="_blank" rel="noopener">tebDictate</a><span>Free voice dictation</span></li>
+    <li><a href="https://tebchart.com/?utm_source=tebscribe&amp;utm_medium=footer&amp;utm_campaign=family&amp;utm_content=tebchart" target="_blank" rel="noopener">tebChart</a><span>Discharge instructions and health-records app for patients</span></li>
+    <li><a href="https://tebscribe.com/">TebScribe</a><span>The company, founded by an ER physician</span></li>
+  </ul>
+</div>
 </footer>
 <script defer src="/tb-beacon.js" data-property="tebscribe"></script>
 <script src="/bellody/i18n-bellody.js?v=d0bec586"></script>

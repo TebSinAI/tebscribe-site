@@ -90,6 +90,29 @@
     // ?ga_debug=1 on any page: this visit shows in GA's Admin > DebugView (for checking events; nothing else changes)
     try { if (/[?&]ga_debug=1(&|$)/.test(location.search)) cfg.debug_mode = true; } catch (e) {}
     gtag("config", GA, cfg);
+    aiReferral();
+  }
+
+  // One ai_referral event per page load when the visit came from an AI assistant, so GA can report AI-search traffic.
+  // Sends only the matched source name (never a URL, query string or referrer path). Runs only after analytics consent.
+  var AI_HOSTS = { "chatgpt.com": "chatgpt.com", "chat.openai.com": "chatgpt.com", "claude.ai": "claude.ai",
+    "perplexity.ai": "perplexity", "gemini.google.com": "gemini", "copilot.microsoft.com": "copilot" };
+  var AI_UTM = { "chatgpt.com": "chatgpt.com", "chatgpt": "chatgpt.com", "openai": "chatgpt.com", "claude": "claude.ai", "claude.ai": "claude.ai",
+    "perplexity": "perplexity", "perplexity.ai": "perplexity", "gemini": "gemini", "copilot": "copilot" };
+  function aiSource() {
+    try {
+      var h = new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, "");
+      if (AI_HOSTS[h]) return AI_HOSTS[h];
+    } catch (e) {}
+    try {
+      var u = (new URLSearchParams(location.search).get("utm_source") || "").toLowerCase();
+      if (AI_UTM[u]) return AI_UTM[u];
+    } catch (e) {}
+    return "";
+  }
+  function aiReferral() {
+    var src = aiSource();
+    if (src) gtag("event", "ai_referral", { ai_source: src });
   }
 
   var banner = null, opener = null;
