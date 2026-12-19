@@ -1,0 +1,1931 @@
+{
+  "passages": [
+    {
+      "id": "mp-cp-001",
+      "section": "cp",
+      "subject": "general-chemistry",
+      "title": "Zinc-copper galvanic cell and the Nernst equation",
+      "paragraphs": [
+        "A galvanic (voltaic) cell converts the free energy of a spontaneous redox reaction into electrical work. In the zinc-copper cell, a zinc strip dips into a solution of Zn2+ and a copper strip dips into a solution of Cu2+. The two half-cells are joined by an external wire and by a salt bridge. At 25 deg C, the standard reduction potential is +0.34 V for Cu2+ + 2e- -> Cu and -0.76 V for Zn2+ + 2e- -> Zn.",
+        "In a general chemistry teaching lab, a student built cells from pairs of 50 mL beakers. Each metal strip was sanded and rinsed with deionized water before use. Solutions of Zn(NO3)2 and Cu(NO3)2 were prepared by serial dilution of 1.0 M stock solutions. The half-cells were connected by a U-tube salt bridge filled with KNO3 in agar, and the cell voltage was read with a high-impedance digital voltmeter once the reading had been stable for 30 seconds. All trials were run at 25 deg C.",
+        "The student compared each reading with the value predicted by the Nernst equation, E = E° - (0.0592 V/n) log Q, where Q = [Zn2+]/[Cu2+] for the overall reaction Zn(s) + Cu2+(aq) -> Zn2+(aq) + Cu(s). The results are shown in Table 1.",
+        "In a separate demonstration, the student lifted the salt bridge out of the beakers during Trial 1. The voltmeter reading fell to 0.00 V within a few seconds and recovered when the bridge was replaced. After a cell had been run for two hours with a 10 ohm resistor connected across its terminals, the zinc strip had lost mass, the copper strip had gained mass, and the blue color of the copper solution had faded slightly.",
+        "The student attributed the small differences of about 0.01 V between measured and predicted values to the use of concentrations rather than activities in the Nernst equation and to a small junction potential at the ends of the salt bridge."
+      ],
+      "figure": {
+        "caption": "Table 1 Predicted and measured cell voltages at 25 deg C",
+        "headers": [
+          "Trial",
+          "[Zn2+] (M)",
+          "[Cu2+] (M)",
+          "Predicted E (V)",
+          "Measured E (V)"
+        ],
+        "rows": [
+          [
+            "1",
+            "1.0",
+            "1.0",
+            "1.10",
+            "1.09"
+          ],
+          [
+            "2",
+            "0.010",
+            "1.0",
+            "1.16",
+            "1.15"
+          ],
+          [
+            "3",
+            "1.0",
+            "0.010",
+            "1.04",
+            "1.03"
+          ],
+          [
+            "4",
+            "1.0",
+            "0.0010",
+            "1.01",
+            "1.00"
+          ],
+          [
+            "5",
+            "0.10",
+            "0.10",
+            "1.10",
+            "1.09"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "A student measures zinc-copper cell voltages at several ion concentrations and finds they closely follow the Nernst equation.",
+        "paragraphs": [
+          "P1: Background on galvanic cells; standard reduction potentials for Cu2+/Cu and Zn2+/Zn.",
+          "P2: Methods: electrode preparation, serial dilutions, KNO3 salt bridge, high-impedance voltmeter, 25 deg C.",
+          "P3: The Nernst equation and reaction quotient used for predictions; points to Table 1.",
+          "P4: Removing the salt bridge drops voltage to zero; extended operation dissolves Zn and plates Cu.",
+          "P5: Explains the small gap between measured and predicted values (activities, junction potential)."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-cp-002",
+      "section": "cp",
+      "subject": "physics",
+      "title": "Bench model of blood flow: continuity and Poiseuille's law",
+      "paragraphs": [
+        "Blood flow through vessels is governed in part by conservation of mass and in part by viscous resistance. For an incompressible fluid, the volume flow rate Q = Av is the same at every cross-section of an unbranched tube (the continuity equation). For steady laminar flow of a Newtonian fluid through a long rigid tube, Poiseuille's law gives Q = πΔP r^4/(8ηL), where ΔP is the pressure difference between the ends of the tube, r is its inner radius, η is the fluid viscosity, and L is the tube length.",
+        "Experiment 1: Biomedical engineers built a bench model in which a blood-analog fluid (density 1050 kg/m^3, viscosity 4.0 mPa·s) was driven from a constant-head reservoir through rigid glass tubes. ΔP was set by the height of the reservoir and checked with pressure transducers at the inlet and outlet of each tube. Flow rate was found by timing the collection of 100 mL of fluid. To test the effect of viscosity, a second fluid with a viscosity of 8.0 mPa·s was made by adding glycerol. Each condition was run three times, and the means are given in Table 1. Reynolds numbers remained below 1500 in every trial, indicating laminar flow.",
+        "Experiment 2: To model an arterial stenosis, a tube with a radius of 2.0 mm was fitted with a short, smooth segment narrowed to a radius of 1.0 mm. Pressure taps placed upstream of, within, and downstream of the narrowing showed that the static pressure inside the narrowed segment was lower than the upstream pressure. Downstream of the segment, the pressure rose again but did not fully return to the upstream value.",
+        "The authors noted that the model differs from the human circulation, in which arteries are elastic, flow is pulsatile, and blood is a suspension of cells whose apparent viscosity depends on vessel diameter and shear rate. Even so, they argued, the steep dependence of flow on radius explains why small changes in arteriolar diameter are the main way the body adjusts blood flow to individual tissues."
+      ],
+      "figure": {
+        "caption": "Table 1 Mean flow rate through rigid tubes under different conditions (Experiment 1)",
+        "headers": [
+          "Trial",
+          "Radius (mm)",
+          "Length (cm)",
+          "ΔP (kPa)",
+          "Viscosity (mPa·s)",
+          "Mean flow rate (mL/s)"
+        ],
+        "rows": [
+          [
+            "1",
+            "2.0",
+            "10",
+            "0.50",
+            "4.0",
+            "7.8"
+          ],
+          [
+            "2",
+            "1.0",
+            "10",
+            "0.50",
+            "4.0",
+            "0.49"
+          ],
+          [
+            "3",
+            "2.0",
+            "20",
+            "0.50",
+            "4.0",
+            "3.9"
+          ],
+          [
+            "4",
+            "2.0",
+            "10",
+            "1.00",
+            "4.0",
+            "15.6"
+          ],
+          [
+            "5",
+            "2.0",
+            "10",
+            "0.50",
+            "8.0",
+            "3.9"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "A rigid-tube bench model confirms the continuity equation and Poiseuille's law, showing that flow depends most steeply on vessel radius.",
+        "paragraphs": [
+          "P1: States the continuity equation and Poiseuille's law with their variables.",
+          "P2: Experiment 1 methods: constant-head reservoir, rigid tubes, two viscosities, laminar flow; data in Table 1.",
+          "P3: Experiment 2: a narrowed segment shows lower static pressure inside and incomplete pressure recovery downstream.",
+          "P4: Limitations of the model (elastic vessels, pulsatile flow, non-Newtonian blood) and the physiological relevance of radius."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-cp-003",
+      "section": "cp",
+      "subject": "biochemistry",
+      "title": "Competitive inhibition of trypsin by an arginine mimic",
+      "paragraphs": [
+        "Trypsin is a serine protease made by the pancreas as the inactive zymogen trypsinogen and activated in the small intestine. It cleaves peptide bonds on the carboxyl side of lysine and arginine residues. Its activity can be followed with small synthetic substrates, such as arginine amides that release p-nitroaniline, a yellow product that absorbs light at 405 nm.",
+        "Researchers studied the inhibition of bovine trypsin by compound R, a synthetic molecule carrying a positively charged amidine group that resembles the side chain of arginine. They hypothesized that compound R binds in the enzyme's substrate specificity pocket and therefore competes with the substrate.",
+        "Assays were run at 25 deg C in pH 8.0 buffer containing CaCl2. The enzyme concentration was fixed at 10 nM, and the substrate concentration ranged from 0.25 mM to 4.0 mM, either without inhibitor or with 20 µM compound R. Each reaction was started by adding enzyme, and absorbance at 405 nm was recorded every 5 seconds for 60 seconds. The initial rate (v0) was taken from the slope of the linear part of each trace and converted to a concentration change with the Beer-Lambert law. For every substrate concentration, a matching blank containing no enzyme was run, and its slope was subtracted.",
+        "The results are shown in Table 1. Double-reciprocal (Lineweaver-Burk) plots of 1/v0 versus 1/[S] were linear for both conditions. Both lines crossed the y-axis at 0.10 min/µM, whereas the x-intercept moved from -2.0 mM^-1 without inhibitor to -0.67 mM^-1 with compound R.",
+        "The researchers concluded that compound R is a competitive inhibitor. For a competitive inhibitor, the apparent Michaelis constant is given by Km,app = Km(1 + [I]/Ki), where [I] is the inhibitor concentration and Ki is the dissociation constant of the enzyme-inhibitor complex."
+      ],
+      "figure": {
+        "caption": "Table 1 Initial rate of p-nitroaniline release (v0, µM/min) at each substrate concentration",
+        "headers": [
+          "[S] (mM)",
+          "v0, no inhibitor",
+          "v0, 20 µM compound R"
+        ],
+        "rows": [
+          [
+            "0.25",
+            "3.3",
+            "1.4"
+          ],
+          [
+            "0.50",
+            "5.0",
+            "2.5"
+          ],
+          [
+            "1.0",
+            "6.7",
+            "4.0"
+          ],
+          [
+            "2.0",
+            "8.0",
+            "5.7"
+          ],
+          [
+            "4.0",
+            "8.9",
+            "7.3"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Kinetic data and Lineweaver-Burk plots show that an arginine-like compound competitively inhibits trypsin, raising apparent Km without changing Vmax.",
+        "paragraphs": [
+          "P1: Background on trypsin: zymogen activation, cleavage specificity, and a colorimetric substrate read at 405 nm.",
+          "P2: Introduces compound R as an arginine mimic and the hypothesis that it competes with substrate.",
+          "P3: Assay methods: fixed enzyme, range of substrate, initial rates over 60 s, no-enzyme blanks subtracted.",
+          "P4: Results: Table 1 and Lineweaver-Burk intercepts (same y-intercept, shifted x-intercept).",
+          "P5: Conclusion of competitive inhibition and the equation for apparent Km."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-cp-004",
+      "section": "cp",
+      "subject": "organic-chemistry",
+      "title": "Acid-base extraction of a three-component mixture with TLC check",
+      "paragraphs": [
+        "Acid-base extraction separates organic compounds by converting acidic or basic compounds into ionic salts that dissolve in water rather than in an organic solvent. In this experiment, benzoic acid (pKa 4.2) can be deprotonated by aqueous base; 4-chloroaniline, a weak base whose conjugate acid has a pKa of about 4.0, can be protonated by aqueous acid; and naphthalene has no acidic or basic group.",
+        "In a teaching lab, students dissolved 3.00 g of a mixture containing 1.00 g of each compound in 50 mL of diethyl ether (density 0.71 g/mL) in a separatory funnel. They shook the ether solution with one 20 mL portion of 1 M HCl, drained the aqueous layer, and saved it as extract 1. They then shook the ether layer with two 20 mL portions of 1 M NaOH and combined these aqueous layers as extract 2. The remaining ether layer was washed with saturated NaCl, dried over anhydrous MgSO4, filtered, and evaporated to leave crude naphthalene.",
+        "Extract 1 was made strongly basic with 6 M NaOH, and the 4-chloroaniline that separated as a solid was collected by vacuum filtration. Extract 2 was cooled in ice and acidified with 6 M HCl to about pH 2, and the white solid that formed was collected by vacuum filtration. After drying, the students recovered 0.85 g of benzoic acid, 0.78 g of 4-chloroaniline, and 0.97 g of naphthalene.",
+        "To check purity, the students ran thin-layer chromatography (TLC) on silica gel plates developed with 4:1 hexane/ethyl acetate and viewed under 254 nm ultraviolet light. They spotted the crude mixture, each recovered product, and an authentic standard of each compound. The Rf values are given in Table 1.",
+        "The crude mixture showed three spots. The recovered benzoic acid and 4-chloroaniline each showed a single spot matching its standard, whereas the recovered naphthalene showed a strong spot and a faint second spot."
+      ],
+      "figure": {
+        "caption": "Table 1 TLC results on silica gel (4:1 hexane/ethyl acetate)",
+        "headers": [
+          "Sample",
+          "Rf value(s) observed"
+        ],
+        "rows": [
+          [
+            "Naphthalene standard",
+            "0.82"
+          ],
+          [
+            "4-Chloroaniline standard",
+            "0.38"
+          ],
+          [
+            "Benzoic acid standard",
+            "0.21"
+          ],
+          [
+            "Crude mixture",
+            "0.82, 0.38, 0.21"
+          ],
+          [
+            "Recovered naphthalene",
+            "0.82 (strong), 0.38 (faint)"
+          ],
+          [
+            "Recovered 4-chloroaniline",
+            "0.38"
+          ],
+          [
+            "Recovered benzoic acid",
+            "0.21"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Students separate benzoic acid, 4-chloroaniline and naphthalene by acid-base extraction and use TLC to judge the purity of each recovered product.",
+        "paragraphs": [
+          "P1: Principle of acid-base extraction and the acid-base properties of the three compounds.",
+          "P2: Procedure: ether solution extracted once with HCl (extract 1), twice with NaOH (extract 2); naphthalene left in ether.",
+          "P3: Recovery of the amine by basifying extract 1 and of benzoic acid by acidifying extract 2; recovered masses.",
+          "P4: TLC conditions (silica, 4:1 hexane/ethyl acetate, UV) and samples spotted; Rf values in Table 1.",
+          "P5: TLC observations: two products are pure, the naphthalene shows a faint extra spot."
+        ]
+      },
+      "status": "draft-ai"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mc-cp-001",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-001",
+      "topic": "Galvanic cells: anode, cathode and electron flow",
+      "difficulty": 1,
+      "tags": [
+        "cc-4c",
+        "electrochemistry",
+        "galvanic-cell"
+      ],
+      "lead": "Which statement correctly describes the cell in Trial 1 while it is producing current?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Zinc is the cathode, and electrons flow through the wire from zinc to copper."
+        },
+        {
+          "id": "B",
+          "text": "Zinc is the anode, and electrons flow through the wire from zinc to copper."
+        },
+        {
+          "id": "C",
+          "text": "Copper is the anode, and electrons flow through the wire from copper to zinc."
+        },
+        {
+          "id": "D",
+          "text": "Zinc is the anode, and electrons flow through the wire from copper to zinc."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        1,
+        4
+      ],
+      "explanation": {
+        "summary": "Identify the anode and cathode of a galvanic cell from reduction potentials and observations, and state the direction of electron flow.",
+        "correct": "Cu2+/Cu has the higher reduction potential (+0.34 V versus -0.76 V), so Cu2+ is reduced at the copper electrode (cathode) and zinc is oxidized at the zinc electrode (anode). Paragraph 4 agrees: the zinc strip lost mass (Zn -> Zn2+ + 2e-) and copper plated out (Cu2+ + 2e- -> Cu). Electrons released at the anode travel through the external wire to the cathode, so they flow from zinc to copper.",
+        "distractors": {
+          "A": "Oxidation happens at the anode. Zinc is oxidized (it loses mass), so zinc is the anode, not the cathode.",
+          "C": "Copper gains mass because Cu2+ is reduced on it, which makes copper the cathode; electrons flow toward copper, not away from it.",
+          "D": "Zinc is correctly named as the anode, but electrons leave the anode, so they flow from zinc to copper, not from copper to zinc."
+        },
+        "pearl": "In any electrochemical cell, oxidation occurs at the anode, reduction at the cathode, and electrons travel through the wire from anode to cathode.",
+        "highYield": [
+          "Anode = oxidation; cathode = reduction, in both galvanic and electrolytic cells.",
+          "In a galvanic cell the anode is negative and the cathode is positive; in an electrolytic cell the signs are reversed.",
+          "The half-reaction with the more positive reduction potential runs as the reduction (cathode).",
+          "Electrons flow through the wire from anode to cathode; ions carry charge through the solution and salt bridge.",
+          "The anode metal dissolves (loses mass); metal ions plate onto the cathode (gains mass)."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "classic",
+          "text": "AN OX and a RED CAT",
+          "meaning": "ANode = OXidation and REDuction = CAThode. Electrons are made at the anode and run through the wire to the cathode."
+        }
+      },
+      "refs": [
+        "Electrochemistry: galvanic cells, electrodes and electron flow"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-002",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-001",
+      "topic": "Cell potential and Gibbs free energy",
+      "difficulty": 2,
+      "tags": [
+        "cc-4c",
+        "electrochemistry",
+        "gibbs-free-energy"
+      ],
+      "stem": "The Faraday constant is approximately 96,500 C per mole of electrons.",
+      "lead": "What is the standard Gibbs free energy change for the overall cell reaction?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "+212 kJ/mol"
+        },
+        {
+          "id": "B",
+          "text": "-106 kJ/mol"
+        },
+        {
+          "id": "C",
+          "text": "-212 kJ/mol"
+        },
+        {
+          "id": "D",
+          "text": "-2.1 kJ/mol"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        1,
+        3
+      ],
+      "explanation": {
+        "summary": "Convert a standard cell potential into a standard Gibbs free energy change using ΔG° = -nFE°.",
+        "correct": "E°cell = E°cathode - E°anode = 0.34 V - (-0.76 V) = 1.10 V. Two electrons are transferred per Zn oxidized, so n = 2. ΔG° = -nFE° = -(2)(96,500 C/mol)(1.10 V) ≈ -212,000 J/mol ≈ -212 kJ/mol. The negative sign matches a spontaneous reaction, as expected for a galvanic cell with positive E°.",
+        "distractors": {
+          "A": "This has the right magnitude but the wrong sign. A positive E° gives a negative ΔG°, because the reaction is spontaneous.",
+          "B": "This uses n = 1. Both half-reactions involve two electrons (Zn -> Zn2+ + 2e-), so n = 2 and the magnitude doubles.",
+          "D": "This value comes from dropping a factor of 100 in the arithmetic; 2 x 96,500 x 1.10 is about 212,000 J, which is 212 kJ."
+        },
+        "pearl": "A positive cell potential always means a negative ΔG and a spontaneous cell reaction; n is the number of electrons transferred in the balanced equation.",
+        "highYield": [
+          "ΔG° = -nFE°cell; F ≈ 96,500 C/mol e-; 1 J = 1 C x 1 V.",
+          "E°cell = E°cathode - E°anode, using reduction potentials for both; never multiply E° by stoichiometric coefficients.",
+          "Galvanic cell: E > 0, ΔG < 0. Electrolytic cell: E < 0, ΔG > 0 (needs an external source).",
+          "ΔG° = -RT ln K, so E° > 0 also means K > 1.",
+          "At equilibrium E = 0 and ΔG = 0 (a dead battery)."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Positive E, negative G: the cell runs free.",
+          "meaning": "Because ΔG = -nFE, the signs of E and ΔG are always opposite. A cell with a positive potential releases free energy and runs on its own."
+        }
+      },
+      "refs": [
+        "Electrochemistry: cell potential, ΔG = -nFE and the equilibrium constant"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-003",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-001",
+      "topic": "Nernst equation: slope per tenfold change",
+      "difficulty": 2,
+      "tags": [
+        "cc-4c",
+        "electrochemistry",
+        "nernst-equation"
+      ],
+      "stem": "Between Trials 3 and 4, [Cu2+] was lowered tenfold and the measured voltage fell by 0.03 V.",
+      "lead": "This change is most consistent with which conclusion?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Two electrons are transferred for each zinc atom that is oxidized."
+        },
+        {
+          "id": "B",
+          "text": "One electron is transferred for each zinc atom that is oxidized."
+        },
+        {
+          "id": "C",
+          "text": "The cell voltage does not depend on the concentration of Cu2+."
+        },
+        {
+          "id": "D",
+          "text": "The cell in Trial 4 has reached chemical equilibrium."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Use the Nernst equation to relate the size of a voltage change per tenfold change in concentration to the number of electrons transferred.",
+        "correct": "At 25 deg C, E = E° - (0.0592/n) log Q. Lowering [Cu2+] tenfold raises Q = [Zn2+]/[Cu2+] tenfold, so log Q rises by 1 and E falls by 0.0592/n volts. The observed drop of 0.03 V equals 0.0592/2, so n = 2. This matches the half-reactions, each of which involves two electrons.",
+        "distractors": {
+          "B": "With n = 1, a tenfold change in Q would shift the voltage by about 0.059 V, twice the observed change.",
+          "C": "The voltage clearly changes with [Cu2+] (Trials 1, 3 and 4 differ), so the data contradict this statement.",
+          "D": "At equilibrium the cell voltage would be 0 V. Trial 4 still reads 1.00 V, so the cell is far from equilibrium."
+        },
+        "pearl": "At 25 deg C, each tenfold change in Q shifts the cell voltage by 0.059/n V, so the size of that shift reveals n.",
+        "highYield": [
+          "Nernst at 25 deg C: E = E° - (0.0592/n) log Q.",
+          "Increasing reactant concentration (lowering Q) raises E; increasing product concentration (raising Q) lowers E.",
+          "Solids such as Zn(s) and Cu(s) do not appear in Q.",
+          "When Q = 1 (including equal ion concentrations here), E = E°, as Trials 1 and 5 show.",
+          "When Q = K, E = 0 and no net current flows."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Sixty millivolts per decade, split by n.",
+          "meaning": "Each tenfold change in Q moves E by about 0.06 V divided by the number of electrons: about 0.06 V for n = 1, 0.03 V for n = 2."
+        }
+      },
+      "refs": [
+        "Electrochemistry: the Nernst equation and concentration effects on cell potential"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-004",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-001",
+      "topic": "Function of the salt bridge",
+      "difficulty": 2,
+      "tags": [
+        "cc-4c",
+        "electrochemistry",
+        "salt-bridge"
+      ],
+      "lead": "While the cell is producing current, which movement of charge takes place in the salt bridge?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "K+ ions move toward the zinc half-cell."
+        },
+        {
+          "id": "B",
+          "text": "NO3- ions move toward the copper half-cell."
+        },
+        {
+          "id": "C",
+          "text": "Electrons move toward the copper half-cell."
+        },
+        {
+          "id": "D",
+          "text": "NO3- ions move toward the zinc half-cell."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        2,
+        4
+      ],
+      "explanation": {
+        "summary": "Explain how a salt bridge maintains electrical neutrality in each half-cell of a galvanic cell.",
+        "correct": "At the zinc anode, Zn -> Zn2+ + 2e- adds positive ions to the zinc solution. At the copper cathode, Cu2+ is removed from solution, leaving excess NO3-. To keep each solution neutral, anions (NO3-) from the bridge move toward the zinc (anode) compartment and cations (K+) move toward the copper (cathode) compartment. Without this ion flow, charge would build up and current would stop, as seen when the bridge was removed.",
+        "distractors": {
+          "A": "K+ moves toward the cathode (copper), where Cu2+ is being removed, not toward the zinc anode, where positive charge is accumulating.",
+          "B": "Anions migrate toward the anode compartment, which is gaining Zn2+; moving NO3- toward copper would worsen the charge imbalance.",
+          "C": "Electrons travel only through the external wire. Charge passes through the salt bridge and solutions as moving ions."
+        },
+        "pearl": "Anions migrate to the anode and cations to the cathode; electrons never travel through the solution or the salt bridge.",
+        "highYield": [
+          "The salt bridge completes the circuit and keeps each half-cell electrically neutral.",
+          "Bridge electrolytes (KNO3, KCl) are chosen so their ions do not react with the half-cell solutions.",
+          "Removing the bridge stops current almost at once; the voltmeter reads about 0 V.",
+          "Anions move toward the anode; cations move toward the cathode (true in all electrochemical cells)."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Anions to the anode, cations to the cathode.",
+          "meaning": "Match the first letters: an-ion goes to an-ode, cat-ion goes to cat-hode. Each ion moves to neutralize the charge building up in that compartment."
+        }
+      },
+      "refs": [
+        "Electrochemistry: salt bridge, ion migration and the complete circuit"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-005",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "research-design",
+      "passageId": "mp-cp-001",
+      "topic": "Designing a controlled test of temperature",
+      "difficulty": 2,
+      "tags": [
+        "cc-4c",
+        "electrochemistry",
+        "experimental-design"
+      ],
+      "stem": "The student next wants to find out whether the voltage of the zinc-copper cell depends on temperature.",
+      "lead": "Which procedure would best test this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Run Trials 1 through 5 again, each at a different temperature."
+        },
+        {
+          "id": "B",
+          "text": "Repeat Trial 3 five times at 25 deg C and average the readings."
+        },
+        {
+          "id": "C",
+          "text": "Repeat Trial 1 at several temperatures, changing nothing else."
+        },
+        {
+          "id": "D",
+          "text": "Raise the temperature while lowering [Cu2+], then record each voltage."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Choose an experimental design that changes only the independent variable and holds possible confounders constant.",
+        "correct": "To isolate the effect of temperature, temperature must be the only variable that changes. Repeating one condition (for example, Trial 1 with 1.0 M of each ion) at several temperatures, using the same electrode preparation, solutions and salt bridge, lets any change in voltage be attributed to temperature. Because Q = 1 in Trial 1, the (RT/nF) ln Q term is zero, so any change observed would reflect the temperature dependence of E° itself; either way, temperature is the only variable that differs.",
+        "distractors": {
+          "A": "Each trial has different concentrations, so temperature and concentration change together. Any voltage difference could come from either variable (confounding).",
+          "B": "Repeating one trial at one temperature improves precision but never varies temperature, so it cannot answer the question.",
+          "D": "Changing temperature and [Cu2+] at the same time confounds the two variables; the effect of each cannot be separated."
+        },
+        "pearl": "A controlled experiment changes one independent variable at a time and holds every other variable that could affect the outcome constant.",
+        "highYield": [
+          "Independent variable: what the experimenter changes. Dependent variable: what is measured.",
+          "A confound is a second variable that changes along with the independent variable and could explain the result.",
+          "Repeated trials improve precision (reduce random error) but do not test a new variable.",
+          "The general Nernst equation is E = E° - (RT/nF) ln Q, so temperature affects E even when Q is fixed (unless Q = 1)."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Change one knob, freeze the rest.",
+          "meaning": "In a fair test only one variable (the knob) is turned; every other setting stays fixed so the result can be credited to that one change."
+        }
+      },
+      "refs": [
+        "Research design: independent, dependent and controlled variables; confounding"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-006",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-002",
+      "topic": "Continuity equation in a narrowed vessel",
+      "difficulty": 1,
+      "tags": [
+        "cc-4b",
+        "fluids",
+        "continuity-equation"
+      ],
+      "lead": "In Experiment 2, how does the average flow speed inside the narrowed segment compare with the speed in the tube upstream of it?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It is one-fourth as large."
+        },
+        {
+          "id": "B",
+          "text": "It is two times as large."
+        },
+        {
+          "id": "C",
+          "text": "It is sixteen times as large."
+        },
+        {
+          "id": "D",
+          "text": "It is four times as large."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        1,
+        3
+      ],
+      "explanation": {
+        "summary": "Apply the continuity equation A1v1 = A2v2 to find how flow speed changes when a tube narrows.",
+        "correct": "The same volume flow rate passes every cross-section of an unbranched tube, so A1v1 = A2v2. Area is πr^2, so halving the radius (2.0 mm to 1.0 mm) cuts the area to one-fourth. To carry the same flow through one-fourth the area, the fluid must move four times as fast: v2 = v1(A1/A2) = v1(2.0/1.0)^2 = 4v1.",
+        "distractors": {
+          "A": "This reverses the relationship. A smaller area requires a higher speed, not a lower one, to carry the same volume per second.",
+          "B": "Speed depends on area, which scales with r^2, not with r. Halving r quarters the area and quadruples the speed.",
+          "C": "The r^4 dependence belongs to Poiseuille's law for the flow rate through a whole tube, not to the speed change at a narrowing."
+        },
+        "pearl": "Flow speed varies inversely with cross-sectional area (v ∝ 1/r^2), so a narrowing to half the radius speeds the fluid up fourfold.",
+        "highYield": [
+          "Continuity: Q = A1v1 = A2v2 for an incompressible fluid in an unbranched tube.",
+          "Area of a circular vessel = πr^2; halving r reduces A to 1/4.",
+          "In the circulation, total cross-sectional area is largest in the capillaries, so blood moves slowest there.",
+          "Do not confuse v ∝ 1/r^2 (continuity) with Q ∝ r^4 (Poiseuille)."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Thumb over the garden hose",
+          "meaning": "Covering part of a hose opening shrinks the area, and the water squirts out faster. The same volume per second through less area means higher speed."
+        }
+      },
+      "refs": [
+        "Fluids: continuity equation and flow speed in vessels"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-007",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-002",
+      "topic": "Reading Poiseuille dependence on radius from data",
+      "difficulty": 2,
+      "tags": [
+        "cc-4b",
+        "fluids",
+        "poiseuille-law"
+      ],
+      "lead": "According to the results of Trials 1 and 2 in Table 1, volume flow rate is proportional to which quantity?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The fourth power of the radius"
+        },
+        {
+          "id": "B",
+          "text": "The square of the radius"
+        },
+        {
+          "id": "C",
+          "text": "The radius"
+        },
+        {
+          "id": "D",
+          "text": "The reciprocal of the radius"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1,
+        2
+      ],
+      "explanation": {
+        "summary": "Extract a power-law relationship from two data points in which only one variable changes.",
+        "correct": "Trials 1 and 2 differ only in radius (2.0 mm versus 1.0 mm); length, ΔP and viscosity are the same. Halving the radius lowered the flow rate from 7.8 mL/s to 0.49 mL/s, a factor of about 16. Since 2^4 = 16, flow rate is proportional to r^4, as Poiseuille's law predicts.",
+        "distractors": {
+          "B": "An r^2 dependence would make the flow rate fall by a factor of 4 (to about 2 mL/s), not by a factor of 16.",
+          "C": "A linear dependence would only halve the flow rate (to about 3.9 mL/s), far above the observed 0.49 mL/s.",
+          "D": "An inverse dependence would make flow rise when radius falls; the data show flow falls sharply."
+        },
+        "pearl": "To find an exponent from data, compare two trials that differ in only one variable: ratio of outputs = (ratio of inputs)^exponent.",
+        "highYield": [
+          "Poiseuille: Q = πΔP r^4/(8ηL); resistance R = 8ηL/(πr^4).",
+          "Q is proportional to ΔP (Trials 1 and 4) and inversely proportional to η and L (Trials 3 and 5).",
+          "Halving r cuts Q to 1/16; doubling r raises Q 16-fold at the same ΔP.",
+          "Fluid analog of Ohm's law: ΔP = QR."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Half the radius, one-sixteenth the flow.",
+          "meaning": "Because Q ∝ r^4, (1/2)^4 = 1/16. Remembering this one pair lets you check any radius change quickly."
+        }
+      },
+      "refs": [
+        "Fluids: Poiseuille's law and vascular resistance"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-008",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-002",
+      "topic": "Pressure needed to keep flow constant",
+      "difficulty": 3,
+      "tags": [
+        "cc-4b",
+        "fluids",
+        "poiseuille-law"
+      ],
+      "stem": "Suppose the tube in Trial 1 is replaced by one of the same length but half the radius, and the fluid is unchanged.",
+      "lead": "How must ΔP change to keep the flow rate at 7.8 mL/s?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It must increase by a factor of 4."
+        },
+        {
+          "id": "B",
+          "text": "It must increase by a factor of 16."
+        },
+        {
+          "id": "C",
+          "text": "It must increase by a factor of 2."
+        },
+        {
+          "id": "D",
+          "text": "It must decrease by a factor of 16."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        1,
+        2
+      ],
+      "explanation": {
+        "summary": "Rearrange Poiseuille's law to find how driving pressure must change to hold flow constant when vessel radius changes.",
+        "correct": "Rearranged, Poiseuille's law gives ΔP = 8ηLQ/(πr^4). With Q, η and L fixed, ΔP ∝ 1/r^4. Halving r multiplies 1/r^4 by 2^4 = 16, so ΔP must rise 16-fold (from 0.50 kPa to 8.0 kPa) to keep the flow at 7.8 mL/s. Equivalently, the resistance of the narrower tube is 16 times larger.",
+        "distractors": {
+          "A": "A factor of 4 would follow if resistance depended on r^2 (area), but Poiseuille resistance depends on r^4.",
+          "C": "A factor of 2 treats resistance as proportional to 1/r. The real dependence is far steeper.",
+          "D": "A narrower tube has higher resistance, so more pressure, not less, is needed to push the same flow."
+        },
+        "pearl": "Resistance to laminar flow scales as 1/r^4, so a modest narrowing demands a large rise in driving pressure; this is why vasoconstriction raises blood pressure.",
+        "highYield": [
+          "ΔP = QR, with R = 8ηL/(πr^4).",
+          "Resistances in series add; for vessels in parallel, 1/Rtotal = sum of 1/R.",
+          "Arterioles are the main site of systemic vascular resistance because their radius is small and actively regulated.",
+          "Raising viscosity (as with high hematocrit) or vessel length also raises resistance, but only linearly."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "original",
+          "text": "Squeeze the pipe, pump to the fourth.",
+          "meaning": "Whatever factor the radius shrinks by, the pressure needed for the same flow grows by that factor to the fourth power."
+        }
+      },
+      "refs": [
+        "Fluids: Poiseuille's law, resistance and pressure-flow relationships"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-009",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-002",
+      "topic": "Bernoulli effect at a stenosis",
+      "difficulty": 2,
+      "tags": [
+        "cc-4b",
+        "fluids",
+        "bernoulli-equation"
+      ],
+      "lead": "Which statement best explains why static pressure was lower inside the narrowed segment in Experiment 2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The fluid's viscosity decreases in a narrower tube, lowering pressure."
+        },
+        {
+          "id": "B",
+          "text": "Less volume of fluid passes through the narrowed segment each second."
+        },
+        {
+          "id": "C",
+          "text": "The fluid speeds up there, so more of its energy per volume is kinetic."
+        },
+        {
+          "id": "D",
+          "text": "The fluid is compressed in the narrowing, which lowers its pressure."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Use Bernoulli's equation together with continuity to explain the pressure drop where a vessel narrows.",
+        "correct": "By continuity, the fluid moves faster in the narrowing. Bernoulli's equation, P + (1/2)ρv^2 + ρgh = constant along a streamline (for a horizontal tube, height is constant), says that where the kinetic energy per volume (1/2)ρv^2 rises, the static pressure P must fall. The incomplete recovery of pressure downstream reflects viscous energy losses, which ideal Bernoulli flow ignores.",
+        "distractors": {
+          "A": "Viscosity is a property of the fluid and was not changed by the tube geometry in this Newtonian analog fluid.",
+          "B": "Continuity requires the same volume flow rate through every cross-section; the narrowed segment carries the same flow at higher speed.",
+          "D": "The analog fluid is treated as incompressible; its density does not change, and compression would raise, not lower, pressure."
+        },
+        "pearl": "Where a fluid speeds up, its static pressure drops (Bernoulli); a stenosis therefore has high velocity and low lateral pressure.",
+        "highYield": [
+          "Bernoulli: P + (1/2)ρv^2 + ρgh is constant along a streamline for ideal (nonviscous, incompressible) flow.",
+          "Continuity plus Bernoulli: narrower section -> faster flow -> lower static pressure.",
+          "Real fluids lose energy to viscosity, so pressure falls along a tube even at constant speed.",
+          "Low pressure in a narrowing is the principle behind the Venturi meter and atomizers."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Fast lane, low pressure.",
+          "meaning": "In a moving fluid, the region with the highest speed has the lowest static pressure, because energy per volume is shared between pressure and motion."
+        }
+      },
+      "refs": [
+        "Fluids: Bernoulli's equation and the Venturi effect"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-010",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "research-design",
+      "passageId": "mp-cp-002",
+      "topic": "Limits of a rigid-tube model of arteries",
+      "difficulty": 3,
+      "tags": [
+        "cc-4b",
+        "fluids",
+        "model-limitations"
+      ],
+      "lead": "Which feature of the bench model most limits applying the results in Table 1 directly to flow in human arteries?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The tubes were rigid and the flow was steady, unlike in arteries."
+        },
+        {
+          "id": "B",
+          "text": "Each condition was run three times, and only the means were reported."
+        },
+        {
+          "id": "C",
+          "text": "Reynolds numbers stayed below 1500, so flow in every trial was laminar."
+        },
+        {
+          "id": "D",
+          "text": "The analog fluid had a density close to that of whole blood."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        2,
+        4
+      ],
+      "explanation": {
+        "summary": "Evaluate the external validity of a physical model by comparing its assumptions with the real system.",
+        "correct": "Poiseuille's law assumes steady, laminar flow of a Newtonian fluid through a long rigid tube. The model met those assumptions, but paragraph 4 notes that arteries are elastic and flow in them is pulsatile, and that blood's apparent viscosity varies with vessel size and shear rate. Those differences mean predictions from rigid, steady-flow tubes cannot be transferred directly to arteries.",
+        "distractors": {
+          "B": "Running replicates and reporting means is good practice that improves reliability; it does not reduce applicability to arteries.",
+          "C": "Blood flow in most vessels is also laminar, so keeping flow laminar makes the model more, not less, realistic.",
+          "D": "Matching blood's density is a strength of the model, not a limitation."
+        },
+        "pearl": "A model's results generalize only as far as its assumptions match the real system; look for the assumption that the real system violates.",
+        "highYield": [
+          "Poiseuille's law assumptions: laminar, steady flow; Newtonian fluid; rigid, long, straight tube.",
+          "Blood is non-Newtonian: its apparent viscosity falls at high shear rates and in very small vessels.",
+          "Arterial elasticity stores energy in systole and smooths pulsatile flow (the Windkessel effect).",
+          "Internal validity asks whether the experiment measured what it claimed; external validity asks whether results generalize."
+        ],
+        "mnemonic": {
+          "type": "acronym",
+          "source": "original",
+          "text": "LSNR",
+          "meaning": [
+            "Laminar flow",
+            "Steady (non-pulsatile) flow",
+            "Newtonian fluid",
+            "Rigid, long tube"
+          ]
+        }
+      },
+      "refs": [
+        "Research design: models, assumptions and external validity; fluids in circulation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-011",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-003",
+      "topic": "Reading Km from kinetic data",
+      "difficulty": 1,
+      "tags": [
+        "cc-1a",
+        "enzyme-kinetics",
+        "michaelis-menten"
+      ],
+      "lead": "Based on the passage, what is the Km of trypsin for the substrate in the absence of inhibitor?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0.25 mM"
+        },
+        {
+          "id": "B",
+          "text": "0.50 mM"
+        },
+        {
+          "id": "C",
+          "text": "2.0 mM"
+        },
+        {
+          "id": "D",
+          "text": "5.0 mM"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        4
+      ],
+      "explanation": {
+        "summary": "Determine Km from a data table and from Lineweaver-Burk intercepts.",
+        "correct": "The y-intercept of a Lineweaver-Burk plot is 1/Vmax, so Vmax = 1/(0.10 min/µM) = 10 µM/min. Km is the substrate concentration that gives half of Vmax (5.0 µM/min); Table 1 shows v0 = 5.0 µM/min at [S] = 0.50 mM. The x-intercept agrees: -1/Km = -2.0 mM^-1, so Km = 0.50 mM.",
+        "distractors": {
+          "A": "At 0.25 mM the rate is 3.3 µM/min, which is only one-third of Vmax, not one-half.",
+          "C": "2.0 is the magnitude of the x-intercept, which equals 1/Km in mM^-1; it must be inverted to give Km.",
+          "D": "5.0 is the half-maximal rate in µM/min, not the substrate concentration at which that rate occurs."
+        },
+        "pearl": "Km is the substrate concentration at which v0 = Vmax/2; on a Lineweaver-Burk plot, the x-intercept is -1/Km and the y-intercept is 1/Vmax.",
+        "highYield": [
+          "Michaelis-Menten: v0 = Vmax[S]/(Km + [S]).",
+          "When [S] = Km, v0 = Vmax/2; when [S] is much greater than Km, v0 approaches Vmax.",
+          "Lineweaver-Burk: 1/v0 = (Km/Vmax)(1/[S]) + 1/Vmax; slope = Km/Vmax.",
+          "A lower Km generally means higher apparent affinity of the enzyme for substrate.",
+          "Vmax = kcat[E]total, so Vmax depends on enzyme concentration but Km does not."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Y is for Vmax, X is for Km (flip both).",
+          "meaning": "On a double-reciprocal plot the y-intercept is 1/Vmax and the x-intercept is -1/Km; take the reciprocal of each intercept to read the parameter."
+        }
+      },
+      "refs": [
+        "Enzyme kinetics: Michaelis-Menten parameters and Lineweaver-Burk plots"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-012",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-003",
+      "topic": "Lineweaver-Burk signature of competitive inhibition",
+      "difficulty": 1,
+      "tags": [
+        "cc-1a",
+        "enzyme-inhibition",
+        "lineweaver-burk"
+      ],
+      "lead": "Compared with the plot obtained without inhibitor, how does the Lineweaver-Burk plot obtained with compound R differ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It has the same slope but a lower y-intercept."
+        },
+        {
+          "id": "B",
+          "text": "It runs parallel to the original line but is shifted upward."
+        },
+        {
+          "id": "C",
+          "text": "It has the same x-intercept but a higher y-intercept."
+        },
+        {
+          "id": "D",
+          "text": "It has the same y-intercept but a steeper slope."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        4,
+        5
+      ],
+      "explanation": {
+        "summary": "Recognize the Lineweaver-Burk patterns that distinguish competitive, uncompetitive and noncompetitive inhibition.",
+        "correct": "A competitive inhibitor raises the apparent Km but leaves Vmax unchanged. On a Lineweaver-Burk plot the y-intercept (1/Vmax) therefore stays the same, as the passage reports (0.10 min/µM for both), while the slope (Km,app/Vmax) increases and the x-intercept (-1/Km,app) moves toward zero (-2.0 to -0.67 mM^-1). The lines intersect on the y-axis.",
+        "distractors": {
+          "A": "A lower y-intercept would mean a higher Vmax, which no inhibitor produces; the passage reports an unchanged y-intercept.",
+          "B": "Parallel lines (same slope, both intercepts shifted) are the pattern of uncompetitive inhibition, in which Km and Vmax fall together.",
+          "C": "Same x-intercept with a higher y-intercept describes pure noncompetitive inhibition (Vmax lowered, Km unchanged)."
+        },
+        "pearl": "Competitive inhibition: lines cross on the y-axis (Vmax same). Noncompetitive: lines cross on the x-axis (Km same). Uncompetitive: parallel lines.",
+        "highYield": [
+          "Competitive: Km up, Vmax unchanged; overcome by high [S].",
+          "Noncompetitive (pure): Vmax down, Km unchanged; inhibitor binds E and ES equally.",
+          "Uncompetitive: Km and Vmax both down; inhibitor binds only ES.",
+          "Mixed: Vmax down, Km up or down depending on whether the inhibitor prefers E or ES."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Competitors meet on Y; non-competitors meet on X.",
+          "meaning": "Competitive inhibitor lines intersect on the y-axis (same Vmax); noncompetitive lines intersect on the x-axis (same Km); uncompetitive lines never meet (parallel)."
+        }
+      },
+      "refs": [
+        "Enzyme kinetics: types of reversible inhibition and their plots"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-013",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-003",
+      "topic": "Calculating Ki for a competitive inhibitor",
+      "difficulty": 3,
+      "tags": [
+        "cc-1a",
+        "enzyme-inhibition",
+        "inhibition-constant"
+      ],
+      "lead": "Based on the passage, what is the value of Ki for compound R?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10 µM"
+        },
+        {
+          "id": "B",
+          "text": "20 µM"
+        },
+        {
+          "id": "C",
+          "text": "60 µM"
+        },
+        {
+          "id": "D",
+          "text": "5.0 µM"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        4,
+        5
+      ],
+      "explanation": {
+        "summary": "Use Lineweaver-Burk intercepts and the competitive-inhibition equation to calculate an inhibition constant.",
+        "correct": "Km = 1/2.0 mM^-1 = 0.50 mM without inhibitor, and Km,app = 1/0.67 mM^-1 ≈ 1.5 mM with 20 µM compound R. Then Km,app/Km = 1 + [I]/Ki, so 1.5/0.50 = 3 = 1 + 20 µM/Ki. That gives 20 µM/Ki = 2, so Ki = 10 µM.",
+        "distractors": {
+          "B": "This assumes Ki equals the inhibitor concentration used. That would only double Km (factor 1 + 1 = 2), but Km tripled.",
+          "C": "This multiplies [I] by the fold change in Km (20 x 3) instead of solving 1 + [I]/Ki = 3.",
+          "D": "A Ki of 5.0 µM would give Km,app/Km = 1 + 20/5 = 5, so Km,app would be 2.5 mM, not 1.5 mM."
+        },
+        "pearl": "For a competitive inhibitor, the factor by which Km increases (often called alpha) equals 1 + [I]/Ki; a smaller Ki means a more potent inhibitor.",
+        "highYield": [
+          "Km,app = αKm, with α = 1 + [I]/Ki for competitive inhibition.",
+          "When [I] = Ki, the apparent Km doubles.",
+          "Ki is a dissociation constant: lower Ki = tighter binding = more potent inhibitor.",
+          "Read Km,app from the shifted x-intercept: x-intercept = -1/Km,app."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "At [I] = Ki, Km doubles.",
+          "meaning": "Anchor the formula with one case: if [I] equals Ki, then α = 1 + 1 = 2. A tripled Km therefore means [I] is twice Ki."
+        }
+      },
+      "refs": [
+        "Enzyme kinetics: competitive inhibition and the inhibition constant Ki"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-014",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-003",
+      "topic": "Overcoming competitive inhibition with substrate",
+      "difficulty": 2,
+      "tags": [
+        "cc-1a",
+        "enzyme-inhibition",
+        "competitive-inhibition"
+      ],
+      "lead": "Which prediction about the reaction at a substrate concentration far above Km,app is best supported by the passage?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The rate with compound R will stay at about one-third of the rate without it."
+        },
+        {
+          "id": "B",
+          "text": "The rate with compound R will level off lower, because compound R reduces kcat."
+        },
+        {
+          "id": "C",
+          "text": "The rate with compound R will approach the same maximum as the rate without it."
+        },
+        {
+          "id": "D",
+          "text": "The inhibition will become stronger, because compound R binds the ES complex."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        4,
+        5
+      ],
+      "explanation": {
+        "summary": "Predict enzyme behavior at saturating substrate in the presence of a competitive inhibitor.",
+        "correct": "A competitive inhibitor binds only free enzyme at the active site, so substrate and inhibitor compete for the same site. At very high [S], substrate occupies nearly all active sites and the inhibitor is outcompeted, so v0 approaches the same Vmax. The data show this trend: the ratio of inhibited to uninhibited rate rises from about 0.4 at 0.25 mM to about 0.8 at 4.0 mM, and the identical y-intercepts confirm an unchanged Vmax of 10 µM/min.",
+        "distractors": {
+          "A": "The fractional inhibition is not constant; it shrinks as [S] rises (1.4/3.3 at low [S] versus 7.3/8.9 at high [S]).",
+          "B": "An unchanged y-intercept means Vmax, and therefore kcat, is unchanged. A lowered kcat would describe noncompetitive inhibition.",
+          "D": "Binding only to the ES complex is uncompetitive inhibition, which would lower Vmax; here Vmax is unchanged."
+        },
+        "pearl": "Competitive inhibition is surmountable: enough substrate restores the uninhibited Vmax because inhibitor and substrate compete for the same site.",
+        "highYield": [
+          "Competitive inhibitors often resemble the substrate (here, the arginine-like amidine group).",
+          "Vmax unchanged, Km increased; kcat unchanged.",
+          "Inhibition is greatest at low [S] and becomes negligible at saturating [S].",
+          "Many drugs are competitive inhibitors; methotrexate competes with dihydrofolate for dihydrofolate reductase."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Crowd out the impostor",
+          "meaning": "Picture one chair (the active site) with an impostor (the inhibitor) trying to sit. Flood the room with real guests (substrate) and the impostor rarely gets the chair."
+        }
+      },
+      "refs": [
+        "Enzyme kinetics: competitive inhibition and the effect of substrate concentration"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-015",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "research-design",
+      "passageId": "mp-cp-003",
+      "topic": "Purpose of a no-enzyme blank",
+      "difficulty": 2,
+      "tags": [
+        "cc-1a",
+        "enzyme-assay",
+        "experimental-controls"
+      ],
+      "lead": "What was the main purpose of running a blank with no enzyme at each substrate concentration?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To find the maximum rate of the enzyme-catalyzed reaction"
+        },
+        {
+          "id": "B",
+          "text": "To subtract any color change that is not caused by the enzyme"
+        },
+        {
+          "id": "C",
+          "text": "To show that compound R binds in the specificity pocket of trypsin"
+        },
+        {
+          "id": "D",
+          "text": "To keep the substrate concentration constant during the 60-second reading"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Identify the role of a negative control (blank) in a spectrophotometric enzyme assay.",
+        "correct": "The blank contains everything except the enzyme. Any rise in absorbance at 405 nm in the blank must come from sources other than catalysis, such as slow nonenzymatic hydrolysis of the substrate. Subtracting the blank's slope from each enzyme trace leaves only the enzyme-catalyzed rate, so the v0 values in Table 1 reflect trypsin activity alone.",
+        "distractors": {
+          "A": "Vmax was obtained from the y-intercept of the Lineweaver-Burk plot of enzyme reactions; a sample without enzyme cannot reveal it.",
+          "C": "A blank lacks enzyme, so it cannot give any information about where compound R binds on trypsin.",
+          "D": "A blank does not affect substrate levels in the enzyme reactions; short initial-rate readings are what keep [S] nearly constant."
+        },
+        "pearl": "A negative control contains every component except the one being tested, so any signal it gives is background that should be subtracted.",
+        "highYield": [
+          "Negative control: expected to show no effect; reveals background signal or contamination.",
+          "Positive control: expected to show the effect; confirms the assay can detect it.",
+          "Initial rates are measured early, while [S] is nearly unchanged and product inhibition is negligible.",
+          "Beer-Lambert law: A = εbc, so absorbance change per time converts to concentration change per time."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Everything but the suspect.",
+          "meaning": "A negative control includes every ingredient except the one under study; whatever it still shows is background, not the suspect's doing."
+        }
+      },
+      "refs": [
+        "Research design: negative and positive controls in enzyme assays"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-016",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-004",
+      "topic": "Location of a protonated amine during extraction",
+      "difficulty": 1,
+      "tags": [
+        "cc-5c",
+        "extraction",
+        "acid-base"
+      ],
+      "lead": "After the ether solution was shaken with 1 M HCl and the layers separated, where was most of the 4-chloroaniline, and in what form?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In the top layer, as the neutral amine"
+        },
+        {
+          "id": "B",
+          "text": "In the top layer, as the protonated ammonium ion"
+        },
+        {
+          "id": "C",
+          "text": "In the bottom layer, as the protonated ammonium ion"
+        },
+        {
+          "id": "D",
+          "text": "In the bottom layer, as the neutral amine"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        1,
+        2
+      ],
+      "explanation": {
+        "summary": "Predict the form and layer of an amine during an acid wash, using pKa and solvent density.",
+        "correct": "HCl (pH about 0) is far more acidic than the pKa of 4-chloroanilinium (about 4.0), so the amine is almost completely protonated to 4-chloroanilinium chloride. This ionic salt is water-soluble and poorly soluble in ether, so it moves into the aqueous layer. Diethyl ether (0.71 g/mL) is less dense than water, so the ether layer is on top and the aqueous layer is on the bottom.",
+        "distractors": {
+          "A": "The top layer is ether, but at pH 0 the amine is protonated, and the charged ion prefers water over ether.",
+          "B": "Charged ammonium salts are much more soluble in water than in ether, so they do not stay in the top (ether) layer.",
+          "D": "The bottom layer is aqueous, but at pH far below 4.0 the amine is protonated, not neutral."
+        },
+        "pearl": "An amine is pulled into water by acid as its ammonium salt; the denser solvent sits on the bottom (ether and ethyl acetate float on water; dichloromethane sinks).",
+        "highYield": [
+          "When pH is below the pKa of a conjugate acid, the protonated form predominates.",
+          "Ionic salts partition into water; neutral organic molecules partition into the organic layer.",
+          "Aqueous HCl extracts amines; aqueous NaOH extracts carboxylic acids and phenols; NaHCO3 extracts carboxylic acids but not most phenols.",
+          "Diethyl ether (0.71 g/mL) floats on water; dichloromethane (1.33 g/mL) sinks."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Charged goes to water; neutral stays organic.",
+          "meaning": "Decide each compound's charge at the pH of the aqueous wash. Charged species move into water; uncharged species stay in the organic solvent."
+        }
+      },
+      "refs": [
+        "Separations: acid-base extraction and liquid-liquid partitioning"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-017",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-004",
+      "topic": "Recovering a carboxylic acid by acidification",
+      "difficulty": 3,
+      "tags": [
+        "cc-5c",
+        "extraction",
+        "henderson-hasselbalch"
+      ],
+      "lead": "Why did the students acidify extract 2 to about pH 2 to recover benzoic acid?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "At pH 2, nearly all benzoate is protonated to benzoic acid, which is poorly water-soluble."
+        },
+        {
+          "id": "B",
+          "text": "At pH 2, the benzene ring of benzoate is protonated, which makes the compound insoluble."
+        },
+        {
+          "id": "C",
+          "text": "At pH 2, benzoate reacts with HCl to form benzoyl chloride, which separates as a solid."
+        },
+        {
+          "id": "D",
+          "text": "At pH 2, benzoic acid exists mainly as benzoate ion, which crystallizes from solution."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1,
+        3
+      ],
+      "explanation": {
+        "summary": "Apply the Henderson-Hasselbalch relationship to explain how acidification recovers a carboxylic acid from an aqueous extract.",
+        "correct": "Extract 2 contains sodium benzoate, which is ionic and water-soluble. By Henderson-Hasselbalch, pH = pKa + log([A-]/[HA]), so at pH 2 (2.2 units below the pKa of 4.2), [A-]/[HA] = 10^-2.2, about 1/160. More than 99% of the material is neutral benzoic acid, which has low solubility in cold water and precipitates as the white solid that was filtered.",
+        "distractors": {
+          "B": "Aromatic rings are not protonated by dilute aqueous acid; the relevant acid-base site is the carboxylate group.",
+          "C": "Aqueous HCl does not convert carboxylates to acid chlorides; that requires reagents such as SOCl2, and acid chlorides hydrolyze in water anyway.",
+          "D": "This reverses the relationship: at a pH below the pKa the protonated (neutral) form predominates, and the ionic benzoate is the water-soluble form."
+        },
+        "pearl": "To bring a compound back out of an aqueous extract, neutralize it: acidify well below the pKa for an acid, basify well above the pKa of the conjugate acid for an amine.",
+        "highYield": [
+          "Henderson-Hasselbalch: pH = pKa + log([A-]/[HA]).",
+          "Each pH unit below the pKa makes the protonated form 10 times more abundant than the deprotonated form.",
+          "Two pH units past the pKa gives about 99% of one form.",
+          "Cooling in ice lowers the solubility of the neutral acid and improves recovery."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Below pKa, the proton stays.",
+          "meaning": "When the pH is lower than the pKa, the acidic site keeps its proton (HA or BH+ form). When the pH is higher, the proton is lost."
+        }
+      },
+      "refs": [
+        "Acids and bases: Henderson-Hasselbalch equation; separations: recovery after extraction"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-018",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-004",
+      "topic": "Polarity and Rf on silica gel TLC",
+      "difficulty": 1,
+      "tags": [
+        "cc-5c",
+        "chromatography",
+        "thin-layer-chromatography"
+      ],
+      "lead": "Which statement best explains why naphthalene had the highest Rf value in Table 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It is the most polar compound, so it binds the silica most strongly."
+        },
+        {
+          "id": "B",
+          "text": "It forms the most hydrogen bonds with ethyl acetate in the eluent."
+        },
+        {
+          "id": "C",
+          "text": "It is ionized on the silica surface, which speeds its movement."
+        },
+        {
+          "id": "D",
+          "text": "It is the least polar compound, so it binds the silica most weakly."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        4
+      ],
+      "explanation": {
+        "summary": "Relate a compound's polarity to its retention on a polar stationary phase in normal-phase TLC.",
+        "correct": "Silica gel is a polar stationary phase covered with Si-OH groups, and 4:1 hexane/ethyl acetate is a relatively nonpolar eluent. Naphthalene is a hydrocarbon with no hydrogen-bonding groups, so it adsorbs weakly to silica, spends more time dissolved in the mobile phase, and travels farthest (highest Rf). Benzoic acid and 4-chloroaniline can hydrogen bond with silica and are held back.",
+        "distractors": {
+          "A": "Strong binding to silica slows a compound and gives a low Rf, not a high one; and naphthalene is the least polar of the three.",
+          "B": "Naphthalene has no O-H or N-H groups and no lone pairs to accept hydrogen bonds, so it hydrogen bonds least of the three.",
+          "C": "Naphthalene has no acidic or basic group and is not ionized; ionized compounds would stick to silica and move very little."
+        },
+        "pearl": "In normal-phase TLC (polar silica, less polar eluent), the less polar the compound, the higher its Rf.",
+        "highYield": [
+          "Rf = distance traveled by compound / distance traveled by solvent front (always between 0 and 1).",
+          "Normal phase: polar stationary phase; nonpolar compounds elute first or travel farthest.",
+          "Reverse phase (e.g., C18): nonpolar stationary phase; order reverses.",
+          "Hydrogen-bond donors such as carboxylic acids, alcohols and amines lower Rf on silica.",
+          "Compare Rf values only under identical plate and eluent conditions."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Like sticks to like: polar sticks to silica.",
+          "meaning": "Polar compounds cling to the polar silica plate and stay low; nonpolar compounds ride the solvent up the plate and show high Rf values."
+        }
+      },
+      "refs": [
+        "Separations: thin-layer chromatography and polarity"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-019",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-004",
+      "topic": "Interpreting an extra TLC spot",
+      "difficulty": 2,
+      "tags": [
+        "cc-5c",
+        "chromatography",
+        "purity-analysis"
+      ],
+      "lead": "Which conclusion is best supported by the TLC result for the recovered naphthalene?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The naphthalene contains benzoic acid that was not removed by the NaOH extractions."
+        },
+        {
+          "id": "B",
+          "text": "The naphthalene contains 4-chloroaniline that the HCl extraction did not fully remove."
+        },
+        {
+          "id": "C",
+          "text": "Some of the naphthalene decomposed into 4-chloroaniline during evaporation of the ether."
+        },
+        {
+          "id": "D",
+          "text": "The plate was overloaded, so part of the naphthalene spot streaked to a lower Rf."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2,
+        5
+      ],
+      "explanation": {
+        "summary": "Use co-spotted standards to identify an impurity on a TLC plate and link it to a step in the procedure.",
+        "correct": "The faint spot in the recovered naphthalene lane has Rf 0.38, which matches the 4-chloroaniline standard run on the same plate. The amine was removed with only one portion of HCl, while the acid was removed with two portions of NaOH, so a small amount of amine probably stayed in the ether layer and ended up with the naphthalene. A second HCl extraction would likely remove it.",
+        "distractors": {
+          "A": "Benzoic acid would appear at Rf 0.21. No spot at 0.21 was seen in the naphthalene lane.",
+          "C": "Naphthalene (C10H8) contains no chlorine or nitrogen, so it cannot decompose into 4-chloroaniline.",
+          "D": "Overloading produces a smear or tail, not a distinct, separate spot at exactly the Rf of a known standard."
+        },
+        "pearl": "Running authentic standards on the same plate lets you identify an impurity by matching its Rf; repeating an extraction removes more of a compound than a single portion does.",
+        "highYield": [
+          "A pure compound typically gives one spot; extra spots indicate impurities (or decomposition).",
+          "Identify spots by co-spotting with standards on the same plate under the same eluent.",
+          "Several small extractions remove more solute than one large extraction of the same total volume.",
+          "Overloading causes streaking or tailing, not a new discrete spot."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "original",
+          "text": "Same plate, same height, same compound (probably).",
+          "meaning": "A spot that matches a standard's Rf on the same plate is most likely that compound. It is strong evidence, though not absolute proof, so it is paired with chemical reasoning."
+        }
+      },
+      "refs": [
+        "Separations: TLC interpretation and efficiency of multiple extractions"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-020",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-004",
+      "topic": "Effect of eluent polarity on Rf",
+      "difficulty": 2,
+      "tags": [
+        "cc-5c",
+        "chromatography",
+        "eluent-polarity"
+      ],
+      "stem": "Suppose the TLC plate were developed with 1:1 hexane/ethyl acetate instead of 4:1 hexane/ethyl acetate.",
+      "lead": "How would the Rf values most likely change?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "All three Rf values would increase."
+        },
+        {
+          "id": "B",
+          "text": "All three Rf values would decrease."
+        },
+        {
+          "id": "C",
+          "text": "All three Rf values would stay the same."
+        },
+        {
+          "id": "D",
+          "text": "The order of the three spots would reverse."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        4
+      ],
+      "explanation": {
+        "summary": "Predict how increasing the polarity of the mobile phase affects migration on a polar stationary phase.",
+        "correct": "Ethyl acetate is more polar than hexane, so a 1:1 mixture is a more polar eluent than 4:1. A more polar mobile phase competes more effectively with the compounds for the polar binding sites on silica and dissolves polar compounds better, so every compound spends more time moving with the solvent. All Rf values rise, though the order (naphthalene > 4-chloroaniline > benzoic acid) is expected to stay the same.",
+        "distractors": {
+          "B": "Rf values fall when the eluent becomes less polar (more hexane), the opposite of this change.",
+          "C": "Rf is not a fixed property of a compound; it depends on the stationary phase and the eluent composition.",
+          "D": "The stationary phase is still polar silica, so relative polarity still sets the order; a more polar eluent shifts spots up without reversing them."
+        },
+        "pearl": "On silica, a more polar eluent moves all compounds farther up the plate; adjust the solvent ratio to bring Rf values into a useful range of about 0.2 to 0.8.",
+        "highYield": [
+          "Eluting strength on silica increases with solvent polarity: hexane < dichloromethane < ethyl acetate < methanol.",
+          "Too polar an eluent pushes all spots near the solvent front; too nonpolar leaves them near the baseline.",
+          "Rf depends on stationary phase, eluent, temperature and plate saturation, so it is a relative measure.",
+          "In column chromatography, the same rule applies: a more polar eluent elutes compounds faster from silica."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "A stronger current carries every boat farther",
+          "meaning": "Think of the eluent as a river current. Making it more polar strengthens the current against the sticky silica bank, so every compound travels farther, but the boats keep their order."
+        }
+      },
+      "refs": [
+        "Separations: TLC mobile-phase polarity and Rf"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-021",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "reasoning",
+      "topic": "Ideal gas law: pressure and temperature",
+      "difficulty": 1,
+      "tags": [
+        "cc-4b",
+        "gas-laws",
+        "ideal-gas"
+      ],
+      "stem": "A sealed, rigid steel container holds an ideal gas at 2.0 atm and 27 deg C. The container is heated until the gas reaches 177 deg C, with no gas escaping.",
+      "lead": "What is the final pressure of the gas?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1.3 atm"
+        },
+        {
+          "id": "B",
+          "text": "13 atm"
+        },
+        {
+          "id": "C",
+          "text": "4.0 atm"
+        },
+        {
+          "id": "D",
+          "text": "3.0 atm"
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "summary": "Apply the ideal gas law at constant volume and moles (Gay-Lussac's law), using absolute temperature.",
+        "correct": "With n and V constant, PV = nRT gives P/T = constant, so P2 = P1(T2/T1). Temperatures must be in kelvin: T1 = 27 + 273 = 300 K and T2 = 177 + 273 = 450 K. P2 = 2.0 atm x (450/300) = 2.0 x 1.5 = 3.0 atm.",
+        "distractors": {
+          "A": "This inverts the ratio (2.0 x 300/450). Heating a gas at constant volume raises its pressure, so P2 must exceed 2.0 atm.",
+          "B": "This uses Celsius temperatures (2.0 x 177/27). Gas-law ratios require absolute (kelvin) temperatures.",
+          "C": "Pressure doubles only if absolute temperature doubles; 300 K to 450 K is a factor of 1.5, not 2."
+        },
+        "pearl": "Always convert to kelvin before using any gas-law ratio; pressure is proportional to absolute temperature at fixed volume and moles.",
+        "highYield": [
+          "PV = nRT; R = 0.0821 L·atm/(mol·K) = 8.314 J/(mol·K).",
+          "Constant n and V: P/T constant (Gay-Lussac). Constant n and P: V/T constant (Charles). Constant n and T: PV constant (Boyle).",
+          "K = deg C + 273.",
+          "At STP (273 K, 1 atm), 1 mol of ideal gas occupies about 22.4 L.",
+          "Real gases deviate most from ideal behavior at high pressure and low temperature."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Kelvin first, then ratio.",
+          "meaning": "Before setting up P1/T1 = P2/T2 (or any gas ratio), add 273 to every Celsius temperature; skipping this step is the most common gas-law error."
+        }
+      },
+      "refs": [
+        "Gas phase: ideal gas law and the combined gas law"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-022",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "reasoning",
+      "topic": "Gibbs free energy and temperature dependence",
+      "difficulty": 2,
+      "tags": [
+        "cc-5e",
+        "thermodynamics",
+        "gibbs-free-energy"
+      ],
+      "stem": "For a certain reaction, ΔH° = +40 kJ/mol and ΔS° = +100 J/(mol·K). Assume that ΔH° and ΔS° do not change with temperature.",
+      "lead": "Under standard conditions, when is the reaction spontaneous?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "At all temperatures"
+        },
+        {
+          "id": "B",
+          "text": "At no temperature"
+        },
+        {
+          "id": "C",
+          "text": "Only above 400 K"
+        },
+        {
+          "id": "D",
+          "text": "Only below 400 K"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "summary": "Use ΔG = ΔH - TΔS to find the temperature range over which an endothermic, entropy-increasing reaction is spontaneous.",
+        "correct": "A reaction is spontaneous when ΔG° = ΔH° - TΔS° < 0, that is, when TΔS° > ΔH°. Convert units so they match: ΔS° = 0.100 kJ/(mol·K). The crossover temperature is T = ΔH°/ΔS° = 40 kJ/mol / 0.100 kJ/(mol·K) = 400 K. Above 400 K the -TΔS° term outweighs the positive ΔH°, so ΔG° is negative.",
+        "distractors": {
+          "A": "Spontaneity at all temperatures requires ΔH < 0 and ΔS > 0. Here ΔH is positive, so at low temperature ΔG is positive.",
+          "B": "Nonspontaneity at all temperatures requires ΔH > 0 and ΔS < 0. Here ΔS is positive, so a high enough T makes ΔG negative.",
+          "D": "Below 400 K, TΔS is smaller than ΔH, so ΔG is positive. Low-temperature spontaneity belongs to reactions with ΔH < 0 and ΔS < 0."
+        },
+        "pearl": "When ΔH and ΔS have the same sign, temperature decides spontaneity; the crossover temperature is ΔH/ΔS (watch kJ versus J).",
+        "highYield": [
+          "ΔG = ΔH - TΔS; ΔG < 0 means spontaneous.",
+          "ΔH < 0, ΔS > 0: spontaneous at all T. ΔH > 0, ΔS < 0: never spontaneous.",
+          "ΔH > 0, ΔS > 0: spontaneous at high T. ΔH < 0, ΔS < 0: spontaneous at low T.",
+          "Convert ΔS from J to kJ (divide by 1000) before combining with ΔH in kJ.",
+          "Spontaneity says nothing about rate; kinetics depends on activation energy."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Same signs, temperature decides.",
+          "meaning": "If ΔH and ΔS are both positive or both negative, the sign of ΔG flips at T = ΔH/ΔS. Both positive: hot favors. Both negative: cold favors."
+        }
+      },
+      "refs": [
+        "Thermodynamics: Gibbs free energy, enthalpy, entropy and spontaneity"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-023",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "topic": "Thin lens equation: converging lens image",
+      "difficulty": 2,
+      "tags": [
+        "cc-4d",
+        "optics",
+        "thin-lenses"
+      ],
+      "stem": "An object is placed 15 cm in front of a thin converging lens with a focal length of 10 cm.",
+      "lead": "Which statement correctly describes the image?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Virtual, upright and enlarged, 30 cm from the lens on the object's side"
+        },
+        {
+          "id": "B",
+          "text": "Real, inverted and enlarged, 30 cm from the lens on the opposite side"
+        },
+        {
+          "id": "C",
+          "text": "Real, inverted and reduced, 6.0 cm from the lens on the opposite side"
+        },
+        {
+          "id": "D",
+          "text": "Virtual, upright and reduced, 6.0 cm from the lens on the object's side"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "summary": "Use the thin lens equation and magnification to locate and characterize an image formed by a converging lens.",
+        "correct": "Thin lens equation: 1/f = 1/do + 1/di, so 1/di = 1/10 - 1/15 = 3/30 - 2/30 = 1/30, giving di = +30 cm. A positive image distance for a lens means a real image on the side opposite the object. Magnification m = -di/do = -30/15 = -2: the negative sign means inverted, and |m| = 2 means enlarged.",
+        "distractors": {
+          "A": "A converging lens forms a virtual, upright image only when the object is inside the focal length (do < f). Here do = 15 cm is beyond f = 10 cm.",
+          "C": "6.0 cm comes from adding the reciprocals (1/10 + 1/15 = 1/6) instead of subtracting. An object between f and 2f gives an enlarged image beyond 2f.",
+          "D": "A virtual, reduced image is formed by a diverging lens; this lens is converging and the object is outside its focal point."
+        },
+        "pearl": "For a converging lens, an object between f and 2f gives a real, inverted, enlarged image beyond 2f; an object inside f gives a virtual, upright, enlarged image.",
+        "highYield": [
+          "1/f = 1/do + 1/di; m = -di/do.",
+          "Converging lens: f > 0. Diverging lens: f < 0 and always gives virtual, upright, reduced images of real objects.",
+          "For lenses, positive di = real image on the far side; negative di = virtual image on the object's side.",
+          "Object at 2f: image at 2f, same size, inverted. Object at f: no image (rays parallel).",
+          "Lens power P = 1/f (f in meters), in diopters."
+        ],
+        "mnemonic": {
+          "type": "acronym",
+          "source": "original",
+          "text": "RIP",
+          "meaning": [
+            "Real images are",
+            "Inverted and have",
+            "Positive image distance"
+          ]
+        }
+      },
+      "refs": [
+        "Geometrical optics: thin lens equation, magnification and image types"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-024",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "topic": "DC circuit: series-parallel combination",
+      "difficulty": 3,
+      "tags": [
+        "cc-4c",
+        "circuits",
+        "resistors"
+      ],
+      "stem": "A 12 V battery with negligible internal resistance is connected in series with a 2 ohm resistor. The 2 ohm resistor is followed by a 6 ohm resistor and a 3 ohm resistor connected in parallel with each other.",
+      "lead": "What is the current through the 6 ohm resistor?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1.0 A"
+        },
+        {
+          "id": "B",
+          "text": "2.0 A"
+        },
+        {
+          "id": "C",
+          "text": "3.0 A"
+        },
+        {
+          "id": "D",
+          "text": "1.5 A"
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "summary": "Reduce a series-parallel resistor network to an equivalent resistance, then use Ohm's law to find the current in one branch.",
+        "correct": "The parallel pair: 1/Rp = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, so Rp = 2 ohm. Total resistance = 2 + 2 = 4 ohm, so the battery current is I = 12 V / 4 ohm = 3.0 A. The voltage across the parallel pair is 3.0 A x 2 ohm = 6.0 V, and both branches share it. Current through the 6 ohm resistor = 6.0 V / 6 ohm = 1.0 A (the 3 ohm branch carries the other 2.0 A).",
+        "distractors": {
+          "B": "2.0 A is the current through the 3 ohm branch. The lower-resistance branch carries more current, not the 6 ohm branch.",
+          "C": "3.0 A is the total current from the battery, which divides between the two parallel branches.",
+          "D": "1.5 A assumes the total current splits equally. Parallel current divides in inverse proportion to resistance (1:2 here)."
+        },
+        "pearl": "Parallel branches share the same voltage, and current divides inversely with resistance; find the voltage across the parallel group first, then each branch current.",
+        "highYield": [
+          "Series: Req = R1 + R2; same current through each resistor.",
+          "Parallel: 1/Req = 1/R1 + 1/R2; same voltage across each branch; Req is less than the smallest branch.",
+          "Two resistors in parallel: Req = R1R2/(R1 + R2).",
+          "Ohm's law V = IR; power P = IV = I^2R = V^2/R.",
+          "Kirchhoff's junction rule: current in = current out; loop rule: voltage changes around a loop sum to zero."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Series shares current; parallel shares voltage.",
+          "meaning": "In a series string the same current flows through every part; in parallel every branch has the same voltage. Use the shared quantity to find the other one."
+        }
+      },
+      "refs": [
+        "Circuits: equivalent resistance, Ohm's law and Kirchhoff's rules"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-025",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "knowledge",
+      "topic": "Assigning R/S when the lowest priority faces the viewer",
+      "difficulty": 2,
+      "tags": [
+        "cc-5b",
+        "stereochemistry",
+        "cahn-ingold-prelog"
+      ],
+      "stem": "The stereocenter of glyceraldehyde, HOCH2-CH(OH)-CHO, carries -OH, -CHO, -CH2OH and -H. In a molecular model, the -H on this carbon points toward the viewer, and the path -OH -> -CHO -> -CH2OH appears clockwise.",
+      "lead": "What is the configuration of this stereocenter?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "R, because the path from -OH to -CHO to -CH2OH is clockwise"
+        },
+        {
+          "id": "B",
+          "text": "R, because -CH2OH has a higher priority than -CHO"
+        },
+        {
+          "id": "C",
+          "text": "S, because -CH2OH has a higher priority than -CHO"
+        },
+        {
+          "id": "D",
+          "text": "S, because the lowest-priority group points toward the viewer"
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "summary": "Assign Cahn-Ingold-Prelog priorities and determine R or S configuration when the lowest-priority group points toward the viewer.",
+        "correct": "Priorities: -OH is highest (O, atomic number 8). Between the two carbons, -CHO has substituents (O, O, H), counting the double bond as two O atoms, while -CH2OH has (O, H, H), so -CHO ranks second and -CH2OH third; -H is lowest. The 1 -> 2 -> 3 path appears clockwise, which would mean R only if -H pointed away. Because -H points toward the viewer, the observed direction is reversed, so the configuration is S.",
+        "distractors": {
+          "A": "Clockwise means R only when the lowest-priority group points away from the viewer; here it points toward the viewer, so the answer is reversed.",
+          "B": "-CHO outranks -CH2OH: a C=O double bond counts as two bonds to oxygen, giving (O, O, H) versus (O, H, H).",
+          "C": "The configuration is S, but the reason is wrong: -CHO, not -CH2OH, has the second-highest priority."
+        },
+        "pearl": "If the lowest-priority group points toward you, read the direction of 1 -> 2 -> 3 and then reverse it.",
+        "highYield": [
+          "CIP priority: higher atomic number at the first point of difference wins.",
+          "Multiple bonds count as duplicated atoms: C=O counts as C bonded to two O atoms.",
+          "Lowest priority pointing away: clockwise = R, counterclockwise = S.",
+          "Swapping any two groups on a stereocenter inverts the configuration (R <-> S).",
+          "R/S is unrelated to the sign of optical rotation (+/-) and to the D/L naming system."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "H toward you? Flip the answer.",
+          "meaning": "Read the 1 -> 2 -> 3 direction as drawn. If the lowest-priority group points at you, the true configuration is the opposite of what you see."
+        }
+      },
+      "refs": [
+        "Stereochemistry: Cahn-Ingold-Prelog rules and absolute configuration"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-026",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "topic": "Isoelectric point of an acidic amino acid",
+      "difficulty": 3,
+      "tags": [
+        "cc-1a",
+        "amino-acids",
+        "isoelectric-point"
+      ],
+      "stem": "Aspartic acid has three ionizable groups with approximate pKa values of 2.0 (alpha-carboxyl), 3.9 (side-chain carboxyl) and 9.8 (alpha-amino).",
+      "lead": "What is the approximate isoelectric point (pI) of aspartic acid?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5.9"
+        },
+        {
+          "id": "B",
+          "text": "3.0"
+        },
+        {
+          "id": "C",
+          "text": "6.9"
+        },
+        {
+          "id": "D",
+          "text": "5.2"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "summary": "Find the isoelectric point of an amino acid with an ionizable side chain by averaging the pKa values that flank the neutral form.",
+        "correct": "At very low pH aspartic acid carries +1 (NH3+, both COOH neutral). Losing the alpha-carboxyl proton (pKa 2.0) gives the neutral zwitterion; losing the side-chain proton (pKa 3.9) gives -1. The neutral form is bracketed by pKa 2.0 and 3.9, so pI = (2.0 + 3.9)/2 ≈ 2.95, about 3.0.",
+        "distractors": {
+          "A": "Averaging 2.0 and 9.8 works for an amino acid with no ionizable side chain; aspartate's side-chain carboxyl must be included.",
+          "C": "Averaging 3.9 and 9.8 brackets the -1 form, not the neutral form; at pH 6.9 aspartate carries a net charge of about -1.",
+          "D": "Averaging all three pKa values has no chemical basis; pI uses only the two pKa values on either side of the net-neutral species."
+        },
+        "pearl": "For acidic amino acids, pI is the average of the two carboxyl pKa values; for basic amino acids, it is the average of the two amino-type pKa values.",
+        "highYield": [
+          "pI = average of the two pKa values that flank the net-neutral form.",
+          "Neutral side chains: pI ≈ (pKa COOH + pKa NH3+)/2, about 5.5 to 6.",
+          "Asp and Glu have low pI (about 3); Lys and Arg have high pI (about 10 to 11).",
+          "pH below pI: net positive charge; pH above pI: net negative charge.",
+          "At pH 7.4, Asp and Glu are negatively charged; Lys and Arg are positively charged; His is mostly neutral (pKa about 6)."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Average the pair that hugs zero.",
+          "meaning": "List the charge states from low to high pH. Find the net-zero form and average the two pKa values on either side of it; that average is the pI."
+        }
+      },
+      "refs": [
+        "Amino acids: acid-base behavior, titration curves and isoelectric point"
+      ],
+      "status": "draft-ai"
+    }
+  ]
+}

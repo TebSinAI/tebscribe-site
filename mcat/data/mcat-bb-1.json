@@ -1,0 +1,1915 @@
+{
+  "passages": [
+    {
+      "id": "mp-bb-001",
+      "section": "bb",
+      "subject": "biology",
+      "title": "Beta-2 adrenergic receptor desensitization and cAMP",
+      "paragraphs": [
+        "G-protein-coupled receptors (GPCRs) are seven-transmembrane proteins that relay extracellular signals to intracellular effectors. When an agonist binds the beta-2 adrenergic receptor, the receptor acts as a guanine nucleotide exchange factor for the heterotrimeric G protein Gs. The activated Gs alpha subunit separates from the beta-gamma dimer and stimulates adenylyl cyclase, which converts ATP to cyclic AMP (cAMP). cAMP activates protein kinase A (PKA), and phosphodiesterases (PDEs) terminate the signal by hydrolyzing cAMP to AMP.",
+        "Continued exposure to agonist reduces the response over minutes, a process called desensitization. One proposed mechanism is that G-protein-coupled receptor kinases (GRKs) phosphorylate serine and threonine residues in the receptor's cytoplasmic C-terminal tail. The phosphorylated tail recruits beta-arrestin, which sterically blocks further coupling to Gs and promotes receptor internalization.",
+        "To test this mechanism, researchers expressed either the wild-type receptor or a mutant receptor in a cultured cell line that has very few endogenous adrenergic receptors. In the mutant, every serine and threonine in the C-terminal tail was replaced with alanine, so the tail could not be phosphorylated by GRKs. Expression levels at the cell surface were confirmed to be equal for the two receptors.",
+        "Cells were treated with vehicle, the beta-adrenergic agonist isoproterenol (1 uM), isoproterenol plus the beta-adrenergic antagonist propranolol (10 uM), forskolin (a compound that activates adenylyl cyclase directly, without a receptor or G protein), or isoproterenol plus IBMX, a broad PDE inhibitor. Intracellular cAMP was measured 5 and 30 minutes after treatment began. Results are shown in Table 1.",
+        "The researchers concluded that receptor phosphorylation is required for most of the loss of signaling seen during sustained agonist exposure, and that this loss occurs upstream of adenylyl cyclase."
+      ],
+      "figure": {
+        "caption": "Table 1 Mean intracellular cAMP (pmol/mg protein) after treatment",
+        "headers": [
+          "Condition",
+          "Receptor",
+          "cAMP at 5 min",
+          "cAMP at 30 min"
+        ],
+        "rows": [
+          [
+            "1 Vehicle",
+            "Wild type",
+            "5",
+            "5"
+          ],
+          [
+            "2 Isoproterenol",
+            "Wild type",
+            "120",
+            "40"
+          ],
+          [
+            "3 Isoproterenol + propranolol",
+            "Wild type",
+            "8",
+            "6"
+          ],
+          [
+            "4 Forskolin",
+            "Wild type",
+            "150",
+            "145"
+          ],
+          [
+            "5 Isoproterenol",
+            "Tail mutant",
+            "125",
+            "110"
+          ],
+          [
+            "6 Isoproterenol + IBMX",
+            "Wild type",
+            "210",
+            "150"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "An experiment with a phosphorylation-deficient beta-2 adrenergic receptor tests whether GRK phosphorylation of the receptor tail causes desensitization of cAMP signaling.",
+        "paragraphs": [
+          "P1: Outlines the Gs-adenylyl cyclase-cAMP-PKA pathway and its termination by PDEs.",
+          "P2: Proposes GRK phosphorylation and beta-arrestin binding as the desensitization mechanism.",
+          "P3: Describes wild-type and alanine-substituted tail mutant receptors expressed at equal levels.",
+          "P4: Lists the drug treatments and the cAMP measurements at 5 and 30 minutes.",
+          "P5: States the conclusion that receptor phosphorylation drives desensitization upstream of adenylyl cyclase."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-bb-002",
+      "section": "bb",
+      "subject": "biology",
+      "title": "Costimulation and anergy in CD4 T-cell activation",
+      "paragraphs": [
+        "Naive CD4 T cells circulate through lymph nodes, where dendritic cells display peptide fragments of foreign proteins on major histocompatibility complex (MHC) class II molecules. According to the two-signal model, full activation of a naive T cell requires signal 1, recognition of a specific peptide-MHC complex by the T-cell receptor (TCR), and signal 2, a costimulatory signal delivered when CD28 on the T cell binds B7 proteins (CD80 and CD86) on the antigen-presenting cell. Activated T cells secrete the cytokine interleukin-2 (IL-2) and proliferate.",
+        "Researchers studied naive CD4 T cells from mice in which nearly all T cells carry one transgenic TCR specific for a single peptide from a bacterial protein. The T cells were labeled with a fluorescent dye that is diluted by half with each cell division, so the percentage of cells that had divided could be measured by flow cytometry after 3 days.",
+        "T cells were cultured with dendritic cells under five conditions. In some cultures the dendritic cells were first incubated with the specific peptide. In others they received an irrelevant peptide that binds the same MHC class II molecule but is not recognized by the transgenic TCR. Blocking reagents were an antibody against MHC class II and CTLA4-Ig, a soluble fusion protein that binds B7 and prevents it from engaging CD28. IL-2 in the medium was measured at 24 hours (Table 1).",
+        "In a second phase, T cells recovered from condition 2 and condition 4 were rested for 5 days without antigen and then restimulated with fresh dendritic cells carrying the specific peptide, with no blocking reagents present (Table 2).",
+        "The researchers proposed that TCR engagement in the absence of costimulation does not simply fail to activate a T cell but places it in a lasting unresponsive state."
+      ],
+      "figure": {
+        "caption": "Table 1 IL-2 at 24 h and percentage of divided T cells at day 3",
+        "headers": [
+          "Condition",
+          "Dendritic cell treatment",
+          "IL-2 (pg/mL)",
+          "Divided cells (%)"
+        ],
+        "rows": [
+          [
+            "1",
+            "Specific peptide",
+            "850",
+            "78"
+          ],
+          [
+            "2",
+            "No peptide",
+            "20",
+            "3"
+          ],
+          [
+            "3",
+            "Specific peptide + anti-MHC II",
+            "35",
+            "5"
+          ],
+          [
+            "4",
+            "Specific peptide + CTLA4-Ig",
+            "90",
+            "12"
+          ],
+          [
+            "5",
+            "Irrelevant peptide",
+            "25",
+            "4"
+          ]
+        ]
+      },
+      "figure2": {
+        "caption": "Table 2 Response to restimulation with specific peptide after 5 days of rest",
+        "headers": [
+          "T cells recovered from",
+          "IL-2 (pg/mL)",
+          "Divided cells (%)"
+        ],
+        "rows": [
+          [
+            "Condition 2 (no peptide)",
+            "800",
+            "74"
+          ],
+          [
+            "Condition 4 (peptide + CTLA4-Ig)",
+            "110",
+            "15"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "An experiment with TCR-transgenic CD4 T cells tests the two-signal model and asks whether antigen recognition without CD28 costimulation leaves T cells unresponsive.",
+        "paragraphs": [
+          "P1: Explains MHC II presentation and the two-signal model of naive T-cell activation.",
+          "P2: Describes the TCR-transgenic T cells and the dye-dilution measure of division.",
+          "P3: Lists the five culture conditions, including the irrelevant peptide and the two blocking reagents.",
+          "P4: Describes restimulation of cells from conditions 2 and 4 after a rest period.",
+          "P5: Proposes that signal 1 without signal 2 produces a lasting unresponsive state."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-bb-003",
+      "section": "bb",
+      "subject": "biochemistry",
+      "title": "Medium-chain acyl-CoA dehydrogenase deficiency during fasting",
+      "paragraphs": [
+        "During fasting, adipose tissue releases fatty acids that the liver and muscle oxidize for energy. Long-chain fatty acids are activated to acyl-CoA in the cytosol and enter the mitochondrial matrix through the carnitine shuttle. In the matrix, each round of beta-oxidation removes two carbons as acetyl-CoA and generates one FADH2 and one NADH. The first step of each round is catalyzed by an acyl-CoA dehydrogenase, and different dehydrogenases prefer acyl chains of different lengths: very long, medium or short.",
+        "In the fasting liver, acetyl-CoA from beta-oxidation is converted to the ketone bodies acetoacetate and beta-hydroxybutyrate, which are exported to tissues such as the brain. Acetyl-CoA also allosterically activates pyruvate carboxylase, the first enzyme of gluconeogenesis from pyruvate, and the NADH and ATP generated by fatty acid oxidation support gluconeogenesis.",
+        "Medium-chain acyl-CoA dehydrogenase (MCAD) deficiency is an autosomal recessive disorder. Affected children usually appear well but can become lethargic or unresponsive during prolonged fasting or illness. To characterize the metabolic profile, a research team admitted affected children and age-matched healthy controls for a supervised fast that was stopped at 12 hours or earlier if blood glucose fell below a safety threshold.",
+        "At the end of the fast, plasma glucose, beta-hydroxybutyrate and acylcarnitines were measured. Acylcarnitines form when acyl groups that accumulate in the matrix are transferred from CoA to carnitine; they leave the cell and appear in plasma, so their chain length reflects where beta-oxidation is blocked. Urinary dicarboxylic acids, products of omega-oxidation of fatty acids in the endoplasmic reticulum, were also measured (Table 1).",
+        "The team concluded that the profile could guide early recognition and management of the disorder."
+      ],
+      "figure": {
+        "caption": "Table 1 Mean values at the end of a supervised fast",
+        "headers": [
+          "Measure",
+          "Controls",
+          "MCAD-deficient children"
+        ],
+        "rows": [
+          [
+            "Plasma glucose (mg/dL)",
+            "80",
+            "45"
+          ],
+          [
+            "Plasma beta-hydroxybutyrate (mM)",
+            "1.5",
+            "0.2"
+          ],
+          [
+            "Plasma octanoylcarnitine, C8 (uM)",
+            "0.1",
+            "4.0"
+          ],
+          [
+            "Plasma palmitoylcarnitine, C16 (uM)",
+            "0.15",
+            "0.18"
+          ],
+          [
+            "Urinary dicarboxylic acids (relative units)",
+            "1",
+            "12"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "A fasting study of children with MCAD deficiency shows how a block in medium-chain beta-oxidation causes hypoketotic hypoglycemia and characteristic acylcarnitine and urine findings.",
+        "paragraphs": [
+          "P1: Reviews fatty acid activation, the carnitine shuttle and chain-length-specific beta-oxidation.",
+          "P2: Links hepatic beta-oxidation to ketogenesis and to support of gluconeogenesis.",
+          "P3: Introduces MCAD deficiency and the design of a supervised fasting study.",
+          "P4: Explains the measured markers, including acylcarnitines and dicarboxylic acids.",
+          "P5: States that the profile can guide recognition and management."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-bb-004",
+      "section": "bb",
+      "subject": "biology",
+      "title": "Regulatory mutants of the E. coli lac operon",
+      "paragraphs": [
+        "The lac operon of Escherichia coli contains three structural genes, including lacZ, which encodes beta-galactosidase. The genes are transcribed as one mRNA from a single promoter. Transcription is controlled by two regulators. The lac repressor, encoded by the separate lacI gene, binds an operator sequence that overlaps the promoter and blocks RNA polymerase. When lactose is present, some of it is converted to allolactose, which binds the repressor and lowers its affinity for the operator.",
+        "The second regulator is the catabolite activator protein (CAP). When glucose is scarce, adenylate cyclase activity rises and cAMP accumulates. The cAMP-CAP complex binds a site upstream of the promoter and helps recruit RNA polymerase, greatly increasing transcription. When glucose is abundant, cAMP is low and transcription of the operon stays low even if lactose is present.",
+        "A student measured beta-galactosidase activity in four strains grown to the same density in minimal medium under three carbon-source conditions: glycerol alone, glycerol plus lactose, and glycerol plus lactose plus glucose. Glycerol supports growth but does not cause the strong reduction in cAMP that glucose causes. The strains were wild type; a lacI mutant producing no functional repressor; a lacI-S mutant whose repressor binds the operator normally but cannot bind allolactose; and a cya mutant lacking adenylate cyclase.",
+        "Activity was expressed in arbitrary units, normalized to cell density. Each value in Table 1 is the mean of three independent cultures, and the variation among replicates was less than 10% of the mean. An activity of about 2 units represents the basal level expected when the operator is occupied by repressor."
+      ],
+      "figure": {
+        "caption": "Table 1 Beta-galactosidase activity (arbitrary units)",
+        "headers": [
+          "Strain",
+          "Glycerol",
+          "Glycerol + lactose",
+          "Glycerol + lactose + glucose"
+        ],
+        "rows": [
+          [
+            "Wild type",
+            "2",
+            "1000",
+            "50"
+          ],
+          [
+            "lacI (no repressor)",
+            "1000",
+            "1000",
+            "50"
+          ],
+          [
+            "lacI-S (no allolactose binding)",
+            "2",
+            "2",
+            "2"
+          ],
+          [
+            "cya (no adenylate cyclase)",
+            "2",
+            "30",
+            "30"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Beta-galactosidase activity in lac regulatory mutants grown on different carbon sources reveals how the repressor and cAMP-CAP separately control the operon.",
+        "paragraphs": [
+          "P1: Describes the operon, the lac repressor, the operator and induction by allolactose.",
+          "P2: Explains positive control by cAMP-CAP and its link to glucose levels.",
+          "P3: Describes the four strains and the three carbon-source conditions.",
+          "P4: Explains how activity was measured, normalized and replicated."
+        ]
+      },
+      "status": "draft-ai"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mc-bb-001",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "passageId": "mp-bb-001",
+      "topic": "G-protein activation by GPCRs",
+      "difficulty": 1,
+      "tags": [
+        "cc-3a",
+        "signal-transduction",
+        "gpcr"
+      ],
+      "lead": "Which event directly converts the Gs alpha subunit to its active form after the receptor binds isoproterenol?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Phosphorylation of Gs alpha by protein kinase A"
+        },
+        {
+          "id": "B",
+          "text": "Release of GDP from Gs alpha and binding of GTP"
+        },
+        {
+          "id": "C",
+          "text": "Hydrolysis of GTP to GDP by the Gs alpha subunit"
+        },
+        {
+          "id": "D",
+          "text": "Binding of cAMP to a regulatory site on Gs alpha"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        1
+      ],
+      "explanation": {
+        "summary": "Recall how an agonist-bound GPCR switches a heterotrimeric G protein on.",
+        "correct": "The agonist-bound receptor acts as a guanine nucleotide exchange factor (paragraph 1). It opens the nucleotide pocket of Gs alpha so GDP leaves; because cytosolic GTP is far more abundant than GDP, GTP binds. GTP-bound Gs alpha changes shape, separates from beta-gamma, and stimulates adenylyl cyclase. The switch is nucleotide exchange, not a covalent modification.",
+        "distractors": {
+          "A": "PKA acts downstream of cAMP; it does not switch on Gs alpha, and receptor-driven activation does not require phosphorylation of the G protein.",
+          "C": "GTP hydrolysis by the intrinsic GTPase of Gs alpha is the off switch that returns the subunit to its inactive GDP-bound state.",
+          "D": "cAMP is the product of adenylyl cyclase; it binds the regulatory subunits of PKA, not Gs alpha."
+        },
+        "pearl": "A GPCR is a GEF: it swaps GDP for GTP on the alpha subunit; the alpha subunit's own GTPase turns it off.",
+        "highYield": [
+          "Gs stimulates adenylyl cyclase; Gi inhibits adenylyl cyclase; Gq activates phospholipase C (IP3 and DAG).",
+          "Active G alpha carries GTP; inactive G alpha carries GDP and is bound to beta-gamma.",
+          "cAMP activates PKA by binding its regulatory subunits and releasing the catalytic subunits.",
+          "Phosphodiesterases hydrolyze cAMP to AMP and terminate the signal."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "GTP = Go, GDP = Done",
+          "meaning": "A G alpha subunit holding GTP is active (Go). After its own GTPase cleaves GTP to GDP, the signal is done. The receptor's job is to swap GDP out for GTP."
+        }
+      },
+      "refs": [
+        "Signal transduction: G-protein-coupled receptors and second messengers"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-002",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "data-stats",
+      "passageId": "mp-bb-001",
+      "topic": "Interpreting desensitization data",
+      "difficulty": 2,
+      "tags": [
+        "cc-3a",
+        "signal-transduction",
+        "data-interpretation"
+      ],
+      "lead": "Comparison of conditions 2 and 5 in Table 1 best supports which conclusion?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Isoproterenol activates adenylyl cyclase directly, without acting through the receptor."
+        },
+        {
+          "id": "B",
+          "text": "Phosphodiesterase activity accounts for most of the decline in cAMP in wild-type cells."
+        },
+        {
+          "id": "C",
+          "text": "The fall in wild-type cAMP between 5 and 30 minutes depends on phosphorylation of the receptor tail."
+        },
+        {
+          "id": "D",
+          "text": "The tail mutant binds isoproterenol with much higher affinity than the wild-type receptor."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Draw a conclusion by comparing two conditions that differ in only one variable.",
+        "correct": "Conditions 2 and 5 differ only in the receptor. At 5 minutes both give similar cAMP (120 vs 125), so the mutant signals normally at first. At 30 minutes wild-type cAMP has fallen to 40 (a 67% loss) while the mutant remains at 110 (about a 12% loss). Since the mutant cannot be phosphorylated in its tail, the large decline in wild-type cells requires tail phosphorylation.",
+        "distractors": {
+          "A": "Propranolol nearly abolishes the response (condition 3), so isoproterenol acts through the receptor, and conditions 2 and 5 do not address this.",
+          "B": "Even with PDE blocked by IBMX (condition 6), cAMP falls from 210 to 150, and PDE is not the variable that differs between conditions 2 and 5.",
+          "D": "The nearly equal 5-minute responses give no sign of a large affinity difference; the two receptors differ in how the response decays over time."
+        },
+        "pearl": "When two conditions differ in one variable, attribute the difference in outcome to that variable, and check the early time point to rule out a baseline difference.",
+        "highYield": [
+          "Homologous desensitization: GRKs phosphorylate agonist-occupied receptors, and beta-arrestin then blocks G-protein coupling.",
+          "Beta-arrestin also promotes clathrin-mediated internalization of the receptor.",
+          "Equal early responses but different late responses point to a difference in desensitization, not in initial activation.",
+          "Always identify the single variable that differs between the conditions being compared."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Same start, different finish: blame the decay",
+          "meaning": "If two groups match at the first time point but diverge later, the manipulated variable affects how the signal fades, not how it begins."
+        }
+      },
+      "refs": [
+        "Signal transduction: receptor desensitization",
+        "Research skills: comparing experimental conditions"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-003",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-001",
+      "topic": "Locating a pathway step with forskolin",
+      "difficulty": 2,
+      "tags": [
+        "cc-3a",
+        "signal-transduction",
+        "adenylyl-cyclase"
+      ],
+      "lead": "The forskolin result (condition 4) most directly supports the claim that desensitization occurs upstream of adenylyl cyclase because:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "forskolin produced a smaller cAMP response than isoproterenol at 5 minutes."
+        },
+        {
+          "id": "B",
+          "text": "forskolin binds the beta-2 receptor at a site distinct from isoproterenol."
+        },
+        {
+          "id": "C",
+          "text": "propranolol was not tested in combination with forskolin."
+        },
+        {
+          "id": "D",
+          "text": "cAMP stays high at 30 minutes when adenylyl cyclase is activated without the receptor."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        4,
+        5
+      ],
+      "explanation": {
+        "summary": "Use a drug that bypasses part of a pathway to locate where a change occurs.",
+        "correct": "Forskolin activates adenylyl cyclase directly, bypassing the receptor and Gs (paragraph 4). Its cAMP level barely changes from 5 to 30 minutes (150 to 145). So at 30 minutes the cyclase, ATP supply and the rest of the machinery downstream of the receptor still work, and PDE does not by itself erase the signal. The 30-minute loss seen with isoproterenol must therefore arise at a step before adenylyl cyclase, such as the receptor or its coupling to Gs.",
+        "distractors": {
+          "A": "This is factually wrong (forskolin gave 150 vs 120), and the size of the early response does not show where desensitization occurs.",
+          "B": "The passage states forskolin works without a receptor or G protein; it does not bind the beta-2 receptor.",
+          "C": "An absent control cannot support a claim; the argument rests on the sustained forskolin response."
+        },
+        "pearl": "A bypass drug that keeps working when the normal route fails places the defect upstream of the bypass point.",
+        "highYield": [
+          "Forskolin directly activates most adenylyl cyclase isoforms.",
+          "Cholera toxin locks Gs alpha in the active state; pertussis toxin blocks Gi activation.",
+          "IBMX and caffeine inhibit phosphodiesterases and prolong cAMP signals.",
+          "Bypassing a step tells you whether the components after that step are intact."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Detour around the roadblock",
+          "meaning": "If traffic flows when you take a detour that joins the road past a certain point, the roadblock must lie before that point. Forskolin joins the pathway at adenylyl cyclase."
+        }
+      },
+      "refs": [
+        "Signal transduction: adenylyl cyclase and pharmacological tools"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-004",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-001",
+      "topic": "Cholera toxin and Gs signaling",
+      "difficulty": 3,
+      "tags": [
+        "cc-3a",
+        "signal-transduction",
+        "bacterial-toxins"
+      ],
+      "lead": "Cholera toxin ADP-ribosylates the Gs alpha subunit and blocks its GTPase activity. If wild-type cells were treated with cholera toxin and no agonist, which result would be expected?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "cAMP would be elevated without agonist, and propranolol would not lower it."
+        },
+        {
+          "id": "B",
+          "text": "cAMP would fall below vehicle levels because Gs alpha could no longer bind GTP."
+        },
+        {
+          "id": "C",
+          "text": "cAMP would rise only after isoproterenol was added, then decline faster than in condition 2."
+        },
+        {
+          "id": "D",
+          "text": "cAMP would be unchanged, because the toxin acts on the receptor rather than on Gs."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1
+      ],
+      "explanation": {
+        "summary": "Predict the effect of locking a G protein in its active state.",
+        "correct": "Gs alpha is turned off when its intrinsic GTPase hydrolyzes bound GTP. Cholera toxin blocks that GTPase, so once Gs alpha binds GTP (which happens spontaneously at a low rate even without agonist) it stays active and keeps stimulating adenylyl cyclase. cAMP therefore rises without agonist. Because the step being held on lies downstream of the receptor, the receptor antagonist propranolol cannot reverse it.",
+        "distractors": {
+          "B": "The toxin blocks GTP hydrolysis, not GTP binding; Gs alpha stays in its active GTP-bound form.",
+          "C": "Activation does not require agonist once the GTPase is blocked, and a locked-on G protein would not decline faster.",
+          "D": "The toxin modifies Gs alpha itself, as the question states, not the receptor."
+        },
+        "pearl": "Blocking a G protein's GTPase keeps it on; blocking its GTP binding keeps it off.",
+        "highYield": [
+          "Cholera toxin ADP-ribosylates Gs alpha, inhibiting its GTPase and raising cAMP in intestinal cells.",
+          "Pertussis toxin ADP-ribosylates Gi alpha, preventing its activation, so cAMP rises because inhibition is lost.",
+          "Antagonists at the receptor cannot reverse changes located downstream of the receptor.",
+          "Raised cAMP in intestinal epithelium opens CFTR chloride channels, causing watery diarrhea."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Cholera keeps Gs ON; Pertussis keeps Gi OFF",
+          "meaning": "Both toxins raise cAMP, but by opposite routes: cholera toxin holds the stimulatory G protein active, while pertussis toxin stops the inhibitory G protein from turning on."
+        }
+      },
+      "refs": [
+        "Signal transduction: G-protein regulation and bacterial toxins"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-005",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "research-design",
+      "passageId": "mp-bb-001",
+      "topic": "Purpose of an antagonist control",
+      "difficulty": 2,
+      "tags": [
+        "cc-3a",
+        "experimental-design",
+        "controls"
+      ],
+      "lead": "What is the main purpose of including condition 3 in the experiment?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To measure baseline cAMP in cells that receive no drug"
+        },
+        {
+          "id": "B",
+          "text": "To show that the isoproterenol response requires beta receptors"
+        },
+        {
+          "id": "C",
+          "text": "To show that propranolol directly inhibits adenylyl cyclase"
+        },
+        {
+          "id": "D",
+          "text": "To test whether receptor phosphorylation is required for desensitization"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        4
+      ],
+      "explanation": {
+        "summary": "Identify what a pharmacological control establishes in a signaling experiment.",
+        "correct": "Condition 3 adds a beta-adrenergic antagonist to isoproterenol. Propranolol competes with the agonist for the receptor's binding site. Because cAMP stays near vehicle levels (8 and 6), the isoproterenol response must depend on agonist binding to the beta-adrenergic receptor, not on some off-target action of the drug. This specificity control makes the receptor the confirmed starting point of the pathway being studied.",
+        "distractors": {
+          "A": "Baseline cAMP is measured by the vehicle condition (condition 1), not by a condition that contains two drugs.",
+          "C": "Propranolol is a receptor antagonist; the experiment gives no evidence that it acts on adenylyl cyclase, and the forskolin condition was not tested with it.",
+          "D": "The role of phosphorylation is tested by comparing the wild-type and tail mutant receptors (conditions 2 and 5)."
+        },
+        "pearl": "An antagonist that blocks a response shows the response runs through that antagonist's receptor.",
+        "highYield": [
+          "Vehicle controls set baseline; antagonist controls establish receptor specificity.",
+          "Competitive antagonists bind the agonist site without activating the receptor.",
+          "Propranolol is a nonselective beta-blocker; isoproterenol is a nonselective beta agonist.",
+          "A positive control (here forskolin) shows the downstream measurement system can respond."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Block it to own it",
+          "meaning": "If blocking a receptor abolishes a drug's effect, the effect belongs to that receptor. Antagonist conditions test the specificity of an agonist response."
+        }
+      },
+      "refs": [
+        "Research design: positive, negative and specificity controls"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-006",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "passageId": "mp-bb-002",
+      "topic": "MHC class II antigen processing",
+      "difficulty": 1,
+      "tags": [
+        "cc-3b",
+        "immune-system",
+        "antigen-presentation"
+      ],
+      "lead": "Peptides displayed by the molecule blocked in condition 3 are typically derived from:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "proteins synthesized in the cytosol and cleaved by the proteasome."
+        },
+        {
+          "id": "B",
+          "text": "self lipids loaded onto the molecule in the endoplasmic reticulum."
+        },
+        {
+          "id": "C",
+          "text": "extracellular proteins internalized and degraded in endosomal compartments."
+        },
+        {
+          "id": "D",
+          "text": "antibodies secreted by plasma cells and bound at the cell surface."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        1,
+        3
+      ],
+      "explanation": {
+        "summary": "Recall the source of peptides presented on MHC class I versus class II.",
+        "correct": "Condition 3 uses an antibody against MHC class II. Antigen-presenting cells take up extracellular proteins by endocytosis or phagocytosis; the proteins are degraded by proteases in acidified endosomes and lysosomes, and the resulting peptides are loaded onto MHC class II in those compartments before transport to the surface. MHC class II-peptide complexes are recognized by CD4 T cells.",
+        "distractors": {
+          "A": "Cytosolic proteins cleaved by the proteasome are the source of MHC class I peptides, presented to CD8 T cells.",
+          "B": "MHC class II presents peptides, not lipids; lipid antigens are presented by a different family of molecules.",
+          "D": "Antibodies are not the typical source of peptides for MHC class II; presented peptides come from internalized antigens in general."
+        },
+        "pearl": "Class II = outside proteins, endosomes, CD4. Class I = inside proteins, proteasome, CD8.",
+        "highYield": [
+          "MHC class I is on all nucleated cells; MHC class II is mainly on professional APCs (dendritic cells, macrophages, B cells).",
+          "Class I peptides: proteasome -> TAP transporter -> loaded in the ER.",
+          "Class II peptides: endocytosed protein -> endosomal proteases -> loaded in endosomes after the invariant chain is removed.",
+          "CD4 binds MHC class II; CD8 binds MHC class I."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "classic",
+          "text": "Rule of 8: CD4 x MHC II = 8, CD8 x MHC I = 8",
+          "meaning": "Multiplying the CD number by the MHC class gives 8 in both correct pairings, which helps you match CD4 T cells to MHC class II and CD8 T cells to MHC class I."
+        }
+      },
+      "refs": [
+        "Immune system: antigen processing and presentation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-007",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-002",
+      "topic": "Two-signal model of T-cell activation",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "immune-system",
+        "costimulation"
+      ],
+      "lead": "The results of condition 4 are best explained by which statement?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "TCR recognition of peptide-MHC is not sufficient for full activation without CD28 engagement by B7."
+        },
+        {
+          "id": "B",
+          "text": "CTLA4-Ig prevents the specific peptide from binding to MHC class II on dendritic cells."
+        },
+        {
+          "id": "C",
+          "text": "CTLA4-Ig kills dendritic cells, removing the source of antigen from the culture."
+        },
+        {
+          "id": "D",
+          "text": "Signal 2 alone is sufficient to trigger IL-2 secretion and proliferation."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1,
+        3
+      ],
+      "explanation": {
+        "summary": "Apply the two-signal model to an experiment that blocks costimulation.",
+        "correct": "In condition 4 the dendritic cells carry the specific peptide, so signal 1 is available, but CTLA4-Ig binds B7 and prevents CD28 engagement (paragraph 3). IL-2 falls from 850 to 90 pg/mL and division from 78% to 12%. Signal 1 without signal 2 therefore does not produce full activation, which is exactly the prediction of the two-signal model.",
+        "distractors": {
+          "B": "The passage says CTLA4-Ig binds B7; nothing indicates it blocks peptide loading, which is what anti-MHC II addresses in condition 3.",
+          "C": "Nothing in the passage indicates that CTLA4-Ig is toxic; it acts by blocking B7, and the cells still received peptide-MHC.",
+          "D": "Condition 4 removes signal 2, so it cannot test whether signal 2 alone suffices; conditions 2 and 5, which have B7 but no specific peptide, show it does not."
+        },
+        "pearl": "Naive T cells need both antigen (signal 1) and costimulation (signal 2) for full activation.",
+        "highYield": [
+          "Signal 1: TCR binds a specific peptide-MHC complex; CD4 or CD8 binds the MHC as coreceptor.",
+          "Signal 2: CD28 on the T cell binds B7-1 (CD80) or B7-2 (CD86) on the APC.",
+          "CTLA-4 on activated T cells binds B7 with higher affinity than CD28 and delivers an inhibitory signal.",
+          "IL-2 acts as an autocrine growth factor that drives T-cell proliferation."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Key plus ignition button",
+          "meaning": "Like a car that needs both the right key (specific peptide-MHC) and a press of the start button (CD28-B7), a naive T cell starts only when both signals arrive together."
+        }
+      },
+      "refs": [
+        "Immune system: T-cell activation and costimulation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-008",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "data-stats",
+      "passageId": "mp-bb-002",
+      "topic": "Interpreting anergy data",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "immune-system",
+        "data-interpretation"
+      ],
+      "lead": "Which conclusion is best supported by Table 2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Five days of rest without antigen restores full responsiveness to any T cell."
+        },
+        {
+          "id": "B",
+          "text": "T cells from condition 4 died during the rest period, leaving too few cells to respond."
+        },
+        {
+          "id": "C",
+          "text": "Restimulation fails because the dendritic cells in phase 2 lack B7."
+        },
+        {
+          "id": "D",
+          "text": "Signal 1 without signal 2 left T cells hyporesponsive to later full stimulation."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        4,
+        5
+      ],
+      "explanation": {
+        "summary": "Interpret a restimulation experiment as evidence of T-cell anergy.",
+        "correct": "In phase 2 both groups were restimulated identically, with fresh dendritic cells carrying the specific peptide and no blocking reagents, so both signals were available. Cells that had never seen antigen (condition 2) responded strongly (800 pg/mL, 74%). Cells that had earlier received peptide while B7 was blocked (condition 4) responded poorly (110 pg/mL, 15%). The earlier signal 1 without signal 2 left a lasting unresponsive state, called anergy.",
+        "distractors": {
+          "A": "Cells from condition 4 remained hyporesponsive after rest, so rest did not restore responsiveness to all cells.",
+          "B": "The passage provides no data on cell death, and dye dilution measures the percentage of cells dividing, which would not fall simply because fewer cells were present.",
+          "C": "The same fresh dendritic cells restored a strong response in cells from condition 2, so the APCs could deliver both signals."
+        },
+        "pearl": "Anergy is a learned unresponsiveness: signal 1 without signal 2 turns a T cell off for later encounters.",
+        "highYield": [
+          "Clonal anergy is one mechanism of peripheral tolerance to self antigens.",
+          "Self antigens presented by APCs lacking costimulatory molecules tend to induce anergy.",
+          "Central tolerance removes strongly self-reactive T cells in the thymus (negative selection).",
+          "Regulatory T cells (CD4+ FoxP3+) provide another form of peripheral tolerance."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "One signal is not neutral; it is a no",
+          "meaning": "A naive T cell that sees antigen without costimulation is not merely left unactivated; it is switched into anergy and resists later activation."
+        }
+      },
+      "refs": [
+        "Immune system: self-tolerance and anergy",
+        "Research skills: interpreting tables"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-009",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "research-design",
+      "passageId": "mp-bb-002",
+      "topic": "Role of the irrelevant-peptide control",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "experimental-design",
+        "controls"
+      ],
+      "lead": "Condition 5 was included primarily to show that:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "MHC class II molecules are required for T-cell activation."
+        },
+        {
+          "id": "B",
+          "text": "the response requires a peptide the TCR specifically recognizes."
+        },
+        {
+          "id": "C",
+          "text": "costimulation through CD28 is required for IL-2 secretion."
+        },
+        {
+          "id": "D",
+          "text": "dendritic cells can process whole proteins into peptides."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Identify what an irrelevant-antigen control establishes.",
+        "correct": "The irrelevant peptide binds the same MHC class II molecule but is not recognized by the transgenic TCR (paragraph 3). Peptide-loaded MHC and normal B7 are therefore present, yet IL-2 (25 pg/mL) and division (4%) stay at background. This rules out the possibility that adding any peptide, or nonspecific dendritic cell effects, drives activation; the response requires specific TCR recognition.",
+        "distractors": {
+          "A": "The requirement for MHC class II is tested by the anti-MHC II antibody in condition 3.",
+          "C": "The requirement for costimulation is tested by CTLA4-Ig in condition 4.",
+          "D": "The experiment supplied peptides, not whole proteins, so antigen processing was not examined."
+        },
+        "pearl": "Match each control to the one alternative explanation it rules out.",
+        "highYield": [
+          "Each TCR is specific for one peptide-MHC combination.",
+          "TCR diversity arises from V(D)J recombination during T-cell development in the thymus.",
+          "A specificity control keeps every element the same except the identity of the antigen.",
+          "Negative controls show what happens when the critical ingredient is missing."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Swap only the key",
+          "meaning": "An irrelevant-antigen control changes nothing but the identity of the antigen. If the response vanishes, the response depends on that specific antigen."
+        }
+      },
+      "refs": [
+        "Research design: specificity controls",
+        "Immune system: TCR specificity"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-010",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "passageId": "mp-bb-002",
+      "topic": "Helper T cells in humoral immunity",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "immune-system",
+        "b-cells"
+      ],
+      "lead": "Activated CD4 helper T cells most directly contribute to antibody responses against protein antigens by:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "providing CD40 ligand and cytokines that drive B-cell class switching."
+        },
+        {
+          "id": "B",
+          "text": "secreting antibodies after differentiating into plasma cells in lymph node germinal centers."
+        },
+        {
+          "id": "C",
+          "text": "killing infected cells that display foreign peptides on MHC class I molecules."
+        },
+        {
+          "id": "D",
+          "text": "binding free antigen in the blood and delivering it to complement proteins."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1
+      ],
+      "explanation": {
+        "summary": "Recall how helper T cells support B-cell antibody responses.",
+        "correct": "A B cell binds a protein antigen through its B-cell receptor, internalizes it and presents peptides on MHC class II. A helper T cell that recognizes the same peptide binds the B cell and delivers CD40 ligand to CD40 on the B cell along with cytokines. These signals drive B-cell proliferation, germinal center formation, isotype class switching and affinity maturation, leading to high-affinity IgG and other switched antibodies.",
+        "distractors": {
+          "B": "Plasma cells arise from B cells, not T cells; T cells never secrete antibodies.",
+          "C": "Killing cells that display peptide on MHC class I is the role of CD8 cytotoxic T cells.",
+          "D": "T cells recognize processed peptide on MHC, not free antigen, and they do not deliver antigen to complement."
+        },
+        "pearl": "B cells make the antibodies; CD4 T cells give the help (CD40L and cytokines) that makes the antibodies strong and switched.",
+        "highYield": [
+          "Class switching changes the heavy-chain constant region (IgM -> IgG, IgA or IgE) without changing antigen specificity.",
+          "Affinity maturation results from somatic hypermutation and selection in germinal centers.",
+          "Helper T cells and B cells must recognize the same antigen, though often different epitopes of it.",
+          "Plasma cells secrete antibody; memory B cells provide faster secondary responses."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "CD4 helps, CD8 hits",
+          "meaning": "CD4 helper T cells coordinate other cells, including B cells for antibody production, while CD8 cytotoxic T cells directly kill infected or abnormal cells."
+        }
+      },
+      "refs": [
+        "Immune system: humoral immunity and T-cell help"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-011",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-bb-003",
+      "topic": "Carnitine shuttle",
+      "difficulty": 1,
+      "tags": [
+        "cc-1d",
+        "fatty-acid-oxidation",
+        "carnitine-shuttle"
+      ],
+      "lead": "Long-chain fatty acyl groups reach the site of beta-oxidation by which mechanism?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Free diffusion of fatty acyl-CoA across both mitochondrial membranes"
+        },
+        {
+          "id": "B",
+          "text": "Binding to albumin, which carries them into the mitochondrial matrix"
+        },
+        {
+          "id": "C",
+          "text": "Packaging into chylomicrons that fuse with the inner mitochondrial membrane"
+        },
+        {
+          "id": "D",
+          "text": "Transfer to carnitine, then transport across the inner membrane by a translocase"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        1
+      ],
+      "explanation": {
+        "summary": "Recall how long-chain fatty acids enter the mitochondrial matrix.",
+        "correct": "Long-chain acyl-CoA cannot cross the inner mitochondrial membrane. Carnitine palmitoyltransferase I (CPT I), on the outer membrane, transfers the acyl group from CoA to carnitine. Carnitine-acylcarnitine translocase carries acylcarnitine across the inner membrane, and CPT II in the matrix transfers the acyl group back to CoA for beta-oxidation. CPT I is inhibited by malonyl-CoA, which prevents newly made fatty acids from being oxidized.",
+        "distractors": {
+          "A": "Acyl-CoA cannot cross the inner mitochondrial membrane; that barrier is the reason the carnitine shuttle exists.",
+          "B": "Albumin carries free fatty acids in plasma to tissues; it does not enter cells or mitochondria.",
+          "C": "Chylomicrons transport dietary lipid in lymph and blood; they do not fuse with mitochondria."
+        },
+        "pearl": "Long chains need carnitine to cross the inner mitochondrial membrane; malonyl-CoA blocks CPT I during fat synthesis.",
+        "highYield": [
+          "Beta-oxidation occurs in the mitochondrial matrix; very-long-chain fatty acids begin oxidation in peroxisomes.",
+          "Each round of beta-oxidation yields 1 FADH2, 1 NADH and 1 acetyl-CoA.",
+          "Malonyl-CoA, the first intermediate of fatty acid synthesis, inhibits CPT I.",
+          "Medium- and short-chain fatty acids can enter mitochondria without the carnitine shuttle."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Carnitine is the ferry across the inner membrane",
+          "meaning": "Picture acyl groups boarding a carnitine ferry at CPT I, crossing the inner membrane by the translocase, and stepping off at CPT II back onto CoA in the matrix."
+        }
+      },
+      "refs": [
+        "Metabolism: fatty acid transport and beta-oxidation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-012",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-003",
+      "topic": "Why fatty acid oxidation defects cause hypoglycemia",
+      "difficulty": 3,
+      "tags": [
+        "cc-1d",
+        "gluconeogenesis",
+        "metabolic-regulation"
+      ],
+      "lead": "Which mechanism best accounts for the low plasma glucose in MCAD-deficient children at the end of the fast?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Excess acetyl-CoA from blocked beta-oxidation inhibits hepatic glycogenolysis."
+        },
+        {
+          "id": "B",
+          "text": "Reduced hepatic acetyl-CoA and ATP limit gluconeogenesis while tissues consume more glucose."
+        },
+        {
+          "id": "C",
+          "text": "Accumulated acylcarnitines stimulate insulin secretion from pancreatic beta cells."
+        },
+        {
+          "id": "D",
+          "text": "The MCAD enzyme itself is required to convert pyruvate to oxaloacetate."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2
+      ],
+      "explanation": {
+        "summary": "Connect impaired fatty acid oxidation to failure of fasting glucose homeostasis.",
+        "correct": "Paragraph 2 explains that hepatic beta-oxidation provides acetyl-CoA, which allosterically activates pyruvate carboxylase, and the NADH and ATP that gluconeogenesis needs. When oxidation stalls at medium-chain intermediates, less acetyl-CoA, NADH and ATP are produced, so gluconeogenesis slows. At the same time, muscle and other tissues that would normally burn fat rely more on glucose. After glycogen is depleted during a prolonged fast, glucose falls.",
+        "distractors": {
+          "A": "A block in beta-oxidation lowers, not raises, acetyl-CoA output, and acetyl-CoA is not a recognized inhibitor of glycogenolysis.",
+          "C": "Nothing in the passage links acylcarnitines to insulin secretion, and the explanation in paragraph 2 rests on substrate and energy supply.",
+          "D": "Pyruvate carboxylase, not MCAD, converts pyruvate to oxaloacetate; MCAD acts on medium-chain acyl-CoAs."
+        },
+        "pearl": "Fatty acid oxidation fuels gluconeogenesis: it supplies the acetyl-CoA activator and the ATP and NADH the pathway consumes.",
+        "highYield": [
+          "Pyruvate carboxylase (mitochondrial, needs biotin) is allosterically activated by acetyl-CoA.",
+          "Gluconeogenesis costs 4 ATP + 2 GTP + 2 NADH per glucose made from 2 pyruvate.",
+          "Liver glycogen is largely depleted after about 12-24 h of fasting in adults and sooner in young children.",
+          "Fatty acid oxidation defects classically present with hypoketotic hypoglycemia during fasting or illness."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Fat burning pays for sugar making",
+          "meaning": "The liver spends energy from fatty acid oxidation to make glucose. If fat cannot be burned, gluconeogenesis lacks both its activator (acetyl-CoA) and its energy, and fasting glucose falls."
+        }
+      },
+      "refs": [
+        "Metabolism: gluconeogenesis and its regulation",
+        "Metabolism: fasting state"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-013",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-bb-003",
+      "topic": "Acylcarnitine profile and site of block",
+      "difficulty": 2,
+      "tags": [
+        "cc-1d",
+        "fatty-acid-oxidation",
+        "data-interpretation"
+      ],
+      "lead": "Based on the acylcarnitine data in Table 1, which conclusion is best supported?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Long-chain acyl groups are shortened normally until they reach medium length, where oxidation stalls."
+        },
+        {
+          "id": "B",
+          "text": "Patients cannot transport palmitoyl groups into mitochondria through the carnitine shuttle."
+        },
+        {
+          "id": "C",
+          "text": "Patients oxidize medium-chain acyl groups faster than controls do."
+        },
+        {
+          "id": "D",
+          "text": "The block in patients lies at the final thiolase step that releases acetyl-CoA from short chains."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        4
+      ],
+      "explanation": {
+        "summary": "Locate a block in a sequential pathway from the intermediate that accumulates.",
+        "correct": "Acylcarnitines reflect acyl groups that pile up in the matrix (paragraph 4). Palmitoylcarnitine (C16) is about the same in patients and controls (0.18 vs 0.15 uM), so long-chain acyl groups are not accumulating and the early rounds of beta-oxidation proceed. Octanoylcarnitine (C8) is 40-fold higher in patients (4.0 vs 0.1 uM). The pathway therefore stalls when chains reach medium length, consistent with a defective medium-chain dehydrogenase.",
+        "distractors": {
+          "B": "A shuttle defect would prevent long-chain oxidation entirely and would not produce a 40-fold rise in a medium-chain species; C16 levels are normal.",
+          "C": "Accumulation of C8 indicates slower, not faster, processing of medium-chain acyl groups.",
+          "D": "A block at the final short-chain step would cause short-chain species to accumulate, whereas the data show a specific rise in C8."
+        },
+        "pearl": "In a linear pathway, the intermediate that piles up sits just before the blocked step.",
+        "highYield": [
+          "The substrate just upstream of a blocked enzyme accumulates; products downstream fall.",
+          "MCAD deficiency is marked by elevated C8 (octanoyl) carnitine on newborn screening.",
+          "Fold change is a quick way to compare groups without a calculator: 4.0/0.1 = 40.",
+          "Omega-oxidation in the ER produces dicarboxylic acids when beta-oxidation is impaired."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Traffic jam before the broken bridge",
+          "meaning": "Cars back up right before a broken bridge, not miles earlier and not after it. The acyl chain length that accumulates points to the enzyme that is broken."
+        }
+      },
+      "refs": [
+        "Metabolism: beta-oxidation",
+        "Research skills: reading data tables"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-014",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-003",
+      "topic": "Ketone bodies and brain fuel",
+      "difficulty": 3,
+      "tags": [
+        "cc-1d",
+        "ketogenesis",
+        "fuel-metabolism"
+      ],
+      "lead": "The children's fasting hypoglycemia occurs together with low beta-hydroxybutyrate. Why does this combination especially endanger the brain?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The brain stores large amounts of glycogen that cannot be mobilized without ketones."
+        },
+        {
+          "id": "B",
+          "text": "Ketone bodies inhibit glucose uptake by neurons, so low ketones paradoxically lower brain glucose."
+        },
+        {
+          "id": "C",
+          "text": "The brain relies on glucose and ketone bodies, and fatty acids contribute little to its energy."
+        },
+        {
+          "id": "D",
+          "text": "Beta-hydroxybutyrate is required to transport glucose across the blood-brain barrier."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Explain why hypoketotic hypoglycemia threatens the brain more than other tissues.",
+        "correct": "Fatty acids contribute little to brain energy production; the brain uses glucose and, during prolonged fasting, ketone bodies made by the liver from acetyl-CoA (paragraph 2). In MCAD deficiency, impaired hepatic beta-oxidation limits both ketogenesis (beta-hydroxybutyrate 0.2 vs 1.5 mM) and gluconeogenesis (glucose 45 vs 80 mg/dL). With both of its fuels low, the brain becomes energy-starved, consistent with the lethargy described in paragraph 3.",
+        "distractors": {
+          "A": "The brain holds only small glycogen stores, and their use does not depend on ketones.",
+          "B": "Ketones do not block neuronal glucose uptake; low ketones remove an alternative fuel rather than altering glucose entry.",
+          "D": "Glucose crosses the blood-brain barrier by GLUT1 facilitated transport, which does not require beta-hydroxybutyrate."
+        },
+        "pearl": "Brain fuel = glucose, plus ketones in prolonged fasting; red blood cells use glucose only.",
+        "highYield": [
+          "Ketogenesis occurs in liver mitochondria; HMG-CoA synthase is the key regulated enzyme.",
+          "The liver makes ketone bodies but cannot use them (it lacks succinyl-CoA:acetoacetate CoA transferase).",
+          "Red blood cells lack mitochondria and depend entirely on glycolysis.",
+          "In prolonged starvation, ketones can supply most of the brain's energy, sparing muscle protein."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Liver makes ketones; brain takes ketones",
+          "meaning": "The liver produces ketone bodies but cannot use them, while the brain cannot use fatty acids directly but readily uses ketones. A defect that stops hepatic fat oxidation starves the brain of both glucose and ketones."
+        }
+      },
+      "refs": [
+        "Metabolism: ketone bodies and tissue fuel preferences"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-015",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-003",
+      "topic": "Dietary management of MCAD deficiency",
+      "difficulty": 2,
+      "tags": [
+        "cc-1d",
+        "fatty-acid-oxidation",
+        "clinical-application"
+      ],
+      "lead": "Based on the passage, which management strategy is most appropriate for a child with MCAD deficiency?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A ketogenic diet that is very high in fat and low in carbohydrate"
+        },
+        {
+          "id": "B",
+          "text": "Daily supplements of medium-chain triglycerides as the main energy source"
+        },
+        {
+          "id": "C",
+          "text": "Planned overnight fasts to train the liver to increase gluconeogenesis"
+        },
+        {
+          "id": "D",
+          "text": "Frequent carbohydrate-containing meals and avoidance of prolonged fasting"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Choose a treatment that matches the biochemical defect.",
+        "correct": "Symptoms appear when fasting forces the body to rely on fatty acid oxidation (paragraph 3), and the block lies at the medium-chain step. Regular intake of carbohydrate keeps glucose available, reduces lipolysis and reliance on beta-oxidation, and avoids the hypoketotic hypoglycemia shown in Table 1. Extra carbohydrate during illness serves the same purpose.",
+        "distractors": {
+          "A": "A high-fat, low-carbohydrate diet forces reliance on beta-oxidation and ketogenesis, the very pathway that is impaired.",
+          "B": "Medium-chain triglycerides deliver medium-chain fatty acids, which require MCAD; they would feed directly into the blocked step.",
+          "C": "Prolonged fasting is what precipitates the crisis, and gluconeogenesis cannot be trained to overcome the lack of fatty acid oxidation."
+        },
+        "pearl": "For a block in a fuel pathway, supply an alternative fuel and avoid conditions that force use of the blocked pathway.",
+        "highYield": [
+          "MCAD deficiency is detected on newborn screening by elevated C8 acylcarnitine.",
+          "Illness with vomiting is a common trigger because intake falls while energy needs rise.",
+          "Medium-chain triglycerides are useful in long-chain defects but harmful in MCAD deficiency.",
+          "Autosomal recessive: carrier parents have a 1/4 chance per pregnancy of an affected child."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Do not feed the broken step",
+          "meaning": "When a metabolic enzyme is deficient, avoid both the substrates that need it (here medium-chain fats) and situations that force flux through it (here fasting), and supply an alternative fuel."
+        }
+      },
+      "refs": [
+        "Metabolism: inborn errors of fatty acid oxidation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-016",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "passageId": "mp-bb-004",
+      "topic": "Induction of the lac operon",
+      "difficulty": 1,
+      "tags": [
+        "cc-1b",
+        "gene-regulation",
+        "lac-operon"
+      ],
+      "lead": "In wild-type cells grown on glycerol plus lactose, how does allolactose increase transcription of lacZ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It binds the repressor allosterically, causing it to release the operator."
+        },
+        {
+          "id": "B",
+          "text": "It binds CAP and enables the CAP complex to recruit RNA polymerase."
+        },
+        {
+          "id": "C",
+          "text": "It binds the operator DNA and displaces the repressor by competition."
+        },
+        {
+          "id": "D",
+          "text": "It is phosphorylated and acts as a sigma factor for RNA polymerase."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1
+      ],
+      "explanation": {
+        "summary": "Recall how an inducer relieves negative control of an operon.",
+        "correct": "The lac repressor is an allosteric protein. Allolactose binds the repressor at a site distinct from its DNA-binding domain and changes its conformation, lowering its affinity for the operator (paragraph 1). The repressor leaves the operator, and RNA polymerase can transcribe the operon. In glycerol medium cAMP-CAP is available, so transcription becomes high (1000 units).",
+        "distractors": {
+          "B": "CAP is activated by cAMP, not allolactose; the cAMP signal reports low glucose, not lactose.",
+          "C": "Allolactose binds the repressor protein, not DNA; inducers act allosterically on the repressor.",
+          "D": "Allolactose is a sugar inducer, not a protein subunit of RNA polymerase; sigma factors are proteins."
+        },
+        "pearl": "Lac is an inducible, negatively controlled operon: the inducer inactivates the repressor.",
+        "highYield": [
+          "Inducible operon (lac): inducer inactivates repressor. Repressible operon (trp): corepressor activates repressor.",
+          "Allolactose is the natural inducer; IPTG is a non-metabolizable synthetic inducer.",
+          "cAMP-CAP provides positive control; the repressor provides negative control.",
+          "Maximal lac expression requires lactose present AND glucose absent."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Lactose lifts the lid; low glucose lights the fire",
+          "meaning": "Allolactose removes the repressor (lifting the lid off the promoter), and cAMP-CAP, made when glucose is low, actively boosts transcription. Both are needed for full expression."
+        }
+      },
+      "refs": [
+        "Gene expression in prokaryotes: the lac operon"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-017",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "data-stats",
+      "passageId": "mp-bb-004",
+      "topic": "Catabolite repression independent of the repressor",
+      "difficulty": 2,
+      "tags": [
+        "cc-1b",
+        "gene-regulation",
+        "data-interpretation"
+      ],
+      "lead": "The values for the lacI strain in Table 1 best support which conclusion?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Glucose reduces lac expression by allowing the repressor to bind the operator more tightly."
+        },
+        {
+          "id": "B",
+          "text": "Glucose reduces lac expression through a mechanism that does not require the repressor."
+        },
+        {
+          "id": "C",
+          "text": "Lactose is required for high expression even when no functional repressor is present."
+        },
+        {
+          "id": "D",
+          "text": "The lacI mutation prevents CAP from binding its site upstream of the promoter."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Use a mutant that removes one regulator to test the action of another.",
+        "correct": "The lacI strain has no functional repressor, so its operon is expressed at 1000 units even in glycerol without lactose. Adding lactose does not raise it further. Yet adding glucose lowers expression to 50 units, the same reduction seen in wild type. Because no repressor exists in this strain, glucose must act through a repressor-independent route, consistent with lowered cAMP and loss of cAMP-CAP activation (paragraph 2).",
+        "distractors": {
+          "A": "The lacI strain makes no functional repressor, so glucose cannot be acting through the repressor in this strain.",
+          "C": "The lacI strain shows 1000 units in glycerol without lactose, so lactose is not required when the repressor is absent.",
+          "D": "If CAP could not bind, glycerol-grown lacI cells would not reach the full 1000 units; the high expression indicates CAP activation works."
+        },
+        "pearl": "Remove one regulator genetically, and any remaining response must come from the other regulator.",
+        "highYield": [
+          "lacI mutants are constitutive: expression is high with or without lactose.",
+          "Catabolite repression works mainly through low cAMP, which reduces cAMP-CAP activation.",
+          "Inducer exclusion (glucose transport reducing lactose uptake) also contributes to glucose effects.",
+          "Constitutive does not mean maximal under all conditions; positive control still applies."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Knock out one boss to hear the other",
+          "meaning": "A mutant lacking the repressor shows what CAP alone does, and a mutant lacking cAMP shows what the repressor alone does. Genetic removal isolates each regulator's effect."
+        }
+      },
+      "refs": [
+        "Gene expression in prokaryotes: catabolite repression",
+        "Research skills: interpreting mutant data"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-018",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-004",
+      "topic": "Trans-acting regulators in a partial diploid",
+      "difficulty": 3,
+      "tags": [
+        "cc-1b",
+        "gene-regulation",
+        "cis-trans"
+      ],
+      "lead": "The student introduces a plasmid carrying a wild-type lacI gene (but no lac operon) into the lacI strain. When the resulting cells are grown on glycerol with and without lactose, how would they behave?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "High beta-galactosidase activity both without and with lactose"
+        },
+        {
+          "id": "B",
+          "text": "Low beta-galactosidase activity both without and with lactose"
+        },
+        {
+          "id": "C",
+          "text": "Low activity without lactose and high activity with lactose"
+        },
+        {
+          "id": "D",
+          "text": "High activity without lactose and low activity with lactose"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        1,
+        3
+      ],
+      "explanation": {
+        "summary": "Predict the behavior of a partial diploid when a regulator acts in trans.",
+        "correct": "The repressor is a diffusible protein, so a wild-type lacI gene on a plasmid makes repressor that can bind the operator of the chromosomal operon (it acts in trans). Without lactose this repressor blocks transcription, giving low activity. With lactose, allolactose inactivates the repressor and, because glycerol keeps cAMP-CAP available, expression becomes high. The cells are therefore inducible, like wild type: lacI+ is dominant to the loss-of-function lacI allele.",
+        "distractors": {
+          "A": "This would describe constitutive expression; it ignores that repressor made from the plasmid diffuses and binds the chromosomal operator.",
+          "B": "This is the lacI-S pattern; a wild-type repressor can still be released by allolactose.",
+          "D": "Lactose induces rather than represses the operon, so activity cannot fall when lactose is added."
+        },
+        "pearl": "Protein regulators (repressor, CAP) act in trans; DNA sites (operator, promoter) act only in cis.",
+        "highYield": [
+          "lacI+ is dominant to lacI- in partial diploids because the repressor is diffusible.",
+          "lacI-S (superrepressor) is dominant to lacI+: it binds operators but cannot be released by inducer.",
+          "Operator-constitutive (lacOc) mutations act only in cis, on the operon on the same DNA molecule.",
+          "Partial diploids (merodiploids) are made with F-prime plasmids to test cis versus trans action."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Proteins travel; DNA sites stay home",
+          "meaning": "A regulatory protein can diffuse to any copy of its target and acts in trans. A DNA sequence such as an operator controls only the genes physically linked to it, so it acts in cis."
+        }
+      },
+      "refs": [
+        "Gene expression in prokaryotes: cis and trans regulation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-019",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-004",
+      "topic": "Rescue of a cya mutant",
+      "difficulty": 3,
+      "tags": [
+        "cc-1b",
+        "gene-regulation",
+        "camp-cap"
+      ],
+      "lead": "Which addition to glycerol-plus-lactose medium would most likely restore high beta-galactosidase activity in the cya strain?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Glucose, to supply an alternative carbon source"
+        },
+        {
+          "id": "B",
+          "text": "A plasmid carrying an extra wild-type lacI gene"
+        },
+        {
+          "id": "C",
+          "text": "IPTG, a synthetic inducer that binds the repressor"
+        },
+        {
+          "id": "D",
+          "text": "Exogenous cAMP, which can enter the cells"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Identify which missing signal limits expression in a mutant.",
+        "correct": "The cya strain lacks adenylate cyclase, so it cannot make cAMP. With lactose present, the repressor is already released, yet activity is only 30 units because cAMP-CAP cannot help recruit RNA polymerase (paragraph 2). Supplying cAMP from outside allows cAMP-CAP to form and should raise expression toward wild-type induced levels. The missing component is positive activation, not induction.",
+        "distractors": {
+          "A": "Glucose lowers cAMP-dependent activation in wild type; in the cya strain it cannot supply the missing cAMP.",
+          "B": "Extra repressor would only add negative control and could not supply the missing activation.",
+          "C": "Lactose already inactivates the repressor in this medium; another inducer cannot replace cAMP-CAP."
+        },
+        "pearl": "If induction is already present but expression is low, look for missing positive control.",
+        "highYield": [
+          "cAMP-CAP binding bends DNA and contacts RNA polymerase, increasing promoter use.",
+          "cya mutants and crp (CAP) mutants both show weak lac expression despite lactose.",
+          "Adding cAMP rescues cya mutants but not crp mutants, which lack the CAP protein itself.",
+          "The lac promoter is weak on its own, so activation by CAP is needed for high expression."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Unlocked is not the same as switched on",
+          "meaning": "Removing the repressor only unlocks the promoter; cAMP-CAP is what switches transcription to full power. A cya mutant is unlocked by lactose but never switched on."
+        }
+      },
+      "refs": [
+        "Gene expression in prokaryotes: positive control by CAP"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-020",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "research-design",
+      "passageId": "mp-bb-004",
+      "topic": "Choosing a control carbon source",
+      "difficulty": 2,
+      "tags": [
+        "cc-1b",
+        "experimental-design",
+        "variables"
+      ],
+      "lead": "Why did the student use glycerol, rather than glucose, as the carbon source in the condition without lactose?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To avoid confounding the lactose comparison with glucose's effect on cAMP"
+        },
+        {
+          "id": "B",
+          "text": "Because glycerol is converted into allolactose and serves as a weak inducer"
+        },
+        {
+          "id": "C",
+          "text": "Because glucose cannot support the growth of E. coli in minimal medium"
+        },
+        {
+          "id": "D",
+          "text": "So that the cya strain could make cAMP from glycerol in that condition"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Recognize how the choice of baseline condition avoids a confounding variable.",
+        "correct": "The aim was to see each strain's expression with and without lactose. Glucose lowers cAMP and so reduces expression on its own (paragraph 2). If glucose were the carbon source in the no-lactose condition, low expression could reflect either the absence of inducer or catabolite repression. Glycerol supports growth without strongly lowering cAMP (paragraph 3), so lactose is the only variable that changes between the first two conditions.",
+        "distractors": {
+          "B": "Glycerol is not converted to allolactose, which derives from lactose; the wild-type glycerol value of 2 units shows glycerol does not induce.",
+          "C": "Glucose is the preferred carbon source of E. coli and supports growth well; it was avoided for its effect on cAMP, not for poor growth.",
+          "D": "The cya strain lacks adenylate cyclase and cannot make cAMP on any carbon source, glycerol included."
+        },
+        "pearl": "Change one variable at a time; choose baseline conditions that do not carry their own effect on the outcome.",
+        "highYield": [
+          "A confounding variable changes along with the independent variable and can also affect the outcome.",
+          "The independent variable here is the carbon source; the dependent variable is enzyme activity.",
+          "Replicate cultures and normalization to cell density improve reliability and comparability.",
+          "Glycerol is a common neutral carbon source in lac experiments because it does not cause strong catabolite repression."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "One knob at a time",
+          "meaning": "Compare conditions that differ by a single factor. Using glucose in the no-lactose condition would have turned two knobs at once (no inducer and low cAMP)."
+        }
+      },
+      "refs": [
+        "Research design: independent, dependent and confounding variables"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-021",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "topic": "DNA damage checkpoint and p53",
+      "difficulty": 2,
+      "tags": [
+        "cc-2c",
+        "cell-cycle",
+        "p53"
+      ],
+      "stem": "Researchers expose two cultured cell lines to a dose of ionizing radiation that causes DNA double-strand breaks. One line has normal p53; the other carries loss-of-function mutations in both copies of the gene encoding p53.",
+      "lead": "Compared with the line that has normal p53, how will the p53-mutant cells most likely respond in the hours after irradiation?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "They will arrest permanently in G2 because cyclin B cannot be synthesized."
+        },
+        {
+          "id": "B",
+          "text": "They will be less able to halt at the G1 checkpoint and more likely to enter S phase with damaged DNA."
+        },
+        {
+          "id": "C",
+          "text": "They will be unable to begin mitosis because the spindle assembly checkpoint cannot be satisfied."
+        },
+        {
+          "id": "D",
+          "text": "They will repair the damage faster because p53 normally slows DNA repair enzymes."
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "summary": "Recall the role of p53 at the G1/S DNA damage checkpoint.",
+        "correct": "DNA damage activates kinases that stabilize p53. p53 is a transcription factor that induces p21, a CDK inhibitor that blocks cyclin-CDK complexes needed for the G1-to-S transition. The pause allows DNA repair, or p53 can trigger apoptosis if damage is severe. Without functional p53, p21 is not induced, the G1 checkpoint fails, and cells proceed into S phase while their DNA is still damaged, which promotes mutations.",
+        "distractors": {
+          "A": "Loss of p53 weakens, not strengthens, checkpoint arrest, and p53 is not needed to synthesize cyclin B.",
+          "C": "The spindle assembly checkpoint monitors kinetochore attachment and does not depend on p53.",
+          "D": "p53 promotes repair (in part by pausing the cycle and inducing repair genes); it does not slow repair enzymes."
+        },
+        "pearl": "p53 is a tumor suppressor that pauses the cycle at G1/S through p21 or triggers apoptosis; losing it lets damaged cells divide.",
+        "highYield": [
+          "p53 -> p21 -> inhibits cyclin-CDK -> G1 arrest.",
+          "Tumor suppressors (p53, Rb) need loss of both alleles; oncogenes (e.g., Ras) need one gain-of-function allele.",
+          "Rb binds E2F; phosphorylation of Rb by cyclin D-CDK4/6 releases E2F to drive S-phase genes.",
+          "The spindle assembly checkpoint delays anaphase until all kinetochores are attached."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "p53 pumps the brakes",
+          "meaning": "Think of p53 as the cell's brake pedal after DNA damage: it calls in p21 to stop CDKs at G1/S, or calls apoptosis if the car is wrecked. Lose p53 and the cell keeps driving with damage."
+        }
+      },
+      "refs": [
+        "Cell biology: cell cycle checkpoints and tumor suppressors"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-022",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "topic": "Cross-bridge cycle and rigor",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "muscle",
+        "cross-bridge-cycle"
+      ],
+      "stem": "Skeletal muscle fibers are treated so that their membranes become permeable to small molecules. The fibers are then placed in a solution containing a high concentration of Ca2+ but no ATP, and any remaining ATP is rapidly removed by an enzyme added to the bath.",
+      "lead": "Which state will most of the myosin heads be in shortly after ATP is removed?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Detached from actin, with ADP and phosphate bound in the cocked position"
+        },
+        {
+          "id": "B",
+          "text": "Detached from actin because tropomyosin covers the myosin-binding sites"
+        },
+        {
+          "id": "C",
+          "text": "Bound tightly to actin with no nucleotide, unable to detach"
+        },
+        {
+          "id": "D",
+          "text": "Cycling rapidly through power strokes using stored creatine phosphate"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "summary": "Apply the cross-bridge cycle to predict the effect of ATP depletion.",
+        "correct": "Calcium is high, so troponin has moved tropomyosin off the myosin-binding sites on actin. Myosin heads bind actin, release phosphate and perform the power stroke, then release ADP. To detach, a myosin head must bind a new ATP. With no ATP available, heads stay bound to actin in the post-power-stroke (rigor) state, so the fibers become stiff. This is the basis of rigor mortis.",
+        "distractors": {
+          "A": "Reaching the cocked, detached state requires binding and hydrolyzing ATP, which is unavailable.",
+          "B": "With calcium high, tropomyosin is shifted away from the binding sites, so blocking by tropomyosin does not occur.",
+          "D": "Creatine phosphate diffuses out of permeabilized fibers, and any ATP it could regenerate would be destroyed by the enzyme in the bath; without ATP, cycling stops."
+        },
+        "pearl": "ATP is needed to release myosin from actin, not to form the attachment; no ATP means rigor.",
+        "highYield": [
+          "Cross-bridge cycle: ATP binding detaches myosin -> hydrolysis cocks the head -> binding to actin -> Pi release triggers power stroke -> ADP release.",
+          "Ca2+ binds troponin C, moving tropomyosin to expose binding sites on actin.",
+          "ATP is also used by SERCA to pump Ca2+ back into the sarcoplasmic reticulum for relaxation.",
+          "Sarcomere: during contraction the H zone and I band shorten while the A band length stays constant."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "ATP lets go",
+          "meaning": "In the cross-bridge cycle, ATP binding is what makes myosin release actin. Remove ATP and myosin cannot let go, producing rigor."
+        }
+      },
+      "refs": [
+        "Musculoskeletal system: skeletal muscle contraction"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-023",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "topic": "Negative feedback in the HPA axis",
+      "difficulty": 2,
+      "tags": [
+        "cc-3a",
+        "endocrine",
+        "negative-feedback"
+      ],
+      "stem": "A patient has taken a high daily dose of a synthetic glucocorticoid for several months to treat an inflammatory disease. The synthetic drug binds glucocorticoid receptors but is not detected by the laboratory assay used to measure the body's own cortisol.",
+      "lead": "Compared with a healthy person, which pattern of hormone levels is most likely in this patient?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Low CRH, low ACTH, and low cortisol secreted by the patient's own adrenal glands"
+        },
+        {
+          "id": "B",
+          "text": "High CRH, high ACTH, and high cortisol secreted by the patient's own adrenal glands"
+        },
+        {
+          "id": "C",
+          "text": "High CRH, high ACTH, and low cortisol secreted by the patient's own adrenal glands"
+        },
+        {
+          "id": "D",
+          "text": "Low CRH, high ACTH, and high cortisol secreted by the patient's own adrenal glands"
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "summary": "Apply negative feedback to predict hormone levels when an end-product hormone is supplied from outside.",
+        "correct": "A synthetic glucocorticoid acts like cortisol at the hypothalamus and anterior pituitary, suppressing CRH and ACTH release by negative feedback. Because ACTH drives cortisol synthesis by the adrenal cortex, low ACTH reduces the adrenal's own cortisol output, and the adrenal cortex can shrink over time. All three of CRH, ACTH and endogenous cortisol are therefore low. This is why long-term steroids must be tapered rather than stopped suddenly.",
+        "distractors": {
+          "B": "This pattern fits a CRH- or ACTH-driven excess, not suppression by an external glucocorticoid.",
+          "C": "This fits primary adrenal insufficiency, where the adrenal fails and feedback is lost; here the adrenal is suppressed, not diseased.",
+          "D": "High ACTH would require loss of feedback at the pituitary, and an external glucocorticoid strengthens that feedback."
+        },
+        "pearl": "An external dose of an end hormone shuts down the whole axis above it by negative feedback.",
+        "highYield": [
+          "Axis: hypothalamus (CRH) -> anterior pituitary (ACTH) -> adrenal cortex (cortisol).",
+          "Cortisol inhibits both CRH and ACTH release (long-loop negative feedback).",
+          "Primary gland failure: low end hormone, high tropic hormone. Secondary (pituitary) failure: both low.",
+          "Abruptly stopping long-term glucocorticoids can cause adrenal insufficiency."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Outside hormone, inside silence",
+          "meaning": "When an end-product hormone comes from outside the body, the hypothalamus and pituitary go quiet, and the gland they normally stimulate also falls silent."
+        }
+      },
+      "refs": [
+        "Endocrine system: hypothalamic-pituitary axes and feedback"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-024",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "topic": "Probability with independent assortment",
+      "difficulty": 3,
+      "tags": [
+        "cc-1c",
+        "mendelian-genetics",
+        "probability"
+      ],
+      "stem": "In a plant species, three genes on different chromosomes control flower color (A dominant to a), stem height (B dominant to b) and seed shape (C dominant to c). Each dominant allele shows complete dominance.",
+      "lead": "What is the probability that an offspring of the cross AaBbCc x AaBbcc will display the dominant phenotype for all three traits?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "27/64"
+        },
+        {
+          "id": "B",
+          "text": "3/16"
+        },
+        {
+          "id": "C",
+          "text": "9/64"
+        },
+        {
+          "id": "D",
+          "text": "9/32"
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "summary": "Use the product rule to combine probabilities for independently assorting genes.",
+        "correct": "Treat each gene separately and multiply. Aa x Aa gives the dominant phenotype with probability 3/4 (AA or Aa). Bb x Bb also gives 3/4. Cc x cc gives Cc half the time and cc half the time, so the dominant phenotype has probability 1/2. Product: 3/4 x 3/4 x 1/2 = 9/32.",
+        "distractors": {
+          "A": "27/64 = (3/4)^3 assumes a heterozygous x heterozygous cross for gene C, but one parent is cc, so the C probability is 1/2.",
+          "B": "3/16 = 3/4 x 1/2 x 1/2 treats one of the heterozygous crosses (Aa x Aa or Bb x Bb) as giving the dominant phenotype only half the time, confusing the 1/2 chance of being heterozygous with the 3/4 chance of showing the dominant trait.",
+          "C": "9/64 = 3/4 x 3/4 x 1/4 uses 1/4 for C, the probability of cc from a Cc x Cc cross, rather than the dominant probability from Cc x cc."
+        },
+        "pearl": "For independent genes, compute each gene's probability on its own, then multiply.",
+        "highYield": [
+          "Product rule: P(A and B) = P(A) x P(B) for independent events.",
+          "Sum rule: P(A or B) = P(A) + P(B) for mutually exclusive events.",
+          "Heterozygote x heterozygote: 3/4 dominant phenotype, 1/4 recessive, 1/2 heterozygous.",
+          "Heterozygote x homozygous recessive (test cross): 1/2 dominant, 1/2 recessive."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Split, solve, multiply",
+          "meaning": "Split a multi-gene cross into single-gene crosses, solve each with a small Punnett square, then multiply the probabilities. This avoids drawing a 64-box square."
+        }
+      },
+      "refs": [
+        "Genetics: Mendelian inheritance and probability"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-025",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "topic": "Kinetics of noncompetitive inhibition",
+      "difficulty": 2,
+      "tags": [
+        "cc-1a",
+        "enzyme-kinetics",
+        "enzyme-inhibition"
+      ],
+      "stem": "The end product of a biosynthetic pathway binds the pathway's first committed enzyme at a site separate from the active site. Kinetic studies show that the end product lowers the enzyme's Vmax but does not change its Km.",
+      "lead": "On a Lineweaver-Burk (double-reciprocal) plot, how does adding the end product change the line compared with the uninhibited enzyme?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The y-intercept is unchanged and the x-intercept moves closer to zero."
+        },
+        {
+          "id": "B",
+          "text": "The y-intercept increases and the x-intercept is unchanged."
+        },
+        {
+          "id": "C",
+          "text": "Both intercepts shift so that the new line is parallel to the original line."
+        },
+        {
+          "id": "D",
+          "text": "The y-intercept decreases and the x-intercept moves farther from zero."
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "summary": "Relate changes in Km and Vmax to the intercepts of a double-reciprocal plot.",
+        "correct": "A Lineweaver-Burk plot graphs 1/v against 1/[S]. The y-intercept is 1/Vmax and the x-intercept is -1/Km. The end product lowers Vmax, so 1/Vmax becomes larger and the y-intercept rises. Km is unchanged, so -1/Km and the x-intercept stay the same. The inhibited and uninhibited lines therefore intersect on the x-axis, the signature of pure noncompetitive inhibition.",
+        "distractors": {
+          "A": "An unchanged y-intercept with a shifted x-intercept describes competitive inhibition (Vmax constant, apparent Km increased).",
+          "C": "Parallel lines describe uncompetitive inhibition, in which both Vmax and apparent Km decrease.",
+          "D": "A lower y-intercept would mean a higher Vmax, the opposite of what an inhibitor that reduces Vmax produces."
+        },
+        "pearl": "Lineweaver-Burk: y-intercept = 1/Vmax, x-intercept = -1/Km; noncompetitive lines meet on the x-axis.",
+        "highYield": [
+          "Competitive: Km up, Vmax unchanged; lines meet on the y-axis; overcome by more substrate.",
+          "Noncompetitive: Vmax down, Km unchanged; lines meet on the x-axis.",
+          "Uncompetitive: both Vmax and Km down; parallel lines; inhibitor binds only the ES complex.",
+          "Feedback inhibition: a pathway's end product inhibits an early committed step, often allosterically."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Competitive meets on Y; Noncompetitive meets on X",
+          "meaning": "On a double-reciprocal plot, competitive inhibitor lines cross the uninhibited line at the y-axis (same Vmax), while noncompetitive lines cross at the x-axis (same Km)."
+        }
+      },
+      "refs": [
+        "Enzymes: kinetics and inhibition"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-026",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "topic": "Substrate-level phosphorylation in the citric acid cycle",
+      "difficulty": 1,
+      "tags": [
+        "cc-1d",
+        "citric-acid-cycle",
+        "bioenergetics"
+      ],
+      "stem": "In the mitochondrial matrix, the citric acid cycle oxidizes acetyl groups to CO2. Most of the energy captured is stored in reduced electron carriers, but one step produces a high-energy phosphate compound directly.",
+      "lead": "Which enzyme catalyzes the citric acid cycle reaction that directly forms a nucleoside triphosphate (GTP or ATP)?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Isocitrate dehydrogenase"
+        },
+        {
+          "id": "B",
+          "text": "Alpha-ketoglutarate dehydrogenase complex"
+        },
+        {
+          "id": "C",
+          "text": "Succinyl-CoA synthetase"
+        },
+        {
+          "id": "D",
+          "text": "Succinate dehydrogenase"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "summary": "Identify the single substrate-level phosphorylation step of the citric acid cycle.",
+        "correct": "Succinyl-CoA synthetase (also called succinate thiokinase) converts succinyl-CoA to succinate. Energy released by breaking the high-energy thioester bond is used to phosphorylate GDP to GTP (or ADP to ATP, depending on the isoform). This is substrate-level phosphorylation, the only step in the cycle that makes a nucleoside triphosphate directly. Per turn, the cycle yields 3 NADH, 1 FADH2, 1 GTP or ATP, and 2 CO2.",
+        "distractors": {
+          "A": "Isocitrate dehydrogenase produces NADH and CO2; it is the main rate-limiting step but does not make GTP.",
+          "B": "The alpha-ketoglutarate dehydrogenase complex produces NADH, CO2 and succinyl-CoA, not GTP.",
+          "D": "Succinate dehydrogenase oxidizes succinate to fumarate and reduces FAD to FADH2; it is also Complex II of the electron transport chain."
+        },
+        "pearl": "The cycle makes only one nucleoside triphosphate directly per turn: at succinyl-CoA synthetase.",
+        "highYield": [
+          "Per turn: 3 NADH, 1 FADH2, 1 GTP/ATP, 2 CO2.",
+          "CO2 is released at isocitrate dehydrogenase and alpha-ketoglutarate dehydrogenase.",
+          "Succinate dehydrogenase is embedded in the inner mitochondrial membrane (Complex II).",
+          "Isocitrate dehydrogenase is activated by ADP and Ca2+ and inhibited by ATP and NADH."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "classic",
+          "text": "Citrate Is Krebs' Starting Substrate For Making Oxaloacetate",
+          "meaning": "First letters give the cycle order: Citrate, Isocitrate, alpha-Ketoglutarate, Succinyl-CoA, Succinate, Fumarate, Malate, Oxaloacetate. GTP forms in the step between the two S words (succinyl-CoA to succinate)."
+        }
+      },
+      "refs": [
+        "Metabolism: citric acid cycle"
+      ],
+      "status": "draft-ai"
+    }
+  ]
+}

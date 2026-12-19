@@ -1,0 +1,1886 @@
+{
+ "passages": [
+  {
+   "id": "mp-cp-017",
+   "section": "cp",
+   "subject": "general-chemistry",
+   "title": "Calorimetry and spontaneity of salt dissolution",
+   "paragraphs": [
+    "When an ionic solid dissolves in water, the crystal lattice must be pulled apart, an endothermic step, while the separated ions become surrounded by water molecules, an exothermic hydration step. The overall enthalpy of solution, ΔHsoln, is the sum of these opposing terms and may be positive or negative. Whether dissolution is spontaneous at a given temperature depends on the Gibbs free energy change, ΔG = ΔH - TΔS, so a salt can dissolve readily even when the process absorbs heat.",
+    "A research group measured ΔHsoln for four salts using a constant-pressure calorimeter built from two nested polystyrene cups fitted with a lid, a stirrer and a digital thermometer. The heat capacity of the calorimeter and its contents, C, was first found by passing a known quantity of electrical energy through a small resistor immersed in 90 g of water and recording the temperature rise; C was 400 J/K. In each trial, 0.10 mol of a salt was added to 90 g of water at 25.0 deg C and stirred until the temperature stopped changing.",
+    "Because the calorimeter was assumed to exchange no heat with the room, the heat absorbed by the solution and cups, qcal = CΔT, was taken to be equal in magnitude and opposite in sign to the heat of the dissolution process. The molar enthalpy of solution was therefore calculated as ΔHsoln = -CΔT/n, where n is the number of moles of salt dissolved.",
+    "In a separate series of experiments, the group measured the solubility of each salt at several temperatures and used the results to estimate the standard entropy of solution, ΔS°soln, for each salt. The temperature changes and entropy values are reported in Table 1.",
+    "The researchers noted that the two nitrate salts produced the largest temperature drops and that CaCl2 was the only salt with a negative entropy of solution. They attributed the negative value to the small, doubly charged Ca2+ ion, which holds a tightly organized shell of water molecules around itself, offsetting the disorder gained when the lattice breaks apart."
+   ],
+   "figure": {
+    "caption": "Table 1 Temperature change on dissolving 0.10 mol of salt (C = 400 J/K) and standard entropy of solution",
+    "headers": [
+     "Salt",
+     "ΔT (K)",
+     "ΔS°soln (J/(mol·K))"
+    ],
+    "rows": [
+     [
+      "NH4NO3",
+      "-6.5",
+      "+110"
+     ],
+     [
+      "KNO3",
+      "-8.5",
+      "+116"
+     ],
+     [
+      "NaCl",
+      "-1.0",
+      "+43"
+     ],
+     [
+      "CaCl2",
+      "+20.0",
+      "-45"
+     ]
+    ]
+   },
+   "map": {
+    "mainIdea": "Coffee-cup calorimetry and solubility data are used to find the enthalpy and entropy of dissolving four salts and to explain why some endothermic dissolutions are spontaneous.",
+    "paragraphs": [
+     "P1: Dissolution as lattice breaking plus hydration; ΔG = ΔH - TΔS decides spontaneity.",
+     "P2: Calorimeter design, electrical calibration (C = 400 J/K) and trial procedure.",
+     "P3: Assumption of no heat loss; ΔHsoln = -CΔT/n.",
+     "P4: Solubility versus temperature used to estimate ΔS°soln; data in Table 1.",
+     "P5: Nitrates cool most; CaCl2 has negative ΔS because Ca2+ orders water."
+    ]
+   },
+   "status": "draft-ai"
+  },
+  {
+   "id": "mp-cp-018",
+   "section": "cp",
+   "subject": "physics",
+   "title": "Fluorine-18 decay and positron emission tomography",
+   "paragraphs": [
+    "Positron emission tomography (PET) maps the distribution of a radioactive tracer inside the body. The most widely used tracer is fluorodeoxyglucose (FDG), a glucose analog in which one hydroxyl group is replaced by a fluorine-18 atom. Cells with high glucose uptake, such as many tumor cells, take up FDG and trap it as a phosphorylated product, so these regions accumulate radioactivity.",
+    "Fluorine-18 (Z = 9) decays almost entirely by positron (beta-plus) emission, in which a proton in the nucleus is converted into a neutron while a positron and a neutrino are emitted. The positron travels typically less than a few millimeters in tissue before it meets an electron. The two particles annihilate, and their combined rest-mass energy appears as two gamma photons, each of energy 511 keV, that travel in nearly opposite directions. A ring of detectors around the patient registers photon pairs arriving within a few nanoseconds of each other; each such coincidence defines a line along which the annihilation occurred, and many lines are combined to reconstruct an image.",
+    "Because PET shows function rather than fine anatomy, scanners are usually paired with X-ray computed tomography (CT). X-rays are attenuated much more strongly by bone than by soft tissue, largely because calcium has a higher atomic number than the carbon, hydrogen and oxygen that make up most soft tissue. The CT image is also used to correct the PET data for photons absorbed or scattered within the body.",
+    "To check the decay behavior of a hospital's FDG supply, a medical physicist placed a vial of freshly produced FDG in a shielded ionization chamber and recorded its activity every 30 minutes for 6 hours. The activity fell exponentially, A = A0 e^(-λt), with a measured half-life of 110 minutes. The physicist then compiled approximate half-lives of other positron-emitting isotopes used as PET tracers (Table 1). Isotopes with very short half-lives must be produced by a cyclotron located in or next to the imaging facility."
+   ],
+   "figure": {
+    "caption": "Table 1 Approximate half-lives of positron-emitting isotopes used in PET",
+    "headers": [
+     "Isotope",
+     "Half-life",
+     "Example tracer use"
+    ],
+    "rows": [
+     [
+      "Fluorine-18",
+      "110 min",
+      "FDG, glucose metabolism"
+     ],
+     [
+      "Gallium-68",
+      "68 min",
+      "Labeled peptides, neuroendocrine tumors"
+     ],
+     [
+      "Carbon-11",
+      "20 min",
+      "Labeled drugs and neurotransmitter analogs"
+     ],
+     [
+      "Nitrogen-13",
+      "10 min",
+      "Ammonia, heart muscle blood flow"
+     ],
+     [
+      "Oxygen-15",
+      "2 min",
+      "Water, brain blood flow"
+     ]
+    ]
+   },
+   "map": {
+    "mainIdea": "PET relies on positron emission from isotopes such as fluorine-18, whose annihilation photons are detected in coincidence, and tracer choice depends on half-life.",
+    "paragraphs": [
+     "P1: FDG concentrates in cells with high glucose uptake.",
+     "P2: Beta-plus decay of F-18, annihilation into two opposite 511 keV photons, coincidence detection.",
+     "P3: Pairing with X-ray CT; bone attenuates X-rays more because calcium has higher Z.",
+     "P4: Measured exponential decay of FDG (half-life 110 min); half-lives of other tracers in Table 1."
+    ]
+   },
+   "status": "draft-ai"
+  },
+  {
+   "id": "mp-cp-019",
+   "section": "cp",
+   "subject": "biochemistry",
+   "title": "Purifying a recombinant enzyme by charge and size",
+   "paragraphs": [
+    "A research team expressed a bacterial enzyme, E, in Escherichia coli from a plasmid carrying the enzyme's gene under an inducible promoter. Before purification, the team confirmed the plasmid's identity by cutting it with a restriction enzyme that recognizes a single site in the plasmid and running the product on an agarose gel stained with a DNA-binding dye. Because the phosphate backbone gives DNA a nearly uniform charge-to-mass ratio, linear DNA fragments separate in agarose mainly according to length.",
+    "After induction, the cells were lysed, and the soluble fraction was found to contain E along with three abundant host proteins, P1, P2 and P3, whose properties are listed in Table 1. Native masses were measured by size-exclusion chromatography under nondenaturing conditions, subunit masses by SDS-PAGE after boiling the samples with sodium dodecyl sulfate and a reducing agent, and isoelectric points (pI) by isoelectric focusing.",
+    "Step 1: The lysate, buffered at pH 7.0 with low salt, was applied to an anion-exchange column containing positively charged diethylaminoethyl (DEAE) groups. Unbound material was washed through, and bound proteins were then eluted with a gradient of increasing NaCl concentration.",
+    "Step 2: The proteins eluted in Step 1 were applied to a size-exclusion column packed with porous beads. Fractions were collected as buffer flowed through the column, and fractions containing E activity were pooled.",
+    "Step 3: The pooled fractions were analyzed by SDS-PAGE and by isoelectric focusing, in which proteins migrate through an immobilized pH gradient under an electric field. The final preparation showed a single band on each gel."
+   ],
+   "figure": {
+    "caption": "Table 1 Properties of enzyme E and the major host proteins in the lysate",
+    "headers": [
+     "Protein",
+     "Native mass (kDa)",
+     "Subunit mass by SDS-PAGE (kDa)",
+     "pI"
+    ],
+    "rows": [
+     [
+      "E",
+      "120",
+      "60",
+      "5.0"
+     ],
+     [
+      "P1",
+      "60",
+      "60",
+      "8.5"
+     ],
+     [
+      "P2",
+      "30",
+      "30",
+      "5.2"
+     ],
+     [
+      "P3",
+      "240",
+      "60",
+      "6.5"
+     ]
+    ]
+   },
+   "map": {
+    "mainIdea": "A recombinant enzyme is purified from bacterial host proteins by exploiting differences in charge (ion exchange, isoelectric focusing) and size (size exclusion, SDS-PAGE).",
+    "paragraphs": [
+     "P1: Plasmid checked by restriction digest and agarose gel; DNA separates by length.",
+     "P2: Lysate contains E plus host proteins P1-P3; how each property in Table 1 was measured.",
+     "P3: Step 1, anion exchange (DEAE) at pH 7.0 with salt-gradient elution.",
+     "P4: Step 2, size-exclusion chromatography of the Step 1 eluate.",
+     "P5: Step 3, SDS-PAGE and isoelectric focusing show a single band."
+    ]
+   },
+   "status": "draft-ai"
+  },
+  {
+   "id": "mp-cp-020",
+   "section": "cp",
+   "subject": "organic-chemistry",
+   "title": "Stereochemical outcomes of substitution and elimination",
+   "paragraphs": [
+    "Alkyl halides react with nucleophiles and bases by four limiting mechanisms. Bimolecular substitution (SN2) occurs in one step, with the nucleophile attacking the carbon from the side opposite the leaving group. Unimolecular substitution (SN1) and elimination (E1) share a rate-determining ionization that forms a carbocation. Bimolecular elimination (E2) is concerted and proceeds fastest when the beta hydrogen and the leaving group are anti-periplanar.",
+    "To relate mechanism to stereochemistry, a research group carried out the reactions summarized in Table 1. In Reaction 1, enantiomerically pure (R)-2-bromobutane was treated with sodium iodide in acetone. The initial rate doubled when either the substrate or the NaI concentration was doubled. Polarimetry showed that the 2-iodobutane formed in the first 10 minutes was nearly enantiomerically pure, but when a large excess of NaI was used and the mixture stood for several days, the optical activity of the product slowly fell toward zero.",
+    "In Reaction 2, (S)-3-bromo-3-methylhexane was warmed in 80% aqueous ethanol with no added nucleophile. The rate depended only on the substrate concentration. The substitution products, 3-methylhexan-3-ol and the corresponding ethyl ether, were each nearly racemic, with only a slight excess of the enantiomer expected from inversion. A mixture of alkenes also formed.",
+    "Reactions 3 and 4 compared the two diastereomers of 1-bromo-2-methylcyclohexane with sodium ethoxide in ethanol. Under these strongly basic conditions, little substitution was observed, and the researchers concluded that both diastereomers react mainly by E2. Reaction 5 compared two bases with 2-bromo-2-methylbutane, a substrate with no stereocenter, keeping the temperature and base concentration constant. Product ratios were determined by gas chromatography, and each alkene was identified by comparison with an authentic sample."
+   ],
+   "figure": {
+    "caption": "Table 1 Reactions of alkyl halides and their major organic products",
+    "headers": [
+     "Reaction",
+     "Substrate",
+     "Conditions",
+     "Organic products"
+    ],
+    "rows": [
+     [
+      "1",
+      "(R)-2-bromobutane",
+      "NaI, acetone, 25 deg C",
+      "2-iodobutane, over 95% ee at 10 min"
+     ],
+     [
+      "2",
+      "(S)-3-bromo-3-methylhexane",
+      "80% aqueous ethanol, 50 deg C",
+      "Nearly racemic alcohol and ether; alkenes"
+     ],
+     [
+      "3",
+      "trans-1-bromo-2-methylcyclohexane",
+      "NaOEt, ethanol",
+      "3-methylcyclohexene (over 95%)"
+     ],
+     [
+      "4",
+      "cis-1-bromo-2-methylcyclohexane",
+      "NaOEt, ethanol",
+      "1-methylcyclohexene (major), 3-methylcyclohexene (minor)"
+     ],
+     [
+      "5a",
+      "2-bromo-2-methylbutane",
+      "NaOEt, ethanol",
+      "2-methyl-2-butene 69%, 2-methyl-1-butene 31%"
+     ],
+     [
+      "5b",
+      "2-bromo-2-methylbutane",
+      "KOC(CH3)3, tert-butanol",
+      "2-methyl-2-butene 27%, 2-methyl-1-butene 73%"
+     ]
+    ]
+   },
+   "map": {
+    "mainIdea": "Rate laws, optical activity and product ratios from a set of alkyl halide reactions reveal how SN2, SN1 and E2 mechanisms determine stereochemical and regiochemical outcomes.",
+    "paragraphs": [
+     "P1: Defines SN2, SN1, E1 and E2, including backside attack and the anti-periplanar E2 requirement.",
+     "P2: Reaction 1, second-order SN2 with NaI; product ee falls over days with excess iodide.",
+     "P3: Reaction 2, first-order solvolysis of a tertiary halide gives nearly racemic products and alkenes.",
+     "P4: Reactions 3-5 compare cyclohexyl diastereomers and small versus bulky bases."
+    ]
+   },
+   "status": "draft-ai"
+  }
+ ],
+ "questions": [
+  {
+   "id": "mc-cp-121",
+   "step": "cp",
+   "system": "general-chemistry",
+   "discipline": "data-stats",
+   "passageId": "mp-cp-017",
+   "topic": "Calorimetry: molar enthalpy of solution",
+   "difficulty": 2,
+   "tags": [
+    "cc-5e",
+    "calorimetry",
+    "enthalpy"
+   ],
+   "lead": "Based on Table 1 and the method described, what is ΔHsoln for KNO3?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-34 kJ/mol"
+    },
+    {
+     "id": "B",
+     "text": "+34 kJ/mol"
+    },
+    {
+     "id": "C",
+     "text": "+3.4 kJ/mol"
+    },
+    {
+     "id": "D",
+     "text": "+340 kJ/mol"
+    }
+   ],
+   "answer": "B",
+   "ref": [
+    2,
+    3
+   ],
+   "explanation": {
+    "summary": "Convert a measured temperature change in a calibrated calorimeter into a molar enthalpy with the correct sign.",
+    "correct": "The calorimeter absorbs qcal = CΔT = (400 J/K)(-8.5 K) = -3400 J; that is, it loses 3400 J. The dissolution process therefore absorbs +3400 J. Dividing by n = 0.10 mol gives ΔHsoln = +3400 J / 0.10 mol = +34,000 J/mol = +34 kJ/mol. The positive sign matches the observed cooling: an endothermic process pulls heat out of the water.",
+    "distractors": {
+     "A": "This has the right magnitude but the wrong sign. The solution cooled, so dissolution absorbed heat and ΔH must be positive.",
+     "C": "This is the heat for 0.10 mol (3.4 kJ), not per mole; it was never divided by n.",
+     "D": "This is ten times too large: it comes from dividing by 0.010 mol instead of 0.10 mol, or from dividing by 100 instead of 1000 when converting J to kJ."
+    },
+    "pearl": "Temperature falls -> process endothermic -> ΔH positive; always divide the heat by moles to get a molar quantity.",
+    "highYield": [
+     "q = CΔT for a calorimeter of known total heat capacity; q = mcΔT when using mass and specific heat.",
+     "qrxn = -qcalorimeter in an isolated (ideal) calorimeter.",
+     "A coffee-cup calorimeter is at constant pressure, so q measured equals ΔH.",
+     "Cooling of the surroundings means endothermic (ΔH > 0); warming means exothermic (ΔH < 0)."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Cup gets cold, reaction holds the heat",
+     "meaning": "If the calorimeter cools, the reaction took heat in and ΔH is positive; if it warms, the reaction gave heat out and ΔH is negative."
+    }
+   },
+   "refs": [
+    "Thermochemistry: calorimetry and enthalpy of solution"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-122",
+   "step": "cp",
+   "system": "general-chemistry",
+   "discipline": "knowledge",
+   "passageId": "mp-cp-017",
+   "topic": "Gibbs free energy: entropy-driven processes",
+   "difficulty": 1,
+   "tags": [
+    "cc-5e",
+    "gibbs-free-energy",
+    "entropy"
+   ],
+   "lead": "Which statement best explains why NH4NO3 dissolves spontaneously in water at 25 deg C?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Dissolution of NH4NO3 releases heat, so ΔH is negative."
+    },
+    {
+     "id": "B",
+     "text": "Dissolution of NH4NO3 decreases entropy, so ΔS is negative."
+    },
+    {
+     "id": "C",
+     "text": "Dissolution of NH4NO3 has a low activation energy, so ΔG is negative."
+    },
+    {
+     "id": "D",
+     "text": "Dissolution of NH4NO3 increases entropy enough that TΔS exceeds ΔH."
+    }
+   ],
+   "answer": "D",
+   "ref": [
+    1,
+    4
+   ],
+   "explanation": {
+    "summary": "Recognize an entropy-driven spontaneous process using ΔG = ΔH - TΔS.",
+    "correct": "Table 1 shows that NH4NO3 cools the water (ΔT = -6.5 K), so dissolution is endothermic and ΔH > 0. A process with ΔH > 0 can still be spontaneous if ΔS > 0 and T is high enough that TΔS exceeds ΔH, making ΔG = ΔH - TΔS negative. NH4NO3 has ΔS°soln = +110 J/(mol·K), and at 298 K the TΔS term (about 33 kJ/mol) outweighs ΔH (about +26 kJ/mol).",
+    "distractors": {
+     "A": "The water temperature dropped, so dissolution absorbs heat; ΔH is positive, not negative.",
+     "B": "Table 1 lists ΔS°soln = +110 J/(mol·K); entropy increases, and a decrease would oppose spontaneity anyway.",
+     "C": "Activation energy controls rate (kinetics), not whether ΔG is negative (thermodynamics)."
+    },
+    "pearl": "Endothermic yet spontaneous always means entropy is doing the work: ΔS > 0 and TΔS > ΔH.",
+    "highYield": [
+     "ΔH < 0 and ΔS > 0: spontaneous at all temperatures.",
+     "ΔH > 0 and ΔS < 0: nonspontaneous at all temperatures.",
+     "ΔH > 0 and ΔS > 0: spontaneous only at high T (entropy-driven).",
+     "ΔH < 0 and ΔS < 0: spontaneous only at low T (enthalpy-driven).",
+     "Kinetics (Ea, rate) and thermodynamics (ΔG) are independent."
+    ],
+    "mnemonic": {
+     "type": "contrast",
+     "source": "original",
+     "text": "Heat says no, disorder says yes",
+     "meaning": "For an endothermic dissolution, the enthalpy term opposes spontaneity; it happens only because the entropy term, multiplied by T, wins the tug-of-war in ΔG = ΔH - TΔS."
+    }
+   },
+   "refs": [
+    "Thermodynamics: Gibbs free energy, enthalpy and entropy"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-123",
+   "step": "cp",
+   "system": "general-chemistry",
+   "discipline": "reasoning",
+   "passageId": "mp-cp-017",
+   "topic": "Gibbs free energy calculation",
+   "difficulty": 2,
+   "tags": [
+    "cc-5e",
+    "gibbs-free-energy"
+   ],
+   "stem": "The researchers calculated ΔHsoln for NH4NO3 to be +26 kJ/mol. The group then combined this value with the entropy value in Table 1 to estimate ΔG for dissolving NH4NO3 at 298 K.",
+   "lead": "Which value is closest to ΔG for this process?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-7 kJ/mol"
+    },
+    {
+     "id": "B",
+     "text": "+7 kJ/mol"
+    },
+    {
+     "id": "C",
+     "text": "-59 kJ/mol"
+    },
+    {
+     "id": "D",
+     "text": "+59 kJ/mol"
+    }
+   ],
+   "answer": "A",
+   "ref": [
+    4
+   ],
+   "explanation": {
+    "summary": "Calculate ΔG from ΔH and ΔS, converting entropy from J to kJ.",
+    "correct": "ΔG = ΔH - TΔS. Convert ΔS to kJ: +110 J/(mol·K) = +0.110 kJ/(mol·K). At 298 K (about 300 K), TΔS ≈ 300 x 0.110 = 33 kJ/mol (more exactly 32.8 kJ/mol). ΔG ≈ +26 - 33 = -7 kJ/mol. The negative value agrees with the observation that NH4NO3 dissolves spontaneously.",
+    "distractors": {
+     "B": "This reverses the subtraction (TΔS - ΔH) and so flips the sign of ΔG.",
+     "C": "This adds TΔS to ΔH with the wrong sign handling: -26 - 33 = -59 treats ΔH as negative.",
+     "D": "This adds ΔH and TΔS (26 + 33) instead of subtracting TΔS."
+    },
+    "pearl": "Watch units: ΔS is usually tabulated in J/(mol·K) while ΔH is in kJ/mol; convert before combining.",
+    "highYield": [
+     "ΔG = ΔH - TΔS; T must be in kelvin.",
+     "Convert ΔS from J to kJ (divide by 1000) before combining with ΔH in kJ.",
+     "Use 298 K ≈ 300 K for quick no-calculator estimates.",
+     "ΔG° = -RT ln K links free energy to the equilibrium constant (here, solubility)."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Kelvin and kilojoules before you combine",
+     "meaning": "Put T in kelvin and change ΔS from J to kJ so all three terms of ΔG = ΔH - TΔS share units; most sign and factor-of-1000 errors come from skipping this step."
+    }
+   },
+   "refs": [
+    "Thermodynamics: calculating ΔG from ΔH and ΔS"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-124",
+   "step": "cp",
+   "system": "general-chemistry",
+   "discipline": "research-design",
+   "passageId": "mp-cp-017",
+   "topic": "Calorimetry: systematic error from heat loss",
+   "difficulty": 3,
+   "tags": [
+    "cc-5e",
+    "calorimetry",
+    "experimental-error"
+   ],
+   "lead": "If the polystyrene cups allowed some heat to escape to the room during the CaCl2 trial, how would the calculated ΔHsoln compare with the true value?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It would be more negative, because heat leaving the cup adds to the heat released."
+    },
+    {
+     "id": "B",
+     "text": "It would be positive, because heat leaving the cup makes the process appear endothermic."
+    },
+    {
+     "id": "C",
+     "text": "It would be less negative, because the measured temperature rise would be too small."
+    },
+    {
+     "id": "D",
+     "text": "It would be unchanged, because ΔH is a state function independent of path."
+    }
+   ],
+   "answer": "C",
+   "ref": [
+    2,
+    3
+   ],
+   "explanation": {
+    "summary": "Predict the direction of a systematic error when a calorimetry assumption (no heat exchange) is violated.",
+    "correct": "Dissolving CaCl2 is exothermic: it releases heat and the solution warms. If some of that heat escapes to the room, the solution warms less than it should, so the measured ΔT is smaller than the true ΔT. Because ΔHsoln = -CΔT/n, a smaller positive ΔT gives a ΔH that is smaller in magnitude, that is, less negative than the true value. The error is systematic and always underestimates the magnitude of heat released.",
+    "distractors": {
+     "A": "Escaped heat is not measured by the thermometer, so it lowers, not raises, the apparent heat released.",
+     "B": "Some heat loss reduces the temperature rise but does not reverse it; the solution still warms, so ΔH stays negative.",
+     "D": "The true ΔH is path independent, but the calculated value depends on the measured ΔT, which heat loss distorts."
+    },
+    "pearl": "Heat leaking out of (or into) a calorimeter always shrinks the measured |ΔT| and so shrinks the calculated |ΔH|.",
+    "highYield": [
+     "Calorimetry assumes an isolated system: qrxn + qcal = 0.",
+     "Heat loss in an exothermic run makes ΔH less negative; heat gain in an endothermic run makes ΔH less positive.",
+     "Calibration with a known energy input (electrical heater) determines C and accounts for the cup itself.",
+     "A systematic error shifts all results in one direction; repeating trials does not remove it."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Leaks shrink the magnitude",
+     "meaning": "Any heat exchange with the room pulls the measured temperature change toward zero, so the calculated enthalpy moves toward zero, whatever its sign."
+    }
+   },
+   "refs": [
+    "Thermochemistry: calorimetry assumptions and sources of error"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-125",
+   "step": "cp",
+   "system": "general-chemistry",
+   "discipline": "reasoning",
+   "passageId": "mp-cp-017",
+   "topic": "Temperature dependence of ΔG",
+   "difficulty": 2,
+   "tags": [
+    "cc-5e",
+    "gibbs-free-energy",
+    "temperature"
+   ],
+   "lead": "According to Table 1, raising the temperature would make ΔG of dissolution less negative for which salt?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "NH4NO3"
+    },
+    {
+     "id": "B",
+     "text": "KNO3"
+    },
+    {
+     "id": "C",
+     "text": "NaCl"
+    },
+    {
+     "id": "D",
+     "text": "CaCl2"
+    }
+   ],
+   "answer": "D",
+   "ref": [
+    4,
+    5
+   ],
+   "explanation": {
+    "summary": "Use the sign of ΔS to predict how ΔG changes with temperature.",
+    "correct": "In ΔG = ΔH - TΔS, the temperature enters only through the -TΔS term. For a salt with ΔS < 0, -TΔS is positive and grows as T increases, so ΔG becomes less negative (dissolution less favorable). CaCl2 is the only salt in Table 1 with a negative ΔS°soln (-45 J/(mol·K)). For the other three salts, ΔS > 0, so -TΔS becomes more negative as T rises and dissolution becomes more favorable. This also matches Le Chatelier's principle for CaCl2: its dissolution is exothermic, so adding heat shifts the equilibrium back toward the solid.",
+    "distractors": {
+     "A": "NH4NO3 has ΔS = +110 J/(mol·K); raising T makes -TΔS more negative, so ΔG becomes more negative.",
+     "B": "KNO3 has the largest positive ΔS (+116 J/(mol·K)), so it gains the most from higher temperature.",
+     "C": "NaCl has ΔS = +43 J/(mol·K); higher T still makes its ΔG more negative, though only slightly."
+    },
+    "pearl": "The slope of ΔG versus T is -ΔS: positive ΔS makes heating helpful, negative ΔS makes heating harmful.",
+    "highYield": [
+     "d(ΔG)/dT = -ΔS (assuming ΔH and ΔS roughly constant).",
+     "Crossover temperature where ΔG = 0: T = ΔH/ΔS (same sign of ΔH and ΔS required).",
+     "Exothermic dissolution: solubility usually falls as temperature rises (Le Chatelier).",
+     "Small, highly charged ions (Ca2+, Mg2+, Al3+) order water strongly and can make ΔSsoln negative."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Heat helps whoever has positive entropy",
+     "meaning": "Raising T amplifies the -TΔS term. If ΔS is positive, heating lowers ΔG; if ΔS is negative, heating raises ΔG."
+    }
+   },
+   "refs": [
+    "Thermodynamics: effect of temperature on spontaneity"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-126",
+   "step": "cp",
+   "system": "physics",
+   "discipline": "knowledge",
+   "passageId": "mp-cp-018",
+   "topic": "Nuclear decay: positron emission products",
+   "difficulty": 1,
+   "tags": [
+    "cc-4e",
+    "nuclear-decay",
+    "positron-emission"
+   ],
+   "lead": "What nucleus is produced when fluorine-18 undergoes positron emission?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Neon-18"
+    },
+    {
+     "id": "B",
+     "text": "Oxygen-18"
+    },
+    {
+     "id": "C",
+     "text": "Fluorine-17"
+    },
+    {
+     "id": "D",
+     "text": "Oxygen-19"
+    }
+   ],
+   "answer": "B",
+   "ref": [
+    2
+   ],
+   "explanation": {
+    "summary": "Apply conservation of mass number and charge to beta-plus decay.",
+    "correct": "In positron emission a proton becomes a neutron, so the atomic number decreases by 1 while the mass number is unchanged (a proton and a neutron each count as one nucleon). Fluorine has Z = 9, so the daughter has Z = 8, which is oxygen, and A stays 18: 18F -> 18O + e+ + neutrino. Charge balances: 9 = 8 + 1.",
+    "distractors": {
+     "A": "Neon-18 (Z = 10) would result from a change in which Z increases, as in beta-minus decay, not beta-plus.",
+     "C": "Fluorine-17 keeps Z and loses a nucleon, which describes neutron emission, not positron emission.",
+     "D": "Oxygen-19 has the right element but a mass number that increased; positron emission leaves A unchanged."
+    },
+    "pearl": "Beta-plus: Z down 1, A same. Beta-minus: Z up 1, A same. Alpha: Z down 2, A down 4.",
+    "highYield": [
+     "Beta-minus: n -> p + e- + antineutrino; Z increases by 1.",
+     "Beta-plus: p -> n + e+ + neutrino; Z decreases by 1.",
+     "Electron capture also lowers Z by 1 with no change in A.",
+     "Alpha decay lowers Z by 2 and A by 4; gamma emission changes neither."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Plus out, Z down",
+     "meaning": "When a positive particle (positron) leaves the nucleus, the nucleus loses one unit of positive charge, so Z drops by one and the element moves one place left on the periodic table."
+    }
+   },
+   "refs": [
+    "Atomic and nuclear phenomena: types of radioactive decay"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-127",
+   "step": "cp",
+   "system": "physics",
+   "discipline": "reasoning",
+   "passageId": "mp-cp-018",
+   "topic": "Half-life: remaining activity",
+   "difficulty": 2,
+   "tags": [
+    "cc-4e",
+    "half-life",
+    "radioactive-decay"
+   ],
+   "lead": "A dose of FDG has an activity of 800 MBq at 8:00 a.m. Based on the passage, what is its activity when it is injected at 11:40 a.m. the same morning?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "200 MBq"
+    },
+    {
+     "id": "B",
+     "text": "400 MBq"
+    },
+    {
+     "id": "C",
+     "text": "100 MBq"
+    },
+    {
+     "id": "D",
+     "text": "600 MBq"
+    }
+   ],
+   "answer": "A",
+   "ref": [
+    4
+   ],
+   "explanation": {
+    "summary": "Use the number of elapsed half-lives to find remaining activity.",
+    "correct": "From 8:00 to 11:40 is 220 minutes. The passage gives a half-life of 110 minutes, so 220 / 110 = 2 half-lives have elapsed. After each half-life the activity halves: 800 -> 400 -> 200 MBq. The remaining activity is (1/2)^2 x 800 = 200 MBq.",
+    "distractors": {
+     "B": "400 MBq is the activity after only one half-life (110 min, at 9:50 a.m.).",
+     "C": "100 MBq corresponds to three half-lives (330 min), more time than has passed.",
+     "D": "600 MBq is the activity lost after two half-lives (three-quarters of 800 MBq), not the activity that remains."
+    },
+    "pearl": "Count half-lives first: elapsed time divided by t1/2, then multiply by (1/2) that many times.",
+    "highYield": [
+     "A = A0 (1/2)^(t/t1/2).",
+     "λ = ln2 / t1/2 ≈ 0.693 / t1/2.",
+     "After 1, 2, 3, 4 half-lives: 50%, 25%, 12.5%, 6.25% remain.",
+     "Activity (decays per second, Bq) is proportional to the number of undecayed nuclei."
+    ],
+    "mnemonic": {
+     "type": "phrase",
+     "source": "original",
+     "text": "Half, quarter, eighth, sixteenth",
+     "meaning": "Chant the fractions remaining after 1, 2, 3 and 4 half-lives so you can jump straight from the number of half-lives to the answer without writing an exponential."
+    }
+   },
+   "refs": [
+    "Nuclear decay: half-life and exponential decay"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-128",
+   "step": "cp",
+   "system": "physics",
+   "discipline": "knowledge",
+   "passageId": "mp-cp-018",
+   "topic": "Pair annihilation: conservation laws",
+   "difficulty": 2,
+   "tags": [
+    "cc-4e",
+    "annihilation",
+    "momentum"
+   ],
+   "lead": "The two 511 keV photons produced in positron-electron annihilation travel in nearly opposite directions primarily because of conservation of:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "electric charge."
+    },
+    {
+     "id": "B",
+     "text": "energy."
+    },
+    {
+     "id": "C",
+     "text": "linear momentum."
+    },
+    {
+     "id": "D",
+     "text": "baryon number."
+    }
+   ],
+   "answer": "C",
+   "ref": [
+    2
+   ],
+   "explanation": {
+    "summary": "Connect the geometry of annihilation photons to conservation of momentum.",
+    "correct": "Just before annihilation, the positron has slowed almost to rest, so the positron-electron pair has nearly zero total momentum compared with the momentum each photon carries. After annihilation, the total momentum of the photons must also be nearly zero. Each photon carries momentum p = E/c, so two photons of equal energy have zero total momentum only if they move in opposite directions. This back-to-back geometry is what lets the detector ring define a straight line through the annihilation point.",
+    "distractors": {
+     "A": "Charge is conserved (+1 and -1 give 0, photons are neutral), but charge conservation says nothing about photon directions.",
+     "B": "Energy conservation sets each photon's energy (511 keV, the electron rest energy), not their directions.",
+     "D": "Electrons and positrons are leptons, not baryons; baryon number is zero before and after and does not constrain direction."
+    },
+    "pearl": "Equal-energy photons that must share zero total momentum have to fly apart back to back.",
+    "highYield": [
+     "Rest energy of an electron or positron: mc^2 = 511 keV.",
+     "Photon momentum: p = E/c = h/λ.",
+     "Annihilation of a slow e+ e- pair gives two 511 keV photons at about 180 degrees.",
+     "PET detects these photon pairs in coincidence to locate the line of annihilation."
+    ],
+    "mnemonic": {
+     "type": "image",
+     "source": "original",
+     "text": "Two skaters pushing off",
+     "meaning": "Like two skaters at rest who push off each other and glide in opposite directions, two photons born from a pair at rest must head opposite ways so their momenta cancel."
+    }
+   },
+   "refs": [
+    "Atomic and nuclear phenomena: mass-energy equivalence and annihilation"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-129",
+   "step": "cp",
+   "system": "physics",
+   "discipline": "data-stats",
+   "passageId": "mp-cp-018",
+   "topic": "Reading half-life data",
+   "difficulty": 1,
+   "tags": [
+    "cc-4e",
+    "half-life",
+    "data-interpretation"
+   ],
+   "lead": "According to Table 1, which tracer would retain about 12.5% of its initial activity 30 minutes after it is produced?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Fluorine-18"
+    },
+    {
+     "id": "B",
+     "text": "Carbon-11"
+    },
+    {
+     "id": "C",
+     "text": "Gallium-68"
+    },
+    {
+     "id": "D",
+     "text": "Nitrogen-13"
+    }
+   ],
+   "answer": "D",
+   "ref": [
+    4
+   ],
+   "explanation": {
+    "summary": "Match a fraction remaining to a number of half-lives and read the matching isotope from a table.",
+    "correct": "12.5% is 1/8, which is (1/2)^3, so three half-lives must fit into 30 minutes. That requires a half-life of 30 / 3 = 10 minutes. Table 1 lists nitrogen-13 with a half-life of 10 min, so N-13 retains about 12.5% of its activity after 30 minutes.",
+    "distractors": {
+     "A": "F-18 (110 min) would complete less than one-third of a half-life in 30 min, keeping over 80% of its activity.",
+     "B": "C-11 (20 min) completes 1.5 half-lives in 30 min, keeping about 35%, not 12.5%.",
+     "C": "Ga-68 (68 min) completes less than half a half-life in 30 min, keeping roughly 74%."
+    },
+    "pearl": "Turn a percentage into a power of 1/2 first; then half-life = time / number of half-lives.",
+    "highYield": [
+     "12.5% = 1/8 = three half-lives; 6.25% = 1/16 = four half-lives.",
+     "Shorter half-life means higher activity per nucleus and faster loss of signal.",
+     "Very short-lived tracers (O-15, N-13) require an on-site cyclotron.",
+     "F-18's 110 min half-life lets FDG be shipped from regional production sites."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Percent to power of one-half",
+     "meaning": "Rewrite the remaining percentage as (1/2)^n (50, 25, 12.5, 6.25 percent for n = 1 to 4), then divide the elapsed time by n to get the half-life."
+    }
+   },
+   "refs": [
+    "Nuclear decay: interpreting half-life data"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-130",
+   "step": "cp",
+   "system": "physics",
+   "discipline": "reasoning",
+   "passageId": "mp-cp-018",
+   "topic": "Effective half-life: physical and biological",
+   "difficulty": 3,
+   "tags": [
+    "cc-4e",
+    "half-life",
+    "effective-half-life"
+   ],
+   "lead": "What is the effective half-life of FDG activity in the patient?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "About 83 minutes"
+    },
+    {
+     "id": "B",
+     "text": "About 110 minutes"
+    },
+    {
+     "id": "C",
+     "text": "About 220 minutes"
+    },
+    {
+     "id": "D",
+     "text": "About 440 minutes"
+    }
+   ],
+   "answer": "A",
+   "ref": [
+    4
+   ],
+   "explanation": {
+    "summary": "Combine two simultaneous first-order removal processes into an effective half-life.",
+    "correct": "When two first-order processes remove the tracer at the same time, their rate constants add: λeff = λphys + λbio. Because λ = ln2 / t1/2, this gives 1/Teff = 1/Tphys + 1/Tbio = 1/110 + 1/330. Using a common denominator, 1/110 = 3/330, so 1/Teff = 3/330 + 1/330 = 4/330, and Teff = 330/4 = 82.5 min, about 83 min. The effective half-life is always shorter than either individual half-life.",
+    "distractors": {
+     "B": "110 min is the physical half-life alone; it ignores the additional removal by excretion.",
+     "C": "220 min averages the two half-lives, but simultaneous processes speed removal, so Teff must be below 110 min.",
+     "D": "440 min adds the half-lives; adding removal routes shortens, not lengthens, the effective half-life."
+    },
+    "pearl": "Rates add, so reciprocals of half-lives add: Teff is always shorter than the shorter of the two.",
+    "highYield": [
+     "1/Teff = 1/Tphysical + 1/Tbiological.",
+     "Parallel first-order processes add their rate constants (like resistors in parallel).",
+     "Teff < min(Tphys, Tbio).",
+     "If one half-life is much shorter, Teff is close to that shorter value."
+    ],
+    "mnemonic": {
+     "type": "contrast",
+     "source": "original",
+     "text": "Two drains empty a tub faster",
+     "meaning": "Radioactive decay and excretion are two drains on the same tub of tracer; opening both empties it faster than either alone, so the effective half-life is shorter than both."
+    }
+   },
+   "refs": [
+    "Nuclear decay: first-order kinetics and effective half-life"
+   ],
+   "status": "draft-ai",
+   "stem": "Suppose that, in addition to radioactive decay, FDG is cleared from a patient's body by excretion with a biological half-life of 330 minutes. Both processes are first-order and act at the same time."
+  },
+  {
+   "id": "mc-cp-131",
+   "step": "cp",
+   "system": "biochemistry",
+   "discipline": "reasoning",
+   "passageId": "mp-cp-019",
+   "topic": "Ion-exchange chromatography and pI",
+   "difficulty": 2,
+   "tags": [
+    "cc-5c",
+    "chromatography",
+    "isoelectric-point"
+   ],
+   "lead": "Which protein in Table 1 would most likely pass through the DEAE column in Step 1 without binding?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "E"
+    },
+    {
+     "id": "B",
+     "text": "P1"
+    },
+    {
+     "id": "C",
+     "text": "P2"
+    },
+    {
+     "id": "D",
+     "text": "P3"
+    }
+   ],
+   "answer": "B",
+   "ref": [
+    3
+   ],
+   "explanation": {
+    "summary": "Predict binding to an anion exchanger from the relationship between buffer pH and pI.",
+    "correct": "A protein carries a net positive charge when the pH is below its pI and a net negative charge when the pH is above its pI. DEAE groups are positively charged, so they bind negatively charged proteins (anions). At pH 7.0, E (pI 5.0), P2 (pI 5.2) and P3 (pI 6.5) all have pH > pI and are net negative, so they bind. P1 has pI 8.5, so at pH 7.0 it is net positive, is repelled by the DEAE groups and flows through with the unbound material.",
+    "distractors": {
+     "A": "E has pI 5.0, so at pH 7.0 it is strongly negative and binds the positively charged DEAE resin.",
+     "C": "P2 has pI 5.2; like E, it is net negative at pH 7.0 and binds the anion exchanger.",
+     "D": "P3 (pI 6.5) is only slightly negative at pH 7.0, so it binds weakly and elutes early in the gradient, but it still binds."
+    },
+    "pearl": "pH above pI -> protein negative -> binds anion exchanger (positive resin); pH below pI -> positive -> binds cation exchanger.",
+    "highYield": [
+     "Net charge is zero at pH = pI, negative above it, positive below it.",
+     "Anion exchangers (DEAE, quaternary ammonium) are positive and bind negative proteins.",
+     "Cation exchangers (carboxymethyl, sulfonate) are negative and bind positive proteins.",
+     "Bound proteins are eluted by increasing salt (competing ions) or changing pH."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Above pI, the protein is negative",
+     "meaning": "Compare buffer pH to pI: pH higher than pI strips protons and leaves the protein negative (binds a positive anion-exchange resin); pH lower than pI leaves it positive."
+    }
+   },
+   "refs": [
+    "Separations: ion-exchange chromatography and protein charge"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-132",
+   "step": "cp",
+   "system": "biochemistry",
+   "discipline": "reasoning",
+   "passageId": "mp-cp-019",
+   "topic": "Size-exclusion chromatography elution order",
+   "difficulty": 2,
+   "tags": [
+    "cc-5c",
+    "chromatography",
+    "size-exclusion"
+   ],
+   "lead": "Proteins E, P2 and P3 were all present in the material applied to the size-exclusion column in Step 2. In what order would they elute, from first to last?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "P2, E, P3"
+    },
+    {
+     "id": "B",
+     "text": "E, P3, P2"
+    },
+    {
+     "id": "C",
+     "text": "P3, E, P2"
+    },
+    {
+     "id": "D",
+     "text": "P2, P3, E"
+    }
+   ],
+   "answer": "C",
+   "ref": [
+    2,
+    4
+   ],
+   "explanation": {
+    "summary": "Apply the principle of size-exclusion chromatography to native protein masses.",
+    "correct": "Size-exclusion chromatography is run under nondenaturing conditions, so proteins travel at their native size. Large proteins cannot enter the pores of the beads and travel only through the space between beads, so they elute first; small proteins wander into the pores, travel a longer path and elute last. Using native masses from Table 1: P3 (240 kDa) elutes first, then E (120 kDa), then P2 (30 kDa).",
+    "distractors": {
+     "A": "This is the reverse order; it treats small proteins as fastest, which is how SDS-PAGE behaves, not size exclusion.",
+     "B": "This places E ahead of the larger P3; P3's 240 kDa native mass excludes it from the pores more completely, so it elutes before E.",
+     "D": "This puts the smallest protein first and ignores that larger proteins skip the bead pores."
+    },
+    "pearl": "In gel filtration, big molecules take the express lane (between beads) and come out first.",
+    "highYield": [
+     "Size exclusion (gel filtration): largest elutes first, smallest last.",
+     "It is nondenaturing, so it separates by native size and can reveal oligomeric state.",
+     "SDS-PAGE: smallest migrates farthest; separates denatured chains by mass.",
+     "Native mass divided by SDS-PAGE subunit mass estimates the number of subunits."
+    ],
+    "mnemonic": {
+     "type": "image",
+     "source": "original",
+     "text": "Big trucks skip the side streets",
+     "meaning": "Picture the beads as a town full of side streets: big trucks (large proteins) cannot turn into them and drive straight through, arriving first, while small cars explore every alley and arrive last."
+    }
+   },
+   "refs": [
+    "Separations: size-exclusion chromatography"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-133",
+   "step": "cp",
+   "system": "biochemistry",
+   "discipline": "data-stats",
+   "passageId": "mp-cp-019",
+   "topic": "Interpreting SDS-PAGE data",
+   "difficulty": 3,
+   "tags": [
+    "cc-5c",
+    "electrophoresis",
+    "sds-page"
+   ],
+   "lead": "Considering only Table 1 and the SDS-PAGE result in Step 3, a single band at 60 kDa would NOT rule out contamination of E by which protein(s)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "P1 and P3"
+    },
+    {
+     "id": "B",
+     "text": "P2 only"
+    },
+    {
+     "id": "C",
+     "text": "P3 only"
+    },
+    {
+     "id": "D",
+     "text": "None of the host proteins"
+    }
+   ],
+   "answer": "A",
+   "ref": [
+    2,
+    5
+   ],
+   "explanation": {
+    "summary": "Recognize what SDS-PAGE measures (denatured subunit mass) and therefore which proteins it cannot distinguish.",
+    "correct": "SDS-PAGE with a reducing agent unfolds proteins, breaks disulfide bonds, separates subunits and coats each chain with negative charge, so chains separate by subunit mass only. Table 1 shows that E, P1 and P3 all give 60 kDa subunits even though their native masses (120, 60 and 240 kDa) and pI values differ. A 60 kDa band therefore could contain E, P1, P3 or any mixture of them. Only P2, with a 30 kDa subunit, would appear as a separate band.",
+    "distractors": {
+     "B": "P2 runs at 30 kDa, so contamination by P2 would show as a second band; it is the one protein the gel does rule out.",
+     "C": "P3's 60 kDa subunit would co-migrate with E, but so would P1, which also has a 60 kDa subunit.",
+     "D": "Two host proteins share E's 60 kDa subunit mass, so a single band cannot exclude them."
+    },
+    "pearl": "SDS-PAGE reports subunit mass, not native mass or charge; proteins with equal subunit masses co-migrate.",
+    "highYield": [
+     "SDS denatures proteins and gives a nearly uniform charge-to-mass ratio.",
+     "A reducing agent (e.g., beta-mercaptoethanol, DTT) breaks disulfide bonds between subunits.",
+     "Migration distance decreases roughly linearly with log(mass).",
+     "Combining methods that use different properties (size and pI) confirms purity better than one gel."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "SDS sees chains, not complexes",
+     "meaning": "After SDS and reducing agent, every protein is reduced to its separate, uniformly charged chains; any proteins built from chains of the same mass land in the same band."
+    }
+   },
+   "refs": [
+    "Separations: SDS-PAGE and protein purity"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-134",
+   "step": "cp",
+   "system": "biochemistry",
+   "discipline": "knowledge",
+   "passageId": "mp-cp-019",
+   "topic": "Isoelectric focusing",
+   "difficulty": 1,
+   "tags": [
+    "cc-5c",
+    "isoelectric-focusing",
+    "electrophoresis"
+   ],
+   "lead": "During isoelectric focusing in Step 3, where in the gel does enzyme E stop migrating?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "At the point where the gel pH equals 7.0, the pH of the purification buffer"
+    },
+    {
+     "id": "B",
+     "text": "At the cathode end of the gel, because E is negatively charged"
+    },
+    {
+     "id": "C",
+     "text": "At a position determined mainly by its 120 kDa native mass"
+    },
+    {
+     "id": "D",
+     "text": "At the point where the gel pH equals 5.0, where its net charge is zero"
+    }
+   ],
+   "answer": "D",
+   "ref": [
+    5
+   ],
+   "explanation": {
+    "summary": "State the principle of isoelectric focusing.",
+    "correct": "In isoelectric focusing, proteins move through a stable pH gradient under an electric field. A protein that is net charged keeps moving, but as it moves it reaches regions where it gains or loses protons. When it reaches the pH equal to its pI, its net charge is zero and the field exerts no net force, so it stops. E has pI 5.0 (Table 1), so it focuses at pH 5.0. Molecules that diffuse away pick up charge and are pushed back, which keeps the band sharp.",
+    "distractors": {
+     "A": "The purification buffer pH is irrelevant in IEF; each protein focuses at its own pI within the gel's gradient.",
+     "B": "Negative proteins move toward the anode (positive electrode), and E becomes neutral and stops before reaching either end.",
+     "C": "IEF separates by charge (pI), not by mass; mass matters in SDS-PAGE and size exclusion."
+    },
+    "pearl": "Isoelectric focusing: every protein comes to rest at the pH equal to its pI, where its net charge is zero.",
+    "highYield": [
+     "pI is the pH at which a molecule has zero net charge.",
+     "Acidic proteins (low pI) focus near the acidic anode end; basic proteins near the cathode end.",
+     "2D gel electrophoresis: IEF (by pI) in one dimension, SDS-PAGE (by mass) in the other.",
+     "Cations move to the cathode; anions move to the anode."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "No charge, no march",
+     "meaning": "A protein stops moving in an electric field only when it has no net charge, which in IEF happens at exactly the pH equal to its pI."
+    }
+   },
+   "refs": [
+    "Separations: isoelectric focusing and pI"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-135",
+   "step": "cp",
+   "system": "biochemistry",
+   "discipline": "research-design",
+   "passageId": "mp-cp-019",
+   "topic": "Agarose gel controls for DNA size",
+   "difficulty": 2,
+   "tags": [
+    "cc-5c",
+    "gel-electrophoresis",
+    "controls"
+   ],
+   "lead": "Which addition to the agarose gel described in paragraph 1 would best allow the team to estimate the length of the cut plasmid?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A lane containing the same plasmid that was not treated with the restriction enzyme"
+    },
+    {
+     "id": "B",
+     "text": "A lane containing a mixture of DNA fragments of known lengths"
+    },
+    {
+     "id": "C",
+     "text": "A second run of the same gel with the electrode polarity reversed"
+    },
+    {
+     "id": "D",
+     "text": "Staining the gel with a protein dye instead of a DNA-binding dye"
+    }
+   ],
+   "answer": "B",
+   "ref": [
+    1
+   ],
+   "explanation": {
+    "summary": "Choose the appropriate standard (control) for determining size by gel electrophoresis.",
+    "correct": "Because linear DNA fragments migrate according to length, the distance a band travels can be converted into a size only by comparison with fragments of known length run under identical conditions. A DNA ladder (size marker) in an adjacent lane provides that calibration: the team can read the cut plasmid's length from where its band falls relative to the ladder bands, typically using the roughly linear relationship between migration distance and log(length).",
+    "distractors": {
+     "A": "Uncut plasmid shows whether cutting occurred, but supercoiled DNA migrates anomalously, so it gives no length calibration.",
+     "C": "Reversing polarity would drive the negatively charged DNA out of the wells into the buffer, giving no size data.",
+     "D": "A protein stain would not detect DNA at all, so no band could be measured."
+    },
+    "pearl": "Size by electrophoresis is always relative: you need a ladder of known sizes in the same gel.",
+    "highYield": [
+     "DNA migrates toward the anode (positive electrode) because of its negative phosphate backbone.",
+     "Smaller linear fragments migrate farther; distance is roughly linear in log(length).",
+     "Supercoiled, nicked circular and linear forms of the same plasmid run at different positions.",
+     "A single-site cut converts a circular plasmid into one linear fragment of full plasmid length."
+    ],
+    "mnemonic": {
+     "type": "phrase",
+     "source": "original",
+     "text": "No ladder, no length",
+     "meaning": "Band position means nothing on its own; only by comparing it to a ladder of known fragment lengths in the same gel can you assign a size."
+    }
+   },
+   "refs": [
+    "Separations: agarose gel electrophoresis of DNA"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-136",
+   "step": "cp",
+   "system": "organic-chemistry",
+   "discipline": "reasoning",
+   "passageId": "mp-cp-020",
+   "topic": "SN2: inversion and CIP descriptors",
+   "difficulty": 2,
+   "tags": [
+    "cc-5d",
+    "sn2",
+    "stereochemistry"
+   ],
+   "lead": "What is the major product formed in the first 10 minutes of Reaction 1?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "(R)-2-iodobutane"
+    },
+    {
+     "id": "B",
+     "text": "Racemic 2-iodobutane"
+    },
+    {
+     "id": "C",
+     "text": "(S)-2-iodobutane"
+    },
+    {
+     "id": "D",
+     "text": "1-iodobutane"
+    }
+   ],
+   "answer": "C",
+   "ref": [
+    1,
+    2
+   ],
+   "explanation": {
+    "summary": "Predict the configuration of an SN2 product, including how CIP priorities affect the R/S label.",
+    "correct": "The second-order rate law (rate depends on both [RBr] and [I-]) and the high ee identify Reaction 1 as SN2, which proceeds by backside attack and inverts the stereocenter's geometry. In (R)-2-bromobutane the priorities are Br > ethyl > methyl > H. In the product, iodine takes the leaving group's place in priority (I > ethyl > methyl > H) but sits on the opposite face. Because the incoming group has the same priority rank as the group it replaced, the geometric inversion also flips the descriptor: (R) becomes (S)-2-iodobutane.",
+    "distractors": {
+     "A": "Retaining the R label would require retention of geometry (or a priority change), which SN2 backside attack does not give here.",
+     "B": "A racemic product indicates a carbocation (SN1) pathway; the passage reports over 95% ee at 10 min.",
+     "D": "Substitution occurs at the carbon bearing bromine (C2); nothing moves the halogen to C1."
+    },
+    "pearl": "SN2 always inverts geometry; the R/S label flips only if the nucleophile takes the same priority rank as the leaving group.",
+    "highYield": [
+     "SN2: one step, rate = k[substrate][nucleophile], backside attack, inversion (Walden inversion).",
+     "SN2 rate: methyl > primary > secondary; tertiary essentially does not react by SN2.",
+     "Polar aprotic solvents (acetone, DMSO, DMF) favor SN2 by leaving nucleophiles unsolvated.",
+     "Always re-assign CIP priorities in the product rather than assuming R -> S."
+    ],
+    "mnemonic": {
+     "type": "image",
+     "source": "original",
+     "text": "Umbrella flipping in the wind",
+     "meaning": "In SN2 the three remaining groups flip over like an umbrella turned inside out by a gust as the nucleophile pushes in from the back, inverting the stereocenter."
+    }
+   },
+   "refs": [
+    "Organic chemistry: SN2 mechanism and stereochemistry"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-137",
+   "step": "cp",
+   "system": "organic-chemistry",
+   "discipline": "reasoning",
+   "passageId": "mp-cp-020",
+   "topic": "Racemization by repeated SN2",
+   "difficulty": 3,
+   "tags": [
+    "cc-5d",
+    "sn2",
+    "racemization"
+   ],
+   "lead": "Which explanation best accounts for the slow loss of optical activity in Reaction 1 when excess NaI is present for several days?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Iodide repeatedly displaces iodide from 2-iodobutane by SN2, inverting the stereocenter each time until the mixture is racemic."
+    },
+    {
+     "id": "B",
+     "text": "2-Iodobutane slowly ionizes to a planar secondary carbocation in acetone, which iodide attacks equally from both faces."
+    },
+    {
+     "id": "C",
+     "text": "Bromide ions released in the reaction convert 2-iodobutane back into (R)-2-bromobutane, which has no optical activity."
+    },
+    {
+     "id": "D",
+     "text": "Free rotation about the C-I bond gradually interconverts the (R) and (S) configurations of 2-iodobutane."
+    }
+   ],
+   "answer": "A",
+   "ref": [
+    2
+   ],
+   "explanation": {
+    "summary": "Explain racemization of an SN2 product by an identity (degenerate) exchange reaction.",
+    "correct": "Iodide is both an excellent nucleophile and an excellent leaving group. Once (S)-2-iodobutane forms, excess I- can attack it from the back side, displacing I- and inverting the center to (R)-2-iodobutane. That product can be attacked again, and so on. Each exchange converts one enantiomer into the other, so over time the two enantiomers approach equal amounts and the rotation falls toward zero. This fits the conditions: the effect appears only with excess NaI and long times, and the second-order kinetics show that an SN2 pathway, not ionization, operates in acetone.",
+    "distractors": {
+     "B": "Secondary iodides do not readily ionize in acetone, a polar aprotic solvent that poorly stabilizes carbocations; the kinetics indicate SN2.",
+     "C": "(R)-2-bromobutane is chiral and optically active; also, NaBr is poorly soluble in acetone, so little free bromide remains.",
+     "D": "Rotation about a single bond changes conformation, not configuration; converting R to S requires breaking a bond."
+    },
+    "pearl": "An SN2 product attacked again by the same nucleophile is inverted again; many such exchanges racemize it.",
+    "highYield": [
+     "Configuration changes only when bonds to the stereocenter break and form; conformations change by rotation.",
+     "Good nucleophiles that are also good leaving groups (I-) can cause degenerate exchange.",
+     "NaI in acetone works partly because NaCl and NaBr precipitate, driving substitution forward.",
+     "Racemic mixtures have zero optical rotation; enantiomers rotate light equally in opposite directions."
+    ],
+    "mnemonic": {
+     "type": "story",
+     "source": "original",
+     "text": "The coat swapped back and forth",
+     "meaning": "Picture each iodide arriving at the back door and pushing the old iodide out the front, flipping the molecule like a coat turned inside out; after enough swaps, half the coats are each way and the net rotation is zero."
+    }
+   },
+   "refs": [
+    "Organic chemistry: SN2 stereochemistry and racemization"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-138",
+   "step": "cp",
+   "system": "organic-chemistry",
+   "discipline": "knowledge",
+   "passageId": "mp-cp-020",
+   "topic": "SN1: carbocation stereochemistry",
+   "difficulty": 2,
+   "tags": [
+    "cc-5d",
+    "sn1",
+    "stereochemistry"
+   ],
+   "lead": "Why are the substitution products of Reaction 2 nearly racemic?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The solvent attacks the carbon from the back side in a single concerted step."
+    },
+    {
+     "id": "B",
+     "text": "The rate-determining step forms a planar carbocation that can be attacked from either face."
+    },
+    {
+     "id": "C",
+     "text": "The secondary carbocation rearranges to a tertiary carbocation before it is captured."
+    },
+    {
+     "id": "D",
+     "text": "The substrate ionizes to a carbanion that rapidly inverts its configuration."
+    }
+   ],
+   "answer": "B",
+   "ref": [
+    1,
+    3
+   ],
+   "explanation": {
+    "summary": "Relate the planar carbocation intermediate of SN1 reactions to loss of stereochemical information.",
+    "correct": "Reaction 2 is first order in substrate only and uses a tertiary halide in a polar protic solvent with weak nucleophiles, the classic SN1 conditions. Ionization gives a tertiary carbocation that is sp2 hybridized and trigonal planar. Water or ethanol can attack either face of the empty p orbital with nearly equal probability, giving nearly equal amounts of both enantiomers. The slight excess of inversion occurs because the departing bromide briefly stays nearby as an ion pair and partly shields the front face.",
+    "distractors": {
+     "A": "Concerted backside attack is SN2 and would give inversion, not a racemic product; SN2 is also blocked at a tertiary carbon.",
+     "C": "The carbocation from 3-bromo-3-methylhexane is already tertiary, so no rearrangement is needed to explain the stereochemistry.",
+     "D": "Alkyl halide ionization releases bromide and forms a carbocation (positive carbon), not a carbanion."
+    },
+    "pearl": "Planar intermediate = lost stereochemistry: SN1 gives racemization, often with a slight excess of inversion.",
+    "highYield": [
+     "SN1: rate = k[substrate]; carbocation intermediate; tertiary > secondary; polar protic solvents favor it.",
+     "Carbocations are sp2, trigonal planar, with an empty p orbital.",
+     "Ion pairing gives a slight excess of the inverted product in many SN1 reactions.",
+     "Carbocations may undergo hydride or alkyl shifts to more stable cations.",
+     "E1 competes with SN1 and shares the same carbocation intermediate."
+    ],
+    "mnemonic": {
+     "type": "image",
+     "source": "original",
+     "text": "A flat pancake has two sides",
+     "meaning": "The carbocation is a flat pancake; the nucleophile can land on either side with about equal chance, so both enantiomers form in nearly equal amounts."
+    }
+   },
+   "refs": [
+    "Organic chemistry: SN1 mechanism and stereochemistry"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-139",
+   "step": "cp",
+   "system": "organic-chemistry",
+   "discipline": "reasoning",
+   "passageId": "mp-cp-020",
+   "topic": "E2 in cyclohexanes: anti-periplanar geometry",
+   "difficulty": 3,
+   "tags": [
+    "cc-5d",
+    "e2",
+    "conformational-analysis"
+   ],
+   "lead": "Which statement best explains why Reaction 3 gives almost exclusively 3-methylcyclohexene rather than the more substituted 1-methylcyclohexene?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "With ethoxide as the base, Zaitsev's rule favors formation of the less substituted alkene."
+    },
+    {
+     "id": "B",
+     "text": "The trans isomer reacts by E1, and its carbocation loses a proton only from C6."
+    },
+    {
+     "id": "C",
+     "text": "In the diequatorial conformer, the methyl group blocks ethoxide from reaching the hydrogen on C2."
+    },
+    {
+     "id": "D",
+     "text": "When bromine is axial, the C2 methyl is also axial, so only C6 has an axial hydrogen anti to bromine."
+    }
+   ],
+   "answer": "D",
+   "ref": [
+    1,
+    4
+   ],
+   "explanation": {
+    "summary": "Apply the anti-periplanar requirement of E2 to cyclohexane chair conformations.",
+    "correct": "On a cyclohexane chair, a beta hydrogen is anti-periplanar to the leaving group only when both are axial (trans-diaxial). In trans-1-bromo-2-methylcyclohexane the two substituents are either both equatorial or both axial. Only the diaxial chair has an axial Br, and in that chair the methyl on C2 is also axial, so the remaining hydrogen on C2 is equatorial and cannot be eliminated. The C6 carbon does have an axial hydrogen anti to Br, so elimination forms the C1=C6 double bond, giving 3-methylcyclohexene. In the cis isomer (Reaction 4), the chair with axial Br has an equatorial methyl and an axial C2 hydrogen, so the Zaitsev product forms.",
+    "distractors": {
+     "A": "Zaitsev's rule favors the more substituted alkene, and ethoxide is a small base that normally follows it (as in Reactions 4 and 5a).",
+     "B": "Strong base (NaOEt) favors E2, and an E1 carbocation would lose a proton to give mainly the more stable 1-methylcyclohexene.",
+     "C": "In the diequatorial conformer, Br is equatorial and no beta hydrogen is anti-periplanar to it, so steric blocking is not the issue."
+    },
+    "pearl": "On a chair, E2 needs the leaving group and the beta hydrogen both axial (trans-diaxial).",
+    "highYield": [
+     "E2: rate = k[substrate][base]; concerted; anti-periplanar H and leaving group.",
+     "In cyclohexanes, anti-periplanar means trans-diaxial.",
+     "Zaitsev (more substituted alkene) is the usual E2 product unless geometry or a bulky base intervenes.",
+     "cis/trans relationships on a ring determine which chair can place the leaving group axial."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Both axial or no E2",
+     "meaning": "Before predicting an E2 product on a ring, draw the chair with the leaving group axial and look only at beta hydrogens that are also axial; those are the only ones that can leave."
+    }
+   },
+   "refs": [
+    "Organic chemistry: E2 elimination in cyclohexane systems"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-140",
+   "step": "cp",
+   "system": "organic-chemistry",
+   "discipline": "data-stats",
+   "passageId": "mp-cp-020",
+   "topic": "E2 regioselectivity: Zaitsev versus Hofmann",
+   "difficulty": 2,
+   "tags": [
+    "cc-5d",
+    "e2",
+    "regioselectivity"
+   ],
+   "lead": "Which conclusion is best supported by the results of Reactions 5a and 5b?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "tert-Butoxide changes the mechanism to E1, which favors the less substituted alkene."
+    },
+    {
+     "id": "B",
+     "text": "2-Methyl-1-butene is the more thermodynamically stable alkene under both conditions."
+    },
+    {
+     "id": "C",
+     "text": "A bulky base preferentially removes the more accessible primary hydrogens, favoring the less substituted alkene."
+    },
+    {
+     "id": "D",
+     "text": "Both product mixtures reflect thermodynamic control, so their ratios match the relative stabilities of the alkenes."
+    }
+   ],
+   "answer": "C",
+   "ref": [
+    4
+   ],
+   "explanation": {
+    "summary": "Interpret product-ratio data to explain the effect of base size on E2 regioselectivity.",
+    "correct": "With small ethoxide (5a), the more substituted, more stable trisubstituted alkene 2-methyl-2-butene dominates (69%), the Zaitsev product. With bulky tert-butoxide (5b), the ratio reverses: the less substituted 2-methyl-1-butene is 73%, the Hofmann product. The substrate, temperature and base concentration are the same; the solvent also changed (each base was used in its conjugate acid), but the reversal is explained by base size. The bulky base removes the hydrogens it can reach most easily, the primary CH3 hydrogens, rather than the hindered secondary CH2 hydrogens, so the less stable alkene forms faster (kinetic control).",
+    "distractors": {
+     "A": "Strong bases favor E2; E1 proceeds through a carbocation and would favor the more substituted Zaitsev alkene, not reverse it.",
+     "B": "A disubstituted alkene (2-methyl-1-butene) is less stable than a trisubstituted one; the data in 5a reflect the opposite.",
+     "D": "If the ratios reflected stability, both runs would favor the same alkene; the reversal shows kinetic control set by the base."
+    },
+    "pearl": "Small strong base -> Zaitsev (more substituted); bulky strong base such as tert-butoxide -> Hofmann (less substituted).",
+    "highYield": [
+     "Alkene stability rises with substitution: tetra > tri > di > mono.",
+     "Bulky bases (tert-butoxide, LDA) give more of the less substituted (Hofmann) alkene.",
+     "E2 product ratios are usually kinetically controlled.",
+     "A difference can be attributed to one factor only if other factors are held constant; in Reaction 5, base and solvent changed together."
+    ],
+    "mnemonic": {
+     "type": "image",
+     "source": "original",
+     "text": "A big hand grabs the outside fruit",
+     "meaning": "A bulky base is like a big hand reaching into a crowded fruit bowl: it takes what is on the outside (the exposed CH3 hydrogens), giving the Hofmann alkene, while a small base can reach the inner ones."
+    }
+   },
+   "refs": [
+    "Organic chemistry: E2 regioselectivity and base size"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-141",
+   "step": "cp",
+   "system": "general-chemistry",
+   "discipline": "knowledge",
+   "topic": "Intermolecular forces and boiling point",
+   "difficulty": 1,
+   "tags": [
+    "cc-5b",
+    "intermolecular-forces",
+    "boiling-point"
+   ],
+   "stem": "Four compounds with nearly the same molar mass (44-46 g/mol) are compared at 1 atm: ethanol, dimethyl ether, acetaldehyde and propane. Their boiling points differ by more than 100 deg C.",
+   "lead": "Which compound has the highest boiling point?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "CH3CH2OH (ethanol)"
+    },
+    {
+     "id": "B",
+     "text": "CH3OCH3 (dimethyl ether)"
+    },
+    {
+     "id": "C",
+     "text": "CH3CHO (acetaldehyde)"
+    },
+    {
+     "id": "D",
+     "text": "CH3CH2CH3 (propane)"
+    }
+   ],
+   "answer": "A",
+   "explanation": {
+    "summary": "Rank boiling points of similar-mass compounds by the strongest intermolecular force present.",
+    "correct": "All four compounds have molar masses near 44-46 g/mol, so London dispersion forces are similar and the difference comes from polarity and hydrogen bonding. Only ethanol has an O-H bond, so ethanol molecules hydrogen bond to one another, the strongest intermolecular attraction here. It therefore boils far higher (about 78 deg C) than the others. Acetaldehyde and dimethyl ether are polar (dipole-dipole forces) but cannot hydrogen bond to themselves, and propane has only dispersion forces.",
+    "distractors": {
+     "B": "Dimethyl ether has an oxygen but no O-H hydrogen, so it cannot hydrogen bond with itself; it boils below room temperature.",
+     "C": "Acetaldehyde's C=O gives strong dipole-dipole forces, but without an O-H or N-H it cannot donate hydrogen bonds.",
+     "D": "Propane is nonpolar, with only London dispersion forces, and has the lowest boiling point of the four."
+    },
+    "pearl": "At similar molar mass, boiling point ranks hydrogen bonding > dipole-dipole > dispersion only.",
+    "highYield": [
+     "Hydrogen bonding requires H bonded directly to N, O or F.",
+     "Ethers and carbonyls are hydrogen-bond acceptors but not donors (with themselves).",
+     "Larger, more polarizable molecules have stronger dispersion forces.",
+     "Branching lowers boiling point by reducing surface contact."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Same size? Look for O-H or N-H",
+     "meaning": "When molar masses are close, the compound that can donate hydrogen bonds (an H on N, O or F) almost always has the highest boiling point."
+    }
+   },
+   "refs": [
+    "Molecular structure: intermolecular forces and physical properties"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-142",
+   "step": "cp",
+   "system": "physics",
+   "discipline": "reasoning",
+   "topic": "Buoyancy: density from apparent weight",
+   "difficulty": 2,
+   "tags": [
+    "cc-4b",
+    "buoyancy",
+    "fluids"
+   ],
+   "stem": "A stone hangs from a spring scale. The scale reads 30 N when the stone is in air and 20 N when the stone is completely submerged in water, without touching the container.",
+   "lead": "Using g = 10 m/s^2 and a water density of 1000 kg/m^3, what is the density of the stone?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.5 x 10^3 kg/m^3"
+    },
+    {
+     "id": "B",
+     "text": "3.0 x 10^3 kg/m^3"
+    },
+    {
+     "id": "C",
+     "text": "2.0 x 10^3 kg/m^3"
+    },
+    {
+     "id": "D",
+     "text": "0.67 x 10^3 kg/m^3"
+    }
+   ],
+   "answer": "B",
+   "explanation": {
+    "summary": "Use Archimedes' principle and apparent weight to find an object's volume and density.",
+    "correct": "The buoyant force equals the loss in apparent weight: Fb = 30 N - 20 N = 10 N. By Archimedes' principle, Fb = ρwater V g, so V = 10 N / (1000 kg/m^3 x 10 m/s^2) = 1.0 x 10^-3 m^3. The stone's mass is m = W/g = 30 N / 10 m/s^2 = 3.0 kg. Density = m/V = 3.0 kg / 1.0 x 10^-3 m^3 = 3.0 x 10^3 kg/m^3. A shortcut: density/ρwater = W / Fb = 30/10 = 3.",
+    "distractors": {
+     "A": "This divides the true weight by the apparent weight (30/20); the density ratio uses the buoyant force (10 N), not the apparent weight.",
+     "C": "This uses the apparent weight (20 N) instead of the true weight to find mass; mass comes from the weight in air.",
+     "D": "This divides the apparent weight by the true weight (20/30); an object less dense than water would float rather than hang with 20 N apparent weight."
+    },
+    "pearl": "Specific gravity = true weight / buoyant force (weight lost when fully submerged).",
+    "highYield": [
+     "Archimedes: Fb = ρfluid x Vdisplaced x g.",
+     "Apparent weight = true weight - buoyant force.",
+     "Floating object: fraction submerged = ρobject / ρfluid.",
+     "Fully submerged object: ρobject / ρfluid = W / (W - Wapparent)."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Weight over weight lost",
+     "meaning": "Divide the weight in air by the weight lost on full submersion to get the object's density relative to the fluid; 30 N / 10 N lost means three times as dense as water."
+    }
+   },
+   "refs": [
+    "Fluids: Archimedes' principle and buoyancy"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-143",
+   "step": "cp",
+   "system": "biochemistry",
+   "discipline": "knowledge",
+   "topic": "Fatty acid structure and melting point",
+   "difficulty": 1,
+   "tags": [
+    "cc-5d",
+    "lipids",
+    "fatty-acids"
+   ],
+   "stem": "Fatty acids are often described by notation such as 18:1, giving the number of carbons and carbon-carbon double bonds. Four 18-carbon fatty acids are compared below.",
+   "lead": "Which of these fatty acids has the lowest melting point?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Stearic acid, 18:0"
+    },
+    {
+     "id": "B",
+     "text": "Elaidic acid, 18:1 trans"
+    },
+    {
+     "id": "C",
+     "text": "Oleic acid, 18:1 cis"
+    },
+    {
+     "id": "D",
+     "text": "Linoleic acid, 18:2 cis,cis"
+    }
+   ],
+   "answer": "D",
+   "explanation": {
+    "summary": "Relate chain saturation and double-bond geometry to fatty acid packing and melting point.",
+    "correct": "All four acids have 18 carbons, so the difference lies in the double bonds. Each cis double bond puts a rigid bend (kink) in the chain that prevents tight packing, weakening van der Waals contacts and lowering the melting point. Linoleic acid has two cis double bonds, so it packs least efficiently and melts lowest (below 0 deg C). Oleic acid, with one cis bond, is next; elaidic acid's trans bond keeps the chain nearly straight; saturated stearic acid packs best and melts highest.",
+    "distractors": {
+     "A": "Stearic acid is fully saturated with straight chains that pack tightly, giving the highest melting point of the four.",
+     "B": "A trans double bond leaves the chain almost straight, so elaidic acid packs well and melts well above room temperature.",
+     "C": "Oleic acid's single cis kink lowers its melting point, but linoleic acid's two kinks lower it further."
+    },
+    "pearl": "More cis double bonds -> more kinks -> poorer packing -> lower melting point; longer chains raise it.",
+    "highYield": [
+     "Melting point rises with chain length and falls with each cis double bond.",
+     "Trans fats behave more like saturated fats (straight chains).",
+     "Unsaturated fatty acids in phospholipids increase membrane fluidity.",
+     "Notation 18:2 means 18 carbons with 2 C=C double bonds."
+    ],
+    "mnemonic": {
+     "type": "image",
+     "source": "original",
+     "text": "Kinked straws don't stack",
+     "meaning": "Straight straws (saturated chains) stack neatly into a tight bundle; bent straws (cis double bonds) jumble loosely, so the bundle falls apart (melts) more easily."
+    }
+   },
+   "refs": [
+    "Biomolecules: lipid structure and properties"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-144",
+   "step": "cp",
+   "system": "biochemistry",
+   "discipline": "knowledge",
+   "topic": "Enzyme classification",
+   "difficulty": 2,
+   "tags": [
+    "cc-5d",
+    "enzymes",
+    "enzyme-classes"
+   ],
+   "stem": "In glycolysis, the enzyme aldolase cleaves a carbon-carbon bond in fructose-1,6-bisphosphate to form two three-carbon sugar phosphates. The reaction consumes no water, involves no oxidation or reduction, and uses no ATP.",
+   "lead": "To which enzyme class does aldolase belong?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Hydrolase"
+    },
+    {
+     "id": "B",
+     "text": "Oxidoreductase"
+    },
+    {
+     "id": "C",
+     "text": "Lyase"
+    },
+    {
+     "id": "D",
+     "text": "Ligase"
+    }
+   ],
+   "answer": "C",
+   "explanation": {
+    "summary": "Classify an enzyme from the type of reaction it catalyzes.",
+    "correct": "Lyases break (or form) bonds such as C-C, C-O or C-N by means other than hydrolysis or oxidation, often forming a double bond or ring, and the reverse reaction adds groups across a double bond. Aldolase splits fructose-1,6-bisphosphate into dihydroxyacetone phosphate and glyceraldehyde-3-phosphate by breaking a C-C bond without water and without electron transfer, and it does not use ATP. That fits the lyase class.",
+    "distractors": {
+     "A": "Hydrolases cleave bonds by adding water (e.g., proteases, lipases); the stem states that no water is consumed.",
+     "B": "Oxidoreductases transfer electrons (e.g., dehydrogenases); the stem states that no oxidation or reduction occurs.",
+     "D": "Ligases join two molecules using energy from ATP (or another nucleoside triphosphate); aldolase splits one molecule and uses no ATP."
+    },
+    "pearl": "Bond broken without water and without redox -> lyase; joined with ATP -> ligase.",
+    "highYield": [
+     "Oxidoreductases: redox (dehydrogenases, oxidases).",
+     "Transferases: move a functional group (kinases transfer phosphate).",
+     "Hydrolases: cleave bonds by adding water.",
+     "Lyases: cleave bonds without water or redox; synthases often belong here.",
+     "Isomerases rearrange within one molecule; ligases join molecules using ATP (synthetases)."
+    ],
+    "mnemonic": {
+     "type": "acronym",
+     "source": "original",
+     "text": "OTHLIL",
+     "meaning": [
+      "Oxidoreductases (redox)",
+      "Transferases (move groups)",
+      "Hydrolases (add water)",
+      "Lyases (split without water or redox)",
+      "Isomerases (rearrange)",
+      "Ligases (join using ATP)"
+     ]
+    }
+   },
+   "refs": [
+    "Enzymes: classification by reaction type"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-145",
+   "step": "cp",
+   "system": "organic-chemistry",
+   "discipline": "reasoning",
+   "topic": "Aromaticity: Huckel's rule",
+   "difficulty": 2,
+   "tags": [
+    "cc-5d",
+    "aromaticity",
+    "resonance"
+   ],
+   "stem": "A compound is aromatic if it is cyclic, planar and fully conjugated and has a number of pi electrons that satisfies Huckel's rule. Four cyclic hydrocarbon species are listed below.",
+   "lead": "Which of the following species is aromatic?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Cyclopentadienyl anion, C5H5-"
+    },
+    {
+     "id": "B",
+     "text": "Cyclopentadienyl cation, C5H5+"
+    },
+    {
+     "id": "C",
+     "text": "Cyclooctatetraene, C8H8"
+    },
+    {
+     "id": "D",
+     "text": "1,3,5-Cycloheptatriene, C7H8"
+    }
+   ],
+   "answer": "A",
+   "explanation": {
+    "summary": "Apply the criteria for aromaticity: cyclic, planar, fully conjugated and 4n + 2 pi electrons.",
+    "correct": "An aromatic species must be cyclic, planar, conjugated around the whole ring (a p orbital on every ring atom) and contain 4n + 2 pi electrons. In the cyclopentadienyl anion, the carbon that bore the CH2 hydrogens is sp2 with a lone pair in its p orbital, so all five carbons are conjugated. The two C=C bonds contribute 4 pi electrons and the lone pair 2 more, for 6 pi electrons (n = 1). The negative charge is delocalized equally over all five carbons by resonance, which is why cyclopentadiene is unusually acidic for a hydrocarbon (pKa about 16).",
+    "distractors": {
+     "B": "The cation is cyclic and conjugated but has only 4 pi electrons (4n, n = 1), making it antiaromatic and very unstable.",
+     "C": "Cyclooctatetraene has 8 pi electrons and adopts a nonplanar tub shape, so it is nonaromatic rather than aromatic.",
+     "D": "Cycloheptatriene has an sp3 CH2 carbon that breaks conjugation around the ring, so it is nonaromatic."
+    },
+    "pearl": "Count pi electrons only after confirming every ring atom has a p orbital in a planar ring.",
+    "highYield": [
+     "Huckel's rule: 4n + 2 pi electrons (2, 6, 10, 14...) -> aromatic.",
+     "Planar, cyclic, conjugated with 4n pi electrons -> antiaromatic.",
+     "Lone pairs in p orbitals count toward the pi system (pyrrole N, furan O, carbanions).",
+     "An sp3 ring atom breaks conjugation; nonplanar rings are nonaromatic.",
+     "Tropylium cation (C7H7+) and cyclopentadienyl anion are classic aromatic ions."
+    ],
+    "mnemonic": {
+     "type": "rule",
+     "source": "original",
+     "text": "Ring, flat, every atom p, then 4n + 2",
+     "meaning": "Check the gates in order: cyclic, planar, a p orbital on every ring atom, and only then count pi electrons for 2, 6, 10 and so on. Failing an early gate makes it nonaromatic regardless of the count."
+    }
+   },
+   "refs": [
+    "Organic chemistry: aromaticity and resonance"
+   ],
+   "status": "draft-ai"
+  },
+  {
+   "id": "mc-cp-146",
+   "step": "cp",
+   "system": "biology",
+   "discipline": "reasoning",
+   "topic": "Glomerular filtration: Starling forces",
+   "difficulty": 3,
+   "tags": [
+    "cc-4b",
+    "kidney",
+    "pressure"
+   ],
+   "stem": "In a glomerulus, the capillary hydrostatic pressure is 55 mmHg, the capillary oncotic pressure is 30 mmHg, the hydrostatic pressure in Bowman's space is 15 mmHg, and the oncotic pressure in Bowman's space is negligible.",
+   "lead": "If an obstruction of the ureter raises Bowman's space hydrostatic pressure to 25 mmHg while the other values stay the same, the net filtration pressure becomes:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10 mmHg, unchanged, because only glomerular pressures drive filtration."
+    },
+    {
+     "id": "B",
+     "text": "0 mmHg, so net filtration stops."
+    },
+    {
+     "id": "C",
+     "text": "20 mmHg, because higher pressure in Bowman's space pushes more fluid across."
+    },
+    {
+     "id": "D",
+     "text": "-10 mmHg, so fluid is reabsorbed from Bowman's space into the capillary."
+    }
+   ],
+   "answer": "B",
+   "explanation": {
+    "summary": "Apply the balance of hydrostatic and oncotic (Starling) pressures to glomerular filtration.",
+    "correct": "Net filtration pressure = (glomerular capillary hydrostatic pressure - Bowman's space hydrostatic pressure) - (glomerular oncotic pressure - Bowman's space oncotic pressure). Initially: (55 - 15) - (30 - 0) = 40 - 30 = 10 mmHg outward. With Bowman's pressure raised to 25 mmHg: (55 - 25) - (30 - 0) = 30 - 30 = 0 mmHg. The forces favoring filtration exactly balance those opposing it, so net filtration (and GFR) falls to essentially zero.",
+    "distractors": {
+     "A": "10 mmHg is the initial value; pressure in Bowman's space opposes filtration, so raising it must lower the net pressure.",
+     "C": "Hydrostatic pressure in Bowman's space pushes fluid back toward the capillary; it opposes filtration rather than aiding it.",
+     "D": "The opposing forces (25 + 30 = 55 mmHg) only equal the 55 mmHg driving pressure; they do not exceed it, so flow does not reverse."
+    },
+    "pearl": "Bowman's space pressure and capillary oncotic pressure oppose filtration; glomerular hydrostatic pressure drives it.",
+    "highYield": [
+     "NFP = (P_GC - P_BS) - (π_GC - π_BS); π_BS is about 0 because little protein is filtered.",
+     "Constricting the efferent arteriole raises P_GC and GFR; constricting the afferent arteriole lowers both.",
+     "Urinary obstruction raises P_BS and lowers GFR.",
+     "Low plasma protein (lower π_GC) increases filtration and promotes edema elsewhere."
+    ],
+    "mnemonic": {
+     "type": "contrast",
+     "source": "original",
+     "text": "One push out, two pushes back",
+     "meaning": "Glomerular hydrostatic pressure is the single force pushing fluid out; Bowman's hydrostatic pressure and capillary oncotic pressure push back. Filtration is what remains after subtracting both."
+    }
+   },
+   "refs": [
+    "Renal physiology: glomerular filtration and Starling forces"
+   ],
+   "status": "draft-ai"
+  }
+ ]
+}
