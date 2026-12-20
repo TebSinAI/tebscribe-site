@@ -1,0 +1,24 @@
+{
+  "name": "MCAT Practice by TebScribe",
+  "short_name": "MCAT Practice",
+  "description": "Free MCAT practice: full-length exam simulator, CARS trainer, tutor mode with explanations and spaced review. No login. Works offline.",
+  "id": "/mcat/",
+  "start_url": "/mcat/?utm_source=pwa&utm_medium=homescreen#/",
+  "scope": "/mcat/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B1B33",
+  "theme_color": "#0B1B33",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "CARS daily passage", "short_name": "CARS", "url": "/mcat/?utm_source=pwa&utm_medium=shortcut#/cars", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "My progress", "short_name": "Progress", "url": "/mcat/?utm_source=pwa&utm_medium=shortcut#/progress", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

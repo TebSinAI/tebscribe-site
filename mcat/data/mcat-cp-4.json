@@ -1,0 +1,1904 @@
+{
+  "passages": [
+    {
+      "id": "mp-cp-013",
+      "section": "cp",
+      "subject": "general-chemistry",
+      "title": "Permanganate-iron(II) stoichiometry followed by absorbance",
+      "paragraphs": [
+        "Potassium permanganate is a strong oxidizing agent that is often used to determine the iron content of a sample. In acidic solution, permanganate ion oxidizes iron(II) according to Reaction 1: MnO4- + 5 Fe2+ + 8 H+ -> Mn2+ + 5 Fe3+ + 4 H2O. Because MnO4- is intensely purple, whereas Mn2+ and Fe3+ are nearly colorless at the concentrations used, the extent of the reaction can be followed by measuring how much permanganate remains.",
+        "Absorbance (A) is related to concentration by the Beer-Lambert law, A = ebc, where e is the molar absorptivity of the absorbing species, b is the path length of the cuvette, and c is the molar concentration. Students first prepared KMnO4 standards in 0.5 M H2SO4 and measured their absorbance at 525 nm, the wavelength of maximum absorbance for MnO4-, using a 1.00-cm cuvette. A plot of A versus concentration was linear and passed through the origin, giving e = 2.0 x 10^3 M^-1 cm^-1. Before every measurement, the spectrophotometer was zeroed with a cuvette filled with 0.5 M H2SO4.",
+        "In the main experiment, each of seven flasks received 10.0 mL of 1.00 x 10^-3 M KMnO4 and a different measured volume of a 5.00 x 10^-3 M FeSO4 standard. Each mixture was diluted to a final volume of 50.0 mL with 0.5 M H2SO4 and swirled for 2 minutes, and its absorbance at 525 nm was recorded (Table 1). Under these conditions Reaction 1 is rapid and goes essentially to completion, with Fe2+ as the only species that reacts with permanganate.",
+        "Finally, 5.00 mL of a solution containing an unknown concentration of Fe2+ was treated in the same way: it was combined with 10.0 mL of 1.00 x 10^-3 M KMnO4, diluted to 50.0 mL with 0.5 M H2SO4, and measured at 525 nm. The absorbance of this mixture was 0.20."
+      ],
+      "figure": {
+        "caption": "Table 1 Absorbance at 525 nm after reaction of 10.0 mL of 1.00 x 10^-3 M KMnO4 with Fe2+ standard (final volume 50.0 mL, 1.00-cm cuvette)",
+        "headers": [
+          "Volume of Fe2+ standard added (mL)",
+          "Absorbance at 525 nm"
+        ],
+        "rows": [
+          [
+            "0.0",
+            "0.40"
+          ],
+          [
+            "2.0",
+            "0.32"
+          ],
+          [
+            "4.0",
+            "0.24"
+          ],
+          [
+            "6.0",
+            "0.16"
+          ],
+          [
+            "8.0",
+            "0.08"
+          ],
+          [
+            "10.0",
+            "0.01"
+          ],
+          [
+            "12.0",
+            "0.01"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Students used the Beer-Lambert law to track unreacted permanganate and so determine the 1:5 MnO4-/Fe2+ stoichiometry and the Fe2+ concentration of an unknown.",
+        "paragraphs": [
+          "P1: Introduces Reaction 1 and why permanganate color can track the reaction.",
+          "P2: States the Beer-Lambert law, the calibration (e = 2.0 x 10^3 M^-1 cm^-1) and the blank.",
+          "P3: Describes the series of mixtures with increasing Fe2+ and points to Table 1.",
+          "P4: Describes the unknown Fe2+ sample, which gave A = 0.20."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-cp-014",
+      "section": "cp",
+      "subject": "physics",
+      "title": "Circuit model of passive axon membrane",
+      "paragraphs": [
+        "The passive electrical behavior of an axon can be described with a circuit model. The lipid bilayer, a thin insulator separating two conducting salt solutions, acts as a capacitor, whereas ion channels provide conducting pathways that act as a resistor in parallel with that capacitor. For a patch of membrane with area A, the resistance is R = Rm/A and the capacitance is C = Cm x A, where Rm is the specific membrane resistance (in ohm cm^2) and Cm is the specific membrane capacitance (in microfarads per cm^2).",
+        "When a constant current I is suddenly injected across such a patch, part of the current must first charge the capacitor, so the membrane voltage does not change instantly. Instead, the voltage change rises toward its final value IR according to dV(t) = IR(1 - e^(-t/tau)), where tau = RC is the membrane time constant. Because the area terms cancel, tau = Rm x Cm for a patch of any size.",
+        "To study how myelin alters these properties, investigators built a simple model in which an internode was represented as N identical membrane layers stacked in series, each layer having the same electrical properties as the unmyelinated membrane of axon A. They also measured two unmyelinated axons directly. The results are summarized in Table 1.",
+        "A voltage change also spreads along the axon interior, which has an axial resistance per unit length ri = rho/(pi a^2), where rho is the resistivity of the cytoplasm and a is the axon radius. The distance over which a passive voltage change decays to about 37% of its starting value, the length constant lambda, equals the square root of the ratio of membrane resistance per unit length (rm) to ri. A larger lambda lets a depolarization reach more distant membrane, which favors faster conduction."
+      ],
+      "figure": {
+        "caption": "Table 1 Specific membrane properties and time constants of axons and of the layered internode model",
+        "headers": [
+          "Preparation",
+          "Rm (ohm cm^2)",
+          "Cm (microfarad/cm^2)",
+          "tau (ms)"
+        ],
+        "rows": [
+          [
+            "Axon A (unmyelinated)",
+            "2.0 x 10^3",
+            "1.0",
+            "2.0"
+          ],
+          [
+            "Axon B (unmyelinated)",
+            "8.0 x 10^3",
+            "1.0",
+            "8.0"
+          ],
+          [
+            "Model internode, N = 10",
+            "2.0 x 10^4",
+            "0.10",
+            "2.0"
+          ],
+          [
+            "Model internode, N = 100",
+            "2.0 x 10^5",
+            "0.010",
+            "2.0"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "The axon membrane can be modeled as a parallel resistor and capacitor whose RC time constant, together with axial resistance, governs how voltage changes develop and spread.",
+        "paragraphs": [
+          "P1: Maps the bilayer to a capacitor and channels to a parallel resistor; defines Rm and Cm.",
+          "P2: Gives the exponential charging equation and tau = RmCm.",
+          "P3: Describes the N-layer internode model and the two unmyelinated axons (Table 1).",
+          "P4: Defines axial resistance and the length constant and links lambda to conduction speed."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-cp-015",
+      "section": "cp",
+      "subject": "biochemistry",
+      "title": "Hemoglobin oxygen binding and allosteric effectors",
+      "paragraphs": [
+        "Hemoglobin (Hb) is a tetramer of two alpha and two beta subunits, each containing a heme group that can bind one O2 molecule. Hb shifts between a low-affinity T (tense) state and a high-affinity R (relaxed) state. Binding of O2 at one subunit favors the R state in the remaining subunits, producing cooperative, sigmoidal binding curves. Myoglobin, a monomer with a single heme, binds O2 with a hyperbolic curve.",
+        "Oxygen binding is commonly summarized by two parameters. P50 is the O2 partial pressure at which the protein is 50% saturated; a higher P50 indicates lower affinity. The Hill coefficient n comes from the Hill equation, Y/(1 - Y) = (pO2/P50)^n, where Y is fractional saturation. A value of n greater than 1 indicates positive cooperativity, and n = 1 indicates none.",
+        "Several heterotropic allosteric effectors bind Hb at sites other than the heme. 2,3-Bisphosphoglycerate (BPG), abundant in erythrocytes, binds in a central cavity between the two beta subunits, where positively charged amino acid side chains interact with its phosphate groups. BPG binds preferentially to the T state. Protons and CO2 also stabilize the T state, a phenomenon known as the Bohr effect.",
+        "Investigators purified Hb from adult and fetal blood and removed endogenous BPG by extensive dialysis. They then measured O2 binding curves at 37 deg C in buffered solutions, with or without BPG at a fixed physiological concentration. Fetal Hb (HbF) contains gamma subunits in place of beta subunits; one positively charged residue that lines the BPG site in beta chains is replaced by an uncharged residue in gamma chains. Myoglobin was studied for comparison. The results are shown in Table 1."
+      ],
+      "figure": {
+        "caption": "Table 1 Oxygen-binding parameters at 37 deg C",
+        "headers": [
+          "Protein",
+          "BPG",
+          "pH",
+          "P50 (mmHg)",
+          "Hill coefficient n"
+        ],
+        "rows": [
+          [
+            "Myoglobin",
+            "Absent",
+            "7.4",
+            "3",
+            "1.0"
+          ],
+          [
+            "Adult Hb",
+            "Absent",
+            "7.4",
+            "12",
+            "2.8"
+          ],
+          [
+            "Adult Hb",
+            "Present",
+            "7.4",
+            "26",
+            "2.8"
+          ],
+          [
+            "Adult Hb",
+            "Present",
+            "7.2",
+            "32",
+            "2.8"
+          ],
+          [
+            "Fetal Hb",
+            "Present",
+            "7.4",
+            "19",
+            "2.7"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Hemoglobin's cooperative O2 binding is modulated by allosteric effectors such as BPG and protons, and weaker BPG binding gives fetal Hb a higher O2 affinity.",
+        "paragraphs": [
+          "P1: Describes Hb's T and R states and cooperative binding, contrasted with myoglobin.",
+          "P2: Defines P50 and the Hill coefficient via the Hill equation.",
+          "P3: Describes BPG binding in the beta-subunit cavity and the Bohr effect.",
+          "P4: Describes the study of stripped adult Hb, fetal Hb and myoglobin (Table 1)."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-cp-016",
+      "section": "cp",
+      "subject": "biology",
+      "title": "Resting potential, Nernst and Goldman equations",
+      "paragraphs": [
+        "The resting membrane potential (Vm) arises because the plasma membrane is selectively permeable to ions that are distributed unequally across it. For a single ion species, the equilibrium (Nernst) potential at 37 deg C is approximately E = (61 mV/z) log([ion]out/[ion]in), where z is the charge of the ion. At this potential, the electrical force on the ion exactly balances its concentration gradient, so there is no net flux of that ion.",
+        "When a membrane is permeable to more than one ion, Vm is described by the Goldman-Hodgkin-Katz (GHK) equation. Considering only K+ and Na+: Vm = 61 mV x log[(PK[K+]out + PNa[Na+]out)/(PK[K+]in + PNa[Na+]in)], where PK and PNa are the permeabilities. Vm therefore lies between EK and ENa, closer to the equilibrium potential of the more permeant ion. The gradients themselves are maintained by the Na+/K+-ATPase, which moves 3 Na+ out of the cell and 2 K+ into the cell for each ATP hydrolyzed.",
+        "Researchers recorded Vm from cultured neurons using intracellular electrodes. The neurons contained 150 mM K+ and 15 mM Na+. The standard external solution contained 5 mM K+ and 150 mM Na+. To vary external K+, the researchers replaced Na+ with K+ in equal amounts, so that [K+]out + [Na+]out remained 155 mM. Intracellular concentrations did not change measurably during the brief recordings. Table 1 compares measured Vm with EK calculated from the Nernst equation.",
+        "In a second experiment, ouabain, a specific inhibitor of the Na+/K+-ATPase, was applied to neurons in standard external solution. Within seconds, Vm depolarized by about 3 mV. Over the following hours, the neurons depolarized progressively further."
+      ],
+      "figure": {
+        "caption": "Table 1 Calculated EK and measured resting Vm at different external K+ concentrations",
+        "headers": [
+          "[K+]out (mM)",
+          "Calculated EK (mV)",
+          "Measured Vm (mV)"
+        ],
+        "rows": [
+          [
+            "1.5",
+            "-122",
+            "-79"
+          ],
+          [
+            "5",
+            "-90",
+            "-69"
+          ],
+          [
+            "15",
+            "-61",
+            "-53"
+          ],
+          [
+            "50",
+            "-29",
+            "-27"
+          ],
+          [
+            "150",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Resting membrane potential reflects the weighted contributions of K+ and Na+ gradients, as described by the Nernst and GHK equations, with gradients maintained by the Na+/K+-ATPase.",
+        "paragraphs": [
+          "P1: Defines the Nernst equation and the meaning of an equilibrium potential.",
+          "P2: Presents the GHK equation and the Na+/K+-ATPase stoichiometry.",
+          "P3: Describes recordings at varied external K+ with Na+ replaced isosmotically (Table 1).",
+          "P4: Describes the immediate and slow depolarizations caused by ouabain."
+        ]
+      },
+      "status": "draft-ai"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mc-cp-091",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-013",
+      "topic": "Oxidation states in the permanganate-iron reaction",
+      "difficulty": 1,
+      "tags": [
+        "cc-4e",
+        "redox",
+        "oxidation-states"
+      ],
+      "lead": "Which statement correctly describes the electron transfer in Reaction 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Fe2+ is the oxidizing agent, and each Fe2+ gains one electron."
+        },
+        {
+          "id": "B",
+          "text": "Manganese is reduced from +7 to +2, so each MnO4- gains five electrons."
+        },
+        {
+          "id": "C",
+          "text": "Manganese is oxidized from +7 to +2, so each MnO4- loses five electrons."
+        },
+        {
+          "id": "D",
+          "text": "Manganese is reduced from +6 to +2, so each MnO4- gains four electrons."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        1
+      ],
+      "explanation": {
+        "summary": "Assign oxidation states in a redox reaction and identify the species that is reduced and the electrons transferred.",
+        "correct": "In MnO4-, each O is -2, so Mn + 4(-2) = -1 and Mn = +7. In Mn2+ the oxidation state is +2. A drop from +7 to +2 is a reduction and requires 5 electrons per MnO4-. Those 5 electrons come from 5 Fe2+ ions, each oxidized to Fe3+ by losing one electron, which is exactly why Reaction 1 has a 1:5 MnO4-:Fe2+ ratio. MnO4- is therefore the oxidizing agent.",
+        "distractors": {
+          "A": "Fe2+ is oxidized to Fe3+ (it loses an electron), which makes it the reducing agent, not the oxidizing agent.",
+          "C": "A decrease in oxidation state (+7 to +2) is reduction, which means gaining electrons; losing electrons would raise the oxidation state.",
+          "D": "With four O atoms at -2 and an overall charge of -1, Mn in MnO4- is +7, not +6; +6 is Mn in manganate, MnO4 2-."
+        },
+        "pearl": "The number of electrons gained per oxidant must equal the number lost by the reductants it consumes; that is what fixes the stoichiometric ratio.",
+        "highYield": [
+          "Oxidation states in an ion sum to the ion's charge; O is usually -2 and H usually +1.",
+          "Reduction = gain of electrons = decrease in oxidation state; oxidation is the reverse.",
+          "The oxidizing agent is the species that is reduced; the reducing agent is the species that is oxidized.",
+          "In acid, MnO4- (+7) is reduced to Mn2+ (+2), a 5-electron change, so 1 MnO4- reacts with 5 Fe2+."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "classic",
+          "text": "OIL RIG",
+          "meaning": "Oxidation Is Loss, Reduction Is Gain (of electrons). Mn goes from +7 to +2, so it gains electrons and is reduced; Fe2+ loses an electron and is oxidized."
+        }
+      },
+      "refs": [
+        "Redox reactions: oxidation numbers, oxidizing and reducing agents"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-092",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-013",
+      "topic": "Unknown concentration from absorbance and stoichiometry",
+      "difficulty": 3,
+      "tags": [
+        "cc-4e",
+        "cc-4d",
+        "stoichiometry",
+        "beer-lambert"
+      ],
+      "lead": "What is the concentration of Fe2+ in the unknown solution?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1.0 x 10^-3 M"
+        },
+        {
+          "id": "B",
+          "text": "2.5 x 10^-3 M"
+        },
+        {
+          "id": "C",
+          "text": "5.0 x 10^-3 M"
+        },
+        {
+          "id": "D",
+          "text": "1.0 x 10^-2 M"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        2,
+        4
+      ],
+      "explanation": {
+        "summary": "Combine the Beer-Lambert law with reaction stoichiometry to find an unknown concentration by back-calculation.",
+        "correct": "Step 1: remaining MnO4- concentration = A/(eb) = 0.20/(2.0 x 10^3 M^-1 cm^-1 x 1.00 cm) = 1.0 x 10^-4 M. Step 2: moles remaining in 0.0500 L = 5.0 x 10^-6 mol. Step 3: moles added = 0.0100 L x 1.00 x 10^-3 M = 1.0 x 10^-5 mol, so 5.0 x 10^-6 mol MnO4- reacted. Step 4: Fe2+ = 5 x 5.0 x 10^-6 = 2.5 x 10^-5 mol. Step 5: 2.5 x 10^-5 mol / 0.00500 L = 5.0 x 10^-3 M. Check with Table 1: A = 0.20 lies halfway between 0.24 (4.0 mL) and 0.16 (6.0 mL), matching 5.0 mL of the 5.00 x 10^-3 M standard, so the 5.00-mL unknown has the same concentration as the standard.",
+        "distractors": {
+          "A": "This omits the 5:1 Fe2+:MnO4- ratio, treating the 5.0 x 10^-6 mol of permanganate consumed as moles of Fe2+.",
+          "B": "This is half the correct value; it results from a dilution or ratio slip, such as dividing the Fe2+ moles by 10.0 mL instead of the 5.00 mL of unknown used.",
+          "D": "This assumes all 1.0 x 10^-5 mol of permanganate reacted; an absorbance of 0.20 shows that half of it remained."
+        },
+        "pearl": "In a back-titration style measurement, find what is left, subtract from what was added, then convert with the mole ratio.",
+        "highYield": [
+          "Beer-Lambert law: A = ebc; absorbance is proportional to concentration and to path length.",
+          "Absorbance is unitless; e has units of M^-1 cm^-1.",
+          "Back-calculation: moles reacted = moles added - moles remaining.",
+          "Always apply the balanced-equation mole ratio before converting moles to concentration.",
+          "Use the volume of the original sample, not the diluted volume, for the unknown's concentration."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Added minus left, times the ratio, over the sample",
+          "meaning": "For back-calculations: moles of reagent added minus moles left (from absorbance) gives moles reacted; multiply by the mole ratio; divide by the volume of the original sample."
+        }
+      },
+      "refs": [
+        "Beer-Lambert law and spectrophotometry",
+        "Stoichiometry: mole ratios and limiting reagents"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-093",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-013",
+      "topic": "Interpreting the plateau in absorbance data",
+      "difficulty": 2,
+      "tags": [
+        "cc-4e",
+        "data-interpretation",
+        "equivalence-point"
+      ],
+      "lead": "The absorbance values for 10.0 mL and 12.0 mL of Fe2+ standard are both 0.01. Which explanation is best supported by the passage?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "All of the MnO4- is consumed by 10.0 mL, so extra Fe2+ has nothing to react with and 0.01 is just baseline."
+        },
+        {
+          "id": "B",
+          "text": "Fe3+ absorbs strongly at 525 nm, so its absorbance offsets the loss of MnO4- absorbance above 10.0 mL."
+        },
+        {
+          "id": "C",
+          "text": "The Beer-Lambert law no longer holds at 10.0 mL because the permanganate concentration has become too high."
+        },
+        {
+          "id": "D",
+          "text": "Reaction 1 reaches an equilibrium at 10.0 mL with a substantial amount of MnO4- still unreacted."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Read a data table to locate an equivalence point and explain why a measured signal levels off.",
+        "correct": "Fe2+ added at 10.0 mL = 0.0100 L x 5.00 x 10^-3 M = 5.0 x 10^-5 mol, exactly 5 times the 1.0 x 10^-5 mol of MnO4- present, which is the stoichiometric ratio in Reaction 1. Absorbance falls linearly by about 0.04 per mL until this point and then stays near zero, so MnO4- is gone; extra Fe2+ cannot lower it further. The small residual 0.01 is baseline, since Mn2+ and Fe3+ are nearly colorless at 525 nm.",
+        "distractors": {
+          "B": "The passage states Fe3+ is nearly colorless at these concentrations; if it absorbed strongly, absorbance would rise above 10.0 mL as more Fe3+ formed, not stay flat.",
+          "C": "Beer-Lambert deviations occur at high concentrations, but here MnO4- concentration is at its lowest, and the standards gave a linear plot.",
+          "D": "The passage says the reaction goes essentially to completion, and an absorbance of 0.01 corresponds to only about 5 x 10^-6 M MnO4-, not a substantial amount."
+        },
+        "pearl": "A linear decrease that suddenly flattens marks the point where the measured reactant has been completely used up.",
+        "highYield": [
+          "Equivalence point: moles of titrant added are in exact stoichiometric ratio to the analyte.",
+          "A plot of absorbance of a consumed reactant vs. titrant volume falls linearly, then levels off at the equivalence point.",
+          "Here 1.0 x 10^-5 mol MnO4- requires 5.0 x 10^-5 mol Fe2+, which is 10.0 mL of 5.00 x 10^-3 M.",
+          "Small nonzero readings after the endpoint usually reflect baseline or instrumental noise."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "The purple runs out",
+          "meaning": "Picture the purple color draining away with each mL of Fe2+ until the flask is colorless; after that, more Fe2+ changes nothing, so the absorbance line goes flat at the equivalence point."
+        }
+      },
+      "refs": [
+        "Titration curves and equivalence points",
+        "Interpreting tabulated experimental data"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-094",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-013",
+      "topic": "Beer-Lambert law: effect of path length",
+      "difficulty": 1,
+      "tags": [
+        "cc-4d",
+        "beer-lambert",
+        "spectroscopy"
+      ],
+      "lead": "If the mixture with 0.0 mL of Fe2+ standard were measured in a cuvette with a 0.50-cm path length, what absorbance would be expected?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0.80"
+        },
+        {
+          "id": "B",
+          "text": "0.40"
+        },
+        {
+          "id": "C",
+          "text": "0.10"
+        },
+        {
+          "id": "D",
+          "text": "0.20"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        2
+      ],
+      "explanation": {
+        "summary": "Apply the direct proportionality between absorbance and path length in the Beer-Lambert law.",
+        "correct": "From A = ebc, absorbance is directly proportional to path length b when e and c are constant. The 0.0 mL mixture gave A = 0.40 in a 1.00-cm cuvette (check: c = 1.0 x 10^-5 mol / 0.0500 L = 2.0 x 10^-4 M; A = 2.0 x 10^3 x 1.00 x 2.0 x 10^-4 = 0.40). Halving b to 0.50 cm halves the absorbance to 0.20.",
+        "distractors": {
+          "A": "This doubles the absorbance, which would correspond to doubling the path length to 2.00 cm, not halving it.",
+          "B": "This assumes absorbance is independent of path length; light passing through less solution is absorbed less.",
+          "C": "This quarters the absorbance, as if A depended on the square of b; the relationship is linear."
+        },
+        "pearl": "Absorbance scales linearly with both concentration and path length; transmittance does not.",
+        "highYield": [
+          "A = ebc: doubling b or c doubles A.",
+          "A = -log T, so A = 1 means 10% transmittance and A = 2 means 1% transmittance.",
+          "Measure at the wavelength of maximum absorbance for the greatest sensitivity.",
+          "Molar absorptivity e depends on the substance and the wavelength, not on concentration."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Longer road, more absorbed",
+          "meaning": "Light traveling a longer path through the same solution meets proportionally more absorbing molecules, so A rises in direct proportion to b; a half-length cuvette gives half the absorbance."
+        }
+      },
+      "refs": [
+        "Beer-Lambert law and UV-visible spectroscopy"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-095",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "research-design",
+      "passageId": "mp-cp-013",
+      "topic": "Purpose of a spectrophotometer blank",
+      "difficulty": 2,
+      "tags": [
+        "cc-4d",
+        "experimental-controls",
+        "spectroscopy"
+      ],
+      "lead": "Zeroing the spectrophotometer with a cuvette of 0.5 M H2SO4 before each measurement primarily ensures that:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "permanganate reacts completely with Fe2+ before its absorbance is read."
+        },
+        {
+          "id": "B",
+          "text": "background absorbance from the cuvette and solvent is subtracted."
+        },
+        {
+          "id": "C",
+          "text": "the wavelength of maximum absorbance of MnO4- is located accurately."
+        },
+        {
+          "id": "D",
+          "text": "the molar absorptivity of MnO4- is the same in every flask."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2
+      ],
+      "explanation": {
+        "summary": "Recognize the role of a blank as a control that removes background signal in spectrophotometry.",
+        "correct": "A blank contains everything in the sample except the analyte: the same cuvette type and the same 0.5 M H2SO4 medium. Setting A = 0 with the blank subtracts any absorbance or reflection from the cuvette walls and solvent, so the measured absorbance can be attributed to MnO4- alone. This is what allows the calibration plot to pass through the origin and A to be converted directly to concentration.",
+        "distractors": {
+          "A": "Completion of Reaction 1 depends on reaction time, acidity and stoichiometry, not on how the instrument is zeroed.",
+          "C": "Finding the wavelength of maximum absorbance requires scanning a permanganate solution across wavelengths, not measuring a solution that lacks permanganate.",
+          "D": "Molar absorptivity is an intrinsic property of MnO4- at a given wavelength; the blank removes background but does not set or equalize e."
+        },
+        "pearl": "A blank is a negative control for the instrument: same matrix, no analyte.",
+        "highYield": [
+          "A blank contains the solvent and reagents but not the analyte.",
+          "Zeroing with a blank corrects for absorbance by the cuvette and solvent.",
+          "Calibration standards relate absorbance to known concentrations; a linear plot through the origin confirms Beer-Lambert behavior.",
+          "Systematic error from an improper blank shifts all readings by the same amount."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Blank = everything but the analyte",
+          "meaning": "Contrast the blank with a standard: a standard has a known amount of analyte and calibrates the response; the blank has none and defines zero, removing the background of cuvette and solvent."
+        }
+      },
+      "refs": [
+        "Spectrophotometry: blanks, standards and calibration curves",
+        "Experimental design: controls"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-096",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-014",
+      "topic": "Units of the RC time constant",
+      "difficulty": 1,
+      "tags": [
+        "cc-4c",
+        "circuits",
+        "units"
+      ],
+      "lead": "The time constant tau = RC is expressed in ohm x farad. This unit is equivalent to which SI unit?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Volt"
+        },
+        {
+          "id": "B",
+          "text": "Ampere"
+        },
+        {
+          "id": "C",
+          "text": "Second"
+        },
+        {
+          "id": "D",
+          "text": "Coulomb"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        2
+      ],
+      "explanation": {
+        "summary": "Use the definitions of the ohm and the farad to show that RC has units of time.",
+        "correct": "An ohm is a volt per ampere (R = V/I), and a farad is a coulomb per volt (C = Q/V). Multiplying: (V/A) x (C/V) = C/A. Since one ampere is one coulomb per second, C/A = C/(C/s) = s. The product RC is therefore a time, consistent with tau appearing in the exponent as t/tau, which must be dimensionless. Table 1 checks this: 2.0 x 10^3 ohm cm^2 x 1.0 x 10^-6 F/cm^2 = 2.0 x 10^-3 s = 2.0 ms.",
+        "distractors": {
+          "A": "Volts measure potential difference (J/C); the volt cancels when ohms (V/A) are multiplied by farads (C/V).",
+          "B": "Amperes are C/s; the product RC leaves C/A, charge divided by current, which is time, not current.",
+          "D": "Coulombs measure charge (Q = capacitance x voltage); RC gives charge divided by current, which is time, not charge itself."
+        },
+        "pearl": "Exponents must be dimensionless, so anything that divides t in an exponent must have units of time.",
+        "highYield": [
+          "1 ohm = 1 V/A; 1 F = 1 C/V; 1 A = 1 C/s.",
+          "tau = RC: after one tau a charging capacitor reaches about 63% of its final voltage.",
+          "After about 5 tau, charging is essentially complete (more than 99%).",
+          "Specific capacitance of biological membranes is about 1 microfarad per cm^2."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Ohms times farads tick like a clock",
+          "meaning": "(V/A)(C/V) = C/A = seconds. Whenever R and C are multiplied, the result is a time, which is why RC sets how fast a circuit or membrane charges."
+        }
+      },
+      "refs": [
+        "Circuits: RC circuits and time constants",
+        "Dimensional analysis"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-097",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-014",
+      "topic": "Capacitors in series: effect of myelin layers",
+      "difficulty": 2,
+      "tags": [
+        "cc-4c",
+        "capacitance",
+        "myelin"
+      ],
+      "lead": "In the model, Cm decreases as the number of membrane layers N increases. Which reasoning best explains this trend?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Stacking layers increases the effective separation between the conducting solutions, and capacitance falls as plate separation increases."
+        },
+        {
+          "id": "B",
+          "text": "The layers act as capacitors in parallel, and capacitors in parallel have a smaller total capacitance than any single one."
+        },
+        {
+          "id": "C",
+          "text": "The larger membrane resistance drains charge away from the capacitor, lowering its capacitance."
+        },
+        {
+          "id": "D",
+          "text": "Each added layer raises the dielectric constant of the insulator, which lowers capacitance."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1,
+        3
+      ],
+      "explanation": {
+        "summary": "Relate capacitance to geometry (C = k e0 A/d) and to combining capacitors in series.",
+        "correct": "For a parallel-plate capacitor, C = k e0 A/d. Stacking N identical layers keeps the area and dielectric the same but multiplies the insulator thickness d by N, so C falls by a factor of N. Equivalently, N identical capacitors in series combine as 1/Ctotal = N/C, giving Ctotal = C/N. Table 1 matches: N = 10 gives 0.10 and N = 100 gives 0.010 microfarad/cm^2, compared with 1.0 for a single layer.",
+        "distractors": {
+          "B": "Layers stacked one on top of another are in series, not parallel; and capacitors in parallel add, giving a larger total, not a smaller one.",
+          "C": "Capacitance is set by geometry and dielectric (C = k e0 A/d), not by the resistance in parallel with it; resistance affects how fast charge leaks, not C.",
+          "D": "A higher dielectric constant would increase capacitance, and identical layers do not change the material's dielectric constant."
+        },
+        "pearl": "Capacitors in series behave like resistors in parallel: reciprocals add, so the total is smaller.",
+        "highYield": [
+          "Parallel-plate capacitor: C = k e0 A/d.",
+          "Capacitors in series: 1/Ceq = 1/C1 + 1/C2 + ...; in parallel: Ceq = C1 + C2 + ...",
+          "Resistors in series add; resistors in parallel combine by reciprocals.",
+          "Myelin decreases membrane capacitance and increases membrane resistance, so less charge is needed to change the voltage."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Capacitors combine the opposite way from resistors",
+          "meaning": "Resistors add in series; capacitors add in parallel. So stacking membrane layers (series) adds resistance but divides capacitance, exactly what Table 1 shows for the internode model."
+        }
+      },
+      "refs": [
+        "Circuits: capacitance, dielectrics, capacitors in series and parallel"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-098",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-014",
+      "topic": "Interpreting time constants in Table 1",
+      "difficulty": 2,
+      "tags": [
+        "cc-4c",
+        "data-interpretation",
+        "rc-circuits"
+      ],
+      "lead": "According to Table 1, why is tau the same for axon A and for both model internodes?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cm stays the same as layers are added, and tau depends only on the value of Cm."
+        },
+        {
+          "id": "B",
+          "text": "Rm stays the same as layers are added, and tau depends only on the value of Rm."
+        },
+        {
+          "id": "C",
+          "text": "tau depends on the area of the membrane patch, which was held constant in every preparation."
+        },
+        {
+          "id": "D",
+          "text": "Rm increases by a factor of N while Cm decreases by a factor of N, so their product is unchanged."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Use tabulated values to explain how two changing variables combine in a product.",
+        "correct": "tau = Rm x Cm. For N = 10, Rm rises tenfold (2.0 x 10^3 to 2.0 x 10^4 ohm cm^2) while Cm falls tenfold (1.0 to 0.10 microfarad/cm^2); for N = 100, both change a hundredfold. Resistances in series add (factor N up) and capacitances in series divide (factor N down), so the product, and therefore tau, remains 2.0 ms in every case.",
+        "distractors": {
+          "A": "Table 1 shows Cm falling from 1.0 to 0.010 microfarad/cm^2 as N increases, and tau depends on both Rm and Cm.",
+          "B": "Table 1 shows Rm rising from 2.0 x 10^3 to 2.0 x 10^5 ohm cm^2 as N increases; it is not constant.",
+          "C": "The passage states the area terms cancel, so tau = RmCm is independent of patch area."
+        },
+        "pearl": "When one factor of a product rises by N and the other falls by N, the product is constant; look for compensating changes in tables.",
+        "highYield": [
+          "tau = RC = Rm x Cm for a membrane patch, independent of area.",
+          "Series layers: resistance multiplies by N, capacitance divides by N.",
+          "A large Rm and small Cm both reduce current lost across the membrane.",
+          "When interpreting tables, check how each variable changes before attributing an effect to one of them."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "A seesaw that never tips",
+          "meaning": "Picture Rm on one end of a seesaw and Cm on the other: adding layers lifts Rm by N and drops Cm by N, so the balance point (their product, tau) never moves."
+        }
+      },
+      "refs": [
+        "RC circuits",
+        "Reading and interpreting data tables"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-099",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-014",
+      "topic": "Meaning of the membrane time constant",
+      "difficulty": 2,
+      "tags": [
+        "cc-4c",
+        "rc-circuits",
+        "nerve-conduction"
+      ],
+      "lead": "A constant current step is injected into a patch of axon B. Approximately how long after the onset of the current does the voltage change reach 63% of its final value?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2.0 ms"
+        },
+        {
+          "id": "B",
+          "text": "8.0 ms"
+        },
+        {
+          "id": "C",
+          "text": "16 ms"
+        },
+        {
+          "id": "D",
+          "text": "5.5 ms"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2
+      ],
+      "explanation": {
+        "summary": "Define the time constant as the time to reach about 63% of the final value during exponential charging.",
+        "correct": "From dV(t) = IR(1 - e^(-t/tau)), at t = tau the voltage is IR(1 - e^-1) = IR(1 - 0.37) = 0.63 IR. Table 1 gives tau = 8.0 ms for axon B (Rm = 8.0 x 10^3 ohm cm^2 x Cm = 1.0 x 10^-6 F/cm^2 = 8.0 x 10^-3 s). So the voltage reaches 63% of its final value 8.0 ms after the current begins.",
+        "distractors": {
+          "A": "2.0 ms is the time constant of axon A and the model internodes, not of axon B.",
+          "C": "16 ms is 2 tau, by which time the voltage has reached about 86% (1 - e^-2) of its final value.",
+          "D": "5.5 ms is about 0.69 tau, the time to reach 50% of the final value (ln 2 x tau), not 63%."
+        },
+        "pearl": "One time constant = 63% of the way there; five time constants = essentially done.",
+        "highYield": [
+          "At t = tau, a charging RC circuit reaches 1 - 1/e, about 63% of its final value.",
+          "At t = tau, a discharging RC circuit falls to 1/e, about 37% of its initial value.",
+          "Half-time for exponential change is ln 2 x tau, about 0.69 tau.",
+          "A longer tau means voltage changes build up and decay more slowly."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "One tau: 63 up or 37 left",
+          "meaning": "After one time constant, a charging quantity has risen to about 63% of its final value, and a decaying quantity has 37% left. Both numbers come from e^-1 = 0.37."
+        }
+      },
+      "refs": [
+        "RC circuits: charging and discharging",
+        "Neuron passive membrane properties"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-100",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-014",
+      "topic": "Axon radius, axial resistance and length constant",
+      "difficulty": 3,
+      "tags": [
+        "cc-4c",
+        "cc-3a",
+        "resistance",
+        "nerve-conduction"
+      ],
+      "lead": "If the radius of an unmyelinated axon were doubled while rho, Rm and Cm stayed the same, which outcome would the passage predict?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "ri would increase by a factor of 4, decreasing lambda and slowing conduction."
+        },
+        {
+          "id": "B",
+          "text": "lambda would be unchanged, because tau = RmCm does not depend on radius."
+        },
+        {
+          "id": "C",
+          "text": "ri would decrease by a factor of 4, increasing lambda and favoring faster conduction."
+        },
+        {
+          "id": "D",
+          "text": "ri would decrease by a factor of 2, leaving lambda unchanged."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        4
+      ],
+      "explanation": {
+        "summary": "Apply R = rho L/A to the axon interior and reason how radius affects axial resistance and signal spread.",
+        "correct": "Axial resistance per length ri = rho/(pi a^2) depends on cross-sectional area, which scales with a^2. Doubling a quadruples the area, so ri drops to 1/4. The membrane resistance per length (rm = Rm divided by the circumference 2 pi a) only halves, so lambda = square root of (rm/ri) increases by the square root of (1/2 / 1/4) = square root of 2. A larger lambda lets depolarization spread farther, which the passage says favors faster conduction; this is why giant unmyelinated axons conduct rapidly.",
+        "distractors": {
+          "A": "This reverses the relationship: a wider conductor has a larger cross-sectional area and therefore lower, not higher, resistance.",
+          "B": "tau is indeed unchanged, but lambda depends on rm/ri, which changes with radius; an unchanged tau does not imply an unchanged lambda.",
+          "D": "Resistance depends on cross-sectional area (proportional to a^2), so doubling the radius cuts ri by 4, not 2; and lambda does change."
+        },
+        "pearl": "Resistance of a cylinder scales with length and inversely with cross-sectional area: double the radius, quarter the resistance.",
+        "highYield": [
+          "R = rho L/A; for a cylinder, A = pi r^2, so R is proportional to 1/r^2.",
+          "Length constant lambda = square root of (rm/ri); larger lambda means farther passive spread.",
+          "Conduction velocity increases with axon diameter and with myelination.",
+          "Myelin raises membrane resistance and lowers capacitance, permitting saltatory conduction between nodes of Ranvier."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "A wider hose carries current farther",
+          "meaning": "Like water through a wide hose, current flows down a wide axon with less resistance (R falls as 1/r^2), so the voltage signal travels farther along the inside before leaking out."
+        }
+      },
+      "refs": [
+        "Electrical resistance and resistivity",
+        "Neuron physiology: conduction velocity and myelination"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-101",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-015",
+      "topic": "Bohr effect: mechanism",
+      "difficulty": 1,
+      "tags": [
+        "cc-1a",
+        "cc-3b",
+        "hemoglobin",
+        "bohr-effect"
+      ],
+      "lead": "The increase in P50 of adult Hb when the pH is lowered from 7.4 to 7.2 is best explained by which mechanism?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Protonated side chains, such as histidines, form salt bridges that stabilize the T state."
+        },
+        {
+          "id": "B",
+          "text": "Protons compete directly with O2 for binding to the heme iron."
+        },
+        {
+          "id": "C",
+          "text": "Acidic conditions oxidize the heme iron from Fe2+ to Fe3+, which cannot bind O2."
+        },
+        {
+          "id": "D",
+          "text": "Protons increase the concentration of BPG available to bind Hb."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Explain the Bohr effect as allosteric stabilization of the T state by protonation of Hb side chains.",
+        "correct": "Lowering pH protonates certain residues (notably histidines, including the C-terminal histidine of the beta chains) whose positive charges form ion pairs that exist mainly in the T state. These extra salt bridges stabilize the low-affinity T conformation relative to R, so more O2 pressure is needed for 50% saturation: P50 rises from 26 to 32 mmHg in Table 1. Physiologically, acidic, metabolically active tissues therefore receive more O2.",
+        "distractors": {
+          "B": "Protons bind at allosteric sites on the globin chains, not at the heme iron; the effect is heterotropic, not competitive.",
+          "C": "Oxidation to Fe3+ produces methemoglobin, which is not caused by this mild pH change; and it would abolish binding, not shift P50 modestly.",
+          "D": "BPG was present at a fixed concentration in both pH 7.4 and 7.2 conditions, so a change in BPG concentration cannot explain the difference."
+        },
+        "pearl": "Bohr effect: more H+ or CO2 -> T state favored -> right shift -> O2 released where it is needed.",
+        "highYield": [
+          "Right shift (higher P50, lower affinity): increased H+, CO2, BPG and temperature.",
+          "Left shift (lower P50, higher affinity): fetal Hb, CO binding, decreased BPG, alkalosis, lower temperature.",
+          "Protons and CO2 bind Hb at allosteric sites, not at the heme.",
+          "CO2 also forms carbamates with N-terminal amino groups, further stabilizing the T state."
+        ],
+        "mnemonic": {
+          "type": "acronym",
+          "source": "classic",
+          "text": "CADET",
+          "meaning": [
+            "CO2 increased",
+            "Acid (H+) increased",
+            "DPG (2,3-BPG) increased",
+            "Exercise",
+            "Temperature increased"
+          ],
+          "note": "CADET, face Right: each factor shifts the O2 dissociation curve to the right."
+        }
+      },
+      "refs": [
+        "Hemoglobin: allosteric regulation and the Bohr effect"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-102",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-015",
+      "topic": "Effect of BPG on affinity and cooperativity",
+      "difficulty": 2,
+      "tags": [
+        "cc-1a",
+        "hemoglobin",
+        "data-interpretation"
+      ],
+      "lead": "Comparing adult Hb with and without BPG at pH 7.4, which conclusion is best supported by Table 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "BPG increases both the O2 affinity and the cooperativity of Hb."
+        },
+        {
+          "id": "B",
+          "text": "BPG abolishes the cooperativity of Hb."
+        },
+        {
+          "id": "C",
+          "text": "BPG decreases both the O2 affinity and the cooperativity of Hb."
+        },
+        {
+          "id": "D",
+          "text": "BPG decreases the O2 affinity of Hb but not its cooperativity."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        2,
+        4
+      ],
+      "explanation": {
+        "summary": "Separate the effects of an allosteric effector on affinity (P50) and on cooperativity (Hill coefficient) using data.",
+        "correct": "Adding BPG raises P50 from 12 to 26 mmHg. Since a higher P50 means more O2 is needed for half-saturation, affinity decreases (a right shift). The Hill coefficient stays 2.8 in both conditions, so the sigmoidal, cooperative character of binding is unchanged. BPG thus shifts the curve without flattening it, consistent with its preferential binding to the T state.",
+        "distractors": {
+          "A": "P50 rose with BPG, which means affinity fell, not rose; n did not change.",
+          "B": "n remains 2.8 with BPG, well above 1, so cooperativity is retained.",
+          "C": "Only P50 changed; the Hill coefficient was 2.8 with and without BPG, so cooperativity did not decrease."
+        },
+        "pearl": "P50 measures affinity; the Hill coefficient measures cooperativity. Read them separately.",
+        "highYield": [
+          "Higher P50 = lower O2 affinity = right-shifted curve.",
+          "n > 1: positive cooperativity; n = 1: no cooperativity; n < 1: negative cooperativity.",
+          "For Hb, n is about 2.8-3, less than the 4 binding sites.",
+          "BPG binds one per Hb tetramer, in the central cavity, preferentially to deoxy (T) Hb."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "P50 slides the curve; n bends it",
+          "meaning": "A change in P50 moves the binding curve left or right (affinity). A change in the Hill coefficient changes how sigmoidal (steep) the curve is (cooperativity). BPG slides the curve without bending it."
+        }
+      },
+      "refs": [
+        "Hemoglobin: oxygen dissociation curve and cooperativity"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-103",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-015",
+      "topic": "Fetal hemoglobin and BPG",
+      "difficulty": 2,
+      "tags": [
+        "cc-1a",
+        "cc-3b",
+        "fetal-hemoglobin",
+        "allosteric-regulation"
+      ],
+      "lead": "Which physiological consequence follows most directly from the passage's description of HbF and its data in Table 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "HbF binds BPG more tightly than adult Hb, so fetal blood releases O2 to fetal tissues more readily."
+        },
+        {
+          "id": "B",
+          "text": "HbF is not cooperative, so its saturation rises linearly with pO2 in the placenta."
+        },
+        {
+          "id": "C",
+          "text": "Weaker BPG binding gives HbF a higher O2 affinity than adult Hb, favoring maternal-to-fetal O2 transfer."
+        },
+        {
+          "id": "D",
+          "text": "HbF has a higher P50 than adult Hb, allowing it to unload more O2 in the placenta."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Connect a structural difference in an allosteric binding site to function and to physiology.",
+        "correct": "The gamma chains of HbF lack one positively charged residue that binds BPG's phosphates in beta chains, so HbF binds BPG less tightly. With less T-state stabilization, HbF has a lower P50 in the presence of BPG (19 vs. 26 mmHg for adult Hb), meaning higher O2 affinity. At the placenta, where maternal and fetal blood exchange gases, fetal Hb can therefore take up O2 released by maternal Hb at the same pO2.",
+        "distractors": {
+          "A": "The loss of a positive charge in the BPG site weakens, not strengthens, BPG binding, and HbF's lower P50 shows higher, not lower, affinity.",
+          "B": "HbF's Hill coefficient is 2.7, well above 1, so its binding remains cooperative and sigmoidal.",
+          "D": "Table 1 shows HbF's P50 (19 mmHg) is lower than adult Hb's (26 mmHg) under the same conditions, and the fetus needs to load, not unload, O2 at the placenta."
+        },
+        "pearl": "Fetal Hb is left-shifted because it ignores BPG; that lets it pull O2 from maternal blood.",
+        "highYield": [
+          "HbF = alpha2 gamma2; adult HbA = alpha2 beta2.",
+          "HbF binds BPG weakly, so it has higher O2 affinity (lower P50) than HbA.",
+          "Positive residues lining the beta-subunit cavity bind BPG's negative phosphates.",
+          "Myoglobin has an even higher affinity (P50 about a few mmHg) and stores O2 in muscle."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "The fetus grabs harder",
+          "meaning": "Imagine fetal Hb with a tighter grip on O2 because BPG cannot loosen it; at the placenta, the tighter grip wins the tug-of-war with maternal Hb."
+        }
+      },
+      "refs": [
+        "Hemoglobin variants: fetal hemoglobin",
+        "Placental gas exchange"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-104",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-015",
+      "topic": "Using the Hill equation to estimate saturation",
+      "difficulty": 3,
+      "tags": [
+        "cc-1a",
+        "hill-equation",
+        "cooperativity"
+      ],
+      "lead": "Approximating n as 3, what fractional saturation would adult Hb with BPG at pH 7.4 have at a pO2 of 52 mmHg?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0.67"
+        },
+        {
+          "id": "B",
+          "text": "0.89"
+        },
+        {
+          "id": "C",
+          "text": "0.50"
+        },
+        {
+          "id": "D",
+          "text": "0.80"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2
+      ],
+      "explanation": {
+        "summary": "Apply the Hill equation to calculate fractional saturation for a cooperative binding protein.",
+        "correct": "For adult Hb with BPG at pH 7.4, P50 = 26 mmHg. Then pO2/P50 = 52/26 = 2. With n = 3: Y/(1 - Y) = 2^3 = 8. Solving, Y = 8(1 - Y), so 9Y = 8 and Y = 8/9, about 0.89. Cooperativity makes saturation rise steeply: doubling pO2 above P50 takes Hb from 50% to nearly 90%.",
+        "distractors": {
+          "A": "0.67 is the result for n = 1 (Y/(1 - Y) = 2, so Y = 2/3), which describes a non-cooperative protein like myoglobin.",
+          "C": "0.50 is the saturation at P50 (26 mmHg), not at twice P50.",
+          "D": "0.80 is the result for n = 2 (Y/(1 - Y) = 4, so Y = 4/5), which underestimates the cooperativity in Table 1."
+        },
+        "pearl": "In the Hill equation, the higher n is, the more a given change in pO2 changes saturation.",
+        "highYield": [
+          "Hill equation: Y/(1 - Y) = (pO2/P50)^n.",
+          "At pO2 = P50, Y = 0.5 regardless of n.",
+          "Higher n gives a steeper sigmoid and more O2 unloading over a small pO2 range.",
+          "Solve Y/(1 - Y) = k as Y = k/(1 + k)."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "k over 1 plus k",
+          "meaning": "Once you compute k = (pO2/P50)^n, saturation is simply Y = k/(1 + k). For k = 8, Y = 8/9; for k = 1, Y = 1/2."
+        }
+      },
+      "refs": [
+        "Hemoglobin: Hill equation and cooperativity"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-105",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "research-design",
+      "passageId": "mp-cp-015",
+      "topic": "Isolating the CO2 effect from the pH effect",
+      "difficulty": 2,
+      "tags": [
+        "cc-1a",
+        "experimental-design",
+        "bohr-effect"
+      ],
+      "lead": "Investigators want to determine whether CO2 lowers the O2 affinity of Hb through a mechanism separate from the pH change it causes. Which experiment would best address this question?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Measure P50 of stripped adult Hb at several pCO2 values in a strong buffer held at pH 7.4."
+        },
+        {
+          "id": "B",
+          "text": "Measure P50 of stripped adult Hb at several pH values in the absence of CO2."
+        },
+        {
+          "id": "C",
+          "text": "Measure P50 of stripped adult Hb at several pCO2 values in an unbuffered solution."
+        },
+        {
+          "id": "D",
+          "text": "Compare the P50 of myoglobin and adult Hb at a single pCO2 value."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Design an experiment that isolates one independent variable by holding a potential confounder constant.",
+        "correct": "CO2 dissolved in water forms carbonic acid, so raising pCO2 normally lowers pH. To test for an effect of CO2 apart from pH, pCO2 must be the only variable that changes, and pH must be held constant. A strong buffer at pH 7.4 does that. If P50 still rises with pCO2, CO2 must act by another route, such as forming carbamates on N-terminal amino groups that stabilize the T state.",
+        "distractors": {
+          "B": "This varies only pH and so measures the classic Bohr effect; it cannot reveal any effect specific to CO2.",
+          "C": "Without a buffer, pH falls as pCO2 rises, so pH and CO2 are confounded and their effects cannot be separated.",
+          "D": "A comparison of two proteins at one pCO2 has no variation in CO2, so it cannot show whether CO2 changes affinity."
+        },
+        "pearl": "To isolate a variable, change only that variable and clamp everything that normally changes with it.",
+        "highYield": [
+          "Independent variable: what the investigator manipulates; dependent variable: what is measured.",
+          "A confound is a variable that changes along with the independent variable and could explain the result.",
+          "CO2 + H2O <-> H2CO3 <-> H+ + HCO3-: raising CO2 lowers pH.",
+          "CO2 lowers Hb affinity both by lowering pH and by forming carbamino groups."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Clamp the confound",
+          "meaning": "When two variables normally move together (here CO2 and pH), hold one fixed while varying the other; any remaining effect belongs to the variable you varied."
+        }
+      },
+      "refs": [
+        "Research design: variables, controls and confounds",
+        "Hemoglobin: CO2 transport and carbamino compounds"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-106",
+      "step": "cp",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-016",
+      "topic": "Nernst potential calculation for Na+",
+      "difficulty": 1,
+      "tags": [
+        "cc-2a",
+        "nernst-equation",
+        "membrane-potential"
+      ],
+      "lead": "What is the Na+ equilibrium potential of these neurons in the standard external solution?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "-61 mV"
+        },
+        {
+          "id": "B",
+          "text": "0 mV"
+        },
+        {
+          "id": "C",
+          "text": "+30 mV"
+        },
+        {
+          "id": "D",
+          "text": "+61 mV"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        1,
+        3
+      ],
+      "explanation": {
+        "summary": "Calculate an equilibrium potential with the Nernst equation, attending to the concentration ratio and the sign of the charge.",
+        "correct": "ENa = (61 mV/z) log([Na+]out/[Na+]in) with z = +1. [Na+]out = 150 mM and [Na+]in = 15 mM, so the ratio is 10 and log 10 = 1. ENa = +61 mV. The positive sign makes sense: Na+ is more concentrated outside, so it would flow in until the inside became positive enough to stop further entry.",
+        "distractors": {
+          "A": "This inverts the ratio (in/out instead of out/in) or uses z = -1; with Na+ higher outside, ENa must be positive.",
+          "B": "0 mV would mean equal concentrations on both sides; Na+ is ten times more concentrated outside.",
+          "C": "This halves the result, as if z = 2; Na+ is monovalent, so the factor is 61 mV, not 30.5 mV."
+        },
+        "pearl": "Every tenfold gradient of a monovalent ion is worth about 61 mV at body temperature.",
+        "highYield": [
+          "Nernst (37 deg C): E = (61 mV/z) log([out]/[in]).",
+          "For a cation more concentrated outside (Na+, Ca2+), E is positive; for K+, more concentrated inside, E is negative.",
+          "For anions (z = -1), the sign flips: Cl- higher outside gives a negative ECl.",
+          "Divalent ions (Ca2+) use 61/2, about 30 mV, per tenfold gradient."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Sixty-one per tenfold",
+          "meaning": "At 37 deg C, each tenfold concentration ratio of a monovalent ion contributes about 61 mV. Then fix the sign: a cation that is higher outside makes the inside positive at equilibrium."
+        }
+      },
+      "refs": [
+        "Membrane potential: Nernst equation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-107",
+      "step": "cp",
+      "system": "biology",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-016",
+      "topic": "Deviation of Vm from EK at low external K+",
+      "difficulty": 2,
+      "tags": [
+        "cc-2a",
+        "goldman-equation",
+        "data-interpretation"
+      ],
+      "lead": "Which conclusion is best supported by Table 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The resting membrane is impermeable to Na+, because Vm equals EK at every K+ concentration tested."
+        },
+        {
+          "id": "B",
+          "text": "Vm deviates most from EK at low [K+]out, because the PNa[Na+]out term then contributes relatively more."
+        },
+        {
+          "id": "C",
+          "text": "Vm deviates most from EK at high [K+]out, because K+ permeability decreases as external K+ rises."
+        },
+        {
+          "id": "D",
+          "text": "The resting membrane is more permeable to Na+ than to K+, because Vm is closer to ENa than to EK."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Interpret membrane potential data in terms of the relative permeabilities in the GHK equation.",
+        "correct": "Measured Vm is close to EK at high [K+]out (-27 vs. -29 mV at 50 mM; equal at 150 mM) but far from it at low [K+]out (-79 vs. -122 mV at 1.5 mM). In the GHK numerator, PK[K+]out shrinks as [K+]out falls, while PNa[Na+]out stays about the same, so the small Na+ permeability has a relatively larger effect and pulls Vm toward ENa (+61 mV). This shows the resting membrane is mainly but not exclusively permeable to K+.",
+        "distractors": {
+          "A": "Vm differs from EK by 43 mV at 1.5 mM and by 21 mV at 5 mM, so the membrane must have some Na+ permeability.",
+          "C": "The deviation is smallest at high [K+]out (2 mV or less at 50 and 150 mM), the reverse of this claim.",
+          "D": "At standard conditions Vm (-69 mV) is much closer to EK (-90 mV) than to ENa (+61 mV), so K+ is the more permeant ion."
+        },
+        "pearl": "Vm sits closest to the equilibrium potential of the most permeant ion, and minor permeabilities matter most when the dominant ion's term is small.",
+        "highYield": [
+          "Resting Vm of a typical neuron is about -60 to -70 mV, close to but less negative than EK.",
+          "At rest, PK is much greater than PNa (leak K+ channels).",
+          "Raising external K+ depolarizes the cell (hyperkalemia depolarizes excitable cells).",
+          "During the action potential upstroke, PNa greatly exceeds PK and Vm approaches ENa."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "A tug-of-war weighted by permeability",
+          "meaning": "Picture K+ pulling Vm toward EK and Na+ pulling toward ENa, each with strength set by permeability times concentration. When outside K+ is scarce, K+'s pull weakens and Na+ drags Vm away from EK."
+        }
+      },
+      "refs": [
+        "Membrane potential: Goldman-Hodgkin-Katz equation",
+        "Resting membrane potential"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-108",
+      "step": "cp",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-016",
+      "topic": "Predicting Vm with the GHK equation",
+      "difficulty": 3,
+      "tags": [
+        "cc-2a",
+        "goldman-equation",
+        "membrane-potential"
+      ],
+      "lead": "The data in Table 1 are consistent with a PNa/PK ratio of 0.04. If all external Na+ in the standard solution were replaced by an impermeant cation, with [K+]out kept at 5 mM, approximately what Vm would the GHK equation predict?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "-90 mV"
+        },
+        {
+          "id": "B",
+          "text": "-69 mV"
+        },
+        {
+          "id": "C",
+          "text": "-53 mV"
+        },
+        {
+          "id": "D",
+          "text": "+61 mV"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Use the GHK equation quantitatively to predict how removing a permeant ion changes the resting potential.",
+        "correct": "Divide the GHK terms by PK so that PNa becomes 0.04. With no external Na+, the numerator is 5 + 0.04 x 0 = 5 mM. The denominator is 150 + 0.04 x 15 = 150.6 mM. The ratio is about 5/150 = 1/30, and log(1/30) is about -1.48. Vm = 61 x (-1.48), about -90 mV. Removing external Na+ eliminates the inward Na+ leak, so Vm hyperpolarizes from -69 mV to essentially EK (-90 mV).",
+        "distractors": {
+          "B": "-69 mV is the measured Vm in standard solution, which includes the depolarizing contribution of external Na+ that has now been removed.",
+          "C": "-53 mV is Vm with 15 mM external K+; removing Na+ makes Vm more negative, not less.",
+          "D": "+61 mV is ENa in standard solution; removing external Na+ removes Na+'s pull toward positive values rather than enhancing it."
+        },
+        "pearl": "Remove the minor permeant ion and Vm collapses onto the equilibrium potential of the dominant one.",
+        "highYield": [
+          "GHK: Vm = 61 log[(PK[K]o + PNa[Na]o)/(PK[K]i + PNa[Na]i)] (Cl- omitted).",
+          "Dividing by PK lets you use relative permeabilities such as PNa/PK = 0.04.",
+          "If only one ion is permeant, the GHK equation reduces to the Nernst equation for that ion.",
+          "log 30 is about 1.48 (log 3 = 0.48 plus log 10 = 1)."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "One ion left, Goldman becomes Nernst",
+          "meaning": "If a term drops out of the GHK equation (no permeability or no concentration on one side), what remains is dominated by the other ion, and Vm approaches that ion's Nernst potential."
+        }
+      },
+      "refs": [
+        "Membrane potential: Goldman-Hodgkin-Katz equation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-109",
+      "step": "cp",
+      "system": "biology",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-016",
+      "topic": "Electrogenic Na+/K+-ATPase",
+      "difficulty": 2,
+      "tags": [
+        "cc-2a",
+        "sodium-potassium-pump",
+        "membrane-transport"
+      ],
+      "lead": "The immediate depolarization of about 3 mV after ouabain application best indicates that:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the Na+/K+-ATPase normally moves 2 Na+ out and 3 K+ in, generating an inward current."
+        },
+        {
+          "id": "B",
+          "text": "ouabain opens Na+ channels, increasing PNa within seconds."
+        },
+        {
+          "id": "C",
+          "text": "the pump is electrogenic, exporting one net positive charge per cycle and directly affecting Vm."
+        },
+        {
+          "id": "D",
+          "text": "the K+ concentration gradient collapses within seconds once the pump stops."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        2,
+        4
+      ],
+      "explanation": {
+        "summary": "Recognize that the Na+/K+-ATPase is electrogenic and distinguish its direct and indirect contributions to Vm.",
+        "correct": "Each cycle exports 3 Na+ and imports 2 K+, a net outward movement of one positive charge, which makes the inside slightly more negative. Blocking the pump removes this small outward current at once, so Vm depolarizes by a few millivolts within seconds. The slow, progressive depolarization over hours reflects a different, indirect effect: without the pump, the Na+ and K+ gradients gradually run down.",
+        "distractors": {
+          "A": "The stoichiometry is reversed: the pump moves 3 Na+ out and 2 K+ in, as stated in the passage, producing a net outward current.",
+          "B": "The passage describes ouabain as a specific pump inhibitor; nothing indicates it opens Na+ channels.",
+          "D": "The passage states that intracellular concentrations did not change measurably during brief recordings; gradients run down over hours, which explains the later, not the immediate, depolarization."
+        },
+        "pearl": "The pump's direct electrical contribution is small; its main job is maintaining the gradients that create most of Vm.",
+        "highYield": [
+          "Na+/K+-ATPase: 3 Na+ out, 2 K+ in, 1 ATP; a P-type ATPase.",
+          "Electrogenic: net transfer of charge (+1 out per cycle).",
+          "Cardiac glycosides (ouabain, digoxin) inhibit the pump.",
+          "Most of resting Vm comes from K+ leak down its gradient; the pump directly contributes only a few mV."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "original",
+          "text": "Three out, two in, keep the inside thin",
+          "meaning": "The pump sends 3 Na+ out and brings 2 K+ in, leaving the inside one positive charge thinner each cycle, a small direct negative contribution to Vm."
+        }
+      },
+      "refs": [
+        "Membrane transport: Na+/K+-ATPase",
+        "Resting membrane potential"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-110",
+      "step": "cp",
+      "system": "biology",
+      "discipline": "research-design",
+      "passageId": "mp-cp-016",
+      "topic": "Isosmotic ion substitution as a control",
+      "difficulty": 2,
+      "tags": [
+        "cc-2a",
+        "experimental-design",
+        "osmolarity"
+      ],
+      "lead": "Why did the researchers replace external Na+ with K+ in equal amounts, rather than simply adding KCl to the standard solution?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To keep ENa constant across all external K+ concentrations tested."
+        },
+        {
+          "id": "B",
+          "text": "To keep the intracellular K+ concentration constant during the recordings."
+        },
+        {
+          "id": "C",
+          "text": "To prevent K+ from crossing the membrane during the recordings."
+        },
+        {
+          "id": "D",
+          "text": "To hold external osmolarity constant, so cell volume changes would not confound Vm."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Identify how an experimental manipulation is designed to avoid an unintended change in a second variable.",
+        "correct": "Adding KCl alone would raise the total solute concentration of the bath. A hyperosmotic bath draws water out of the cells, changing cell volume and intracellular concentrations, which could alter Vm independently of external K+. Replacing Na+ with K+ mole for mole keeps the total cation concentration at 155 mM, so osmolarity stays constant and [K+]out is the main variable that changes.",
+        "distractors": {
+          "A": "Replacing Na+ lowers [Na+]out, which changes ENa; ENa would have stayed constant if KCl had simply been added.",
+          "B": "Intracellular K+ stayed stable because the recordings were brief, not because of the external substitution scheme.",
+          "C": "K+ continues to move through leak channels in either design; the substitution does not block K+ permeation."
+        },
+        "pearl": "Good ion-substitution experiments change one ion while keeping total osmolarity constant.",
+        "highYield": [
+          "Isosmotic substitution keeps total solute concentration constant while changing composition.",
+          "Hyperosmotic solutions shrink cells; hypo-osmotic solutions swell them.",
+          "A confounding variable changes along with the manipulated variable and offers an alternative explanation.",
+          "Every experimental change should alter only the variable being tested whenever possible."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Swap, don't stack",
+          "meaning": "To change one ion without changing osmolarity, swap it for another ion in equal amounts rather than stacking extra solute on top; stacking adds an osmotic confound."
+        }
+      },
+      "refs": [
+        "Research design: controls and confounding variables",
+        "Osmosis and tonicity"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-111",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "reasoning",
+      "topic": "Quantum numbers: counting electrons",
+      "difficulty": 3,
+      "tags": [
+        "cc-4e",
+        "quantum-numbers",
+        "electron-configuration"
+      ],
+      "stem": "A ground-state krypton atom (Z = 36) has the electron configuration 1s2 2s2 2p6 3s2 3p6 3d10 4s2 4p6.",
+      "lead": "How many electrons in this atom have the quantum numbers n = 3 and ml = -1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "summary": "Use the rules for allowed quantum numbers to count orbitals and electrons with a given n and ml.",
+        "correct": "For n = 3, l can be 0, 1 or 2. An ml value of -1 requires l of at least 1, so it occurs once in the 3p subshell (l = 1, ml = -1, 0, +1) and once in the 3d subshell (l = 2, ml = -2 to +2). That is 2 orbitals. Krypton (1s2 2s2 2p6 3s2 3p6 3d10 4s2 4p6) has the n = 3 shell completely filled, so each orbital holds 2 electrons (ms = +1/2 and -1/2): 2 x 2 = 4 electrons.",
+        "distractors": {
+          "B": "This counts orbitals instead of electrons; each filled orbital holds two electrons of opposite spin.",
+          "C": "Six is the total number of 3p electrons, which includes those with ml = 0 and +1.",
+          "D": "This assumes ml = -1 appears in four orbitals; the 3s subshell (l = 0) has only ml = 0, so only 3p and 3d contribute."
+        },
+        "pearl": "Each specific (n, l, ml) combination is one orbital and holds at most two electrons.",
+        "highYield": [
+          "n = 1, 2, 3, ...; l = 0 to n - 1; ml = -l to +l; ms = +1/2 or -1/2.",
+          "Number of orbitals in a shell = n^2; maximum electrons in a shell = 2n^2.",
+          "A subshell with quantum number l has 2l + 1 orbitals.",
+          "Pauli exclusion principle: no two electrons in an atom share all four quantum numbers."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "n sets the floors, l the rooms, ml the beds",
+          "meaning": "Think of a hotel: n is the floor, l the room type (s, p, d, f, with l < n), ml a specific bed slot (-l to +l), and each bed fits two guests with opposite spins. Count beds with ml = -1 on floor 3: one in the p room, one in the d room."
+        }
+      },
+      "refs": [
+        "Atomic structure: quantum numbers and electron configurations"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-112",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "knowledge",
+      "topic": "Dalton's law: removing one gas from a mixture",
+      "difficulty": 2,
+      "tags": [
+        "cc-4b",
+        "gas-laws",
+        "partial-pressure"
+      ],
+      "stem": "A rigid sealed container holds 2.0 mol N2, 1.0 mol O2 and 1.0 mol Ar at a total pressure of 2.0 atm. Steel wool inside the container reacts until all of the O2 has been converted to a solid iron oxide of negligible volume, and the gas then returns to its original temperature.",
+      "lead": "What is the final total pressure in the container?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0.50 atm"
+        },
+        {
+          "id": "B",
+          "text": "1.0 atm"
+        },
+        {
+          "id": "C",
+          "text": "1.5 atm"
+        },
+        {
+          "id": "D",
+          "text": "2.0 atm"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "summary": "Apply Dalton's law of partial pressures and the proportionality of pressure to moles at constant volume and temperature.",
+        "correct": "By Dalton's law, each gas contributes a partial pressure equal to its mole fraction times the total pressure. Initially there are 4.0 mol of gas: N2 contributes 2.0/4.0 x 2.0 = 1.0 atm, O2 0.50 atm and Ar 0.50 atm. Removing all O2 at constant V and T removes its 0.50 atm while the other partial pressures are unchanged, so the final pressure is 1.0 + 0.50 = 1.5 atm. Equivalently, P is proportional to n: 3.0/4.0 x 2.0 atm = 1.5 atm.",
+        "distractors": {
+          "A": "0.50 atm is the partial pressure of the O2 that was removed (or of the Ar), not the pressure of the gases that remain.",
+          "B": "1.0 atm is the partial pressure of N2 alone; Ar also remains in the gas phase and contributes 0.50 atm.",
+          "D": "This ignores the removal of O2; at constant V and T, fewer moles of gas means lower pressure."
+        },
+        "pearl": "At constant volume and temperature, each gas's partial pressure depends only on its own moles, so removing one gas subtracts exactly its partial pressure.",
+        "highYield": [
+          "Dalton's law: Ptotal = P1 + P2 + ...; Pi = Xi x Ptotal.",
+          "Mole fraction Xi = ni/ntotal.",
+          "At constant V and T, P is directly proportional to total moles of gas (PV = nRT).",
+          "Solids and liquids formed in a reaction do not contribute to gas pressure."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Each gas pays its own share",
+          "meaning": "In a mixture each gas contributes pressure in proportion to its moles, as if alone in the container. Take a gas out and the total drops by exactly that gas's share."
+        }
+      },
+      "refs": [
+        "Gas phase: Dalton's law of partial pressures and the ideal gas law"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-113",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "topic": "Horizontal projectile range",
+      "difficulty": 1,
+      "tags": [
+        "cc-4a",
+        "kinematics",
+        "projectile-motion"
+      ],
+      "stem": "A ball is thrown horizontally at 15 m/s from the top of a cliff 20 m above level ground. Air resistance is negligible; use g = 10 m/s^2.",
+      "lead": "How far from the base of the cliff does the ball land?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "15 m"
+        },
+        {
+          "id": "B",
+          "text": "20 m"
+        },
+        {
+          "id": "C",
+          "text": "30 m"
+        },
+        {
+          "id": "D",
+          "text": "60 m"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "summary": "Treat horizontal and vertical motion independently to find the range of a horizontally launched projectile.",
+        "correct": "Vertical motion starts from zero vertical velocity: h = (1/2)gt^2, so 20 = (1/2)(10)t^2, giving t^2 = 4 and t = 2.0 s. Horizontal velocity is constant at 15 m/s because no horizontal force acts. Range x = vt = 15 m/s x 2.0 s = 30 m.",
+        "distractors": {
+          "A": "15 m assumes a flight time of 1.0 s, which is the time to fall only 5 m, not 20 m.",
+          "B": "20 m simply equates the horizontal distance with the cliff height; the range depends on horizontal speed and fall time.",
+          "D": "60 m results from using t = 4 s, which comes from forgetting the square root (t^2 = 4) when solving for time."
+        },
+        "pearl": "For a horizontal launch, the fall time depends only on height; horizontal speed just sets how far the ball goes in that time.",
+        "highYield": [
+          "Horizontal and vertical motions are independent in projectile motion.",
+          "Without air resistance, horizontal velocity is constant; vertical acceleration is g downward.",
+          "Fall time from rest through height h: t = square root of (2h/g).",
+          "A ball dropped and a ball thrown horizontally from the same height land at the same time."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Height sets the clock, speed sets the distance",
+          "meaning": "Solve the vertical fall for time first (height alone sets it), then multiply that time by the constant horizontal speed to get the range."
+        }
+      },
+      "refs": [
+        "Kinematics: projectile motion"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-114",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "topic": "Charged particle in a magnetic field",
+      "difficulty": 3,
+      "tags": [
+        "cc-4c",
+        "magnetism",
+        "circular-motion"
+      ],
+      "stem": "A proton enters a uniform magnetic field with its velocity perpendicular to the field and moves in a circular path. The experiment is repeated with the proton entering the same field at twice the original speed.",
+      "lead": "Compared with the first trial, how do the radius and the period of the circular motion change?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The radius doubles and the period doubles."
+        },
+        {
+          "id": "B",
+          "text": "The radius is unchanged and the period is halved."
+        },
+        {
+          "id": "C",
+          "text": "The radius quadruples and the period is unchanged."
+        },
+        {
+          "id": "D",
+          "text": "The radius doubles and the period is unchanged."
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "summary": "Derive the radius and period of circular motion of a charge in a magnetic field and analyze their dependence on speed.",
+        "correct": "The magnetic force qvB provides the centripetal force: qvB = mv^2/r, so r = mv/(qB). Doubling v doubles r. The period is the circumference divided by speed: T = 2 pi r/v = 2 pi m/(qB), which contains no v. The faster proton travels a circle twice as large at twice the speed, so it takes the same time per revolution.",
+        "distractors": {
+          "A": "The radius does double, but the period does not: the larger circumference is exactly offset by the higher speed.",
+          "B": "r = mv/(qB) depends directly on v, so the radius cannot stay the same when the speed doubles.",
+          "C": "Radius is proportional to v, not v^2; the v^2 in mv^2/r cancels one factor of v from qvB."
+        },
+        "pearl": "Cyclotron period depends only on m, q and B, not on speed, which is why cyclotrons can use a fixed-frequency field.",
+        "highYield": [
+          "Magnetic force: F = qvB sin(theta); it is perpendicular to velocity and does no work.",
+          "Radius of circular motion: r = mv/(qB).",
+          "Period T = 2 pi m/(qB) and frequency f = qB/(2 pi m) are independent of speed.",
+          "Because the force does no work, the particle's speed and kinetic energy stay constant."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Faster means wider, not quicker around",
+          "meaning": "Doubling speed doubles the radius (r = mv/qB), but because the lap is longer in proportion, the time per lap, T = 2 pi m/qB, stays the same."
+        }
+      },
+      "refs": [
+        "Magnetism: force on a moving charge",
+        "Uniform circular motion"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-115",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "topic": "Reducing and non-reducing sugars",
+      "difficulty": 2,
+      "tags": [
+        "cc-5d",
+        "carbohydrates",
+        "glycosidic-bonds"
+      ],
+      "stem": "Maltose and lactose give positive results with Benedict's reagent, which detects reducing sugars, but sucrose gives a negative result.",
+      "lead": "Which feature of sucrose best explains this difference?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Its glycosidic bond joins the anomeric carbons of both monosaccharides, so neither ring can open to a carbonyl."
+        },
+        {
+          "id": "B",
+          "text": "It contains fructose, and ketoses cannot be oxidized under the conditions of reducing-sugar tests."
+        },
+        {
+          "id": "C",
+          "text": "Its monosaccharides are joined by a beta(1->4) glycosidic bond, which is resistant to oxidation."
+        },
+        {
+          "id": "D",
+          "text": "It lacks hydroxyl groups on its anomeric carbons because both are converted to carbonyl groups."
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "summary": "Relate reducing-sugar activity to the presence of a free anomeric carbon (hemiacetal or hemiketal).",
+        "correct": "A sugar is reducing if it has a free anomeric carbon, a hemiacetal or hemiketal that can open to an aldehyde or ketone and be oxidized. In sucrose (glucose alpha1 linked to fructose beta2), the glycosidic bond connects C1 of glucose to C2 of fructose, the anomeric carbons of both. Both are locked as acetals, so neither ring can open and sucrose is non-reducing. Maltose and lactose use only one anomeric carbon in their (1->4) bonds, leaving the other free.",
+        "distractors": {
+          "B": "Free fructose is a reducing sugar: under the basic test conditions it tautomerizes via an enediol to aldoses. Fructose in sucrose fails only because its anomeric carbon is tied up.",
+          "C": "Sucrose has an alpha1-beta2 linkage, not a (1->4) bond; lactose has a beta(1->4) bond and is still reducing.",
+          "D": "The anomeric carbons of sucrose are acetal carbons bonded to the bridging oxygen, not carbonyl groups; free carbonyls would make it reducing."
+        },
+        "pearl": "Find the anomeric carbons: if at least one is free (not in a glycosidic bond), the sugar is reducing.",
+        "highYield": [
+          "Reducing sugars have a free hemiacetal or hemiketal anomeric carbon.",
+          "All monosaccharides, including fructose, are reducing sugars.",
+          "Sucrose (glucose alpha1-beta2 fructose) and trehalose (glucose alpha1-alpha1 glucose) are non-reducing.",
+          "Maltose (alpha1->4) and lactose (galactose beta1->4 glucose) are reducing.",
+          "Benedict's and Tollens' tests detect aldehydes formed by ring opening."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Both heads tied, no reducing pride",
+          "meaning": "If the glycosidic bond ties up the anomeric carbon (the 'head') of both sugars, as in sucrose, no ring can open, so the disaccharide is non-reducing."
+        }
+      },
+      "refs": [
+        "Carbohydrates: anomers, glycosidic bonds and reducing sugars"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-116",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "knowledge",
+      "topic": "Reactivity of carboxylic acid derivatives",
+      "difficulty": 1,
+      "tags": [
+        "cc-5d",
+        "carboxylic-acid-derivatives",
+        "nucleophilic-acyl-substitution"
+      ],
+      "stem": "Acetyl chloride, acetic anhydride, ethyl acetate and acetamide all undergo nucleophilic acyl substitution.",
+      "lead": "Which list ranks these compounds from most reactive to least reactive toward nucleophilic acyl substitution?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Acetamide > ethyl acetate > acetic anhydride > acetyl chloride"
+        },
+        {
+          "id": "B",
+          "text": "Acetyl chloride > acetic anhydride > ethyl acetate > acetamide"
+        },
+        {
+          "id": "C",
+          "text": "Acetic anhydride > acetyl chloride > ethyl acetate > acetamide"
+        },
+        {
+          "id": "D",
+          "text": "Acetyl chloride > ethyl acetate > acetic anhydride > acetamide"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "summary": "Rank carboxylic acid derivatives by reactivity using leaving-group ability and resonance stabilization.",
+        "correct": "Reactivity tracks how good the leaving group is and how little the substituent donates electron density to the carbonyl by resonance. Cl- is a very weak base and an excellent leaving group, and Cl donates little by resonance, so acyl chlorides are most reactive. Acetate (from the anhydride) is the next best leaving group. Ethoxide is a strong base and a poor leaving group, and the ester oxygen donates by resonance. The amide nitrogen donates most strongly, and amide ion is the worst leaving group, so amides are least reactive.",
+        "distractors": {
+          "A": "This is the exact reverse; amides are the most stable derivatives because of strong nitrogen resonance donation.",
+          "C": "Chloride is a weaker base and better leaving group than acetate, so acetyl chloride is more reactive than the anhydride.",
+          "D": "Acetate is a much weaker base than ethoxide, so the anhydride is more reactive than the ester."
+        },
+        "pearl": "A derivative can be converted into any less reactive one, but not directly into a more reactive one.",
+        "highYield": [
+          "Order: acyl halide > anhydride > ester (and thioesters above esters) > amide > carboxylate.",
+          "Weaker conjugate base = better leaving group = more reactive derivative.",
+          "Greater resonance donation into the carbonyl lowers its electrophilicity.",
+          "Nucleophilic acyl substitution proceeds by addition to form a tetrahedral intermediate, then elimination."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "original",
+          "text": "Clever Anteaters Eat Ants",
+          "meaning": "Chlorides (acyl halides) > Anhydrides > Esters > Amides: the first word is the most reactive, and each later word is less reactive toward nucleophilic acyl substitution."
+        }
+      },
+      "refs": [
+        "Carboxylic acid derivatives: relative reactivity and nucleophilic acyl substitution"
+      ],
+      "status": "draft-ai"
+    }
+  ]
+}
