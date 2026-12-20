@@ -302,3 +302,31 @@ details summary{cursor:pointer}
   body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
   html:not([data-view=test]):not([data-view=review]) .tbm-toasts{bottom:calc(76px + env(safe-area-inset-bottom))}
 }
+/* short screens (Galaxy Z Flip cover screen, phones in landscape): a slimmer tab bar */
+@media (max-width:760px) and (max-height:520px){
+  .tbm-tabs a{min-height:40px;flex-direction:row;gap:4px}
+  .tbm-tabs__i{display:none}
+  body{padding-bottom:calc(50px + env(safe-area-inset-bottom))}
+  html:not([data-view=test]):not([data-view=review]) .tbm-toasts{bottom:calc(58px + env(safe-area-inset-bottom))}
+}
+/* dual-screen and foldable devices spanning two screens side by side (Surface Duo, Galaxy Z Fold): pages become two
+   columns that line up with the two screens, 16px clear of the hinge on each side, so nothing sits under it */
+@media (horizontal-viewport-segments:2){
+  :root{
+    --seg-a:calc(env(viewport-segment-width 0 0) - 32px);
+    --seg-b:calc(env(viewport-segment-width 1 0) - 32px);
+    --seg-gap:calc(env(viewport-segment-left 1 0) - env(viewport-segment-right 0 0) + 32px);
+  }
+  main{max-width:none;margin:0}
+  .tbm-head__in{max-width:env(viewport-segment-width 0 0);margin:0}
+  .tbm-hero{max-width:var(--seg-a)}
+  .tbm-view__body,.tbm-more{display:grid;grid-template-columns:var(--seg-a) var(--seg-b);column-gap:var(--seg-gap);row-gap:16px;align-items:start;grid-auto-flow:row dense}
+  .tbm-view__body>*{min-width:0;grid-column:auto}
+  .tbm-view>.tbm-view__body>.tbm-card+.tbm-card{margin-top:0}
+  .tbm-view__body>.tbm-modes{grid-column:1/-1;grid-template-columns:var(--seg-a) var(--seg-b);column-gap:var(--seg-gap)}
+  .tbm-mode--wide{grid-column:auto}
+  .tbm-appsteps{grid-template-columns:minmax(0,1fr);margin:0}
+  .tbm-foot p{max-width:var(--seg-a);margin:0;text-align:left}
+  /* the site cookie banner (styled by /tb-consent.js) sits on the left screen */
+  html #tb-consent{right:auto;margin:0;max-width:var(--seg-a)}
+}
