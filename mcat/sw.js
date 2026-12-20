@@ -3,7 +3,7 @@
  * - Install: fetch index.html, read the script/stylesheet URLs it references and precache them (so the list never
  *   drifts from the page). Files that 404 are skipped, not fatal. Today: the site scripts /tb-nav.js, /tb-consent.js,
  *   /tb-beacon.js; mcat.css, exam.css; js/store.js, analytics.js, ui.js, report.js, ptable.js, app.js, exam.js, views.js,
- *   cars.js, learn.js; manifest.webmanifest and the icons.
+ *   cars.js, learn.js, install.js; manifest.webmanifest and the icons.
  * - Shell files and data/*.json (manifest.json, the mcat-*.json question files, optional guides.json):
  *   stale-while-revalidate (answer from cache at once, refresh in the background). The page loads question files lazily
  *   per section and, once idle, asks this worker to store all of them (CACHE_DATA) so every section works offline.
@@ -14,7 +14,7 @@
  * APP_VERSION in js/report.js with it). Bump DATA only if the question-file format changes incompatibly.
  */
 "use strict";
-var SHELL = "tbm-shell-v4";
+var SHELL = "tbm-shell-v5";
 var DATA = "tbm-data-v1";
 var SCOPE = new URL("./", self.location.href);
 var INDEX = SCOPE.href;
@@ -47,7 +47,7 @@ self.addEventListener("install", function (e) {
         var urls = {};
         assetUrls(html, INDEX, urls);
         // Home-screen icons named only inside the manifest
-        ["icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png"].forEach(function (f) { urls[new URL(f, INDEX).href] = 1; });
+        ["icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/qr-app.png"].forEach(function (f) { urls[new URL(f, INDEX).href] = 1; });
         return caches.open(SHELL).then(function (c) {
           return Promise.all([c.put(INDEX, res)].concat(Object.keys(urls).map(function (href) {
             return fetch(href, { cache: "reload" }).then(function (r) { if (good(r)) return c.put(href, r); }).catch(function () {});

@@ -82,6 +82,17 @@ test("allowlist drops unknown events and unknown or off-list params", () => {
   assert.equal(w.calls[5][2].content_group, "mcat_practice", "content_group cannot be overridden");
 });
 
+test("mcat_app: install and offline actions only, from a fixed list", () => {
+  const w = fakeWin();
+  const a = A.create({ win: w });
+  assert.equal(a.track("mcat_app", { action: "installed", platform: "ios" }), true);
+  assert.deepEqual(w.calls[0][2], { action: "installed", content_group: "mcat_practice", page_location: "https://tebscribe.com/mcat/" });
+  a.track("mcat_app", { action: "something else" });
+  assert.equal(w.calls[1][2].action, undefined, "action outside the list is dropped");
+  a.track("mcat_view", { view: "quick" });
+  assert.equal(w.calls[2][2].view, "quick");
+});
+
 test("params are clamped: pct rounded to 10 within 0..100, size within 0..300, streak bucketed", () => {
   const w = fakeWin();
   const a = A.create({ win: w });

@@ -18,14 +18,14 @@
  *
  * EVENTS  mcat_view {view}   mcat_start {mode, section, timed, size}   mcat_complete {mode, section, timed, size, pct}
  *   mcat_section_end {section, reason: time|user}   mcat_cars_daily {streak (bucket)}   mcat_card_review {subject}
- *   mcat_report_open {section}   mcat_export {}
+ *   mcat_report_open {section}   mcat_export {}   mcat_app {action: prompt|accepted|installed|offline_saved}
  * HOOKS   store.createSession -> mcat_start; store.finishSession -> mcat_complete; store.exportAll -> mcat_export;
  *   window "tbm:route" -> mcat_view. The views call TBM.track for the others.
  */
 (function (root) {
   "use strict";
 
-  var EVENTS = ["mcat_view", "mcat_start", "mcat_complete", "mcat_section_end", "mcat_cars_daily", "mcat_card_review", "mcat_report_open", "mcat_export"];
+  var EVENTS = ["mcat_view", "mcat_start", "mcat_complete", "mcat_section_end", "mcat_cars_daily", "mcat_card_review", "mcat_report_open", "mcat_export", "mcat_app"];
   var ALLOW = {
     mcat_view: ["view"],
     mcat_start: ["mode", "section", "timed", "size"],
@@ -34,13 +34,15 @@
     mcat_cars_daily: ["streak"],
     mcat_card_review: ["subject"],
     mcat_report_open: ["section"],
-    mcat_export: []
+    mcat_export: [],
+    mcat_app: ["action"]
   };
   var ENUMS = {
-    view: ["home", "exam", "section", "custom", "cars", "cars-method", "learn", "progress", "review", "about", "retest", "test", "other"],
+    view: ["home", "exam", "section", "custom", "cars", "cars-method", "learn", "progress", "review", "about", "retest", "test", "app", "quick", "other"],
     mode: ["full", "section", "custom", "retest", "cars"],
     section: ["cp", "cars", "bb", "ps", "mixed"],
     reason: ["time", "user"],
+    action: ["prompt", "accepted", "installed", "offline_saved"],
     streak: ["1", "2-3", "4-7", "8-14", "15-30", "31+"],
     subject: ["biochemistry", "biology", "general-chemistry", "organic-chemistry", "physics", "psychology", "sociology", "cars-humanities", "cars-social-sciences", "all"]
   };

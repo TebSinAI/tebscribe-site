@@ -101,6 +101,8 @@
               ui.confirm("Discard this test?", "It will not be scored and leaves your history. Answers already submitted in tutor mode stay in your record.", "Discard", { danger: true }).then(function (y) { if (y) { st.abandonSession(active.id); ctx.go("/"); } });
             } }, "Discard"))));
       }
+      var appCard = T.app && T.app.installCard && T.app.installCard();
+      if (appCard) r.appendChild(appCard);
       var due = st.dueCount(), streak = st.carsStreak(), prog = st.progress();
       var answered = 0, blank = 0, correct = 0, wrong = 0, flagged = 0;
       Object.keys(prog).forEach(function (k) { var x = prog[k]; answered += Math.max(0, (x.a || 0) - (x.b || 0)); blank += x.b || 0; correct += x.c || 0; if (x.a && x.last === 0) wrong++; if (x.f) flagged++; });
@@ -131,6 +133,8 @@
         card({ title: "Retest", href: "#/retest", cta: "Retest",
           desc: "Retest your wrong answers (all, by section or by subject), your flagged questions, or a past test with its passages reshuffled.",
           facts: [wrong + " wrong to retest", flagged + " flagged", due + " due for spaced review"] }),
+        card({ title: "Quick study", href: "#/quick", cta: "Start quick study",
+          desc: "5, 10 or 20 short questions in tutor mode when you have a few minutes. Due and missed questions come first. Made for your phone." }),
         card({ title: "Learn: high-yield and mnemonics", href: "#/learn", cta: "Study cards",
           desc: "Flashcards built from the explanations: memory aids up front, high-yield facts on the back. Speed review feeds spaced repetition." }),
         card({ title: "Progress", href: "#/progress", cta: "See progress",
