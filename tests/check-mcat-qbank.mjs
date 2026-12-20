@@ -88,6 +88,12 @@ export function validateQuestion(q, where, fail, passages) {
     });
     if (new Set(ch.map((c) => (c.text || "").trim().toLowerCase())).size !== ch.length) fail(`${w}: duplicate choice text`);
     if (!ch.some((c) => c.id === q.answer)) fail(`${w}: answer "${q.answer}" is not a choice id`);
+    else {
+      // Test-wise students pick the longest choice: the key must not stand out by length.
+      const keyLen = (ch.find((c) => c.id === q.answer).text || "").length;
+      const maxWrong = Math.max(...ch.filter((c) => c.id !== q.answer).map((c) => (c.text || "").length));
+      if (keyLen > maxWrong * 1.15 && keyLen - maxWrong > 8) fail(`${w}: the correct choice (${keyLen} chars) is clearly longer than every wrong choice (max ${maxWrong}); even out the lengths`);
+    }
     const ex = q.explanation;
     if (!ex || typeof ex !== "object") fail(`${w}: explanation missing`);
     else {
