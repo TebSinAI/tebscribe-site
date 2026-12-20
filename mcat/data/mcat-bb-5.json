@@ -7,17 +7,37 @@
       "title": "Comparative excitation-contraction coupling in three muscle types",
       "paragraphs": [
         "All three muscle types contract when cytosolic Ca2+ rises, but they differ in where that Ca2+ comes from and in which protein binds it. In skeletal muscle, a voltage-gated dihydropyridine receptor (DHPR) in the transverse-tubule membrane is physically coupled to the ryanodine receptor RyR1 of the sarcoplasmic reticulum (SR); depolarization changes the conformation of the DHPR and opens RyR1 mechanically. In cardiac muscle, the DHPR is a conducting L-type Ca2+ channel, and the small Ca2+ current it carries triggers further SR release through RyR2, a process called Ca2+-induced Ca2+ release. Smooth muscle has no troponin and only a sparse SR; Ca2+ entering through surface channels binds calmodulin, and the Ca2+-calmodulin complex activates myosin light chain kinase (MLCK), which phosphorylates the regulatory light chain of myosin and permits cross-bridge cycling.",
-        "A laboratory tested these schemes in isolated rat preparations: soleus strips (skeletal), right ventricular trabeculae (cardiac), and tracheal rings (smooth). Each preparation was mounted at optimal length in buffer at 37 deg C, stimulated by brief field pulses, and the force produced by a single stimulus was recorded. After a stable baseline was obtained, the bathing solution was changed and the preparation was stimulated again. Peak force was expressed as a percentage of that preparation's own baseline force.",
+        "A laboratory tested these schemes in isolated rat preparations: soleus strips (skeletal), right ventricular trabeculae (cardiac), and tracheal rings (smooth). Each preparation was mounted at optimal length in buffer at 37 °C, stimulated by brief field pulses, and the force produced by a single stimulus was recorded. After a stable baseline was obtained, the bathing solution was changed and the preparation was stimulated again. Peak force was expressed as a percentage of that preparation's own baseline force.",
         "Three interventions were used. In the first, Ca2+ was omitted from the bathing solution and a Ca2+ chelator was added. In the second, Compound D, a blocker of L-type Ca2+ channels, was added at a concentration that abolishes the L-type current. In the third, Compound M, a selective inhibitor of MLCK, was added. Compounds D and M were dissolved in a solvent that, applied alone, changed force by less than 3 percent in every preparation.",
         "A separate experiment varied stimulation frequency. In skeletal strips, individual twitches began to summate above 10 Hz and fused into a smooth tetanus near 50 Hz, where force reached 3.2 times single-twitch force. Cardiac trabeculae showed no summation of force at any frequency up to 5 Hz, the highest rate at which the tissue followed the stimulus one-for-one. Tracheal rings responded to repetitive stimulation with a slowly developing contraction that was maintained for minutes after cytosolic Ca2+ had fallen toward baseline and after the myosin light chain had largely been dephosphorylated."
       ],
       "figure": {
         "caption": "Table 1 Peak force after each intervention, as a percentage of the same preparation's baseline force",
-        "headers": ["Preparation", "Ca2+-free solution", "Compound D", "Compound M"],
+        "headers": [
+          "Preparation",
+          "Ca2+-free solution",
+          "Compound D",
+          "Compound M"
+        ],
         "rows": [
-          ["Soleus (skeletal)", "96", "94", "98"],
-          ["Ventricular trabecula (cardiac)", "4", "8", "98"],
-          ["Tracheal ring (smooth)", "6", "11", "12"]
+          [
+            "Soleus (skeletal)",
+            "96",
+            "94",
+            "98"
+          ],
+          [
+            "Ventricular trabecula (cardiac)",
+            "4",
+            "8",
+            "98"
+          ],
+          [
+            "Tracheal ring (smooth)",
+            "6",
+            "11",
+            "12"
+          ]
         ]
       },
       "map": {
@@ -38,20 +58,56 @@
       "title": "Validating a CRISPR-generated knockout by PCR, Southern and Western blotting",
       "paragraphs": [
         "A laboratory set out to eliminate TMX4, a gene encoding a 62-kDa membrane transporter, from a cultured human cell line. A single guide RNA (sgRNA) was designed against a sequence in exon 2 that lies immediately 5' of a 5'-NGG-3' protospacer-adjacent motif, and was delivered with Cas9 protein as a preassembled ribonucleoprotein. Cas9 cuts both strands about three base pairs from the motif; repair by non-homologous end joining is error-prone and frequently inserts or deletes a few base pairs at the junction.",
-        "Single cells were expanded into clonal lines. Each clone was genotyped by the polymerase chain reaction with primers that flank the cut site and generate a 480-base-pair product from the unedited allele, followed by sequencing of the product. Because the thermostable polymerase survives the 95 deg C denaturation step, all reagents are added once and the three-temperature cycle is simply repeated about 30 times, with product doubling in each cycle.",
+        "Single cells were expanded into clonal lines. Each clone was genotyped by the polymerase chain reaction with primers that flank the cut site and generate a 480-base-pair product from the unedited allele, followed by sequencing of the product. Because the thermostable polymerase survives the 95 °C denaturation step, all reagents are added once and the three-temperature cycle is simply repeated about 30 times, with product doubling in each cycle.",
         "Protein was then examined by Western blotting with two antibodies: one raised against a peptide from the extreme N-terminus of TMX4, the other against a peptide from its extreme C-terminus. Equal total protein was loaded in each lane and a housekeeping protein confirmed even loading.",
         "In a parallel pilot experiment the team had used a plasmid, rather than protein, to express Cas9, and some clones from that pilot retained plasmid sequence in their genomes. Those clones were screened by Southern blotting: genomic DNA was cut with a restriction enzyme, separated by size on an agarose gel, transferred to a membrane, and hybridized to a labeled single-stranded probe. A clone free of integrated plasmid gave no band at all.",
         "Results for four clones from the ribonucleoprotein experiment are shown in Table 1. Clone 4 carried a large deletion lying entirely between the two primer binding sites, which left both primers able to anneal but shortened the product substantially."
       ],
       "figure": {
         "caption": "Table 1 Genotype and Western blot results for the parental line and four clones",
-        "headers": ["Clone", "PCR product (bp)", "Sequenced change", "Anti-N-terminal band", "Anti-C-terminal band"],
+        "headers": [
+          "Clone",
+          "PCR product (bp)",
+          "Sequenced change",
+          "Anti-N-terminal band",
+          "Anti-C-terminal band"
+        ],
         "rows": [
-          ["Parental", "480", "none", "62 kDa", "62 kDa"],
-          ["1", "476", "4 bp deleted, both alleles", "24 kDa", "none"],
-          ["2", "483", "3 bp inserted, both alleles", "62 kDa", "62 kDa"],
-          ["3", "480 and 476", "4 bp deleted, one allele", "62 kDa", "62 kDa"],
-          ["4", "180", "300 bp deleted, both alleles", "none", "none"]
+          [
+            "Parental",
+            "480",
+            "none",
+            "62 kDa",
+            "62 kDa"
+          ],
+          [
+            "1",
+            "476",
+            "4 bp deleted, both alleles",
+            "24 kDa",
+            "none"
+          ],
+          [
+            "2",
+            "483",
+            "3 bp inserted, both alleles",
+            "62 kDa",
+            "62 kDa"
+          ],
+          [
+            "3",
+            "480 and 476",
+            "4 bp deleted, one allele",
+            "62 kDa",
+            "62 kDa"
+          ],
+          [
+            "4",
+            "180",
+            "300 bp deleted, both alleles",
+            "none",
+            "none"
+          ]
         ]
       },
       "map": {
@@ -79,13 +135,43 @@
       ],
       "figure": {
         "caption": "Table 1 Serum antibody titers and mean dissociation constant by group and day",
-        "headers": ["Group and day", "Anti-polysaccharide IgM titer", "Anti-polysaccharide IgG titer", "Mean Kd (nM)"],
+        "headers": [
+          "Group and day",
+          "Anti-polysaccharide IgM titer",
+          "Anti-polysaccharide IgG titer",
+          "Mean Kd (nM)"
+        ],
         "rows": [
-          ["Conjugate, day 7", "1:640", "1:80", "300"],
-          ["Conjugate, day 28", "1:160", "1:2,560", "40"],
-          ["Conjugate, day 35", "1:320", "1:40,960", "4"],
-          ["Polysaccharide, day 7", "1:320", "less than 1:20", "400"],
-          ["Polysaccharide, day 35", "1:320", "less than 1:20", "380"]
+          [
+            "Conjugate, day 7",
+            "1:640",
+            "1:80",
+            "300"
+          ],
+          [
+            "Conjugate, day 28",
+            "1:160",
+            "1:2,560",
+            "40"
+          ],
+          [
+            "Conjugate, day 35",
+            "1:320",
+            "1:40,960",
+            "4"
+          ],
+          [
+            "Polysaccharide, day 7",
+            "1:320",
+            "less than 1:20",
+            "400"
+          ],
+          [
+            "Polysaccharide, day 35",
+            "1:320",
+            "less than 1:20",
+            "380"
+          ]
         ]
       },
       "map": {
@@ -113,14 +199,42 @@
       ],
       "figure": {
         "caption": "Table 1 Methylation of the TGN1 differentially methylated region and allele of origin of TGN1 transcripts",
-        "headers": ["Sample", "DMR methylation (%)", "Transcripts from paternal allele (%)"],
+        "headers": [
+          "Sample",
+          "DMR methylation (%)",
+          "Transcripts from paternal allele (%)"
+        ],
         "rows": [
-          ["Unaffected brain", "48", "99"],
-          ["Unaffected skeletal muscle", "47", "97"],
-          ["Unaffected liver", "49", "96"],
-          ["Sperm", "4", "not applicable"],
-          ["Oocyte", "93", "not applicable"],
-          ["Patient U, blood", "95", "2"]
+          [
+            "Unaffected brain",
+            "48",
+            "99"
+          ],
+          [
+            "Unaffected skeletal muscle",
+            "47",
+            "97"
+          ],
+          [
+            "Unaffected liver",
+            "49",
+            "96"
+          ],
+          [
+            "Sperm",
+            "4",
+            "not applicable"
+          ],
+          [
+            "Oocyte",
+            "93",
+            "not applicable"
+          ],
+          [
+            "Patient U, blood",
+            "95",
+            "2"
+          ]
         ]
       },
       "map": {
@@ -145,16 +259,35 @@
       "passageId": "mp-bb-017",
       "topic": "Skeletal muscle excitation-contraction coupling",
       "difficulty": 2,
-      "tags": ["cc-3b", "muscle-physiology", "ec-coupling"],
+      "tags": [
+        "cc-3b",
+        "muscle-physiology",
+        "ec-coupling"
+      ],
       "lead": "The result in Table 1 for soleus strips in Ca2+-free solution is best explained by which feature of skeletal muscle?",
       "choices": [
-        {"id": "A", "text": "Activator Ca2+ enters through L-type channels and then triggers release from the SR."},
-        {"id": "B", "text": "The transverse-tubule voltage sensor opens RyR1 mechanically, so activator Ca2+ comes from the SR."},
-        {"id": "C", "text": "Ca2+-calmodulin activates MLCK, which phosphorylates the regulatory myosin light chain."},
-        {"id": "D", "text": "The Na+/Ca2+ exchanger runs in reverse during depolarization and loads the cytosol with Ca2+."}
+        {
+          "id": "A",
+          "text": "Activator Ca2+ enters through L-type channels and then triggers release from the SR."
+        },
+        {
+          "id": "B",
+          "text": "The transverse-tubule voltage sensor opens RyR1 mechanically, so activator Ca2+ comes from the SR."
+        },
+        {
+          "id": "C",
+          "text": "Ca2+-calmodulin activates MLCK, which phosphorylates the regulatory myosin light chain."
+        },
+        {
+          "id": "D",
+          "text": "The Na+/Ca2+ exchanger runs in reverse during depolarization and loads the cytosol with Ca2+."
+        }
       ],
       "answer": "B",
-      "ref": [1, 3],
+      "ref": [
+        1,
+        3
+      ],
       "explanation": {
         "summary": "Tests why skeletal muscle alone contracts normally without extracellular Ca2+.",
         "correct": "Paragraph 1 states that in skeletal muscle the DHPR is mechanically coupled to RyR1 and opens it by a conformational change rather than by carrying Ca2+ into the cell. All activator Ca2+ therefore comes from the SR, which is already loaded, so removing extracellular Ca2+ (96 percent of baseline force) or blocking the L-type current with Compound D (94 percent) leaves a single twitch essentially intact.",
@@ -178,7 +311,9 @@
           "meaning": "Skeletal muscle's voltage sensor pushes RyR1 open by direct contact, so no Ca2+ needs to cross the membrane. Cardiac muscle pulls a trickle of Ca2+ in through the L-type channel first and uses it to trigger SR release, so it depends on extracellular Ca2+."
         }
       },
-      "refs": ["Muscle physiology: excitation-contraction coupling in skeletal, cardiac and smooth muscle"],
+      "refs": [
+        "Muscle physiology: excitation-contraction coupling in skeletal, cardiac and smooth muscle"
+      ],
       "status": "draft-ai"
     },
     {
@@ -189,16 +324,34 @@
       "passageId": "mp-bb-017",
       "topic": "Smooth muscle Ca2+ sensor",
       "difficulty": 1,
-      "tags": ["cc-3b", "smooth-muscle", "calcium-signaling"],
+      "tags": [
+        "cc-3b",
+        "smooth-muscle",
+        "calcium-signaling"
+      ],
       "lead": "In tracheal smooth muscle, the protein that binds the Ca2+ responsible for initiating cross-bridge cycling is:",
       "choices": [
-        {"id": "A", "text": "troponin C."},
-        {"id": "B", "text": "tropomyosin."},
-        {"id": "C", "text": "calmodulin."},
-        {"id": "D", "text": "titin."}
+        {
+          "id": "A",
+          "text": "troponin C."
+        },
+        {
+          "id": "B",
+          "text": "tropomyosin."
+        },
+        {
+          "id": "C",
+          "text": "calmodulin."
+        },
+        {
+          "id": "D",
+          "text": "titin."
+        }
       ],
       "answer": "C",
-      "ref": [1],
+      "ref": [
+        1
+      ],
       "explanation": {
         "summary": "Checks recall that smooth muscle lacks troponin and uses calmodulin as its Ca2+ sensor.",
         "correct": "Paragraph 1 states that smooth muscle has no troponin. Ca2+ instead binds calmodulin, and the Ca2+-calmodulin complex activates myosin light chain kinase, which phosphorylates the regulatory light chain of myosin so that cross-bridges can cycle. Compound M, an MLCK inhibitor, cut tracheal force to 12 percent of baseline, confirming that this is the operative pathway.",
@@ -222,7 +375,9 @@
           "meaning": "In skeletal and cardiac muscle the Ca2+ switch sits on the thin filament, at troponin C. In smooth muscle the switch sits on the thick filament, because Ca2+-calmodulin activates MLCK and the myosin light chain is phosphorylated."
         }
       },
-      "refs": ["Smooth muscle: calmodulin, MLCK and the latch state"],
+      "refs": [
+        "Smooth muscle: calmodulin, MLCK and the latch state"
+      ],
       "status": "draft-ai"
     },
     {
@@ -233,16 +388,34 @@
       "passageId": "mp-bb-017",
       "topic": "Interpreting force data across three preparations",
       "difficulty": 2,
-      "tags": ["cc-3b", "data-interpretation", "muscle-physiology"],
+      "tags": [
+        "cc-3b",
+        "data-interpretation",
+        "muscle-physiology"
+      ],
       "lead": "Which conclusion about cardiac muscle is best supported by Table 1?",
       "choices": [
-        {"id": "A", "text": "Force depends on Ca2+ entry through L-type channels but not on MLCK activity."},
-        {"id": "B", "text": "Force depends on MLCK activity but not on Ca2+ entry through L-type channels."},
-        {"id": "C", "text": "Force depends on neither Ca2+ entry nor MLCK activity."},
-        {"id": "D", "text": "Force depends on Ca2+ entry and on MLCK activity to a similar degree."}
+        {
+          "id": "A",
+          "text": "Force depends on Ca2+ entry through L-type channels but not on MLCK activity."
+        },
+        {
+          "id": "B",
+          "text": "Force depends on MLCK activity but not on Ca2+ entry through L-type channels."
+        },
+        {
+          "id": "C",
+          "text": "Force depends on neither Ca2+ entry nor MLCK activity."
+        },
+        {
+          "id": "D",
+          "text": "Force depends on Ca2+ entry and on MLCK activity to a similar degree."
+        }
       ],
       "answer": "A",
-      "ref": [3],
+      "ref": [
+        3
+      ],
       "explanation": {
         "summary": "Tests reading a three-by-three table and attaching each column to the mechanism it probes.",
         "correct": "In the cardiac row, removing extracellular Ca2+ reduced force to 4 percent of baseline and Compound D reduced it to 8 percent, so both manipulations that remove L-type Ca2+ entry nearly abolish force. Compound M left force at 98 percent, a change smaller than the solvent alone produced, so MLCK activity is not required. Cardiac force therefore depends on Ca2+ entry but not on MLCK.",
@@ -265,7 +438,9 @@
           "meaning": "Each column of a drug table names what has been removed, and each row names the tissue. To interpret a cell, state the removal and the tissue together: in cardiac muscle, remove Ca2+ entry and force disappears; remove MLCK and nothing happens."
         }
       },
-      "refs": ["Reading intervention tables: normalization, vehicle controls and converging manipulations"],
+      "refs": [
+        "Reading intervention tables: normalization, vehicle controls and converging manipulations"
+      ],
       "status": "draft-ai"
     },
     {
@@ -276,16 +451,35 @@
       "passageId": "mp-bb-017",
       "topic": "Why cardiac muscle cannot be tetanized",
       "difficulty": 3,
-      "tags": ["cc-3b", "cardiac-physiology", "refractory-period"],
+      "tags": [
+        "cc-3b",
+        "cardiac-physiology",
+        "refractory-period"
+      ],
       "lead": "The absence of force summation in cardiac trabeculae is best explained by which property of the ventricular action potential?",
       "choices": [
-        {"id": "A", "text": "Its upstroke is carried by Ca2+ rather than Na+, so conduction is slow."},
-        {"id": "B", "text": "Its resting potential is set by a large inward rectifier K+ current."},
-        {"id": "C", "text": "Its repolarization is produced by voltage-gated Na+ channel activation."},
-        {"id": "D", "text": "Its long plateau holds Na+ channels inactivated for nearly the whole twitch."}
+        {
+          "id": "A",
+          "text": "Its upstroke is carried by Ca2+ rather than Na+, so conduction is slow."
+        },
+        {
+          "id": "B",
+          "text": "Its resting potential is set by a large inward rectifier K+ current."
+        },
+        {
+          "id": "C",
+          "text": "Its repolarization is produced by voltage-gated Na+ channel activation."
+        },
+        {
+          "id": "D",
+          "text": "Its long plateau holds Na+ channels inactivated for nearly the whole twitch."
+        }
       ],
       "answer": "D",
-      "ref": [1, 4],
+      "ref": [
+        1,
+        4
+      ],
       "explanation": {
         "summary": "Tests the link between action potential duration, refractoriness and the impossibility of cardiac tetanus.",
         "correct": "Summation requires a second stimulus to produce a second twitch before the first has relaxed. In ventricular muscle the L-type Ca2+ current sustains a plateau that holds the membrane depolarized for 200 to 300 ms, so voltage-gated Na+ channels remain inactivated and the cell is absolutely refractory for almost the entire duration of the twitch. By the time a second action potential can be fired, the first contraction has already relaxed, so force cannot add. Skeletal muscle, whose action potential lasts only a few milliseconds, is refractory for a tiny fraction of its twitch and summates readily above 10 Hz.",
@@ -309,7 +503,9 @@
           "meaning": "The cardiac plateau makes the refractory period nearly as long as the twitch, so a second stimulus cannot arrive in time to summate. The absence of tetanus is protective: it guarantees a relaxation phase in which the ventricle can fill."
         }
       },
-      "refs": ["Cardiac electrophysiology: plateau, refractory period and the absence of tetanus"],
+      "refs": [
+        "Cardiac electrophysiology: plateau, refractory period and the absence of tetanus"
+      ],
       "status": "draft-ai"
     },
     {
@@ -320,16 +516,35 @@
       "passageId": "mp-bb-017",
       "topic": "Testing the specificity of a channel blocker",
       "difficulty": 2,
-      "tags": ["cc-3b", "experimental-design", "pharmacology"],
+      "tags": [
+        "cc-3b",
+        "experimental-design",
+        "pharmacology"
+      ],
       "lead": "Which additional experiment would best show that Compound D abolishes cardiac force by blocking Ca2+ entry rather than by damaging the contractile machinery itself?",
       "choices": [
-        {"id": "A", "text": "In the presence of Compound D, release SR Ca2+ with caffeine and show that force still develops."},
-        {"id": "B", "text": "Repeat the Compound D exposure in Ca2+-free solution and show that force is again near zero."},
-        {"id": "C", "text": "Apply Compound D to soleus strips and show that force is unchanged."},
-        {"id": "D", "text": "Double the concentration of Compound D and show that cardiac force falls no further."}
+        {
+          "id": "A",
+          "text": "In the presence of Compound D, release SR Ca2+ with caffeine and show that force still develops."
+        },
+        {
+          "id": "B",
+          "text": "Repeat the Compound D exposure in Ca2+-free solution and show that force is again near zero."
+        },
+        {
+          "id": "C",
+          "text": "Apply Compound D to soleus strips and show that force is unchanged."
+        },
+        {
+          "id": "D",
+          "text": "Double the concentration of Compound D and show that cardiac force falls no further."
+        }
       ],
       "answer": "A",
-      "ref": [2, 3],
+      "ref": [
+        2,
+        3
+      ],
       "explanation": {
         "summary": "Tests the design logic of separating an upstream block from downstream damage by bypassing the proposed target.",
         "correct": "If Compound D acts only at the L-type channel, everything downstream of Ca2+ entry should still work. Caffeine opens RyR2 directly and releases SR Ca2+ without needing the channel, so a preparation that still contracts to caffeine in the presence of the drug has intact SR stores, intact myofilaments and intact Ca2+ sensitivity. A loss of caffeine-evoked force, by contrast, would point to depleted stores or damaged contractile proteins. Bypassing the proposed target is the cleanest way to localize a drug's effect.",
@@ -352,7 +567,9 @@
           "meaning": "When a drug abolishes a response, ask whether the machinery below the proposed target still works. Trigger the pathway downstream of the block: if force still appears, the drug acted at the target; if it does not, something downstream is broken."
         }
       },
-      "refs": ["Experimental design: specificity, vehicle controls and bypass controls in pharmacology"],
+      "refs": [
+        "Experimental design: specificity, vehicle controls and bypass controls in pharmacology"
+      ],
       "status": "draft-ai"
     },
     {
@@ -363,19 +580,37 @@
       "passageId": "mp-bb-018",
       "topic": "PCR: role of a thermostable polymerase",
       "difficulty": 1,
-      "tags": ["cc-1b", "pcr", "biotechnology"],
+      "tags": [
+        "cc-1b",
+        "pcr",
+        "biotechnology"
+      ],
       "lead": "The property of the polymerase that makes it unnecessary to add fresh enzyme after each denaturation step is its:",
       "choices": [
-        {"id": "A", "text": "lack of 5' to 3' polymerase activity."},
-        {"id": "B", "text": "ability to initiate synthesis without a primer."},
-        {"id": "C", "text": "resistance to denaturation at 95 deg C."},
-        {"id": "D", "text": "ability to use RNA as a template."}
+        {
+          "id": "A",
+          "text": "lack of 5' to 3' polymerase activity."
+        },
+        {
+          "id": "B",
+          "text": "ability to initiate synthesis without a primer."
+        },
+        {
+          "id": "C",
+          "text": "resistance to denaturation at 95 °C."
+        },
+        {
+          "id": "D",
+          "text": "ability to use RNA as a template."
+        }
       ],
       "answer": "C",
-      "ref": [2],
+      "ref": [
+        2
+      ],
       "explanation": {
         "summary": "Checks the basic reason PCR can be automated with a single addition of reagents.",
-        "correct": "Paragraph 2 states that the polymerase survives the 95 deg C denaturation step, so all reagents are added once and the cycle is simply repeated. A thermostable polymerase, isolated from thermophilic bacteria, keeps its fold and its activity at temperatures that would irreversibly denature a mesophilic enzyme, which is exactly what allows roughly 30 cycles of strand separation and extension in one sealed tube.",
+        "correct": "Paragraph 2 states that the polymerase survives the 95 °C denaturation step, so all reagents are added once and the cycle is simply repeated. A thermostable polymerase, isolated from thermophilic bacteria, keeps its fold and its activity at temperatures that would irreversibly denature a mesophilic enzyme, which is exactly what allows roughly 30 cycles of strand separation and extension in one sealed tube.",
         "distractors": {
           "A": "A DNA polymerase must have 5' to 3' polymerase activity to extend a primer at all; losing it would stop the reaction entirely.",
           "B": "No DNA polymerase can initiate synthesis without a primer, which is precisely why PCR requires two designed oligonucleotide primers.",
@@ -383,7 +618,7 @@
         },
         "pearl": "PCR is automatable because the enzyme, not the operator, tolerates the heat.",
         "highYield": [
-          "PCR cycle: denature near 95 deg C, anneal primers near 55 to 65 deg C, extend near 72 deg C.",
+          "PCR cycle: denature near 95 °C, anneal primers near 55 to 65 °C, extend near 72 °C.",
           "Primers define the ends of the product and must point toward each other with their 3' ends facing inward.",
           "Product amount roughly doubles per cycle, so n cycles give about 2^n copies.",
           "A proofreading (3' to 5' exonuclease) polymerase is chosen when sequence accuracy matters, such as before cloning or sequencing.",
@@ -394,13 +629,15 @@
           "source": "original",
           "text": "DAE",
           "meaning": [
-            "Denature the double helix near 95 deg C",
+            "Denature the double helix near 95 °C",
             "Anneal the two primers to their complementary sites",
-            "Extend from each primer's 3' end at about 72 deg C"
+            "Extend from each primer's 3' end at about 72 °C"
           ]
         }
       },
-      "refs": ["PCR: thermostable polymerases, primer design and cycle structure"],
+      "refs": [
+        "PCR: thermostable polymerases, primer design and cycle structure"
+      ],
       "status": "draft-ai"
     },
     {
@@ -411,16 +648,35 @@
       "passageId": "mp-bb-018",
       "topic": "In-frame indels do not produce knockouts",
       "difficulty": 2,
-      "tags": ["cc-1b", "crispr", "reading-frame"],
+      "tags": [
+        "cc-1b",
+        "crispr",
+        "reading-frame"
+      ],
       "lead": "Clone 2 is unsuitable as a TMX4 knockout primarily because its edit:",
       "choices": [
-        {"id": "A", "text": "adds a whole codon, leaving the downstream reading frame intact."},
-        {"id": "B", "text": "lies too far from the protospacer-adjacent motif to disrupt the gene."},
-        {"id": "C", "text": "affects only one of the two alleles."},
-        {"id": "D", "text": "destroys the epitope recognized by the C-terminal antibody."}
+        {
+          "id": "A",
+          "text": "adds a whole codon, leaving the downstream reading frame intact."
+        },
+        {
+          "id": "B",
+          "text": "lies too far from the protospacer-adjacent motif to disrupt the gene."
+        },
+        {
+          "id": "C",
+          "text": "affects only one of the two alleles."
+        },
+        {
+          "id": "D",
+          "text": "destroys the epitope recognized by the C-terminal antibody."
+        }
       ],
       "answer": "A",
-      "ref": [1, 5],
+      "ref": [
+        1,
+        5
+      ],
       "explanation": {
         "summary": "Tests why only indels that are not multiples of three reliably abolish a protein.",
         "correct": "Clone 2 carries a 3-base-pair insertion on both alleles, and 3 is a multiple of the 3-nucleotide codon length. The ribosome therefore reads one extra amino acid and then continues in the original frame, so no premature stop codon is created. The Western blot confirms this: a full-length 62-kDa band is still detected by both the N-terminal and the C-terminal antibody. Only frameshifting indels, or deletions that remove essential sequence, reliably eliminate the protein.",
@@ -444,7 +700,9 @@
           "meaning": "Count the indel. If its length divides by three, the reading frame survives and you get a protein one residue longer or shorter. If it does not divide by three, every codon downstream is misread and a premature stop usually follows."
         }
       },
-      "refs": ["Gene editing: reading frame, frameshifts and validating a knockout clone"],
+      "refs": [
+        "Gene editing: reading frame, frameshifts and validating a knockout clone"
+      ],
       "status": "draft-ai"
     },
     {
@@ -455,16 +713,36 @@
       "passageId": "mp-bb-018",
       "topic": "Interpreting epitope-specific Western blot bands",
       "difficulty": 3,
-      "tags": ["cc-1b", "western-blot", "data-interpretation"],
+      "tags": [
+        "cc-1b",
+        "western-blot",
+        "data-interpretation"
+      ],
       "lead": "Which statement best accounts for the clone 1 Western blot results in Table 1?",
       "choices": [
-        {"id": "A", "text": "The 24-kDa species is a degradation product, because equal loading was not achieved."},
-        {"id": "B", "text": "The C-terminal antibody failed in every lane, so no conclusion can be drawn."},
-        {"id": "C", "text": "Both alleles produce full-length protein that migrates anomalously on the gel."},
-        {"id": "D", "text": "A frameshift created a premature stop, so only the N-terminal portion is translated."}
+        {
+          "id": "A",
+          "text": "The 24-kDa species is a degradation product, because equal loading was not achieved."
+        },
+        {
+          "id": "B",
+          "text": "The C-terminal antibody failed in every lane, so no conclusion can be drawn."
+        },
+        {
+          "id": "C",
+          "text": "Both alleles produce full-length protein that migrates anomalously on the gel."
+        },
+        {
+          "id": "D",
+          "text": "A frameshift created a premature stop, so only the N-terminal portion is translated."
+        }
       ],
       "answer": "D",
-      "ref": [1, 3, 5],
+      "ref": [
+        1,
+        3,
+        5
+      ],
       "explanation": {
         "summary": "Tests using two epitope-specific antibodies to locate where a truncated protein ends.",
         "correct": "Clone 1 has a 4-base-pair deletion on both alleles, which shifts the reading frame and typically produces a premature stop codon. Translation therefore stops early, giving a shortened polypeptide that still contains the extreme N-terminus but not the C-terminus. That is exactly the pattern observed: a 24-kDa band with the N-terminal antibody and no band at all with the C-terminal antibody. A truncated protein, not a full-length one, is present.",
@@ -492,7 +770,9 @@
           ]
         }
       },
-      "refs": ["Blotting methods: Western blot interpretation, epitope mapping and loading controls"],
+      "refs": [
+        "Blotting methods: Western blot interpretation, epitope mapping and loading controls"
+      ],
       "status": "draft-ai"
     },
     {
@@ -503,16 +783,34 @@
       "passageId": "mp-bb-018",
       "topic": "Southern blot probe design",
       "difficulty": 2,
-      "tags": ["cc-1b", "southern-blot", "biotechnology"],
+      "tags": [
+        "cc-1b",
+        "southern-blot",
+        "biotechnology"
+      ],
       "lead": "For the Southern blot screen described in paragraph 4, the probe must be complementary to a sequence that is:",
       "choices": [
-        {"id": "A", "text": "within exon 2 of TMX4, close to the Cas9 cut site."},
-        {"id": "B", "text": "in the plasmid backbone and absent from the normal human genome."},
-        {"id": "C", "text": "in the mature TMX4 messenger RNA but not in its introns."},
-        {"id": "D", "text": "within the recognition site of the restriction enzyme used for the digest."}
+        {
+          "id": "A",
+          "text": "within exon 2 of TMX4, close to the Cas9 cut site."
+        },
+        {
+          "id": "B",
+          "text": "in the plasmid backbone and absent from the normal human genome."
+        },
+        {
+          "id": "C",
+          "text": "in the mature TMX4 messenger RNA but not in its introns."
+        },
+        {
+          "id": "D",
+          "text": "within the recognition site of the restriction enzyme used for the digest."
+        }
       ],
       "answer": "B",
-      "ref": [4],
+      "ref": [
+        4
+      ],
       "explanation": {
         "summary": "Tests what a hybridization probe must recognize for a given screening question.",
         "correct": "The screen asks a single question: has plasmid DNA integrated into the genome? A probe complementary to plasmid backbone sequence that does not occur in the human genome hybridizes only if plasmid DNA is present, which is why paragraph 4 says a clone free of integrated plasmid gives no band at all. If the probe matched a normal genomic sequence, every clone, edited or not, would give a band and the screen would answer nothing.",
@@ -536,7 +834,9 @@
           "meaning": "A hybridization probe should be complementary to the sequence whose presence you are testing for, and to nothing that is present in a normal sample. If the probe can bind normal DNA, every lane lights up and the blot cannot answer the question."
         }
       },
-      "refs": ["Southern blotting: restriction digestion, transfer, probe design and stringency"],
+      "refs": [
+        "Southern blotting: restriction digestion, transfer, probe design and stringency"
+      ],
       "status": "draft-ai"
     },
     {
@@ -547,16 +847,35 @@
       "passageId": "mp-bb-018",
       "topic": "Controls for off-target editing effects",
       "difficulty": 2,
-      "tags": ["cc-1b", "experimental-design", "crispr"],
+      "tags": [
+        "cc-1b",
+        "experimental-design",
+        "crispr"
+      ],
       "lead": "The team later reports that knockout clones grow slowly. Which control best addresses the possibility that this is due to editing itself rather than to loss of TMX4?",
       "choices": [
-        {"id": "A", "text": "Comparing growth of clone 1 with growth of the parental line."},
-        {"id": "B", "text": "Repeating the growth measurements in three independent experiments."},
-        {"id": "C", "text": "Comparing growth with clones made using a non-targeting guide RNA."},
-        {"id": "D", "text": "Measuring TMX4 protein in every clone with both antibodies."}
+        {
+          "id": "A",
+          "text": "Comparing growth of clone 1 with growth of the parental line."
+        },
+        {
+          "id": "B",
+          "text": "Repeating the growth measurements in three independent experiments."
+        },
+        {
+          "id": "C",
+          "text": "Comparing growth with clones made using a non-targeting guide RNA."
+        },
+        {
+          "id": "D",
+          "text": "Measuring TMX4 protein in every clone with both antibodies."
+        }
       ],
       "answer": "C",
-      "ref": [1, 2],
+      "ref": [
+        1,
+        2
+      ],
       "explanation": {
         "summary": "Tests choosing a control that isolates the variable of interest from the procedure used to manipulate it.",
         "correct": "Clones that went through Cas9 delivery, single-cell isolation and clonal expansion with a non-targeting guide RNA experience every part of the procedure except cutting at TMX4. If those clones also grow slowly, the slow growth belongs to the procedure, such as the stress of clonal expansion or off-target activity of the nuclease. If they grow normally while the TMX4 clones do not, the difference can be attributed to loss of the gene. A further confirmation would be rescue of growth by re-expressing TMX4.",
@@ -580,7 +899,9 @@
           "meaning": "A control group should take the identical experimental journey (delivery, selection, cloning, handling) and differ only in the end point you are studying. A non-targeting guide takes the whole CRISPR journey without cutting the gene of interest."
         }
       },
-      "refs": ["Experimental design in gene editing: non-targeting controls, clonal variation and rescue"],
+      "refs": [
+        "Experimental design in gene editing: non-targeting controls, clonal variation and rescue"
+      ],
       "status": "draft-ai"
     },
     {
@@ -591,16 +912,34 @@
       "passageId": "mp-bb-019",
       "topic": "Reading titer and affinity data after a boost",
       "difficulty": 2,
-      "tags": ["cc-3b", "immunology", "data-interpretation"],
+      "tags": [
+        "cc-3b",
+        "immunology",
+        "data-interpretation"
+      ],
       "lead": "Which conclusion is best supported by the conjugate rows of Table 1?",
       "choices": [
-        {"id": "A", "text": "The boost increased IgG titer and increased IgG affinity."},
-        {"id": "B", "text": "The boost increased IgG titer but decreased IgG affinity."},
-        {"id": "C", "text": "The boost increased IgM titer more than IgG titer."},
-        {"id": "D", "text": "The boost changed titer without changing affinity."}
+        {
+          "id": "A",
+          "text": "The boost increased IgG titer and increased IgG affinity."
+        },
+        {
+          "id": "B",
+          "text": "The boost increased IgG titer but decreased IgG affinity."
+        },
+        {
+          "id": "C",
+          "text": "The boost increased IgM titer more than IgG titer."
+        },
+        {
+          "id": "D",
+          "text": "The boost changed titer without changing affinity."
+        }
       ],
       "answer": "A",
-      "ref": [2],
+      "ref": [
+        2
+      ],
       "explanation": {
         "summary": "Tests reading antibody titers alongside a dissociation constant, where a smaller number means tighter binding.",
         "correct": "Between day 28 and day 35, the week spanning the boost, IgG titer rose from 1:2,560 to 1:40,960, a 16-fold increase. Over the same interval the mean Kd fell from 40 nM to 4 nM. Kd is the concentration of antigen at which half the binding sites are occupied, so a smaller Kd means tighter binding: affinity rose tenfold. The boost therefore increased both the quantity and the quality of IgG. IgM, by contrast, moved only from 1:160 to 1:320.",
@@ -628,7 +967,9 @@
           ]
         }
       },
-      "refs": ["Immunology: primary versus secondary antibody responses and the meaning of Kd"],
+      "refs": [
+        "Immunology: primary versus secondary antibody responses and the meaning of Kd"
+      ],
       "status": "draft-ai"
     },
     {
@@ -639,16 +980,35 @@
       "passageId": "mp-bb-019",
       "topic": "Why conjugation to a carrier protein enables class switching",
       "difficulty": 2,
-      "tags": ["cc-3b", "immunology", "t-cell-help"],
+      "tags": [
+        "cc-3b",
+        "immunology",
+        "t-cell-help"
+      ],
       "lead": "The failure of the unlinked polysaccharide group to produce IgG is best explained by the absence of:",
       "choices": [
-        {"id": "A", "text": "complement activation on the bacterial surface."},
-        {"id": "B", "text": "B cell receptor cross-linking by repeating epitopes."},
-        {"id": "C", "text": "polysaccharide uptake by B cells."},
-        {"id": "D", "text": "peptide presentation on MHC class II to a helper T cell."}
+        {
+          "id": "A",
+          "text": "complement activation on the bacterial surface."
+        },
+        {
+          "id": "B",
+          "text": "B cell receptor cross-linking by repeating epitopes."
+        },
+        {
+          "id": "C",
+          "text": "polysaccharide uptake by B cells."
+        },
+        {
+          "id": "D",
+          "text": "peptide presentation on MHC class II to a helper T cell."
+        }
       ],
       "answer": "D",
-      "ref": [1, 2],
+      "ref": [
+        1,
+        2
+      ],
       "explanation": {
         "summary": "Tests the mechanism by which protein conjugation converts a T-independent antigen into a T-dependent one.",
         "correct": "Paragraph 1 states that class switching requires help from a follicular helper T cell that recognizes antigen-derived peptide on MHC class II and engages CD40. MHC class II presents peptides, and a pure polysaccharide yields no peptide, so no helper T cell can be recruited and the response stays IgM-only with unchanged affinity (Kd about 400 nM at both time points, no detectable IgG). Covalently linking the polysaccharide to a carrier protein means that a B cell specific for the sugar internalizes the whole conjugate and presents carrier peptides, recruiting help and enabling switching, affinity maturation and memory.",
@@ -672,7 +1032,9 @@
           "meaning": "MHC class II can only display peptides. A pure sugar antigen therefore cannot recruit a helper T cell, and without help there is no class switching, no affinity maturation and no durable memory. Conjugating the sugar to a protein supplies the missing peptide."
         }
       },
-      "refs": ["Immunology: T-dependent versus T-independent antigens and conjugate vaccines"],
+      "refs": [
+        "Immunology: T-dependent versus T-independent antigens and conjugate vaccines"
+      ],
       "status": "draft-ai"
     },
     {
@@ -683,16 +1045,34 @@
       "passageId": "mp-bb-019",
       "topic": "Antibody structure and antigen specificity",
       "difficulty": 1,
-      "tags": ["cc-3b", "antibody-structure", "immunology"],
+      "tags": [
+        "cc-3b",
+        "antibody-structure",
+        "immunology"
+      ],
       "lead": "The antigen-binding specificity of an antibody is determined by the:",
       "choices": [
-        {"id": "A", "text": "constant region of the heavy chain alone."},
-        {"id": "B", "text": "variable domains of a heavy and a light chain."},
-        {"id": "C", "text": "disulfide bonds linking the two heavy chains."},
-        {"id": "D", "text": "carbohydrate attached to the Fc region."}
+        {
+          "id": "A",
+          "text": "constant region of the heavy chain alone."
+        },
+        {
+          "id": "B",
+          "text": "variable domains of a heavy and a light chain."
+        },
+        {
+          "id": "C",
+          "text": "disulfide bonds linking the two heavy chains."
+        },
+        {
+          "id": "D",
+          "text": "carbohydrate attached to the Fc region."
+        }
       ],
       "answer": "B",
-      "ref": [1],
+      "ref": [
+        1
+      ],
       "explanation": {
         "summary": "Checks the mapping of antibody structure onto specificity versus effector function.",
         "correct": "Paragraph 1 states that the two antigen-binding sites are formed where the variable domains of a heavy and a light chain meet. Each binding site, at the tip of an Fab arm, is built from the hypervariable loops of both chains, which is why pairing different heavy and light variable regions generates an enormous repertoire. The heavy-chain constant region, by contrast, sets the isotype and the effector functions.",
@@ -716,7 +1096,9 @@
           "meaning": "The Fab arms, built from paired heavy and light variable domains, find and grip the antigen. The Fc stem, built from heavy-chain constant domains, recruits the effectors that fight it: complement, phagocyte Fc receptors and natural killer cells."
         }
       },
-      "refs": ["Antibody structure: Fab and Fc, variable and constant regions, isotypes"],
+      "refs": [
+        "Antibody structure: Fab and Fc, variable and constant regions, isotypes"
+      ],
       "status": "draft-ai"
     },
     {
@@ -727,16 +1109,35 @@
       "passageId": "mp-bb-019",
       "topic": "Mechanism of affinity maturation",
       "difficulty": 3,
-      "tags": ["cc-3b", "germinal-center", "affinity-maturation"],
+      "tags": [
+        "cc-3b",
+        "germinal-center",
+        "affinity-maturation"
+      ],
       "lead": "The fall in mean Kd from 300 nM to 4 nM in the conjugate group is most directly produced by:",
       "choices": [
-        {"id": "A", "text": "recombination of new variable, diversity and joining segments in mature B cells."},
-        {"id": "B", "text": "replacement of IgM pentamers by IgG monomers, which bind more tightly per molecule."},
-        {"id": "C", "text": "point mutation of variable region genes followed by selection of the tightest binders."},
-        {"id": "D", "text": "an increase in the number of plasma cells secreting the original antibody."}
+        {
+          "id": "A",
+          "text": "recombination of new variable, diversity and joining segments in mature B cells."
+        },
+        {
+          "id": "B",
+          "text": "replacement of IgM pentamers by IgG monomers, which bind more tightly per molecule."
+        },
+        {
+          "id": "C",
+          "text": "point mutation of variable region genes followed by selection of the tightest binders."
+        },
+        {
+          "id": "D",
+          "text": "an increase in the number of plasma cells secreting the original antibody."
+        }
       ],
       "answer": "C",
-      "ref": [1, 4],
+      "ref": [
+        1,
+        4
+      ],
       "explanation": {
         "summary": "Tests the distinction between repertoire generation, class switching and affinity maturation.",
         "correct": "Paragraph 1 states that in the germinal center a B cell accumulates point mutations in its variable region genes and that cells whose mutated receptors bind antigen most tightly are selected to survive. That cycle of somatic hypermutation and antigen-driven selection, repeated over weeks, raises the average affinity of the secreted antibody, which appears in Table 1 as a 75-fold fall in Kd. Paragraph 4 supports this by finding mutated variable regions in the memory cells of conjugate-primed mice.",
@@ -760,7 +1161,9 @@
           "meaning": "V(D)J recombination in the bone marrow builds the raw repertoire before any antigen is seen. The germinal center then polishes a chosen receptor by somatic hypermutation and selection, which is what lowers Kd over weeks."
         }
       },
-      "refs": ["Germinal center biology: somatic hypermutation, selection and class switching"],
+      "refs": [
+        "Germinal center biology: somatic hypermutation, selection and class switching"
+      ],
       "status": "draft-ai"
     },
     {
@@ -771,16 +1174,35 @@
       "passageId": "mp-bb-019",
       "topic": "Predicting a recall response one year after priming",
       "difficulty": 2,
-      "tags": ["cc-3b", "immunologic-memory", "vaccines"],
+      "tags": [
+        "cc-3b",
+        "immunologic-memory",
+        "vaccines"
+      ],
       "lead": "Compared with the day 35 conjugate results, the group boosted one year after priming would most likely show:",
       "choices": [
-        {"id": "A", "text": "a predominantly IgM response, because the primary response must restart."},
-        {"id": "B", "text": "no antibody response, because circulating antibody has decayed."},
-        {"id": "C", "text": "a slow IgG response with Kd near 300 nM."},
-        {"id": "D", "text": "a rapid IgG response with Kd of about 4 nM or lower."}
+        {
+          "id": "A",
+          "text": "a predominantly IgM response, because the primary response must restart."
+        },
+        {
+          "id": "B",
+          "text": "no antibody response, because circulating antibody has decayed."
+        },
+        {
+          "id": "C",
+          "text": "a slow IgG response with Kd near 300 nM."
+        },
+        {
+          "id": "D",
+          "text": "a rapid IgG response with Kd of about 4 nM or lower."
+        }
       ],
       "answer": "D",
-      "ref": [1, 4],
+      "ref": [
+        1,
+        4
+      ],
       "explanation": {
         "summary": "Tests the prediction that immunologic memory, not circulating antibody, determines the recall response.",
         "correct": "Paragraph 4 reports that spleens from conjugate-primed mice still contained antigen-binding B cells with class-switched surface immunoglobulin and mutated variable regions six months after priming. Memory B cells of this kind persist and respond to re-exposure faster and at lower antigen doses than naive cells, and because their receptors are already switched and mutated, the antibody they produce is IgG of at least the affinity reached earlier. The expected result is a rapid, high-titer IgG response with a Kd of about 4 nM or lower.",
@@ -804,7 +1226,9 @@
           "meaning": "A falling antibody titer does not mean protection is gone. Switched, mutated memory B cells persist for years, so a later boost produces IgG faster, in greater amount and at equal or higher affinity than the primary response did."
         }
       },
-      "refs": ["Immunologic memory: secondary responses, memory B cells and booster strategy"],
+      "refs": [
+        "Immunologic memory: secondary responses, memory B cells and booster strategy"
+      ],
       "status": "draft-ai"
     },
     {
@@ -815,16 +1239,35 @@
       "passageId": "mp-bb-020",
       "topic": "Recurrence risk in an imprinted pedigree",
       "difficulty": 2,
-      "tags": ["cc-1c", "imprinting", "pedigree-analysis"],
+      "tags": [
+        "cc-1c",
+        "imprinting",
+        "pedigree-analysis"
+      ],
       "lead": "A clinically unaffected man in generation III is found to carry the TGN1 nonsense variant. The probability that any one of his children will have condition T is:",
       "choices": [
-        {"id": "A", "text": "0 percent."},
-        {"id": "B", "text": "25 percent."},
-        {"id": "C", "text": "50 percent."},
-        {"id": "D", "text": "100 percent."}
+        {
+          "id": "A",
+          "text": "0 percent."
+        },
+        {
+          "id": "B",
+          "text": "25 percent."
+        },
+        {
+          "id": "C",
+          "text": "50 percent."
+        },
+        {
+          "id": "D",
+          "text": "100 percent."
+        }
       ],
       "answer": "C",
-      "ref": [1, 2],
+      "ref": [
+        1,
+        2
+      ],
       "explanation": {
         "summary": "Tests combining Mendelian transmission probability with the parent-of-origin rule for an imprinted gene.",
         "correct": "Two steps are needed. First, transmission: the man is heterozygous, so each child has a 1 in 2 chance of inheriting the variant allele. Second, expression: paragraph 1 states that the imprint is re-established in the gametes according to the sex of the person making them, so an allele passing through a father arrives in the child unmethylated and is expressed. Any child who inherits the variant from him therefore expresses the nonsense allele and is affected. The risk is 0.5 times 1, or 50 percent. His own lack of symptoms reflects only that he received the allele from his mother, on the silenced copy.",
@@ -848,7 +1291,9 @@
           "meaning": "Work an imprinted pedigree in two steps. Step one is ordinary Mendelian genetics: what is the chance of inheriting the allele? Step two is the imprint: does an allele arriving from this parent's sex get expressed or silenced? Multiply the two."
         }
       },
-      "refs": ["Genomic imprinting: parent-of-origin inheritance and recurrence risk"],
+      "refs": [
+        "Genomic imprinting: parent-of-origin inheritance and recurrence risk"
+      ],
       "status": "draft-ai"
     },
     {
@@ -859,16 +1304,34 @@
       "passageId": "mp-bb-020",
       "topic": "How DNA methylation silences transcription",
       "difficulty": 2,
-      "tags": ["cc-1b", "dna-methylation", "epigenetics"],
+      "tags": [
+        "cc-1b",
+        "dna-methylation",
+        "epigenetics"
+      ],
       "lead": "Methylation of cytosines in the TGN1 differentially methylated region reduces transcription most directly by:",
       "choices": [
-        {"id": "A", "text": "introducing point mutations that create premature stop codons."},
-        {"id": "B", "text": "recruiting methyl-CpG-binding proteins that bring in histone deacetylases."},
-        {"id": "C", "text": "preventing DNA polymerase from replicating the locus during S phase."},
-        {"id": "D", "text": "blocking splicing of the primary transcript at the affected exon."}
+        {
+          "id": "A",
+          "text": "introducing point mutations that create premature stop codons."
+        },
+        {
+          "id": "B",
+          "text": "recruiting methyl-CpG-binding proteins that bring in histone deacetylases."
+        },
+        {
+          "id": "C",
+          "text": "preventing DNA polymerase from replicating the locus during S phase."
+        },
+        {
+          "id": "D",
+          "text": "blocking splicing of the primary transcript at the affected exon."
+        }
       ],
       "answer": "B",
-      "ref": [5],
+      "ref": [
+        5
+      ],
       "explanation": {
         "summary": "Tests the mechanistic chain from a methyl mark to closed chromatin and reduced transcription.",
         "correct": "Paragraph 5 states the pathway explicitly: methylated cytosine in a CpG island recruits methyl-CpG-binding proteins, which bring in histone deacetylases and other repressive complexes, so the local chromatin becomes compact and inaccessible to the transcription machinery. Deacetylation restores the positive charge on histone lysines, tightening their grip on the negatively charged DNA backbone and excluding transcription factors and RNA polymerase II.",
@@ -896,7 +1359,9 @@
           ]
         }
       },
-      "refs": ["Epigenetics: CpG methylation, methyl-binding proteins and chromatin compaction"],
+      "refs": [
+        "Epigenetics: CpG methylation, methyl-binding proteins and chromatin compaction"
+      ],
       "status": "draft-ai"
     },
     {
@@ -907,16 +1372,36 @@
       "passageId": "mp-bb-020",
       "topic": "Interpreting methylation and allele-specific expression data",
       "difficulty": 3,
-      "tags": ["cc-1b", "data-interpretation", "imprinting"],
+      "tags": [
+        "cc-1b",
+        "data-interpretation",
+        "imprinting"
+      ],
       "lead": "The Table 1 findings for patient U are best explained by:",
       "choices": [
-        {"id": "A", "text": "a nonsense variant in TGN1 on the paternally inherited allele."},
-        {"id": "B", "text": "complete loss of methylation across the differentially methylated region."},
-        {"id": "C", "text": "failure of the bisulfite reagent to deaminate unmethylated cytosine."},
-        {"id": "D", "text": "both copies carrying a maternal-type mark, so neither is expressed."}
+        {
+          "id": "A",
+          "text": "a nonsense variant in TGN1 on the paternally inherited allele."
+        },
+        {
+          "id": "B",
+          "text": "complete loss of methylation across the differentially methylated region."
+        },
+        {
+          "id": "C",
+          "text": "failure of the bisulfite reagent to deaminate unmethylated cytosine."
+        },
+        {
+          "id": "D",
+          "text": "both copies carrying a maternal-type mark, so neither is expressed."
+        }
       ],
       "answer": "D",
-      "ref": [1, 3, 4],
+      "ref": [
+        1,
+        3,
+        4
+      ],
       "explanation": {
         "summary": "Tests using methylation percentage and allele-specific expression together to infer an imprinting defect.",
         "correct": "In unaffected tissues the region is about 48 percent methylated, the value expected when exactly one of two copies carries the mark, and 96 to 99 percent of transcripts come from the paternal allele. Patient U instead shows 95 percent methylation, close to the value seen in the oocyte, and only 2 percent of transcripts from the paternal allele. Both copies therefore carry the maternal-type mark, so both are silenced and essentially no TGN1 is made. This explains classic condition T despite a normal coding sequence, and would arise from an imprinting-center defect or maternal uniparental disomy.",
@@ -940,7 +1425,9 @@
           "meaning": "At an imprinted differentially methylated region, a normal somatic sample is about half methylated, because one of the two copies carries the mark. A result near zero or near one hundred percent means the two copies are no longer different, which is the signature of an imprinting defect or uniparental disomy."
         }
       },
-      "refs": ["Imprinting disorders: bisulfite methylation assays, uniparental disomy and imprinting-center defects"],
+      "refs": [
+        "Imprinting disorders: bisulfite methylation assays, uniparental disomy and imprinting-center defects"
+      ],
       "status": "draft-ai"
     },
     {
@@ -951,16 +1438,34 @@
       "passageId": "mp-bb-020",
       "topic": "Reading a bisulfite sequencing result",
       "difficulty": 2,
-      "tags": ["cc-1b", "bisulfite-sequencing", "methods"],
+      "tags": [
+        "cc-1b",
+        "bisulfite-sequencing",
+        "methods"
+      ],
       "lead": "A CpG cytosine within the region is methylated on one DNA molecule and unmethylated on another. After bisulfite treatment and sequencing, these two molecules read, respectively, as:",
       "choices": [
-        {"id": "A", "text": "cytosine and thymine."},
-        {"id": "B", "text": "thymine and cytosine."},
-        {"id": "C", "text": "cytosine and guanine."},
-        {"id": "D", "text": "adenine and thymine."}
+        {
+          "id": "A",
+          "text": "cytosine and thymine."
+        },
+        {
+          "id": "B",
+          "text": "thymine and cytosine."
+        },
+        {
+          "id": "C",
+          "text": "cytosine and guanine."
+        },
+        {
+          "id": "D",
+          "text": "adenine and thymine."
+        }
       ],
       "answer": "A",
-      "ref": [3],
+      "ref": [
+        3
+      ],
       "explanation": {
         "summary": "Tests the chemistry that converts a methylation difference into a readable sequence difference.",
         "correct": "Paragraph 3 states that unmethylated cytosine is deaminated to uracil and read as thymine, whereas 5-methylcytosine resists the reagent and is still read as cytosine. The methyl group at the 5 position protects the base from deamination. So the methylated molecule reads C and the unmethylated molecule reads T, and the fraction of molecules still reading C at each CpG is the methylation percentage reported in Table 1.",
@@ -984,7 +1489,9 @@
           "meaning": "After bisulfite treatment, read every cytosine as evidence of a methyl cap: only 5-methylcytosine resists conversion. Every position that reads thymine where the reference genome has a cytosine was unmethylated."
         }
       },
-      "refs": ["Methods in epigenetics: bisulfite sequencing chemistry and interpretation"],
+      "refs": [
+        "Methods in epigenetics: bisulfite sequencing chemistry and interpretation"
+      ],
       "status": "draft-ai"
     },
     {
@@ -995,16 +1502,35 @@
       "passageId": "mp-bb-020",
       "topic": "Imprinting versus reduced penetrance",
       "difficulty": 3,
-      "tags": ["cc-1c", "pedigree-analysis", "penetrance"],
+      "tags": [
+        "cc-1c",
+        "pedigree-analysis",
+        "penetrance"
+      ],
       "lead": "Which feature of the pedigree argues most strongly for imprinting rather than for an autosomal dominant condition with reduced penetrance?",
       "choices": [
-        {"id": "A", "text": "Affected children are born to carrier fathers, never to carrier mothers."},
-        {"id": "B", "text": "Unaffected carriers appear in more than one generation of the family."},
-        {"id": "C", "text": "Both male and female family members are affected."},
-        {"id": "D", "text": "Only some of the carrier grandfather's children were affected."}
+        {
+          "id": "A",
+          "text": "Affected children are born to carrier fathers, never to carrier mothers."
+        },
+        {
+          "id": "B",
+          "text": "Unaffected carriers appear in more than one generation of the family."
+        },
+        {
+          "id": "C",
+          "text": "Both male and female family members are affected."
+        },
+        {
+          "id": "D",
+          "text": "Only some of the carrier grandfather's children were affected."
+        }
       ],
       "answer": "A",
-      "ref": [1, 2],
+      "ref": [
+        1,
+        2
+      ],
       "explanation": {
         "summary": "Tests distinguishing a parent-of-origin effect from random incomplete penetrance in a pedigree.",
         "correct": "Reduced penetrance is, by definition, indifferent to which parent transmitted the allele: carriers of either sex would be expected to have some affected children. The pedigree instead shows a strict rule, stated in paragraph 2, that no affected person had an affected mother and that the affected daughter's affected grandchildren were all born to her carrier sons, while her own carrier children were normal. A systematic dependence on the sex of the transmitting parent is the signature of imprinting, and paragraph 1 supplies the mechanism: the mark is reset in the germ line according to the sex of the person making the gametes.",
@@ -1028,7 +1554,9 @@
           "meaning": "Incomplete penetrance scatters unaffected carriers through a pedigree without regard to whose gamete carried the allele. Imprinting keeps score of the parent of origin, so disease follows transmission through one sex with near-perfect consistency."
         }
       },
-      "refs": ["Pedigree analysis: imprinting, penetrance, expressivity and anticipation"],
+      "refs": [
+        "Pedigree analysis: imprinting, penetrance, expressivity and anticipation"
+      ],
       "status": "draft-ai"
     },
     {
@@ -1038,14 +1566,30 @@
       "discipline": "knowledge",
       "topic": "Activation of pancreatic zymogens",
       "difficulty": 1,
-      "tags": ["cc-3b", "digestion", "zymogens"],
+      "tags": [
+        "cc-3b",
+        "digestion",
+        "zymogens"
+      ],
       "stem": "The exocrine pancreas secretes its proteases as inactive zymogens into the duodenum, together with bicarbonate-rich fluid that raises luminal pH. Once one zymogen is activated, it cleaves and activates the others, including chymotrypsinogen, proelastase and procarboxypeptidase.",
       "lead": "Activation of trypsinogen in the duodenal lumen is initiated most directly by:",
       "choices": [
-        {"id": "A", "text": "the low pH of gastric chyme entering the duodenum."},
-        {"id": "B", "text": "enteropeptidase on the brush border of duodenal enterocytes."},
-        {"id": "C", "text": "autocatalytic cleavage by pepsin carried over from the stomach."},
-        {"id": "D", "text": "bile acids released from the gallbladder."}
+        {
+          "id": "A",
+          "text": "the low pH of gastric chyme entering the duodenum."
+        },
+        {
+          "id": "B",
+          "text": "enteropeptidase on the brush border of duodenal enterocytes."
+        },
+        {
+          "id": "C",
+          "text": "autocatalytic cleavage by pepsin carried over from the stomach."
+        },
+        {
+          "id": "D",
+          "text": "bile acids released from the gallbladder."
+        }
       ],
       "answer": "B",
       "explanation": {
@@ -1071,7 +1615,9 @@
           "meaning": "The pancreas ships only fuel, never a flame: all its proteases leave as zymogens. The match is enteropeptidase, held on the duodenal brush border, so activation can begin only after the enzymes have left the gland."
         }
       },
-      "refs": ["Digestive physiology: pancreatic zymogens, enteropeptidase and the trypsin cascade"],
+      "refs": [
+        "Digestive physiology: pancreatic zymogens, enteropeptidase and the trypsin cascade"
+      ],
       "status": "draft-ai"
     },
     {
@@ -1081,14 +1627,30 @@
       "discipline": "reasoning",
       "topic": "Central chemoreceptors and the blood-brain barrier",
       "difficulty": 2,
-      "tags": ["cc-3b", "respiratory-control", "chemoreceptors"],
+      "tags": [
+        "cc-3b",
+        "respiratory-control",
+        "chemoreceptors"
+      ],
       "stem": "A healthy volunteer rebreathes from a bag; arterial partial pressure of CO2 rises from 40 to 48 mmHg, arterial pH falls from 7.40 to 7.34, and minute ventilation roughly triples. In a second protocol the same volunteer receives an infusion of a fixed acid that lowers arterial pH to 7.34 with no rise in arterial CO2; ventilation increases, but much less.",
       "lead": "The greater ventilatory response to the rise in CO2 is best explained by the fact that:",
       "choices": [
-        {"id": "A", "text": "peripheral chemoreceptors in the carotid bodies respond only to CO2 and not to H+."},
-        {"id": "B", "text": "a fixed acid load inhibits the medullary respiratory centers directly."},
-        {"id": "C", "text": "CO2 lowers the affinity of hemoglobin for oxygen, stimulating pulmonary stretch receptors."},
-        {"id": "D", "text": "CO2 crosses the blood-brain barrier far more readily than H+ does."}
+        {
+          "id": "A",
+          "text": "peripheral chemoreceptors in the carotid bodies respond only to CO2 and not to H+."
+        },
+        {
+          "id": "B",
+          "text": "a fixed acid load inhibits the medullary respiratory centers directly."
+        },
+        {
+          "id": "C",
+          "text": "CO2 lowers the affinity of hemoglobin for oxygen, stimulating pulmonary stretch receptors."
+        },
+        {
+          "id": "D",
+          "text": "CO2 crosses the blood-brain barrier far more readily than H+ does."
+        }
       ],
       "answer": "D",
       "explanation": {
@@ -1114,7 +1676,9 @@
           "meaning": "Dissolved CO2 crosses the blood-brain barrier freely and is converted to acid inside the cerebrospinal fluid, strongly stimulating central chemoreceptors. Charged H+ in the blood cannot follow it, so a metabolic acidosis acts mainly on the peripheral chemoreceptors and drives ventilation less."
         }
       },
-      "refs": ["Respiratory control: central and peripheral chemoreceptors and the blood-brain barrier"],
+      "refs": [
+        "Respiratory control: central and peripheral chemoreceptors and the blood-brain barrier"
+      ],
       "status": "draft-ai"
     },
     {
@@ -1124,14 +1688,30 @@
       "discipline": "reasoning",
       "topic": "Consequences of hepatocyte failure",
       "difficulty": 2,
-      "tags": ["cc-3b", "liver", "organ-systems"],
+      "tags": [
+        "cc-3b",
+        "liver",
+        "organ-systems"
+      ],
       "stem": "A patient with long-standing cirrhosis has lost a large fraction of functioning hepatocytes. The remaining liver tissue is fibrotic, and portal blood is partly shunted around it. Laboratory studies are obtained to assess the liver's synthetic and metabolic functions.",
       "lead": "Which laboratory finding is most directly explained by loss of hepatocyte function?",
       "choices": [
-        {"id": "A", "text": "A decreased plasma ammonia concentration."},
-        {"id": "B", "text": "An increased plasma albumin concentration."},
-        {"id": "C", "text": "A prolonged prothrombin time."},
-        {"id": "D", "text": "An increased fasting blood glucose concentration."}
+        {
+          "id": "A",
+          "text": "A decreased plasma ammonia concentration."
+        },
+        {
+          "id": "B",
+          "text": "An increased plasma albumin concentration."
+        },
+        {
+          "id": "C",
+          "text": "A prolonged prothrombin time."
+        },
+        {
+          "id": "D",
+          "text": "An increased fasting blood glucose concentration."
+        }
       ],
       "answer": "C",
       "explanation": {
@@ -1157,7 +1737,9 @@
           "meaning": "Both clotting factors and albumin are made by hepatocytes, so both fall in liver failure. Clotting factors turn over in hours, so prothrombin time lengthens early; albumin turns over in weeks, so hypoalbuminemia marks chronic disease."
         }
       },
-      "refs": ["Hepatic physiology: synthetic function, urea cycle, and laboratory markers of liver failure"],
+      "refs": [
+        "Hepatic physiology: synthetic function, urea cycle, and laboratory markers of liver failure"
+      ],
       "status": "draft-ai"
     },
     {
@@ -1167,14 +1749,30 @@
       "discipline": "knowledge",
       "topic": "Positive versus negative feedback",
       "difficulty": 1,
-      "tags": ["cc-3b", "homeostasis", "feedback"],
+      "tags": [
+        "cc-3b",
+        "homeostasis",
+        "feedback"
+      ],
       "stem": "Most physiological variables are held near a set point by negative feedback, in which a deviation triggers a response that opposes the deviation. A smaller number of processes use positive feedback, in which the response amplifies the original change until an external event ends the loop.",
       "lead": "Which of the following processes is regulated by positive rather than negative feedback?",
       "choices": [
-        {"id": "A", "text": "Release of oxytocin in response to stretch of the cervix during labor."},
-        {"id": "B", "text": "A reflex fall in heart rate when arterial baroreceptors detect a rise in blood pressure."},
-        {"id": "C", "text": "Secretion of insulin in response to a rise in blood glucose."},
-        {"id": "D", "text": "Suppression of thyroid-stimulating hormone release by circulating thyroid hormone."}
+        {
+          "id": "A",
+          "text": "Release of oxytocin in response to stretch of the cervix during labor."
+        },
+        {
+          "id": "B",
+          "text": "A reflex fall in heart rate when arterial baroreceptors detect a rise in blood pressure."
+        },
+        {
+          "id": "C",
+          "text": "Secretion of insulin in response to a rise in blood glucose."
+        },
+        {
+          "id": "D",
+          "text": "Suppression of thyroid-stimulating hormone release by circulating thyroid hormone."
+        }
       ],
       "answer": "A",
       "explanation": {
@@ -1200,7 +1798,9 @@
           "meaning": "Negative feedback holds a variable near its set point and runs continuously. Positive feedback finishes a job: it amplifies the stimulus until an external event such as delivery, a sealed vessel or repolarization shuts the loop down."
         }
       },
-      "refs": ["Homeostasis: negative feedback, positive feedback and feedforward control"],
+      "refs": [
+        "Homeostasis: negative feedback, positive feedback and feedforward control"
+      ],
       "status": "draft-ai"
     },
     {
@@ -1210,14 +1810,30 @@
       "discipline": "knowledge",
       "topic": "Urea cycle defects and hyperammonemia",
       "difficulty": 3,
-      "tags": ["cc-1d", "urea-cycle", "amino-acid-catabolism"],
+      "tags": [
+        "cc-1d",
+        "urea-cycle",
+        "amino-acid-catabolism"
+      ],
       "stem": "A newborn becomes lethargic and tachypneic on the third day of life. Plasma ammonia is markedly elevated and plasma glutamine is high. Plasma citrulline is very low, and urinary orotic acid is normal to low. Plasma arginine and argininosuccinate are not elevated, and there is no acidosis to suggest an organic acidemia.",
       "lead": "A deficiency of which enzyme best accounts for these findings?",
       "choices": [
-        {"id": "A", "text": "Ornithine transcarbamoylase"},
-        {"id": "B", "text": "Carbamoyl phosphate synthetase I"},
-        {"id": "C", "text": "Argininosuccinate lyase"},
-        {"id": "D", "text": "Arginase"}
+        {
+          "id": "A",
+          "text": "Ornithine transcarbamoylase"
+        },
+        {
+          "id": "B",
+          "text": "Carbamoyl phosphate synthetase I"
+        },
+        {
+          "id": "C",
+          "text": "Argininosuccinate lyase"
+        },
+        {
+          "id": "D",
+          "text": "Arginase"
+        }
       ],
       "answer": "B",
       "explanation": {
@@ -1243,7 +1859,9 @@
           "meaning": "Both carbamoyl phosphate synthetase I and ornithine transcarbamoylase deficiency give hyperammonemia with low citrulline. Only the transcarbamoylase block lets carbamoyl phosphate pile up and spill into pyrimidine synthesis, raising orotic acid. Normal orotic acid therefore places the block at the synthetase step, one reaction earlier."
         }
       },
-      "refs": ["Nitrogen metabolism: the urea cycle, its regulation and the biochemistry of its enzyme defects"],
+      "refs": [
+        "Nitrogen metabolism: the urea cycle, its regulation and the biochemistry of its enzyme defects"
+      ],
       "status": "draft-ai"
     },
     {
@@ -1253,19 +1871,35 @@
       "discipline": "reasoning",
       "topic": "Coupled reactions and spontaneity",
       "difficulty": 2,
-      "tags": ["cc-5e", "thermodynamics", "coupled-reactions"],
-      "stem": "Under standard biochemical conditions, phosphorylation of glucose by inorganic phosphate, glucose + Pi -> glucose 6-phosphate + H2O, has a standard free energy change of +13.8 kJ/mol. Hydrolysis of ATP, ATP + H2O -> ADP + Pi, has a standard free energy change of -30.5 kJ/mol. Hexokinase couples the two by transferring the terminal phosphate of ATP directly to glucose.",
-      "lead": "What is the standard free energy change of the coupled reaction glucose + ATP -> glucose 6-phosphate + ADP?",
+      "tags": [
+        "cc-5e",
+        "thermodynamics",
+        "coupled-reactions"
+      ],
+      "stem": "Under standard biochemical conditions, phosphorylation of glucose by inorganic phosphate, glucose + Pi → glucose 6-phosphate + H2O, has a standard free energy change of +13.8 kJ/mol. Hydrolysis of ATP, ATP + H2O → ADP + Pi, has a standard free energy change of -30.5 kJ/mol. Hexokinase couples the two by transferring the terminal phosphate of ATP directly to glucose.",
+      "lead": "What is the standard free energy change of the coupled reaction glucose + ATP → glucose 6-phosphate + ADP?",
       "choices": [
-        {"id": "A", "text": "+44.3 kJ/mol"},
-        {"id": "B", "text": "-44.3 kJ/mol"},
-        {"id": "C", "text": "-16.7 kJ/mol"},
-        {"id": "D", "text": "+16.7 kJ/mol"}
+        {
+          "id": "A",
+          "text": "+44.3 kJ/mol"
+        },
+        {
+          "id": "B",
+          "text": "-44.3 kJ/mol"
+        },
+        {
+          "id": "C",
+          "text": "-16.7 kJ/mol"
+        },
+        {
+          "id": "D",
+          "text": "+16.7 kJ/mol"
+        }
       ],
       "answer": "C",
       "explanation": {
         "summary": "Tests adding free energy changes for coupled reactions and judging the resulting spontaneity.",
-        "correct": "Free energy is a state function, so the standard free energy change of a sum of reactions is the sum of their individual values. Adding +13.8 kJ/mol and -30.5 kJ/mol gives -16.7 kJ/mol. The shared Pi and H2O cancel, leaving glucose + ATP -> glucose 6-phosphate + ADP. Because the total is negative, the coupled reaction is spontaneous under standard conditions even though phosphorylating glucose alone is not. This is the general strategy of metabolism: pair an unfavorable reaction with a more favorable one that shares an intermediate.",
+        "correct": "Free energy is a state function, so the standard free energy change of a sum of reactions is the sum of their individual values. Adding +13.8 kJ/mol and -30.5 kJ/mol gives -16.7 kJ/mol. The shared Pi and H2O cancel, leaving glucose + ATP → glucose 6-phosphate + ADP. Because the total is negative, the coupled reaction is spontaneous under standard conditions even though phosphorylating glucose alone is not. This is the general strategy of metabolism: pair an unfavorable reaction with a more favorable one that shares an intermediate.",
         "distractors": {
           "A": "Adding the magnitudes while keeping a positive sign ignores that ATP hydrolysis releases free energy, and it would make the reaction strongly nonspontaneous.",
           "B": "Summing the magnitudes as 13.8 + 30.5 treats the unfavorable step as if it also released energy, overstating the driving force.",
@@ -1273,11 +1907,11 @@
         },
         "pearl": "Couple reactions by adding their free energy changes; a positive step becomes spontaneous only if the step paired with it is more negative.",
         "highYield": [
-          "Delta G of a sum of reactions equals the sum of the individual delta G values, because G is a state function.",
-          "Delta G = delta G standard + RT ln Q; the sign of delta G, not of delta G standard, determines spontaneity under actual conditions.",
+          "ΔG of a sum of reactions equals the sum of the individual ΔG values, because G is a state function.",
+          "ΔG = ΔG standard + RT ln Q; the sign of ΔG, not of ΔG standard, determines spontaneity under actual conditions.",
           "ATP hydrolysis has a standard free energy change of about -30.5 kJ/mol; the cellular value is more negative because of actual concentrations.",
           "Coupling in enzymes usually proceeds through a shared intermediate or direct group transfer, not through released heat.",
-          "Delta G standard = -RT ln Keq, so a negative standard free energy change corresponds to Keq greater than 1."
+          "ΔG standard = -RT ln Keq, so a negative standard free energy change corresponds to Keq greater than 1."
         ],
         "mnemonic": {
           "type": "rule",
@@ -1286,7 +1920,9 @@
           "meaning": "To evaluate a coupled reaction, write the steps so that the shared species cancel, add their free energy changes, and read the sign of the total. Negative means the pair is spontaneous even when one member on its own is not."
         }
       },
-      "refs": ["Chemical thermodynamics: Gibbs free energy, state functions and coupled reactions in metabolism"],
+      "refs": [
+        "Chemical thermodynamics: Gibbs free energy, state functions and coupled reactions in metabolism"
+      ],
       "status": "draft-ai"
     }
   ]
