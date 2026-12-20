@@ -14,7 +14,7 @@
  * APP_VERSION in js/report.js with it). Bump DATA only if the question-file format changes incompatibly.
  */
 "use strict";
-var SHELL = "tbm-shell-v3";
+var SHELL = "tbm-shell-v4";
 var DATA = "tbm-data-v1";
 var SCOPE = new URL("./", self.location.href);
 var INDEX = SCOPE.href;

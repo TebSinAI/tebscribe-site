@@ -44,30 +44,82 @@
   }
   function clear(el) { while (el && el.firstChild) el.removeChild(el.firstChild); return el; }
 
-  // Science text is stored as plain ASCII ("2.0 x 10^-4 M^-1 s^-1", "e^(-t/tau)").
-  // rich() shows exponents as superscripts and " x 10" as " × 10" while keeping the
-  // text length identical: the "^" (and any brackets) stay in the page, visually hidden,
-  // so highlight/strikethrough offsets saved against the raw text still line up.
+  // Science text is stored as plain ASCII ("2.0 x 10^-4 M^-1 s^-1", "e^(-t/tau)", "Zn2+ + 2e- -> Zn", "HCO3-").
+  // rich() shows exponents and ion charges as superscripts, formula counts as subscripts and " x 10" as " × 10",
+  // while keeping the text length identical: characters are only wrapped (or a hyphen swapped for a minus sign), and
+  // the "^" and exponent brackets stay in the page, visually hidden, so highlight/strikethrough offsets saved against
+  // the raw text still line up.
   var EXP = /\^(\([^()]*\)|\d+(?:\.\d+)?(?:[-+](?=$|[\s,.;:)\]"'\/]))?|[-+]?\d+(?:\.\d+)?|[-+](?=$|[\s,.;:)\]"'])|[-+]?[A-Za-z]\w*)/g;
-  function rich(text) {
-    var s = String(text == null ? "" : text).replace(/(\d) x (10\^)/g, "$1 × $2");
-    var frag = doc.createDocumentFragment(), last = 0, m;
-    if (s.indexOf("^") < 0) { frag.appendChild(doc.createTextNode(s)); return frag; }
+  var EL = "He|Li|Be|Ne|Na|Mg|Al|Si|Cl|Ar|Ca|Sc|Ti|Cr|Mn|Fe|Co|Ni|Cu|Zn|Ga|Ge|As|Se|Br|Kr|Rb|Sr|Ag|Cd|Sn|Sb|Xe|Cs|Ba|Pt|Au|Hg|Pb|Ra|Rn|Mo|H|B|C|N|O|F|P|S|K|V|I|U|W";
+  var CHEM = new RegExp("(\\d*)e-(?=$|[\\s,.;:)\\]])|SN([12])(?![\\w])|((?:(?:" + EL + ")\\d*|\\((?:(?:" + EL + ")\\d*)+\\)\\d*)+)(\\d*[-+](?=$|[\\s,.;:()\\]\"'\\/]))?", "g");
+  var MONO = new RegExp("^(" + EL + ")(\\d*)$");
+  // Look like formulas but are not: carbon/position numbers, sleep stages, P-waves, genes, proteins, generations.
+  var NOT_CHEM = /^(?:P\d+|C\d+|K\d|B\d+|F\d|V\d|U\d|I\d|N\d|S\d|IP3|PI3K|PCSK9|CCK1|UCP1|S1P|S2P|P450|PP1|IF2)$/;
+  function sup(t) { var e = doc.createElement("sup"); e.className = "tbm-sup"; e.appendChild(doc.createTextNode(t.replace(/-/g, "\u2212"))); return e; }
+  function sub(t) { var e = doc.createElement("sub"); e.className = "tbm-sub"; e.appendChild(doc.createTextNode(t)); return e; }
+  function formula(frag, body) {
+    body.split(/(\d+)/).forEach(function (part, i) { if (part) frag.appendChild(i % 2 ? sub(part) : doc.createTextNode(part)); });
+  }
+  function exps(frag, s) {
+    var last = 0, m;
+    if (s.indexOf("^") < 0) { if (s) frag.appendChild(doc.createTextNode(s)); return; }
     EXP.lastIndex = 0;
     while ((m = EXP.exec(s))) {
       if (m.index > last) frag.appendChild(doc.createTextNode(s.slice(last, m.index)));
-      var body = m[1], sup = doc.createElement("sup");
-      sup.className = "tbm-sup";
+      var body = m[1], sp = doc.createElement("sup");
+      sp.className = "tbm-sup";
       frag.appendChild(h("span.tbm-vh", null, "^"));
       if (body.charAt(0) === "(") {
-        sup.appendChild(h("span.tbm-vh", null, "("));
-        sup.appendChild(doc.createTextNode(body.slice(1, -1).replace(/(^|[\s(\/])-/g, "$1\u2212")));
-        sup.appendChild(h("span.tbm-vh", null, ")"));
-      } else sup.appendChild(doc.createTextNode(body.replace(/-/g, "\u2212")));
-      frag.appendChild(sup);
+        sp.appendChild(h("span.tbm-vh", null, "("));
+        sp.appendChild(doc.createTextNode(body.slice(1, -1).replace(/(^|[\s(\/])-/g, "$1\u2212")));
+        sp.appendChild(h("span.tbm-vh", null, ")"));
+      } else sp.appendChild(doc.createTextNode(body.replace(/-/g, "\u2212")));
+      frag.appendChild(sp);
       last = m.index + m[0].length;
     }
     if (last < s.length) frag.appendChild(doc.createTextNode(s.slice(last)));
+  }
+  // One chemistry token at s[i..]: returns [length used, render function] or null when it should stay plain text.
+  function chemAt(s, m) {
+    var prev = m.index ? s.charAt(m.index - 1) : "";
+    if (/[\w^]/.test(prev)) return null;
+    if (m[1] != null && m[0].slice(-2) === "e-") return [m[0].length, function (f) { f.appendChild(doc.createTextNode(m[1] + "e")); f.appendChild(sup("-")); }];
+    if (m[2]) return [m[0].length, function (f) { f.appendChild(doc.createTextNode("S")); f.appendChild(sub("N")); f.appendChild(doc.createTextNode(m[2])); }];
+    var body = m[3], charge = m[4] || "", end = m.index + body.length + charge.length;
+    if (/\w/.test(s.charAt(end)) || (!charge && /[-+]/.test(s.charAt(end)) && /^\(?[A-Z][a-z]?\d+\)?$/.test(body))) return null;
+    var wrap = body.charAt(0) === "(" && body.charAt(body.length - 1) === ")" && !charge;
+    var core = wrap ? body.slice(1, -1) : body;
+    if (NOT_CHEM.test(core)) return null;
+    // a trailing hyphen after a CH2 group or inside "-CH2-" is a bond, not a charge
+    if (charge === "-" && (prev === "-" || /CH\d?$/.test(core))) charge = "";
+    var mono = MONO.exec(core);
+    if (mono && charge) {
+      if (/-$/.test(charge) && !/^(F|Cl|Br|I|H|O)$/.test(mono[1])) return null; // "S-phase", "variant S-"
+      return [body.length + charge.length, function (f) { f.appendChild(doc.createTextNode(mono[1])); f.appendChild(sup(mono[2] + charge)); }];
+    }
+    if (!/\d/.test(core + charge) && !charge) return null;
+    if (mono && !mono[2]) return null;
+    return [body.length + charge.length, function (f) {
+      if (wrap) f.appendChild(doc.createTextNode("("));
+      formula(f, core);
+      if (wrap) f.appendChild(doc.createTextNode(")"));
+      if (charge) f.appendChild(sup(charge));
+    }];
+  }
+  function rich(text) {
+    var s = String(text == null ? "" : text).replace(/(\d) x (10\^)/g, "$1 × $2");
+    var frag = doc.createDocumentFragment(), last = 0, m;
+    CHEM.lastIndex = 0;
+    while ((m = CHEM.exec(s))) {
+      if (!m[0]) { CHEM.lastIndex++; continue; }
+      var c = chemAt(s, m);
+      if (!c) { CHEM.lastIndex = m.index + 1; continue; }
+      exps(frag, s.slice(last, m.index));
+      c[1](frag);
+      last = m.index + c[0];
+      CHEM.lastIndex = last;
+    }
+    exps(frag, s.slice(last));
     return frag;
   }
 

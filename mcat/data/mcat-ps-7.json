@@ -1535,43 +1535,43 @@
       "step": "ps",
       "system": "psychology",
       "discipline": "reasoning",
-      "topic": "Weber's law and the just-noticeable difference",
+      "topic": "Testing a prediction of Weber's law",
       "difficulty": 2,
       "tags": [
         "cc-6a",
         "psychophysics",
         "webers-law"
       ],
-      "stem": "In a weight-discrimination study, a participant holding a 200 g reference object can just reliably detect that a comparison object is heavier when the comparison weighs 208 g. Assume Weber's law holds over the range tested.",
-      "lead": "What is the smallest increase this participant should be able to detect when the reference object weighs 500 g?",
+      "stem": "In a weight-discrimination study, a participant's just-noticeable difference (JND) is measured at several reference weights. With a 200 g reference, the JND is 8 g. Assume Weber's law describes this participant's performance across the middle range of weights tested.",
+      "lead": "Which additional result would be most inconsistent with Weber's law?",
       "choices": [
         {
           "id": "A",
-          "text": "8 g"
+          "text": "A JND of 4 g at a 100 g reference"
         },
         {
           "id": "B",
-          "text": "20 g"
+          "text": "A JND of 8 g at a 400 g reference"
         },
         {
           "id": "C",
-          "text": "28 g"
+          "text": "A JND of 16 g at a 400 g reference"
         },
         {
           "id": "D",
-          "text": "40 g"
+          "text": "A JND of 24 g at a 600 g reference"
         }
       ],
       "answer": "B",
       "explanation": {
-        "summary": "Use Weber's law (the JND is a constant proportion of the reference intensity) and distinguish it from the absolute threshold.",
-        "correct": "Weber's law states that the just-noticeable difference (JND) divided by the reference intensity is a constant: k = ΔI / I. Here k = 8 g / 200 g = 0.04. For a 500 g reference, JND = 0.04 x 500 g = 20 g, so the participant should just detect a 520 g comparison.",
+        "summary": "Apply Weber's law as a prediction: the JND should stay a constant fraction of the reference weight, so a result that breaks that ratio contradicts it.",
+        "correct": "Weber's law says ΔI / I = k. Here k = 8 g / 200 g = 0.04, so at 400 g the predicted JND is 0.04 x 400 g = 16 g. A JND of only 8 g at 400 g is a fraction of 0.02: the participant would be twice as sensitive at the heavier weight, which is exactly what a constant Weber fraction rules out.",
         "distractors": {
-          "A": "8 g assumes the JND is a fixed amount regardless of intensity; Weber's law says it grows in proportion to the reference.",
-          "C": "28 g adds the old JND to the new one (20 + 8), as if increments accumulated; only the proportion carries over.",
-          "D": "40 g uses a fraction of 0.08, from dividing 8 by 100 instead of 200 (doubling the Weber fraction)."
+          "A": "4 g / 100 g = 0.04, the same Weber fraction as at 200 g, so this result fits Weber's law.",
+          "C": "16 g / 400 g = 0.04; doubling the reference doubled the JND, exactly as Weber's law predicts.",
+          "D": "24 g / 600 g = 0.04, so the JND kept the same proportion of the reference and supports the law."
         },
-        "pearl": "The JND is a ratio, not a fixed amount: heavier references need proportionally larger changes to be noticed.",
+        "pearl": "To test Weber's law, divide each JND by its reference: the law holds only if that fraction stays the same.",
         "highYield": [
           "Weber's law: ΔI / I = k, where k (the Weber fraction) depends on the sense.",
           "Difference threshold (JND): the smallest change detected 50% of the time.",
