@@ -50,14 +50,19 @@ html.tbx-on,html.tbx-on body{overflow:hidden}
 .tbx-ptoggle{display:none}
 .tbx-passage__label{font-size:1rem;font-weight:700;margin:0 0 12px}
 .tbx-para{margin:0 0 14px;line-height:1.65}
-.tbx-para.is-evidence{background:#E8F1FF;box-shadow:-6px 0 0 #2F6FD0;border-radius:2px}
+.tbx-para.is-evidence{background:#E8F1FF;box-shadow:-6px 0 0 #2F6FD0;border-radius:2px;padding:2px 6px}
+.tbx-fig.is-evidence{box-shadow:0 0 0 3px #2F6FD0;border-radius:4px;padding:4px}
+.tbx-mn__note{font-style:italic}
 .tbx-mapped{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.55fr);gap:14px;margin-bottom:14px}
 .tbx-mapped .tbx-para{margin:0}
 .tbx-mapnote{align-self:start;font-size:.88rem;background:#F2F5FA;border-left:4px solid #2F6FD0;padding:8px 10px;color:#1d2a40}
 @media (max-width:700px){.tbx-mapped{grid-template-columns:minmax(0,1fr)}}
 .tbx-fig{margin:16px 0}
 .tbx-fig figcaption{font-weight:700;font-size:.92rem;margin-bottom:6px}
-.tbx-tablewrap{overflow-x:auto;max-width:100%}
+.tbx-tablewrap{overflow-x:auto;max-width:100%;
+  /* scroll shadows: an edge shadow appears only on the side that has more columns to scroll to */
+  background:linear-gradient(to right,#fff 30%,rgba(255,255,255,0)) left/24px 100% no-repeat local,linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) right/24px 100% no-repeat local,
+  radial-gradient(farthest-side at 0 50%,rgba(20,40,80,.4),transparent) left/14px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(20,40,80,.4),transparent) right/14px 100% no-repeat scroll}
 .tbx-table{border-collapse:collapse;font-size:.92rem;min-width:50%}
 .tbx-table th,.tbx-table td{border:1px solid #8C97A8;padding:5px 9px;text-align:left;vertical-align:top}
 .tbx-table thead th{background:#EDF2F8}
@@ -194,3 +199,5 @@ html.tbx-on,html.tbx-on body{overflow:hidden}
   .tbx[data-phase=review] .tbx-bar{flex-wrap:wrap;justify-content:flex-end}
   .tbx[data-phase=review] .tbx-bar .tbx-bar__fill{display:none}
 }
+/* narrow screens: tighter tables so more columns fit (wider ones scroll, with an edge shadow) */
+@media (max-width:500px){.tbx-table{font-size:.84rem}.tbx-table th,.tbx-table td{padding:4px 6px}}

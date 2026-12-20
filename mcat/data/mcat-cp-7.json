@@ -1,1952 +1,1952 @@
 {
- "passages": [
-  {
-   "id": "mp-cp-025",
-   "section": "cp",
-   "subject": "physics",
-   "title": "Capacitor banks for a defibrillator design study",
-   "paragraphs": [
-    "An external defibrillator ends ventricular fibrillation by driving a brief pulse of current through the chest. The pulse depolarizes a large mass of ventricular muscle at the same moment, which interrupts the chaotic re-entrant activity and gives the sinoatrial node a chance to resume control of the rhythm. Because a battery cannot supply tens of amperes directly, the energy is first stored in a capacitor that a charging circuit fills over several seconds, then released through the patient in a few milliseconds.",
-    "For a parallel-plate capacitor, the capacitance is C = κε0A/d, where A is the plate area, d is the plate separation and κ is the dielectric constant of the insulating film between the plates. A capacitor charged to voltage V holds charge Q = CV and stores energy U = (1/2)CV^2, which can also be written (1/2)QV or Q^2/(2C). A film with a higher dielectric constant raises the capacitance of a capacitor of a given size, but the film must also withstand the electric field between the plates without breaking down.",
-    "A design team built four prototype capacitor banks, labeled Designs A through D. Each bank was charged to its rated voltage and then discharged into a 50-ohm resistor, a value chosen to represent a typical transthoracic impedance. For this bench comparison the pulse was allowed to decay freely, so the current fell exponentially from its peak value V/R with time constant τ = RC. The team recorded the stored energy, the peak current and the time constant for each design (Table 1).",
-    "In reviewing the results, the team noted that successful defibrillation is thought to depend more on the current that flows through the myocardium than on the energy stored in the device. At the same time, very high peak currents can injure heart muscle. The team therefore wanted a design that delivers an adequate current without an unnecessarily high peak.",
-    "As a follow-up, the team proposed replacing the dielectric film in one bank with a film of the same thickness but twice the dielectric constant. During this test the bank would remain connected to its charging supply, which holds the voltage across the capacitor fixed."
-   ],
-   "figure": {
-    "caption": "Table 1 Properties of four prototype capacitor banks discharged into a 50-ohm load",
-    "headers": [
-     "Design",
-     "C (μF)",
-     "Rated V (V)",
-     "Stored energy (J)",
-     "Peak current (A)",
-     "τ (ms)"
-    ],
-    "rows": [
-     [
-      "A",
-      "100",
-      "2000",
-      "200",
-      "40",
-      "5"
-     ],
-     [
-      "B",
-      "200",
-      "1000",
-      "100",
-      "20",
-      "10"
-     ],
-     [
-      "C",
-      "400",
-      "1000",
-      "200",
-      "20",
-      "20"
-     ],
-     [
-      "D",
-      "200",
-      "1500",
-      "225",
-      "30",
-      "10"
-     ]
-    ]
-   },
-   "map": {
-    "mainIdea": "A design team compares four capacitor banks for a defibrillator, relating capacitance and voltage to stored energy, peak current and discharge time constant.",
-    "paragraphs": [
-     "P1: Explains how a defibrillator works and why it stores energy in a capacitor.",
-     "P2: Gives the capacitance, charge and energy relations for a parallel-plate capacitor.",
-     "P3: Describes the bench test: four designs discharged into a 50-ohm load; Table 1.",
-     "P4: Notes that current, not stored energy, is thought to drive success, and that high peaks can injure muscle.",
-     "P5: Proposes swapping in a dielectric with twice the dielectric constant at fixed voltage."
-    ]
-   },
-   "status": "draft-ai"
-  },
-  {
-   "id": "mp-cp-026",
-   "section": "cp",
-   "subject": "general-chemistry",
-   "title": "Substituent effects on carboxylic acid pKa",
-   "paragraphs": [
-    "Carboxylic acids are far more acidic than alcohols because the carboxylate anion formed on deprotonation is stabilized by resonance: the negative charge is shared equally between two oxygen atoms. Any structural feature that further stabilizes the carboxylate, or destabilizes the neutral acid, lowers the pKa. Because pKa = -log Ka, each unit decrease in pKa corresponds to a tenfold increase in the acid dissociation constant.",
-    "A physical chemistry group set out to measure how substituents near the carboxyl group change acid strength. They prepared 0.010 M aqueous solutions of eleven acids and determined each pKa potentiometrically at 25 deg C, using a background electrolyte so that ionic strength was the same in every solution. Values are reported to one decimal place (Table 1).",
-    "In the first series, a single hydrogen on the methyl group of acetic acid was replaced by fluorine, chlorine, bromine or iodine. In the second series, one, two or three chlorines were placed on that same carbon. In the third series, a single chlorine was placed at carbon 2, 3 or 4 of butanoic acid, where carbon 1 is the carboxyl carbon.",
-    "The group interpreted the results in terms of the inductive effect: an electronegative atom pulls electron density toward itself through the sigma bonds, which helps disperse the negative charge of the nearby carboxylate. The researchers noted that this effect is cumulative, with each added chlorine lowering the pKa further, and that it weakens rapidly as the number of bonds between the substituent and the carboxylate increases.",
-    "Finally, the group pointed out that the pKa values allow quick predictions about ionization in buffered biological fluids. By the Henderson-Hasselbalch equation, pH = pKa + log([A-]/[HA]), an acid is half ionized when the pH equals its pKa, and the ratio of ionized to un-ionized forms changes tenfold for each pH unit away from that point."
-   ],
-   "figure": {
-    "caption": "Table 1 pKa values of substituted carboxylic acids in water at 25 deg C",
-    "headers": [
-     "Series",
-     "Acid",
-     "Formula",
-     "pKa"
-    ],
-    "rows": [
-     [
-      "Reference",
-      "Acetic acid",
-      "CH3COOH",
-      "4.8"
-     ],
-     [
-      "1",
-      "Fluoroacetic acid",
-      "FCH2COOH",
-      "2.6"
-     ],
-     [
-      "1",
-      "Chloroacetic acid",
-      "ClCH2COOH",
-      "2.9"
-     ],
-     [
-      "1",
-      "Bromoacetic acid",
-      "BrCH2COOH",
-      "2.9"
-     ],
-     [
-      "1",
-      "Iodoacetic acid",
-      "ICH2COOH",
-      "3.2"
-     ],
-     [
-      "2",
-      "Dichloroacetic acid",
-      "Cl2CHCOOH",
-      "1.3"
-     ],
-     [
-      "2",
-      "Trichloroacetic acid",
-      "Cl3CCOOH",
-      "0.7"
-     ],
-     [
-      "Reference",
-      "Butanoic acid",
-      "CH3CH2CH2COOH",
-      "4.8"
-     ],
-     [
-      "3",
-      "2-Chlorobutanoic acid",
-      "CH3CH2CHClCOOH",
-      "2.9"
-     ],
-     [
-      "3",
-      "3-Chlorobutanoic acid",
-      "CH3CHClCH2COOH",
-      "4.1"
-     ],
-     [
-      "3",
-      "4-Chlorobutanoic acid",
-      "ClCH2CH2CH2COOH",
-      "4.5"
-     ]
-    ]
-   },
-   "map": {
-    "mainIdea": "Measured pKa values of three series of substituted carboxylic acids show that electronegative substituents raise acidity by an inductive effect that is cumulative and fades with distance.",
-    "paragraphs": [
-     "P1: Explains carboxylic acid acidity through resonance in the carboxylate and the meaning of pKa.",
-     "P2: Describes the potentiometric pKa measurements under controlled temperature and ionic strength.",
-     "P3: Defines the three series: halogen identity, number of chlorines, and chlorine position.",
-     "P4: Interprets results by the inductive effect, which is cumulative and falls off with distance.",
-     "P5: Links pKa to ionization in buffers through the Henderson-Hasselbalch equation."
-    ]
-   },
-   "status": "draft-ai"
-  },
-  {
-   "id": "mp-cp-027",
-   "section": "cp",
-   "subject": "biochemistry",
-   "title": "DNA melting temperature, GC content and salt",
-   "paragraphs": [
-    "The two strands of double-stranded DNA are held together by hydrogen bonds between complementary bases and by stacking interactions between neighboring base pairs. When a DNA solution is heated, these interactions are overcome and the strands separate, a process called melting or denaturation. The melting temperature, Tm, is the temperature at which half of the DNA is single-stranded. Melting can be followed by absorbance at 260 nm: as the strands separate, absorbance rises by roughly 30 to 40 percent, the hyperchromic effect, because unstacked bases absorb ultraviolet light more strongly than stacked ones.",
-    "A research group examined how base composition and salt concentration affect Tm. Genomic DNA was isolated from five bacterial species whose GC content (the percentage of base pairs that are G-C) had been determined independently, ranging from 30 to 70 percent. Each sample was sheared to fragments of similar average length, several thousand base pairs, and dissolved in buffer containing either 0.10 M or 0.010 M Na+. Samples were heated at 1 deg C per minute while absorbance at 260 nm was recorded, and Tm was taken as the midpoint of the absorbance rise.",
-    "The results are summarized in Table 1. At both salt concentrations, Tm increased steadily with GC content. At every GC content, the sample in 0.010 M Na+ melted at a lower temperature than the matching sample in 0.10 M Na+.",
-    "The group attributed the GC effect to the greater stability of G-C pairs, which form three hydrogen bonds rather than the two of A-T pairs and also have more favorable stacking interactions. They attributed the salt effect to electrostatics: each strand carries a negatively charged sugar-phosphate backbone, and cations in solution partly screen the repulsion between the two backbones.",
-    "Over the range tested, the data fit an approximately linear relation in which Tm rises about 0.4 deg C for each percentage-point increase in GC content and about 16 deg C for each tenfold increase in Na+ concentration."
-   ],
-   "figure": {
-    "caption": "Table 1 Melting temperature (deg C) of bacterial DNA samples by GC content and Na+ concentration",
-    "headers": [
-     "Sample",
-     "GC content (%)",
-     "Tm in 0.10 M Na+ (deg C)",
-     "Tm in 0.010 M Na+ (deg C)"
-    ],
-    "rows": [
-     [
-      "1",
-      "30",
-      "77",
-      "61"
-     ],
-     [
-      "2",
-      "40",
-      "81",
-      "65"
-     ],
-     [
-      "3",
-      "50",
-      "85",
-      "69"
-     ],
-     [
-      "4",
-      "60",
-      "89",
-      "73"
-     ],
-     [
-      "5",
-      "70",
-      "93",
-      "77"
-     ]
-    ]
-   },
-   "map": {
-    "mainIdea": "A melting study shows that DNA melting temperature rises with GC content and with Na+ concentration, reflecting base-pair stability and electrostatic screening of the backbones.",
-    "paragraphs": [
-     "P1: Defines DNA melting and Tm and explains the hyperchromic effect at 260 nm.",
-     "P2: Describes the samples (30-70% GC), length matching, two salt levels and heating protocol.",
-     "P3: Reports that Tm rises with GC content and is lower at low salt (Table 1).",
-     "P4: Explains the GC effect by hydrogen bonding and stacking, and the salt effect by charge screening.",
-     "P5: Gives the approximate slopes: 0.4 deg C per % GC and 16 deg C per tenfold Na+."
-    ]
-   },
-   "status": "draft-ai"
-  },
-  {
-   "id": "mp-cp-028",
-   "section": "cp",
-   "subject": "organic-chemistry",
-   "title": "Fischer esterification yield and Le Chatelier strategies",
-   "paragraphs": [
-    "Fischer esterification converts a carboxylic acid and an alcohol into an ester and water in the presence of a strong acid catalyst. The reaction is reversible, and for simple primary alcohols the equilibrium constant is modest, often near 4, so an equimolar mixture does not convert completely to ester. Chemists therefore use Le Chatelier's principle to push the equilibrium toward products.",
-    "In the accepted mechanism, the acid catalyst protonates the carbonyl oxygen of the carboxylic acid, making the carbonyl carbon more electrophilic. The alcohol oxygen attacks this carbon to form a tetrahedral intermediate. After proton transfers, one of the original hydroxyl groups of the acid leaves as water, and loss of a proton from the remaining oxygen gives the ester and regenerates the catalyst.",
-    "A process chemistry group studied the synthesis of butyl propanoate, a fruity-smelling ester, from propanoic acid and 1-butanol: CH3CH2COOH + CH3CH2CH2CH2OH <=> CH3CH2COOCH2CH2CH2CH3 + H2O. In each trial the mixture was heated at reflux with or without a small amount of concentrated sulfuric acid. In one trial, toluene was added and the condensate passed through a Dean-Stark trap, which collects water as a separate lower layer so it cannot return to the flask. Ester yield, relative to the limiting reagent, was measured by gas chromatography.",
-    "The results are shown in Table 1. The group concluded that the catalyzed reaction reaches equilibrium within two hours, and that both an excess of one reactant and continuous removal of water raise the yield well above the equimolar equilibrium value."
-   ],
-   "figure": {
-    "caption": "Table 1 Yield of butyl propanoate under different conditions",
-    "headers": [
-     "Trial",
-     "Acid : alcohol (mol ratio)",
-     "H2SO4 catalyst",
-     "Water removal",
-     "Reflux time (h)",
-     "Ester yield (%)"
-    ],
-    "rows": [
-     [
-      "1",
-      "1 : 1",
-      "Yes",
-      "No",
-      "2",
-      "66"
-     ],
-     [
-      "2",
-      "1 : 1",
-      "Yes",
-      "No",
-      "6",
-      "67"
-     ],
-     [
-      "3",
-      "1 : 3",
-      "Yes",
-      "No",
-      "2",
-      "89"
-     ],
-     [
-      "4",
-      "1 : 1",
-      "Yes",
-      "Dean-Stark",
-      "4",
-      "96"
-     ],
-     [
-      "5",
-      "1 : 1",
-      "No",
-      "No",
-      "2",
-      "7"
-     ]
-    ]
-   },
-   "map": {
-    "mainIdea": "A study of butyl propanoate synthesis shows that Fischer esterification is an acid-catalyzed equilibrium whose yield can be raised by excess reactant or by removing water.",
-    "paragraphs": [
-     "P1: Introduces Fischer esterification as a reversible reaction with K near 4.",
-     "P2: Outlines the acid-catalyzed addition-elimination mechanism.",
-     "P3: Describes the butyl propanoate trials, the Dean-Stark trap and yield measurement.",
-     "P4: Summarizes conclusions: equilibrium within 2 h; excess reactant and water removal raise yield."
-    ]
-   },
-   "status": "draft-ai"
-  }
- ],
- "questions": [
-  {
-   "id": "mc-cp-181",
-   "step": "cp",
-   "system": "physics",
-   "discipline": "data-stats",
-   "passageId": "mp-cp-025",
-   "topic": "Reading capacitor design data",
-   "difficulty": 1,
-   "tags": [
-    "cc-4c",
-    "capacitors",
-    "data-interpretation"
-   ],
-   "lead": "Which conclusion is supported by the data in Table 1?",
-   "choices": [
+  "passages": [
     {
-     "id": "A",
-     "text": "Peak current depends only on the capacitance of the design."
+      "id": "mp-cp-025",
+      "section": "cp",
+      "subject": "physics",
+      "title": "Capacitor banks for a defibrillator design study",
+      "paragraphs": [
+        "An external defibrillator ends ventricular fibrillation by driving a brief pulse of current through the chest. The pulse depolarizes a large mass of ventricular muscle at the same moment, which interrupts the chaotic re-entrant activity and gives the sinoatrial node a chance to resume control of the rhythm. Because a battery cannot supply tens of amperes directly, the energy is first stored in a capacitor that a charging circuit fills over several seconds, then released through the patient in a few milliseconds.",
+        "For a parallel-plate capacitor, the capacitance is C = κε0A/d, where A is the plate area, d is the plate separation and κ is the dielectric constant of the insulating film between the plates. A capacitor charged to voltage V holds charge Q = CV and stores energy U = (1/2)CV^2, which can also be written (1/2)QV or Q^2/(2C). A film with a higher dielectric constant raises the capacitance of a capacitor of a given size, but the film must also withstand the electric field between the plates without breaking down.",
+        "A design team built four prototype capacitor banks, labeled Designs A through D. Each bank was charged to its rated voltage and then discharged into a 50-ohm resistor, a value chosen to represent a typical transthoracic impedance. For this bench comparison the pulse was allowed to decay freely, so the current fell exponentially from its peak value V/R with time constant τ = RC. The team recorded the stored energy, the peak current and the time constant for each design (Table 1).",
+        "In reviewing the results, the team noted that successful defibrillation is thought to depend more on the current that flows through the myocardium than on the energy stored in the device. At the same time, very high peak currents can injure heart muscle. The team therefore wanted a design that delivers an adequate current without an unnecessarily high peak.",
+        "As a follow-up, the team proposed replacing the dielectric film in one bank with a film of the same thickness but twice the dielectric constant. During this test the bank would remain connected to its charging supply, which holds the voltage across the capacitor fixed."
+      ],
+      "figure": {
+        "caption": "Table 1 Properties of four prototype capacitor banks discharged into a 50-ohm load",
+        "headers": [
+          "Design",
+          "C (µF)",
+          "Rated V (V)",
+          "Stored energy (J)",
+          "Peak current (A)",
+          "τ (ms)"
+        ],
+        "rows": [
+          [
+            "A",
+            "100",
+            "2000",
+            "200",
+            "40",
+            "5"
+          ],
+          [
+            "B",
+            "200",
+            "1000",
+            "100",
+            "20",
+            "10"
+          ],
+          [
+            "C",
+            "400",
+            "1000",
+            "200",
+            "20",
+            "20"
+          ],
+          [
+            "D",
+            "200",
+            "1500",
+            "225",
+            "30",
+            "10"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "A design team compares four capacitor banks for a defibrillator, relating capacitance and voltage to stored energy, peak current and discharge time constant.",
+        "paragraphs": [
+          "P1: Explains how a defibrillator works and why it stores energy in a capacitor.",
+          "P2: Gives the capacitance, charge and energy relations for a parallel-plate capacitor.",
+          "P3: Describes the bench test: four designs discharged into a 50-ohm load; Table 1.",
+          "P4: Notes that current, not stored energy, is thought to drive success, and that high peaks can injure muscle.",
+          "P5: Proposes swapping in a dielectric with twice the dielectric constant at fixed voltage."
+        ]
+      },
+      "status": "draft-ai"
     },
     {
-     "id": "B",
-     "text": "The time constant increases as the charging voltage increases."
+      "id": "mp-cp-026",
+      "section": "cp",
+      "subject": "general-chemistry",
+      "title": "Substituent effects on carboxylic acid pKa",
+      "paragraphs": [
+        "Carboxylic acids are far more acidic than alcohols because the carboxylate anion formed on deprotonation is stabilized by resonance: the negative charge is shared equally between two oxygen atoms. Any structural feature that further stabilizes the carboxylate, or destabilizes the neutral acid, lowers the pKa. Because pKa = -log Ka, each unit decrease in pKa corresponds to a tenfold increase in the acid dissociation constant.",
+        "A physical chemistry group set out to measure how substituents near the carboxyl group change acid strength. They prepared 0.010 M aqueous solutions of eleven acids and determined each pKa potentiometrically at 25 °C, using a background electrolyte so that ionic strength was the same in every solution. Values are reported to one decimal place (Table 1).",
+        "In the first series, a single hydrogen on the methyl group of acetic acid was replaced by fluorine, chlorine, bromine or iodine. In the second series, one, two or three chlorines were placed on that same carbon. In the third series, a single chlorine was placed at carbon 2, 3 or 4 of butanoic acid, where carbon 1 is the carboxyl carbon.",
+        "The group interpreted the results in terms of the inductive effect: an electronegative atom pulls electron density toward itself through the sigma bonds, which helps disperse the negative charge of the nearby carboxylate. The researchers noted that this effect is cumulative, with each added chlorine lowering the pKa further, and that it weakens rapidly as the number of bonds between the substituent and the carboxylate increases.",
+        "Finally, the group pointed out that the pKa values allow quick predictions about ionization in buffered biological fluids. By the Henderson-Hasselbalch equation, pH = pKa + log([A-]/[HA]), an acid is half ionized when the pH equals its pKa, and the ratio of ionized to un-ionized forms changes tenfold for each pH unit away from that point."
+      ],
+      "figure": {
+        "caption": "Table 1 pKa values of substituted carboxylic acids in water at 25 °C",
+        "headers": [
+          "Series",
+          "Acid",
+          "Formula",
+          "pKa"
+        ],
+        "rows": [
+          [
+            "Reference",
+            "Acetic acid",
+            "CH3COOH",
+            "4.8"
+          ],
+          [
+            "1",
+            "Fluoroacetic acid",
+            "FCH2COOH",
+            "2.6"
+          ],
+          [
+            "1",
+            "Chloroacetic acid",
+            "ClCH2COOH",
+            "2.9"
+          ],
+          [
+            "1",
+            "Bromoacetic acid",
+            "BrCH2COOH",
+            "2.9"
+          ],
+          [
+            "1",
+            "Iodoacetic acid",
+            "ICH2COOH",
+            "3.2"
+          ],
+          [
+            "2",
+            "Dichloroacetic acid",
+            "Cl2CHCOOH",
+            "1.3"
+          ],
+          [
+            "2",
+            "Trichloroacetic acid",
+            "Cl3CCOOH",
+            "0.7"
+          ],
+          [
+            "Reference",
+            "Butanoic acid",
+            "CH3CH2CH2COOH",
+            "4.8"
+          ],
+          [
+            "3",
+            "2-Chlorobutanoic acid",
+            "CH3CH2CHClCOOH",
+            "2.9"
+          ],
+          [
+            "3",
+            "3-Chlorobutanoic acid",
+            "CH3CHClCH2COOH",
+            "4.1"
+          ],
+          [
+            "3",
+            "4-Chlorobutanoic acid",
+            "ClCH2CH2CH2COOH",
+            "4.5"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Measured pKa values of three series of substituted carboxylic acids show that electronegative substituents raise acidity by an inductive effect that is cumulative and fades with distance.",
+        "paragraphs": [
+          "P1: Explains carboxylic acid acidity through resonance in the carboxylate and the meaning of pKa.",
+          "P2: Describes the potentiometric pKa measurements under controlled temperature and ionic strength.",
+          "P3: Defines the three series: halogen identity, number of chlorines, and chlorine position.",
+          "P4: Interprets results by the inductive effect, which is cumulative and falls off with distance.",
+          "P5: Links pKa to ionization in buffers through the Henderson-Hasselbalch equation."
+        ]
+      },
+      "status": "draft-ai"
     },
     {
-     "id": "C",
-     "text": "At a fixed charging voltage, stored energy is proportional to capacitance."
+      "id": "mp-cp-027",
+      "section": "cp",
+      "subject": "biochemistry",
+      "title": "DNA melting temperature, GC content and salt",
+      "paragraphs": [
+        "The two strands of double-stranded DNA are held together by hydrogen bonds between complementary bases and by stacking interactions between neighboring base pairs. When a DNA solution is heated, these interactions are overcome and the strands separate, a process called melting or denaturation. The melting temperature, Tm, is the temperature at which half of the DNA is single-stranded. Melting can be followed by absorbance at 260 nm: as the strands separate, absorbance rises by roughly 30 to 40 percent, the hyperchromic effect, because unstacked bases absorb ultraviolet light more strongly than stacked ones.",
+        "A research group examined how base composition and salt concentration affect Tm. Genomic DNA was isolated from five bacterial species whose GC content (the percentage of base pairs that are G-C) had been determined independently, ranging from 30 to 70 percent. Each sample was sheared to fragments of similar average length, several thousand base pairs, and dissolved in buffer containing either 0.10 M or 0.010 M Na+. Samples were heated at 1 °C per minute while absorbance at 260 nm was recorded, and Tm was taken as the midpoint of the absorbance rise.",
+        "The results are summarized in Table 1. At both salt concentrations, Tm increased steadily with GC content. At every GC content, the sample in 0.010 M Na+ melted at a lower temperature than the matching sample in 0.10 M Na+.",
+        "The group attributed the GC effect to the greater stability of G-C pairs, which form three hydrogen bonds rather than the two of A-T pairs and also have more favorable stacking interactions. They attributed the salt effect to electrostatics: each strand carries a negatively charged sugar-phosphate backbone, and cations in solution partly screen the repulsion between the two backbones.",
+        "Over the range tested, the data fit an approximately linear relation in which Tm rises about 0.4 °C for each percentage-point increase in GC content and about 16 °C for each tenfold increase in Na+ concentration."
+      ],
+      "figure": {
+        "caption": "Table 1 Melting temperature (deg C) of bacterial DNA samples by GC content and Na+ concentration",
+        "headers": [
+          "Sample",
+          "GC content (%)",
+          "Tm in 0.10 M Na+ (deg C)",
+          "Tm in 0.010 M Na+ (deg C)"
+        ],
+        "rows": [
+          [
+            "1",
+            "30",
+            "77",
+            "61"
+          ],
+          [
+            "2",
+            "40",
+            "81",
+            "65"
+          ],
+          [
+            "3",
+            "50",
+            "85",
+            "69"
+          ],
+          [
+            "4",
+            "60",
+            "89",
+            "73"
+          ],
+          [
+            "5",
+            "70",
+            "93",
+            "77"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "A melting study shows that DNA melting temperature rises with GC content and with Na+ concentration, reflecting base-pair stability and electrostatic screening of the backbones.",
+        "paragraphs": [
+          "P1: Defines DNA melting and Tm and explains the hyperchromic effect at 260 nm.",
+          "P2: Describes the samples (30-70% GC), length matching, two salt levels and heating protocol.",
+          "P3: Reports that Tm rises with GC content and is lower at low salt (Table 1).",
+          "P4: Explains the GC effect by hydrogen bonding and stacking, and the salt effect by charge screening.",
+          "P5: Gives the approximate slopes: 0.4 °C per % GC and 16 °C per tenfold Na+."
+        ]
+      },
+      "status": "draft-ai"
     },
     {
-     "id": "D",
-     "text": "The design with the largest capacitance gives the largest peak current."
+      "id": "mp-cp-028",
+      "section": "cp",
+      "subject": "organic-chemistry",
+      "title": "Fischer esterification yield and Le Chatelier strategies",
+      "paragraphs": [
+        "Fischer esterification converts a carboxylic acid and an alcohol into an ester and water in the presence of a strong acid catalyst. The reaction is reversible, and for simple primary alcohols the equilibrium constant is modest, often near 4, so an equimolar mixture does not convert completely to ester. Chemists therefore use Le Chatelier's principle to push the equilibrium toward products.",
+        "In the accepted mechanism, the acid catalyst protonates the carbonyl oxygen of the carboxylic acid, making the carbonyl carbon more electrophilic. The alcohol oxygen attacks this carbon to form a tetrahedral intermediate. After proton transfers, one of the original hydroxyl groups of the acid leaves as water, and loss of a proton from the remaining oxygen gives the ester and regenerates the catalyst.",
+        "A process chemistry group studied the synthesis of butyl propanoate, a fruity-smelling ester, from propanoic acid and 1-butanol: CH3CH2COOH + CH3CH2CH2CH2OH <=> CH3CH2COOCH2CH2CH2CH3 + H2O. In each trial the mixture was heated at reflux with or without a small amount of concentrated sulfuric acid. In one trial, toluene was added and the condensate passed through a Dean-Stark trap, which collects water as a separate lower layer so it cannot return to the flask. Ester yield, relative to the limiting reagent, was measured by gas chromatography.",
+        "The results are shown in Table 1. The group concluded that the catalyzed reaction reaches equilibrium within two hours, and that both an excess of one reactant and continuous removal of water raise the yield well above the equimolar equilibrium value."
+      ],
+      "figure": {
+        "caption": "Table 1 Yield of butyl propanoate under different conditions",
+        "headers": [
+          "Trial",
+          "Acid : alcohol (mol ratio)",
+          "H2SO4 catalyst",
+          "Water removal",
+          "Reflux time (h)",
+          "Ester yield (%)"
+        ],
+        "rows": [
+          [
+            "1",
+            "1 : 1",
+            "Yes",
+            "No",
+            "2",
+            "66"
+          ],
+          [
+            "2",
+            "1 : 1",
+            "Yes",
+            "No",
+            "6",
+            "67"
+          ],
+          [
+            "3",
+            "1 : 3",
+            "Yes",
+            "No",
+            "2",
+            "89"
+          ],
+          [
+            "4",
+            "1 : 1",
+            "Yes",
+            "Dean-Stark",
+            "4",
+            "96"
+          ],
+          [
+            "5",
+            "1 : 1",
+            "No",
+            "No",
+            "2",
+            "7"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "A study of butyl propanoate synthesis shows that Fischer esterification is an acid-catalyzed equilibrium whose yield can be raised by excess reactant or by removing water.",
+        "paragraphs": [
+          "P1: Introduces Fischer esterification as a reversible reaction with K near 4.",
+          "P2: Outlines the acid-catalyzed addition-elimination mechanism.",
+          "P3: Describes the butyl propanoate trials, the Dean-Stark trap and yield measurement.",
+          "P4: Summarizes conclusions: equilibrium within 2 h; excess reactant and water removal raise yield."
+        ]
+      },
+      "status": "draft-ai"
     }
-   ],
-   "answer": "C",
-   "ref": [
-    2,
-    3
-   ],
-   "explanation": {
-    "summary": "Draw a valid conclusion from a data table by comparing rows that differ in only one variable.",
-    "correct": "Designs B and C are both charged to 1000 V. Doubling C from 200 μF to 400 μF doubles the stored energy from 100 J to 200 J, as U = (1/2)CV^2 predicts when V is held constant. The comparison is clean because only one variable (C) differs between those two rows.",
-    "distractors": {
-     "A": "Designs B and C have different capacitances but the same 20 A peak, while B and D share a capacitance but differ in peak current. Peak current is V/R and depends on voltage, not C.",
-     "B": "Designs B and D differ in voltage (1000 V vs 1500 V) yet share a 10 ms time constant. τ = RC contains no voltage term.",
-     "D": "Design C has the largest capacitance but a peak of only 20 A; Design A, with the smallest capacitance, gives the largest peak (40 A) because it has the highest voltage."
+  ],
+  "questions": [
+    {
+      "id": "mc-cp-181",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-025",
+      "topic": "Reading capacitor design data",
+      "difficulty": 1,
+      "tags": [
+        "cc-4c",
+        "capacitors",
+        "data-interpretation"
+      ],
+      "lead": "Which conclusion is supported by the data in Table 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Peak current depends only on the capacitance of the design."
+        },
+        {
+          "id": "B",
+          "text": "The time constant increases as the charging voltage increases."
+        },
+        {
+          "id": "C",
+          "text": "At a fixed charging voltage, stored energy is proportional to capacitance."
+        },
+        {
+          "id": "D",
+          "text": "The design with the largest capacitance gives the largest peak current."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Draw a valid conclusion from a data table by comparing rows that differ in only one variable.",
+        "correct": "Designs B and C are both charged to 1000 V. Doubling C from 200 µF to 400 µF doubles the stored energy from 100 J to 200 J, as U = (1/2)CV^2 predicts when V is held constant. The comparison is clean because only one variable (C) differs between those two rows.",
+        "distractors": {
+          "A": "Designs B and C have different capacitances but the same 20 A peak, while B and D share a capacitance but differ in peak current. Peak current is V/R and depends on voltage, not C.",
+          "B": "Designs B and D differ in voltage (1000 V vs 1500 V) yet share a 10 ms time constant. τ = RC contains no voltage term.",
+          "D": "Design C has the largest capacitance but a peak of only 20 A; Design A, with the smallest capacitance, gives the largest peak (40 A) because it has the highest voltage."
+        },
+        "pearl": "To test a dependence, find two rows that differ in only one variable.",
+        "highYield": [
+          "U = (1/2)CV^2 = (1/2)QV = Q^2/(2C).",
+          "Q = CV; at fixed V, charge and energy both scale with C.",
+          "For an RC discharge, peak current = V/R and τ = RC.",
+          "τ does not depend on the starting voltage."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Change one, watch one",
+          "meaning": "When reading a table, pick two rows that differ in a single input and see how the output changes; that isolates the dependence."
+        }
+      },
+      "refs": [
+        "Capacitors: capacitance, dielectrics and stored energy"
+      ],
+      "status": "draft-ai"
     },
-    "pearl": "To test a dependence, find two rows that differ in only one variable.",
-    "highYield": [
-     "U = (1/2)CV^2 = (1/2)QV = Q^2/(2C).",
-     "Q = CV; at fixed V, charge and energy both scale with C.",
-     "For an RC discharge, peak current = V/R and τ = RC.",
-     "τ does not depend on the starting voltage."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Change one, watch one",
-     "meaning": "When reading a table, pick two rows that differ in a single input and see how the output changes; that isolates the dependence."
+    {
+      "id": "mc-cp-182",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-025",
+      "topic": "Energy stored vs capacitor voltage",
+      "difficulty": 1,
+      "tags": [
+        "cc-4c",
+        "capacitors",
+        "energy"
+      ],
+      "lead": "If Design B were instead charged to 2000 V, how much energy would it store?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "200 J"
+        },
+        {
+          "id": "B",
+          "text": "400 J"
+        },
+        {
+          "id": "C",
+          "text": "100 J"
+        },
+        {
+          "id": "D",
+          "text": "800 J"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Apply U = (1/2)CV^2 to see how stored energy scales with voltage.",
+        "correct": "U = (1/2)CV^2 = (1/2)(200 x 10^-6 F)(2000 V)^2 = (1/2)(2 x 10^-4)(4 x 10^6) = 400 J. Equivalently, energy scales with V^2, so doubling V from 1000 V to 2000 V multiplies the 100 J in Table 1 by 4.",
+        "distractors": {
+          "A": "Treats energy as proportional to V rather than V^2: doubling V doubles 100 J to 200 J.",
+          "C": "Assumes the energy is fixed by the capacitor itself; stored energy depends on how far the capacitor is charged.",
+          "D": "Uses U = QV and drops the factor of 1/2: Q = 0.4 C times 2000 V gives 800 J."
+        },
+        "pearl": "Capacitor energy goes as the square of voltage: double V, quadruple U.",
+        "highYield": [
+          "U = (1/2)CV^2: energy is quadratic in voltage.",
+          "The 1/2 arises because the charging voltage rises from 0 to V as charge is added.",
+          "Q = CV is linear in V.",
+          "1 µF = 10^-6 F."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Half C V squared",
+          "meaning": "Say it as a phrase: 'half C V squared.' The squared V is why voltage is the big lever on stored energy."
+        }
+      },
+      "refs": [
+        "Capacitors: capacitance, dielectrics and stored energy"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-183",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-025",
+      "topic": "RC discharge: time constant and peak current",
+      "difficulty": 3,
+      "tags": [
+        "cc-4c",
+        "circuits",
+        "rc-circuits"
+      ],
+      "lead": "If Design C were discharged into a patient whose transthoracic impedance is 100 Ω rather than 50 Ω, what would be the time constant and peak current of the pulse?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "τ = 10 ms; peak current = 20 A"
+        },
+        {
+          "id": "B",
+          "text": "τ = 20 ms; peak current = 10 A"
+        },
+        {
+          "id": "C",
+          "text": "τ = 40 ms; peak current = 20 A"
+        },
+        {
+          "id": "D",
+          "text": "τ = 40 ms; peak current = 10 A"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Predict how load resistance changes the time constant and peak current of a capacitor discharge.",
+        "correct": "τ = RC = (100 Ω)(400 x 10^-6 F) = 4 x 10^-2 s = 40 ms, twice the 20 ms in Table 1. Peak current = V/R = 1000 V / 100 Ω = 10 A, half the 20 A in Table 1. Doubling R slows the discharge and lowers the peak current.",
+        "distractors": {
+          "A": "Divides the time constant by 2 instead of multiplying (treating τ as C/R) and leaves the peak current unchanged.",
+          "B": "Correctly halves the current but leaves τ at its 50-ohm value, forgetting that τ = RC grows with R.",
+          "C": "Correctly doubles τ but keeps the peak current at 20 A, forgetting that the peak current V/R falls as R rises."
+        },
+        "pearl": "A larger load resistance makes the pulse longer and lower: τ rises with R, I_peak falls with R.",
+        "highYield": [
+          "τ = RC; units ohm x farad = second.",
+          "After one τ, a discharging capacitor's voltage and current fall to about 37% of their starting values.",
+          "Peak discharge current I0 = V0/R.",
+          "After about 5τ the capacitor is essentially discharged."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Bigger R: longer and lower",
+          "meaning": "A higher resistance stretches the RC pulse (τ up) and flattens its peak (V/R down)."
+        }
+      },
+      "refs": [
+        "Circuits: RC discharge and time constant"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-184",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-025",
+      "topic": "Dielectric inserted at constant voltage",
+      "difficulty": 3,
+      "tags": [
+        "cc-4c",
+        "capacitors",
+        "dielectrics"
+      ],
+      "lead": "In the follow-up proposed in paragraph 5, how would the new film change the capacitance, the stored charge and the stored energy of the bank?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "C doubles, Q doubles and the stored energy doubles."
+        },
+        {
+          "id": "B",
+          "text": "C doubles, Q is unchanged and the stored energy halves."
+        },
+        {
+          "id": "C",
+          "text": "C halves, Q halves and the stored energy halves."
+        },
+        {
+          "id": "D",
+          "text": "C doubles, Q doubles and the stored energy quadruples."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        2,
+        5
+      ],
+      "explanation": {
+        "summary": "Determine how a dielectric changes C, Q and U when a capacitor stays connected to a fixed-voltage source.",
+        "correct": "C = κε0A/d, so doubling κ at the same thickness doubles C. The supply holds V fixed, so Q = CV doubles as the supply pushes on more charge. Energy U = (1/2)CV^2 also doubles because C doubles while V is unchanged.",
+        "distractors": {
+          "B": "This describes an isolated capacitor, where Q is fixed: then U = Q^2/(2C) halves. Paragraph 5 says the bank stays connected to its supply, which fixes V instead.",
+          "C": "Reverses the effect of a dielectric: a higher dielectric constant increases capacitance, it does not reduce it.",
+          "D": "Gets C and Q right but squares the factor of 2, as if V had doubled; with V fixed, U scales linearly with C."
+        },
+        "pearl": "Before using a capacitor formula, decide what is held fixed: V (connected to a source) or Q (isolated).",
+        "highYield": [
+          "C = κε0A/d: capacitance scales with κ and A, inversely with d.",
+          "Connected to a battery: V fixed; inserting a dielectric raises Q and U.",
+          "Isolated: Q fixed; inserting a dielectric lowers V and U.",
+          "κ is at least 1; vacuum has κ = 1."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Battery fixes V; isolation fixes Q",
+          "meaning": "Connected to a source, voltage is the constant, so use U = (1/2)CV^2. Isolated, charge is the constant, so use U = Q^2/(2C). The same dielectric then raises energy in one case and lowers it in the other."
+        }
+      },
+      "refs": [
+        "Capacitors: capacitance, dielectrics and stored energy"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-185",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "research-design",
+      "passageId": "mp-cp-025",
+      "topic": "Isolating a variable in a design comparison",
+      "difficulty": 2,
+      "tags": [
+        "cc-4c",
+        "experimental-design",
+        "capacitors"
+      ],
+      "lead": "The team wants to test whether peak current, independent of stored energy, affects the rate of successful defibrillation in a bench model of fibrillating tissue. Which pair of designs is best suited to this comparison?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Design B and Design C"
+        },
+        {
+          "id": "B",
+          "text": "Design A and Design C"
+        },
+        {
+          "id": "C",
+          "text": "Design B and Design D"
+        },
+        {
+          "id": "D",
+          "text": "Design A and Design D"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Choose a comparison that varies the variable of interest while holding a potential confounder constant.",
+        "correct": "To isolate the effect of peak current, the two designs should store the same energy but deliver different peak currents. Designs A and C both store 200 J, but A peaks at 40 A and C at 20 A. Any difference in outcome can then be attributed to peak current (and the pulse shape that goes with it) rather than to stored energy.",
+        "distractors": {
+          "A": "B and C share the same 20 A peak but store 100 J vs 200 J; this pair isolates stored energy, the opposite of what is wanted.",
+          "C": "B (100 J, 20 A) and D (225 J, 30 A) differ in both energy and peak current, so the two effects would be confounded.",
+          "D": "A (200 J, 40 A) and D (225 J, 30 A) also differ in both energy and peak current, so neither effect could be isolated."
+        },
+        "pearl": "To isolate one variable, compare conditions that differ only in that variable.",
+        "highYield": [
+          "An independent variable is the one deliberately changed; a confounder changes along with it.",
+          "Hold potential confounders constant across compared groups.",
+          "In Table 1, A and C match on energy; B and C match on peak current.",
+          "Matching on one variable can still leave others (here τ) different, which limits the conclusion."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Match everything but the suspect",
+          "meaning": "Pick groups that are identical in every measured way except the variable you suspect; then only that variable can explain the difference."
+        }
+      },
+      "refs": [
+        "Research design: independent variables and confounding"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-186",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-026",
+      "topic": "Inductive effect and carboxylate stability",
+      "difficulty": 1,
+      "tags": [
+        "cc-5a",
+        "acids-bases",
+        "inductive-effect"
+      ],
+      "lead": "Fluoroacetic acid is a stronger acid than acetic acid mainly because the fluorine atom:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "withdraws electron density and disperses the charge on the carboxylate."
+        },
+        {
+          "id": "B",
+          "text": "donates electron density by resonance into the carboxylate oxygens."
+        },
+        {
+          "id": "C",
+          "text": "forms a hydrogen bond that holds the acidic proton on the molecule."
+        },
+        {
+          "id": "D",
+          "text": "raises the energy of the carboxylate by crowding the two oxygens."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1,
+        4
+      ],
+      "explanation": {
+        "summary": "Explain how an electronegative substituent increases acidity by stabilizing the conjugate base.",
+        "correct": "Acid strength depends on the stability of the conjugate base. Fluorine is highly electronegative and pulls electron density through the sigma bonds toward itself (the inductive effect in paragraph 4). This spreads out the negative charge of the carboxylate, stabilizing it, so dissociation is more favorable: pKa falls from 4.8 to 2.6.",
+        "distractors": {
+          "B": "Donating electron density into the carboxylate would concentrate its negative charge and destabilize it, making the acid weaker, not stronger.",
+          "C": "An interaction that holds the proton on the acid would stabilize the neutral acid and raise the pKa, the opposite of what Table 1 shows.",
+          "D": "Raising the energy of the conjugate base would make deprotonation less favorable and weaken the acid; a single fluorine also does not crowd the oxygens."
+        },
+        "pearl": "Anything that stabilizes the conjugate base strengthens the acid.",
+        "highYield": [
+          "Lower pKa = stronger acid; pKa = -log Ka.",
+          "Electron-withdrawing groups stabilize anions and lower pKa.",
+          "Electron-donating groups (e.g., alkyl) destabilize anions and raise pKa slightly.",
+          "Carboxylates are resonance-stabilized over two oxygens."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Happy base, strong acid",
+          "meaning": "The more stable (happier) the conjugate base, the more readily the acid gives up its proton."
+        }
+      },
+      "refs": [
+        "Acids and bases: structural effects on acid strength"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-187",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-026",
+      "topic": "Comparing Ka values from pKa",
+      "difficulty": 2,
+      "tags": [
+        "cc-5a",
+        "acids-bases",
+        "logarithms"
+      ],
+      "lead": "Based on Table 1, the Ka of trichloroacetic acid is approximately how many times the Ka of acetic acid?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "About 4 times larger"
+        },
+        {
+          "id": "B",
+          "text": "About 7 times larger"
+        },
+        {
+          "id": "C",
+          "text": "About 10^4 times larger"
+        },
+        {
+          "id": "D",
+          "text": "About 10^4 times smaller"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        1
+      ],
+      "explanation": {
+        "summary": "Convert a difference in pKa into a ratio of Ka values.",
+        "correct": "Ka = 10^-pKa, so Ka(TCA)/Ka(acetic) = 10^-0.7 / 10^-4.8 = 10^(4.8 - 0.7) = 10^4.1, which is about 10^4. Each unit of pKa difference is a factor of 10 in Ka.",
+        "distractors": {
+          "A": "Takes the pKa difference (4.8 - 0.7 = 4.1) as the Ka ratio itself, forgetting that pKa is a logarithm.",
+          "B": "Divides the two pKa values (4.8/0.7, about 7) as if pKa were proportional to Ka.",
+          "D": "Gets the magnitude right but reverses the direction: the lower pKa belongs to the stronger acid, which has the larger Ka."
+        },
+        "pearl": "A pKa difference of n means a 10^n-fold difference in Ka.",
+        "highYield": [
+          "Ka = 10^-pKa, so pKa is a log scale.",
+          "Ratio of Ka values = 10^(difference in pKa).",
+          "Lower pKa = larger Ka = stronger acid.",
+          "Each added alpha-chlorine lowers acetic acid's pKa further, by shrinking steps: 4.8 → 2.9 → 1.3 → 0.7."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "One pKa unit, one zero",
+          "meaning": "Every unit of pKa difference adds a zero (a factor of 10) to the Ka ratio."
+        }
+      },
+      "refs": [
+        "Acids and bases: structural effects on acid strength"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-188",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-026",
+      "topic": "Distance dependence of the inductive effect",
+      "difficulty": 2,
+      "tags": [
+        "cc-5a",
+        "acids-bases",
+        "inductive-effect"
+      ],
+      "lead": "Based on the trends in Table 1, the pKa of 5-chloropentanoic acid (ClCH2CH2CH2CH2COOH) is predicted to be closest to:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2.9"
+        },
+        {
+          "id": "B",
+          "text": "3.6"
+        },
+        {
+          "id": "C",
+          "text": "4.1"
+        },
+        {
+          "id": "D",
+          "text": "4.7"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Extrapolate the distance dependence of an inductive effect to predict pKa.",
+        "correct": "In series 3, moving chlorine from C2 to C3 to C4 raises the pKa from 2.9 to 4.1 to 4.5, approaching the 4.8 of unsubstituted butanoic acid. In 5-chloropentanoic acid the chlorine is on C5, one bond farther than in 4-chlorobutanoic acid, so its effect should be smaller still. The pKa should be just below that of a simple alkanoic acid (about 4.8), so 4.7 is the best estimate.",
+        "distractors": {
+          "A": "2.9 is the value for a chlorine on C2, adjacent to the carboxyl carbon; it ignores the distance of the chlorine in the new acid.",
+          "B": "3.6 implies a stronger effect than in 3-chlorobutanoic acid (4.1), even though the chlorine is two bonds farther away.",
+          "C": "4.1 is the value for a chlorine on C3; a C5 chlorine is farther away and must have a weaker effect than that."
+        },
+        "pearl": "Inductive effects fade quickly with distance: by four or five bonds away they are nearly gone.",
+        "highYield": [
+          "Inductive effects act through sigma bonds and fall off sharply with each added bond.",
+          "Alpha substituents have the largest effect on carboxylic acid pKa.",
+          "Inductive effects are cumulative (more halogens, lower pKa).",
+          "Simple alkanoic acids have pKa near 4.8."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Fading echo",
+          "meaning": "Picture the chlorine's pull as an echo down a hallway of carbons: loud at the next carbon, faint after three or four."
+        }
+      },
+      "refs": [
+        "Acids and bases: structural effects on acid strength"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-189",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-026",
+      "topic": "Henderson-Hasselbalch ionization ratio",
+      "difficulty": 2,
+      "tags": [
+        "cc-5a",
+        "buffers",
+        "henderson-hasselbalch"
+      ],
+      "lead": "In a solution buffered at pH 3.9, what is the approximate ratio [ClCH2COO-]/[ClCH2COOH]?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0.1"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        5
+      ],
+      "explanation": {
+        "summary": "Use the Henderson-Hasselbalch equation to find the ratio of conjugate base to acid at a given pH.",
+        "correct": "For chloroacetic acid, pKa = 2.9 (Table 1). pH = pKa + log([A-]/[HA]) gives 3.9 = 2.9 + log([A-]/[HA]), so log([A-]/[HA]) = 1 and [A-]/[HA] = 10. When the pH is above the pKa, the deprotonated form predominates.",
+        "distractors": {
+          "A": "Inverts the ratio, giving [HA]/[A-]; at a pH above the pKa the base form, not the acid form, is in excess.",
+          "C": "A ratio of 1 holds only when pH = pKa (2.9), not at pH 3.9.",
+          "D": "Treats the one-unit gap between pH and pKa as a hundredfold change; each pH unit changes [A-]/[HA] only tenfold, so 100 would require pH 4.9."
+        },
+        "pearl": "pH above pKa: base form wins; each pH unit is a tenfold shift in the ratio.",
+        "highYield": [
+          "pH = pKa + log([A-]/[HA]).",
+          "At pH = pKa, [A-] = [HA].",
+          "pH one unit above pKa: about 91% ionized; two units above: about 99%.",
+          "Buffers work best within about 1 pH unit of the pKa."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Above pKa, proton away",
+          "meaning": "When pH is above pKa the proton is (mostly) away, so the deprotonated form dominates; below pKa it stays on."
+        }
+      },
+      "refs": [
+        "Acids and bases: buffers and the Henderson-Hasselbalch equation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-190",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "research-design",
+      "passageId": "mp-cp-026",
+      "topic": "Controlling variables in a substituent series",
+      "difficulty": 2,
+      "tags": [
+        "cc-5a",
+        "experimental-design",
+        "acids-bases"
+      ],
+      "lead": "Why is series 3 better suited than a comparison of chloroacetic acid with 4-chlorobutanoic acid for isolating the effect of the substituent's distance from the carboxyl group?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "All three acids share one carbon skeleton, so only the chlorine position varies."
+        },
+        {
+          "id": "B",
+          "text": "All three acids have higher pKa values, which are easier to measure accurately."
+        },
+        {
+          "id": "C",
+          "text": "All three acids dissolve more readily in water than the substituted acetic acids."
+        },
+        {
+          "id": "D",
+          "text": "All three acids carry one chlorine, so they test how the number of halogens matters."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Recognize how holding the molecular framework constant isolates a single structural variable.",
+        "correct": "Chloroacetic acid and 4-chlorobutanoic acid differ in both the chlorine's distance and the length of the carbon chain, so any pKa difference could reflect either. In series 3 the skeleton (butanoic acid) is constant and only the chlorine moves from C2 to C3 to C4, so the pKa changes can be attributed to distance alone.",
+        "distractors": {
+          "B": "Ease of measurement is not the reason; 2-chlorobutanoic acid has the same pKa (2.9) as chloroacetic acid, and the issue is confounding, not precision.",
+          "C": "The passage gives no solubility data, and solubility would not determine whether distance is isolated from other structural changes.",
+          "D": "Having one chlorine in each acid holds the halogen count constant; it does not test the effect of the number of halogens, which is series 2."
+        },
+        "pearl": "A clean comparison changes one structural feature and keeps the rest of the molecule the same.",
+        "highYield": [
+          "Confounding: two variables change together, so their effects cannot be separated.",
+          "Series 1 isolates halogen identity; series 2, halogen number; series 3, halogen position.",
+          "Holding temperature and ionic strength constant controls conditions that also affect measured pKa.",
+          "pKa values depend on temperature and solvent, so comparisons need matched conditions."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Same skeleton, one change",
+          "meaning": "Compare molecules that share a skeleton and differ at exactly one site, so the site is the only explanation."
+        }
+      },
+      "refs": [
+        "Research design: controls and confounding variables"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-191",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-027",
+      "topic": "Salt concentration and DNA duplex stability",
+      "difficulty": 1,
+      "tags": [
+        "cc-1b",
+        "dna",
+        "nucleic-acids"
+      ],
+      "lead": "Why did each DNA sample melt at a lower temperature in 0.010 M Na+ than in 0.10 M Na+?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Fewer Na+ ions are available to form hydrogen bonds between paired bases."
+        },
+        {
+          "id": "B",
+          "text": "Fewer Na+ ions are available to break apart the stacked bases in each strand."
+        },
+        {
+          "id": "C",
+          "text": "Lower ionic strength lets more water hydrogen bond to the sugar-phosphate backbone."
+        },
+        {
+          "id": "D",
+          "text": "Less screening by cations leaves more repulsion between the two phosphate backbones."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Explain how cation concentration affects DNA duplex stability through electrostatic screening.",
+        "correct": "Each strand's sugar-phosphate backbone is negatively charged. In the duplex the two backbones are close together and repel each other. Cations such as Na+ cluster around the phosphates and screen this repulsion (paragraph 4). At lower Na+ concentration, screening is weaker, repulsion is greater, the duplex is less stable and it melts at a lower temperature.",
+        "distractors": {
+          "A": "Na+ does not form hydrogen bonds between bases; base pairing uses hydrogen bonds between N-H and O or N atoms of the bases themselves.",
+          "B": "This would predict the reverse: if Na+ destabilized stacking, more Na+ would lower Tm, but Table 1 shows higher Tm at higher Na+.",
+          "C": "Backbone hydration is not the mechanism the passage gives, and it would not explain why screening cations raise Tm."
+        },
+        "pearl": "Cations stabilize duplex DNA by screening the repulsion between its negatively charged backbones.",
+        "highYield": [
+          "DNA backbones carry one negative charge per phosphate at physiological pH.",
+          "Higher [Na+] or Mg2+ raises Tm; low salt lowers it.",
+          "Higher GC content raises Tm.",
+          "Denaturants such as formamide or urea, and high pH, lower Tm."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Salt soothes the spat",
+          "meaning": "Two negative backbones 'argue' (repel); salt cations step in to calm them, so more salt keeps the strands together to a higher temperature."
+        }
+      },
+      "refs": [
+        "Nucleic acids: DNA structure, denaturation and melting temperature"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-192",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-027",
+      "topic": "Estimating GC content from Tm",
+      "difficulty": 2,
+      "tags": [
+        "cc-1b",
+        "dna",
+        "data-interpretation"
+      ],
+      "lead": "A DNA sample of unknown composition, prepared and tested in the same way, has a Tm of 83 °C in 0.10 M Na+. Its GC content is closest to:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "35%"
+        },
+        {
+          "id": "B",
+          "text": "45%"
+        },
+        {
+          "id": "C",
+          "text": "55%"
+        },
+        {
+          "id": "D",
+          "text": "85%"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        3,
+        5
+      ],
+      "explanation": {
+        "summary": "Interpolate a data table to estimate an unknown value.",
+        "correct": "In 0.10 M Na+, Table 1 gives Tm = 81 °C at 40% GC and 85 °C at 50% GC. A Tm of 83 °C lies halfway between, so the GC content is about 45%. The slope in paragraph 5 (about 0.4 °C per percentage point) agrees: 2 °C above 81 corresponds to about 5 points above 40%.",
+        "distractors": {
+          "A": "35% would give a Tm near 79 °C in 0.10 M Na+; this error comes from interpolating below the 40% row instead of above it.",
+          "C": "55% would give a Tm near 87 °C in 0.10 M Na+; this error comes from interpolating above the 50% row instead of below it.",
+          "D": "Reads the 0.010 M Na+ column by mistake: 83 °C is 6 °C above Sample 5 (77 °C), and extrapolating at 0.4 °C per point adds 15 points to 70%. The unknown was measured in 0.10 M Na+, so that column must be used."
+        },
+        "pearl": "Interpolate between the two nearest rows in the correct column.",
+        "highYield": [
+          "Tm rises roughly linearly with GC content (about 0.4 °C per %).",
+          "Always match the condition (here salt level) before reading a table.",
+          "Interpolation within the measured range is safer than extrapolation beyond it.",
+          "GC content can be estimated from Tm when salt and length are fixed."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Right column, then halfway",
+          "meaning": "First find the column that matches the conditions, then locate the two rows that bracket your value and split the difference."
+        }
+      },
+      "refs": [
+        "Nucleic acids: DNA structure, denaturation and melting temperature"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-193",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-027",
+      "topic": "Hyperchromic effect during DNA melting",
+      "difficulty": 2,
+      "tags": [
+        "cc-1b",
+        "dna",
+        "spectroscopy"
+      ],
+      "lead": "As a sample is heated through its Tm, how does its absorbance at 260 nm change, and why?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It decreases, because separated strands scatter less of the ultraviolet light."
+        },
+        {
+          "id": "B",
+          "text": "It increases, because broken hydrogen bonds release protons that absorb light."
+        },
+        {
+          "id": "C",
+          "text": "It increases, because unstacked bases absorb ultraviolet light more strongly."
+        },
+        {
+          "id": "D",
+          "text": "It stays constant, because the number of bases in solution does not change."
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        1,
+        2
+      ],
+      "explanation": {
+        "summary": "Explain the hyperchromic effect and how it is used to follow DNA melting.",
+        "correct": "The aromatic bases absorb near 260 nm. In the duplex, stacking between neighboring bases suppresses this absorbance. When the strands separate, the bases unstack and absorb more strongly, so A260 rises by roughly 30 to 40 percent (paragraph 1). Tm is read at the midpoint of this rise.",
+        "distractors": {
+          "A": "Gets the direction wrong and invents a scattering mechanism; the passage states that absorbance rises as the strands separate.",
+          "B": "Right direction, wrong cause: released protons are not the absorbing species; the change comes from the bases themselves losing their stacking.",
+          "D": "Assumes absorbance depends only on how many bases are present; in fact it also depends on their environment, and stacking lowers it."
+        },
+        "pearl": "Melted (single-stranded) DNA absorbs more at 260 nm than duplex DNA: the hyperchromic effect.",
+        "highYield": [
+          "Nucleic acids absorb maximally near 260 nm; proteins near 280 nm.",
+          "Hyperchromic effect: A260 rises when DNA denatures.",
+          "Hypochromic shift: A260 falls when strands re-anneal.",
+          "Tm is the midpoint of the melting curve, where half the DNA is single-stranded."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Hyper when apart",
+          "meaning": "Strands apart make absorbance hyper (higher); stacked together they keep it lower."
+        }
+      },
+      "refs": [
+        "Nucleic acids: DNA structure, denaturation and melting temperature"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-194",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-027",
+      "topic": "Trading off salt and GC effects on Tm",
+      "difficulty": 3,
+      "tags": [
+        "cc-1b",
+        "dna",
+        "data-interpretation"
+      ],
+      "lead": "According to Table 1, lowering the Na+ concentration from 0.10 M to 0.010 M changes Tm by about as much as lowering the GC content by:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "about 40 percentage points."
+        },
+        {
+          "id": "B",
+          "text": "about 16 percentage points."
+        },
+        {
+          "id": "C",
+          "text": "about 10 percentage points."
+        },
+        {
+          "id": "D",
+          "text": "about 4 percentage points."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        3,
+        5
+      ],
+      "explanation": {
+        "summary": "Compare the size of two effects on Tm by expressing one in units of the other.",
+        "correct": "A tenfold drop in Na+ lowers Tm by about 16 °C (for example, 77 to 61 °C for Sample 1). GC content raises Tm by about 0.4 °C per percentage point, so 16 °C corresponds to 16 / 0.4 = 40 percentage points. The table confirms it: Sample 5 (70% GC) in 0.010 M Na+ melts at 77 °C, the same as Sample 1 (30% GC) in 0.10 M Na+.",
+        "distractors": {
+          "B": "Uses the 16 °C temperature change directly as a number of percentage points, without converting through the 0.4 °C per point slope.",
+          "C": "Assumes the 10 percentage-point step between adjacent rows matches the salt effect, but adjacent rows differ by only about 4 °C.",
+          "D": "Confuses the 4 °C change per 10-point GC step with the GC change itself, which underestimates the salt effect tenfold."
+        },
+        "pearl": "Compare two effects by converting both into the same units, here degrees of Tm.",
+        "highYield": [
+          "Tenfold change in [Na+] shifts Tm by about 16 °C for long DNA.",
+          "Each 1% GC adds about 0.4 °C to Tm.",
+          "Equal Tm can arise from different combinations of composition and salt.",
+          "Short duplexes melt lower than long ones of the same composition."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Convert, then compare",
+          "meaning": "To compare a salt effect with a composition effect, express both in degrees of Tm using the slopes, then divide."
+        }
+      },
+      "refs": [
+        "Nucleic acids: DNA structure, denaturation and melting temperature"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-195",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "research-design",
+      "passageId": "mp-cp-027",
+      "topic": "Controlling DNA fragment length",
+      "difficulty": 2,
+      "tags": [
+        "cc-1b",
+        "experimental-design",
+        "dna"
+      ],
+      "lead": "Why did the researchers shear every sample to fragments of similar average length?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Shearing raises the GC content of each sample, making the differences easier to see."
+        },
+        {
+          "id": "B",
+          "text": "Shearing lets the strands re-anneal quickly, so each sample melts at a single temperature."
+        },
+        {
+          "id": "C",
+          "text": "Shearing exposes the bases to solvent, which raises the absorbance of the duplex at 260 nm."
+        },
+        {
+          "id": "D",
+          "text": "Fragment length also affects Tm, so matching it removes a source of confounding variation."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        2
+      ],
+      "explanation": {
+        "summary": "Identify a controlled variable and explain why it must be held constant.",
+        "correct": "Tm depends on duplex length as well as composition and salt: shorter duplexes have fewer stabilizing interactions per molecule and melt at lower temperatures. If samples differed in fragment length, differences in Tm could not be attributed to GC content or Na+ alone. Matching lengths makes length a controlled variable.",
+        "distractors": {
+          "A": "Shearing breaks the backbone into shorter pieces but cannot change the proportion of G-C pairs, which is fixed by the sequence.",
+          "B": "Rapid re-annealing would blur rather than sharpen the melting transition; shearing was done to match length, not to promote re-annealing.",
+          "C": "Shearing does not unstack the bases in intact duplex regions; the absorbance rise comes from strand separation during heating."
+        },
+        "pearl": "Hold constant any variable other than the ones under study that could change the outcome.",
+        "highYield": [
+          "Controlled variables are kept the same across conditions to avoid confounding.",
+          "Duplex length, GC content, salt and denaturants all affect Tm.",
+          "Independent variables here: GC content and [Na+]; dependent variable: Tm.",
+          "Shearing shortens DNA without altering its base composition."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Same length, fair race",
+          "meaning": "Melting is a race against heat; give every sample the same length so composition and salt are the only differences."
+        }
+      },
+      "refs": [
+        "Research design: controlled variables"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-196",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-028",
+      "topic": "Role of the acid catalyst in esterification",
+      "difficulty": 3,
+      "tags": [
+        "cc-5d",
+        "cc-5e",
+        "esterification",
+        "catalysis"
+      ],
+      "lead": "Which statement about the role of sulfuric acid is most consistent with the passage and with Trials 1 and 5?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It raises the equilibrium constant by making the ester more stable than the acid."
+        },
+        {
+          "id": "B",
+          "text": "It speeds the approach to equilibrium without changing the equilibrium position."
+        },
+        {
+          "id": "C",
+          "text": "It is consumed as a reactant, so the ester yield is limited by the amount added."
+        },
+        {
+          "id": "D",
+          "text": "It deprotonates the alcohol so that the alkoxide can attack the carbonyl carbon."
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Distinguish the kinetic role of a catalyst from the thermodynamic position of an equilibrium.",
+        "correct": "Without catalyst (Trial 5), only 7% ester forms in 2 h; with catalyst (Trial 1), the yield reaches the equilibrium value of about 66% in the same time. The catalyst protonates the carbonyl oxygen, making the carbonyl carbon more electrophilic (paragraph 2), which lowers the activation energy for both forward and reverse reactions. It therefore speeds the approach to equilibrium, and it is regenerated, so it does not change K or the equilibrium yield.",
+        "distractors": {
+          "A": "Catalysts lower the activation energy of the forward and reverse reactions equally and cannot change K, which depends only on the free energy difference between reactants and products.",
+          "C": "Paragraph 2 states that the catalyst is regenerated; only a small amount is used, and the yield is set by the equilibrium, not by the amount of acid.",
+          "D": "A strong acid cannot generate alkoxide; it protonates the carbonyl oxygen. Under these acidic conditions the neutral alcohol is the nucleophile."
+        },
+        "pearl": "A catalyst changes how fast equilibrium is reached, never where it lies.",
+        "highYield": [
+          "Catalysts lower Ea for both directions and are regenerated.",
+          "K depends on ΔG standard (ΔG = -RT ln K), not on catalysts.",
+          "In Fischer esterification, acid activates the carbonyl by protonating its oxygen.",
+          "Acid-catalyzed mechanisms avoid strongly basic species such as alkoxides."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Catalysts change the speed, not the destination",
+          "meaning": "A catalyst is a faster road to the same city: the equilibrium mixture is the same, it just arrives sooner."
+        }
+      },
+      "refs": [
+        "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-197",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-cp-028",
+      "topic": "Inferring equilibrium from time-course data",
+      "difficulty": 1,
+      "tags": [
+        "cc-5e",
+        "equilibrium",
+        "data-interpretation"
+      ],
+      "lead": "The similar yields in Trials 1 and 2 most directly indicate that:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "the catalyzed mixture had essentially reached equilibrium within 2 hours."
+        },
+        {
+          "id": "B",
+          "text": "heating beyond 2 hours decomposed part of the ester back into the acid."
+        },
+        {
+          "id": "C",
+          "text": "the sulfuric acid catalyst lost most of its activity after about 2 hours."
+        },
+        {
+          "id": "D",
+          "text": "the ester yield is limited by the amount of sulfuric acid in the flask."
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Use unchanged yield over time as evidence that a reversible reaction has reached equilibrium.",
+        "correct": "Trials 1 and 2 differ only in reflux time (2 h vs 6 h), and the yield barely changes (66% vs 67%). If the reaction were still proceeding at 2 h, the extra 4 h would have produced more ester. A composition that no longer changes with time is the signature of equilibrium, as the authors conclude in paragraph 4.",
+        "distractors": {
+          "B": "Decomposition would lower the yield at 6 h; instead the yield is unchanged (66% vs 67%), so no net loss of ester occurred.",
+          "C": "A dead catalyst would stop the approach to equilibrium, but the 66% yield already matches the expected equilibrium value for K near 4, and no evidence of deactivation is given.",
+          "D": "The catalyst amount was not varied between Trials 1 and 2, so these data say nothing about it; Trials 3 and 4 also exceed 66% with the same catalyst."
+        },
+        "pearl": "When the composition stops changing with time, the system is at equilibrium.",
+        "highYield": [
+          "At equilibrium, forward and reverse rates are equal and concentrations are constant.",
+          "Constant yield over time does not mean the reaction has stopped at the molecular level.",
+          "Compare trials that differ in only one variable to interpret a table.",
+          "An equimolar Fischer esterification with K = 4 gives about a 67% yield."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Flat line, finish line",
+          "meaning": "When yield goes flat over time, the reaction has reached its equilibrium finish line."
+        }
+      },
+      "refs": [
+        "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-198",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-028",
+      "topic": "Calculating K from equilibrium yield",
+      "difficulty": 3,
+      "tags": [
+        "cc-5e",
+        "equilibrium",
+        "esterification"
+      ],
+      "lead": "Using the equilibrium yield from the equimolar trials, about two-thirds conversion, what is the approximate equilibrium constant for the esterification?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0.67"
+        },
+        {
+          "id": "B",
+          "text": "1.3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        1,
+        4
+      ],
+      "explanation": {
+        "summary": "Calculate an equilibrium constant from an equilibrium yield using an ICE table.",
+        "correct": "Start with 1 mol acid and 1 mol alcohol. At two-thirds conversion, ester = water = 2/3 mol and acid = alcohol = 1/3 mol. Volume cancels because both sides have two species, so K = (2/3)(2/3) / [(1/3)(1/3)] = (4/9)/(1/9) = 4. This matches the value near 4 cited in paragraph 1.",
+        "distractors": {
+          "A": "Uses the fractional yield itself (0.67) as K; yield and equilibrium constant are different quantities.",
+          "B": "Puts both products in the numerator but only one reactant in the denominator: (4/9)/(1/3) = 1.3.",
+          "C": "Takes the ratio of a single product to a single reactant, (2/3)/(1/3) = 2, forgetting that each side has two species."
+        },
+        "pearl": "Set up an ICE table and include every species in the K expression with its coefficient.",
+        "highYield": [
+          "K = [ester][water] / ([acid][alcohol]) for Fischer esterification.",
+          "With equal numbers of moles on each side, volume cancels from K.",
+          "Equimolar start, K = 4: x/(1 - x) = 2, so x = 2/3.",
+          "With a 3:1 excess of one reactant and K = 4, conversion of the other is about 90%."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "ICE before K",
+          "meaning": "Write Initial, Change and Equilibrium amounts first; then plug every equilibrium species into K."
+        }
+      },
+      "refs": [
+        "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-199",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-cp-028",
+      "topic": "Mechanism: which oxygen ends up where",
+      "difficulty": 2,
+      "tags": [
+        "cc-5d",
+        "esterification",
+        "reaction-mechanisms"
+      ],
+      "lead": "In a planned follow-up, the group will repeat Trial 1 using 1-butanol in which the oxygen atom is the isotope 18O. Based on the mechanism in paragraph 2, where will the 18O label appear?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In the water, because the alcohol loses its hydroxyl group"
+        },
+        {
+          "id": "B",
+          "text": "In the ester carbonyl oxygen, after the C=O bond reforms"
+        },
+        {
+          "id": "C",
+          "text": "In the ester, as the oxygen bonded to the butyl group"
+        },
+        {
+          "id": "D",
+          "text": "Split evenly between the ester and the water formed"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        2
+      ],
+      "explanation": {
+        "summary": "Trace atoms through the addition-elimination mechanism of Fischer esterification.",
+        "correct": "The alcohol oxygen is the nucleophile that attacks the protonated carbonyl carbon, and it stays bonded to both that carbon and the butyl group. The water that leaves comes from a hydroxyl group of the original carboxylic acid. Therefore the 18O ends up as the single-bonded oxygen joining the acyl group to the butyl group in the ester, and the water is unlabeled.",
+        "distractors": {
+          "A": "Reverses the roles: the carboxylic acid loses an OH (as water), while the alcohol keeps its oxygen and loses only its proton.",
+          "B": "The carbonyl oxygen of the ester comes from the carboxylic acid; the alcohol oxygen becomes the alkoxy oxygen, not the C=O oxygen.",
+          "D": "The alcohol oxygen is never released into water in this mechanism, so the label is not distributed between the two products."
+        },
+        "pearl": "In Fischer esterification the acid loses OH and the alcohol loses H; the alcohol's oxygen stays in the ester.",
+        "highYield": [
+          "Fischer esterification is nucleophilic acyl substitution (addition-elimination).",
+          "The alcohol oxygen becomes the ester's alkoxy (OR) oxygen.",
+          "The leaving water comes from the carboxylic acid's OH.",
+          "Isotopic labeling is a standard way to trace bonds broken and formed in a mechanism."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Acid gives OH, alcohol gives H",
+          "meaning": "Water is built from the acid's OH and the alcohol's H, so the alcohol's oxygen stays in the ester."
+        }
+      },
+      "refs": [
+        "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-200",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-cp-028",
+      "topic": "Le Chatelier's principle in esterification",
+      "difficulty": 2,
+      "tags": [
+        "cc-5e",
+        "equilibrium",
+        "le-chatelier"
+      ],
+      "lead": "Starting from the conditions of Trial 1, which change would lower the equilibrium yield of butyl propanoate?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Adding water to the reaction mixture at the start"
+        },
+        {
+          "id": "B",
+          "text": "Using a threefold excess of propanoic acid instead"
+        },
+        {
+          "id": "C",
+          "text": "Adding molecular sieves to absorb water as it forms"
+        },
+        {
+          "id": "D",
+          "text": "Doubling the amount of sulfuric acid catalyst used"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1,
+        3
+      ],
+      "explanation": {
+        "summary": "Predict how adding or removing a species shifts an equilibrium.",
+        "correct": "Water is a product. Adding it at the start raises Q relative to K, so the equilibrium shifts toward the reactants, consuming ester and lowering the yield. This is the reverse of the Dean-Stark strategy in Trial 4, which removes water to drive the reaction forward.",
+        "distractors": {
+          "B": "An excess of either reactant shifts the equilibrium toward products and raises the yield relative to the limiting reagent, as Trial 3 shows with excess alcohol.",
+          "C": "Removing water, whether by a Dean-Stark trap (Trial 4) or by drying agents, pulls the equilibrium toward products and raises the yield.",
+          "D": "More catalyst makes equilibrium arrive faster but does not change K or the equilibrium composition; it lowers the barrier for the forward and reverse reactions equally."
+        },
+        "pearl": "Adding a product pushes an equilibrium back toward reactants; removing a product pulls it forward.",
+        "highYield": [
+          "Le Chatelier: a system shifts to partly offset an imposed change.",
+          "Remove a product or add a reactant: shift to products.",
+          "Catalysts change rate only, not equilibrium position.",
+          "Water removal (Dean-Stark, molecular sieves) is a common way to drive condensation reactions."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Add it, it shifts away",
+          "meaning": "Add a species and the equilibrium shifts away from that side; remove it and the equilibrium shifts toward it."
+        }
+      },
+      "refs": [
+        "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-201",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "topic": "Standing waves on a string: harmonics",
+      "difficulty": 1,
+      "tags": [
+        "cc-4d",
+        "waves",
+        "standing-waves"
+      ],
+      "stem": "A guitar string 0.50 m long is fixed at both ends. Transverse waves travel along it at 100 m/s.",
+      "lead": "What is the frequency of the third harmonic on this string?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "100 Hz"
+        },
+        {
+          "id": "B",
+          "text": "150 Hz"
+        },
+        {
+          "id": "C",
+          "text": "300 Hz"
+        },
+        {
+          "id": "D",
+          "text": "600 Hz"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "summary": "Find harmonic frequencies for a string fixed at both ends.",
+        "correct": "For a string fixed at both ends, the allowed wavelengths are λn = 2L/n, so fn = nv/(2L). For n = 3: f3 = 3(100 m/s)/(2 x 0.50 m) = 300/1.0 = 300 Hz. The fundamental is 100 Hz, and every harmonic is an integer multiple of it.",
+        "distractors": {
+          "A": "100 Hz is the fundamental (n = 1), not the third harmonic.",
+          "B": "Uses the closed-open tube formula f = nv/(4L), which applies to a system with one node end and one antinode end, not a string fixed at both ends.",
+          "D": "Drops the 2 in the denominator, using f = nv/L, which doubles every harmonic frequency."
+        },
+        "pearl": "Fixed at both ends: fn = nv/2L, all integer harmonics allowed.",
+        "highYield": [
+          "String fixed at both ends or tube open at both ends: λn = 2L/n, fn = nv/(2L), n = 1, 2, 3...",
+          "Tube closed at one end: λn = 4L/n, fn = nv/(4L), odd n only.",
+          "Nodes sit at fixed ends; antinodes at open ends.",
+          "Wave speed on a string: v = √(T/µ), set by tension and linear density."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Same ends, 2L; mixed ends, 4L",
+          "meaning": "If both ends are alike (both fixed or both open), use 2L and all harmonics; if the ends differ, use 4L and odd harmonics only."
+        }
+      },
+      "refs": [
+        "Waves: standing waves and harmonics"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-202",
+      "step": "cp",
+      "system": "physics",
+      "discipline": "reasoning",
+      "topic": "Photoelectric effect: maximum kinetic energy",
+      "difficulty": 2,
+      "tags": [
+        "cc-4e",
+        "photoelectric-effect",
+        "quantum"
+      ],
+      "stem": "Light with photon energy 5.0 eV shines on a metal surface whose work function is 2.0 eV, and electrons are ejected.",
+      "lead": "If the frequency of the light is doubled, what will the maximum kinetic energy of the ejected electrons be?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3.0 eV"
+        },
+        {
+          "id": "B",
+          "text": "8.0 eV"
+        },
+        {
+          "id": "C",
+          "text": "6.0 eV"
+        },
+        {
+          "id": "D",
+          "text": "10.0 eV"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "summary": "Apply the photoelectric equation KEmax = hf - φ when the photon frequency changes.",
+        "correct": "Photon energy is proportional to frequency (E = hf), so doubling f doubles the photon energy from 5.0 eV to 10.0 eV. The work function, a property of the metal, is unchanged at 2.0 eV. KEmax = 10.0 eV - 2.0 eV = 8.0 eV. Originally KEmax was 5.0 - 2.0 = 3.0 eV.",
+        "distractors": {
+          "A": "Assumes the electrons' energy does not depend on frequency, as if only intensity mattered; that is true of intensity, not frequency.",
+          "C": "Doubles the original kinetic energy (2 x 3.0 eV); only the photon energy doubles, and the work function is subtracted once.",
+          "D": "Doubles the photon energy correctly but forgets to subtract the work function needed to free the electron."
+        },
+        "pearl": "Frequency sets each electron's energy; intensity sets how many electrons there are.",
+        "highYield": [
+          "KEmax = hf - φ (Einstein's photoelectric equation).",
+          "Threshold frequency f0 = φ/h; below it, no electrons are ejected at any intensity.",
+          "Raising intensity at fixed frequency increases the current, not KEmax.",
+          "Stopping voltage: eV_stop = KEmax."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Pay the toll, keep the change",
+          "meaning": "Each photon pays the work-function toll to free an electron; whatever energy is left over is the electron's maximum kinetic energy."
+        }
+      },
+      "refs": [
+        "Atomic physics: photoelectric effect"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-203",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "reasoning",
+      "topic": "Graham's law of effusion",
+      "difficulty": 2,
+      "tags": [
+        "cc-4b",
+        "gases",
+        "grahams-law"
+      ],
+      "stem": "Samples of hydrogen gas (H2) and oxygen gas (O2) are held at the same temperature and pressure in identical containers, each with the same tiny pinhole.",
+      "lead": "What is the ratio of the effusion rate of H2 to that of O2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1/16"
+        },
+        {
+          "id": "B",
+          "text": "1/4"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "summary": "Use Graham's law to compare effusion rates of gases with different molar masses.",
+        "correct": "Graham's law: rate1/rate2 = √(M2/M1). For H2 (M = 2 g/mol) and O2 (M = 32 g/mol): rate(H2)/rate(O2) = √(32/2) = √(16) = 4. The lighter gas effuses faster because, at the same temperature, its molecules have the same average kinetic energy but a higher average speed.",
+        "distractors": {
+          "A": "Inverts the ratio and also forgets the square root: 2/32 = 1/16.",
+          "B": "Takes the square root correctly but inverts the ratio, predicting that the lighter gas is slower.",
+          "D": "Uses the molar mass ratio directly (32/2 = 16) and forgets the square root."
+        },
+        "pearl": "Effusion rate goes as 1 over the square root of molar mass.",
+        "highYield": [
+          "Graham's law: rate1/rate2 = √(M2/M1).",
+          "At equal temperature, all ideal gases have the same average kinetic energy, (3/2)kT per molecule.",
+          "rms speed = √(3RT/M).",
+          "Time to effuse a given amount is proportional to √(M)."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Light and fast, root of the mass",
+          "meaning": "Lighter gases escape faster, by the square root of the mass ratio: a gas 16 times heavier is only 4 times slower."
+        }
+      },
+      "refs": [
+        "Gases: kinetic molecular theory and Graham's law"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-204",
+      "step": "cp",
+      "system": "general-chemistry",
+      "discipline": "knowledge",
+      "topic": "Assigning oxidation states of nitrogen",
+      "difficulty": 1,
+      "tags": [
+        "cc-4e",
+        "oxidation-states",
+        "redox"
+      ],
+      "stem": "Nitrogen occurs in many oxidation states in biological and environmental chemistry, from ammonium in amino acid metabolism to nitrate in soil.",
+      "lead": "In which species does nitrogen have an oxidation state of +3?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "NO2-"
+        },
+        {
+          "id": "B",
+          "text": "NO3-"
+        },
+        {
+          "id": "C",
+          "text": "NH4+"
+        },
+        {
+          "id": "D",
+          "text": "N2O"
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "summary": "Assign oxidation states using the rule that they sum to the overall charge.",
+        "correct": "Oxygen is -2 and hydrogen is +1 in these species, and the oxidation states must sum to the overall charge. In NO2-: N + 2(-2) = -1, so N = +3. Checking the others: NO3-, N + 3(-2) = -1 gives +5; NH4+, N + 4(+1) = +1 gives -3; N2O, 2N + (-2) = 0 gives +1.",
+        "distractors": {
+          "B": "In nitrate, N + 3(-2) = -1, so N = +5. Choosing it can come from ignoring the ion's charge and counting oxygens loosely.",
+          "C": "In ammonium, N + 4(+1) = +1, so N = -3; nitrogen is more electronegative than hydrogen and takes the negative state.",
+          "D": "In N2O, the -2 of oxygen is shared by two nitrogens: 2N - 2 = 0, so each N is +1, not +2 or +3."
+        },
+        "pearl": "Oxidation states must add up to the charge on the species.",
+        "highYield": [
+          "Sum of oxidation states = overall charge.",
+          "O is usually -2 (peroxides -1; OF2 +2); H is +1 with nonmetals, -1 in metal hydrides.",
+          "Nitrogen ranges from -3 (NH3, NH4+) to +5 (NO3-, HNO3).",
+          "Fluorine is always -1 in compounds."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Sum to the charge",
+          "meaning": "Assign the easy atoms first (O as -2, H as +1), then solve for the unknown so the total equals the charge on the species."
+        }
+      },
+      "refs": [
+        "Redox: oxidation numbers"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-205",
+      "step": "cp",
+      "system": "organic-chemistry",
+      "discipline": "knowledge",
+      "topic": "Basicity of nitrogen compounds",
+      "difficulty": 2,
+      "tags": [
+        "cc-5d",
+        "amines",
+        "acids-bases"
+      ],
+      "stem": "Many drugs contain nitrogen, and whether that nitrogen is protonated at physiological pH depends on how basic it is.",
+      "lead": "Which of the following compounds is the strongest base in water?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Aniline (C6H5NH2)"
+        },
+        {
+          "id": "B",
+          "text": "Pyrrole (C4H4NH)"
+        },
+        {
+          "id": "C",
+          "text": "Acetamide (CH3CONH2)"
+        },
+        {
+          "id": "D",
+          "text": "Cyclohexylamine (C6H11NH2)"
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "summary": "Rank nitrogen bases by the availability of the nitrogen lone pair.",
+        "correct": "Basicity depends on how available the nitrogen lone pair is for bonding to a proton. In cyclohexylamine the lone pair sits on an sp3 nitrogen attached to an alkyl group and is not delocalized, so it is readily protonated (conjugate acid pKa about 10.6). In each of the other compounds the lone pair is delocalized by resonance and much less available.",
+        "distractors": {
+          "A": "In aniline the lone pair is delocalized into the benzene ring, so aniline is about a million times weaker a base than an alkylamine (conjugate acid pKa about 4.6).",
+          "B": "Pyrrole's lone pair is part of the aromatic sextet; protonating nitrogen would destroy aromaticity, so pyrrole is essentially non-basic at nitrogen.",
+          "C": "In an amide the nitrogen lone pair is delocalized onto the carbonyl oxygen, so amide nitrogens are not appreciably basic."
+        },
+        "pearl": "The more delocalized the nitrogen lone pair, the weaker the base.",
+        "highYield": [
+          "Alkylamines (conjugate acid pKa about 10 to 11) are stronger bases than arylamines (about 4 to 5).",
+          "Amides are not basic at nitrogen because of resonance with the carbonyl.",
+          "Pyrrole's lone pair is aromatic; pyridine's lone pair is not, so pyridine is basic (pKa about 5.2).",
+          "Electron-donating groups raise amine basicity; electron-withdrawing groups lower it."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Free pair, strong base",
+          "meaning": "If the nitrogen lone pair is free (not tied up in resonance or aromaticity), the compound is a good base; if it is shared, basicity drops."
+        }
+      },
+      "refs": [
+        "Amines: structure and basicity"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-cp-206",
+      "step": "cp",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "topic": "Isoelectric point from a titration curve",
+      "difficulty": 3,
+      "tags": [
+        "cc-1a",
+        "amino-acids",
+        "titration"
+      ],
+      "stem": "A solution of fully protonated histidine is titrated with NaOH. The titration curve shows three buffering regions centered at pH 1.8 (alpha-carboxyl group), pH 6.0 (imidazole side chain) and pH 9.2 (alpha-amino group).",
+      "lead": "What is the isoelectric point of histidine?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3.9"
+        },
+        {
+          "id": "B",
+          "text": "7.6"
+        },
+        {
+          "id": "C",
+          "text": "5.7"
+        },
+        {
+          "id": "D",
+          "text": "6.0"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "summary": "Determine the pI of an amino acid with an ionizable side chain from its pKa values.",
+        "correct": "Track the net charge as pH rises. Below pH 1.8 histidine is +2 (protonated amino group and imidazole, neutral carboxyl). Past pKa 1.8 the carboxyl loses its proton: net +1. Past pKa 6.0 the imidazole loses its proton: net 0. Past pKa 9.2 the amino group loses its proton: net -1. The neutral form exists between pKa 6.0 and 9.2, so pI = (6.0 + 9.2)/2 = 7.6.",
+        "distractors": {
+          "A": "Averages the first two pKa values (1.8 and 6.0), the rule for an acidic amino acid; histidine's side chain is basic.",
+          "C": "Averages all three pKa values; the pI is the average of only the two pKa values that flank the neutral species.",
+          "D": "Takes the side-chain pKa as the pI; at pH 6.0 half of the molecules still carry a +1 charge."
+        },
+        "pearl": "pI = the average of the two pKa values on either side of the neutral form.",
+        "highYield": [
+          "For amino acids without ionizable side chains, pI = (pKa1 + pKa2)/2.",
+          "Basic amino acids (His, Lys, Arg): average the side-chain and alpha-amino pKa values.",
+          "Acidic amino acids (Asp, Glu): average the alpha-carboxyl and side-chain pKa values.",
+          "Midpoints of buffering regions on a titration curve correspond to pKa values; at the pI, net charge is zero."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Bracket the zero",
+          "meaning": "Write the net charge in each pH range, find the range where it is zero, and average the two pKa values that bracket it."
+        }
+      },
+      "refs": [
+        "Amino acids: titration curves and isoelectric point"
+      ],
+      "status": "draft-ai"
     }
-   },
-   "refs": [
-    "Capacitors: capacitance, dielectrics and stored energy"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-182",
-   "step": "cp",
-   "system": "physics",
-   "discipline": "reasoning",
-   "passageId": "mp-cp-025",
-   "topic": "Energy stored vs capacitor voltage",
-   "difficulty": 1,
-   "tags": [
-    "cc-4c",
-    "capacitors",
-    "energy"
-   ],
-   "lead": "If Design B were instead charged to 2000 V, how much energy would it store?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "200 J"
-    },
-    {
-     "id": "B",
-     "text": "400 J"
-    },
-    {
-     "id": "C",
-     "text": "100 J"
-    },
-    {
-     "id": "D",
-     "text": "800 J"
-    }
-   ],
-   "answer": "B",
-   "ref": [
-    2,
-    3
-   ],
-   "explanation": {
-    "summary": "Apply U = (1/2)CV^2 to see how stored energy scales with voltage.",
-    "correct": "U = (1/2)CV^2 = (1/2)(200 x 10^-6 F)(2000 V)^2 = (1/2)(2 x 10^-4)(4 x 10^6) = 400 J. Equivalently, energy scales with V^2, so doubling V from 1000 V to 2000 V multiplies the 100 J in Table 1 by 4.",
-    "distractors": {
-     "A": "Treats energy as proportional to V rather than V^2: doubling V doubles 100 J to 200 J.",
-     "C": "Assumes the energy is fixed by the capacitor itself; stored energy depends on how far the capacitor is charged.",
-     "D": "Uses U = QV and drops the factor of 1/2: Q = 0.4 C times 2000 V gives 800 J."
-    },
-    "pearl": "Capacitor energy goes as the square of voltage: double V, quadruple U.",
-    "highYield": [
-     "U = (1/2)CV^2: energy is quadratic in voltage.",
-     "The 1/2 arises because the charging voltage rises from 0 to V as charge is added.",
-     "Q = CV is linear in V.",
-     "1 μF = 10^-6 F."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Half C V squared",
-     "meaning": "Say it as a phrase: 'half C V squared.' The squared V is why voltage is the big lever on stored energy."
-    }
-   },
-   "refs": [
-    "Capacitors: capacitance, dielectrics and stored energy"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-183",
-   "step": "cp",
-   "system": "physics",
-   "discipline": "reasoning",
-   "passageId": "mp-cp-025",
-   "topic": "RC discharge: time constant and peak current",
-   "difficulty": 3,
-   "tags": [
-    "cc-4c",
-    "circuits",
-    "rc-circuits"
-   ],
-   "lead": "If Design C were discharged into a patient whose transthoracic impedance is 100 ohms rather than 50 ohms, what would be the time constant and peak current of the pulse?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "τ = 10 ms; peak current = 20 A"
-    },
-    {
-     "id": "B",
-     "text": "τ = 20 ms; peak current = 10 A"
-    },
-    {
-     "id": "C",
-     "text": "τ = 40 ms; peak current = 20 A"
-    },
-    {
-     "id": "D",
-     "text": "τ = 40 ms; peak current = 10 A"
-    }
-   ],
-   "answer": "D",
-   "ref": [
-    3
-   ],
-   "explanation": {
-    "summary": "Predict how load resistance changes the time constant and peak current of a capacitor discharge.",
-    "correct": "τ = RC = (100 ohms)(400 x 10^-6 F) = 4 x 10^-2 s = 40 ms, twice the 20 ms in Table 1. Peak current = V/R = 1000 V / 100 ohms = 10 A, half the 20 A in Table 1. Doubling R slows the discharge and lowers the peak current.",
-    "distractors": {
-     "A": "Divides the time constant by 2 instead of multiplying (treating τ as C/R) and leaves the peak current unchanged.",
-     "B": "Correctly halves the current but leaves τ at its 50-ohm value, forgetting that τ = RC grows with R.",
-     "C": "Correctly doubles τ but keeps the peak current at 20 A, forgetting that the peak current V/R falls as R rises."
-    },
-    "pearl": "A larger load resistance makes the pulse longer and lower: τ rises with R, I_peak falls with R.",
-    "highYield": [
-     "τ = RC; units ohm x farad = second.",
-     "After one τ, a discharging capacitor's voltage and current fall to about 37% of their starting values.",
-     "Peak discharge current I0 = V0/R.",
-     "After about 5τ the capacitor is essentially discharged."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Bigger R: longer and lower",
-     "meaning": "A higher resistance stretches the RC pulse (τ up) and flattens its peak (V/R down)."
-    }
-   },
-   "refs": [
-    "Circuits: RC discharge and time constant"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-184",
-   "step": "cp",
-   "system": "physics",
-   "discipline": "knowledge",
-   "passageId": "mp-cp-025",
-   "topic": "Dielectric inserted at constant voltage",
-   "difficulty": 3,
-   "tags": [
-    "cc-4c",
-    "capacitors",
-    "dielectrics"
-   ],
-   "lead": "In the follow-up proposed in paragraph 5, how would the new film change the capacitance, the stored charge and the stored energy of the bank?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "C doubles, Q doubles and the stored energy doubles."
-    },
-    {
-     "id": "B",
-     "text": "C doubles, Q is unchanged and the stored energy halves."
-    },
-    {
-     "id": "C",
-     "text": "C halves, Q halves and the stored energy halves."
-    },
-    {
-     "id": "D",
-     "text": "C doubles, Q doubles and the stored energy quadruples."
-    }
-   ],
-   "answer": "A",
-   "ref": [
-    2,
-    5
-   ],
-   "explanation": {
-    "summary": "Determine how a dielectric changes C, Q and U when a capacitor stays connected to a fixed-voltage source.",
-    "correct": "C = κε0A/d, so doubling κ at the same thickness doubles C. The supply holds V fixed, so Q = CV doubles as the supply pushes on more charge. Energy U = (1/2)CV^2 also doubles because C doubles while V is unchanged.",
-    "distractors": {
-     "B": "This describes an isolated capacitor, where Q is fixed: then U = Q^2/(2C) halves. Paragraph 5 says the bank stays connected to its supply, which fixes V instead.",
-     "C": "Reverses the effect of a dielectric: a higher dielectric constant increases capacitance, it does not reduce it.",
-     "D": "Gets C and Q right but squares the factor of 2, as if V had doubled; with V fixed, U scales linearly with C."
-    },
-    "pearl": "Before using a capacitor formula, decide what is held fixed: V (connected to a source) or Q (isolated).",
-    "highYield": [
-     "C = κε0A/d: capacitance scales with κ and A, inversely with d.",
-     "Connected to a battery: V fixed; inserting a dielectric raises Q and U.",
-     "Isolated: Q fixed; inserting a dielectric lowers V and U.",
-     "κ is at least 1; vacuum has κ = 1."
-    ],
-    "mnemonic": {
-     "type": "contrast",
-     "source": "original",
-     "text": "Battery fixes V; isolation fixes Q",
-     "meaning": "Connected to a source, voltage is the constant, so use U = (1/2)CV^2. Isolated, charge is the constant, so use U = Q^2/(2C). The same dielectric then raises energy in one case and lowers it in the other."
-    }
-   },
-   "refs": [
-    "Capacitors: capacitance, dielectrics and stored energy"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-185",
-   "step": "cp",
-   "system": "physics",
-   "discipline": "research-design",
-   "passageId": "mp-cp-025",
-   "topic": "Isolating a variable in a design comparison",
-   "difficulty": 2,
-   "tags": [
-    "cc-4c",
-    "experimental-design",
-    "capacitors"
-   ],
-   "lead": "The team wants to test whether peak current, independent of stored energy, affects the rate of successful defibrillation in a bench model of fibrillating tissue. Which pair of designs is best suited to this comparison?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "Design B and Design C"
-    },
-    {
-     "id": "B",
-     "text": "Design A and Design C"
-    },
-    {
-     "id": "C",
-     "text": "Design B and Design D"
-    },
-    {
-     "id": "D",
-     "text": "Design A and Design D"
-    }
-   ],
-   "answer": "B",
-   "ref": [
-    3,
-    4
-   ],
-   "explanation": {
-    "summary": "Choose a comparison that varies the variable of interest while holding a potential confounder constant.",
-    "correct": "To isolate the effect of peak current, the two designs should store the same energy but deliver different peak currents. Designs A and C both store 200 J, but A peaks at 40 A and C at 20 A. Any difference in outcome can then be attributed to peak current (and the pulse shape that goes with it) rather than to stored energy.",
-    "distractors": {
-     "A": "B and C share the same 20 A peak but store 100 J vs 200 J; this pair isolates stored energy, the opposite of what is wanted.",
-     "C": "B (100 J, 20 A) and D (225 J, 30 A) differ in both energy and peak current, so the two effects would be confounded.",
-     "D": "A (200 J, 40 A) and D (225 J, 30 A) also differ in both energy and peak current, so neither effect could be isolated."
-    },
-    "pearl": "To isolate one variable, compare conditions that differ only in that variable.",
-    "highYield": [
-     "An independent variable is the one deliberately changed; a confounder changes along with it.",
-     "Hold potential confounders constant across compared groups.",
-     "In Table 1, A and C match on energy; B and C match on peak current.",
-     "Matching on one variable can still leave others (here τ) different, which limits the conclusion."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Match everything but the suspect",
-     "meaning": "Pick groups that are identical in every measured way except the variable you suspect; then only that variable can explain the difference."
-    }
-   },
-   "refs": [
-    "Research design: independent variables and confounding"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-186",
-   "step": "cp",
-   "system": "general-chemistry",
-   "discipline": "knowledge",
-   "passageId": "mp-cp-026",
-   "topic": "Inductive effect and carboxylate stability",
-   "difficulty": 1,
-   "tags": [
-    "cc-5a",
-    "acids-bases",
-    "inductive-effect"
-   ],
-   "lead": "Fluoroacetic acid is a stronger acid than acetic acid mainly because the fluorine atom:",
-   "choices": [
-    {
-     "id": "A",
-     "text": "withdraws electron density and disperses the charge on the carboxylate."
-    },
-    {
-     "id": "B",
-     "text": "donates electron density by resonance into the carboxylate oxygens."
-    },
-    {
-     "id": "C",
-     "text": "forms a hydrogen bond that holds the acidic proton on the molecule."
-    },
-    {
-     "id": "D",
-     "text": "raises the energy of the carboxylate by crowding the two oxygens."
-    }
-   ],
-   "answer": "A",
-   "ref": [
-    1,
-    4
-   ],
-   "explanation": {
-    "summary": "Explain how an electronegative substituent increases acidity by stabilizing the conjugate base.",
-    "correct": "Acid strength depends on the stability of the conjugate base. Fluorine is highly electronegative and pulls electron density through the sigma bonds toward itself (the inductive effect in paragraph 4). This spreads out the negative charge of the carboxylate, stabilizing it, so dissociation is more favorable: pKa falls from 4.8 to 2.6.",
-    "distractors": {
-     "B": "Donating electron density into the carboxylate would concentrate its negative charge and destabilize it, making the acid weaker, not stronger.",
-     "C": "An interaction that holds the proton on the acid would stabilize the neutral acid and raise the pKa, the opposite of what Table 1 shows.",
-     "D": "Raising the energy of the conjugate base would make deprotonation less favorable and weaken the acid; a single fluorine also does not crowd the oxygens."
-    },
-    "pearl": "Anything that stabilizes the conjugate base strengthens the acid.",
-    "highYield": [
-     "Lower pKa = stronger acid; pKa = -log Ka.",
-     "Electron-withdrawing groups stabilize anions and lower pKa.",
-     "Electron-donating groups (e.g., alkyl) destabilize anions and raise pKa slightly.",
-     "Carboxylates are resonance-stabilized over two oxygens."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Happy base, strong acid",
-     "meaning": "The more stable (happier) the conjugate base, the more readily the acid gives up its proton."
-    }
-   },
-   "refs": [
-    "Acids and bases: structural effects on acid strength"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-187",
-   "step": "cp",
-   "system": "general-chemistry",
-   "discipline": "data-stats",
-   "passageId": "mp-cp-026",
-   "topic": "Comparing Ka values from pKa",
-   "difficulty": 2,
-   "tags": [
-    "cc-5a",
-    "acids-bases",
-    "logarithms"
-   ],
-   "lead": "Based on Table 1, the Ka of trichloroacetic acid is approximately how many times the Ka of acetic acid?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "About 4 times larger"
-    },
-    {
-     "id": "B",
-     "text": "About 7 times larger"
-    },
-    {
-     "id": "C",
-     "text": "About 10^4 times larger"
-    },
-    {
-     "id": "D",
-     "text": "About 10^4 times smaller"
-    }
-   ],
-   "answer": "C",
-   "ref": [
-    1
-   ],
-   "explanation": {
-    "summary": "Convert a difference in pKa into a ratio of Ka values.",
-    "correct": "Ka = 10^-pKa, so Ka(TCA)/Ka(acetic) = 10^-0.7 / 10^-4.8 = 10^(4.8 - 0.7) = 10^4.1, which is about 10^4. Each unit of pKa difference is a factor of 10 in Ka.",
-    "distractors": {
-     "A": "Takes the pKa difference (4.8 - 0.7 = 4.1) as the Ka ratio itself, forgetting that pKa is a logarithm.",
-     "B": "Divides the two pKa values (4.8/0.7, about 7) as if pKa were proportional to Ka.",
-     "D": "Gets the magnitude right but reverses the direction: the lower pKa belongs to the stronger acid, which has the larger Ka."
-    },
-    "pearl": "A pKa difference of n means a 10^n-fold difference in Ka.",
-    "highYield": [
-     "Ka = 10^-pKa, so pKa is a log scale.",
-     "Ratio of Ka values = 10^(difference in pKa).",
-     "Lower pKa = larger Ka = stronger acid.",
-     "Each added alpha-chlorine lowers acetic acid's pKa further, by shrinking steps: 4.8 -> 2.9 -> 1.3 -> 0.7."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "One pKa unit, one zero",
-     "meaning": "Every unit of pKa difference adds a zero (a factor of 10) to the Ka ratio."
-    }
-   },
-   "refs": [
-    "Acids and bases: structural effects on acid strength"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-188",
-   "step": "cp",
-   "system": "general-chemistry",
-   "discipline": "reasoning",
-   "passageId": "mp-cp-026",
-   "topic": "Distance dependence of the inductive effect",
-   "difficulty": 2,
-   "tags": [
-    "cc-5a",
-    "acids-bases",
-    "inductive-effect"
-   ],
-   "lead": "Based on the trends in Table 1, the pKa of 5-chloropentanoic acid (ClCH2CH2CH2CH2COOH) is predicted to be closest to:",
-   "choices": [
-    {
-     "id": "A",
-     "text": "2.9"
-    },
-    {
-     "id": "B",
-     "text": "3.6"
-    },
-    {
-     "id": "C",
-     "text": "4.1"
-    },
-    {
-     "id": "D",
-     "text": "4.7"
-    }
-   ],
-   "answer": "D",
-   "ref": [
-    3,
-    4
-   ],
-   "explanation": {
-    "summary": "Extrapolate the distance dependence of an inductive effect to predict pKa.",
-    "correct": "In series 3, moving chlorine from C2 to C3 to C4 raises the pKa from 2.9 to 4.1 to 4.5, approaching the 4.8 of unsubstituted butanoic acid. In 5-chloropentanoic acid the chlorine is on C5, one bond farther than in 4-chlorobutanoic acid, so its effect should be smaller still. The pKa should be just below that of a simple alkanoic acid (about 4.8), so 4.7 is the best estimate.",
-    "distractors": {
-     "A": "2.9 is the value for a chlorine on C2, adjacent to the carboxyl carbon; it ignores the distance of the chlorine in the new acid.",
-     "B": "3.6 implies a stronger effect than in 3-chlorobutanoic acid (4.1), even though the chlorine is two bonds farther away.",
-     "C": "4.1 is the value for a chlorine on C3; a C5 chlorine is farther away and must have a weaker effect than that."
-    },
-    "pearl": "Inductive effects fade quickly with distance: by four or five bonds away they are nearly gone.",
-    "highYield": [
-     "Inductive effects act through sigma bonds and fall off sharply with each added bond.",
-     "Alpha substituents have the largest effect on carboxylic acid pKa.",
-     "Inductive effects are cumulative (more halogens, lower pKa).",
-     "Simple alkanoic acids have pKa near 4.8."
-    ],
-    "mnemonic": {
-     "type": "image",
-     "source": "original",
-     "text": "Fading echo",
-     "meaning": "Picture the chlorine's pull as an echo down a hallway of carbons: loud at the next carbon, faint after three or four."
-    }
-   },
-   "refs": [
-    "Acids and bases: structural effects on acid strength"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-189",
-   "step": "cp",
-   "system": "general-chemistry",
-   "discipline": "reasoning",
-   "passageId": "mp-cp-026",
-   "topic": "Henderson-Hasselbalch ionization ratio",
-   "difficulty": 2,
-   "tags": [
-    "cc-5a",
-    "buffers",
-    "henderson-hasselbalch"
-   ],
-   "lead": "In a solution buffered at pH 3.9, what is the approximate ratio [ClCH2COO-]/[ClCH2COOH]?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "0.1"
-    },
-    {
-     "id": "B",
-     "text": "10"
-    },
-    {
-     "id": "C",
-     "text": "1"
-    },
-    {
-     "id": "D",
-     "text": "100"
-    }
-   ],
-   "answer": "B",
-   "ref": [
-    5
-   ],
-   "explanation": {
-    "summary": "Use the Henderson-Hasselbalch equation to find the ratio of conjugate base to acid at a given pH.",
-    "correct": "For chloroacetic acid, pKa = 2.9 (Table 1). pH = pKa + log([A-]/[HA]) gives 3.9 = 2.9 + log([A-]/[HA]), so log([A-]/[HA]) = 1 and [A-]/[HA] = 10. When the pH is above the pKa, the deprotonated form predominates.",
-    "distractors": {
-     "A": "Inverts the ratio, giving [HA]/[A-]; at a pH above the pKa the base form, not the acid form, is in excess.",
-     "C": "A ratio of 1 holds only when pH = pKa (2.9), not at pH 3.9.",
-     "D": "Treats the one-unit gap between pH and pKa as a hundredfold change; each pH unit changes [A-]/[HA] only tenfold, so 100 would require pH 4.9."
-    },
-    "pearl": "pH above pKa: base form wins; each pH unit is a tenfold shift in the ratio.",
-    "highYield": [
-     "pH = pKa + log([A-]/[HA]).",
-     "At pH = pKa, [A-] = [HA].",
-     "pH one unit above pKa: about 91% ionized; two units above: about 99%.",
-     "Buffers work best within about 1 pH unit of the pKa."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Above pKa, proton away",
-     "meaning": "When pH is above pKa the proton is (mostly) away, so the deprotonated form dominates; below pKa it stays on."
-    }
-   },
-   "refs": [
-    "Acids and bases: buffers and the Henderson-Hasselbalch equation"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-190",
-   "step": "cp",
-   "system": "general-chemistry",
-   "discipline": "research-design",
-   "passageId": "mp-cp-026",
-   "topic": "Controlling variables in a substituent series",
-   "difficulty": 2,
-   "tags": [
-    "cc-5a",
-    "experimental-design",
-    "acids-bases"
-   ],
-   "lead": "Why is series 3 better suited than a comparison of chloroacetic acid with 4-chlorobutanoic acid for isolating the effect of the substituent's distance from the carboxyl group?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "All three acids share one carbon skeleton, so only the chlorine position varies."
-    },
-    {
-     "id": "B",
-     "text": "All three acids have higher pKa values, which are easier to measure accurately."
-    },
-    {
-     "id": "C",
-     "text": "All three acids dissolve more readily in water than the substituted acetic acids."
-    },
-    {
-     "id": "D",
-     "text": "All three acids carry one chlorine, so they test how the number of halogens matters."
-    }
-   ],
-   "answer": "A",
-   "ref": [
-    2,
-    3
-   ],
-   "explanation": {
-    "summary": "Recognize how holding the molecular framework constant isolates a single structural variable.",
-    "correct": "Chloroacetic acid and 4-chlorobutanoic acid differ in both the chlorine's distance and the length of the carbon chain, so any pKa difference could reflect either. In series 3 the skeleton (butanoic acid) is constant and only the chlorine moves from C2 to C3 to C4, so the pKa changes can be attributed to distance alone.",
-    "distractors": {
-     "B": "Ease of measurement is not the reason; 2-chlorobutanoic acid has the same pKa (2.9) as chloroacetic acid, and the issue is confounding, not precision.",
-     "C": "The passage gives no solubility data, and solubility would not determine whether distance is isolated from other structural changes.",
-     "D": "Having one chlorine in each acid holds the halogen count constant; it does not test the effect of the number of halogens, which is series 2."
-    },
-    "pearl": "A clean comparison changes one structural feature and keeps the rest of the molecule the same.",
-    "highYield": [
-     "Confounding: two variables change together, so their effects cannot be separated.",
-     "Series 1 isolates halogen identity; series 2, halogen number; series 3, halogen position.",
-     "Holding temperature and ionic strength constant controls conditions that also affect measured pKa.",
-     "pKa values depend on temperature and solvent, so comparisons need matched conditions."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Same skeleton, one change",
-     "meaning": "Compare molecules that share a skeleton and differ at exactly one site, so the site is the only explanation."
-    }
-   },
-   "refs": [
-    "Research design: controls and confounding variables"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-191",
-   "step": "cp",
-   "system": "biochemistry",
-   "discipline": "knowledge",
-   "passageId": "mp-cp-027",
-   "topic": "Salt concentration and DNA duplex stability",
-   "difficulty": 1,
-   "tags": [
-    "cc-1b",
-    "dna",
-    "nucleic-acids"
-   ],
-   "lead": "Why did each DNA sample melt at a lower temperature in 0.010 M Na+ than in 0.10 M Na+?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "Fewer Na+ ions are available to form hydrogen bonds between paired bases."
-    },
-    {
-     "id": "B",
-     "text": "Fewer Na+ ions are available to break apart the stacked bases in each strand."
-    },
-    {
-     "id": "C",
-     "text": "Lower ionic strength lets more water hydrogen bond to the sugar-phosphate backbone."
-    },
-    {
-     "id": "D",
-     "text": "Less screening by cations leaves more repulsion between the two phosphate backbones."
-    }
-   ],
-   "answer": "D",
-   "ref": [
-    3,
-    4
-   ],
-   "explanation": {
-    "summary": "Explain how cation concentration affects DNA duplex stability through electrostatic screening.",
-    "correct": "Each strand's sugar-phosphate backbone is negatively charged. In the duplex the two backbones are close together and repel each other. Cations such as Na+ cluster around the phosphates and screen this repulsion (paragraph 4). At lower Na+ concentration, screening is weaker, repulsion is greater, the duplex is less stable and it melts at a lower temperature.",
-    "distractors": {
-     "A": "Na+ does not form hydrogen bonds between bases; base pairing uses hydrogen bonds between N-H and O or N atoms of the bases themselves.",
-     "B": "This would predict the reverse: if Na+ destabilized stacking, more Na+ would lower Tm, but Table 1 shows higher Tm at higher Na+.",
-     "C": "Backbone hydration is not the mechanism the passage gives, and it would not explain why screening cations raise Tm."
-    },
-    "pearl": "Cations stabilize duplex DNA by screening the repulsion between its negatively charged backbones.",
-    "highYield": [
-     "DNA backbones carry one negative charge per phosphate at physiological pH.",
-     "Higher [Na+] or Mg2+ raises Tm; low salt lowers it.",
-     "Higher GC content raises Tm.",
-     "Denaturants such as formamide or urea, and high pH, lower Tm."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Salt soothes the spat",
-     "meaning": "Two negative backbones 'argue' (repel); salt cations step in to calm them, so more salt keeps the strands together to a higher temperature."
-    }
-   },
-   "refs": [
-    "Nucleic acids: DNA structure, denaturation and melting temperature"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-192",
-   "step": "cp",
-   "system": "biochemistry",
-   "discipline": "data-stats",
-   "passageId": "mp-cp-027",
-   "topic": "Estimating GC content from Tm",
-   "difficulty": 2,
-   "tags": [
-    "cc-1b",
-    "dna",
-    "data-interpretation"
-   ],
-   "lead": "A DNA sample of unknown composition, prepared and tested in the same way, has a Tm of 83 deg C in 0.10 M Na+. Its GC content is closest to:",
-   "choices": [
-    {
-     "id": "A",
-     "text": "35%"
-    },
-    {
-     "id": "B",
-     "text": "45%"
-    },
-    {
-     "id": "C",
-     "text": "55%"
-    },
-    {
-     "id": "D",
-     "text": "85%"
-    }
-   ],
-   "answer": "B",
-   "ref": [
-    3,
-    5
-   ],
-   "explanation": {
-    "summary": "Interpolate a data table to estimate an unknown value.",
-    "correct": "In 0.10 M Na+, Table 1 gives Tm = 81 deg C at 40% GC and 85 deg C at 50% GC. A Tm of 83 deg C lies halfway between, so the GC content is about 45%. The slope in paragraph 5 (about 0.4 deg C per percentage point) agrees: 2 deg C above 81 corresponds to about 5 points above 40%.",
-    "distractors": {
-     "A": "35% would give a Tm near 79 deg C in 0.10 M Na+; this error comes from interpolating below the 40% row instead of above it.",
-     "C": "55% would give a Tm near 87 deg C in 0.10 M Na+; this error comes from interpolating above the 50% row instead of below it.",
-     "D": "Reads the 0.010 M Na+ column by mistake: 83 deg C is 6 deg C above Sample 5 (77 deg C), and extrapolating at 0.4 deg C per point adds 15 points to 70%. The unknown was measured in 0.10 M Na+, so that column must be used."
-    },
-    "pearl": "Interpolate between the two nearest rows in the correct column.",
-    "highYield": [
-     "Tm rises roughly linearly with GC content (about 0.4 deg C per %).",
-     "Always match the condition (here salt level) before reading a table.",
-     "Interpolation within the measured range is safer than extrapolation beyond it.",
-     "GC content can be estimated from Tm when salt and length are fixed."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Right column, then halfway",
-     "meaning": "First find the column that matches the conditions, then locate the two rows that bracket your value and split the difference."
-    }
-   },
-   "refs": [
-    "Nucleic acids: DNA structure, denaturation and melting temperature"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-193",
-   "step": "cp",
-   "system": "biochemistry",
-   "discipline": "knowledge",
-   "passageId": "mp-cp-027",
-   "topic": "Hyperchromic effect during DNA melting",
-   "difficulty": 2,
-   "tags": [
-    "cc-1b",
-    "dna",
-    "spectroscopy"
-   ],
-   "lead": "As a sample is heated through its Tm, how does its absorbance at 260 nm change, and why?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "It decreases, because separated strands scatter less of the ultraviolet light."
-    },
-    {
-     "id": "B",
-     "text": "It increases, because broken hydrogen bonds release protons that absorb light."
-    },
-    {
-     "id": "C",
-     "text": "It increases, because unstacked bases absorb ultraviolet light more strongly."
-    },
-    {
-     "id": "D",
-     "text": "It stays constant, because the number of bases in solution does not change."
-    }
-   ],
-   "answer": "C",
-   "ref": [
-    1,
-    2
-   ],
-   "explanation": {
-    "summary": "Explain the hyperchromic effect and how it is used to follow DNA melting.",
-    "correct": "The aromatic bases absorb near 260 nm. In the duplex, stacking between neighboring bases suppresses this absorbance. When the strands separate, the bases unstack and absorb more strongly, so A260 rises by roughly 30 to 40 percent (paragraph 1). Tm is read at the midpoint of this rise.",
-    "distractors": {
-     "A": "Gets the direction wrong and invents a scattering mechanism; the passage states that absorbance rises as the strands separate.",
-     "B": "Right direction, wrong cause: released protons are not the absorbing species; the change comes from the bases themselves losing their stacking.",
-     "D": "Assumes absorbance depends only on how many bases are present; in fact it also depends on their environment, and stacking lowers it."
-    },
-    "pearl": "Melted (single-stranded) DNA absorbs more at 260 nm than duplex DNA: the hyperchromic effect.",
-    "highYield": [
-     "Nucleic acids absorb maximally near 260 nm; proteins near 280 nm.",
-     "Hyperchromic effect: A260 rises when DNA denatures.",
-     "Hypochromic shift: A260 falls when strands re-anneal.",
-     "Tm is the midpoint of the melting curve, where half the DNA is single-stranded."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Hyper when apart",
-     "meaning": "Strands apart make absorbance hyper (higher); stacked together they keep it lower."
-    }
-   },
-   "refs": [
-    "Nucleic acids: DNA structure, denaturation and melting temperature"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-194",
-   "step": "cp",
-   "system": "biochemistry",
-   "discipline": "reasoning",
-   "passageId": "mp-cp-027",
-   "topic": "Trading off salt and GC effects on Tm",
-   "difficulty": 3,
-   "tags": [
-    "cc-1b",
-    "dna",
-    "data-interpretation"
-   ],
-   "lead": "According to Table 1, lowering the Na+ concentration from 0.10 M to 0.010 M changes Tm by about as much as lowering the GC content by:",
-   "choices": [
-    {
-     "id": "A",
-     "text": "about 40 percentage points."
-    },
-    {
-     "id": "B",
-     "text": "about 16 percentage points."
-    },
-    {
-     "id": "C",
-     "text": "about 10 percentage points."
-    },
-    {
-     "id": "D",
-     "text": "about 4 percentage points."
-    }
-   ],
-   "answer": "A",
-   "ref": [
-    3,
-    5
-   ],
-   "explanation": {
-    "summary": "Compare the size of two effects on Tm by expressing one in units of the other.",
-    "correct": "A tenfold drop in Na+ lowers Tm by about 16 deg C (for example, 77 to 61 deg C for Sample 1). GC content raises Tm by about 0.4 deg C per percentage point, so 16 deg C corresponds to 16 / 0.4 = 40 percentage points. The table confirms it: Sample 5 (70% GC) in 0.010 M Na+ melts at 77 deg C, the same as Sample 1 (30% GC) in 0.10 M Na+.",
-    "distractors": {
-     "B": "Uses the 16 deg C temperature change directly as a number of percentage points, without converting through the 0.4 deg C per point slope.",
-     "C": "Assumes the 10 percentage-point step between adjacent rows matches the salt effect, but adjacent rows differ by only about 4 deg C.",
-     "D": "Confuses the 4 deg C change per 10-point GC step with the GC change itself, which underestimates the salt effect tenfold."
-    },
-    "pearl": "Compare two effects by converting both into the same units, here degrees of Tm.",
-    "highYield": [
-     "Tenfold change in [Na+] shifts Tm by about 16 deg C for long DNA.",
-     "Each 1% GC adds about 0.4 deg C to Tm.",
-     "Equal Tm can arise from different combinations of composition and salt.",
-     "Short duplexes melt lower than long ones of the same composition."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Convert, then compare",
-     "meaning": "To compare a salt effect with a composition effect, express both in degrees of Tm using the slopes, then divide."
-    }
-   },
-   "refs": [
-    "Nucleic acids: DNA structure, denaturation and melting temperature"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-195",
-   "step": "cp",
-   "system": "biochemistry",
-   "discipline": "research-design",
-   "passageId": "mp-cp-027",
-   "topic": "Controlling DNA fragment length",
-   "difficulty": 2,
-   "tags": [
-    "cc-1b",
-    "experimental-design",
-    "dna"
-   ],
-   "lead": "Why did the researchers shear every sample to fragments of similar average length?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "Shearing raises the GC content of each sample, making the differences easier to see."
-    },
-    {
-     "id": "B",
-     "text": "Shearing lets the strands re-anneal quickly, so each sample melts at a single temperature."
-    },
-    {
-     "id": "C",
-     "text": "Shearing exposes the bases to solvent, which raises the absorbance of the duplex at 260 nm."
-    },
-    {
-     "id": "D",
-     "text": "Fragment length also affects Tm, so matching it removes a source of confounding variation."
-    }
-   ],
-   "answer": "D",
-   "ref": [
-    2
-   ],
-   "explanation": {
-    "summary": "Identify a controlled variable and explain why it must be held constant.",
-    "correct": "Tm depends on duplex length as well as composition and salt: shorter duplexes have fewer stabilizing interactions per molecule and melt at lower temperatures. If samples differed in fragment length, differences in Tm could not be attributed to GC content or Na+ alone. Matching lengths makes length a controlled variable.",
-    "distractors": {
-     "A": "Shearing breaks the backbone into shorter pieces but cannot change the proportion of G-C pairs, which is fixed by the sequence.",
-     "B": "Rapid re-annealing would blur rather than sharpen the melting transition; shearing was done to match length, not to promote re-annealing.",
-     "C": "Shearing does not unstack the bases in intact duplex regions; the absorbance rise comes from strand separation during heating."
-    },
-    "pearl": "Hold constant any variable other than the ones under study that could change the outcome.",
-    "highYield": [
-     "Controlled variables are kept the same across conditions to avoid confounding.",
-     "Duplex length, GC content, salt and denaturants all affect Tm.",
-     "Independent variables here: GC content and [Na+]; dependent variable: Tm.",
-     "Shearing shortens DNA without altering its base composition."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Same length, fair race",
-     "meaning": "Melting is a race against heat; give every sample the same length so composition and salt are the only differences."
-    }
-   },
-   "refs": [
-    "Research design: controlled variables"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-196",
-   "step": "cp",
-   "system": "organic-chemistry",
-   "discipline": "reasoning",
-   "passageId": "mp-cp-028",
-   "topic": "Role of the acid catalyst in esterification",
-   "difficulty": 3,
-   "tags": [
-    "cc-5d",
-    "cc-5e",
-    "esterification",
-    "catalysis"
-   ],
-   "lead": "Which statement about the role of sulfuric acid is most consistent with the passage and with Trials 1 and 5?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "It raises the equilibrium constant by making the ester more stable than the acid."
-    },
-    {
-     "id": "B",
-     "text": "It speeds the approach to equilibrium without changing the equilibrium position."
-    },
-    {
-     "id": "C",
-     "text": "It is consumed as a reactant, so the ester yield is limited by the amount added."
-    },
-    {
-     "id": "D",
-     "text": "It deprotonates the alcohol so that the alkoxide can attack the carbonyl carbon."
-    }
-   ],
-   "answer": "B",
-   "ref": [
-    2,
-    3
-   ],
-   "explanation": {
-    "summary": "Distinguish the kinetic role of a catalyst from the thermodynamic position of an equilibrium.",
-    "correct": "Without catalyst (Trial 5), only 7% ester forms in 2 h; with catalyst (Trial 1), the yield reaches the equilibrium value of about 66% in the same time. The catalyst protonates the carbonyl oxygen, making the carbonyl carbon more electrophilic (paragraph 2), which lowers the activation energy for both forward and reverse reactions. It therefore speeds the approach to equilibrium, and it is regenerated, so it does not change K or the equilibrium yield.",
-    "distractors": {
-     "A": "Catalysts lower the activation energy of the forward and reverse reactions equally and cannot change K, which depends only on the free energy difference between reactants and products.",
-     "C": "Paragraph 2 states that the catalyst is regenerated; only a small amount is used, and the yield is set by the equilibrium, not by the amount of acid.",
-     "D": "A strong acid cannot generate alkoxide; it protonates the carbonyl oxygen. Under these acidic conditions the neutral alcohol is the nucleophile."
-    },
-    "pearl": "A catalyst changes how fast equilibrium is reached, never where it lies.",
-    "highYield": [
-     "Catalysts lower Ea for both directions and are regenerated.",
-     "K depends on deltaG standard (deltaG = -RT ln K), not on catalysts.",
-     "In Fischer esterification, acid activates the carbonyl by protonating its oxygen.",
-     "Acid-catalyzed mechanisms avoid strongly basic species such as alkoxides."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Catalysts change the speed, not the destination",
-     "meaning": "A catalyst is a faster road to the same city: the equilibrium mixture is the same, it just arrives sooner."
-    }
-   },
-   "refs": [
-    "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-197",
-   "step": "cp",
-   "system": "organic-chemistry",
-   "discipline": "data-stats",
-   "passageId": "mp-cp-028",
-   "topic": "Inferring equilibrium from time-course data",
-   "difficulty": 1,
-   "tags": [
-    "cc-5e",
-    "equilibrium",
-    "data-interpretation"
-   ],
-   "lead": "The similar yields in Trials 1 and 2 most directly indicate that:",
-   "choices": [
-    {
-     "id": "A",
-     "text": "the catalyzed mixture had essentially reached equilibrium within 2 hours."
-    },
-    {
-     "id": "B",
-     "text": "heating beyond 2 hours decomposed part of the ester back into the acid."
-    },
-    {
-     "id": "C",
-     "text": "the sulfuric acid catalyst lost most of its activity after about 2 hours."
-    },
-    {
-     "id": "D",
-     "text": "the ester yield is limited by the amount of sulfuric acid in the flask."
-    }
-   ],
-   "answer": "A",
-   "ref": [
-    3,
-    4
-   ],
-   "explanation": {
-    "summary": "Use unchanged yield over time as evidence that a reversible reaction has reached equilibrium.",
-    "correct": "Trials 1 and 2 differ only in reflux time (2 h vs 6 h), and the yield barely changes (66% vs 67%). If the reaction were still proceeding at 2 h, the extra 4 h would have produced more ester. A composition that no longer changes with time is the signature of equilibrium, as the authors conclude in paragraph 4.",
-    "distractors": {
-     "B": "Decomposition would lower the yield at 6 h; instead the yield is unchanged (66% vs 67%), so no net loss of ester occurred.",
-     "C": "A dead catalyst would stop the approach to equilibrium, but the 66% yield already matches the expected equilibrium value for K near 4, and no evidence of deactivation is given.",
-     "D": "The catalyst amount was not varied between Trials 1 and 2, so these data say nothing about it; Trials 3 and 4 also exceed 66% with the same catalyst."
-    },
-    "pearl": "When the composition stops changing with time, the system is at equilibrium.",
-    "highYield": [
-     "At equilibrium, forward and reverse rates are equal and concentrations are constant.",
-     "Constant yield over time does not mean the reaction has stopped at the molecular level.",
-     "Compare trials that differ in only one variable to interpret a table.",
-     "An equimolar Fischer esterification with K = 4 gives about a 67% yield."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Flat line, finish line",
-     "meaning": "When yield goes flat over time, the reaction has reached its equilibrium finish line."
-    }
-   },
-   "refs": [
-    "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-198",
-   "step": "cp",
-   "system": "organic-chemistry",
-   "discipline": "reasoning",
-   "passageId": "mp-cp-028",
-   "topic": "Calculating K from equilibrium yield",
-   "difficulty": 3,
-   "tags": [
-    "cc-5e",
-    "equilibrium",
-    "esterification"
-   ],
-   "lead": "Using the equilibrium yield from the equimolar trials, about two-thirds conversion, what is the approximate equilibrium constant for the esterification?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "0.67"
-    },
-    {
-     "id": "B",
-     "text": "1.3"
-    },
-    {
-     "id": "C",
-     "text": "2"
-    },
-    {
-     "id": "D",
-     "text": "4"
-    }
-   ],
-   "answer": "D",
-   "ref": [
-    1,
-    4
-   ],
-   "explanation": {
-    "summary": "Calculate an equilibrium constant from an equilibrium yield using an ICE table.",
-    "correct": "Start with 1 mol acid and 1 mol alcohol. At two-thirds conversion, ester = water = 2/3 mol and acid = alcohol = 1/3 mol. Volume cancels because both sides have two species, so K = (2/3)(2/3) / [(1/3)(1/3)] = (4/9)/(1/9) = 4. This matches the value near 4 cited in paragraph 1.",
-    "distractors": {
-     "A": "Uses the fractional yield itself (0.67) as K; yield and equilibrium constant are different quantities.",
-     "B": "Puts both products in the numerator but only one reactant in the denominator: (4/9)/(1/3) = 1.3.",
-     "C": "Takes the ratio of a single product to a single reactant, (2/3)/(1/3) = 2, forgetting that each side has two species."
-    },
-    "pearl": "Set up an ICE table and include every species in the K expression with its coefficient.",
-    "highYield": [
-     "K = [ester][water] / ([acid][alcohol]) for Fischer esterification.",
-     "With equal numbers of moles on each side, volume cancels from K.",
-     "Equimolar start, K = 4: x/(1 - x) = 2, so x = 2/3.",
-     "With a 3:1 excess of one reactant and K = 4, conversion of the other is about 90%."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "ICE before K",
-     "meaning": "Write Initial, Change and Equilibrium amounts first; then plug every equilibrium species into K."
-    }
-   },
-   "refs": [
-    "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-199",
-   "step": "cp",
-   "system": "organic-chemistry",
-   "discipline": "knowledge",
-   "passageId": "mp-cp-028",
-   "topic": "Mechanism: which oxygen ends up where",
-   "difficulty": 2,
-   "tags": [
-    "cc-5d",
-    "esterification",
-    "reaction-mechanisms"
-   ],
-   "lead": "In a planned follow-up, the group will repeat Trial 1 using 1-butanol in which the oxygen atom is the isotope 18O. Based on the mechanism in paragraph 2, where will the 18O label appear?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "In the water, because the alcohol loses its hydroxyl group"
-    },
-    {
-     "id": "B",
-     "text": "In the ester carbonyl oxygen, after the C=O bond reforms"
-    },
-    {
-     "id": "C",
-     "text": "In the ester, as the oxygen bonded to the butyl group"
-    },
-    {
-     "id": "D",
-     "text": "Split evenly between the ester and the water formed"
-    }
-   ],
-   "answer": "C",
-   "ref": [
-    2
-   ],
-   "explanation": {
-    "summary": "Trace atoms through the addition-elimination mechanism of Fischer esterification.",
-    "correct": "The alcohol oxygen is the nucleophile that attacks the protonated carbonyl carbon, and it stays bonded to both that carbon and the butyl group. The water that leaves comes from a hydroxyl group of the original carboxylic acid. Therefore the 18O ends up as the single-bonded oxygen joining the acyl group to the butyl group in the ester, and the water is unlabeled.",
-    "distractors": {
-     "A": "Reverses the roles: the carboxylic acid loses an OH (as water), while the alcohol keeps its oxygen and loses only its proton.",
-     "B": "The carbonyl oxygen of the ester comes from the carboxylic acid; the alcohol oxygen becomes the alkoxy oxygen, not the C=O oxygen.",
-     "D": "The alcohol oxygen is never released into water in this mechanism, so the label is not distributed between the two products."
-    },
-    "pearl": "In Fischer esterification the acid loses OH and the alcohol loses H; the alcohol's oxygen stays in the ester.",
-    "highYield": [
-     "Fischer esterification is nucleophilic acyl substitution (addition-elimination).",
-     "The alcohol oxygen becomes the ester's alkoxy (OR) oxygen.",
-     "The leaving water comes from the carboxylic acid's OH.",
-     "Isotopic labeling is a standard way to trace bonds broken and formed in a mechanism."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Acid gives OH, alcohol gives H",
-     "meaning": "Water is built from the acid's OH and the alcohol's H, so the alcohol's oxygen stays in the ester."
-    }
-   },
-   "refs": [
-    "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-200",
-   "step": "cp",
-   "system": "organic-chemistry",
-   "discipline": "reasoning",
-   "passageId": "mp-cp-028",
-   "topic": "Le Chatelier's principle in esterification",
-   "difficulty": 2,
-   "tags": [
-    "cc-5e",
-    "equilibrium",
-    "le-chatelier"
-   ],
-   "lead": "Starting from the conditions of Trial 1, which change would lower the equilibrium yield of butyl propanoate?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "Adding water to the reaction mixture at the start"
-    },
-    {
-     "id": "B",
-     "text": "Using a threefold excess of propanoic acid instead"
-    },
-    {
-     "id": "C",
-     "text": "Adding molecular sieves to absorb water as it forms"
-    },
-    {
-     "id": "D",
-     "text": "Doubling the amount of sulfuric acid catalyst used"
-    }
-   ],
-   "answer": "A",
-   "ref": [
-    1,
-    3
-   ],
-   "explanation": {
-    "summary": "Predict how adding or removing a species shifts an equilibrium.",
-    "correct": "Water is a product. Adding it at the start raises Q relative to K, so the equilibrium shifts toward the reactants, consuming ester and lowering the yield. This is the reverse of the Dean-Stark strategy in Trial 4, which removes water to drive the reaction forward.",
-    "distractors": {
-     "B": "An excess of either reactant shifts the equilibrium toward products and raises the yield relative to the limiting reagent, as Trial 3 shows with excess alcohol.",
-     "C": "Removing water, whether by a Dean-Stark trap (Trial 4) or by drying agents, pulls the equilibrium toward products and raises the yield.",
-     "D": "More catalyst makes equilibrium arrive faster but does not change K or the equilibrium composition; it lowers the barrier for the forward and reverse reactions equally."
-    },
-    "pearl": "Adding a product pushes an equilibrium back toward reactants; removing a product pulls it forward.",
-    "highYield": [
-     "Le Chatelier: a system shifts to partly offset an imposed change.",
-     "Remove a product or add a reactant: shift to products.",
-     "Catalysts change rate only, not equilibrium position.",
-     "Water removal (Dean-Stark, molecular sieves) is a common way to drive condensation reactions."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Add it, it shifts away",
-     "meaning": "Add a species and the equilibrium shifts away from that side; remove it and the equilibrium shifts toward it."
-    }
-   },
-   "refs": [
-    "Carboxylic acids: Fischer esterification and Le Chatelier's principle"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-201",
-   "step": "cp",
-   "system": "physics",
-   "discipline": "reasoning",
-   "topic": "Standing waves on a string: harmonics",
-   "difficulty": 1,
-   "tags": [
-    "cc-4d",
-    "waves",
-    "standing-waves"
-   ],
-   "stem": "A guitar string 0.50 m long is fixed at both ends. Transverse waves travel along it at 100 m/s.",
-   "lead": "What is the frequency of the third harmonic on this string?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "100 Hz"
-    },
-    {
-     "id": "B",
-     "text": "150 Hz"
-    },
-    {
-     "id": "C",
-     "text": "300 Hz"
-    },
-    {
-     "id": "D",
-     "text": "600 Hz"
-    }
-   ],
-   "answer": "C",
-   "explanation": {
-    "summary": "Find harmonic frequencies for a string fixed at both ends.",
-    "correct": "For a string fixed at both ends, the allowed wavelengths are λn = 2L/n, so fn = nv/(2L). For n = 3: f3 = 3(100 m/s)/(2 x 0.50 m) = 300/1.0 = 300 Hz. The fundamental is 100 Hz, and every harmonic is an integer multiple of it.",
-    "distractors": {
-     "A": "100 Hz is the fundamental (n = 1), not the third harmonic.",
-     "B": "Uses the closed-open tube formula f = nv/(4L), which applies to a system with one node end and one antinode end, not a string fixed at both ends.",
-     "D": "Drops the 2 in the denominator, using f = nv/L, which doubles every harmonic frequency."
-    },
-    "pearl": "Fixed at both ends: fn = nv/2L, all integer harmonics allowed.",
-    "highYield": [
-     "String fixed at both ends or tube open at both ends: λn = 2L/n, fn = nv/(2L), n = 1, 2, 3...",
-     "Tube closed at one end: λn = 4L/n, fn = nv/(4L), odd n only.",
-     "Nodes sit at fixed ends; antinodes at open ends.",
-     "Wave speed on a string: v = sqrt(T/μ), set by tension and linear density."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Same ends, 2L; mixed ends, 4L",
-     "meaning": "If both ends are alike (both fixed or both open), use 2L and all harmonics; if the ends differ, use 4L and odd harmonics only."
-    }
-   },
-   "refs": [
-    "Waves: standing waves and harmonics"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-202",
-   "step": "cp",
-   "system": "physics",
-   "discipline": "reasoning",
-   "topic": "Photoelectric effect: maximum kinetic energy",
-   "difficulty": 2,
-   "tags": [
-    "cc-4e",
-    "photoelectric-effect",
-    "quantum"
-   ],
-   "stem": "Light with photon energy 5.0 eV shines on a metal surface whose work function is 2.0 eV, and electrons are ejected.",
-   "lead": "If the frequency of the light is doubled, what will the maximum kinetic energy of the ejected electrons be?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "3.0 eV"
-    },
-    {
-     "id": "B",
-     "text": "8.0 eV"
-    },
-    {
-     "id": "C",
-     "text": "6.0 eV"
-    },
-    {
-     "id": "D",
-     "text": "10.0 eV"
-    }
-   ],
-   "answer": "B",
-   "explanation": {
-    "summary": "Apply the photoelectric equation KEmax = hf - φ when the photon frequency changes.",
-    "correct": "Photon energy is proportional to frequency (E = hf), so doubling f doubles the photon energy from 5.0 eV to 10.0 eV. The work function, a property of the metal, is unchanged at 2.0 eV. KEmax = 10.0 eV - 2.0 eV = 8.0 eV. Originally KEmax was 5.0 - 2.0 = 3.0 eV.",
-    "distractors": {
-     "A": "Assumes the electrons' energy does not depend on frequency, as if only intensity mattered; that is true of intensity, not frequency.",
-     "C": "Doubles the original kinetic energy (2 x 3.0 eV); only the photon energy doubles, and the work function is subtracted once.",
-     "D": "Doubles the photon energy correctly but forgets to subtract the work function needed to free the electron."
-    },
-    "pearl": "Frequency sets each electron's energy; intensity sets how many electrons there are.",
-    "highYield": [
-     "KEmax = hf - φ (Einstein's photoelectric equation).",
-     "Threshold frequency f0 = φ/h; below it, no electrons are ejected at any intensity.",
-     "Raising intensity at fixed frequency increases the current, not KEmax.",
-     "Stopping voltage: eV_stop = KEmax."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Pay the toll, keep the change",
-     "meaning": "Each photon pays the work-function toll to free an electron; whatever energy is left over is the electron's maximum kinetic energy."
-    }
-   },
-   "refs": [
-    "Atomic physics: photoelectric effect"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-203",
-   "step": "cp",
-   "system": "general-chemistry",
-   "discipline": "reasoning",
-   "topic": "Graham's law of effusion",
-   "difficulty": 2,
-   "tags": [
-    "cc-4b",
-    "gases",
-    "grahams-law"
-   ],
-   "stem": "Samples of hydrogen gas (H2) and oxygen gas (O2) are held at the same temperature and pressure in identical containers, each with the same tiny pinhole.",
-   "lead": "What is the ratio of the effusion rate of H2 to that of O2?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "1/16"
-    },
-    {
-     "id": "B",
-     "text": "1/4"
-    },
-    {
-     "id": "C",
-     "text": "4"
-    },
-    {
-     "id": "D",
-     "text": "16"
-    }
-   ],
-   "answer": "C",
-   "explanation": {
-    "summary": "Use Graham's law to compare effusion rates of gases with different molar masses.",
-    "correct": "Graham's law: rate1/rate2 = sqrt(M2/M1). For H2 (M = 2 g/mol) and O2 (M = 32 g/mol): rate(H2)/rate(O2) = sqrt(32/2) = sqrt(16) = 4. The lighter gas effuses faster because, at the same temperature, its molecules have the same average kinetic energy but a higher average speed.",
-    "distractors": {
-     "A": "Inverts the ratio and also forgets the square root: 2/32 = 1/16.",
-     "B": "Takes the square root correctly but inverts the ratio, predicting that the lighter gas is slower.",
-     "D": "Uses the molar mass ratio directly (32/2 = 16) and forgets the square root."
-    },
-    "pearl": "Effusion rate goes as 1 over the square root of molar mass.",
-    "highYield": [
-     "Graham's law: rate1/rate2 = sqrt(M2/M1).",
-     "At equal temperature, all ideal gases have the same average kinetic energy, (3/2)kT per molecule.",
-     "rms speed = sqrt(3RT/M).",
-     "Time to effuse a given amount is proportional to sqrt(M)."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Light and fast, root of the mass",
-     "meaning": "Lighter gases escape faster, by the square root of the mass ratio: a gas 16 times heavier is only 4 times slower."
-    }
-   },
-   "refs": [
-    "Gases: kinetic molecular theory and Graham's law"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-204",
-   "step": "cp",
-   "system": "general-chemistry",
-   "discipline": "knowledge",
-   "topic": "Assigning oxidation states of nitrogen",
-   "difficulty": 1,
-   "tags": [
-    "cc-4e",
-    "oxidation-states",
-    "redox"
-   ],
-   "stem": "Nitrogen occurs in many oxidation states in biological and environmental chemistry, from ammonium in amino acid metabolism to nitrate in soil.",
-   "lead": "In which species does nitrogen have an oxidation state of +3?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "NO2-"
-    },
-    {
-     "id": "B",
-     "text": "NO3-"
-    },
-    {
-     "id": "C",
-     "text": "NH4+"
-    },
-    {
-     "id": "D",
-     "text": "N2O"
-    }
-   ],
-   "answer": "A",
-   "explanation": {
-    "summary": "Assign oxidation states using the rule that they sum to the overall charge.",
-    "correct": "Oxygen is -2 and hydrogen is +1 in these species, and the oxidation states must sum to the overall charge. In NO2-: N + 2(-2) = -1, so N = +3. Checking the others: NO3-, N + 3(-2) = -1 gives +5; NH4+, N + 4(+1) = +1 gives -3; N2O, 2N + (-2) = 0 gives +1.",
-    "distractors": {
-     "B": "In nitrate, N + 3(-2) = -1, so N = +5. Choosing it can come from ignoring the ion's charge and counting oxygens loosely.",
-     "C": "In ammonium, N + 4(+1) = +1, so N = -3; nitrogen is more electronegative than hydrogen and takes the negative state.",
-     "D": "In N2O, the -2 of oxygen is shared by two nitrogens: 2N - 2 = 0, so each N is +1, not +2 or +3."
-    },
-    "pearl": "Oxidation states must add up to the charge on the species.",
-    "highYield": [
-     "Sum of oxidation states = overall charge.",
-     "O is usually -2 (peroxides -1; OF2 +2); H is +1 with nonmetals, -1 in metal hydrides.",
-     "Nitrogen ranges from -3 (NH3, NH4+) to +5 (NO3-, HNO3).",
-     "Fluorine is always -1 in compounds."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Sum to the charge",
-     "meaning": "Assign the easy atoms first (O as -2, H as +1), then solve for the unknown so the total equals the charge on the species."
-    }
-   },
-   "refs": [
-    "Redox: oxidation numbers"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-205",
-   "step": "cp",
-   "system": "organic-chemistry",
-   "discipline": "knowledge",
-   "topic": "Basicity of nitrogen compounds",
-   "difficulty": 2,
-   "tags": [
-    "cc-5d",
-    "amines",
-    "acids-bases"
-   ],
-   "stem": "Many drugs contain nitrogen, and whether that nitrogen is protonated at physiological pH depends on how basic it is.",
-   "lead": "Which of the following compounds is the strongest base in water?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "Aniline (C6H5NH2)"
-    },
-    {
-     "id": "B",
-     "text": "Pyrrole (C4H4NH)"
-    },
-    {
-     "id": "C",
-     "text": "Acetamide (CH3CONH2)"
-    },
-    {
-     "id": "D",
-     "text": "Cyclohexylamine (C6H11NH2)"
-    }
-   ],
-   "answer": "D",
-   "explanation": {
-    "summary": "Rank nitrogen bases by the availability of the nitrogen lone pair.",
-    "correct": "Basicity depends on how available the nitrogen lone pair is for bonding to a proton. In cyclohexylamine the lone pair sits on an sp3 nitrogen attached to an alkyl group and is not delocalized, so it is readily protonated (conjugate acid pKa about 10.6). In each of the other compounds the lone pair is delocalized by resonance and much less available.",
-    "distractors": {
-     "A": "In aniline the lone pair is delocalized into the benzene ring, so aniline is about a million times weaker a base than an alkylamine (conjugate acid pKa about 4.6).",
-     "B": "Pyrrole's lone pair is part of the aromatic sextet; protonating nitrogen would destroy aromaticity, so pyrrole is essentially non-basic at nitrogen.",
-     "C": "In an amide the nitrogen lone pair is delocalized onto the carbonyl oxygen, so amide nitrogens are not appreciably basic."
-    },
-    "pearl": "The more delocalized the nitrogen lone pair, the weaker the base.",
-    "highYield": [
-     "Alkylamines (conjugate acid pKa about 10 to 11) are stronger bases than arylamines (about 4 to 5).",
-     "Amides are not basic at nitrogen because of resonance with the carbonyl.",
-     "Pyrrole's lone pair is aromatic; pyridine's lone pair is not, so pyridine is basic (pKa about 5.2).",
-     "Electron-donating groups raise amine basicity; electron-withdrawing groups lower it."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Free pair, strong base",
-     "meaning": "If the nitrogen lone pair is free (not tied up in resonance or aromaticity), the compound is a good base; if it is shared, basicity drops."
-    }
-   },
-   "refs": [
-    "Amines: structure and basicity"
-   ],
-   "status": "draft-ai"
-  },
-  {
-   "id": "mc-cp-206",
-   "step": "cp",
-   "system": "biochemistry",
-   "discipline": "reasoning",
-   "topic": "Isoelectric point from a titration curve",
-   "difficulty": 3,
-   "tags": [
-    "cc-1a",
-    "amino-acids",
-    "titration"
-   ],
-   "stem": "A solution of fully protonated histidine is titrated with NaOH. The titration curve shows three buffering regions centered at pH 1.8 (alpha-carboxyl group), pH 6.0 (imidazole side chain) and pH 9.2 (alpha-amino group).",
-   "lead": "What is the isoelectric point of histidine?",
-   "choices": [
-    {
-     "id": "A",
-     "text": "3.9"
-    },
-    {
-     "id": "B",
-     "text": "7.6"
-    },
-    {
-     "id": "C",
-     "text": "5.7"
-    },
-    {
-     "id": "D",
-     "text": "6.0"
-    }
-   ],
-   "answer": "B",
-   "explanation": {
-    "summary": "Determine the pI of an amino acid with an ionizable side chain from its pKa values.",
-    "correct": "Track the net charge as pH rises. Below pH 1.8 histidine is +2 (protonated amino group and imidazole, neutral carboxyl). Past pKa 1.8 the carboxyl loses its proton: net +1. Past pKa 6.0 the imidazole loses its proton: net 0. Past pKa 9.2 the amino group loses its proton: net -1. The neutral form exists between pKa 6.0 and 9.2, so pI = (6.0 + 9.2)/2 = 7.6.",
-    "distractors": {
-     "A": "Averages the first two pKa values (1.8 and 6.0), the rule for an acidic amino acid; histidine's side chain is basic.",
-     "C": "Averages all three pKa values; the pI is the average of only the two pKa values that flank the neutral species.",
-     "D": "Takes the side-chain pKa as the pI; at pH 6.0 half of the molecules still carry a +1 charge."
-    },
-    "pearl": "pI = the average of the two pKa values on either side of the neutral form.",
-    "highYield": [
-     "For amino acids without ionizable side chains, pI = (pKa1 + pKa2)/2.",
-     "Basic amino acids (His, Lys, Arg): average the side-chain and alpha-amino pKa values.",
-     "Acidic amino acids (Asp, Glu): average the alpha-carboxyl and side-chain pKa values.",
-     "Midpoints of buffering regions on a titration curve correspond to pKa values; at the pI, net charge is zero."
-    ],
-    "mnemonic": {
-     "type": "rule",
-     "source": "original",
-     "text": "Bracket the zero",
-     "meaning": "Write the net charge in each pH range, find the range where it is zero, and average the two pKa values that bracket it."
-    }
-   },
-   "refs": [
-    "Amino acids: titration curves and isoelectric point"
-   ],
-   "status": "draft-ai"
-  }
- ]
+  ]
 }

@@ -54,17 +54,18 @@
   function frontOf(q) {
     var mn = q.explanation.mnemonic;
     return h("div.tbm-fc__front", null,
-      h("p.tbm-fc__topic", null, q.topic),
-      mn ? h("p.tbm-fc__mn", null, mn.text) : h("p.tbm-fc__mn", null, "What are the key facts?"),
+      h("p.tbm-fc__topic", null, T.ui.rich(q.topic)),
+      mn ? h("p.tbm-fc__mn", null, T.ui.rich(mn.text)) : h("p.tbm-fc__mn", null, "What are the key facts?"),
       mn ? h("p.tbm-small.tbm-muted", null, mn.type === "acronym" ? "Memory aid: acronym. What does each letter stand for?" : "Memory aid. What does it mean?") : null);
   }
   function backOf(q) {
     var ex = q.explanation, mn = ex.mnemonic;
     return h("div.tbm-fc__back", null,
-      mn ? (Array.isArray(mn.meaning) ? h("ul.tbm-fc__acr", null, mn.meaning.map(function (m) { return h("li", null, h("strong", null, m.charAt(0)), m.slice(1)); })) : h("p", null, mn.meaning)) : null,
+      mn ? (Array.isArray(mn.meaning) ? h("ul.tbm-fc__acr", null, mn.meaning.map(function (m) { return h("li", null, h("strong", null, m.charAt(0)), T.ui.rich(m.slice(1))); })) : h("p", null, T.ui.rich(mn.meaning))) : null,
+      mn && mn.note ? h("p.tbm-small", null, T.ui.rich(mn.note)) : null,
       h("p.tbm-label", null, q.step === "cars" ? "Reading-strategy points" : "High-yield"),
-      h("ul", null, ex.highYield.map(function (x) { return h("li", null, x); })),
-      ex.pearl ? h("p.tbm-small", null, h("strong", null, "Take-home: "), ex.pearl) : null);
+      h("ul", null, ex.highYield.map(function (x) { return h("li", null, T.ui.rich(x)); })),
+      ex.pearl ? h("p.tbm-small", null, h("strong", null, "Take-home: "), T.ui.rich(ex.pearl)) : null);
   }
 
   V.learn = {

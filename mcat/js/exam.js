@@ -61,8 +61,8 @@
     text = String(text || "");
     segments(text.length, ranges).forEach(function (g) {
       var t = text.slice(g.s, g.e);
-      if (!g.h && !g.x) { el.appendChild(doc.createTextNode(t)); return; }
-      var sp = h("span.tbx-mk", null, t);
+      if (!g.h && !g.x) { el.appendChild(ui.rich(t)); return; }
+      var sp = h("span.tbx-mk", null, ui.rich(t));
       if (g.h) { sp.classList.add("is-h"); sp.dataset.h = g.h.s + "-" + g.h.e; }
       if (g.x) { sp.classList.add("is-x"); sp.dataset.x = g.x.s + "-" + g.x.e; }
       el.appendChild(sp);
@@ -97,11 +97,11 @@
   function table(t, cls) {
     if (!t || !Array.isArray(t.headers)) return null;
     return h("figure.tbx-fig" + (cls ? "." + cls : ""), null,
-      t.caption ? h("figcaption", null, t.caption) : null,
+      t.caption ? h("figcaption", null, ui.rich(t.caption)) : null,
       h("div.tbx-tablewrap", { tabindex: "0", role: "group", "aria-label": t.caption || "Table" },
         h("table.tbx-table", null,
-          h("thead", null, h("tr", null, t.headers.map(function (x) { return h("th", { scope: "col" }, x); }))),
-          h("tbody", null, (t.rows || []).map(function (r) { return h("tr", null, r.map(function (c, i) { return i === 0 ? h("th", { scope: "row" }, c) : h("td", null, c); })); })))));
+          h("thead", null, h("tr", null, t.headers.map(function (x) { return h("th", { scope: "col" }, ui.rich(x)); }))),
+          h("tbody", null, (t.rows || []).map(function (r) { return h("tr", null, r.map(function (c, i) { return i === 0 ? h("th", { scope: "row" }, ui.rich(c)) : h("td", null, ui.rich(c)); })); })))));
   }
   function passageEl(p, label, marksMap, o) {
     o = o || {};
@@ -117,7 +117,19 @@
     return h("div.tbx-passage", null,
       h("h2.tbx-passage__label", null, label),
       paras,
-      table(p.figure), table(p.figure2));
+      fig(p.figure, 1), fig(p.figure2, 2));
+    function fig(t, n) {
+      var f = table(t, o.evTables && o.evTables.indexOf(n) > -1 ? "is-evidence" : null);
+      if (f) f.dataset.fig = String(n);
+      return f;
+    }
+  }
+  // Tables a question points to ("Table 1", "Tables 1 and 2"), so they can be marked as evidence too.
+  function tablesCited(q) {
+    var t = String((q && q.stem) || "") + " " + String((q && q.lead) || ""), out = [];
+    if (/\bTables? (?:1\b|\d and 1\b)|\bTables 1 and/.test(t)) out.push(1);
+    if (/\bTables? (?:2\b|1 and 2\b)/.test(t)) out.push(2);
+    return out;
   }
   function trapName(t) { return (T.vx && T.vx.TRAP_LABEL && T.vx.TRAP_LABEL[t]) || t; }
   function sectionMeta(sec) { return store().SECTIONS[sec] || null; }
@@ -131,28 +143,29 @@
     if (mn) {
       mnBody = h("div.tbx-mn", null,
         h("p.tbx-mn__label", null, (mn.type === "acronym" ? "Memory aid (acronym)" : "Memory aid") + (mn.source === "classic" ? " · classic" : "")),
-        h("p.tbx-mn__text", null, mn.text),
-        Array.isArray(mn.meaning) ? h("ul.tbx-mn__list", null, mn.meaning.map(function (m) { return h("li", null, h("strong", null, m.charAt(0)), m.slice(1)); })) : h("p", null, mn.meaning));
+        h("p.tbx-mn__text", null, ui.rich(mn.text)),
+        Array.isArray(mn.meaning) ? h("ul.tbx-mn__list", null, mn.meaning.map(function (m) { return h("li", null, h("strong", null, m.charAt(0)), ui.rich(m.slice(1))); })) : h("p", null, ui.rich(mn.meaning)),
+        mn.note ? h("p.tbx-mn__note", null, ui.rich(mn.note)) : null);
     }
     return h("section.tbx-exp", { "aria-label": "Explanation" },
       h("h3.tbx-exp__h", null, "Explanation"),
       h("p.tbx-exp__result" + (sel === q.answer ? ".is-ok" : ".is-bad"), null,
         sel == null ? "Not answered. " : sel === q.answer ? "Correct. " : "Incorrect: you chose " + sel + ". ",
-        "The answer is " + q.answer + "."),
+        "The answer is " + q.answer + ": ", ui.rich(((q.choices.filter(function (c) { return c.id === q.answer; })[0] || {}).text || "").replace(/[.?!]$/, "")), "."),
       cars && ex.qtype ? h("p.tbx-exp__meta", null, h("span.tbx-chip", null, "Question type: " + ex.qtype.charAt(0).toUpperCase() + ex.qtype.slice(1))) : null,
-      ex.summary ? h("p.tbx-exp__sum", null, h("strong", null, "What this tests: "), ex.summary) : null,
-      h("p", null, h("strong", null, "Why " + q.answer + " is right: "), ex.correct || ""),
+      ex.summary ? h("p.tbx-exp__sum", null, h("strong", null, "What this tests: "), ui.rich(ex.summary.replace(/^Tests\s+/, ""))) : null,
+      h("p", null, h("strong", null, "Why " + q.answer + " is right: "), ui.rich(ex.correct || "")),
       wrong.length ? h("div", null, h("p", null, h("strong", null, "Why the other choices are wrong")),
         h("ul.tbx-exp__wrong", null, wrong.map(function (c) {
           var trap = cars && ex.traps && ex.traps[c.id];
-          return h("li", null, h("strong", null, c.id + ". "), (ex.distractors && ex.distractors[c.id]) || "",
+          return h("li", null, h("strong", null, c.id + ". "), ui.rich((ex.distractors && ex.distractors[c.id]) || ""),
             trap ? h("span.tbx-chip.tbx-chip--trap", null, "Trap: " + trapName(trap)) : null);
         }))) : null,
-      ex.pearl ? h("p.tbx-pearl", null, h("strong", null, "Take-home point: "), ex.pearl) : null,
-      Array.isArray(ex.highYield) && ex.highYield.length ? h("div", null, h("p", null, h("strong", null, cars ? "Reading-strategy points" : "High-yield facts")), h("ul", null, ex.highYield.map(function (x) { return h("li", null, x); }))) : null,
+      ex.pearl ? h("p.tbx-pearl", null, h("strong", null, "Take-home point: "), ui.rich(ex.pearl)) : null,
+      Array.isArray(ex.highYield) && ex.highYield.length ? h("div", null, h("p", null, h("strong", null, cars ? "Reading-strategy points" : "High-yield facts")), h("ul", null, ex.highYield.map(function (x) { return h("li", null, ui.rich(x)); }))) : null,
       mnBody,
       Array.isArray(q.ref) && q.ref.length && q.passageId ? h("p.tbx-exp__meta", null, "Evidence: paragraph" + (q.ref.length > 1 ? "s " : " ") + q.ref.join(", ") + " (marked in the passage).") : null,
-      Array.isArray(q.refs) && q.refs.length ? h("p.tbx-exp__meta", null, h("strong", null, "Review: "), q.refs.join("; ")) : null,
+      Array.isArray(q.refs) && q.refs.length ? h("p.tbx-exp__meta", null, h("strong", null, "Review: "), ui.rich(q.refs.join("; "))) : null,
       o.ms != null ? h("p.tbx-exp__meta", null, "Time on this question: " + ui.fmtDur(o.ms)) : null,
       T.report ? h("p", null, T.report.link(q, "tbx-link")) : null,
       h("p.tbx-exp__draft", null, "Original question drafted with AI assistance and checked by a second reviewer; not yet reviewed by a content expert."));
@@ -433,7 +446,7 @@
       var wrap = h("div." + (split ? "tbx-split" : "tbx-full"));
       if (p && !reading) wrap.appendChild(jumpBar(body));
       if (p) {
-        var label = reading ? "Passage" : "Passage " + inf.pno + " (Questions " + inf.first + (inf.last > inf.first ? "–" + inf.last : "") + ")";
+        var label = reading ? "Passage" : "Passage " + inf.pno + " (Question" + (inf.last > inf.first ? "s " : " ") + inf.first + (inf.last > inf.first ? "–" + inf.last : "") + ")";
         var pane = h("section.tbx-pane.tbx-pane--passage", { id: "tbx-passage-pane", tabindex: "0", "aria-label": "Passage" }, passageEl(p, label, s.marks));
         if (reading) pane.insertBefore(h("p.tbx-narrowhint", null, s.trainer && s.trainer.doneReading ? "Main idea and tone: below the passage." : "Read the passage, then choose I've finished reading below it."), pane.firstChild);
         var toggle = h("button.tbx-ptoggle", { type: "button", "aria-expanded": String(passageOpen), "aria-controls": "tbx-passage-pane" }, passageOpen ? "Hide passage" : "Show passage");
@@ -461,7 +474,7 @@
       if (!(reading && s.trainer && s.trainer.doneReading)) setTimeout(function () { try { qpane.focus({ preventScroll: true }); } catch (e) {} }, 0);
       if (!keepScroll && !(reading && s.trainer && s.trainer.doneReading)) narrowScroll(body, reading || inf.pid !== lastPid || !inf.pid);
       lastPid = inf.pid || null;
-      if (!reading && s.tutor && a.locked && q.ref && p) showEvidence(q.ref);
+      if (!reading && s.tutor && a.locked && q.ref && p) showEvidence(q.ref, tablesCited(q));
     }
 
     function questionEl(q, a) {
@@ -559,8 +572,11 @@
       return box;
     }
 
-    function showEvidence(refs) {
+    function showEvidence(refs, tabs) {
       var first = null;
+      Array.prototype.forEach.call(body.querySelectorAll(".tbx-pane--passage .tbx-fig[data-fig]"), function (f) {
+        f.classList.toggle("is-evidence", (tabs || []).indexOf(Number(f.dataset.fig)) > -1);
+      });
       Array.prototype.forEach.call(body.querySelectorAll(".tbx-pane--passage .tbx-para"), function (pEl) {
         var on = refs.indexOf(Number(pEl.dataset.para)) > -1;
         pEl.classList.toggle("is-evidence", on);
@@ -689,7 +705,7 @@
       var inc = cur.qids.filter(function (id) { return status(id) !== "Complete"; }).length;
       var d = trackDlg(ui.dialog({ title: "Navigation", className: "tbx-dialog", wide: true, closeLabel: "Close",
         body: h("div", null,
-          h("p.tbx-small", null, cur.qids.length + " questions · " + inc + " incomplete or unseen · " + cur.qids.filter(function (id) { return (s.answers[id] || {}).flag; }).length + " flagged. Choose a question to go to it."),
+          h("p.tbx-small", null, cur.qids.length + (cur.qids.length === 1 ? " question · " : " questions · ") + inc + " incomplete or unseen · " + cur.qids.filter(function (id) { return (s.answers[id] || {}).flag; }).length + " flagged. Choose a question to go to it."),
           h("div.tbx-navwrap", null, h("table.tbx-table.tbx-navtable", null,
             h("thead", null, h("tr", null, h("th", { scope: "col" }, "Question"), h("th", { scope: "col" }, "Status"), h("th", { scope: "col" }, "Flagged for Review"))),
             h("tbody", null, rows)))),
@@ -715,7 +731,7 @@
       }));
       body.appendChild(h("div.tbx-review", null, head,
         h("p", null, "Below is a summary of your answers. You can review your questions in three ways: Review All, Review Incomplete or Review Flagged, or choose a question to go to it. When you are done, choose End Section."),
-        h("p.tbx-small", null, cur.qids.length + " questions · " + inc + " incomplete · " + fl + " flagged" + (s.timed ? " · the section clock is still running." : ".")),
+        h("p.tbx-small", null, cur.qids.length + (cur.qids.length === 1 ? " question · " : " questions · ") + inc + " incomplete · " + fl + " flagged" + (s.timed ? " · the section clock is still running." : ".")),
         grid));
       bar.appendChild(exitBtn());
       bar.appendChild(h("span.tbx-bar__fill"));
@@ -885,7 +901,7 @@
       if (p) wrap.appendChild(jumpBar(body));
       if (p) {
         var label = "Passage " + (pids.indexOf(p.id) + 1);
-        var pane = h("section.tbx-pane.tbx-pane--passage", { id: "tbx-passage-pane", tabindex: "0", "aria-label": "Passage" }, passageEl(p, label, s.marks, { evidence: q.ref || [] }));
+        var pane = h("section.tbx-pane.tbx-pane--passage", { id: "tbx-passage-pane", tabindex: "0", "aria-label": "Passage" }, passageEl(p, label, s.marks, { evidence: q.ref || [], evTables: tablesCited(q) }));
         var toggle = h("button.tbx-ptoggle", { type: "button", "aria-expanded": String(passageOpen), "aria-controls": "tbx-passage-pane" }, passageOpen ? "Hide passage" : "Show passage");
         toggle.addEventListener("click", function () { passageOpen = !passageOpen; pane.hidden = !passageOpen; toggle.textContent = passageOpen ? "Hide passage" : "Show passage"; toggle.setAttribute("aria-expanded", String(passageOpen)); });
         if (!passageOpen && ui.isNarrow()) pane.hidden = true;

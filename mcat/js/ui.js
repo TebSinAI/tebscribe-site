@@ -44,6 +44,33 @@
   }
   function clear(el) { while (el && el.firstChild) el.removeChild(el.firstChild); return el; }
 
+  // Science text is stored as plain ASCII ("2.0 x 10^-4 M^-1 s^-1", "e^(-t/tau)").
+  // rich() shows exponents as superscripts and " x 10" as " × 10" while keeping the
+  // text length identical: the "^" (and any brackets) stay in the page, visually hidden,
+  // so highlight/strikethrough offsets saved against the raw text still line up.
+  var EXP = /\^(\([^()]*\)|\d+(?:\.\d+)?(?:[-+](?=$|[\s,.;:)\]"'\/]))?|[-+]?\d+(?:\.\d+)?|[-+](?=$|[\s,.;:)\]"'])|[-+]?[A-Za-z]\w*)/g;
+  function rich(text) {
+    var s = String(text == null ? "" : text).replace(/(\d) x (10\^)/g, "$1 × $2");
+    var frag = doc.createDocumentFragment(), last = 0, m;
+    if (s.indexOf("^") < 0) { frag.appendChild(doc.createTextNode(s)); return frag; }
+    EXP.lastIndex = 0;
+    while ((m = EXP.exec(s))) {
+      if (m.index > last) frag.appendChild(doc.createTextNode(s.slice(last, m.index)));
+      var body = m[1], sup = doc.createElement("sup");
+      sup.className = "tbm-sup";
+      frag.appendChild(h("span.tbm-vh", null, "^"));
+      if (body.charAt(0) === "(") {
+        sup.appendChild(h("span.tbm-vh", null, "("));
+        sup.appendChild(doc.createTextNode(body.slice(1, -1).replace(/(^|[\s(\/])-/g, "$1\u2212")));
+        sup.appendChild(h("span.tbm-vh", null, ")"));
+      } else sup.appendChild(doc.createTextNode(body.replace(/-/g, "\u2212")));
+      frag.appendChild(sup);
+      last = m.index + m[0].length;
+    }
+    if (last < s.length) frag.appendChild(doc.createTextNode(s.slice(last)));
+    return frag;
+  }
+
   function announce(msg) {
     var s = doc.getElementById("tbm-status"); if (!s) return;
     s.textContent = ""; setTimeout(function () { s.textContent = msg; }, 30);
@@ -195,6 +222,6 @@
   function fmtDate(ts) { try { return new Date(ts).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }); } catch (e) { return ""; } }
 
   root.TBM = root.TBM || {};
-  root.TBM.ui = { h: h, add: add, clear: clear, announce: announce, toast: toast, dialog: dialog, confirm: confirm, anyDialogOpen: anyDialogOpen, setBottomGap: setBottomGap,
+  root.TBM.ui = { h: h, add: add, clear: clear, rich: rich, announce: announce, toast: toast, dialog: dialog, confirm: confirm, anyDialogOpen: anyDialogOpen, setBottomGap: setBottomGap,
     fmtClock: fmtClock, fmtDur: fmtDur, pct: pct, download: download, isNarrow: isNarrow, fmtDate: fmtDate };
 })(window);
