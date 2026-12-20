@@ -22,7 +22,7 @@ The free MCAT practice app lives at `/mcat/` (with `/MCAT/` redirecting to it). 
 - Science facts and calculations must be checked by a second reader.
 
 ## How the current bank was made (December 2026)
-500 questions in 78 passages, drafted with AI assistance from a written brief. Every file then went to an independent second reader, who redid the calculations, checked keys and evidence references, and fixed problems. A final pass evened out answer-choice lengths. Status is `draft-ai` on every item until a content expert reviews it.
+902 questions in 141 passages (two batches), drafted with AI assistance from a written brief. Every file then went to an independent second reader, who redid the calculations, checked keys and evidence references, and fixed problems. A final pass evened out answer-choice lengths. Status is `draft-ai` on every item until a content expert reviews it.
 
 ## App versioning
 When shell files change, bump these together:
