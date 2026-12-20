@@ -139,7 +139,7 @@
       h("p.tbx-exp__result" + (sel === q.answer ? ".is-ok" : ".is-bad"), null,
         sel == null ? "Not answered. " : sel === q.answer ? "Correct. " : "Incorrect: you chose " + sel + ". ",
         "The answer is " + q.answer + "."),
-      cars && ex.qtype ? h("p.tbx-exp__meta", null, h("span.tbx-chip", null, "Question type: " + ex.qtype)) : null,
+      cars && ex.qtype ? h("p.tbx-exp__meta", null, h("span.tbx-chip", null, "Question type: " + ex.qtype.charAt(0).toUpperCase() + ex.qtype.slice(1))) : null,
       ex.summary ? h("p.tbx-exp__sum", null, h("strong", null, "What this tests: "), ex.summary) : null,
       h("p", null, h("strong", null, "Why " + q.answer + " is right: "), ex.correct || ""),
       wrong.length ? h("div", null, h("p", null, h("strong", null, "Why the other choices are wrong")),
@@ -182,13 +182,51 @@
   }
 
   // While the full-screen test or review is open, the page behind it is inert (not focusable, hidden from screen readers).
+  // The site's cookie banner (#tb-consent) stays usable so it can be answered during a test; toasts and dialogs too.
   function inertBehind(frame) {
     var done = [];
     Array.prototype.forEach.call(doc.body.children, function (el) {
-      if (el === frame || el.classList.contains("tbm-toasts") || el.classList.contains("tbm-backdrop") || el.tagName === "SCRIPT" || el.hasAttribute("inert")) return;
+      if (el === frame || el.id === "tb-consent" || el.classList.contains("tbm-toasts") || el.classList.contains("tbm-backdrop") || el.classList.contains("tbm-dialog") || el.tagName === "SCRIPT" || el.hasAttribute("inert")) return;
       el.setAttribute("inert", ""); done.push(el);
     });
-    return function () { done.forEach(function (el) { el.removeAttribute("inert"); }); };
+    var stopGap = consentGap(frame);
+    return function () { stopGap(); done.forEach(function (el) { el.removeAttribute("inert"); }); };
+  }
+  // While the cookie banner is showing, the test frame ends above it, so the bottom bar is never covered.
+  function consentGap(frame) {
+    function upd() {
+      var el = doc.getElementById("tb-consent"), gap = 0;
+      if (el && el.isConnected) {
+        var cs = root.getComputedStyle(el), r = el.getBoundingClientRect();
+        if (cs.display !== "none" && cs.visibility !== "hidden" && r.height > 0 && r.top < root.innerHeight) gap = Math.max(0, Math.ceil(root.innerHeight - r.top) + 8);
+      }
+      var v = gap ? gap + "px" : "";
+      if (frame.style.bottom !== v) { frame.style.bottom = v; frame.style.height = gap ? "auto" : ""; }
+      ui.setBottomGap(gap);
+    }
+    upd();
+    var iv = setInterval(upd, 400);
+    return function () { clearInterval(iv); frame.style.bottom = ""; frame.style.height = ""; ui.setBottomGap(0); };
+  }
+
+  // Narrow screens (<= 800px) stack the passage above the question and the whole test body scrolls. A sticky pair of
+  // links jumps between the two, and moving to another question scrolls to it (or to the top of a new passage).
+  function jumpBar(body) {
+    function to(sel) {
+      var el = body.querySelector(sel); if (!el) return;
+      body.scrollTop = Math.max(0, el.offsetTop - (jb.offsetHeight || 0));
+      var f = el.querySelector(".tbx-pane"); if (f) try { f.focus({ preventScroll: true }); } catch (e) {}
+    }
+    var jb = h("div.tbx-jump", { role: "navigation", "aria-label": "Jump" },
+      h("button.tbx-jump__b", { type: "button", onclick: function () { to(".tbx-col--passage"); } }, "↑ Passage"),
+      h("button.tbx-jump__b", { type: "button", onclick: function () { to(".tbx-col--q"); } }, "↓ Question"));
+    return jb;
+  }
+  function narrowScroll(body, newPassage) {
+    if (!ui.isNarrow()) return;
+    var q = body.querySelector(".tbx-col--q"), jb = body.querySelector(".tbx-jump");
+    if (newPassage || !q || !body.querySelector(".tbx-col--passage")) { body.scrollTop = 0; return; }
+    body.scrollTop = Math.max(0, q.offsetTop - (jb ? jb.offsetHeight : 0));
   }
 
   /* ───────────── the test ───────────── */
@@ -196,13 +234,18 @@
     opts = opts || {};
     var S = store(), s = S.getSession(sid);
     if (!s) { host.appendChild(h("p", null, "This test was not found.")); return function () {}; }
-    var cur, info, qid = null, timerId = null, lastT = 0, lastSave = 0, alive = true;
+    var cur, info, qid = null, timerId = null, lastT = 0, lastWall = 0, lastSave = 0, alive = true;
+    var dlgs = [], lastPid = null, keepScroll = false, reviewShownAt = 0;
+    // Dialogs opened by the test (Navigation, End Section, periodic table) are closed when the section ends on its own,
+    // so a click on them can never act on the next section.
+    function trackDlg(d) { if (d) dlgs.push(d); return d; }
+    function closeDialogs() { var l = dlgs; dlgs = []; l.forEach(function (d) { try { d.close(null); } catch (e) {} }); if (T.ptable && T.ptable.close) T.ptable.close(); }
     var pickedMark = null, snapParts = null, passageOpen = true, budgetWarned = false, warned = {};
 
     var titleSec = h("div.tbx-title__sec");
     var timerBtn = h("button.tbx-timer", { type: "button", "aria-live": "off" });
     var counter = h("span.tbx-count");
-    var titleBar = h("header.tbx-title", null, titleSec, h("div.tbx-title__right", null, timerBtn, counter));
+    var titleBar = h("div.tbx-title", null, titleSec, h("div.tbx-title__right", null, timerBtn, counter));
     var tools = h("div.tbx-tools", { role: "toolbar", "aria-label": "Test tools" });
     var body = h("div.tbx-body");
     var bar = h("div.tbx-bar", { role: "toolbar", "aria-label": "Test navigation" });
@@ -221,7 +264,7 @@
     function isSciQ(q) { return q && q.step !== "cars"; }
     function btn(label, fn, o) {
       o = o || {};
-      var b = h("button.tbx-btn", { class: o.cls || null, type: "button", title: o.title || null, "aria-keyshortcuts": o.keys || null, "aria-pressed": o.pressed == null ? null : String(!!o.pressed) }, h("span", null, o.u != null ? underline(label, o.u) : label));
+      var b = h("button.tbx-btn", { class: o.cls || null, type: "button", title: o.title || null, "aria-label": o.parts ? label : null, "aria-keyshortcuts": o.keys || null, "aria-pressed": o.pressed == null ? null : String(!!o.pressed) }, h("span", null, o.parts || (o.u != null ? underline(label, o.u) : label)));
       // keep the text selection when a tool is pressed (mouse and touch)
       b.addEventListener("pointerdown", function (e) { if (o.keepSel) { snapParts = selectionParts(body); e.preventDefault(); } });
       b.addEventListener("mousedown", function (e) { if (o.keepSel) e.preventDefault(); });
@@ -229,6 +272,8 @@
       return b;
     }
     function underline(label, i) { return [label.slice(0, i), h("u", null, label.charAt(i)), label.slice(i + 1)]; }
+    // phones show short tool labels ("Table", "Flag"); the long part is hidden by CSS, the button keeps the full name
+    function flagParts(on) { return [h("u", null, "F"), on ? "lagged" : "lag", h("span.tbx-long", null, " for Review")]; }
 
     function enterSection() {
       cur = section();
@@ -242,6 +287,7 @@
       if (s.phase === "break") return "Break Time Remaining: " + ui.fmtClock(s.breakMs);
       if (isTrainer()) {
         var tr = s.trainer || {};
+        if (s.phase === "reading" && tr.doneReading) return "Reading " + ui.fmtClock(tr.readMs || 0) + " · Main idea " + ui.fmtClock(tr.gateMs || 0);
         return s.phase === "reading" ? "Reading time: " + ui.fmtClock(tr.readMs || 0) : "Reading " + ui.fmtClock(tr.readMs || 0) + " · Answering " + ui.fmtClock(tr.answerMs || 0);
       }
       if (s.timed) return "Time Remaining: " + ui.fmtClock(cur.remainingMs);
@@ -256,9 +302,14 @@
       timerBtn.hidden = !showClock;
     }
     timerBtn.addEventListener("click", function () { s.hideTimer = !s.hideTimer; drawClock(); save(); });
+    // Elapsed time comes from the clock, not from counting ticks: browsers slow timers down in background tabs and stop
+    // them during sleep, and that time must still count. (Save and exit stops the clock; startClock starts it afresh.)
     function tick() {
       if (!alive) return;
-      var t = performance.now(), dt = Math.min(5000, t - lastT); lastT = t;
+      var t = performance.now(), w = Date.now();
+      var dWall = w - lastWall;
+      if (!(dWall >= 0) || dWall > 864e5) dWall = 0; // clock set back, or a jump of more than a day
+      var dt = Math.max(0, t - lastT, dWall); lastT = t; lastWall = w;
       if (s.phase === "questions" || s.phase === "review") {
         cur.elapsedMs = (cur.elapsedMs || 0) + dt;
         if (s.phase === "questions" && qid) ans(qid).ms = (ans(qid).ms || 0) + dt;
@@ -270,7 +321,9 @@
           if ((m === 5 || m === 1) && !warned[cur.sec + m] && cur.remainingMs > (m - 1) * 60000 + 55000) { warned[cur.sec + m] = 1; say(m + (m === 1 ? " minute" : " minutes") + " remaining in this section."); }
         }
       } else if (s.phase === "reading") {
-        s.trainer.readMs = (s.trainer.readMs || 0) + dt;
+        // writing the main idea is not reading time
+        if (s.trainer.doneReading) s.trainer.gateMs = (s.trainer.gateMs || 0) + dt;
+        else s.trainer.readMs = (s.trainer.readMs || 0) + dt;
       } else if (s.phase === "break") {
         s.breakMs -= dt;
         if (s.breakMs <= 0) { s.breakMs = 0; s.phase = "intro"; save(); say("The break is over."); draw(); return; }
@@ -278,8 +331,9 @@
       drawClock();
       if (t - lastSave > 5000) save();
     }
-    function startClock() { lastT = performance.now(); lastSave = lastT; timerId = setInterval(tick, 250); }
+    function startClock() { lastT = performance.now(); lastWall = Date.now(); lastSave = lastT; timerId = setInterval(tick, 250); }
     function timeUp() {
+      closeDialogs();
       save();
       T.track && T.track("mcat_section_end", { section: cur.sec, reason: "time" });
       var next = S.endSection(s, "time");
@@ -296,7 +350,8 @@
       ui.clear(tools); ui.clear(body); ui.clear(bar);
       frame.dataset.phase = s.phase;
       if (s.phase !== "questions" && s.phase !== "reading") qid = null;
-      titleSec.textContent = isTrainer() ? "CARS Trainer" + (s.opts && s.opts.daily ? ": daily passage" : "") : (cur.name || "Practice");
+      titleSec.textContent = isTrainer() ? "CARS Trainer" + (s.opts && s.opts.daily ? ": daily passage" : "") : s.phase === "break" ? "Break" : (cur.name || "Practice");
+      titleSec.title = titleSec.textContent;
       counter.textContent = "";
       if (s.phase === "intro") drawIntro();
       else if (s.phase === "reading") drawQuestion(true);
@@ -369,17 +424,19 @@
       if (!reading || true) {
         tools.appendChild(btn("Highlight", function () { applyMark("h"); }, { keepSel: true, keys: "Alt+H", u: 0, cls: "tbx-tool tbx-tool--hl" }));
         tools.appendChild(btn("Strikethrough", function () { applyMark("s"); }, { keepSel: true, keys: "Alt+S", u: 0, cls: "tbx-tool tbx-tool--st" }));
-        if (isSciQ(q)) tools.appendChild(btn("Periodic Table", function () { T.ptable.open(); }, { keys: "Alt+T", u: 9, cls: "tbx-tool" }));
+        if (isSciQ(q)) tools.appendChild(btn("Periodic Table", function () { T.ptable.open(); }, { keys: "Alt+T", parts: [h("span.tbx-long", null, "Periodic "), h("u", null, "T"), "able"], cls: "tbx-tool" }));
         tools.appendChild(h("span.tbx-bar__fill"));
-        if (!reading) tools.appendChild(btn(a.flag ? "Flagged for Review" : "Flag for Review", toggleFlag, { keys: "Alt+F", u: 0, pressed: !!a.flag, cls: "tbx-tool tbx-flag" + (a.flag ? " is-on" : "") }));
+        if (!reading) tools.appendChild(btn(a.flag ? "Flagged for Review" : "Flag for Review", toggleFlag, { keys: "Alt+F", parts: flagParts(a.flag), pressed: !!a.flag, cls: "tbx-tool tbx-flag" + (a.flag ? " is-on" : "") }));
       }
       var p = inf.pid ? S.getPassage(inf.pid) : null;
       var split = !!p;
       var wrap = h("div." + (split ? "tbx-split" : "tbx-full"));
+      if (p && !reading) wrap.appendChild(jumpBar(body));
       if (p) {
         var label = reading ? "Passage" : "Passage " + inf.pno + " (Questions " + inf.first + (inf.last > inf.first ? "–" + inf.last : "") + ")";
-        var pane = h("section.tbx-pane.tbx-pane--passage", { tabindex: "0", "aria-label": "Passage" }, passageEl(p, label, s.marks));
-        var toggle = h("button.tbx-ptoggle", { type: "button", "aria-expanded": String(passageOpen) }, passageOpen ? "Hide passage" : "Show passage");
+        var pane = h("section.tbx-pane.tbx-pane--passage", { id: "tbx-passage-pane", tabindex: "0", "aria-label": "Passage" }, passageEl(p, label, s.marks));
+        if (reading) pane.insertBefore(h("p.tbx-narrowhint", null, s.trainer && s.trainer.doneReading ? "Main idea and tone: below the passage." : "Read the passage, then choose I've finished reading below it."), pane.firstChild);
+        var toggle = h("button.tbx-ptoggle", { type: "button", "aria-expanded": String(passageOpen), "aria-controls": "tbx-passage-pane" }, passageOpen ? "Hide passage" : "Show passage");
         toggle.addEventListener("click", function () { passageOpen = !passageOpen; pane.hidden = !passageOpen; toggle.textContent = passageOpen ? "Hide passage" : "Show passage"; toggle.setAttribute("aria-expanded", String(passageOpen)); });
         if (!passageOpen && ui.isNarrow()) pane.hidden = true;
         wrap.appendChild(h("div.tbx-col.tbx-col--passage", null, toggle, pane));
@@ -394,11 +451,16 @@
       bar.appendChild(h("span.tbx-bar__fill"));
       if (!reading) {
         if (reviewList()) bar.appendChild(btn("Review Screen", gotoReview, { cls: "tbx-btn--rs" }));
-        bar.appendChild(btn("Previous", prev, { keys: "Alt+P", u: 0, cls: "tbx-btn--nav" }));
+        var pb = btn("Previous", prev, { keys: "Alt+P", u: 0, cls: "tbx-btn--nav" });
+        pb.disabled = prevPos() == null;
+        bar.appendChild(pb);
         bar.appendChild(btn("Navigation", openNav, { keys: "Alt+V", u: 2, cls: "tbx-btn--nav" }));
         bar.appendChild(btn("Next", next, { keys: "Alt+N", u: 0, cls: "tbx-btn--nav" }));
       }
-      setTimeout(function () { try { qpane.focus({ preventScroll: true }); } catch (e) {} }, 0);
+      // the main-idea box takes the focus itself (readingPanel)
+      if (!(reading && s.trainer && s.trainer.doneReading)) setTimeout(function () { try { qpane.focus({ preventScroll: true }); } catch (e) {} }, 0);
+      if (!keepScroll && !(reading && s.trainer && s.trainer.doneReading)) narrowScroll(body, reading || inf.pid !== lastPid || !inf.pid);
+      lastPid = inf.pid || null;
       if (!reading && s.tutor && a.locked && q.ref && p) showEvidence(q.ref);
     }
 
@@ -466,10 +528,12 @@
       // main-idea gate
       box.appendChild(h("h2.tbx-h2", null, "Before the questions: main idea and tone"));
       box.appendChild(h("p", null, "In one sentence, what is the author's main point? Then pick the author's tone. You will compare both with the passage map after the questions. (Only you see what you type; it stays in this browser.)"));
-      var ta = h("textarea.tbx-input", { id: "tbx-mainidea", rows: "3", maxlength: "400", "aria-label": "Main idea in one sentence" });
+      var ta = h("textarea.tbx-input", { id: "tbx-mainidea", rows: "3", maxlength: "400", "aria-describedby": "tbx-mainidea-n" });
       ta.value = tr.mainIdea || "";
+      var counter = h("p.tbx-small.tbx-counter", { id: "tbx-mainidea-n" });
       box.appendChild(h("label.tbx-label", { for: "tbx-mainidea" }, "Main idea (one sentence)"));
       box.appendChild(ta);
+      box.appendChild(counter);
       var tones = ["Strongly positive", "Mildly positive", "Neutral / explanatory", "Ambivalent", "Mildly critical", "Strongly critical"];
       var fs = h("fieldset.tbx-tones", null, h("legend", null, "Author's tone"));
       tones.forEach(function (t, i) {
@@ -482,12 +546,16 @@
       var go = btn("Unlock questions", function () {
         tr.mainIdea = ta.value.trim().slice(0, 400); tr.unlocked = 1; s.phase = "questions"; save(); draw();
       }, { cls: "tbx-btn--go" });
-      var hint = h("p.tbx-small", null, "Write at least a few words and choose a tone to unlock the questions.");
-      function check() { var ok = ta.value.trim().length >= 10 && !!tr.tone; go.disabled = !ok; hint.hidden = ok; }
+      var hint = h("p.tbx-small", null, "Write at least three words and choose a tone to unlock the questions.");
+      function words() { return ta.value.trim().split(/\s+/).filter(function (w) { return /[A-Za-z0-9]/.test(w); }).length; }
+      function check() {
+        var ok = words() >= 3 && !!tr.tone; go.disabled = !ok; hint.hidden = ok;
+        counter.textContent = ta.value.length + " / 400 characters";
+      }
       ta.addEventListener("input", function () { tr.mainIdea = ta.value.slice(0, 400); check(); });
       box.appendChild(go); box.appendChild(hint);
       check();
-      setTimeout(function () { try { ta.focus(); } catch (e) {} }, 0);
+      setTimeout(function () { try { ta.focus({ preventScroll: !ui.isNarrow() }); if (ui.isNarrow()) ta.scrollIntoView({ block: "center" }); } catch (e) {} }, 0);
       return box;
     }
 
@@ -498,7 +566,8 @@
         pEl.classList.toggle("is-evidence", on);
         if (on && !first) first = pEl;
       });
-      if (first) try { first.scrollIntoView({ block: "center", behavior: root.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); } catch (e) {}
+      // on narrow screens the passage is above the question: do not pull the page away from the explanation
+      if (first && !ui.isNarrow()) try { first.scrollIntoView({ block: "center", behavior: root.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); } catch (e) {}
     }
 
     /* ----- actions ----- */
@@ -532,13 +601,15 @@
       if (s.phase !== "questions" || !qid) return;
       var a = ans(qid); a.flag = a.flag ? 0 : 1; save();
       var b = tools.querySelector(".tbx-flag");
-      if (b) { b.classList.toggle("is-on", !!a.flag); b.setAttribute("aria-pressed", String(!!a.flag)); ui.clear(b); ui.add(b, h("span", null, underline(a.flag ? "Flagged for Review" : "Flag for Review", 0))); }
+      if (b) { b.classList.toggle("is-on", !!a.flag); b.setAttribute("aria-pressed", String(!!a.flag)); ui.clear(b); ui.add(b, h("span", null, flagParts(a.flag))); b.setAttribute("aria-label", a.flag ? "Flagged for Review" : "Flag for Review"); }
       say(a.flag ? "Flagged for review." : "Flag removed.");
     }
     function redrawKeepScroll() {
       var panes = body.querySelectorAll(".tbx-pane"), tops = Array.prototype.map.call(panes, function (p) { return p.scrollTop; });
-      var focusedId = doc.activeElement && doc.activeElement.id;
-      draw();
+      var focusedId = doc.activeElement && doc.activeElement.id, bodyTop = body.scrollTop;
+      keepScroll = true;
+      try { draw(); } finally { keepScroll = false; }
+      body.scrollTop = bodyTop;
       Array.prototype.forEach.call(body.querySelectorAll(".tbx-pane"), function (p, i) { if (tops[i] != null) p.scrollTop = tops[i]; });
       if (focusedId) { var f = doc.getElementById(focusedId); if (f) setTimeout(function () { try { f.focus({ preventScroll: true }); } catch (e) {} }, 1); }
     }
@@ -598,27 +669,31 @@
       if (s.pos >= cur.qids.length - 1) return gotoReview();
       go(s.pos + 1);
     }
-    function prev() {
+    function prevPos() {
       var list = reviewList();
-      if (list) { var i = list.indexOf(s.pos); if (i > 0) return go(list[i - 1]); var pv = list.filter(function (x) { return x < s.pos; }).pop(); if (pv != null) return go(pv); return; }
-      if (s.pos > 0) go(s.pos - 1);
+      if (list) { var i = list.indexOf(s.pos); if (i > 0) return list[i - 1]; var pv = list.filter(function (x) { return x < s.pos; }).pop(); return pv != null ? pv : null; }
+      return s.pos > 0 ? s.pos - 1 : null;
     }
+    function prev() { var p = prevPos(); if (p != null) go(p); }
+    // A click from a dialog opened earlier only counts while the same section is still on screen.
+    function canNav(sec0) { return alive && s.secIndex === sec0 && (s.phase === "questions" || s.phase === "review"); }
     function status(id) { var a = s.answers[id] || {}; return a.sel ? "Complete" : a.seen ? "Incomplete" : "Unseen"; }
     function openNav() {
+      var sec0 = s.secIndex;
       var rows = cur.qids.map(function (id, i) {
         var a = s.answers[id] || {};
         var b = h("button.tbx-navq", { type: "button" }, "Question " + (i + 1));
-        b.addEventListener("click", function () { d.close(); s.review = null; go(i); });
-        return h("tr" + (i === s.pos ? ".is-current" : ""), null, h("td", null, b), h("td", null, status(id)), h("td", null, a.flag ? "Flagged" : ""));
+        b.addEventListener("click", function () { d.close(); if (!canNav(sec0)) return; s.review = null; go(i); });
+        return h("tr" + (i === s.pos ? ".is-current" : ""), { "aria-current": i === s.pos ? "true" : null }, h("td", null, b), h("td", null, status(id)), h("td", null, a.flag ? "Flagged" : ""));
       });
       var inc = cur.qids.filter(function (id) { return status(id) !== "Complete"; }).length;
-      var d = ui.dialog({ title: "Navigation", className: "tbx-dialog", wide: true, closeLabel: "Close",
+      var d = trackDlg(ui.dialog({ title: "Navigation", className: "tbx-dialog", wide: true, closeLabel: "Close",
         body: h("div", null,
           h("p.tbx-small", null, cur.qids.length + " questions · " + inc + " incomplete or unseen · " + cur.qids.filter(function (id) { return (s.answers[id] || {}).flag; }).length + " flagged. Choose a question to go to it."),
           h("div.tbx-navwrap", null, h("table.tbx-table.tbx-navtable", null,
             h("thead", null, h("tr", null, h("th", { scope: "col" }, "Question"), h("th", { scope: "col" }, "Status"), h("th", { scope: "col" }, "Flagged for Review"))),
             h("tbody", null, rows)))),
-        actions: [{ label: "Review Screen", onClick: function () { setTimeout(gotoReview, 0); } }, { label: "Close", primary: true }] });
+        actions: [{ label: "Review Screen", onClick: function () { setTimeout(function () { if (canNav(sec0)) gotoReview(); }, 0); } }, { label: "Close", primary: true }] }));
       setTimeout(function () { var c = d.el.querySelector(".is-current .tbx-navq"); if (c) c.focus(); }, 10);
     }
     function gotoReview() { s.phase = "review"; s.review = null; save(); draw(); }
@@ -629,13 +704,13 @@
       var head = h("h1.tbx-h1", { tabindex: "-1" }, "Section Review");
       var inc = 0, fl = 0;
       var grid = h("ul.tbx-rgrid", { "aria-label": "Questions in this section" }, cur.qids.map(function (id, i) {
-        var a = s.answers[id] || {}, done = !!a.sel;
+        var a = s.answers[id] || {}, done = !!a.sel, st = status(id);
         if (!done) inc++; if (a.flag) fl++;
-        var b = h("button.tbx-rq" + (done ? "" : ".is-inc") + (a.flag ? ".is-flag" : ""), { type: "button", "aria-label": "Question " + (i + 1) + ", " + (done ? "complete" : "incomplete") + (a.flag ? ", flagged" : "") },
+        var b = h("button.tbx-rq" + (done ? "" : st === "Unseen" ? ".is-inc.is-unseen" : ".is-inc") + (a.flag ? ".is-flag" : ""), { type: "button" },
           h("span.tbx-rq__n", null, "Question " + (i + 1)),
-          h("span.tbx-rq__st", null, done ? "" : "Incomplete"),
-          a.flag ? h("span.tbx-rq__fl", null, "⚑ Flagged") : null);
-        b.addEventListener("click", function () { s.review = { mode: "all", list: cur.qids.map(function (_, k) { return k; }) }; go(i); });
+          done ? h("span.tbm-vh", null, ", complete") : h("span.tbx-rq__st", null, h("span.tbm-vh", null, ", "), st),
+          a.flag ? h("span.tbx-rq__fl", null, h("span.tbm-vh", null, ", "), h("span", { "aria-hidden": "true" }, "⚑ "), "Flagged") : null);
+        b.addEventListener("click", function () { if (tooSoon()) return; s.review = { mode: "all", list: cur.qids.map(function (_, k) { return k; }) }; go(i); });
         return h("li", null, b);
       }));
       body.appendChild(h("div.tbx-review", null, head,
@@ -648,10 +723,14 @@
       bar.appendChild(btn("Review Incomplete", function () { startReview("incomplete"); }, { cls: "tbx-btn--nav" }));
       bar.appendChild(btn("Review Flagged", function () { startReview("flagged"); }, { cls: "tbx-btn--nav" }));
       bar.appendChild(btn("End Section", endSectionAsk, { keys: "Alt+E", u: 0, cls: "tbx-btn--end" }));
+      reviewShownAt = performance.now();
       setTimeout(function () { try { head.focus({ preventScroll: true }); } catch (e) {} }, 0);
     }
+    // A double click on Next on the last question must not land on End Section (same spot in the bar).
+    function tooSoon() { return s.phase === "review" && performance.now() - reviewShownAt < 450; }
     function reviewAll() { startReview("all"); }
     function startReview(mode) {
+      if (tooSoon()) return;
       var list = cur.qids.map(function (_, i) { return i; }).filter(function (i) {
         var a = s.answers[cur.qids[i]] || {};
         return mode === "all" || (mode === "incomplete" && !a.sel) || (mode === "flagged" && a.flag);
@@ -661,17 +740,23 @@
       go(list[0]);
     }
     function endSectionAsk() {
+      if (tooSoon() || s.phase !== "review") return;
+      var sec0 = s.secIndex;
       var last = s.secIndex >= s.sections.length - 1;
       var inc = cur.qids.filter(function (id) { return !(s.answers[id] || {}).sel; }).length;
-      ui.confirm("End Section", (inc ? "You have " + inc + " incomplete question" + (inc === 1 ? "" : "s") + ". " : "") +
-        "Are you sure you want to end this section? " + (last ? "Your test will be scored." : "You will not be able to return to it."), "Yes, end section", { cancelLabel: "No", className: "tbx-dialog" })
-        .then(function (yes) {
-          if (!yes || !alive) return;
+      var asked = ui.confirm("End Section", (inc ? "You have " + inc + " incomplete question" + (inc === 1 ? "" : "s") + ". " : "") +
+        "Are you sure you want to end this section? " + (last ? "Your test will be scored." : "You will not be able to return to it."), "Yes, end section", { cancelLabel: "No", className: "tbx-dialog" });
+      trackDlg(asked.dialog);
+      asked.then(function (yes) {
+          // the section may have ended on its own (time) while the question was open
+          if (!yes || !alive || s.secIndex !== sec0 || s.phase !== "review") return;
           T.track && T.track("mcat_section_end", { section: cur.sec, reason: "user" });
           var nx = S.endSection(s, "user"); save(); afterEnd(nx);
         });
     }
     function afterEnd(next) {
+      closeDialogs();
+      lastPid = null;
       if (next === "finished") { finish(); return; }
       enterSection();
       draw();
@@ -681,7 +766,7 @@
       save();
       var r = S.finishSession(s.id);
       if (isTrainer() && s.opts && s.opts.daily) {
-        var st = S.markCarsDaily(s.id);
+        var st = S.markCarsDaily(s.id, s.opts.dailyDate);
         T.track && T.track("mcat_cars_daily", { streak: st });
       }
       cleanup();
@@ -728,6 +813,7 @@
     function cleanup() {
       if (!alive) return;
       alive = false;
+      closeDialogs();
       clearInterval(timerId);
       doc.removeEventListener("keydown", onKey);
       doc.removeEventListener("visibilitychange", onHide);
@@ -762,11 +848,11 @@
     var tools = h("div.tbx-tools", { role: "toolbar", "aria-label": "Review tools" });
     var body = h("div.tbx-body");
     var bar = h("div.tbx-bar", { role: "toolbar", "aria-label": "Review navigation" });
-    var frame = h("div.tbx.tbx--review", { role: "region", "aria-label": "Question review" }, h("header.tbx-title", null, titleSec, h("div.tbx-title__right", null, counter)), tools, body, bar);
+    var frame = h("div.tbx.tbx--review", { role: "region", "aria-label": "Question review" }, h("div.tbx-title", null, titleSec, h("div.tbx-title__right", null, counter)), tools, body, bar);
     host.appendChild(frame);
     doc.documentElement.classList.add("tbx-on");
     var unInert = inertBehind(frame);
-    var passageOpen = true;
+    var passageOpen = true, lastPid = null;
 
     // passages in this test, for the "by passage" filter
     var pids = [];
@@ -796,10 +882,11 @@
       tools.appendChild(flagB);
       var p = q.passageId ? S.getPassage(q.passageId) : null;
       var wrap = h("div." + (p ? "tbx-split" : "tbx-full"));
+      if (p) wrap.appendChild(jumpBar(body));
       if (p) {
         var label = "Passage " + (pids.indexOf(p.id) + 1);
-        var pane = h("section.tbx-pane.tbx-pane--passage", { tabindex: "0", "aria-label": "Passage" }, passageEl(p, label, s.marks, { evidence: q.ref || [] }));
-        var toggle = h("button.tbx-ptoggle", { type: "button", "aria-expanded": String(passageOpen) }, passageOpen ? "Hide passage" : "Show passage");
+        var pane = h("section.tbx-pane.tbx-pane--passage", { id: "tbx-passage-pane", tabindex: "0", "aria-label": "Passage" }, passageEl(p, label, s.marks, { evidence: q.ref || [] }));
+        var toggle = h("button.tbx-ptoggle", { type: "button", "aria-expanded": String(passageOpen), "aria-controls": "tbx-passage-pane" }, passageOpen ? "Hide passage" : "Show passage");
         toggle.addEventListener("click", function () { passageOpen = !passageOpen; pane.hidden = !passageOpen; toggle.textContent = passageOpen ? "Hide passage" : "Show passage"; toggle.setAttribute("aria-expanded", String(passageOpen)); });
         if (!passageOpen && ui.isNarrow()) pane.hidden = true;
         wrap.appendChild(h("div.tbx-col.tbx-col--passage", null, toggle, pane));
@@ -812,7 +899,7 @@
       qbox.appendChild(block("p.tbx-lead", "l:" + q.id, q.lead, s.marks));
       var ul = h("ul.tbx-choices.tbx-choices--review", { "aria-label": "Answer choices" });
       q.choices.forEach(function (c) {
-        var mine = it.sel === c.id, right = c.id === q.answer;
+        var mine = it.sel === c.id, right = c.id === q.answer, struck = (a.struck || []).indexOf(c.id) > -1;
         var trap = q.step === "cars" && !right && q.explanation && q.explanation.traps && q.explanation.traps[c.id];
         var li = h("li.tbx-choice" + (right ? ".is-correct" : mine ? ".is-wrong" : "") + ((a.struck || []).indexOf(c.id) > -1 ? ".is-struck" : ""), null,
           h("span.tbx-choice__mark", { "aria-hidden": "true" }, right ? "✓" : mine ? "✗" : ""),
@@ -820,7 +907,8 @@
           h("span.tbx-choice__body", null, block("span.tbx-choice__text", "c:" + q.id + ":" + c.id, c.text, s.marks), " ",
             right ? h("span.tbx-choice__tag", null, "Correct answer") : null,
             mine ? h("span.tbx-choice__tag", null, "Your answer") : null,
-            trap ? h("span.tbx-chip.tbx-chip--trap", null, "Trap: " + trapName(trap)) : null));
+            trap ? h("span.tbx-chip.tbx-chip--trap", null, "Trap: " + trapName(trap)) : null,
+            struck ? h("span.tbm-vh", null, " (you struck this choice out)") : null));
         ul.appendChild(li);
       });
       qbox.appendChild(ul);
@@ -832,8 +920,10 @@
       var listB = h("button.tbx-btn.tbx-btn--nav", { type: "button", onclick: openList }, "Question list");
       var nextB = h("button.tbx-btn.tbx-btn--nav", { type: "button", disabled: idx >= items.length - 1, onclick: function () { move(1); } }, "Next");
       bar.appendChild(prevB); bar.appendChild(listB); bar.appendChild(nextB);
+      var newP = !p || p.id !== lastPid; lastPid = p ? p.id : null;
       setTimeout(function () {
         try { qpane.focus({ preventScroll: true }); } catch (e) {}
+        if (ui.isNarrow()) { narrowScroll(body, newP); return; } // stacked layout: keep the question in view
         var ev = body.querySelector(".tbx-para.is-evidence");
         if (ev) try { ev.scrollIntoView({ block: "center" }); } catch (e) {}
       }, 0);

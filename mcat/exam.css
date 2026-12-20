@@ -128,8 +128,12 @@ html.tbx-on,html.tbx-on body{overflow:hidden}
 .tbx-rq__st{font-size:.85rem;color:var(--x-bad);font-weight:600}
 .tbx-rq__fl{font-size:.85rem;color:#6a5200;font-weight:600}
 .tbx-rq.is-inc{border-color:#D99}
+.tbx-rq.is-unseen{border-style:dashed;border-color:#8C97A8;background:#F7F8FA}
+.tbx-rq.is-unseen .tbx-rq__st{color:var(--x-fg2)}
 .tbx-reading>*+*{margin-top:12px}
 .tbx-label{display:block;font-weight:700}
+.tbx-counter{margin-top:4px!important;font-variant-numeric:tabular-nums}
+.tbx-jump,.tbx-narrowhint{display:none}
 .tbx-input{width:100%;border:1px solid #8C97A8;border-radius:4px;padding:8px;font:inherit;background:#fff;color:#111}
 .tbx-tones{border:1px solid var(--x-line);border-radius:4px;padding:8px 12px;margin:0}
 .tbx-tones legend{font-weight:700;padding:0 4px}
@@ -163,14 +167,30 @@ html.tbx-on,html.tbx-on body{overflow:hidden}
   .tbx-pane{overflow:visible;padding:14px 16px 20px}
   .tbx-ptoggle{display:block;width:100%;text-align:left;background:#EDF2F8;border:0;border-bottom:1px solid var(--x-line);padding:10px 16px;font:inherit;font-weight:700;color:#0B3366;cursor:pointer;min-height:44px}
   .tbx-intro,.tbx-review{height:auto;padding:16px}
-  .tbx-title{padding:4px 10px}
-  .tbx-title__sec{font-size:.85rem;flex-basis:100%}
-  .tbx-title__right{gap:8px;font-size:.9rem}
-  .tbx-btn{padding:4px 9px;font-size:.88rem}
+  .tbx-title{padding:4px 10px;flex-wrap:nowrap;gap:8px}
+  .tbx-title__sec{font-size:.85rem;flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tbx-title__right{gap:8px;font-size:.85rem;flex:none;flex-wrap:nowrap}
+  .tbx-btn{padding:4px 9px;font-size:.88rem;min-height:44px}
+  .tbx-timer{min-height:44px;padding:3px 8px}
+  .tbx-choice__strike{min-width:44px;min-height:44px;margin-top:0}
+  .tbx-navq{min-height:44px}
+  .tbx-select{min-height:44px}
+  .tbx-jump{display:flex;gap:6px;position:sticky;top:0;z-index:3;background:var(--x-bar);border-bottom:1px solid var(--x-bar-line);padding:4px 10px}
+  .tbx-jump__b{flex:1;min-height:40px;border:1px solid var(--x-btn-line);border-radius:4px;background:#fff;color:var(--x-btn-fg);font:inherit;font-weight:700;font-size:.88rem;cursor:pointer}
+  .tbx-narrowhint{display:block;margin:0 0 12px;padding:8px 10px;background:#FFF7CC;border:1px solid #D6B300;border-radius:4px;font-size:.92rem}
   .tbx-bar .tbx-btn--quiet{padding:4px 4px}
   .tbx-rgrid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
 }
-@media (max-width:420px){
-  .tbx-tools,.tbx-bar{gap:4px;padding:4px 6px}
-  .tbx-btn{min-height:36px;padding:3px 7px;font-size:.84rem}
+/* phones: tool bar and bottom bar on one row each, smaller labels; the bars scroll sideways if they still overflow */
+@media (max-width:500px){
+  .tbx-tools,.tbx-bar{gap:4px;padding:4px 6px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .tbx-tools::-webkit-scrollbar,.tbx-bar::-webkit-scrollbar{display:none}
+  .tbx-tools .tbx-bar__fill{flex:1 0 0}
+  .tbx-btn{padding:3px 7px;font-size:.8rem;flex:none}
+  .tbx-bar .tbx-btn--quiet{padding:3px 2px}
+  .tbx-title__right .tbx-count{font-size:.8rem}
+  .tbx-long{display:none}
+  /* Section Review has four actions: let them wrap so End Section is never off-screen */
+  .tbx[data-phase=review] .tbx-bar{flex-wrap:wrap;justify-content:flex-end}
+  .tbx[data-phase=review] .tbx-bar .tbx-bar__fill{display:none}
 }

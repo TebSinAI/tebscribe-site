@@ -4,7 +4,8 @@
  * with no stable isotope.
  *   TBM.ptable.ELEMENTS  [[Z, symbol, name, mass], ...] (118)
  *   TBM.ptable.position(Z) -> { row (1-7, 9 = lanthanides, 10 = actinides), col (1-18) }
- *   TBM.ptable.open()      shows it in a dialog (Esc or Close to close; drag the title bar to move it)
+ *   TBM.ptable.open()      shows it in a floating, non-modal panel (Esc or Close to close; drag the title bar to move it,
+ *                          kept inside the window)   TBM.ptable.close()
  */
 (function (root) {
   "use strict";
@@ -96,13 +97,20 @@
     return wrap;
   }
 
+  // A floating, non-modal panel (as on the real test the question stays usable while it is open). Opening it again
+  // while it is open moves focus back to it.
+  var current = null;
   function open() {
     var ui = root.TBM && root.TBM.ui;
     if (!ui) return null;
-    return ui.dialog({ title: "Periodic Table", body: build(), wide: true, draggable: true, className: "tbx-dialog tbx-dialog--pt", closeLabel: "Close" });
+    if (current && current.el.isConnected) { try { current.el.focus(); } catch (e) {} return current; }
+    current = ui.dialog({ title: "Periodic Table", body: build(), wide: true, draggable: true, modal: false, className: "tbx-dialog tbx-dialog--pt", closeLabel: "Close",
+      onClose: function () { current = null; } });
+    return current;
   }
+  function close() { if (current) current.close(null); }
 
-  var api = { ELEMENTS: E, position: position, build: build, open: open };
+  var api = { ELEMENTS: E, position: position, build: build, open: open, close: close };
   if (typeof module !== "undefined" && module && module.exports) module.exports = api;
   if (root && root.document) { root.TBM = root.TBM || {}; root.TBM.ptable = api; }
 })(typeof window !== "undefined" ? window : null);

@@ -14,7 +14,9 @@
   var T = root.TBM = root.TBM || {}, doc = root.document;
   T.views = T.views || {};
   var ui = T.ui, h = ui.h;
-  var viewEl, heroEl, moreEl, cleanup = null, current = null, renderSeq = 0;
+  var viewEl, heroEl, moreEl, cleanup = null, current = null, renderSeq = 0, homeTitle = doc.title, lastRoute = "#/";
+  // Only "#/..." (or no hash) is a route. Any other hash ("#tbm-main" from the skip link) points at an element.
+  function isRoute(hash) { return !hash || hash === "#" || hash.indexOf("#/") === 0; }
 
   function parse(hash) {
     var raw = String(hash || "").replace(/^#\/?/, "");
@@ -38,11 +40,24 @@
     r.appendChild(h("div.tbm-card.tbm-card--error", null, h("h1.tbm-h1", { tabindex: "-1" }, "Something went wrong"),
       h("p", null, "The questions could not be loaded. Check your connection and try again. If you are offline, open the app once while online so it can store the questions on this device."),
       h("p.tbm-small", null, String(err && err.message || err || "")),
-      h("button.tbm-btn.tbm-btn--primary", { type: "button", onclick: function () { render(); } }, "Try again")));
+      h("div.tbm-row", null,
+        h("button.tbm-btn.tbm-btn--primary", { type: "button", onclick: function () { render(); } }, "Try again"),
+        h("button.tbm-btn.tbm-btn--danger", { type: "button", onclick: function () {
+          ui.confirm("Reset all progress?", "If saved progress is damaged (for example after importing a bad backup), resetting fixes this page. It deletes every test, answer, flag, card and streak saved by MCAT Practice in this browser.", "Reset everything", { danger: true })
+            .then(function (y) { if (y) { T.store.resetAll(); ui.toast("Progress reset."); go("/"); } });
+        } }, "Reset saved progress"))));
   }
 
   function render() {
-    var params = parse(location.hash);
+    if (!isRoute(location.hash)) {
+      // e.g. the skip link: move focus to that element and put the route back in the address bar
+      var target = doc.getElementById(location.hash.slice(1));
+      try { history.replaceState(null, "", lastRoute); } catch (e) {}
+      if (target) { if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1"); try { target.focus(); } catch (e) {} }
+      if (current) return;
+    }
+    lastRoute = isRoute(location.hash) && location.hash ? location.hash : "#/";
+    var params = parse(isRoute(location.hash) ? location.hash : "");
     var view = T.views[params.name] || T.views.notfound;
     if (cleanup) { try { cleanup(); } catch (e) {} cleanup = null; }
     current = params;
@@ -59,7 +74,7 @@
     var box = h("div.tbm-view__body");
     viewEl.appendChild(box);
     var title = view && (typeof view.title === "function" ? view.title(params) : view.title);
-    doc.title = (title ? title + " · " : "") + "MCAT Practice | TebScribe";
+    doc.title = isHome ? homeTitle : (title ? title + " · " : "") + "MCAT Practice | TebScribe";
     try { root.dispatchEvent(new CustomEvent("tbm:route", { detail: params })); } catch (e) {}
     var ctx = { go: go, isCurrent: function () { return seq === renderSeq; }, loading: loading, error: error, params: params };
     if (!view) { box.appendChild(h("p", null, "Page not found. ", h("a", { href: "#/" }, "Go home"))); return; }
@@ -136,6 +151,13 @@
       T.store.saveSettings({ theme: nx }); applyTheme(nx); ui.announce("Theme: " + nx);
     });
     doc.documentElement.classList.add("tbm-js");
+    // Skip link: focus the app without touching the route
+    var skip = doc.querySelector(".tbm-skip");
+    if (skip) skip.addEventListener("click", function (e) {
+      var m = doc.getElementById("tbm-main"); if (!m) return;
+      e.preventDefault();
+      try { m.focus({ preventScroll: true }); m.scrollIntoView(); } catch (x) {}
+    });
     root.addEventListener("hashchange", render);
     render();
     registerSW();

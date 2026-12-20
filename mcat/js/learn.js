@@ -2,7 +2,7 @@
  *   #/learn                       subjects, with card counts, due and learned
  *   #/learn?s=<subject>&m=cards   flashcards (front: topic + memory aid; back: what it means + high-yield facts)
  *   #/learn?s=<subject>&m=speed   speed review: due cards first, then new ones; "Knew it" / "Not yet" feed spaced review
- *                                 (1, 3, 7, 14, 30 days; learned after 3 correct recalls on separate days). A "Not yet"
+ *                                 (1, 3, 7, 14, 30 days; learned after 3 correct recalls on separate days, then kept on 14- and 30-day reviews). A "Not yet"
  *                                 card comes back later in the same run until you know it once.
  *   #/learn?s=<subject>&m=guide   study guide from data/guides.json, only if that file exists (it is optional; the
  *                                 manifest says so with "guides": true, which tests/mcat-build-manifest.mjs writes)
@@ -88,13 +88,13 @@
   };
 
   function overview(r, main, g) {
-    r.insertBefore(T.vx.pageHead("Learn: high-yield facts and memory aids", "Flashcards built from every explanation. Speed review schedules what you do not know yet: 1, 3, 7, 14, 30 days; three correct recalls on separate days and a card is learned."), main);
+    r.insertBefore(T.vx.pageHead("Learn: high-yield facts and memory aids", "Flashcards built from every explanation. Speed review schedules what you do not know yet: 1, 3, 7, 14, 30 days; three correct recalls on separate days and a card is learned (it still comes back for the 14- and 30-day reviews)."), main);
     var st = S(), d = st.today();
     var grid = h("div.tbm-subjects");
     Object.keys(st.SUBJECTS).forEach(function (k) {
       var cs = st.cardsFor(k); if (!cs.length) return;
       var due = 0, learned = 0, seen = 0;
-      cs.forEach(function (q) { var c = st.cardState(q.id); if (!c) return; seen++; if (c.learned) learned++; else if (c.due <= d) due++; });
+      cs.forEach(function (q) { var c = st.cardState(q.id); if (!c) return; seen++; if (c.learned) learned++; if (c.due <= d) due++; });
       var gd = guideFor(g, k);
       grid.appendChild(h("article.tbm-card.tbm-subject", null,
         h("h2.tbm-h3", null, st.SUBJECTS[k]),
@@ -147,7 +147,7 @@
   function speed(r, main, subject, ctx) {
     var st = S(), d = st.today(), all = st.cardsFor(subject);
     var due = [], fresh = [], later = [];
-    all.forEach(function (q) { var c = st.cardState(q.id); if (!c) fresh.push(q); else if (!c.learned && c.due <= d) due.push(q); else if (!c.learned) later.push(q); });
+    all.forEach(function (q) { var c = st.cardState(q.id); if (!c) fresh.push(q); else if (c.due <= d) due.push(q); else later.push(q); });
     var queue = due.concat(fresh).slice(0, 30);
     var knew = 0, notYet = 0, tracked = false, shown = false;
     r.insertBefore(T.vx.pageHead(st.SUBJECTS[subject] + ": speed review", due.length + " due, " + fresh.length + " new. Up to 30 cards per run.", h("a", { href: "#/learn" }, "Learn")), main);

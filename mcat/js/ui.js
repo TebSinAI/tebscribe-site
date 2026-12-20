@@ -3,9 +3,11 @@
  *   h(tag, attrs, ...children)  tag may carry classes and an id: "div.card#x". attrs: class, text, dataset {}, style {}|"",
  *       on {event: fn}, onclick-style functions, anything else -> setAttribute (true -> "", false/null -> omitted).
  *   dialog({ title, body, actions: [{label, primary, danger, onClick(close) -> false keeps it open, value}], wide,
- *       draggable, onClose, className, closeLabel, modal = true }) -> { el, close(value), done: Promise<value> }
+ *       draggable, onClose, className, closeLabel, modal = true, describedBy }) -> { el, close(value), done: Promise<value> }
  *       Focus moves into the dialog and is kept there; Esc closes; focus returns to the opener.
- *   confirm(title, text, okLabel, opts) -> Promise<boolean>     toast(msg, {timeout, action:{label,onClick}})
+ *       modal: false -> a floating panel: no backdrop, no focus trap, the page stays usable; Esc still closes it, and
+ *       dragging keeps it inside the window.
+ *   confirm(title, text, okLabel, opts) -> Promise<boolean> (with .dialog = the dialog handle, to close it from code)     toast(msg, {timeout, action:{label,onClick}})
  *   announce(msg)  (polite live region)   fmtClock(ms) -> "1:34:59" / "9:59"   fmtDur(ms) -> "3 min 12 s"
  *   pct(c, n) -> "62%"   download(name, text)   isNarrow()
  */
@@ -71,12 +73,14 @@
     var head = h("div.tbm-dialog__head", null, titleEl, closeBtn);
     var body = h("div.tbm-dialog__body", null, o.body);
     var actions = h("div.tbm-dialog__actions");
-    var box = h("div.tbm-dialog" + (o.wide ? ".tbm-dialog--wide" : ""), { role: o.alert ? "alertdialog" : "dialog", "aria-modal": "true", "aria-labelledby": titleId, tabindex: "-1", class: o.className || "" }, head, body, actions);
-    var back = h("div.tbm-backdrop", null, box);
+    var modal = o.modal !== false;
+    var box = h("div.tbm-dialog" + (o.wide ? ".tbm-dialog--wide" : "") + (modal ? "" : ".tbm-dialog--float"), { role: o.alert ? "alertdialog" : "dialog", "aria-modal": modal ? "true" : "false", "aria-labelledby": titleId, "aria-describedby": o.describedBy || null, tabindex: "-1", class: o.className || "" }, head, body, actions);
+    var back = modal ? h("div.tbm-backdrop", null, box) : box;
     var closed = false;
     function close(v) {
       if (closed) return; closed = true;
       doc.removeEventListener("keydown", onKey, true);
+      root.removeEventListener("resize", clampNow);
       if (back.parentNode) back.parentNode.removeChild(back);
       openDialogs = openDialogs.filter(function (d) { return d !== api; });
       if (o.onClose) try { o.onClose(v); } catch (e) {}
@@ -94,7 +98,7 @@
     function onKey(e) {
       if (openDialogs[openDialogs.length - 1] !== api) return;
       if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(null); return; }
-      if (e.key === "Tab") {
+      if (e.key === "Tab" && modal) {
         var f = Array.prototype.filter.call(box.querySelectorAll(FOCUSABLE), function (x) { return x.offsetParent !== null || x === doc.activeElement; });
         if (!f.length) { e.preventDefault(); box.focus(); return; }
         var first = f[0], last = f[f.length - 1];
@@ -103,24 +107,45 @@
       }
     }
     doc.addEventListener("keydown", onKey, true);
-    back.addEventListener("mousedown", function (e) { if (e.target === back && o.dismissible !== false) close(null); });
+    if (modal) back.addEventListener("mousedown", function (e) { if (e.target === back && o.dismissible !== false) close(null); });
+    // position (floating panels and dragged dialogs): left/top in px, always clamped so the whole title bar stays
+    // inside the window (and the whole panel when it fits)
+    var ox = 0, oy = 0;
+    function clampTo(x, y) {
+      var vw = doc.documentElement.clientWidth || root.innerWidth, vh = root.innerHeight - bottomGap;
+      var w = box.offsetWidth, hh = box.offsetHeight;
+      var loX = Math.min(0, vw - w), hiX = Math.max(0, vw - w), hiY = Math.max(0, vh - hh);
+      return { x: Math.max(loX, Math.min(hiX, x)), y: Math.max(0, Math.min(hiY, y)) };
+    }
+    function place(x, y) {
+      var p = clampTo(x, y);
+      if (modal) { var r = box.getBoundingClientRect(); ox += p.x - r.left; oy += p.y - r.top; box.style.transform = "translate(" + ox + "px," + oy + "px)"; }
+      else { box.style.left = p.x + "px"; box.style.top = p.y + "px"; }
+    }
+    function clampNow() { var r = box.getBoundingClientRect(); place(r.left, r.top); }
+    root.addEventListener("resize", clampNow);
     if (o.draggable) {
-      var sx, sy, ox = 0, oy = 0, dragging = false;
+      var sx, sy, bx, by, dragging = false;
       head.classList.add("is-drag");
       head.addEventListener("pointerdown", function (e) {
         if (e.target.closest("button")) return;
-        dragging = true; sx = e.clientX - ox; sy = e.clientY - oy;
+        var r = box.getBoundingClientRect();
+        dragging = true; sx = e.clientX; sy = e.clientY; bx = r.left; by = r.top;
         try { head.setPointerCapture(e.pointerId); } catch (x) {}
       });
       head.addEventListener("pointermove", function (e) {
         if (!dragging) return;
-        ox = e.clientX - sx; oy = e.clientY - sy;
-        box.style.transform = "translate(" + ox + "px," + oy + "px)";
+        place(bx + e.clientX - sx, by + e.clientY - sy);
       });
       head.addEventListener("pointerup", function () { dragging = false; });
+      head.addEventListener("pointercancel", function () { dragging = false; });
     }
     (o.container || doc.body).appendChild(back);
-    var api = { el: box, body: body, close: close, done: done };
+    if (!modal) {
+      var vw0 = doc.documentElement.clientWidth || root.innerWidth;
+      place((vw0 - box.offsetWidth) / 2, Math.max(8, Math.min(80, (root.innerHeight - box.offsetHeight) / 2)));
+    }
+    var api = { el: box, body: body, close: close, done: done, modal: modal };
     openDialogs.push(api);
     setTimeout(function () {
       var af = box.querySelector("[data-autofocus]") || box.querySelector("input,textarea,select") || (o.focusClose ? closeBtn : null);
@@ -130,11 +155,25 @@
   }
   function confirm(title, text, okLabel, opts) {
     opts = opts || {};
-    var d = dialog({ title: title, body: h("p", null, text), alert: true, className: opts.className,
+    var descId = "tbm-dlgd-" + Math.random().toString(36).slice(2, 8);
+    var d = dialog({ title: title, body: h("p", { id: descId }, text), alert: true, className: opts.className, describedBy: descId,
       actions: [{ label: opts.cancelLabel || "Cancel", value: false }, { label: okLabel || "OK", value: true, primary: !opts.danger, danger: !!opts.danger, autofocus: !!opts.okFocus }] });
-    return d.done.then(function (v) { return v === true; });
+    var p = d.done.then(function (v) { return v === true; });
+    p.dialog = d;
+    return p;
   }
-  function anyDialogOpen() { return openDialogs.length > 0; }
+  // Modal dialogs only: a floating panel (the periodic table) leaves the page and its shortcuts usable.
+  // Space at the bottom of the window taken by something on top (the site's cookie banner during a test): dialogs and
+  // toasts stay above it (CSS var --tbm-bottom-gap).
+  var bottomGap = 0;
+  function setBottomGap(px) {
+    px = Math.max(0, Math.round(px || 0));
+    if (px === bottomGap) return;
+    bottomGap = px;
+    if (px) doc.documentElement.style.setProperty("--tbm-bottom-gap", px + "px"); else doc.documentElement.style.removeProperty("--tbm-bottom-gap");
+    root.dispatchEvent(new Event("resize"));
+  }
+  function anyDialogOpen() { return openDialogs.some(function (d) { return d.modal; }); }
 
   function pad(n) { return String(n).padStart(2, "0"); }
   function fmtClock(ms) {
@@ -156,6 +195,6 @@
   function fmtDate(ts) { try { return new Date(ts).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }); } catch (e) { return ""; } }
 
   root.TBM = root.TBM || {};
-  root.TBM.ui = { h: h, add: add, clear: clear, announce: announce, toast: toast, dialog: dialog, confirm: confirm, anyDialogOpen: anyDialogOpen,
+  root.TBM.ui = { h: h, add: add, clear: clear, announce: announce, toast: toast, dialog: dialog, confirm: confirm, anyDialogOpen: anyDialogOpen, setBottomGap: setBottomGap,
     fmtClock: fmtClock, fmtDur: fmtDur, pct: pct, download: download, isNarrow: isNarrow, fmtDate: fmtDate };
 })(window);
