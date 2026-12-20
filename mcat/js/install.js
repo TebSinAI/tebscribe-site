@@ -132,8 +132,9 @@
     render: function (r, p, ctx) {
       var plat = platform(), inApp = installed();
       r.appendChild(T.vx.pageHead("Get the MCAT Practice app",
-        "Study on the go: the full question bank, tutor mode, flashcards and the CARS trainer on your phone. Install it free from this page, no app store and no login. Once installed it opens in one tap, runs full screen and works offline."));
+        "Study on the go: the full question bank, tutor mode, flashcards and the CARS trainer on your phone or tablet. Install it free from this page, no app store and no login. Once installed it opens in one tap, runs full screen and works offline."));
 
+      r.appendChild(h("p.tbm-small.tbm-devices", null, "Works on iPhone, iPad (including Split View and Slide Over), Android phones and tablets, foldables such as Galaxy Z Flip (including the cover screen) and Galaxy Z Fold, dual-screen Surface Duo (the passage on one screen, the question on the other), and Windows, Mac and Chromebook computers."));
       var top = h("section.tbm-card.tbm-appget", { "aria-labelledby": "tbm-get-h" });
       r.appendChild(top);
       function drawTop() {

@@ -201,3 +201,28 @@ html.tbx-on,html.tbx-on body{overflow:hidden}
 }
 /* narrow screens: tighter tables so more columns fit (wider ones scroll, with an edge shadow) */
 @media (max-width:500px){.tbx-table{font-size:.84rem}.tbx-table th,.tbx-table td{padding:4px 6px}}
+/* touch screens of any width (iPad, open foldables, Surface Duo): 44px targets in the test screen */
+@media (pointer:coarse){
+  .tbx-btn,.tbx-timer,.tbx-select,.tbx-navq{min-height:44px}
+  .tbx-choice__strike{min-width:44px;min-height:44px}
+}
+/* short screens (Galaxy Z Flip cover screen, phones in landscape): slimmer bars so the question has room;
+   the passage/question jump row goes (the body scrolls) */
+@media (max-height:520px){
+  .tbx-title{min-height:36px;padding:2px 10px}
+  .tbx-timer{min-height:36px;padding:2px 8px;font-size:.85rem}
+  .tbx-tools,.tbx-bar{min-height:0;padding:2px 6px}
+  .tbx-btn{min-height:40px}
+  .tbx-jump{display:none}
+  .tbx-ptoggle{min-height:40px;padding:6px 16px}
+  .tbx-pane{padding-top:10px}
+}
+/* dual-screen and foldable devices spanning two screens side by side (Surface Duo, Galaxy Z Fold with a
+   vertical fold): the passage fills the left screen and the question the right, nothing under the hinge */
+@media (horizontal-viewport-segments:2){
+  .tbx-split{grid-template-columns:env(viewport-segment-width 0 0) env(viewport-segment-width 1 0);column-gap:calc(env(viewport-segment-left 1 0) - env(viewport-segment-right 0 0))}
+  .tbx-col--passage{border-right:0}
+  .tbx-full{justify-content:flex-end}
+  .tbx-full .tbx-col--q{width:env(viewport-segment-width 1 0)}
+  .tbx-intro,.tbx-review{max-width:calc(env(viewport-segment-width 0 0) - 32px)}
+}
