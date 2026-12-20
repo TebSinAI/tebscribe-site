@@ -271,3 +271,34 @@ details summary{cursor:pointer}
 .tbm-form.tbm-custom>*+*{margin-top:0}
 .tbm-sup{font-size:.75em;line-height:0;vertical-align:super}
 .tbm-sub{font-size:.75em;line-height:0;vertical-align:sub}
+/* ---------- mobile app: install card, Get the app page, quick study, bottom tab bar (install.js) ---------- */
+.tbm-nav a.tbm-nav__app{color:var(--tbm-accent);font-weight:600}
+.tbm-getapp{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px}
+.tbm-standalone .tbm-nav__app,.tbm-standalone .tbm-getapp{display:none}
+.tbm-appcard{display:flex;gap:16px;align-items:flex-start;border-color:var(--tbm-accent);background:linear-gradient(135deg,var(--tbm-accent-tint),transparent 70%),var(--tbm-panel);margin-bottom:16px}
+.tbm-appcard__icon{border-radius:14px;flex:none}
+.tbm-appcard__body>*+*{margin-top:8px}
+.tbm-appcard__title{font-size:1.15rem;margin:0}
+.tbm-appget{display:flex;gap:18px;align-items:center;border-color:var(--tbm-accent)}
+.tbm-appget__icon{border-radius:18px;flex:none}
+.tbm-appget__body>*+*{margin-top:8px}
+.tbm-btn--big{min-height:52px;padding:10px 22px;font-size:1.05rem}
+.tbm-appsteps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.tbm-steps{margin:0;padding-left:1.4em}.tbm-steps li+li{margin-top:6px}
+.tbm-qr{text-align:center}.tbm-qr__img{display:block;margin:8px auto;border-radius:8px;background:#fff;padding:6px;image-rendering:pixelated}
+.tbm-progress{width:100%;height:12px;accent-color:var(--tbm-accent-bg)}
+.tbm-golist{margin:0;padding-left:1.2em}.tbm-golist li+li{margin-top:6px}
+.tbm-ok{color:var(--tbm-ok);font-weight:600}
+.tbm-quick>*+*{margin-top:14px}
+.tbm-view>.tbm-view__body>.tbm-card+.tbm-card{margin-top:16px}
+.tbm-tabs{display:none}
+@media (max-width:760px){
+  .tbm-appsteps{grid-template-columns:minmax(0,1fr)}
+  .tbm-appget,.tbm-appcard{flex-direction:column;align-items:flex-start;gap:10px}
+  .tbm-tabs{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--tbm-bg2);border-top:1px solid var(--tbm-line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+  .tbm-tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border-radius:10px;color:var(--tbm-fg2);text-decoration:none;font-size:.75rem;font-weight:600}
+  .tbm-tabs__i{font-size:1.25rem;line-height:1}
+  .tbm-tabs a[aria-current=page]{color:var(--tbm-accent);background:var(--tbm-accent-tint)}
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  html:not([data-view=test]):not([data-view=review]) .tbm-toasts{bottom:calc(76px + env(safe-area-inset-bottom))}
+}

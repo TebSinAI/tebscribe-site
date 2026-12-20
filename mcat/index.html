@@ -34,19 +34,19 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#06070C" />
 <meta name="color-scheme" content="dark light" />
-<link rel="manifest" href="manifest.webmanifest?v=4" />
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=4" />
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=4" />
+<link rel="manifest" href="manifest.webmanifest?v=5" />
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=5" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=5" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-title" content="MCAT Practice" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"MCAT Practice by TebScribe","alternateName":"Free MCAT Practice Test and CARS Trainer","url":"https://tebscribe.com/mcat/","description":"Free MCAT practice in the browser: a full-length exam simulator modeled on the real exam's layout and timing, single sections, custom tutor-mode practice, a CARS reading trainer, high-yield cards and spaced review. Original questions and passages drafted with AI assistance, checked by a second reviewer; not yet reviewed by a content expert. No login; progress is saved in the browser. MCAT is a registered trademark of the Association of American Medical Colleges, which is not affiliated with and does not sponsor or endorse this site.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"student","audienceType":"Students preparing for the MCAT"},"isPartOf":{"@type":"WebSite","name":"TebScribe","url":"https://tebscribe.com/"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"}}</script>
-<script src="/tb-nav.js?v=4"></script>
-<script defer src="/tb-consent.js?v=4" data-ga="G-1XZK7XBL67"></script>
+<script src="/tb-nav.js?v=5"></script>
+<script defer src="/tb-consent.js?v=5" data-ga="G-1XZK7XBL67"></script>
 <script defer src="/tb-beacon.js" data-property="tebscribe"></script>
-<link rel="stylesheet" href="mcat.css?v=4" />
-<link rel="stylesheet" href="exam.css?v=4" />
+<link rel="stylesheet" href="mcat.css?v=5" />
+<link rel="stylesheet" href="exam.css?v=5" />
 </head>
 <body>
 <a class="tbm-skip" href="#tbm-main">Skip to the practice app</a>
@@ -55,7 +55,7 @@
  <div class="tbm-head__in">
   <a class="tbm-brand" href="#/"><span class="tbm-brand__mark" aria-hidden="true">M</span><span>MCAT Practice</span></a>
   <nav class="tbm-nav" aria-label="MCAT practice">
-   <a href="#/">Home</a><a href="#/exam">Full-length</a><a href="#/section">Sections</a><a href="#/custom">Custom</a><a href="#/cars">CARS</a><a href="#/learn">Learn</a><a href="#/progress">Progress</a>
+   <a href="#/">Home</a><a href="#/exam">Full-length</a><a href="#/section">Sections</a><a href="#/custom">Custom</a><a href="#/cars">CARS</a><a href="#/learn">Learn</a><a href="#/progress">Progress</a><a href="#/app" class="tbm-nav__app">Get the app</a>
   </nav>
   <button type="button" class="tbm-themebtn" id="tbm-theme">Theme: auto</button>
  </div>
@@ -67,6 +67,7 @@
   <p class="tbm-crumb"><a href="/">&larr; TebScribe</a></p>
   <h1>Free MCAT practice: full-length exam simulator, CARS trainer and spaced review</h1>
   <p class="tbm-lede"><strong>Free, no login, progress saved in your browser.</strong> Original passages and questions for all four MCAT sections, in a test screen modeled on the real exam's layout and timing, with an explanation for every answer choice.</p>
+  <p class="tbm-getapp"><a class="tbm-btn tbm-btn--secondary" href="#/app">Get the free app: install on iPhone, Android or computer</a> <span class="tbm-small">Works offline. No app store.</span></p>
   <noscript>
    <p class="tbm-banner">This practice tool needs JavaScript to run tests and save your progress. Turn JavaScript on in your browser and reload this page. Questions or feedback: <a href="mailto:support@tebscribe.com?subject=MCAT%20practice%20feedback">support@tebscribe.com</a>.</p>
   </noscript>
@@ -88,6 +89,7 @@
     <li><strong>CARS trainer</strong>: a daily passage with a streak, separate reading and answering clocks, a main-idea check before the questions, a passage map, predict-first mode and a dashboard of the wrong-answer traps you fall for, plus an evidence-based guide to reading for CARS.</li>
     <li><strong>Learn</strong>: flashcards of high-yield facts and memory aids, with spaced repetition.</li>
     <li><strong>Progress</strong>: accuracy by section, subject and skill, pacing, test history, retests and spaced review of missed questions. Percent correct only: no made-up scaled score.</li>
+    <li><strong>Mobile app</strong>: install it free on iPhone, Android or a computer from the <a href="#/app">Get the app</a> page. It opens full screen in one tap, saves every question for offline use and has quick 5-, 10- and 20-question study sessions for studying on the go.</li>
     <li><strong>No login, progress saved in your browser.</strong> Export a backup file at any time. Works offline after the first visit in browsers that support it.</li>
    </ul>
   </section>
@@ -103,19 +105,28 @@
  </section>
 </main>
 
+<nav class="tbm-tabs" aria-label="App sections">
+ <a href="#/"><span class="tbm-tabs__i" aria-hidden="true">⌂</span>Home</a>
+ <a href="#/quick"><span class="tbm-tabs__i" aria-hidden="true">⚡</span>Quick</a>
+ <a href="#/learn"><span class="tbm-tabs__i" aria-hidden="true">❏</span>Learn</a>
+ <a href="#/cars"><span class="tbm-tabs__i" aria-hidden="true">¶</span>CARS</a>
+ <a href="#/progress"><span class="tbm-tabs__i" aria-hidden="true">↗</span>Progress</a>
+</nav>
+
 <div id="tbm-status" class="tbm-vh" role="status" aria-live="polite"></div>
 
-<footer class="tbm-foot"><p>MCAT Practice by TebScribe is for study practice only. MCAT&reg; is a registered trademark of the Association of American Medical Colleges, which is not affiliated with and does not sponsor or endorse this site. <a href="#/about">About</a> · <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+<footer class="tbm-foot"><p>MCAT Practice by TebScribe is for study practice only. MCAT&reg; is a registered trademark of the Association of American Medical Colleges, which is not affiliated with and does not sponsor or endorse this site. <a href="#/app">Get the app</a> · <a href="#/about">About</a> · <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
 
-<script defer src="js/store.js?v=4"></script>
-<script defer src="js/analytics.js?v=4"></script>
-<script defer src="js/ui.js?v=4"></script>
-<script defer src="js/report.js?v=4"></script>
-<script defer src="js/ptable.js?v=4"></script>
-<script defer src="js/app.js?v=4"></script>
-<script defer src="js/exam.js?v=4"></script>
-<script defer src="js/views.js?v=4"></script>
-<script defer src="js/cars.js?v=4"></script>
-<script defer src="js/learn.js?v=4"></script>
+<script defer src="js/store.js?v=5"></script>
+<script defer src="js/analytics.js?v=5"></script>
+<script defer src="js/ui.js?v=5"></script>
+<script defer src="js/report.js?v=5"></script>
+<script defer src="js/ptable.js?v=5"></script>
+<script defer src="js/app.js?v=5"></script>
+<script defer src="js/exam.js?v=5"></script>
+<script defer src="js/views.js?v=5"></script>
+<script defer src="js/cars.js?v=5"></script>
+<script defer src="js/learn.js?v=5"></script>
+<script defer src="js/install.js?v=5"></script>
 </body>
 </html>

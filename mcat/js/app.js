@@ -66,7 +66,7 @@
     if (heroEl) heroEl.hidden = !isHome;
     if (moreEl) moreEl.hidden = !isHome;
     doc.documentElement.dataset.view = params.name;
-    Array.prototype.forEach.call(doc.querySelectorAll(".tbm-nav a"), function (a) {
+    Array.prototype.forEach.call(doc.querySelectorAll(".tbm-nav a, .tbm-tabs a"), function (a) {
       var n = (a.getAttribute("href") || "").replace(/^#\/?/, "") || "home";
       if (n === params.name || (n === "cars" && params.name === "cars-method")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
