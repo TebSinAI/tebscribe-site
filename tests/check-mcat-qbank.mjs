@@ -153,6 +153,7 @@ export function validateFile(doc, name, fail) {
 function main() {
   const args = process.argv.slice(2);
   const files = args.length ? args : (existsSync(DATA) ? readdirSync(DATA).filter((f) => f.endsWith(".json") && !NON_Q.has(f)).sort().map((f) => join(DATA, f)) : []);
+  const mns = new Map();
   const ids = new Map(), pids = new Map(), letters = {}, perStep = {}, perSystem = {}, perSkill = {};
   let n = 0, np = 0, nd = 0;
   for (const f of files) {
@@ -164,6 +165,8 @@ function main() {
     for (const q of r.questions) {
       if (!q) continue;
       if (q.id) { if (ids.has(q.id)) fail(`${basename(f)} ${q.id}: duplicate id (also in ${ids.get(q.id)})`); else ids.set(q.id, basename(f)); }
+      const mt = q.explanation && q.explanation.mnemonic && String(q.explanation.mnemonic.text || "").trim().toLowerCase();
+      if (mt) { if (mns.has(mt)) fail(`${basename(f)} ${q.id}: memory aid "${q.explanation.mnemonic.text}" repeats ${mns.get(mt)}; write a new one`); else mns.set(mt, q.id); }
       if (q.answer) { letters[q.answer] = (letters[q.answer] || 0) + 1; fl[q.answer] = (fl[q.answer] || 0) + 1; }
       perStep[q.step] = (perStep[q.step] || 0) + 1; perSystem[q.system] = (perSystem[q.system] || 0) + 1; perSkill[q.discipline] = (perSkill[q.discipline] || 0) + 1;
       if (!q.passageId) nd++;
