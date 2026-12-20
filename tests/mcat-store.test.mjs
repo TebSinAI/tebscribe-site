@@ -79,7 +79,12 @@ await test("full-length form: 4 sections in order, 10 passages + discretes (59 q
   assert.deepEqual(form.map((x) => x.sec), ["cp", "cars", "bb", "ps"]);
   for (const x of form) {
     const ps = x.units.filter((u) => u.pid), ds = x.units.filter((u) => !u.pid);
-    for (const u of ps) assert.deepEqual(u.qids, store.passageQids(u.pid), "passage kept whole and in order");
+    for (const u of ps) {
+      // full CARS may drop the last question of a passage to reach 53; otherwise passages are whole
+      const all = store.passageQids(u.pid);
+      if (x.sec === "cars") { assert.deepEqual(u.qids, all.slice(0, u.qids.length), "passage in order"); assert.ok(all.length - u.qids.length <= 1); }
+      else assert.deepEqual(u.qids, all, "passage kept whole and in order");
+    }
     if (x.sec === "cars") {
       assert.equal(ps.length, 9); assert.equal(ds.length, 0);
       assert.equal(x.timeSec, x.qids.length === 53 ? 90 * 60 : Math.round(x.qids.length * 90 / 53) * 60);
@@ -240,7 +245,7 @@ await test("retest wrong (all / by section / subject), flagged, and a past test 
   for (let i = 0; i < 6; i++) order.push(store.buildRetest(ids).units.map((u) => u.pid).join());
   const re = store.buildRetest(ids);
   assert.deepEqual([...re.qids].sort(), [...ids].sort(), "same questions");
-  for (const u of re.units) assert.deepEqual(u.qids, store.passageQids(u.pid), "passages whole");
+  for (const u of re.units) assert.deepEqual(u.qids, store.passageQids(u.pid).slice(0, u.qids.length), "passages in order");
   assert.ok(new Set(order).size > 1, "passage order is reshuffled");
 });
 
@@ -330,6 +335,120 @@ await test("export / import round trip; import rejects foreign files; reset clea
   store.resetAll();
   assert.deepEqual(store.progress(), {});
   assert.equal(storage.getItem("tb_consent"), "{\"analytics\":true}", "other site keys untouched");
+});
+
+await test("full CARS with 6-question passages: one question dropped -> 53 questions, 90 minutes; half length unchanged", async () => {
+  const files = structuredClone(FILES);
+  // 12 passages of exactly 6 questions (like the real bank)
+  const d = files["mcat-cars-1.json"] = { passages: [], questions: [] };
+  for (let p = 1; p <= 12; p++) {
+    const pid = `mp-cars-6q-${p}`;
+    d.passages.push({ id: pid, section: "cars", subject: "x", title: "t", paragraphs: ["a"], map: { mainIdea: "m", paragraphs: ["1"] } });
+    for (let j = 0; j < 6; j++) d.questions.push(q("cars", `mc-cars-6q-${p}-${j}`, pid, p * 6 + j));
+  }
+  const s2 = S.create({ storage: memStorage(), random: rnd, fetchJson: async (u) => structuredClone(files[u.replace(/^data\//, "")]) });
+  await s2.ensure(["cars"]);
+  for (let i = 0; i < 5; i++) {
+    const f = s2.buildSection("cars");
+    assert.equal(f.units.length, 9);
+    assert.equal(f.qids.length, 53);
+    assert.equal(f.timeSec, 90 * 60);
+    assert.equal(f.shortened, false);
+    assert.equal(f.units.filter((u) => u.qids.length === 5).length, 1, "exactly one passage loses one question");
+    for (const u of f.units) assert.deepEqual(u.qids, s2.passageQids(u.pid).slice(0, u.qids.length), "the dropped one is the last");
+  }
+  const h = s2.buildSection("cars", { half: true });
+  assert.equal(h.qids.length, 30, "half length keeps whole passages");
+  for (const u of h.units) assert.deepEqual(u.qids, s2.passageQids(u.pid));
+});
+
+await test("spaced repetition: a miss and a correct answer the same day keep the item due tomorrow", async () => {
+  const day = 20000;
+  let it = S.srsNext(null, false, day);
+  it = S.srsNext(it, true, day);
+  assert.equal(it.box, 0); assert.equal(it.due, day + 1); assert.equal(it.streak, 0);
+  it = S.srsNext(it, true, day + 1); assert.equal(it.due, day + 1 + 3); assert.equal(it.streak, 1);
+  const again = S.srsNext(it, true, day + 1); assert.equal(again.due, day + 4, "second correct the same day does not advance");
+  // learned items stay on the 14- and 30-day reviews (and remain in the due queue)
+  it = S.srsNext(it, true, day + 4); it = S.srsNext(it, true, day + 11);
+  assert.equal(it.learned, true); assert.equal(it.due, day + 11 + 14);
+  const { store, storage, addDays } = makeStore();
+  await store.ensure(["cp"]);
+  storage.setItem("tbm:srs", JSON.stringify({ "q:mc-cp-001": it }));
+  addDays(0);
+  const t0 = store.today();
+  storage.setItem("tbm:srs", JSON.stringify({ "q:mc-cp-001": { ...it, due: t0 } }));
+  assert.deepEqual(store.dueQids(), ["mc-cp-001"], "a learned item comes back for its maintenance review");
+});
+
+await test("import: damaged backups are refused without changes; bad saved values fall back to defaults", async () => {
+  const { store, storage } = makeStore();
+  await store.ensure(["cp"]);
+  store.recordAnswer("mc-cp-001", "A", 1000);
+  const before = JSON.stringify(store.exportAll().data);
+  for (const data of [{ "tbm:sessions": { x: 1 } }, { "tbm:qp": [] }, { "tbm:qp": { a: 5 } }, { "tbm:srs": "x" }, { "tbm:agg": { qtypes: 3 } },
+    { "tbm:s:abc": { id: "abc" } }, { "tbm:active": 5 }, { "tbm:settings": [] }]) {
+    const r = store.importAll({ app: "tbm", v: 1, data });
+    assert.equal(r.ok, false, JSON.stringify(data)); assert.match(r.error, /damaged/);
+  }
+  assert.equal(JSON.stringify(store.exportAll().data), before, "nothing changed");
+  // values already saved with the wrong shape (an older import) do not break the readers
+  storage.setItem("tbm:sessions", JSON.stringify({ x: 1 }));
+  storage.setItem("tbm:qp", JSON.stringify({ "mc-cp-001": null, "mc-cp-002": { a: 1, c: 1 } }));
+  storage.setItem("tbm:agg", JSON.stringify({ qtypes: 5, traps: [], pace: null }));
+  storage.setItem("tbm:active", JSON.stringify(7));
+  storage.setItem("tbm:settings", JSON.stringify("dark"));
+  assert.deepEqual(store.listSessions(), []);
+  assert.deepEqual(Object.keys(store.progress()), ["mc-cp-002"]);
+  const st = store.stats();
+  assert.deepEqual(st.qtypes, {}); assert.deepEqual(st.traps, {});
+  assert.equal(store.activeId(), null);
+  assert.equal(store.settings().theme, "auto");
+});
+
+await test("CARS question-type stats: saved {a, c} is read as {n, c}", async () => {
+  const { store, storage } = makeStore();
+  storage.setItem("tbm:agg", JSON.stringify({ qtypes: { "main idea": { a: 4, c: 3 }, inference: { n: 2, c: 1 }, weaken: { a: 0, c: 0 } } }));
+  const st = store.stats();
+  assert.deepEqual(st.qtypes["main idea"], { n: 4, c: 3, a: 4 });
+  assert.equal(st.qtypes.inference.n, 2);
+  assert.equal(st.qtypes.weaken, undefined, "empty rows dropped");
+});
+
+await test("CARS daily: a passage started before midnight counts for the day it was started", async () => {
+  const { store, setTime } = makeStore();
+  setTime(new Date(2026, 11, 10, 23, 50).getTime());
+  const started = store.dateStr();
+  assert.equal(store.markCarsDaily("a", started), 1);
+  setTime(new Date(2026, 11, 11, 23, 55).getTime());
+  const started2 = store.dateStr();
+  setTime(new Date(2026, 11, 12, 0, 10).getTime());
+  assert.equal(store.markCarsDaily("b", started2), 2, "Dec 11 passage finished on Dec 12 counts for Dec 11");
+  assert.equal(store.carsDailyDone(), false, "Dec 12 passage is still to do");
+  assert.equal(store.carsStreak(), 2, "streak alive on Dec 12");
+  assert.equal(store.markCarsDaily("c"), 3, "then Dec 12 itself");
+  // a late finish for an older day after a newer one was done joins the run
+  const o = makeStore();
+  o.setTime(new Date(2026, 11, 10, 12).getTime()); o.store.markCarsDaily("x");
+  o.setTime(new Date(2026, 11, 12, 0, 5).getTime()); assert.equal(o.store.markCarsDaily("y"), 1, "gap: Dec 11 missing");
+  assert.equal(o.store.markCarsDaily("z", "2026-12-11"), 3, "Dec 11 finished late fills the gap");
+});
+
+await test("retest sessions start with saved flags and clearing one there clears it in progress", async () => {
+  const { store } = makeStore();
+  await store.ensure(["cp"]);
+  store.setQuestionFlag("mc-cp-001", true); store.setQuestionFlag("mc-cp-002", true); store.setQuestionFlag("mc-cp-090", true);
+  const b = store.buildRetest(["mc-cp-001", "mc-cp-002"]);
+  const r = store.createSession({ mode: "retest", opts: { syncFlags: true }, sections: [{ sec: "cp", units: b.units, qids: b.qids, timeSec: 60 }] });
+  const s = r.session;
+  assert.equal(s.answers["mc-cp-001"].flag, 1);
+  s.answers["mc-cp-001"].flag = 0; store.saveSession(s);
+  store.finishSession(s.id);
+  assert.deepEqual(store.flaggedQids().sort(), ["mc-cp-002", "mc-cp-090"], "only the un-flagged question in the session is cleared");
+  // other sessions never clear flags
+  const r2 = store.createSession({ mode: "custom", sections: [{ sec: "cp", units: [{ qid: "mc-cp-090" }], qids: ["mc-cp-090"], timeSec: 60 }] });
+  store.finishSession(r2.session.id);
+  assert.ok(store.flaggedQids().includes("mc-cp-090"));
 });
 
 console.log(`\n${passed} passed, ${failed} failed`);

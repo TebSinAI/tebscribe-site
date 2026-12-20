@@ -1,0 +1,1951 @@
+{
+  "passages": [
+    {
+      "id": "mp-bb-033",
+      "section": "bb",
+      "subject": "biology",
+      "title": "Rod and cone phototransduction and light sensitivity after L-opsin loss",
+      "paragraphs": [
+        "Vertebrate photoreceptors convert light into a change in membrane potential through a G protein cascade. In darkness, the outer segment of a rod contains a high concentration of cGMP, which holds cGMP-gated cation channels open. The resulting inward current of Na+ and Ca2+, called the dark current, keeps the rod relatively depolarized (about -40 mV), so its synaptic terminal releases glutamate continuously.",
+        "Absorption of a photon isomerizes the 11-cis-retinal chromophore of rhodopsin to all-trans-retinal. The activated receptor catalyzes GDP-GTP exchange on many molecules of the G protein transducin, and each activated transducin alpha subunit stimulates a phosphodiesterase (PDE6) that hydrolyzes cGMP. As cGMP falls, the channels close and the rod hyperpolarizes, reducing glutamate release. Cones use the same type of cascade with different opsins: in typical human vision, S, M and L cones absorb maximally near 420, 530 and 560 nm, whereas rod rhodopsin peaks near 500 nm. The genes encoding the L and M opsins lie on the X chromosome.",
+        "To examine how the loss of one cone class affects light sensitivity, investigators recruited 12 adults with typical color vision and 12 adults whose genetic testing showed no functional L opsin. Eleven of the 12 participants in the second group were male. Participants viewed a small test spot presented 10 degrees from the point of fixation, a retinal region that contains both rods and cones, and the intensity of the spot was adjusted until it was detected on half of the trials.",
+        "Thresholds were measured at three wavelengths in two adaptation states. In the dark-adapted state, participants sat in complete darkness for 40 minutes before testing; in the light-adapted state, the test spot was presented on a steady, bright white background that saturates rods. Group means are shown in Table 1. Thresholds are given in log units, so a difference of 1.0 corresponds to a 10-fold difference in the light intensity needed for detection; a higher value means lower sensitivity.",
+        "The investigators concluded that the loss of L cones selectively reduces sensitivity to long wavelengths under light-adapted conditions, while leaving dark-adapted sensitivity unchanged."
+      ],
+      "figure": {
+        "caption": "Table 1 Mean detection threshold (log relative intensity; higher = less sensitive)",
+        "headers": [
+          "Adaptation state and group",
+          "450 nm",
+          "500 nm",
+          "600 nm"
+        ],
+        "rows": [
+          [
+            "Dark-adapted, typical color vision",
+            "-2.7",
+            "-3.0",
+            "-1.5"
+          ],
+          [
+            "Dark-adapted, no functional L opsin",
+            "-2.7",
+            "-3.0",
+            "-1.5"
+          ],
+          [
+            "Light-adapted, typical color vision",
+            "1.4",
+            "0.5",
+            "0.2"
+          ],
+          [
+            "Light-adapted, no functional L opsin",
+            "1.4",
+            "0.4",
+            "0.9"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Phototransduction closes cGMP-gated channels; a threshold study shows that losing L cones raises light-adapted thresholds at long wavelengths but leaves rod-mediated, dark-adapted thresholds unchanged.",
+        "paragraphs": [
+          "P1: In darkness, high cGMP keeps cation channels open; the rod is depolarized and releases glutamate.",
+          "P2: Light activates rhodopsin, transducin and PDE6; cGMP falls and the rod hyperpolarizes. Cone peaks; L and M opsin genes are X-linked.",
+          "P3: Study design: typical vs. no functional L opsin (mostly male); detection threshold for a peripheral test spot.",
+          "P4: Dark-adapted and light-adapted thresholds at three wavelengths; log units explained (Table 1).",
+          "P5: Conclusion: L-cone loss selectively reduces long-wavelength sensitivity in light-adapted vision."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-bb-034",
+      "section": "bb",
+      "subject": "biochemistry",
+      "title": "Base selection and exonuclease proofreading in mutant DNA polymerases",
+      "paragraphs": [
+        "Replicative DNA polymerases achieve high accuracy in two steps. First, the polymerase active site preferentially incorporates the deoxynucleoside triphosphate that forms a correct Watson-Crick pair with the template base. Second, when an incorrect nucleotide is incorporated, the mispaired primer terminus is often shifted to a separate exonuclease site, where a 3'->5' exonuclease removes it before synthesis resumes. This second step is called proofreading.",
+        "Researchers studied a replicative polymerase from a thermophilic bacterium. They prepared the wild-type enzyme (WT) and three variants. In variant E-, an aspartate residue in the exonuclease active site that coordinates two Mg2+ ions was replaced with alanine. In variant S-, a tyrosine in the polymerase active site that packs against the incoming nucleotide was replaced with phenylalanine, a change previously shown in this enzyme to reduce base selectivity. Variant ES- carried both substitutions.",
+        "To measure fidelity, each enzyme was used to fill a 400-nucleotide single-stranded gap in a plasmid; the gap spanned part of a gene encoding a fluorescent protein. The products were introduced into bacteria lacking mismatch repair, and colonies that failed to fluoresce were counted as carrying at least one inactivating error. Error rates per nucleotide incorporated were calculated from the fraction of nonfluorescent colonies, after correcting for the number of sites at which a substitution inactivates the protein.",
+        "The researchers also measured the rate of nucleotide incorporation on a correctly paired primer-template, and the rate at which each enzyme removed a mismatched (G:T) or a correctly paired 3'-terminal nucleotide in the absence of dNTPs. Removal rates are expressed relative to removal of the mismatched nucleotide by WT. Results are shown in Table 1.",
+        "Based on these results, the researchers proposed that base selection and proofreading make independent contributions to replication fidelity."
+      ],
+      "figure": {
+        "caption": "Table 1 Fidelity and activities of WT and variant polymerases",
+        "headers": [
+          "Enzyme",
+          "Error rate (per nucleotide)",
+          "Incorporation rate (nt/s)",
+          "Removal of mismatched 3' nucleotide (relative)",
+          "Removal of paired 3' nucleotide (relative)"
+        ],
+        "rows": [
+          [
+            "WT",
+            "1 x 10^-7",
+            "500",
+            "100",
+            "4"
+          ],
+          [
+            "E-",
+            "1 x 10^-5",
+            "520",
+            "<1",
+            "<1"
+          ],
+          [
+            "S-",
+            "1 x 10^-6",
+            "480",
+            "98",
+            "4"
+          ],
+          [
+            "ES-",
+            "1 x 10^-4",
+            "490",
+            "<1",
+            "<1"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Mutant polymerases show that base selection and 3'->5' exonuclease proofreading each improve fidelity and that their effects multiply.",
+        "paragraphs": [
+          "P1: Fidelity comes from base selection at the polymerase site and 3'->5' exonuclease proofreading.",
+          "P2: WT and three variants: E- (exonuclease Asp->Ala), S- (selectivity Tyr->Phe) and ES- (both).",
+          "P3: Fidelity assay: gap filling in a fluorescent-protein gene, scored in mismatch-repair-deficient bacteria.",
+          "P4: Incorporation rates and removal of mismatched vs. paired 3' nucleotides measured (Table 1).",
+          "P5: Conclusion: base selection and proofreading contribute independently."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-bb-035",
+      "section": "bb",
+      "subject": "biology",
+      "title": "Sweating, skin blood flow and core temperature in hot, humid and dehydrated exercise",
+      "paragraphs": [
+        "During prolonged exercise, most of the chemical energy released in skeletal muscle appears as heat. Core temperature is regulated by the preoptic area of the hypothalamus, which responds to rising core and skin temperatures by increasing skin blood flow and sweating. Blood carried to the skin transfers heat from the core to the body surface, and evaporation of sweat removes heat from the skin. When air temperature exceeds skin temperature, the body gains heat by convection and radiation, and evaporation becomes the only effective route of heat loss.",
+        "Eccrine sweat glands are innervated by postganglionic sympathetic neurons. Skin blood flow is increased both by withdrawal of sympathetic vasoconstrictor tone and by an active vasodilator system that is also driven by sympathetic nerves.",
+        "Ten trained cyclists completed three 60-minute trials at the same fixed workload in a chamber held at 35 deg C. In trial DRY, participants were well hydrated and relative humidity was 30%. In trial HUMID, participants were well hydrated and relative humidity was 80%. In trial DEHY, relative humidity was 30%, but participants began exercise after fluid restriction had reduced their body mass by 3%. Each participant completed all three trials, one week apart, in an order assigned at random.",
+        "Core temperature, whole-body sweat rate (from the change in body mass, corrected for fluid intake), forearm skin blood flow and heart rate were recorded (Table 1). Core temperature at the start of every trial was 37.0 to 37.1 deg C.",
+        "In a separate session, a small patch of forearm skin was pretreated with atropine, a muscarinic receptor antagonist, before a DRY trial. Sweating at the treated site was abolished, whereas skin blood flow at the site still increased substantially during exercise."
+      ],
+      "figure": {
+        "caption": "Table 1 Mean values at the end of 60 minutes of cycling at 35 deg C",
+        "headers": [
+          "Trial",
+          "Core temperature (deg C)",
+          "Sweat rate (L/h)",
+          "Forearm skin blood flow (% of resting)",
+          "Heart rate (beats/min)"
+        ],
+        "rows": [
+          [
+            "DRY",
+            "38.3",
+            "1.2",
+            "400",
+            "150"
+          ],
+          [
+            "HUMID",
+            "39.0",
+            "1.5",
+            "450",
+            "165"
+          ],
+          [
+            "DEHY",
+            "38.9",
+            "0.9",
+            "280",
+            "170"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Exercise in heat depends on evaporating sweat and on skin blood flow; humidity limits evaporation and dehydration limits sweating and skin blood flow, so both raise core temperature.",
+        "paragraphs": [
+          "P1: Hypothalamic control of heat loss; skin blood flow and evaporation; evaporation is the only route when air is hotter than skin.",
+          "P2: Sympathetic innervation of sweat glands and of skin vessels (vasoconstrictor withdrawal plus active vasodilation).",
+          "P3: Crossover study: DRY, HUMID and DEHY trials in random order at 35 deg C.",
+          "P4: Measured variables and similar starting core temperatures (Table 1).",
+          "P5: Atropine abolishes local sweating but not the rise in skin blood flow."
+        ]
+      },
+      "status": "draft-ai"
+    },
+    {
+      "id": "mp-bb-036",
+      "section": "bb",
+      "subject": "biology",
+      "title": "Mapping intrinsic and extrinsic apoptosis with knockout and Bcl-2 cell lines",
+      "paragraphs": [
+        "Apoptosis is a regulated form of cell death carried out by caspases, cysteine proteases that cleave their substrates after aspartate residues. Caspases are made as inactive zymogens. Initiator caspases are activated when they are brought together on adaptor platforms, and they then cleave and activate executioner caspases such as caspase-3, which dismantle the cell.",
+        "In the intrinsic pathway, cellular stresses such as DNA damage activate pro-apoptotic Bcl-2 family proteins, which permeabilize the outer mitochondrial membrane. Cytochrome c released into the cytosol binds the adaptor protein Apaf-1, which assembles into a complex that activates caspase-9. Anti-apoptotic proteins such as Bcl-2 oppose this membrane permeabilization. In the extrinsic pathway, binding of a death ligand to a receptor such as Fas recruits adaptor proteins that activate caspase-8. In some cell types, caspase-8 also cleaves the Bcl-2 family protein Bid, and the truncated Bid engages the mitochondrial pathway.",
+        "Investigators studied four lines of a cultured human epithelial cell: unmodified cells (WT), cells overexpressing Bcl-2, and cells in which the gene for either Apaf-1 or caspase-8 had been knocked out. Cells were treated for 24 hours with etoposide, a topoisomerase II inhibitor that causes DNA double-strand breaks, or with an antibody that activates Fas. Apoptosis was quantified by flow cytometry as the percentage of cells binding fluorescent annexin V, a protein that binds phosphatidylserine exposed on the outer leaflet of the plasma membrane. Cytochrome c in the cytosolic fraction was measured by Western blot and expressed relative to untreated WT cells.",
+        "Results are summarized in Table 1. In an additional experiment, WT cells were treated with etoposide together with a cell-permeable peptide inhibitor of caspases; annexin V binding fell to 14%, whereas cytosolic cytochrome c remained elevated (5.7)."
+      ],
+      "figure": {
+        "caption": "Table 1 Annexin V binding and cytosolic cytochrome c after 24 hours",
+        "headers": [
+          "Cell line",
+          "Treatment",
+          "Annexin V-positive cells (%)",
+          "Cytosolic cytochrome c (relative)"
+        ],
+        "rows": [
+          [
+            "WT",
+            "None",
+            "5",
+            "1.0"
+          ],
+          [
+            "WT",
+            "Etoposide",
+            "60",
+            "6.0"
+          ],
+          [
+            "Bcl-2 overexpressing",
+            "Etoposide",
+            "12",
+            "1.2"
+          ],
+          [
+            "Apaf-1 knockout",
+            "Etoposide",
+            "15",
+            "5.8"
+          ],
+          [
+            "Caspase-8 knockout",
+            "Etoposide",
+            "58",
+            "5.9"
+          ],
+          [
+            "WT",
+            "Fas antibody",
+            "70",
+            "4.0"
+          ],
+          [
+            "Bcl-2 overexpressing",
+            "Fas antibody",
+            "35",
+            "1.3"
+          ],
+          [
+            "Apaf-1 knockout",
+            "Fas antibody",
+            "32",
+            "3.9"
+          ],
+          [
+            "Caspase-8 knockout",
+            "Fas antibody",
+            "6",
+            "1.0"
+          ]
+        ]
+      },
+      "map": {
+        "mainIdea": "Knockout and Bcl-2-overexpressing cells place Bcl-2 upstream and Apaf-1 downstream of cytochrome c release and show that Fas-induced death needs caspase-8 and is amplified by mitochondria.",
+        "paragraphs": [
+          "P1: Caspases are cysteine proteases made as zymogens; initiators activate executioners.",
+          "P2: Intrinsic pathway (Bcl-2 family, cytochrome c, Apaf-1, caspase-9) and extrinsic pathway (Fas, caspase-8, Bid).",
+          "P3: Four cell lines treated with etoposide or Fas antibody; annexin V and cytosolic cytochrome c measured.",
+          "P4: Results in Table 1; a caspase inhibitor blocks death but not cytochrome c release."
+        ]
+      },
+      "status": "draft-ai"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mc-bb-241",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-033",
+      "topic": "Phototransduction: effect of PDE6 inhibition",
+      "difficulty": 2,
+      "tags": [
+        "cc-3a",
+        "cc-2a",
+        "vision",
+        "phototransduction",
+        "g-protein-signaling"
+      ],
+      "stem": "Suppose an isolated rod is exposed to a drug that strongly inhibits PDE6 and is then given a bright flash of light.",
+      "lead": "Compared with an untreated rod, the treated rod's response to the flash would most likely be:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "a larger hyperpolarization, because more cGMP-gated channels close"
+        },
+        {
+          "id": "B",
+          "text": "a smaller hyperpolarization, because high cGMP keeps channels open"
+        },
+        {
+          "id": "C",
+          "text": "a depolarization, because transducin directly opens the cation channels"
+        },
+        {
+          "id": "D",
+          "text": "an unchanged response, because rhodopsin activation does not need PDE6"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        1,
+        2
+      ],
+      "explanation": {
+        "summary": "Trace the rod phototransduction cascade to predict the effect of blocking one enzyme step.",
+        "correct": "Paragraph 2 gives the sequence: light -> rhodopsin -> transducin -> PDE6 -> cGMP hydrolysis -> channel closure -> hyperpolarization. If PDE6 is inhibited, activated transducin has nothing effective to stimulate, so cGMP is not broken down. cGMP stays high, the cGMP-gated cation channels stay open, the dark current continues and the rod hyperpolarizes much less than normal (the flash response is blunted).",
+        "distractors": {
+          "A": "Reverses the role of PDE6: channel closure requires cGMP hydrolysis, so blocking PDE6 means fewer channels close, not more.",
+          "C": "Transducin does not act on the channels directly; it acts through PDE6. Light never depolarizes a vertebrate rod.",
+          "D": "Rhodopsin and transducin are still activated, but the voltage response depends on PDE6 lowering cGMP; with PDE6 blocked, the channels stay open and the response shrinks rather than staying the same."
+        },
+        "pearl": "Vertebrate photoreceptors are depolarized in the dark and hyperpolarize to light; anything that keeps cGMP high blunts the light response.",
+        "highYield": [
+          "Dark: high cGMP, cGMP-gated Na+/Ca2+ channels open, rod at about -40 mV, glutamate released continuously.",
+          "Light: 11-cis-retinal -> all-trans-retinal; rhodopsin activates transducin (a G protein), which activates PDE6.",
+          "PDE6 hydrolyzes cGMP to GMP; channels close; rod hyperpolarizes and glutamate release falls.",
+          "Signal amplification: one rhodopsin activates many transducins, and each PDE6 hydrolyzes many cGMP molecules."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "original",
+          "text": "Light turns the rod OFF",
+          "meaning": "Photons reduce cGMP, close channels and hyperpolarize the rod, cutting glutamate release. Anything that stops cGMP from falling (such as blocking PDE6) keeps the rod 'on' and weakens the light response."
+        }
+      },
+      "refs": [
+        "Sensory systems: vision, photoreceptors and the phototransduction cascade"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-242",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "data-stats",
+      "passageId": "mp-bb-033",
+      "topic": "Interpreting log-unit thresholds",
+      "difficulty": 1,
+      "tags": [
+        "cc-3a",
+        "vision",
+        "data-interpretation",
+        "logarithms"
+      ],
+      "lead": "Under light-adapted conditions, approximately how many times more intense did a 600 nm test spot need to be for participants with no functional L opsin than for participants with typical color vision?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "About 0.7 times"
+        },
+        {
+          "id": "B",
+          "text": "About 2 times"
+        },
+        {
+          "id": "C",
+          "text": "About 5 times"
+        },
+        {
+          "id": "D",
+          "text": "About 7 times"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        4
+      ],
+      "explanation": {
+        "summary": "Convert a difference in log thresholds into a fold difference in intensity.",
+        "correct": "Table 1 gives light-adapted thresholds at 600 nm of 0.9 (no L opsin) and 0.2 (typical). The difference is 0.9 - 0.2 = 0.7 log units. A log difference converts to a ratio of 10^0.7. Since log 5 = 0.70 (log 2 = 0.30, so log 5 = 1 - 0.30), 10^0.7 is about 5. The group without L opsin needed about 5 times more light to detect the spot.",
+        "distractors": {
+          "A": "Reports the log difference itself (0.7) as the ratio and also reverses its direction; the group without L opsin needed more light, not less.",
+          "B": "Uses the wrong benchmark: 10^0.3 is about 2, but the difference here is 0.7 log units (0.9 - 0.2), and 10^0.7 is about 5.",
+          "D": "Reads 0.7 log units as a 7-fold change; log units are exponents, so 0.7 log units means 10^0.7, not 7."
+        },
+        "pearl": "A difference of x log units is a 10^x-fold ratio: 0.3 is about 2-fold, 0.5 about 3-fold, 0.7 about 5-fold and 1.0 is 10-fold.",
+        "highYield": [
+          "log 2 = 0.30, log 3 = 0.48, log 5 = 0.70: memorize these for no-calculator conversions.",
+          "Higher threshold means lower sensitivity; sensitivity is the reciprocal of threshold.",
+          "Subtracting logs is the same as dividing the underlying quantities.",
+          "Always check direction: say which group needed more, not just how much."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Point three doubles, point seven quintuples",
+          "meaning": "0.3 log units is about a 2-fold change and 0.7 log units is about a 5-fold change, because log 2 = 0.30 and log 5 = 0.70. Use these to convert any log difference quickly."
+        }
+      },
+      "refs": [
+        "Data interpretation: logarithmic scales and fold changes"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-243",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-033",
+      "topic": "Rod-mediated (scotopic) vision",
+      "difficulty": 2,
+      "tags": [
+        "cc-3a",
+        "vision",
+        "rods-and-cones",
+        "dark-adaptation"
+      ],
+      "lead": "Which explanation best accounts for the finding that the two groups had identical thresholds at all three wavelengths in the dark-adapted state?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Detection relied on rods, whose rhodopsin does not depend on the L opsin"
+        },
+        {
+          "id": "B",
+          "text": "Dark adaptation restored L-opsin expression in the cones of the second group"
+        },
+        {
+          "id": "C",
+          "text": "The M cones of the second group compensated by shifting their peak to 560 nm"
+        },
+        {
+          "id": "D",
+          "text": "In darkness, cones become more sensitive than rods at every wavelength tested"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        2,
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Recognize that dark-adapted detection in the peripheral retina is rod-mediated and independent of cone opsins.",
+        "correct": "After 40 minutes in darkness, rods are far more sensitive than cones, and the test spot fell 10 degrees from fixation, where rods are plentiful. The dark-adapted thresholds are lowest at 500 nm, the peak of rod rhodopsin (paragraph 2), which identifies rods as the detectors. Rods use a single pigment, rhodopsin, encoded by a different gene from the X-linked L opsin, so losing the L opsin does not change dark-adapted thresholds.",
+        "distractors": {
+          "B": "Genetic testing showed no functional L opsin; adaptation state cannot restore a missing or nonfunctional gene product.",
+          "C": "Nothing indicates a spectral shift of M cones, and a cone-based compensation would not explain why both groups' thresholds track the 500 nm rod peak.",
+          "D": "Reverses the known relation: after dark adaptation, rods are far more sensitive than cones, and the dark-adapted thresholds track the 500 nm rhodopsin peak rather than any cone peak."
+        },
+        "pearl": "Dark-adapted (scotopic) vision is rod vision: very sensitive, peaks near 500 nm and carries no color information.",
+        "highYield": [
+          "Rods: one pigment (rhodopsin, peak about 500 nm), high sensitivity, low acuity, absent from the central fovea.",
+          "Cones: three opsins (S, M, L), work in bright light, give color vision and high acuity; concentrated in the fovea.",
+          "Bright backgrounds saturate rods, so light-adapted thresholds reflect cones.",
+          "L and M opsin genes are on the X chromosome; rhodopsin and S opsin genes are autosomal."
+        ],
+        "mnemonic": {
+          "type": "contrast",
+          "source": "original",
+          "text": "Rods rule the dark; Cones bring Color",
+          "meaning": "Rods work in dim light with one pigment and no color; cones need bright light and use three opsins for color. A defect in a cone opsin shows up only when cones are doing the detecting."
+        }
+      },
+      "refs": [
+        "Sensory systems: rods versus cones, dark adaptation and spectral sensitivity"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-244",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-033",
+      "topic": "X-linked recessive inheritance of an opsin defect",
+      "difficulty": 2,
+      "tags": [
+        "cc-1c",
+        "x-linked-inheritance",
+        "genetics",
+        "vision"
+      ],
+      "stem": "Assume that having no functional L opsin is inherited as an X-linked recessive trait. A woman with typical color vision whose father had no functional L opsin has children with a man who has typical color vision.",
+      "lead": "What is the probability that their first son has no functional L opsin?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1/4"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        2,
+        3
+      ],
+      "explanation": {
+        "summary": "Apply X-linked recessive inheritance to predict risk in sons of a carrier mother.",
+        "correct": "The woman received her father's only X chromosome, which carries the nonfunctional allele, so she is an obligate carrier (XA Xa) with typical vision. A son receives his Y from his father and one X from his mother. Each son therefore has a 1/2 chance of receiving Xa, and with no second X to mask it he will lack a functional L opsin. The father's genotype does not affect sons. This pattern also explains why 11 of 12 affected participants were male.",
+        "distractors": {
+          "A": "Assumes an unaffected mother cannot pass the trait; carriers are unaffected but transmit the allele to half their sons.",
+          "B": "Gives the probability that any child (son or daughter) is affected, 1/2 x 1/2; the question already specifies a son.",
+          "D": "Treats the son as inheriting the grandfather's X directly; the mother passes either of her two X chromosomes with equal probability."
+        },
+        "pearl": "For an X-linked recessive trait, a carrier mother's sons each have a 1/2 risk, and an affected father passes the allele to all daughters and no sons.",
+        "highYield": [
+          "Daughters of an affected father are obligate carriers.",
+          "Sons of a carrier mother: 1/2 affected; daughters (with unaffected father): 1/2 carriers, none affected.",
+          "No male-to-male transmission for X-linked traits.",
+          "X-linked recessive traits are far more common in males because males are hemizygous."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Grandpa to Mom to half the boys",
+          "meaning": "An X-linked recessive allele from an affected grandfather passes through his daughter (an unaffected carrier) and then to about half of her sons."
+        }
+      },
+      "refs": [
+        "Genetics: sex-linked inheritance and pedigree probabilities"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-245",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "research-design",
+      "passageId": "mp-bb-033",
+      "topic": "Role of the dark-adapted condition as a control",
+      "difficulty": 2,
+      "tags": [
+        "cc-3a",
+        "research-design",
+        "controls",
+        "vision"
+      ],
+      "lead": "The dark-adapted measurements are most useful to the investigators' conclusion because they:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "show that rods and cones share the same transducin cascade"
+        },
+        {
+          "id": "B",
+          "text": "rule out group differences in optics, attention or task skill"
+        },
+        {
+          "id": "C",
+          "text": "demonstrate that L cones are the most numerous photoreceptors"
+        },
+        {
+          "id": "D",
+          "text": "establish the wavelength at which L cones absorb maximally"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "explanation": {
+        "summary": "Identify how a condition in which groups should not differ serves as an internal control in a study.",
+        "correct": "The conclusion is that L-cone loss selectively raises light-adapted, long-wavelength thresholds. A skeptic could argue that the second group simply had poorer eye optics, attention or ability to do the detection task. In the dark-adapted state, the same participants used the same procedure but detection depended on rods, and thresholds were identical. That rules out general group differences, so the elevated 600 nm light-adapted threshold can be attributed specifically to the missing L cones.",
+        "distractors": {
+          "A": "Threshold measurements cannot reveal molecular cascades; the shared cascade is background information from paragraph 2, not a result of the study.",
+          "C": "No photoreceptor counts were made, and dark-adapted thresholds reflect rods, so they say nothing about how many L cones there are.",
+          "D": "Dark-adapted detection is rod-mediated, so it cannot locate the L-cone peak; the 560 nm peak is given as background."
+        },
+        "pearl": "A condition in which groups are expected to perform the same is a built-in control that makes a selective deficit convincing.",
+        "highYield": [
+          "Selective deficits are more convincing when the same groups perform equally on a matched control task.",
+          "Within-subject comparisons across conditions control for stable individual differences.",
+          "A good control differs from the test condition in only the variable of interest (here, which photoreceptors detect the light).",
+          "Background facts in a passage are not results; questions about 'what the data show' must rely on measurements."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Same people, same task, no difference = clean control",
+          "meaning": "When two groups match under one condition, general explanations (optics, effort, skill) are ruled out, so a difference under another condition points to the specific variable."
+        }
+      },
+      "refs": [
+        "Research methods: controls, confounds and selective deficits"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-246",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "data-stats",
+      "passageId": "mp-bb-034",
+      "topic": "Multiplicative contributions to replication fidelity",
+      "difficulty": 3,
+      "tags": [
+        "cc-1b",
+        "dna-replication",
+        "proofreading",
+        "data-interpretation"
+      ],
+      "lead": "Which statement is best supported by the error rates in Table 1?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Proofreading contributes more to fidelity than mismatch repair does"
+        },
+        {
+          "id": "B",
+          "text": "Base selection contributes more to fidelity than proofreading does"
+        },
+        {
+          "id": "C",
+          "text": "Losing both functions raises error rate by the product of each loss"
+        },
+        {
+          "id": "D",
+          "text": "Losing both functions raises error rate by the sum of each loss"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "explanation": {
+        "summary": "Compare fold changes in error rate to decide whether two fidelity mechanisms act independently (multiplicatively).",
+        "correct": "Relative to WT (1 x 10^-7), E- is 100-fold less accurate (10^-5) and S- is 10-fold less accurate (10^-6). ES- is 1 x 10^-4, a 1000-fold increase, which equals 100 x 10. Independent sequential filters multiply: the fraction of errors escaping selection is multiplied by the fraction escaping proofreading. An additive model would predict only about 1.1 x 10^-5 (10^-5 + 10^-6), far below the observed 10^-4.",
+        "distractors": {
+          "A": "Mismatch repair was deliberately removed from the assay by using repair-deficient bacteria, so the data cannot compare it with proofreading.",
+          "B": "Reverses the data: losing proofreading raised errors 100-fold versus 10-fold for S-, and S- only weakens selectivity rather than abolishing it, so no such ranking follows.",
+          "D": "Adding the error rates (10^-5 + 10^-6 = 1.1 x 10^-5) badly underestimates ES-; the observed rate fits multiplication of fold changes."
+        },
+        "pearl": "When two error-correcting steps act in series and independently, their improvements in accuracy multiply.",
+        "highYield": [
+          "Base selection alone gives roughly 10^-4 to 10^-5 errors per nucleotide; proofreading adds roughly 100-fold.",
+          "Mismatch repair after replication adds another roughly 100- to 1000-fold; overall in vivo error rate is about 10^-9 to 10^-10.",
+          "Fold change = mutant rate / WT rate; compare exponents when values are powers of 10.",
+          "Independent effects multiply; an effect larger or smaller than the product suggests interaction."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Filters in series multiply",
+          "meaning": "Each fidelity step lets through only a fraction of errors; the fraction passing two independent steps is the product, so losing both raises errors by the product of the separate losses."
+        }
+      },
+      "refs": [
+        "DNA replication: fidelity, proofreading and mismatch repair"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-247",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "passageId": "mp-bb-034",
+      "topic": "Direction and chemistry of 3'->5' exonuclease proofreading",
+      "difficulty": 1,
+      "tags": [
+        "cc-1b",
+        "dna-replication",
+        "proofreading",
+        "nucleic-acids"
+      ],
+      "lead": "When the WT enzyme proofreads a mismatched primer terminus, the exonuclease:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "hydrolyzes the phosphodiester bond joining the 3'-terminal nucleotide to the primer"
+        },
+        {
+          "id": "B",
+          "text": "hydrolyzes the phosphodiester bond joining the 5'-terminal nucleotide to the primer"
+        },
+        {
+          "id": "C",
+          "text": "breaks the hydrogen bonds of the mispair and leaves the primer strand intact"
+        },
+        {
+          "id": "D",
+          "text": "removes the incorrect base by cleaving its N-glycosidic bond to deoxyribose"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1
+      ],
+      "explanation": {
+        "summary": "Know which end and which bond a proofreading 3'->5' exonuclease acts on.",
+        "correct": "DNA is synthesized 5'->3', so the newest (and possibly wrong) nucleotide is at the primer's 3' end. A 3'->5' exonuclease removes nucleotides from that 3' end by hydrolyzing the phosphodiester bond that links the terminal nucleotide to the rest of the strand, releasing a deoxynucleoside monophosphate. The polymerase then resumes synthesis from the corrected 3'-OH.",
+        "distractors": {
+          "B": "The 5' end of the primer is the oldest end; a 5'->3' activity removes RNA primers or damaged DNA ahead of the polymerase, not the newly added mismatch.",
+          "C": "Simply melting the base pair would not remove the wrong nucleotide, which stays covalently attached; proofreading requires cleaving the backbone.",
+          "D": "Cleaving the N-glycosidic bond is what DNA glycosylases do in base excision repair, leaving an abasic site; proofreading removes the whole nucleotide."
+        },
+        "pearl": "Polymerase builds 5'->3'; proofreading backs up 3'->5' and clips off the last nucleotide added.",
+        "highYield": [
+          "New nucleotides are added to the free 3'-OH of the growing strand.",
+          "3'->5' exonuclease = proofreading; 5'->3' exonuclease (e.g. bacterial Pol I) removes RNA primers.",
+          "Exonucleases cut from an end; endonucleases cut within a strand.",
+          "Phosphodiester hydrolysis by these enzymes uses divalent metal ions such as Mg2+."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Typing forward, backspacing backward",
+          "meaning": "Synthesis types new letters at the 3' end (5'->3'); proofreading is the backspace key, deleting the last letter typed by moving 3'->5'."
+        }
+      },
+      "refs": [
+        "DNA replication: polymerase activities and directionality"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-248",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-034",
+      "topic": "Metal-binding aspartate in nuclease catalysis",
+      "difficulty": 2,
+      "tags": [
+        "cc-1a",
+        "cc-1b",
+        "enzyme-mechanism",
+        "amino-acids"
+      ],
+      "lead": "The substitution in variant E- most likely eliminated exonuclease activity because it removed:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "a positively charged side chain that binds the phosphate backbone"
+        },
+        {
+          "id": "B",
+          "text": "a hydroxyl group that is phosphorylated to activate the enzyme"
+        },
+        {
+          "id": "C",
+          "text": "an aromatic ring that stacks against the mismatched base"
+        },
+        {
+          "id": "D",
+          "text": "a carboxylate side chain that binds the catalytic metal ions"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        2,
+        4
+      ],
+      "explanation": {
+        "summary": "Relate amino acid side-chain chemistry to a role in metal-dependent catalysis.",
+        "correct": "Paragraph 2 says the aspartate coordinates two Mg2+ ions. At physiological pH, aspartate's side chain is a negatively charged carboxylate that binds divalent cations. Those Mg2+ ions activate the attacking water and stabilize the developing negative charge on the phosphate during phosphodiester hydrolysis. Alanine has only a methyl group, so the metals are not held in place and removal of 3' nucleotides falls below 1% of WT (Table 1).",
+        "distractors": {
+          "A": "Aspartate is negatively charged, not positive; positively charged residues that contact phosphates are lysine and arginine.",
+          "B": "Aspartate has no hydroxyl group; phosphorylation sites are serine, threonine and tyrosine, and nothing suggests regulation by phosphorylation.",
+          "C": "Aspartate is not aromatic; aromatic stacking would come from residues such as phenylalanine, tyrosine or tryptophan."
+        },
+        "pearl": "Acidic residues (Asp, Glu) are the usual ligands for the Mg2+ ions that polymerases and nucleases use to make or break phosphodiester bonds.",
+        "highYield": [
+          "Asp and Glu carry negatively charged carboxylates at pH 7.4 (side-chain pKa about 4).",
+          "Lys, Arg (and sometimes His) are positively charged and often bind phosphate groups.",
+          "Polymerase and nuclease active sites typically use two Mg2+ ions held by carboxylates.",
+          "Alanine substitution removes a side chain beyond the beta carbon while keeping backbone structure, a standard way to test a residue's role."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Acids grab metals",
+          "meaning": "Negatively charged acidic side chains (Asp, Glu) are the classic ligands for positive metal ions such as Mg2+; replacing one with alanine frees the metal and kills catalysis."
+        }
+      },
+      "refs": [
+        "Amino acids: side-chain properties; enzyme catalysis with metal cofactors"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-249",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "research-design",
+      "passageId": "mp-bb-034",
+      "topic": "Isolating polymerase errors from cellular repair",
+      "difficulty": 2,
+      "tags": [
+        "cc-1b",
+        "research-design",
+        "mismatch-repair",
+        "dna-replication"
+      ],
+      "lead": "Why did the researchers introduce the gap-filled plasmids into bacteria lacking mismatch repair?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "To prevent the bacteria from replicating the plasmids before scoring"
+        },
+        {
+          "id": "B",
+          "text": "To keep cellular repair from correcting errors made by the polymerase"
+        },
+        {
+          "id": "C",
+          "text": "To make the fluorescent protein more sensitive to substitutions"
+        },
+        {
+          "id": "D",
+          "text": "To ensure that only the newly synthesized strand would be transcribed"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Recognize why a fidelity assay must remove a downstream correction system to measure the enzyme itself.",
+        "correct": "The goal is to measure errors made by each purified polymerase. In normal bacteria, mismatch repair recognizes mispairs in newly synthesized DNA and fixes many of them, which would hide much of the difference between enzymes. Using repair-deficient bacteria means a mispair left by the polymerase is fixed as a mutation when the plasmid replicates, so the fraction of nonfluorescent colonies reflects the polymerase's own error rate.",
+        "distractors": {
+          "A": "The plasmids must replicate to form colonies and to convert mispairs into heritable mutations; mismatch repair status does not stop plasmid replication.",
+          "C": "Repair status of the host cannot change how a protein responds to an amino acid substitution; the correction factor for inactivating sites handles that.",
+          "D": "Mismatch repair does not control which strand is transcribed; both strands are inherited, and replication segregates them into daughter plasmids."
+        },
+        "pearl": "To measure one enzyme's fidelity in a cell-based readout, remove the cell's own error-correcting systems.",
+        "highYield": [
+          "Mismatch repair corrects replication errors after synthesis and must identify the new strand (methylation-directed in E. coli).",
+          "Loss of mismatch repair causes a mutator phenotype (in humans, linked to Lynch syndrome).",
+          "A mispair becomes a fixed mutation after the next round of replication.",
+          "Good assay design isolates the variable of interest by removing other processes that change the readout."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Turn off the spell-checker to grade the typist",
+          "meaning": "Mismatch repair is the cell's spell-checker; switching it off lets the researchers count every mistake the polymerase (the typist) makes."
+        }
+      },
+      "refs": [
+        "DNA repair: mismatch repair; research design in mutation assays"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-250",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-034",
+      "topic": "Expected errors per product from an error rate",
+      "difficulty": 3,
+      "tags": [
+        "cc-1b",
+        "dna-replication",
+        "calculation"
+      ],
+      "lead": "If variant ES- filled a 400-nucleotide gap, about what percentage of products would contain at least one error (whether or not the error inactivates the protein)?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0.04%"
+        },
+        {
+          "id": "B",
+          "text": "0.4%"
+        },
+        {
+          "id": "C",
+          "text": "4%"
+        },
+        {
+          "id": "D",
+          "text": "40%"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Convert a per-nucleotide error rate into the expected fraction of products with an error.",
+        "correct": "ES- makes 1 x 10^-4 errors per nucleotide. Filling 400 nucleotides gives an expected 400 x 10^-4 = 4 x 10^-2 = 0.04 errors per product. When the expected number is small, almost no product carries two errors, so the fraction with at least one error is about equal to the expected number: 0.04, or about 4% (the exact value, 1 - e^-0.04, is about 3.9%).",
+        "distractors": {
+          "A": "Treats 0.04 as already being a percentage instead of a fraction; 0.04 must be multiplied by 100 to give 4%.",
+          "B": "Uses the error rate of E- (10^-5), giving 0.004 errors per product, instead of ES-.",
+          "D": "Multiplies by 4000 instead of 400, or confuses the 10^-4 exponent with 10^-3."
+        },
+        "pearl": "Expected errors per copy = error rate x length; when that number is small, it approximates the fraction of copies with an error.",
+        "highYield": [
+          "Errors per product = (errors per nucleotide) x (nucleotides copied).",
+          "For small expected values, P(at least one) is about equal to the expected number.",
+          "Convert a fraction to a percentage by multiplying by 100.",
+          "Only some errors inactivate a protein (silent or conservative changes may not), so the measured mutant fraction underestimates total errors."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Rate times length, then times 100",
+          "meaning": "Multiply the per-nucleotide error rate by the number of nucleotides to get errors per copy; multiply by 100 to express a small expected value as a percentage of copies with an error."
+        }
+      },
+      "refs": [
+        "DNA replication fidelity: error rates and mutation frequency"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-251",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "data-stats",
+      "passageId": "mp-bb-035",
+      "topic": "Humidity limits evaporative heat loss",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "thermoregulation",
+        "skin",
+        "data-interpretation"
+      ],
+      "lead": "Which conclusion about the HUMID trial is best supported by the passage?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sweat glands were inhibited by high humidity, reducing heat loss"
+        },
+        {
+          "id": "B",
+          "text": "Skin blood flow fell, so less heat was carried to the skin surface"
+        },
+        {
+          "id": "C",
+          "text": "Heart rate rose because plasma volume was lower than in DEHY"
+        },
+        {
+          "id": "D",
+          "text": "More sweat was produced, but less of it evaporated from the skin"
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        1,
+        3,
+        4
+      ],
+      "explanation": {
+        "summary": "Use table data and the physics of evaporation to explain why core temperature rose despite more sweating.",
+        "correct": "In HUMID, sweat rate (1.5 L/h) and skin blood flow (450%) were both higher than in DRY, yet core temperature reached 39.0 vs. 38.3 deg C. With air at 35 deg C, close to skin temperature, convection and radiation remove little or no heat, so evaporation is essentially the only effective route (paragraph 1). Humid air at 80% relative humidity has a small water vapor gradient from skin to air, so much of the sweat drips off instead of evaporating. Sweat removes heat only when it evaporates, so heat loss fell even though production rose.",
+        "distractors": {
+          "A": "Contradicted by Table 1: sweat rate was highest in HUMID (1.5 L/h), so the glands were not inhibited.",
+          "B": "Contradicted by Table 1: forearm skin blood flow was higher in HUMID (450%) than in DRY (400%).",
+          "C": "Plasma volume was not measured, and HUMID participants started well hydrated, whereas DEHY participants were fluid restricted; the higher heart rate reflects greater heat strain."
+        },
+        "pearl": "Sweat cools only by evaporating; high humidity shrinks the vapor gradient, so dripping sweat is wasted water.",
+        "highYield": [
+          "Evaporation removes about 2.4 kJ per gram of sweat; unevaporated sweat removes almost no heat.",
+          "When air temperature exceeds skin temperature, radiation and convection add heat; evaporation is the only escape route.",
+          "Humidity reduces the evaporation rate by reducing the skin-to-air water vapor pressure gradient.",
+          "Rising core temperature increases heart rate and cardiovascular strain during exercise."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "original",
+          "text": "Dripping is not cooling",
+          "meaning": "Only evaporated sweat carries heat away. In humid air, sweat runs off the skin unevaporated, so a higher sweat rate can coexist with a hotter core."
+        }
+      },
+      "refs": [
+        "Skin and thermoregulation: mechanisms of heat loss"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-252",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "passageId": "mp-bb-035",
+      "topic": "Sympathetic cholinergic innervation of sweat glands",
+      "difficulty": 1,
+      "tags": [
+        "cc-3a",
+        "cc-3b",
+        "autonomic-nervous-system",
+        "neurotransmitters"
+      ],
+      "lead": "The effect of atropine on sweating indicates that the postganglionic neurons innervating eccrine sweat glands release:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "acetylcholine, which acts on muscarinic receptors"
+        },
+        {
+          "id": "B",
+          "text": "norepinephrine, which acts on alpha-1 receptors"
+        },
+        {
+          "id": "C",
+          "text": "acetylcholine, which acts on nicotinic receptors"
+        },
+        {
+          "id": "D",
+          "text": "epinephrine, which acts on beta-2 receptors"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        2,
+        5
+      ],
+      "explanation": {
+        "summary": "Recall that eccrine sweat glands are an exception in the sympathetic system: their postganglionic fibers are cholinergic.",
+        "correct": "Atropine is a muscarinic antagonist (paragraph 5), and it abolished sweating at the treated site. So the transmitter driving the glands acts on muscarinic receptors, which means it is acetylcholine. Although sweat glands are controlled by the sympathetic division (paragraph 2), their postganglionic neurons are cholinergic, unlike most sympathetic postganglionic neurons, which release norepinephrine.",
+        "distractors": {
+          "B": "Applies the usual sympathetic rule (postganglionic norepinephrine); atropine does not block adrenergic receptors, so it could not abolish an adrenergic response.",
+          "C": "Nicotinic receptors are found at autonomic ganglia and the neuromuscular junction; atropine does not block them.",
+          "D": "Epinephrine is a hormone from the adrenal medulla, not the transmitter of these neurons, and atropine does not block beta-2 receptors."
+        },
+        "pearl": "Sweat glands are sympathetic in control but cholinergic (muscarinic) in chemistry.",
+        "highYield": [
+          "All preganglionic autonomic neurons release ACh onto nicotinic receptors.",
+          "Most sympathetic postganglionic neurons release norepinephrine; eccrine sweat glands are the main exception (ACh, muscarinic).",
+          "Atropine blocks muscarinic receptors: dry skin, dry mouth, tachycardia, dilated pupils.",
+          "The adrenal medulla acts like a sympathetic ganglion and releases mostly epinephrine into the blood."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Sweat is the sympathetic odd one out",
+          "meaning": "Eccrine sweat glands receive sympathetic nerves that release acetylcholine onto muscarinic receptors, so anticholinergic drugs such as atropine dry the skin."
+        }
+      },
+      "refs": [
+        "Autonomic nervous system: neurotransmitters and receptors"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-253",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-035",
+      "topic": "Dehydration, stroke volume and skin blood flow",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "cardiovascular",
+        "thermoregulation",
+        "blood-volume"
+      ],
+      "lead": "Which mechanism best explains the lower skin blood flow and higher heart rate in DEHY compared with DRY?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Dehydration raised plasma volume, increasing cardiac preload"
+        },
+        {
+          "id": "B",
+          "text": "Dehydration blocked muscarinic receptors on skin blood vessels"
+        },
+        {
+          "id": "C",
+          "text": "Lower plasma volume reduced stroke volume, triggering baroreflexes"
+        },
+        {
+          "id": "D",
+          "text": "Reduced core temperature decreased the drive for skin vasodilation"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        3,
+        4,
+        5
+      ],
+      "explanation": {
+        "summary": "Link loss of body water to reduced venous return, stroke volume and baroreflex-driven cardiovascular adjustments.",
+        "correct": "A 3% loss of body mass from fluid restriction reduces plasma volume. Less blood returns to the heart (lower preload), so stroke volume falls. To maintain cardiac output and blood pressure, the baroreflex raises heart rate (170 vs. 150 beats/min) and increases sympathetic vasoconstriction, which limits skin blood flow (280% vs. 400%) so that blood is preserved for muscle and the central circulation. Less skin flow means less heat delivered to the surface, contributing to the higher core temperature.",
+        "distractors": {
+          "A": "Reverses the effect of dehydration: losing water lowers plasma volume and preload, it does not raise them.",
+          "B": "Dehydration is not a receptor antagonist; the atropine experiment also showed that blocking muscarinic receptors does not prevent the rise in skin blood flow.",
+          "D": "Core temperature was higher in DEHY (38.9 deg C) than in DRY (38.3 deg C), so the drive for vasodilation was greater, not smaller."
+        },
+        "pearl": "In the dehydrated exerciser, blood pressure regulation wins over temperature regulation, so the skin gets less blood and the core gets hotter.",
+        "highYield": [
+          "Cardiac output = heart rate x stroke volume; lower stroke volume is compensated by higher heart rate.",
+          "Reduced blood volume lowers venous return and preload (Frank-Starling mechanism).",
+          "Baroreceptor unloading increases sympathetic outflow: tachycardia and vasoconstriction.",
+          "Dehydration reduces sweat rate and skin blood flow, raising core temperature during exercise."
+        ],
+        "mnemonic": {
+          "type": "story",
+          "source": "original",
+          "text": "Less water, less pressure, skin loses the vote",
+          "meaning": "With less plasma, venous return and stroke volume fall. The baroreflex speeds the heart and constricts skin vessels to protect blood pressure, so heat delivery to the skin drops."
+        }
+      },
+      "refs": [
+        "Cardiovascular physiology: cardiac output, preload and baroreceptor reflex"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-254",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-035",
+      "topic": "Evaporative heat loss calculation",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "thermoregulation",
+        "calculation",
+        "phase-change"
+      ],
+      "stem": "The latent heat of vaporization of sweat is about 2.4 kJ/g, and 1 L of sweat has a mass of about 1000 g.",
+      "lead": "If 1.0 L of sweat fully evaporated over one hour, the average rate of heat removal would be closest to:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "67 W"
+        },
+        {
+          "id": "B",
+          "text": "670 W"
+        },
+        {
+          "id": "C",
+          "text": "2400 W"
+        },
+        {
+          "id": "D",
+          "text": "6700 W"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        1
+      ],
+      "explanation": {
+        "summary": "Compute heat removed by evaporation and convert energy per hour into power.",
+        "correct": "Heat removed = mass x latent heat = 1000 g x 2.4 kJ/g = 2400 kJ = 2.4 x 10^6 J. One hour is 3600 s. Power = 2.4 x 10^6 J / 3.6 x 10^3 s = about 0.67 x 10^3 W, or about 670 W. This is why evaporating sweat can match the several hundred watts of heat produced during hard cycling, as long as the sweat actually evaporates.",
+        "distractors": {
+          "A": "Off by a factor of 10, typically from writing 2400 kJ as 2.4 x 10^5 J instead of 2.4 x 10^6 J.",
+          "C": "Treats 2400 kJ per hour as 2400 J per second; the energy must be converted to joules and divided by 3600 s.",
+          "D": "Off by a factor of 10 in the other direction, for example by dividing by 360 s instead of 3600 s."
+        },
+        "pearl": "Watts are joules per second: convert kJ to J and hours to seconds before dividing.",
+        "highYield": [
+          "Q = m x L for a phase change (no temperature change).",
+          "1 W = 1 J/s; 1 h = 3600 s.",
+          "Water's latent heat of vaporization is high (about 2.3 to 2.4 kJ/g at body temperature), making evaporation an efficient way to lose heat.",
+          "1 L of water or dilute sweat has a mass of about 1 kg."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Mass times L, then per second",
+          "meaning": "Find the heat with Q = mL, convert it to joules, then divide by the time in seconds to get watts."
+        }
+      },
+      "refs": [
+        "Thermodynamics: phase changes and latent heat; power"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-255",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "research-design",
+      "passageId": "mp-bb-035",
+      "topic": "Crossover design with randomized order",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "research-design",
+        "crossover-design"
+      ],
+      "lead": "What is the main advantage of having each cyclist complete all three trials in a randomly assigned order?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Each cyclist serves as their own control, and order effects are balanced"
+        },
+        {
+          "id": "B",
+          "text": "The sample size is effectively tripled, so no control condition is needed"
+        },
+        {
+          "id": "C",
+          "text": "Participants cannot know which trial they are in, making it double-blind"
+        },
+        {
+          "id": "D",
+          "text": "Heat acclimatization is guaranteed to be equal across all participants"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Identify the strengths of a within-subject (crossover) design with randomized order.",
+        "correct": "Because every cyclist does every trial, each serves as their own comparison, so stable differences in fitness, body size and sweating capacity cannot explain differences between conditions. Randomizing the order prevents a systematic order effect (for example, growing familiarity with the protocol or partial heat acclimatization across weeks) from always favoring the same condition; such effects are distributed across conditions rather than confounded with one.",
+        "distractors": {
+          "B": "Repeated measures on the same 10 people are not independent observations, and the comparisons still need a reference condition (DRY serves that role).",
+          "C": "Participants could easily tell humid air or thirst apart; random order does not create blinding, which concerns knowledge of the condition.",
+          "D": "Randomization spreads order effects; it does not guarantee equal acclimatization, which would depend on each person's heat exposure."
+        },
+        "pearl": "Within-subject designs control person-to-person variation; randomizing or counterbalancing order controls order effects.",
+        "highYield": [
+          "Crossover (within-subject) designs need fewer participants because each person serves as their own control.",
+          "Order effects (practice, fatigue, carryover) are controlled by randomizing or counterbalancing order.",
+          "Washout periods (here, one week) reduce carryover between conditions.",
+          "Blinding is a separate safeguard and is often impossible when conditions are obvious to participants."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Same people control who; shuffled order controls when",
+          "meaning": "Testing everyone in every condition removes individual differences; randomizing the sequence keeps time-related effects from piling onto one condition."
+        }
+      },
+      "refs": [
+        "Research methods: within-subject designs, order effects and randomization"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-256",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "data-stats",
+      "passageId": "mp-bb-036",
+      "topic": "Ordering pathway steps from knockout data",
+      "difficulty": 2,
+      "tags": [
+        "cc-2c",
+        "apoptosis",
+        "data-interpretation",
+        "signal-pathways"
+      ],
+      "lead": "Based on Table 1, where do Bcl-2 and Apaf-1 act relative to cytochrome c release in the response to etoposide?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Both act downstream of cytochrome c release"
+        },
+        {
+          "id": "B",
+          "text": "Bcl-2 acts upstream and Apaf-1 acts downstream of it"
+        },
+        {
+          "id": "C",
+          "text": "Apaf-1 acts upstream and Bcl-2 acts downstream of it"
+        },
+        {
+          "id": "D",
+          "text": "Both act upstream of cytochrome c release"
+        }
+      ],
+      "answer": "B",
+      "ref": [
+        2,
+        4
+      ],
+      "explanation": {
+        "summary": "Use whether an intermediate still appears in a perturbed cell to place a component upstream or downstream of it.",
+        "correct": "With etoposide, Bcl-2 overexpression kept cytosolic cytochrome c near baseline (1.2 vs. 6.0 in WT) and blocked death (12%), so Bcl-2 acts before the release step: it is upstream. In Apaf-1 knockout cells, cytochrome c still reached the cytosol (5.8) but few cells died (15%), so the block is after the release step: Apaf-1 is downstream. This matches paragraph 2, where cytochrome c binds Apaf-1.",
+        "distractors": {
+          "A": "Correct for Apaf-1 only; Bcl-2 overexpression prevented cytochrome c from appearing in the cytosol, which places it upstream.",
+          "C": "Reverses the two: Apaf-1 loss did not stop cytochrome c release (5.8), whereas Bcl-2 did (1.2).",
+          "D": "Correct for Bcl-2 only; if Apaf-1 acted upstream, its loss would have prevented the rise in cytosolic cytochrome c."
+        },
+        "pearl": "If an intermediate still accumulates when a component is missing, that component acts downstream of the intermediate; if the intermediate disappears, it acts upstream.",
+        "highYield": [
+          "Epistasis logic: a block upstream of a marker prevents the marker; a block downstream leaves the marker present but prevents the outcome.",
+          "Bcl-2 and Bcl-xL inhibit outer mitochondrial membrane permeabilization; Bax and Bak promote it.",
+          "Cytochrome c + Apaf-1 (+ dATP) form the apoptosome, which activates caspase-9.",
+          "Caspase-9 activates executioner caspases-3 and -7."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Marker present = block below; marker absent = block above",
+          "meaning": "When cytochrome c still reaches the cytosol, the missing component acts after it (Apaf-1). When cytochrome c stays in mitochondria, the component acts before it (Bcl-2)."
+        }
+      },
+      "refs": [
+        "Cell biology: apoptosis pathways; interpreting genetic pathway experiments"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-257",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-036",
+      "topic": "Mitochondrial amplification of Fas signaling",
+      "difficulty": 3,
+      "tags": [
+        "cc-2c",
+        "apoptosis",
+        "death-receptors",
+        "mitochondria"
+      ],
+      "lead": "Which finding best indicates that Fas-induced apoptosis in these cells depends partly on the mitochondrial pathway?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Knocking out caspase-8 abolished Fas-induced annexin V binding."
+        },
+        {
+          "id": "B",
+          "text": "Knocking out caspase-8 did not reduce etoposide-induced apoptosis."
+        },
+        {
+          "id": "C",
+          "text": "Etoposide raised cytosolic cytochrome c more than the Fas antibody did."
+        },
+        {
+          "id": "D",
+          "text": "Bcl-2 overexpression or Apaf-1 loss each roughly halved Fas killing."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        2,
+        4
+      ],
+      "explanation": {
+        "summary": "Identify which data show that a receptor-initiated death pathway is amplified through mitochondria.",
+        "correct": "If Fas killed only by caspase-8 activating caspase-3 directly, blocking the mitochondrial pathway would not matter. Instead, Fas-induced annexin V binding fell from 70% in WT to 35% with Bcl-2 overexpression (which also kept cytochrome c at 1.3) and to 32% in Apaf-1 knockout cells. Each manipulation of the mitochondrial pathway removed about half the response, so part of Fas-induced death runs through cytochrome c and Apaf-1, consistent with caspase-8 cleaving Bid (paragraph 2).",
+        "distractors": {
+          "A": "True, but it shows only that caspase-8 is required for Fas signaling; it does not show whether mitochondria contribute downstream of caspase-8.",
+          "B": "True, but it concerns the etoposide (intrinsic) pathway and shows that caspase-8 is not needed there; it says nothing about Fas.",
+          "C": "A larger cytochrome c rise after etoposide compares the strength of two treatments; it does not show that Fas-induced death needs the mitochondrial release."
+        },
+        "pearl": "Partial protection by blocking a branch means the branch amplifies, but is not the sole route of, the signal.",
+        "highYield": [
+          "Extrinsic pathway: death ligand (FasL, TNF) -> death receptor -> adaptor (FADD) -> caspase-8 -> caspase-3/7.",
+          "Caspase-8 cleaves Bid to tBid, which activates Bax/Bak and links the extrinsic pathway to mitochondria.",
+          "Cells in which Fas signaling needs mitochondrial amplification are protected by Bcl-2.",
+          "Complete loss of a response identifies a required component; partial loss identifies a contributing branch."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Bid is the bridge",
+          "meaning": "Caspase-8 cuts Bid, and truncated Bid crosses over to the mitochondria, adding cytochrome c-driven caspase activation to the death-receptor signal."
+        }
+      },
+      "refs": [
+        "Cell biology: extrinsic and intrinsic apoptosis and their crosstalk"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-258",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "passageId": "mp-bb-036",
+      "topic": "Phosphatidylserine asymmetry and annexin V",
+      "difficulty": 1,
+      "tags": [
+        "cc-2a",
+        "cc-2c",
+        "plasma-membrane",
+        "apoptosis"
+      ],
+      "lead": "In healthy cells, little annexin V binds to the cell surface because phosphatidylserine is:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "degraded by phospholipases as soon as it reaches the plasma membrane"
+        },
+        {
+          "id": "B",
+          "text": "confined to the mitochondrial inner membrane until apoptosis begins"
+        },
+        {
+          "id": "C",
+          "text": "kept on the cytosolic leaflet by ATP-dependent lipid translocases"
+        },
+        {
+          "id": "D",
+          "text": "covalently bound to cytochrome c on the outer face of the membrane"
+        }
+      ],
+      "answer": "C",
+      "ref": [
+        3
+      ],
+      "explanation": {
+        "summary": "Recall membrane lipid asymmetry and why phosphatidylserine exposure marks apoptotic cells.",
+        "correct": "The plasma membrane is asymmetric. ATP-dependent flippases continually move phosphatidylserine to the inner (cytosolic) leaflet, so very little faces the outside and annexin V has little to bind. During apoptosis, caspases inactivate the flippases and activate a scramblase, so phosphatidylserine appears on the outer leaflet, where annexin V binds it and where it also signals phagocytes to engulf the cell.",
+        "distractors": {
+          "A": "Phosphatidylserine is a stable, normal component of the plasma membrane; it is not destroyed on arrival.",
+          "B": "Phosphatidylserine is a plasma membrane phospholipid concentrated in the inner leaflet; it is not stored in the inner mitochondrial membrane.",
+          "D": "Cytochrome c is a soluble protein of the mitochondrial intermembrane space, not a plasma membrane anchor for phospholipids."
+        },
+        "pearl": "Phosphatidylserine on the outside of a cell is an 'eat me' signal; annexin V detects it.",
+        "highYield": [
+          "Flippases (ATP-dependent) move phospholipids to the cytosolic leaflet; floppases move them outward; scramblases mix leaflets without ATP.",
+          "Phosphatidylserine and phosphatidylethanolamine are enriched in the inner leaflet; phosphatidylcholine, sphingomyelin and glycolipids in the outer leaflet.",
+          "Spontaneous transverse flip-flop of phospholipids is very slow, so asymmetry is maintained by enzymes.",
+          "Apoptotic cells are removed by phagocytes without inflammation, unlike necrotic cells."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "original",
+          "text": "PS stays inside unless the cell is dying",
+          "meaning": "Healthy cells keep phosphatidylserine on the inner leaflet with ATP-driven flippases; exposed PS marks apoptosis and invites phagocytosis."
+        }
+      },
+      "refs": [
+        "Membranes: lipid asymmetry; apoptosis markers"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-259",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "passageId": "mp-bb-036",
+      "topic": "Mechanism of a peptide caspase inhibitor",
+      "difficulty": 2,
+      "tags": [
+        "cc-1a",
+        "cc-2c",
+        "enzyme-inhibition",
+        "apoptosis"
+      ],
+      "lead": "The peptide caspase inhibitor described in the passage most likely blocks caspases by:",
+      "choices": [
+        {
+          "id": "A",
+          "text": "mimicking a substrate and trapping the catalytic cysteine"
+        },
+        {
+          "id": "B",
+          "text": "competing with cytochrome c for binding to Apaf-1"
+        },
+        {
+          "id": "C",
+          "text": "preventing Bcl-2 family proteins from opening mitochondria"
+        },
+        {
+          "id": "D",
+          "text": "phosphorylating the zymogens so they cannot be cleaved"
+        }
+      ],
+      "answer": "A",
+      "ref": [
+        1,
+        4
+      ],
+      "explanation": {
+        "summary": "Connect protease specificity and catalytic residue to the design of a peptide inhibitor.",
+        "correct": "Caspases are cysteine proteases that cleave after aspartate (paragraph 1). A peptide inhibitor built around an aspartate-containing recognition sequence fits the active site like a substrate, and a reactive group on it modifies the catalytic cysteine, blocking the enzyme. Consistent with action at the caspases themselves, the inhibitor cut annexin V binding to 14% while cytochrome c still reached the cytosol (5.7), showing that steps upstream of caspase activation were intact.",
+        "distractors": {
+          "B": "The passage calls it an inhibitor of caspases, so it acts on the enzymes themselves; blocking cytochrome c binding to Apaf-1 would act on an adaptor and would spare caspase-8 and caspase-3 activated by other routes.",
+          "C": "Contradicted by the data: cytosolic cytochrome c remained elevated (5.7), so mitochondrial permeabilization still occurred.",
+          "D": "A peptide inhibitor is not a kinase, and caspase zymogens are activated by cleavage, not blocked through phosphorylation by an added peptide."
+        },
+        "pearl": "Protease inhibitors often copy the enzyme's preferred substrate sequence and then trap the catalytic residue.",
+        "highYield": [
+          "Caspase = cysteine-dependent aspartate-directed protease.",
+          "Caspases are synthesized as inactive zymogens and activated by proximity (initiators) or by cleavage (executioners).",
+          "Many peptide caspase inhibitors (such as fluoromethyl ketones) bind the active-site cysteine covalently and irreversibly, so adding substrate does not overcome them.",
+          "Blocking caspases can prevent apoptosis features even when cytochrome c has already been released."
+        ],
+        "mnemonic": {
+          "type": "acronym",
+          "source": "original",
+          "text": "CASP",
+          "meaning": [
+            "Cysteine in the active site",
+            "Aspartate is the residue it cuts after",
+            "Synthesized as an inactive zymogen",
+            "Programmed cell death protease"
+          ]
+        }
+      },
+      "refs": [
+        "Enzymes: proteases and inhibitor mechanisms; apoptosis"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-260",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "passageId": "mp-bb-036",
+      "topic": "Ruling out an upstream defect in knockout cells",
+      "difficulty": 3,
+      "tags": [
+        "cc-2c",
+        "apoptosis",
+        "experimental-logic"
+      ],
+      "lead": "Which observation best argues that the resistance of Apaf-1 knockout cells to etoposide is not due to a failure of etoposide to trigger upstream apoptotic signaling in these cells?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Apaf-1 knockout cells remained partly sensitive to the Fas antibody."
+        },
+        {
+          "id": "B",
+          "text": "Caspase-8 knockout cells died normally after etoposide treatment."
+        },
+        {
+          "id": "C",
+          "text": "Bcl-2 overexpression blocked etoposide-induced cytochrome c release."
+        },
+        {
+          "id": "D",
+          "text": "Cytochrome c reached the cytosol at near-WT levels after etoposide."
+        }
+      ],
+      "answer": "D",
+      "ref": [
+        2,
+        4
+      ],
+      "explanation": {
+        "summary": "Use an intermediate readout to show that signaling upstream of a knocked-out component is intact.",
+        "correct": "An alternative explanation for resistance is that Apaf-1 knockout cells failed to take up etoposide, repaired the DNA damage or failed to activate pro-apoptotic Bcl-2 family proteins. Each of those would prevent cytochrome c release. Instead, cytosolic cytochrome c rose to 5.8, nearly the WT value of 6.0. Upstream signaling therefore worked, and resistance must come from the missing step after cytochrome c release, which is Apaf-1.",
+        "distractors": {
+          "A": "Shows that the Fas pathway works partly without Apaf-1, but it tells nothing about whether etoposide initiated signaling in these cells.",
+          "B": "Concerns a different cell line; normal death of caspase-8 knockout cells says nothing about upstream signaling in Apaf-1 knockout cells.",
+          "C": "Concerns Bcl-2 overexpressing cells and places Bcl-2 upstream; it does not test whether etoposide triggered signaling in Apaf-1 knockout cells."
+        },
+        "pearl": "Measuring an intermediate in the same cells is the best way to show that the upstream part of a pathway is still working.",
+        "highYield": [
+          "Etoposide inhibits topoisomerase II, producing DNA double-strand breaks that trigger the intrinsic pathway (often via p53).",
+          "Cytochrome c release marks completion of mitochondrial outer membrane permeabilization.",
+          "To rule out an upstream defect, show that an upstream marker is normal in the same cells and treatment.",
+          "Apaf-1 loss blocks apoptosome formation and caspase-9 activation even when cytochrome c is released."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Check the signal at the step before the gap",
+          "meaning": "If the marker just upstream of the missing component is normal, the pathway reached that point, so the defect lies in the missing component, not earlier."
+        }
+      },
+      "refs": [
+        "Cell biology: intrinsic apoptosis; experimental controls in knockout studies"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-261",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "topic": "Cochlear tonotopy and high-frequency hearing loss",
+      "difficulty": 1,
+      "tags": [
+        "cc-3a",
+        "hearing",
+        "cochlea",
+        "sensory-systems"
+      ],
+      "stem": "A machinist exposed for many years to loud, high-pitched equipment noise is found to have lost many outer hair cells in one region of the cochlea. Hearing testing shows a loss confined to high frequencies.",
+      "lead": "Which region of the cochlea was most likely damaged, and why?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The base, because the basilar membrane there is narrow and stiff"
+        },
+        {
+          "id": "B",
+          "text": "The apex, because the basilar membrane there is narrow and stiff"
+        },
+        {
+          "id": "C",
+          "text": "The base, because the basilar membrane there is wide and flexible"
+        },
+        {
+          "id": "D",
+          "text": "The apex, because the basilar membrane there is wide and flexible"
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "summary": "Recall the tonotopic organization of the basilar membrane and how its mechanics determine where each frequency is detected.",
+        "correct": "The basilar membrane is narrow and stiff at the base of the cochlea (near the oval window) and becomes wider and more flexible toward the apex. Stiff, narrow regions vibrate best at high frequencies, so high-pitched sounds produce peak vibration near the base. Hair cells there are therefore the ones that encode high frequencies, and loud high-frequency noise damages them first, producing high-frequency hearing loss.",
+        "distractors": {
+          "B": "Puts the narrow, stiff part at the wrong end; the apex is wide and flexible and responds to low frequencies.",
+          "C": "Names the right location but the wrong mechanics; a wide, flexible membrane would resonate at low frequencies, not high.",
+          "D": "Correctly describes the apex but the apex encodes low frequencies, so damage there would cause low-frequency loss."
+        },
+        "pearl": "Base = high pitch (narrow and stiff); apex = low pitch (wide and floppy).",
+        "highYield": [
+          "Place theory: each frequency causes peak basilar membrane vibration at a characteristic location (tonotopy).",
+          "Inner hair cells send most auditory nerve signals; outer hair cells amplify basilar membrane motion.",
+          "Stereocilia deflection opens mechanically gated cation channels; endolymph is K+-rich, so K+ influx depolarizes the hair cell.",
+          "Noise-induced and age-related hearing loss usually affect high frequencies (base) first.",
+          "Pitch is also coded by firing timing at low frequencies; loudness by firing rate and number of fibers."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "original",
+          "text": "High notes hit the base first",
+          "meaning": "Sound waves enter at the base, where the narrow, stiff membrane responds to high frequencies; low frequencies travel on to the wide, flexible apex."
+        }
+      },
+      "refs": [
+        "Sensory systems: the ear, cochlea and auditory transduction"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-262",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "knowledge",
+      "topic": "Hepatic biotransformation and glucuronidation",
+      "difficulty": 2,
+      "tags": [
+        "cc-3b",
+        "liver",
+        "detoxification",
+        "bile"
+      ],
+      "stem": "A lipophilic drug is oxidized by hepatic cytochrome P450 enzymes, and the product is then conjugated to glucuronic acid. The conjugate is secreted into bile, and some of it enters the blood and is excreted in the urine.",
+      "lead": "What is the main effect of glucuronide conjugation on the drug?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It increases lipid solubility so the drug crosses membranes into bile"
+        },
+        {
+          "id": "B",
+          "text": "It allows the drug to be emulsified by bile salts in the duodenum"
+        },
+        {
+          "id": "C",
+          "text": "It increases water solubility so the drug is not readily reabsorbed"
+        },
+        {
+          "id": "D",
+          "text": "It converts the drug into a bile salt that aids fat digestion"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "summary": "Explain why the liver converts lipophilic compounds into polar conjugates before excretion.",
+        "correct": "Lipophilic compounds diffuse easily across membranes, so if filtered by the kidney or secreted into bile they are simply reabsorbed. Phase I reactions (such as P450 oxidation) add or expose polar groups, and phase II conjugation attaches a large, polar, negatively charged group such as glucuronate. The conjugate is much more water soluble and cannot readily diffuse back across the renal tubule or intestinal epithelium, so it is excreted in urine or bile (bilirubin is handled the same way).",
+        "distractors": {
+          "A": "Reverses the purpose: conjugation makes the drug more polar, and polar conjugates enter bile through transporters rather than by diffusing through membranes.",
+          "B": "Emulsification by bile salts helps digest dietary fats; it is not how drug conjugates are eliminated, and making a molecule more polar reduces any need for emulsification.",
+          "D": "Bile salts are made from cholesterol, conjugated with glycine or taurine; a glucuronidated drug does not become a bile salt or aid digestion."
+        },
+        "pearl": "The liver's detox strategy is to make fat-soluble molecules water soluble, so they can be excreted instead of reabsorbed.",
+        "highYield": [
+          "Phase I: oxidation, reduction, hydrolysis (often cytochrome P450) adds or exposes a polar handle.",
+          "Phase II: conjugation (glucuronate, sulfate, glutathione, acetyl groups) greatly increases water solubility.",
+          "Bilirubin is conjugated with glucuronic acid in the liver and secreted into bile.",
+          "Bile salts (from cholesterol) emulsify fats; most are reabsorbed in the ileum and recycled (enterohepatic circulation).",
+          "P450 activity can be induced or inhibited by other drugs, changing drug levels."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Make it soluble, make it leave",
+          "meaning": "Phase I and phase II reactions turn lipophilic molecules into polar conjugates that stay dissolved in urine or bile and cannot slip back into the body."
+        }
+      },
+      "refs": [
+        "Digestive system: liver functions, biotransformation and bile"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-263",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "topic": "Growth hormone, IGF-1 and negative feedback",
+      "difficulty": 2,
+      "tags": [
+        "cc-3a",
+        "endocrine",
+        "growth-hormone",
+        "negative-feedback"
+      ],
+      "stem": "Growth hormone (GH) from the anterior pituitary stimulates the liver to produce insulin-like growth factor 1 (IGF-1). IGF-1 mediates many of the growth-promoting effects of GH and inhibits GH secretion by negative feedback. A child has an inherited mutation that inactivates the GH receptor.",
+      "lead": "Which pattern of findings is most likely?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Low GH, low IGF-1 and short stature"
+        },
+        {
+          "id": "B",
+          "text": "High GH, low IGF-1 and short stature"
+        },
+        {
+          "id": "C",
+          "text": "High GH, high IGF-1 and tall stature"
+        },
+        {
+          "id": "D",
+          "text": "Low GH, high IGF-1 and tall stature"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "summary": "Predict hormone levels when a target-tissue receptor fails in a negative feedback loop.",
+        "correct": "Without functional GH receptors, the liver cannot respond to GH, so IGF-1 production is low. Low IGF-1 means poor growth (short stature). Because IGF-1 normally suppresses GH release (directly at the pituitary and by stimulating hypothalamic somatostatin), its absence removes negative feedback, and the pituitary secretes more GH. The result is high GH with low IGF-1: hormone resistance.",
+        "distractors": {
+          "A": "Describes GH deficiency (a pituitary problem), in which both GH and IGF-1 are low; here the pituitary is normal and loses feedback.",
+          "C": "Describes GH excess, such as a GH-secreting pituitary tumor in a child (gigantism); a nonfunctional receptor cannot raise IGF-1.",
+          "D": "Describes a primary IGF-1 excess with feedback suppression of GH; a GH receptor defect lowers IGF-1 instead."
+        },
+        "pearl": "Receptor resistance gives high hormone with low effect, because the missing downstream signal removes negative feedback.",
+        "highYield": [
+          "GHRH stimulates and somatostatin inhibits GH release from the anterior pituitary.",
+          "GH acts on the liver (and other tissues) to produce IGF-1, which promotes bone and cartilage growth.",
+          "GH also has direct metabolic effects: increases lipolysis and blood glucose (anti-insulin effect).",
+          "GH excess: gigantism before epiphyseal closure, acromegaly after.",
+          "Primary target-organ failure or receptor resistance raises the upstream hormone."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Deaf receptor, shouting gland",
+          "meaning": "When target cells cannot hear a hormone, the downstream product falls, feedback is lost and the gland secretes more hormone: high GH, low IGF-1."
+        }
+      },
+      "refs": [
+        "Endocrine system: anterior pituitary hormones and feedback regulation"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-264",
+      "step": "bb",
+      "system": "biology",
+      "discipline": "reasoning",
+      "topic": "Genetic drift after a population bottleneck",
+      "difficulty": 3,
+      "tags": [
+        "cc-1c",
+        "population-genetics",
+        "genetic-drift",
+        "evolution"
+      ],
+      "stem": "A population of island lizards was reduced to 25 individuals by a hurricane and has remained small since. Immediately after the hurricane, a selectively neutral allele at one locus had a frequency of 0.12 among the survivors.",
+      "lead": "Assuming no mutation, migration or selection, which statement about this allele is most accurate?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Its frequency will stay at 0.12 because the population is in Hardy-Weinberg equilibrium"
+        },
+        {
+          "id": "B",
+          "text": "It will certainly be lost, because drift eliminates any allele below 0.5"
+        },
+        {
+          "id": "C",
+          "text": "It will most likely rise in frequency, because bottlenecks favor rare alleles"
+        },
+        {
+          "id": "D",
+          "text": "Its probability of eventually becoming fixed by drift is about 0.12"
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "summary": "Apply the properties of genetic drift in a small population to a neutral allele's long-term fate.",
+        "correct": "In a small population, random sampling of gametes each generation makes allele frequencies wander unpredictably (genetic drift), and eventually each neutral allele is either lost or fixed. Because drift has no direction, a neutral allele's probability of eventual fixation equals its current frequency: about 0.12, with about 0.88 probability of loss. Over time, drift in a small population also lowers heterozygosity and genetic diversity.",
+        "distractors": {
+          "A": "Hardy-Weinberg equilibrium requires a very large population; with 25 individuals, drift changes allele frequencies, so the frequency will not stay fixed at 0.12.",
+          "B": "Loss is likely (about 0.88) but not certain; drift is random, and an allele below 0.5 can still drift to fixation.",
+          "C": "Bottlenecks do not favor rare alleles; drift is directionless, and rare alleles are in fact more likely to be lost than fixed."
+        },
+        "pearl": "Drift is random in direction but not in outcome odds: a neutral allele fixes with probability equal to its frequency.",
+        "highYield": [
+          "Genetic drift is random change in allele frequency, strongest in small populations.",
+          "Bottleneck: a sharp reduction in size that randomly changes allele frequencies and reduces diversity.",
+          "Founder effect: a new population started by a few individuals carries a nonrepresentative sample of alleles.",
+          "Fixation probability of a neutral allele = its current frequency.",
+          "Hardy-Weinberg assumptions: large population, random mating, no mutation, migration or selection."
+        ],
+        "mnemonic": {
+          "type": "rule",
+          "source": "original",
+          "text": "Frequency today = odds of fixation tomorrow",
+          "meaning": "Under pure drift, a neutral allele's chance of eventually reaching frequency 1 equals its present frequency, so an allele at 0.12 fixes about 12% of the time."
+        }
+      },
+      "refs": [
+        "Evolution: genetic drift, bottlenecks, founder effects and Hardy-Weinberg"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-265",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "knowledge",
+      "topic": "Complementary base pairing and base composition",
+      "difficulty": 1,
+      "tags": [
+        "cc-1b",
+        "nucleic-acids",
+        "base-pairing"
+      ],
+      "stem": "Analysis of double-stranded DNA from a newly described bacterium shows that 18% of its bases are guanine. The DNA has standard Watson-Crick base pairing.",
+      "lead": "What percentage of its bases are thymine?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "32%"
+        },
+        {
+          "id": "B",
+          "text": "18%"
+        },
+        {
+          "id": "C",
+          "text": "36%"
+        },
+        {
+          "id": "D",
+          "text": "64%"
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "summary": "Use complementary base pairing to deduce base composition of double-stranded DNA.",
+        "correct": "In double-stranded DNA, guanine pairs with cytosine and adenine pairs with thymine, so G = C and A = T. If G = 18%, then C = 18%, and G + C = 36%. The remaining 100% - 36% = 64% is A + T, split equally: T = 32% (and A = 32%).",
+        "distractors": {
+          "B": "Assumes thymine equals guanine; T pairs with A, not with G, so T matches A.",
+          "C": "Gives the G + C content (18% + 18%) rather than the thymine percentage.",
+          "D": "Gives the combined A + T content without dividing it between A and T."
+        },
+        "pearl": "In dsDNA, purines equal pyrimidines: A = T and G = C, so knowing one base fixes all four.",
+        "highYield": [
+          "Purines (A, G) have two rings; pyrimidines (C, T, U) have one ring.",
+          "A-T pairs form two hydrogen bonds; G-C pairs form three, so high G-C DNA has a higher melting temperature.",
+          "Nucleotide = nitrogenous base + pentose sugar + phosphate; nucleoside = base + sugar.",
+          "Strands are antiparallel and joined internally by 3'-5' phosphodiester bonds.",
+          "These ratios do not hold for single-stranded nucleic acids."
+        ],
+        "mnemonic": {
+          "type": "phrase",
+          "source": "classic",
+          "text": "Pure As Gold; CUT the Py",
+          "meaning": "Purines are A and G; pyrimidines are C, U and T. In double-stranded DNA each purine pairs with a pyrimidine, so A = T and G = C."
+        }
+      },
+      "refs": [
+        "Nucleic acids: nucleotide structure, base pairing and Chargaff's rules"
+      ],
+      "status": "draft-ai"
+    },
+    {
+      "id": "mc-bb-266",
+      "step": "bb",
+      "system": "biochemistry",
+      "discipline": "reasoning",
+      "topic": "ATP synthase inhibitor versus uncoupler",
+      "difficulty": 3,
+      "tags": [
+        "cc-1d",
+        "electron-transport-chain",
+        "oxidative-phosphorylation",
+        "uncouplers"
+      ],
+      "stem": "Isolated mitochondria are suspended in buffer with succinate, ADP and phosphate, and their oxygen consumption is monitored. Oligomycin, which blocks proton flow through the Fo portion of ATP synthase, is added. A few minutes later, the protonophore FCCP, an uncoupler, is added.",
+      "lead": "Compared with the rate just after oligomycin, what happens after FCCP is added?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "O2 consumption falls further, and ATP synthesis resumes"
+        },
+        {
+          "id": "B",
+          "text": "O2 consumption rises, and ATP synthesis remains low"
+        },
+        {
+          "id": "C",
+          "text": "O2 consumption rises, and ATP synthesis returns to normal"
+        },
+        {
+          "id": "D",
+          "text": "O2 consumption is unchanged, and ATP synthesis remains low"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "summary": "Distinguish the effects of an ATP synthase inhibitor and an uncoupler on respiration and ATP synthesis.",
+        "correct": "With oligomycin, protons cannot re-enter the matrix through ATP synthase. The proton gradient builds until pumping by the electron transport chain becomes thermodynamically difficult, so electron flow and O2 consumption fall (respiratory control) and ATP synthesis stops. FCCP carries protons across the inner membrane, dissipating the gradient; the chain then runs rapidly, so O2 consumption rises (often above the original rate). ATP synthesis remains low, because ATP synthase is still blocked and the gradient is being collapsed.",
+        "distractors": {
+          "A": "Reverses the uncoupler's effect: dissipating the gradient relieves back-pressure on the pumps, so electron flow and O2 use increase.",
+          "C": "Gets O2 consumption right but forgets that oligomycin still blocks ATP synthase and that the uncoupler removes the gradient ATP synthase needs.",
+          "D": "Assumes electron flow is independent of the proton gradient; in coupled mitochondria, the gradient's size controls the respiration rate."
+        },
+        "pearl": "Inhibitors of ATP synthase slow respiration in coupled mitochondria; uncouplers speed respiration while abolishing ATP synthesis, releasing energy as heat.",
+        "highYield": [
+          "Complex IV inhibitors (cyanide, CO, azide) stop electron flow and O2 consumption.",
+          "Oligomycin blocks ATP synthase (Fo); in coupled mitochondria respiration falls too.",
+          "Uncouplers (protonophores such as 2,4-dinitrophenol; physiological UCP1 in brown fat) increase O2 use and heat, decrease ATP.",
+          "Succinate donates electrons at complex II (via FADH2), bypassing complex I.",
+          "Respiratory control: the rate of electron transport depends on ADP availability and proton gradient size."
+        ],
+        "mnemonic": {
+          "type": "image",
+          "source": "original",
+          "text": "Dam closed, then a hole in the dam",
+          "meaning": "Oligomycin closes the turbine (ATP synthase), so water (protons) backs up and pumping slows. An uncoupler drills a hole: water rushes through, pumps run fast, but the turbine still makes no power (ATP)."
+        }
+      },
+      "refs": [
+        "Metabolism: oxidative phosphorylation, inhibitors and uncouplers"
+      ],
+      "status": "draft-ai"
+    }
+  ]
+}

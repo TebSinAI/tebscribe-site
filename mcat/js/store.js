@@ -14,7 +14,9 @@
  *       tbm:active    id of the test in progress                  tbm:cars    CARS daily streak + trainer options
  *       tbm:settings  { theme }
  * SPACED REVIEW  missed questions and "Not yet" cards come back after 1, 3, 7, 14, 30 days; three correct recalls on
- *   separate days = learned (it leaves the queue). A miss starts again at 1 day.
+ *   separate days = learned. Learned items stay on the 14- and 30-day maintenance reviews (then every 30 days).
+ *   A miss starts again at 1 day. Only the first grade of a day moves an item: a miss and a correct answer on the
+ *   same day keep it due tomorrow.
  */
 (function (root) {
   "use strict";
@@ -50,12 +52,16 @@
   function paceSec(sec) { var S = SECTIONS[sec] || SECTIONS.cp; return (S.min * 60) / S.q; }
   function dayNum(ts) { var d = new Date(ts); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000); }
   function dateStr(ts) { var d = new Date(ts); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function dayOfStr(ds) { var p = ds.split("-").map(Number); return dayNum(new Date(p[0], p[1] - 1, p[2], 12).getTime()); }
+  function dayStart(day) { var d = new Date(day * 86400000); return new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12).getTime(); }
   function hash(str) { var h = 2166136261; for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
 
   // Next state of a spaced-review item after a recall. Pure (exported for tests).
   function srsNext(item, correct, day) {
     var it = isObj(item) ? clone(item) : { box: -1, streak: 0, lastOk: null, n: 0, learned: false };
     it.n = (it.n || 0) + 1;
+    // Already graded today: a correct answer after a miss (or a second correct answer) the same day changes nothing.
+    if (correct && (it.lastMiss === day || it.lastOk === day)) return it;
     if (!correct) { it.box = 0; it.streak = 0; it.due = day + SRS_DAYS[0]; it.learned = false; it.lastMiss = day; return it; }
     if (it.lastOk !== day) { it.streak = (it.streak || 0) + 1; it.lastOk = day; }
     it.box = Math.min((typeof it.box === "number" ? it.box : -1) + 1, SRS_DAYS.length - 1);
@@ -145,8 +151,16 @@
     }
 
     /* ---------- progress ---------- */
-    function qp() { return get("qp", {}) || {}; }
-    function srsAll() { return get("srs", {}) || {}; }
+    // Readers fall back to defaults when saved data has the wrong shape (an old or hand-edited backup), so a bad
+    // value never breaks a screen.
+    function objMap(k) {
+      var v = get(k, {});
+      if (!isObj(v)) return {};
+      Object.keys(v).forEach(function (id) { if (!isObj(v[id])) delete v[id]; });
+      return v;
+    }
+    function qp() { return objMap("qp"); }
+    function srsAll() { return objMap("srs"); }
     function today() { return dayNum(now()); }
     function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
@@ -159,7 +173,7 @@
     function srsGet(key) { return srsAll()[key] || null; }
     function dueKeys(prefix) {
       var d = today(), all = srsAll();
-      return Object.keys(all).filter(function (k) { var it = all[k]; return (!prefix || k.indexOf(prefix) === 0) && it && !it.learned && typeof it.due === "number" && it.due <= d; });
+      return Object.keys(all).filter(function (k) { var it = all[k]; return (!prefix || k.indexOf(prefix) === 0) && isObj(it) && typeof it.due === "number" && it.due <= d; });
     }
     function dueCount() { return dueKeys().length; }
     function dueQids() { return dueKeys("q:").map(function (k) { return k.slice(2); }); }
@@ -169,12 +183,11 @@
       var q = Q[qid]; if (!q) return null;
       var ok = sel != null && sel === q.answer;
       var all = qp(), r = all[qid] || { a: 0, c: 0, ms: 0 };
-      r.a++; if (ok) r.c++; r.last = ok ? 1 : 0; r.t = now(); r.ms = (r.ms || 0) + Math.max(0, Math.round(ms || 0));
+      r.a++; if (ok) r.c++; if (sel == null) r.b = (r.b || 0) + 1; r.last = ok ? 1 : 0; r.t = now(); r.ms = (r.ms || 0) + Math.max(0, Math.round(ms || 0));
       all[qid] = r; set("qp", all);
       var key = "q:" + qid, have = srsGet(key);
       if (!ok || have) srsGrade(key, ok);
-      var agg = get("agg", {}) || {};
-      agg.pace = agg.pace || {}; agg.traps = agg.traps || {}; agg.qtypes = agg.qtypes || {};
+      var agg = aggObj();
       var pc = agg.pace[q.step] = agg.pace[q.step] || { n: 0, ms: 0 };
       if (ms > 0) { pc.n++; pc.ms += Math.round(ms); }
       var ex = q.explanation || {};
@@ -191,9 +204,16 @@
       all[qid] = r; set("qp", all);
     }
     function progress() { return qp(); }
-    function agg() { return get("agg", {}) || {}; }
+    function aggObj() {
+      var a = get("agg", {});
+      if (!isObj(a)) a = {};
+      ["pace", "traps", "qtypes"].forEach(function (k) { if (!isObj(a[k])) a[k] = {}; });
+      if (a.read != null && !isObj(a.read)) delete a.read;
+      return a;
+    }
+    function agg() { return aggObj(); }
     function addReading(ms) {
-      var a = agg(); a.read = a.read || { n: 0, ms: 0 }; a.read.n++; a.read.ms += Math.max(0, Math.round(ms || 0)); set("agg", a);
+      var a = aggObj(); a.read = a.read || { n: 0, ms: 0 }; a.read.n++; a.read.ms += Math.max(0, Math.round(ms || 0)); set("agg", a);
     }
 
     function passageSeen(pid, prog) { prog = prog || qp(); return (PQ[pid] || []).some(function (id) { return prog[id] && prog[id].a > 0; }); }
@@ -256,6 +276,13 @@
         if (!best) break;
         var t = chosen[best.ci]; chosen[best.ci] = rest[best.ri]; rest[best.ri] = t;
       }
+      var units0 = shuffle(chosen).map(function (p) { return { pid: p.id, qids: PQ[p.id].slice() }; });
+      // Full CARS: the real section is 53 questions in 90 minutes. Passages here have 6 questions, so 9 of them make 54;
+      // drop the last question of randomly chosen passages (one each, keeping at least 5) down to 53.
+      if (sec === "cars" && !o.half) {
+        var extra = units0.reduce(function (n, u) { return n + u.qids.length; }, 0) - S.q;
+        shuffle(units0.filter(function (u) { return u.qids.length > 5; })).slice(0, Math.max(0, extra)).forEach(function (u) { u.qids.pop(); });
+      }
       var ds = [];
       if (nD) {
         // Discretes fill the section up to the real total (59; half length about 30), at most 15 (half: 8), at least 5
@@ -265,7 +292,7 @@
         var want = Math.max(o.half ? 3 : 5, Math.min(nD, targetTotal - total()));
         ds = preferUnseen(questions(function (q) { return q.step === sec && !q.passageId && !excl[q.id]; }), function (q) { return prog[q.id] && prog[q.id].a > 0; }).slice(0, want);
       }
-      var units = interleave(shuffle(chosen).map(function (p) { return { pid: p.id, qids: PQ[p.id].slice() }; }), ds.map(function (q) { return { qid: q.id }; }));
+      var units = interleave(units0, ds.map(function (q) { return { qid: q.id }; }));
       var qids = unitQids(units);
       var realCount = o.half ? null : S.q;
       var timeSec = (!o.half && qids.length === S.q) ? S.min * 60 : Math.round((qids.length * paceSec(sec)) / 60) * 60;
@@ -325,7 +352,8 @@
 
     /* ---------- sessions ---------- */
     function newId() { return "s" + now().toString(36) + Math.floor(random() * 1e6).toString(36); }
-    function index() { return get("sessions", []) || []; }
+    function index() { var v = get("sessions", []); return Array.isArray(v) ? v.filter(function (x) { return isObj(x) && typeof x.id === "string"; }) : []; }
+    function validSession(s) { return isObj(s) && typeof s.id === "string" && Array.isArray(s.sections) && s.sections.every(function (x) { return isObj(x) && Array.isArray(x.qids); }); }
     function summary(s) {
       return { id: s.id, mode: s.mode, title: s.title, created: s.created, finished: s.finished || null, status: s.status, timed: !!s.timed,
         tutor: !!s.tutor, total: s.results ? s.results.total : s.sections.reduce(function (n, x) { return n + x.qids.length; }, 0),
@@ -355,13 +383,25 @@
         }),
         answers: {}, marks: {}, trainer: spec.trainer || null
       };
+      // Retests start with the saved flags so that un-flagging there clears them (finishSession, opts.syncFlags).
+      if (s.opts.syncFlags) {
+        var prog = qp();
+        secs.forEach(function (x) { x.qids.forEach(function (id) { if (prog[id] && prog[id].f === 1) s.answers[id] = { flag: 1 }; }); });
+      }
       set("s:" + s.id, s); writeIndex(s); set("active", s.id);
       return { ok: true, session: s };
     }
-    function getSession(id) { return id ? get("s:" + id, null) : null; }
+    function getSession(id) {
+      if (!id) return null;
+      var s = get("s:" + id, null);
+      if (!validSession(s)) return null;
+      if (!isObj(s.answers)) s.answers = {};
+      if (!isObj(s.marks)) s.marks = {};
+      return s;
+    }
     function saveSession(s) { if (!s || !s.id) return false; var ok = set("s:" + s.id, s); if (ok) writeIndex(s); return ok; }
     function listSessions() { return index(); }
-    function activeId() { var id = get("active", null); var s = id && getSession(id); return s && s.status === "active" ? id : null; }
+    function activeId() { var id = get("active", null); if (typeof id !== "string") return null; var s = id && getSession(id); return s && s.status === "active" ? id : null; }
     function deleteSession(id) { del("s:" + id); set("sessions", index().filter(function (x) { return x.id !== id; })); if (get("active", null) === id) del("active"); }
     function abandonSession(id) { var s = getSession(id); if (!s) return; deleteSession(id); }
 
@@ -409,6 +449,7 @@
           var a = s.answers[qid] = s.answers[qid] || {};
           if (!a.recorded) { recordAnswer(qid, a.sel == null ? null : a.sel, a.ms || 0); a.recorded = 1; }
           if (a.flag) setQuestionFlag(qid, true);
+          else if (s.opts && s.opts.syncFlags) { var pr = qp()[qid]; if (pr && pr.f === 1) setQuestionFlag(qid, false); }
         });
         if (x.status !== "done") x.status = "done";
       });
@@ -423,23 +464,30 @@
 
     /* ---------- statistics (all practice so far) ---------- */
     function stats() {
-      var prog = qp(), out = { attempts: 0, correct: 0, unique: 0, bySection: {}, bySubject: {}, bySkill: {}, byTopic: {} };
+      var prog = qp(), out = { attempts: 0, correct: 0, unique: 0, blank: 0, bySection: {}, bySubject: {}, bySkill: {}, byTopic: {} };
       var bump = function (map, k, r) { if (!k) return; var x = map[k] = map[k] || { n: 0, c: 0 }; x.n += r.a; x.c += r.c; };
       Object.keys(prog).forEach(function (id) {
         var r = prog[id], q = Q[id]; if (!r || !r.a) return;
-        out.attempts += r.a; out.correct += r.c; out.unique++;
+        out.attempts += r.a; out.correct += r.c; out.unique++; out.blank += r.b || 0;
         if (!q) return;
         bump(out.bySection, q.step, r); bump(out.bySubject, q.system, r); bump(out.bySkill, q.discipline, r); bump(out.byTopic, q.topic, r);
       });
-      var a = agg();
-      out.traps = a.traps || {}; out.qtypes = a.qtypes || {}; out.pace = a.pace || {}; out.read = a.read || null;
+      var a = aggObj();
+      out.traps = a.traps; out.pace = a.pace; out.read = a.read || null;
+      // saved as {a attempts, c correct}; tables read {n, c} (older saves may hold either)
+      out.qtypes = {};
+      Object.keys(a.qtypes).forEach(function (k) {
+        var t = a.qtypes[k]; if (!isObj(t)) return;
+        var n = Number(t.a != null ? t.a : t.n) || 0;
+        if (n > 0) out.qtypes[k] = { n: n, c: Math.min(n, Number(t.c) || 0), a: n };
+      });
       out.due = dueCount();
       var srs = srsAll(); out.learned = Object.keys(srs).filter(function (k) { return srs[k].learned; }).length;
       return out;
     }
 
     /* ---------- CARS daily passage + trainer options ---------- */
-    function carsState() { return get("cars", {}) || {}; }
+    function carsState() { var c = get("cars", {}); if (!isObj(c)) c = {}; if (!isObj(c.days)) delete c.days; return c; }
     function carsDailyPid(ts) {
       var ps = passages("cars").filter(function (p) { return (PQ[p.id] || []).length; }).map(function (p) { return p.id; }).sort();
       if (!ps.length) return null;
@@ -452,13 +500,24 @@
     }
     function carsBest() { return carsState().best || 0; }
     function carsDailyDone(ts) { var c = carsState(); return !!(c.days && c.days[dateStr(ts == null ? now() : ts)]); }
-    function markCarsDaily(sid) {
-      var c = carsState(), d = today(), ds = dateStr(now());
+    // ds: the date ("YYYY-MM-DD") the daily passage was started on (session opts.dailyDate), so a passage started before
+    // midnight and finished after it counts for the day it belongs to. Defaults to today.
+    function markCarsDaily(sid, ds) {
+      var c = carsState(), d;
+      ds = typeof ds === "string" && /^\d{4}-\d{2}-\d{2}$/.test(ds) ? ds : dateStr(now());
+      d = dayOfStr(ds);
       c.days = c.days || {};
       if (c.days[ds]) return c.streak || 1;
-      c.streak = c.lastDay === d - 1 ? (c.streak || 0) + 1 : (c.lastDay === d ? (c.streak || 1) : 1);
-      c.lastDay = d; c.best = Math.max(c.best || 0, c.streak);
       c.days[ds] = sid || 1;
+      if (typeof c.lastDay === "number" && d < c.lastDay) {
+        // a late finish of an earlier day: it can only join up a run that ends on lastDay
+        var run = 0; for (var x = c.lastDay; c.days[dateStr(dayStart(x))]; x--) run++;
+        c.streak = Math.max(c.streak || 0, run);
+      } else {
+        c.streak = c.lastDay === d - 1 ? (c.streak || 0) + 1 : (c.lastDay === d ? (c.streak || 1) : 1);
+        c.lastDay = d;
+      }
+      c.best = Math.max(c.best || 0, c.streak);
       var keys = Object.keys(c.days).sort(); if (keys.length > 400) keys.slice(0, keys.length - 400).forEach(function (k) { delete c.days[k]; });
       set("cars", c);
       return c.streak;
@@ -474,7 +533,7 @@
     function cardState(qid) { return srsGet("c:" + qid); }
 
     /* ---------- settings, backup ---------- */
-    function settings() { return Object.assign({ theme: "auto" }, get("settings", {}) || {}); }
+    function settings() { var v = get("settings", {}); return Object.assign({ theme: "auto" }, isObj(v) ? v : {}); }
     function saveSettings(o) { var s = Object.assign(settings(), o || {}); set("settings", s); return s; }
     function exportAll() {
       var data = {};
@@ -486,10 +545,22 @@
       if (!isObj(doc) || doc.app !== "tbm" || !isObj(doc.data)) return { ok: false, error: "That file is not an MCAT practice backup." };
       var keys = Object.keys(doc.data).filter(function (k) { return /^tbm:[A-Za-z0-9:_-]{1,80}$/.test(k); });
       if (!keys.length) return { ok: false, error: "The backup is empty." };
+      var bad = keys.filter(function (k) { return !validKey(k.slice(PREFIX.length), doc.data[k]); });
+      if (bad.length) return { ok: false, error: "That backup file is damaged (" + bad.slice(0, 3).join(", ") + (bad.length > 3 ? "…" : "") + "). Nothing was changed." };
       allKeys().forEach(function (k) { try { storage.removeItem(k); } catch (e) {} });
       var n = 0;
       keys.forEach(function (k) { try { storage.setItem(k, JSON.stringify(doc.data[k])); n++; } catch (e) {} });
       return { ok: true, keys: n };
+    }
+    // Shapes of the known keys; a backup with any of them wrong is refused as a whole.
+    function validKey(k, v) {
+      if (k === "qp" || k === "srs") return isObj(v) && Object.keys(v).every(function (id) { return isObj(v[id]); });
+      if (k === "agg") return isObj(v) && ["pace", "traps", "qtypes", "read"].every(function (x) { return v[x] == null || isObj(v[x]); });
+      if (k === "sessions") return Array.isArray(v) && v.every(function (x) { return isObj(x) && typeof x.id === "string"; });
+      if (k === "active") return v === null || typeof v === "string";
+      if (k === "cars" || k === "settings") return isObj(v);
+      if (k.indexOf("s:") === 0) return validSession(v);
+      return true;
     }
     function resetAll() { allKeys().forEach(function (k) { try { storage.removeItem(k); } catch (e) {} }); }
 
@@ -511,7 +582,7 @@
     return api;
   }
 
-  var pure = { create: create, srsNext: srsNext, dayNum: dayNum, dateStr: dateStr, hash: hash, SECTIONS: SECTIONS, ORDER: ORDER, SRS_DAYS: SRS_DAYS, BREAKS: BREAKS };
+  var pure = { create: create, srsNext: srsNext, dayNum: dayNum, dateStr: dateStr, dayOfStr: dayOfStr, hash: hash, SECTIONS: SECTIONS, ORDER: ORDER, SRS_DAYS: SRS_DAYS, BREAKS: BREAKS };
   if (typeof module !== "undefined" && module && module.exports) module.exports = pure;
   if (root && root.document) {
     var T = (root.TBM = root.TBM || {});

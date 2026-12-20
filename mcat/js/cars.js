@@ -36,7 +36,7 @@
         h("p.tbm-small", null, TIPS[k] || ""));
     })));
     var qt = stats.qtypes || {}, qk = Object.keys(qt);
-    if (qk.length) box.appendChild(T.vx.statTable("CARS accuracy by question type, weakest first", T.vx.mapRows(qt), { col: "Question type" }));
+    if (qk.length) box.appendChild(T.vx.statTable("CARS accuracy by question type, weakest first", T.vx.mapRows(qt, T.vx.cap), { col: "Question type" }));
     box.appendChild(h("details", null, h("summary", null, "All trap types and how to beat them"),
       h("dl.tbm-dl", null, Object.keys(TIPS).map(function (k) { return [h("dt", null, TRAP_LABEL(k)), h("dd", null, TIPS[k])]; }))));
     return box;
@@ -49,7 +49,7 @@
       if (!ok) return;
       var o = st.carsOpts();
       T.vx.start({ mode: "cars", title: daily ? "CARS daily passage" : "CARS trainer passage", timed: false, tutor: false, size: qids.length, phase: "reading",
-        opts: { daily: !!daily, gate: o.gate, predict: o.predict, budget: o.budget }, trainer: { readMs: 0, answerMs: 0 },
+        opts: { daily: !!daily, dailyDate: daily ? st.dateStr() : null, gate: o.gate, predict: o.predict, budget: o.budget }, trainer: { readMs: 0, answerMs: 0 },
         sections: [{ sec: "cars", name: "CARS trainer", units: [{ pid: pid, qids: qids }], qids: qids, timeSec: 600 }] }, ctx);
     });
   }
@@ -62,9 +62,19 @@
       var main = h("div.tbm-stack");
       r.appendChild(main);
       ctx.loading(main);
+      // Left open past midnight, the page would offer yesterday's passage: re-check the date when the tab comes back.
+      var shownDate = S().dateStr(), doc = root.document;
+      function recheck() {
+        if (doc.visibilityState === "hidden" || !ctx.isCurrent() || S().dateStr() === shownDate) return;
+        ctx.go("/cars", { replace: true });
+      }
+      doc.addEventListener("visibilitychange", recheck);
+      root.addEventListener("focus", recheck);
+      function off() { doc.removeEventListener("visibilitychange", recheck); root.removeEventListener("focus", recheck); }
       return S().ensure(["cars"]).then(function () {
-        if (!ctx.isCurrent()) return;
+        if (!ctx.isCurrent()) return off;
         ui.clear(main);
+        shownDate = S().dateStr();
         var st = S(), pid = st.carsDailyPid(), done = st.carsDailyDone(), streak = st.carsStreak(), best = st.carsBest();
         var o = st.carsOpts();
         var grid = h("div.tbm-grid2");
@@ -75,7 +85,10 @@
           dp ? h("p", null, (dp.subject === "cars-humanities" ? "Humanities" : "Social sciences") + " · " + st.passageQids(pid).length + " questions · target about 10 minutes (3–4 reading).") : h("p.tbm-muted", null, "No CARS passages in the bank yet."),
           done ? h("p.tbm-ok", null, "Done today ✓. Come back tomorrow to keep your streak.") : h("p", null, "Everyone gets the same passage today. Do it to keep your streak."),
           h("div.tbm-row", null,
-            dp ? h("button.tbm-btn.tbm-btn--primary", { type: "button", onclick: function () { startTrainer(ctx, pid, true); } }, done ? "Do it again" : "Start today's passage") : null,
+            dp ? h("button.tbm-btn.tbm-btn--primary", { type: "button", onclick: function () {
+              if (st.dateStr() !== shownDate || st.carsDailyPid() !== pid) { ui.toast("It is a new day: here is today's passage."); ctx.go("/cars", { replace: true }); return; }
+              startTrainer(ctx, pid, true);
+            } }, done ? "Do it again" : "Start today's passage") : null,
             h("button.tbm-btn.tbm-btn--secondary", { type: "button", onclick: function () {
               var all = st.passages("cars").filter(function (x) { return st.passageQids(x.id).length; });
               var fresh = all.filter(function (x) { return !st.passageSeen(x.id) && x.id !== pid; });
@@ -100,18 +113,20 @@
         main.appendChild(h("section.tbm-card", null, h("h2.tbm-h2", null, "Full CARS practice"),
           h("p", null, "Ready for stamina? A full CARS section is 9 passages and 53 questions in 90 minutes; a half section is 5 passages in about 50 minutes."),
           h("div.tbm-row", null, h("a.tbm-btn.tbm-btn--secondary", { href: "#/section?s=cars&len=half" }, "Half-length CARS"), h("a.tbm-btn.tbm-btn--secondary", { href: "#/section?s=cars" }, "Full CARS section"))));
-      });
+        return off;
+      }, function (e) { off(); throw e; });
     }
   };
 
   function trainerReport(s, res) {
     var st = S(), tr = s.trainer || {}, pid = s.sections[0].units[0].pid, p = st.getPassage(pid);
     var box = h("section.tbm-card.tbm-trainrep", { "aria-labelledby": "tbm-trainrep-h" }, h("h2.tbm-h2", { id: "tbm-trainrep-h" }, "Your reading, step by step"));
-    var read = tr.readMs || 0, answer = tr.answerMs || 0, total = read + answer;
+    var read = tr.readMs || 0, gate = tr.gateMs || 0, answer = tr.answerMs || 0, total = read + gate + answer;
     var readMsg = read < 150000 ? "Fast. If you missed questions, slow down and summarize each paragraph." : read <= 255000 ? "On target (about 3–4 minutes)." : "Slower than the 3–4 minute target. Speed comes from practice and better answering, not from skimming.";
     var totMsg = total <= 630000 ? "Within the ~10 minutes per passage you have on test day." : "Over the ~10 minutes per passage you have on test day (90 minutes for 9 passages).";
     box.appendChild(h("div.tbm-tiles", null,
       h("div.tbm-stat", null, h("span.tbm-stat__v", null, ui.fmtClock(read)), h("span.tbm-stat__l", null, "reading (target 3:00–4:00)")),
+      gate ? h("div.tbm-stat", null, h("span.tbm-stat__v", null, ui.fmtClock(gate)), h("span.tbm-stat__l", null, "main idea and tone")) : null,
       h("div.tbm-stat", null, h("span.tbm-stat__v", null, ui.fmtClock(answer)), h("span.tbm-stat__l", null, "answering (target ~6:00–7:00)")),
       h("div.tbm-stat", null, h("span.tbm-stat__v", null, ui.fmtClock(total)), h("span.tbm-stat__l", null, "total (target ~10:00)"))));
     box.appendChild(h("p", null, h("strong", null, "Reading: "), readMsg, " ", h("strong", null, "Total: "), totMsg));
@@ -167,11 +182,11 @@
         h("p", null, "CARS (Critical Analysis and Reasoning Skills) gives you 9 passages and 53 questions in 90 minutes. The passages are humanities and social-science essays of about 500 to 600 words, and everything you need is in them: no outside knowledge is tested. About 30% of questions test comprehension (main idea, meaning, purpose), about 30% reasoning within the text (how claims are supported, what follows from them) and about 40% reasoning beyond the text (applying the author's ideas, judging new information)."),
         nav,
         sec("why", "Why speed reading will not save you",
-          h("p", null, "The largest review of the research (Rayner, Schotter, Masson, Potter & Treiman, 2016) found a real trade-off between speed and accuracy: no training reliably doubles reading speed while keeping comprehension. Eye movements take only a small share of reading time, so training your eyes is not the lever. What speed-reading courses actually teach is skimming, which keeps the gist of easy text and loses detail and inferences. CARS mostly tests inference and reasoning, exactly what skimming loses."),
+          h("p", null, "A major review of the research (Rayner, Schotter, Masson, Potter & Treiman, 2016) found a real trade-off between speed and accuracy: no training reliably doubles reading speed while keeping comprehension. Eye movements take only a small share of reading time, so training your eyes is not the lever. What speed-reading courses actually teach is skimming, which keeps the gist of easy text and loses detail and inferences. CARS mostly tests inference and reasoning, exactly what skimming loses."),
           h("p", null, "Apps that flash one word at a time are worse: they stop you from going back. When rereading was blocked in a study by Schotter, Tran and Rayner (2014), comprehension fell. Going back to reread a sentence is part of good reading, and this trainer never blocks it."),
-          h("p", null, "What does make reading faster with comprehension intact: vocabulary, familiarity with the kinds of topics, and a lot of practice with dense prose. On CARS, most lost time is in the questions, not the reading, so better elimination saves more minutes than reading faster.")),
+          h("p", null, "What does make reading faster with comprehension intact: vocabulary, familiarity with the kinds of topics, and a lot of practice with dense prose. For most students, most of the time lost on CARS goes to the questions, not the reading, so better elimination saves more minutes than reading faster.")),
         sec("active", "Read actively: a gist for every paragraph",
-          h("p", null, "Reviews of reading interventions find consistent gains from three habits: identifying the main idea, summarizing, and checking your own understanding as you read. Meta-analyses of teaching several strategies together report moderate improvements in comprehension. On CARS this becomes a mental passage map:"),
+          h("p", null, "Reviews of reading-comprehension instruction, notably the National Reading Panel (2000), find consistent gains from three habits: identifying the main idea, summarizing, and checking your own understanding as you read, with moderate improvements when several strategies are taught together. Those studies mostly involve school-age readers, so for adult test takers this is a sensible extrapolation rather than a proven effect. On CARS this becomes a mental passage map:"),
           h("ul", null, h("li", null, "After each paragraph, say in a few words what it does: \"P2: gives the critics' view\", \"P4: author's rebuttal with an example\"."),
             h("li", null, "Track who says what. Mixing up the author's view with a view the author reports is one of the most common errors."),
             h("li", null, "Mark contrast words (however, yet, but) and concessions (admittedly, of course): the author's real claim usually follows them."),
@@ -199,21 +214,22 @@
             h("li", null, "Review for as long as you practiced. Reviewing is where the learning happens."),
             h("li", null, "Two or three times a week: a timed set of 3 passages (30 minutes) or a half-length section. Before test day: full 9-passage sections."),
             h("li", null, "Read dense prose outside practice too (long-form essays on history, philosophy, art, economics). Fluency with this kind of text is what makes reading faster."),
-            h("li", null, "Spread practice out. Spaced practice (Cepeda et al., 2008) and practice that mixes question types (Rohrer et al., 2014) beat cramming one type in one sitting, even though they feel harder."))),
+            h("li", null, "Spread practice out. Spaced practice (Cepeda et al., 2008) and practice that mixes problem types (Rohrer, Dedrick & Stershic, 2015) beat cramming one type in one sitting, even though they feel harder. The interleaving study was about mathematics, so mixing CARS question types is an extrapolation from it."))),
         sec("review", "How to review a missed question",
           h("ol", null, h("li", null, "Before reading the explanation, reread the question and find the evidence yourself (the review screen marks the evidence paragraphs)."),
             h("li", null, "Say why the right answer is right and why your answer is wrong, in your own words."),
             h("li", null, "Name the cause: did you misread the passage, misread the question, fall for a trap (which one?), or run out of time?"),
-            h("li", null, "Write a one-line rule you will use next time, then retest the question in a few days (Retest, or the spaced review queue). Testing yourself again beats rereading (Roediger & Karpicke, 2006); getting it right on three separate days is what makes it stick (Rawson & Dunlosky, 2022)."),
+            h("li", null, "Write a one-line rule you will use next time, then retest the question in a few days (Retest, or the spaced review queue). Testing yourself again beats rereading (Roediger & Karpicke, 2006). A useful rule of thumb from research on successive relearning (Rawson & Dunlosky, 2022) is to get it right on about three separate days; it is a guideline, not a hard threshold."),
             h("li", null, "Also review correct answers you guessed: a lucky guess is not yet a skill."))),
         sec("sources", "Sources",
           h("ul.tbm-small", null,
             h("li", null, "Rayner, Schotter, Masson, Potter & Treiman (2016). Review of speed reading and reading comprehension."),
             h("li", null, "Schotter, Tran & Rayner (2014). Blocking rereading (regressions) during reading reduces comprehension."),
+            h("li", null, "National Reading Panel (2000). Teaching children to read: reports of the subgroups (comprehension strategy instruction; mostly school-age readers)."),
             h("li", null, "Dunlosky, Rawson, Marsh, Nathan & Willingham (2013). Review of ten learning techniques (practice testing and spacing rated high; highlighting low)."),
             h("li", null, "Roediger & Karpicke (2006). Retrieval practice versus restudying."),
             h("li", null, "Cepeda, Vul, Rohrer, Wixted & Pashler (2008). Spacing gaps and retention."),
-            h("li", null, "Rohrer, Dedrick & Stershic (2014). Interleaved practice."),
+            h("li", null, "Rohrer, Dedrick & Stershic (2015). Interleaved practice improves mathematics learning. Journal of Educational Psychology."),
             h("li", null, "Rawson & Dunlosky (2022). Successive relearning."),
             h("li", null, "Question-type and pacing guidance follows the AAMC's published description of CARS (its three skills and their shares) and the consensus advice of high scorers; it has not been tested in controlled studies on CARS itself.")),
           h("p", null, h("a.tbm-btn.tbm-btn--primary", { href: "#/cars" }, "Open the CARS trainer")))));

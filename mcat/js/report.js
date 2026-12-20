@@ -6,7 +6,7 @@
 (function (root) {
   "use strict";
   var CONTACT = "support@tebscribe.com";
-  var APP_VERSION = "tbm-shell-v1"; // keep in step with SHELL in ../sw.js
+  var APP_VERSION = "tbm-shell-v2"; // keep in step with SHELL in ../sw.js
   function body(q) {
     return "Question: " + q.id + "\nSection: " + q.step + "\nApp: " + APP_VERSION +
       "\n\nWhat looks wrong (the answer, an explanation, a fact, a typo)?\n\n\nWhat would make it right (a source helps)?\n\n";

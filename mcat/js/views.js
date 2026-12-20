@@ -30,10 +30,14 @@
         return h("tr", null, h("th", { scope: "row" }, r[0]), h("td.tbm-num", null, r[1].c + " / " + r[1].n), h("td.tbm-num", null, ui.pct(r[1].c, r[1].n)), h("td.tbm-barcell", null, bar(r[1].c, r[1].n)));
       }))));
   }
+  // labels: a {key: label} map or a function(key) -> label. Rows without answers are left out; weakest first.
   function mapRows(map, labels, order) {
-    var keys = order ? order.filter(function (k) { return map[k]; }) : Object.keys(map).sort(function (a, b) { return (map[a].c / map[a].n) - (map[b].c / map[b].n); });
-    return keys.map(function (k) { return [labels && labels[k] ? labels[k] : k, map[k]]; });
+    var rate = function (k) { return map[k].n ? map[k].c / map[k].n : 0; };
+    var keys = (order ? order.filter(function (k) { return map[k]; }) : Object.keys(map).sort(function (a, b) { return rate(a) - rate(b); }))
+      .filter(function (k) { return map[k] && map[k].n > 0; });
+    return keys.map(function (k) { return [typeof labels === "function" ? labels(k) : labels && labels[k] ? labels[k] : k, map[k]]; });
   }
+  function cap(t) { t = String(t || ""); return t.charAt(0).toUpperCase() + t.slice(1); }
   function secLabel(sec) { var x = S().SECTIONS[sec]; return x ? x.short + " (" + x.abbr + ")" : sec === "mix" ? "Mixed" : sec; }
   function seg(name, opts, value, onChange, label) {
     var fs = h("fieldset.tbm-seg", null, h("legend.tbm-label", null, label));
@@ -72,7 +76,7 @@
     var id = S().activeId();
     if (!id) return Promise.resolve(true);
     var s = S().getSession(id);
-    return ui.confirm("You have a test in progress", "Starting a new test discards \"" + (s ? s.title : "your test") + "\" (its answers are not scored). Start a new test anyway?", "Start new test", { danger: true })
+    return ui.confirm("You have a test in progress", "Starting a new test discards \"" + (s ? s.title : "your test") + "\": it will not be scored. Answers already submitted in tutor mode stay in your record. Start a new test anyway?", "Start new test", { danger: true })
       .then(function (yes) { if (yes) S().abandonSession(id); return yes; });
   }
   function fmtMin(sec) { var m = Math.round(sec / 60); return m >= 60 ? Math.floor(m / 60) + " h " + (m % 60 ? (m % 60) + " min" : "") : m + " min"; }
@@ -80,7 +84,7 @@
     return h("p.tbm-note", null, "No scaled score here: practice questions that have not been calibrated against real test takers cannot predict a 472–528 score honestly. Use percent correct to find weak areas. For a score estimate, take the AAMC's free practice exams: ",
       h("a", { href: AAMC_URL, rel: "noopener" }, "Prepare for the MCAT exam (AAMC)"), ".");
   }
-  T.vx = { pageHead: pageHead, statTable: statTable, mapRows: mapRows, bar: bar, seg: seg, checks: checks, start: start, confirmReplaceActive: confirmReplaceActive, fmtMin: fmtMin, scoreNote: scoreNote, secLabel: secLabel, AAMC_URL: AAMC_URL };
+  T.vx = { pageHead: pageHead, statTable: statTable, mapRows: mapRows, cap: cap, bar: bar, seg: seg, checks: checks, start: start, confirmReplaceActive: confirmReplaceActive, fmtMin: fmtMin, scoreNote: scoreNote, secLabel: secLabel, AAMC_URL: AAMC_URL };
 
   /* ---------- home ---------- */
   V.home = {
@@ -94,16 +98,16 @@
           h("div.tbm-row", null,
             h("a.tbm-btn.tbm-btn--primary", { href: "#/test/" + active.id }, "Resume"),
             h("button.tbm-btn.tbm-btn--quiet", { type: "button", onclick: function () {
-              ui.confirm("Discard this test?", "Your answers in it will not be scored or saved.", "Discard", { danger: true }).then(function (y) { if (y) { st.abandonSession(active.id); ctx.go("/"); } });
+              ui.confirm("Discard this test?", "It will not be scored and leaves your history. Answers already submitted in tutor mode stay in your record.", "Discard", { danger: true }).then(function (y) { if (y) { st.abandonSession(active.id); ctx.go("/"); } });
             } }, "Discard"))));
       }
       var due = st.dueCount(), streak = st.carsStreak(), prog = st.progress();
-      var answered = 0, correct = 0, wrong = 0, flagged = 0;
-      Object.keys(prog).forEach(function (k) { var x = prog[k]; answered += x.a || 0; correct += x.c || 0; if (x.a && x.last === 0) wrong++; if (x.f) flagged++; });
+      var answered = 0, blank = 0, correct = 0, wrong = 0, flagged = 0;
+      Object.keys(prog).forEach(function (k) { var x = prog[k]; answered += Math.max(0, (x.a || 0) - (x.b || 0)); blank += x.b || 0; correct += x.c || 0; if (x.a && x.last === 0) wrong++; if (x.f) flagged++; });
       var strip = h("div.tbm-strip", null,
         h("span.tbm-pill" + (due ? ".tbm-pill--accent" : ""), null, h("strong", null, String(due)), " due for review"),
         h("span.tbm-pill", null, h("strong", null, String(streak)), " day CARS streak"),
-        h("span.tbm-pill", null, h("strong", null, answered ? ui.pct(correct, answered) : "–"), " correct so far (" + answered + " answered)"),
+        h("span.tbm-pill", null, h("strong", null, answered + blank ? ui.pct(correct, answered + blank) : "–"), " correct so far (" + answered + " answered" + (blank ? ", " + blank + " left blank" : "") + ")"),
         h("span.tbm-pill.tbm-bank", null, "Loading question bank…"));
       r.appendChild(strip);
       function card(o) {
@@ -263,6 +267,8 @@
           var subs = Object.keys(st.SUBJECTS).filter(function (k) { return inSec.some(function (q) { return q.system === k; }); });
           filtersBox.appendChild(checks("subs", subs.map(function (k) { return [k, st.SUBJECTS[k], inSec.filter(function (q) { return q.system === k; }).length]; }), f.subjects, function (v) { f.subjects = v; f.topics = []; drawFilters(); upd(); }, "Subject"));
           var sks = Object.keys(st.SKILLS).filter(function (k) { return inSec.some(function (q) { return q.discipline === k; }); });
+          // a skill that is no longer listed (another section was chosen) must not stay applied unseen
+          f.skills = f.skills.filter(function (k) { return sks.indexOf(k) > -1; });
           filtersBox.appendChild(checks("sks", sks.map(function (k) { return [k, st.SKILLS[k]]; }), f.skills, function (v) { f.skills = v; upd(); }, "Skill"));
           filtersBox.appendChild(checks("dif", DIFF.map(function (d) { return [String(d[0]), d[1]]; }), f.difficulty.map(String), function (v) { f.difficulty = v.map(Number); upd(); }, "Difficulty"));
           var inSub = inSec.filter(function (q) { return !f.subjects.length || f.subjects.indexOf(q.system) > -1; });
@@ -285,15 +291,27 @@
         function drawSize() {
           ui.clear(sizeBox);
           var inp = h("input.tbm-input.tbm-input--num", { type: "number", id: "tbm-size", min: "1", max: "230", value: String(f.size), inputmode: "numeric" });
-          inp.addEventListener("input", function () { f.size = Math.max(1, Math.min(230, Number(inp.value) || 1)); upd(); });
+          inp.addEventListener("input", function () { f.size = Math.max(1, Math.min(230, Math.round(Number(inp.value)) || 1)); upd(); });
+          inp.addEventListener("change", function () { inp.value = String(f.size); });
           sizeBox.appendChild(h("div.tbm-field", null, h("label.tbm-label", { for: "tbm-size" }, "Size"), h("div.tbm-row", null, inp,
             seg("sizeby", [["questions", "questions"], ["passages", "passages"]], f.sizeBy, function (v) { f.sizeBy = v; upd(); }, h("span.tbm-vh", null, "Count")))));
         }
         var go = h("button.tbm-btn.tbm-btn--primary.tbm-btn--lg", { type: "button" }, "Start practice");
+        var built = null; // the set shown in the preview is the set that starts
+        function zeroHint() {
+          var cars = f.secs.length === 1 && f.secs[0] === "cars";
+          if (f.pool === "highyield" && cars) return " CARS has no high-yield pool (it tests reading, not content): choose another pool.";
+          if (f.pool !== "all") return " Try the All pool, or fewer filters.";
+          return " Try fewer filters.";
+        }
         function upd() {
-          var b = st.buildCustom(f);
+          var b = built = st.buildCustom(f);
+          if (!b.qids.length) { preview.textContent = "No questions match." + zeroHint(); go.disabled = true; return; }
+          var np = b.units.filter(function (u) { return u.pid; }).length, nd = b.units.filter(function (u) { return !u.pid; }).length;
+          var inexact = f.sizeBy === "questions" ? b.qids.length !== f.size && b.available > b.qids.length : np !== f.size && b.qids.length < b.available;
           preview.textContent = b.available + " questions match. This set: " + b.qids.length + " question" + (b.qids.length === 1 ? "" : "s") +
-            " in " + b.units.filter(function (u) { return u.pid; }).length + " passage(s) and " + b.units.filter(function (u) { return !u.pid; }).length + " discrete question(s)" + (o.timed ? ", " + fmtMin(b.timeSec) + "." : ".");
+            " in " + np + " passage(s) and " + nd + " discrete question(s)" + (o.timed ? ", " + fmtMin(b.timeSec) + "." : ".") +
+            (inexact && f.sizeBy === "questions" ? " (About " + f.size + ": passages stay whole, so the size is not exact.)" : "");
           go.disabled = !b.qids.length;
         }
         drawFilters(); drawPool(); drawSize();
@@ -304,7 +322,7 @@
         go.addEventListener("click", function () {
           confirmReplaceActive().then(function (ok) {
             if (!ok) return;
-            var b = st.buildCustom(f);
+            var b = built || st.buildCustom(f);
             var one = b.secs.length === 1 ? b.secs[0] : "mix";
             start({ mode: "custom", title: "Custom practice" + (o.tutor ? " (tutor)" : ""), tutor: o.tutor, timed: o.timed, size: b.qids.length,
               sections: [{ sec: one, name: one === "mix" ? "Custom practice" : st.SECTIONS[one].name, units: b.units, qids: b.qids, timeSec: b.timeSec }] }, ctx);
@@ -321,7 +339,7 @@
       if (!ok) return;
       var b = S().buildRetest(qids);
       var one = b.secs.length === 1 ? b.secs[0] : "mix";
-      start({ mode: "retest", title: title, tutor: !!o.tutor, timed: !!o.timed, size: b.qids.length,
+      start({ mode: "retest", title: title, tutor: !!o.tutor, timed: !!o.timed, size: b.qids.length, opts: { syncFlags: true },
         sections: [{ sec: one, name: one === "mix" ? title : S().SECTIONS[one].name, units: b.units, qids: b.qids, timeSec: b.timeSec }] }, ctx);
     });
   }
@@ -340,7 +358,15 @@
         // wrong answers
         var wrongAll = st.wrongQids();
         var secSel = h("select.tbm-select", { id: "rt-sec" }, h("option", { value: "" }, "All sections"), st.ORDER.map(function (k) { return h("option", { value: k }, st.SECTIONS[k].abbr + " (" + st.wrongQids({ sec: k }).length + ")"); }));
-        var subSel = h("select.tbm-select", { id: "rt-sub" }, h("option", { value: "" }, "All subjects"), Object.keys(st.SUBJECTS).map(function (k) { var n = st.wrongQids({ subject: k }).length; return n ? h("option", { value: k }, st.SUBJECTS[k] + " (" + n + ")") : null; }));
+        var subSel = h("select.tbm-select", { id: "rt-sub" });
+        function fillSubjects() {
+          var sec = secSel.value || null, was = subSel.value;
+          ui.clear(subSel);
+          subSel.appendChild(h("option", { value: "" }, "All subjects"));
+          Object.keys(st.SUBJECTS).forEach(function (k) { var n = st.wrongQids({ sec: sec, subject: k }).length; if (n) subSel.appendChild(h("option", { value: k, selected: k === was }, st.SUBJECTS[k] + " (" + n + ")")); });
+        }
+        fillSubjects();
+        secSel.addEventListener("change", fillSubjects);
         main.appendChild(h("div.tbm-card", null,
           h("h2.tbm-h2", null, "Retest my wrong answers"),
           h("p", null, wrongAll.length + " question" + (wrongAll.length === 1 ? "" : "s") + " whose last answer was wrong or blank."),
@@ -410,7 +436,7 @@
           return T.exam.review(document.body, s, {
             index: Math.max(0, (Number(p.args[2]) || 1) - 1), filter: p.query.f || "all",
             onBack: function () { ctx.go("/review/" + id); },
-            go: function (i, f) { try { history.replaceState(null, "", "#/review/" + id + "/q/" + (i + 1) + (f && f !== "all" ? "?f=" + encodeURIComponent(f) : "")); } catch (e) {} }
+            go: function (i, f) { try { root.history.replaceState(null, "", "#/review/" + id + "/q/" + (i + 1) + (f && f !== "all" ? "?f=" + encodeURIComponent(f) : "")); } catch (e) {} }
           });
         }
         report(r, s, ctx);
@@ -451,7 +477,7 @@
     if (Object.keys(res.byStep).length > 1 && s.mode !== "full") grid.appendChild(statTable("By section", mapRows(res.byStep, null, st.ORDER).map(function (x) { return [secLabel(x[0]), x[1]]; })));
     grid.appendChild(statTable("By subject", mapRows(res.bySubject, st.SUBJECTS)));
     grid.appendChild(statTable("By skill", mapRows(res.bySkill, st.SKILLS)));
-    if (Object.keys(res.byQtype).length) grid.appendChild(statTable("CARS by question type", mapRows(res.byQtype), { col: "Question type" }));
+    if (Object.keys(res.byQtype).length) grid.appendChild(statTable("CARS by question type", mapRows(res.byQtype, cap), { col: "Question type" }));
     r.appendChild(grid);
     var trapKeys = Object.keys(res.byTrap).sort(function (a, b) { return res.byTrap[b] - res.byTrap[a]; });
     if (trapKeys.length) {
@@ -495,7 +521,7 @@
         main.appendChild(grid);
         if (T.cars && T.cars.trapDashboard) main.appendChild(T.cars.trapDashboard(x));
         main.appendChild(h("details.tbm-card.tbm-topics", null, h("summary", null, "Accuracy by topic, weakest first"), statTable("By topic", mapRows(x.byTopic), { col: "Topic" })));
-        main.appendChild(history(ctx));
+        main.appendChild(historyCard(ctx));
         main.appendChild(backup(ctx));
       });
     }
@@ -503,7 +529,7 @@
   function tile(v, l) { return h("div.tbm-stat", null, h("span.tbm-stat__v", null, v), h("span.tbm-stat__l", null, l)); }
   function paceTable(x) {
     var st = S(), rows = st.ORDER.filter(function (k) { return x.pace[k] && x.pace[k].n; });
-    if (!rows.length) return h("div", null, h("h3.tbm-h3", null, "Pacing"), h("p.tbm-muted", null, "Pacing appears after your first test."));
+    if (!rows.length) return h("div", null, h("h2.tbm-h2", null, "Pacing"), h("p.tbm-muted", null, "Pacing appears after your first test."));
     return h("div.tbm-tablewrap", null, h("table.tbm-table", null, h("caption", null, "Pacing: average time per question"),
       h("thead", null, h("tr", null, h("th", { scope: "col" }, "Section"), h("th", { scope: "col", class: "tbm-num" }, "Average"), h("th", { scope: "col", class: "tbm-num" }, "Real pace"), h("th", { scope: "col" }, "Verdict"))),
       h("tbody", null, rows.map(function (k) {
@@ -513,7 +539,7 @@
       })),
       x.read && x.read.n ? h("tfoot", null, h("tr", null, h("th", { scope: "row" }, "CARS reading"), h("td.tbm-num", null, ui.fmtClock(x.read.ms / x.read.n)), h("td.tbm-num", null, "3–4 min"), h("td", null, "per passage, trainer"))) : null));
   }
-  function history(ctx) {
+  function historyCard(ctx) {
     var st = S(), list = st.listSessions();
     var box = h("div.tbm-card", null, h("h2.tbm-h2", null, "Test history"));
     if (!list.length) { box.appendChild(h("p.tbm-muted", null, "Your tests will appear here.")); return box; }
