@@ -1,0 +1,3482 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "note": "Original study guides drafted with AI assistance; awaiting physician review. For study only.",
+ "guides": [
+  {
+   "system": "cardio",
+   "overview": "At board level the diagnosis is usually not the hard part. The questions ask what comes next when first-line therapy is already in place, which drug the comorbidity forbids, whether a number crosses an intervention threshold, and when the right answer is to do nothing more. Revise guideline-directed therapy for heart failure and coronary disease, anticoagulation around procedures, valve and aortic thresholds, and the discriminators between look-alike conditions.",
+   "focus": {
+    "im": [
+     "Cardiovascular disease is one of the largest sections of the published internal medicine outline: coronary disease, heart failure and arrhythmia carry much of it.",
+     "Expect management with constraints: kidney function, bleeding risk, pregnancy, drug interactions, frailty and a failed first-line choice.",
+     "Know intervention thresholds with exact numbers for valves, aorta, defibrillators and resynchronization.",
+     "Know when testing adds nothing: preoperative stress tests, revascularization in stable disease, routine surveillance."
+    ]
+   },
+   "mustKnow": [
+    "HFrEF (EF 40% or less): ARNI preferred, beta-blocker (carvedilol, metoprolol succinate or bisoprolol), MRA (potassium under 5.0, eGFR above 30) and SGLT2 inhibitor, started early together. Stop an ACE inhibitor 36 hours before an ARNI.",
+    "HFrEF add-ons: hydralazine-isosorbide dinitrate for Black patients still in NYHA III-IV; ivabradine if sinus rhythm 70/min or more on maximal beta-blocker; IV iron if ferritin under 100, or 100-299 with transferrin saturation under 20%; vericiguat after worsening.",
+    "ICD for primary prevention: EF 35% or less with NYHA II-III (or 30% or less with NYHA I) despite GDMT, at least 40 days after MI and 90 days after revascularization, with over 1 year expected survival. CRT strongest: sinus rhythm, LBBB, QRS 150 ms or more, EF 35% or less.",
+    "HFpEF (EF 50% or more): diuretic for congestion, SGLT2 inhibitor, finerenone or spironolactone, semaglutide or tirzepatide with obesity (ACC pathway 2026). Treat pressure, AF and sleep apnea. Look for amyloid, pericardial and valve mimics.",
+    "NSTE-ACS: refractory angina, shock, acute heart failure or ventricular arrhythmia need angiography within 2 hours; high risk (GRACE above 140, rising troponin, ST changes) within 24 hours. No fibrinolysis without ST elevation.",
+    "After ACS (ACC/AHA 2025): aspirin plus ticagrelor or prasugrel for 12 months by default; with ticagrelor, aspirin may be stopped after 1 month or more to cut bleeding. Prasugrel is contraindicated after stroke or TIA. High-intensity statin, then ezetimibe or PCSK9 antibody.",
+    "LDL goals (ACC/AHA 2026): very high-risk ASCVD under 55 mg/dL, other ASCVD under 70; primary prevention under 100 at borderline or intermediate risk and under 70 at high risk.",
+    "AF (ACC/AHA/ACCP/HRS 2023): DOAC over warfarin except mechanical valve or moderate-severe mitral stenosis. Early rhythm control is favoured; ablation is first-line for selected patients and for HFrEF. No flecainide or propafenone with structural or coronary disease.",
+    "AF with PCI: DOAC plus clopidogrel, stop aspirin after 1-4 weeks; after 12 months (6 for stable disease with high bleeding risk) continue the DOAC alone. AF of 48 hours or unknown duration: 3 weeks of anticoagulation or TEE before cardioversion, then at least 4 weeks after.",
+    "Preexcited AF: cardiovert if unstable; if stable, IV procainamide or ibutilide. Never adenosine, beta-blocker, diltiazem, verapamil, digoxin or IV amiodarone.",
+    "Severe aortic stenosis: Vmax 4.0 m/s or more, mean gradient 40 mm Hg or more, area 1.0 cm2 or less. Replace if symptomatic or EF under 50%. Low-gradient with low EF: low-dose dobutamine echo.",
+    "Chronic severe primary MR: operate (repair preferred) for symptoms, EF 60% or less, or end-systolic diameter 40 mm or more. Chronic severe AR: symptoms, EF 55% or less, or end-systolic diameter above 50 mm.",
+    "Rheumatic mitral stenosis, symptomatic with area 1.5 cm2 or less and pliable valve: percutaneous balloon commissurotomy, if no left atrial thrombus and less than moderate MR.",
+    "Mechanical valves: warfarin only. INR 2.5 for a bileaflet aortic valve without risk factors, 3.0 for mitral or with AF, prior embolism or low EF. DOACs are contraindicated.",
+    "Thoracic aorta (ACC/AHA 2022): repair the root or ascending aorta at 5.5 cm, or 5.0 cm with Marfan, bicuspid valve with risk factors or an experienced center; lower for Loeys-Dietz. Type A dissection: surgery; type B: blood pressure and heart rate control, TEVAR if complicated.",
+    "Pericarditis: NSAID plus colchicine 3 months (6 if recurrent). For recurrent disease with inflammation despite these, IL-1 blockade is preferred over steroids (ACC 2025). Fever, large effusion, tamponade, anticoagulation or NSAID failure mean admission.",
+    "Perioperative (ACC/AHA 2024, reaffirmed 2026): no stress test if functional capacity is 4 METs or more. Stop SGLT2 inhibitors 3 days before (ertugliflozin 4). Do not start a beta-blocker on the day of surgery. Continue statins.",
+    "Elective noncardiac surgery after PCI: ideally 12 months after ACS, at least 6 months after a drug-eluting stent for stable disease, 3 months only if time-sensitive; at least 14 days after balloon angioplasty. No routine bridging for AF.",
+    "Syncope with exertion, while supine, without prodrome, with structural heart disease or abnormal ECG needs admission or urgent cardiac workup.",
+    "Endocarditis: three sets of cultures before antibiotics; early surgery for heart failure, abscess, heart block, fungal or resistant organisms, persistent bacteremia, or large mobile vegetations with emboli. Streptococcus gallolyticus calls for colonoscopy."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "RCRI",
+     "meaning": [
+      "Renal: creatinine above 2.0 mg/dL",
+      "Cerebrovascular disease, coronary disease or congestive heart failure",
+      "Risky surgery: intraperitoneal, intrathoracic or suprainguinal vascular",
+      "Insulin-treated diabetes"
+     ],
+     "note": "Revised Cardiac Risk Index; six items in total, 2 or more means elevated risk."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "40 and 90: wait before the box",
+     "meaning": "No primary-prevention ICD until 40 days after MI and 90 days after revascularization, because the ventricle may recover."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "MR 60-40, AR 55-50",
+     "meaning": "Operate on silent severe primary MR at EF 60% or less or end-systolic diameter 40 mm or more; on AR at EF 55% or less or end-systolic diameter above 50 mm."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Delta wave: do not dam the node",
+     "meaning": "In preexcited AF, blocking the AV node forces impulses down the fast accessory pathway and can cause ventricular fibrillation."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Constriction shares, restriction does not",
+     "meaning": "In constriction the ventricles compete inside a fixed shell: septal bounce, respiratory variation, ventricular interdependence, calcified pericardium. In restriction the stiff muscle shows high natriuretic peptide and low tissue velocity."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "A thick wall with a quiet ECG",
+     "meaning": "Picture a heavy stone wall that sends almost no signal: increased wall thickness with low or normal voltage suggests amyloid, especially with carpal tunnel or neuropathy."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "HAS",
+     "meaning": [
+      "Hypertension uncontrolled",
+      "Abnormal kidney or liver function",
+      "Stroke history"
+     ],
+     "note": "Start of HAS-BLED; then bleeding, labile INR, elderly, drugs or alcohol. It finds risks to fix, not a reason by itself to withhold anticoagulation."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "The gut leaves a calling card on the valve",
+     "meaning": "An older adult has endocarditis with Streptococcus gallolyticus. Treat the valve, then look in the colon, where a neoplasm often let the organism through."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Murmurs and dynamic manoeuvres",
+     "headers": [
+      "Manoeuvre",
+      "Effect",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Inspiration",
+       "Right-sided murmurs louder",
+       "Tricuspid regurgitation versus mitral"
+      ],
+      [
+       "Valsalva or standing",
+       "HCM louder, AS softer; prolapse click earlier",
+       "Separates HCM from AS"
+      ],
+      [
+       "Squatting or passive leg raise",
+       "HCM softer, AS louder",
+       "Same"
+      ],
+      [
+       "Handgrip (more afterload)",
+       "MR, AR and VSD louder; HCM and AS softer",
+       "Separates MR from AS"
+      ],
+      [
+       "Beat after a pause",
+       "AS louder, MR unchanged",
+       "Irregular rhythms"
+      ],
+      [
+       "Austin Flint",
+       "Apical diastolic rumble without opening snap",
+       "Severe AR, not mitral stenosis"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Valve intervention thresholds (ACC/AHA 2020)",
+     "headers": [
+      "Lesion",
+      "Intervene when",
+      "Preferred procedure"
+     ],
+     "rows": [
+      [
+       "Severe aortic stenosis",
+       "Symptoms, EF under 50%, or other cardiac surgery; consider if very severe (5 m/s) and low risk",
+       "Under 65: surgery; over 80 or high risk: TAVR; between: shared decision"
+      ],
+      [
+       "Chronic severe AR",
+       "Symptoms, EF 55% or less, end-systolic diameter above 50 mm",
+       "Surgical replacement"
+      ],
+      [
+       "Chronic severe primary MR",
+       "Symptoms, EF 60% or less, end-systolic diameter 40 mm or more",
+       "Repair; transcatheter edge-to-edge if surgery too risky"
+      ],
+      [
+       "Secondary MR",
+       "Persistent severe symptoms after GDMT (and CRT)",
+       "Transcatheter edge-to-edge repair in suitable anatomy"
+      ],
+      [
+       "Rheumatic mitral stenosis",
+       "Symptoms with area 1.5 cm2 or less",
+       "Balloon commissurotomy if favourable"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Antiarrhythmic choice in AF",
+     "headers": [
+      "Situation",
+      "Reasonable",
+      "Avoid"
+     ],
+     "rows": [
+      [
+       "No structural disease",
+       "Flecainide or propafenone (with AV nodal blocker), dronedarone, sotalol, dofetilide",
+       "Amiodarone as first choice (toxicity)"
+      ],
+      [
+       "Coronary disease, normal EF",
+       "Sotalol, dofetilide, dronedarone",
+       "Flecainide, propafenone"
+      ],
+      [
+       "HFrEF",
+       "Ablation; amiodarone or dofetilide",
+       "Flecainide, propafenone, dronedarone in advanced failure"
+      ],
+      [
+       "Kidney disease",
+       "Amiodarone",
+       "Dofetilide or sotalol with low clearance"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Pericardial disease look-alikes",
+     "headers": [
+      "Condition",
+      "Bedside clue",
+      "Key test or treatment"
+     ],
+     "rows": [
+      [
+       "Acute pericarditis",
+       "Positional pain, rub, diffuse ST elevation",
+       "NSAID plus colchicine"
+      ],
+      [
+       "Tamponade",
+       "Hypotension, high JVP, pulsus paradoxus, alternans",
+       "Echo and pericardiocentesis"
+      ],
+      [
+       "Constriction",
+       "Kussmaul sign, knock, ascites",
+       "Echo, CT or MRI; pericardiectomy if chronic"
+      ],
+      [
+       "Restrictive cardiomyopathy",
+       "High natriuretic peptide, thick walls",
+       "MRI, amyloid workup"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Anticoagulant around a procedure",
+     "steps": [
+      "Decide whether it must be stopped: many minor skin, dental and cataract procedures do not require it.",
+      "DOAC, low bleeding risk: skip 1 day before; high bleeding risk: skip 2 days before (longer for dabigatran with reduced kidney function).",
+      "Restart about 24 hours after low-risk and 48-72 hours after high-risk procedures once hemostasis is secure.",
+      "Warfarin: stop about 5 days before and check INR.",
+      "Bridge warfarin only for high thrombotic risk (mechanical mitral valve, recent stroke or embolism, severe thrombophilia); not for routine AF."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Preoperative cardiac assessment",
+     "steps": [
+      "Emergency surgery: proceed with monitoring.",
+      "Active condition (ACS, decompensated heart failure, unstable arrhythmia, severe symptomatic valve disease): treat first.",
+      "Estimate risk with a validated tool such as RCRI; low risk goes to surgery.",
+      "Elevated risk: assess functional capacity; 4 METs or more goes to surgery.",
+      "Poor or unknown capacity: consider BNP and, only if the result would change management, stress testing or coronary CT."
+     ]
+    }
+   ],
+   "traps": [
+    "Revascularizing or stress testing before surgery just to get clearance. Do it only if it would be indicated anyway.",
+    "Placing an ICD within 40 days of MI, or before GDMT has had a chance to raise the EF.",
+    "Stopping guideline therapy because creatinine rose modestly during effective decongestion.",
+    "Using a DOAC with a mechanical valve or moderate-severe rheumatic mitral stenosis.",
+    "Continuing aspirin with a DOAC in stable coronary disease more than a year after PCI: bleeding rises without benefit.",
+    "Giving a vasodilator or heavy diuresis in severe aortic stenosis or tamponade without recognising preload dependence.",
+    "Reaching for steroids first in pericarditis, which raises the risk of recurrence.",
+    "Lowering blood pressure in type B dissection with a vasodilator before the heart rate is controlled.",
+    "Calling low-gradient aortic stenosis mild when the ejection fraction is low and the valve area is small."
+   ]
+  },
+  {
+   "system": "pulm",
+   "overview": "Pulmonary and critical care is a large part of internal medicine exams. The published outline lists airway disease, parenchymal and pleural disease, pulmonary vascular disease, sleep, lung tumors, critical illness, shock, ventilation and poisoning. Questions usually ask for the next step after first-line care has failed, what comorbidity forbids, or what not to do. Learn the thresholds and the evidence that changes mortality.",
+   "focus": {
+    "im": [
+     "Critical care: sepsis and shock, ARDS, ventilator alarms and liberation, sedation, and the complications of intensive care.",
+     "Chronic disease escalation: severe asthma phenotypes, COPD beyond triple therapy, antifibrotics, pulmonary hypertension and sleep apnea.",
+     "Decisions with numbers: pleural fluid criteria, PE severity, pneumonia severity, nodule follow-up, lung cancer staging and fitness for surgery.",
+     "Toxicology: recognize the toxidrome and gap pattern, give the antidote early, know when to dialyze."
+    ]
+   },
+   "mustKnow": [
+    "Sepsis: cultures, then antibiotics within 1 hour for septic shock or likely sepsis; about 30 mL/kg crystalloid for hypoperfusion with reassessment; MAP target 65 mm Hg (initially 60-65 at age 65 or older, Surviving Sepsis 2026).",
+    "Vasopressors: norepinephrine first (peripheral start is acceptable), add vasopressin instead of escalating, then epinephrine. Hydrocortisone 200 mg/day for ongoing vasopressor need.",
+    "ARDS: tidal volume 4-8 mL/kg predicted body weight (start 6), plateau 30 cm H2O or less; prone at least 16 hours when P/F is below 150; conservative fluids once out of shock.",
+    "Daily sedation interruption with a spontaneous breathing trial; extubate high-risk or hypercapnic patients straight to noninvasive ventilation or high-flow oxygen.",
+    "Ventilator alarm: high peak with normal plateau means airway resistance; high peak and high plateau means poor compliance (pneumothorax, mainstem intubation, edema, auto-PEEP).",
+    "Analgesia before sedation; light targets; propofol or dexmedetomidine over benzodiazepines. ICU care also needs thromboprophylaxis, early nutrition and mobility, and stress ulcer prophylaxis when high risk.",
+    "NIV has the best evidence in hypercapnic COPD exacerbation and cardiogenic pulmonary edema. Do not use it with inability to protect the airway, vomiting or hemodynamic collapse.",
+    "Severe CAP: beta-lactam plus macrolide or fluoroquinolone, plus corticosteroid unless influenza (ATS 2025). MRSA or Pseudomonas coverage needs prior isolation or recent admission with IV antibiotics.",
+    "Severe asthma: confirm technique and adherence, then phenotype. Anti-IgE, anti-IL-5, anti-IL-4R and anti-TSLP biologics are chosen by allergy, eosinophils, exhaled nitric oxide and comorbidity.",
+    "COPD still exacerbating on LABA+LAMA+ICS: roflumilast (FEV1 below 50%, chronic bronchitis, prior severe exacerbation), azithromycin (former smoker, QTc safe), or a biologic if eosinophils are 300/µL or more (GOLD 2026).",
+    "Interventions that prolong life in COPD: smoking cessation, long-term oxygen for severe resting hypoxemia, and in selected patients lung volume reduction or NIV for persistent hypercapnia.",
+    "PE with hypotension: systemic thrombolysis if no contraindication. Normotensive with RV strain: anticoagulate and monitor. Low risk: home on a direct oral anticoagulant. Unprovoked: extend therapy.",
+    "Pulmonary hypertension: echo screens, right heart catheterization confirms (mean PA pressure above 20 mm Hg). Always exclude chronic thromboembolism with a V/Q scan.",
+    "Idiopathic pulmonary fibrosis: UIP on HRCT without another cause needs no biopsy; antifibrotics slow decline; immunosuppression is harmful.",
+    "Sarcoidosis: treat symptomatic or organ-threatening disease (eyes, heart, nervous system, calcium); watch asymptomatic hilar nodes. Check ECG and eye examination.",
+    "Parapneumonic effusion: drain if pus, positive Gram stain or culture, pH below 7.20, glucose below 60 mg/dL, or large or loculated.",
+    "Solid nodule in a low-risk adult below 6 mm needs no follow-up; 6-8 mm repeat CT; above 8 mm consider CT at 3 months, PET-CT or tissue (Fleischner 2017). Stability for 2 years favors benign.",
+    "Before lung resection estimate predicted postoperative FEV1 and DLCO: both above 60% is low risk; lower values need exercise testing (below 30% formal cardiopulmonary testing). Unfit stage I disease: stereotactic radiotherapy.",
+    "Obstructive sleep apnea: home test for uncomplicated high-probability cases, laboratory study with significant cardiopulmonary or neuromuscular disease. CPAP first; tirzepatide is approved with obesity.",
+    "Obesity hypoventilation: BMI 30 or more with awake PaCO2 45 mm Hg or more; raised serum bicarbonate is a clue. Treat with positive airway pressure and weight loss.",
+    "Poisoning antidotes: fomepizole (toxic alcohols), hydroxocobalamin (cyanide), N-acetylcysteine (acetaminophen), high-dose insulin (calcium blocker), bicarbonate (tricyclic with wide QRS)."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "DOPE",
+     "meaning": [
+      "Displaced tube",
+      "Obstructed tube",
+      "Pneumothorax",
+      "Equipment failure"
+     ],
+     "note": "Sudden desaturation on a ventilator: disconnect, hand bag, and check in this order."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "MUDPILES",
+     "meaning": [
+      "Methanol",
+      "Uremia",
+      "Diabetic ketoacidosis",
+      "Propylene glycol",
+      "Iron or isoniazid",
+      "Lactic acidosis",
+      "Ethylene glycol",
+      "Salicylates"
+     ],
+     "note": "Causes of a high anion gap acidosis."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Nor, then Vaso, then Epi",
+     "meaning": "Order of vasopressors in septic shock."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Six, thirty, sixteen",
+     "meaning": "ARDS numbers: 6 mL/kg predicted weight, plateau under 30, prone 16 hours."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Half, point six, two thirds",
+     "meaning": "Light criteria: protein ratio 0.5, LDH ratio 0.6, pleural LDH two thirds of the serum upper limit; any one means exudate."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Peak alone is pipes, both is lungs",
+     "meaning": "High peak pressure with normal plateau points to the airway or tube; both high points to stiff lung or a squeezed lung."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "A balloon that never empties",
+     "meaning": "Auto-PEEP stacks breaths until the chest squeezes venous return; disconnect and let it deflate."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Eyes versus kidneys",
+     "meaning": "Methanol injures vision; ethylene glycol injures kidneys with oxalate crystals."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Shock types",
+     "headers": [
+      "Type",
+      "Cardiac output",
+      "Filling pressure",
+      "Vascular resistance",
+      "First move"
+     ],
+     "rows": [
+      [
+       "Septic (distributive)",
+       "Normal or high",
+       "Low or normal",
+       "Low",
+       "Fluids, antibiotics, norepinephrine"
+      ],
+      [
+       "Hypovolemic",
+       "Low",
+       "Low",
+       "High",
+       "Replace volume or blood"
+      ],
+      [
+       "Cardiogenic",
+       "Low",
+       "High",
+       "High",
+       "Inotrope or vasopressor, revascularize"
+      ],
+      [
+       "Obstructive",
+       "Low",
+       "High right sided",
+       "High",
+       "Relieve clot, air or fluid"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "ILD and other diffuse lung patterns",
+     "headers": [
+      "Disease",
+      "Clue",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Idiopathic pulmonary fibrosis",
+       "Older, basal honeycombing",
+       "Antifibrotic"
+      ],
+      [
+       "Hypersensitivity pneumonitis",
+       "Birds or mold, mosaic attenuation",
+       "Remove antigen, steroids"
+      ],
+      [
+       "Sarcoidosis",
+       "Hilar nodes, noncaseating granulomas",
+       "Steroids if organ threat"
+      ],
+      [
+       "Connective tissue disease ILD",
+       "Myositis or scleroderma features, NSIP",
+       "Immunosuppression"
+      ],
+      [
+       "Organizing pneumonia",
+       "Migrating consolidation after infection or drug",
+       "Corticosteroids"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Toxidromes and antidotes",
+     "headers": [
+      "Poison",
+      "Clue",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Acetaminophen",
+       "Early few symptoms, later liver injury",
+       "N-acetylcysteine by nomogram"
+      ],
+      [
+       "Salicylate",
+       "Tinnitus, mixed acid-base",
+       "Bicarbonate, dialysis if severe"
+      ],
+      [
+       "Opioid",
+       "Miosis, slow breathing",
+       "Naloxone"
+      ],
+      [
+       "Organophosphate",
+       "Secretions, bronchorrhea, bradycardia",
+       "Atropine and pralidoxime"
+      ],
+      [
+       "Tricyclic",
+       "Wide QRS, seizures",
+       "Sodium bicarbonate"
+      ],
+      [
+       "Carbon monoxide",
+       "Headache, normal pulse oximetry",
+       "100% oxygen, consider hyperbaric"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Key pulmonary drugs",
+     "headers": [
+      "Drug",
+      "Use",
+      "Main danger"
+     ],
+     "rows": [
+      [
+       "Roflumilast",
+       "COPD with chronic bronchitis",
+       "Weight loss, mood, diarrhea"
+      ],
+      [
+       "Azithromycin long term",
+       "COPD, bronchiectasis",
+       "QT, hearing, resistant mycobacteria"
+      ],
+      [
+       "Nintedanib",
+       "Pulmonary fibrosis",
+       "Diarrhea, liver injury, bleeding"
+      ],
+      [
+       "Pirfenidone",
+       "Pulmonary fibrosis",
+       "Photosensitivity, nausea"
+      ],
+      [
+       "Ambrisentan, bosentan",
+       "Pulmonary arterial hypertension",
+       "Teratogenic; harmful in IPF for ambrisentan"
+      ],
+      [
+       "Linezolid",
+       "MRSA pneumonia",
+       "Serotonin syndrome, low platelets"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Septic shock, first six hours",
+     "steps": [
+      "Recognize: suspected infection with hypotension or hypoperfusion; measure lactate.",
+      "Draw cultures without delaying therapy and give broad antibiotics within 1 hour.",
+      "Give balanced crystalloid, about 30 mL/kg, reassessing with dynamic tests.",
+      "If MAP stays below 65 mm Hg, start norepinephrine, peripherally if needed.",
+      "Rising norepinephrine need: add vasopressin, then hydrocortisone for persistent requirement.",
+      "Find and control the source early (drain, remove, debride).",
+      "Persistent hypoperfusion: check the heart with echo; consider an inotrope or epinephrine.",
+      "Once cultures return, narrow the antibiotics and set a stop date."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Pleural effusion work-up",
+     "steps": [
+      "Confirm with ultrasound and tap most new unilateral effusions under ultrasound guidance.",
+      "Effusions clearly from heart failure can be treated first; tap if unilateral, febrile or not resolving.",
+      "Apply Light criteria to protein and LDH.",
+      "If borderline on diuretics, use the serum minus pleural albumin gradient (above 1.2 g/dL is transudate).",
+      "For exudates check pH, glucose, cell differential, Gram stain, culture and cytology; add ADA or triglycerides when suggested.",
+      "Infected or low-pH fluid: drain. Unexplained exudate: CT and pleural biopsy or thoracoscopy."
+     ]
+    }
+   ],
+   "traps": [
+    "Pushing fluids after the patient has stopped responding. Test with a leg raise; extra fluid worsens lungs and kidneys.",
+    "Raising the ventilator rate in obstructive disease to correct PaCO2. This stacks breaths; accept hypercapnia and lengthen expiration.",
+    "Using actual body weight to set tidal volume. Predicted weight from height and sex is what counts.",
+    "Giving corticosteroids for influenza pneumonia or non-severe community-acquired pneumonia.",
+    "Excluding chronic thromboembolic disease with a normal CT angiogram. The V/Q scan is the screening test.",
+    "Treating idiopathic pulmonary fibrosis with prednisone and azathioprine, which increases deaths.",
+    "Waiting for a toxic alcohol level before fomepizole, or sedating and slowly ventilating a salicylate-poisoned patient.",
+    "Attempting pleurodesis when the lung cannot re-expand; place an indwelling catheter.",
+    "Prescribing supplemental oxygen aiming at 100% in a chronic CO2 retainer; target 88-92%."
+   ]
+  },
+  {
+   "system": "gi",
+   "overview": "Board questions in gastroenterology and hepatology ask what you do after the obvious step: when endoscopy is urgent or unnecessary, how to stage liver disease and treat its complications, which drug is unsafe with a comorbidity, and when to send the patient to a surgeon or transplant center. Study decision thresholds, surveillance intervals and drug interactions, and practise saying why the tempting action is wrong.",
+   "focus": {
+    "im": [
+     "Internal medicine outlines list gastroenterology with hepatology: esophagus, stomach, small bowel, colon, inflammatory bowel disease, pancreas, biliary tract and liver.",
+     "Expect cirrhosis complications, GI bleeding, pancreatitis and IBD flares in the inpatient setting, and reflux, diarrhea, constipation, screening and abnormal liver tests in clinic.",
+     "Favour restraint where evidence supports it: no prophylactic antibiotics in sterile pancreatic necrosis, restrictive transfusion, no routine plasma for a high INR in cirrhosis."
+    ]
+   },
+   "mustKnow": [
+    "Upper GI bleeding: transfuse at hemoglobin below 7 g/dL (about 8 with cardiovascular disease), endoscopy within 24 hours. Glasgow-Blatchford score of 0 to 1 allows outpatient care.",
+    "High-risk ulcer stigmata (active bleeding, visible vessel, adherent clot): endoscopic therapy, then high-dose PPI. Resume aspirin taken for secondary prevention soon, ideally within 1 to 3 days.",
+    "Variceal bleeding: vasoactive drug for 2 to 5 days, ceftriaxone, band ligation within 12 hours; pre-emptive TIPS within 72 hours for high-risk patients (Child-Pugh C 10 to 13, or B with active bleeding).",
+    "Clinically significant portal hypertension: carvedilol lowers decompensation risk. Hold or reduce nonselective beta-blockers with systolic pressure below 90, sodium below 130 or acute kidney injury.",
+    "Ascites: SAAG 1.1 g/dL or more means portal hypertension. Neutrophils 250/uL or more means SBP: cefotaxime or ceftriaxone, plus albumin 1.5 g/kg day 1 and 1 g/kg day 3 in higher-risk patients.",
+    "HRS-AKI: stop diuretics, treat triggers, give albumin, then terlipressin or norepinephrine. Terlipressin can cause respiratory failure: avoid with hypoxemia or severe acute-on-chronic liver failure.",
+    "HCC surveillance: ultrasound plus AFP (AASLD 2023) every 6 months in cirrhosis and in high-risk chronic hepatitis B, even after viral cure.",
+    "Refer for liver transplant evaluation at MELD 15 or higher or after decompensation; in acute liver failure call a transplant center early.",
+    "Acetaminophen transplant criteria (King's College): arterial pH below 7.30 after fluids, or INR above 6.5 plus creatinine above 3.4 mg/dL plus grade III to IV encephalopathy.",
+    "Alcohol-associated hepatitis: Maddrey score 32 or higher or MELD above 20 supports prednisolone if no contraindication; stop if the Lille score exceeds 0.45 at day 7.",
+    "H. pylori without susceptibility data: 14-day optimized bismuth quadruple therapy, then test of cure (ACG 2024).",
+    "Barrett without dysplasia: repeat endoscopy in 3 to 5 years. Confirmed low-grade or high-grade dysplasia: endoscopic eradication is preferred (surveillance is an option for low-grade).",
+    "Eosinophilic esophagitis: at least 15 eosinophils per high-power field. Options: PPI, swallowed topical steroid, elimination diet, dupilumab; dilate strictures.",
+    "Ulcerative colitis severe flare: IV steroids, VTE prophylaxis despite bleeding, exclude C. difficile and CMV; at day 3 to 5 nonresponse, infliximab or cyclosporine, or colectomy.",
+    "Crohn perianal fistula: exclude abscess with MRI or exam under anesthesia, drain or place a seton, then anti-TNF therapy. Smoking cessation lowers recurrence.",
+    "Before anti-TNF: latent TB test and hepatitis B serology. JAK inhibitors carry boxed warnings (clots, cardiac events, cancer, infection). Azathioprine plus allopurinol needs a large dose cut.",
+    "IBD colorectal surveillance: start about 8 years after colonic disease onset, every 1 to 5 years by risk; with primary sclerosing cholangitis start at diagnosis and repeat yearly.",
+    "Pancreatitis: moderate goal-directed lactated Ringer, early oral feeding, no prophylactic antibiotics. Infected necrosis: antibiotics and delayed step-up drainage, ideally after about 4 weeks.",
+    "IPMN high-risk stigmata (Kyoto 2024): obstructive jaundice, enhancing mural nodule 5 mm or more, main duct 10 mm or more, or suspicious or positive cytology: refer fit patients for surgery.",
+    "Adenoma surveillance (US Multi-Society Task Force 2020): 1 to 2 small tubular adenomas 7 to 10 years; 3 to 4 adenomas 3 to 5 years; advanced or 5 to 10 adenomas 3 years; piecemeal removal of 20 mm or more 6 months."
+   ],
+   "mnemonics": [
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "250 treats, 1.1 points",
+     "meaning": "An ascitic neutrophil count of 250 treats as peritonitis; a serum-ascites albumin gradient of 1.1 points to portal hypertension."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Low-pressure kidneys cannot take the brake",
+     "meaning": "When a cirrhotic has hypotension or acute kidney injury, the nonselective beta-blocker that protected them now limits cardiac output: hold it."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Liver damage: R says which door",
+     "meaning": "R = (ALT/ULN) divided by (ALP/ULN). R of 5 or more is hepatocellular, 2 or less is cholestatic, between is mixed."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Wilson: a copper penny with a flat tail",
+     "meaning": "Wilson liver failure shows hemolysis, high bilirubin and an oddly low alkaline phosphatase, with AST above twice ALT."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "Drain the pus before you block the alarm",
+     "meaning": "In fistulizing Crohn disease, anti-TNF therapy over an undrained abscess traps infection; a seton keeps the tract open while the drug works."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Necrosis waits for walls",
+     "meaning": "Intervene on pancreatic necrosis late, once it is walled off (about 4 weeks), starting with the least invasive drainage."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Allopurinol multiplies azathioprine",
+     "meaning": "Blocking xanthine oxidase shunts the thiopurine into active marrow-toxic metabolites; cut the dose to a quarter to a third."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "STOP",
+     "meaning": [
+      "Sepsis control",
+      "Terminate diuretics and nephrotoxins",
+      "Oncotic support with albumin",
+      "Pressor: terlipressin or norepinephrine"
+     ],
+     "note": "Order of action in cirrhosis with hepatorenal physiology."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Liver test patterns",
+     "headers": [
+      "Pattern",
+      "Think of",
+      "Next test"
+     ],
+     "rows": [
+      [
+       "ALT and AST in thousands",
+       "Ischemia, toxin, acute viral",
+       "Acetaminophen level, viral serology, Doppler"
+      ],
+      [
+       "AST over twice ALT, both under 500",
+       "Alcohol",
+       "History, GGT"
+      ],
+      [
+       "High IgG, autoantibodies",
+       "Autoimmune hepatitis",
+       "Liver biopsy"
+      ],
+      [
+       "ALP with AMA",
+       "Primary biliary cholangitis",
+       "Start ursodiol"
+      ],
+      [
+       "ALP with IBD",
+       "Primary sclerosing cholangitis",
+       "MRCP"
+      ],
+      [
+       "Isolated indirect bilirubin",
+       "Gilbert or hemolysis",
+       "Hemolysis labs"
+      ],
+      [
+       "Young, low ALP, hemolysis",
+       "Wilson disease",
+       "Ceruloplasmin, urine copper, slit lamp"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Decompensated cirrhosis",
+     "headers": [
+      "Problem",
+      "First-line",
+      "Next or caution"
+     ],
+     "rows": [
+      [
+       "Ascites",
+       "Sodium restriction, spironolactone with furosemide",
+       "Refractory: large-volume paracentesis with albumin, TIPS"
+      ],
+      [
+       "Encephalopathy",
+       "Treat trigger, lactulose",
+       "Add rifaximin after recurrence"
+      ],
+      [
+       "SBP",
+       "Third-generation cephalosporin, albumin",
+       "Secondary prophylaxis afterwards"
+      ],
+      [
+       "Varices",
+       "Carvedilol or ligation",
+       "Bleed: octreotide, antibiotic, banding"
+      ],
+      [
+       "HRS-AKI",
+       "Albumin plus vasoconstrictor",
+       "Transplant evaluation"
+      ],
+      [
+       "Pain",
+       "Acetaminophen up to about 2 g/day",
+       "Avoid NSAIDs"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "IBD therapy cautions",
+     "headers": [
+      "Drug",
+      "Key risk",
+      "Avoid or check"
+     ],
+     "rows": [
+      [
+       "Anti-TNF",
+       "Reactivated TB and hepatitis B",
+       "Heart failure class III to IV, demyelination"
+      ],
+      [
+       "Thiopurines",
+       "Marrow toxicity, lymphoma, pancreatitis",
+       "TPMT or NUDT15; allopurinol interaction"
+      ],
+      [
+       "Vedolizumab",
+       "Gut selective, favourable safety",
+       "Slower onset"
+      ],
+      [
+       "JAK inhibitors",
+       "Zoster, clots, cardiac events",
+       "Older smokers, prior clot or cancer"
+      ],
+      [
+       "Methotrexate",
+       "Liver and marrow toxicity",
+       "Pregnancy"
+      ],
+      [
+       "Corticosteroids",
+       "Infection, bone loss",
+       "Not for maintenance"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Chronic diarrhea after routine tests",
+     "headers": [
+      "Clue",
+      "Cause",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Older woman, PPI or SSRI, normal colonoscopy",
+       "Microscopic colitis",
+       "Random biopsies; budesonide"
+      ],
+      [
+       "After cholecystectomy or short ileal resection",
+       "Bile acid diarrhea",
+       "Bile acid sequestrant"
+      ],
+      [
+       "Large ileal resection over 100 cm",
+       "Fat malabsorption",
+       "Low-fat diet; sequestrants worsen it"
+      ],
+      [
+       "Greasy stool, alcohol, calcifications",
+       "Pancreatic insufficiency",
+       "Enzyme replacement with meals"
+      ],
+      [
+       "Stops with fasting, high osmotic gap",
+       "Osmotic (lactose, magnesium)",
+       "Remove the agent"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Acute lower or obscure GI bleeding",
+     "steps": [
+      "Assess hemodynamics, anticoagulants and transfusion need (threshold 7 g/dL, higher with heart disease).",
+      "Exclude a brisk upper source when unstable with hematochezia.",
+      "Unstable despite resuscitation: CT angiography, then embolization if active bleeding.",
+      "Stable: inpatient colonoscopy when prepared; very-low-risk patients (Oakland score 8 or less) may go home for outpatient workup.",
+      "If upper and lower endoscopy are negative, do video capsule endoscopy.",
+      "Treat lesions found by capsule with device-assisted enteroscopy; in active rebleeding, use CT angiography."
+     ]
+    }
+   ],
+   "traps": [
+    "Giving plasma to correct a high INR before paracentesis or banding in cirrhosis: INR does not predict bleeding and volume raises portal pressure.",
+    "Starting antibiotics for fever and sterile necrosis in the first week of pancreatitis: this is inflammation unless infection is shown or strongly suspected.",
+    "Raising lactulose endlessly or restricting protein in encephalopathy: look for a trigger, add rifaximin and keep protein adequate.",
+    "Treating a pseudo-obstruction or toxic colon with antimotility drugs, or giving neostigmine before mechanical obstruction is excluded.",
+    "Stopping HCC surveillance after hepatitis C cure or hepatitis B suppression when cirrhosis is present.",
+    "Using a bile acid sequestrant after a long ileal resection: the bile acid pool is already depleted and steatorrhea gets worse.",
+    "Prescribing tenofovir disoproxil fumarate with kidney disease or osteoporosis when entecavir or tenofovir alafenamide is suitable.",
+    "Ordering ERCP for diagnosis alone: use MRCP or endoscopic ultrasound and keep ERCP for treatment because of pancreatitis risk."
+   ]
+  },
+  {
+   "system": "id",
+   "overview": "Board-level infectious disease rewards the second step: which drug to switch to once the organism is known, how long to treat, when to get imaging or surgery, and what not to treat. Organize by host (normal, HIV with a CD4 count, neutropenic, transplant, asplenic, traveller) because the host decides the organisms. Then drill endocarditis, S. aureus bacteremia, opportunistic thresholds, antifungal choices, drug toxicities and interactions, and short-course stewardship.",
+   "focus": {
+    "im": [
+     "Inpatient syndromes: sepsis, bacteremia, endocarditis, meningitis, osteomyelitis, with source control and duration.",
+     "Immunocompromised hosts: HIV thresholds and ART timing, neutropenia, solid organ transplant, biologics and asplenia.",
+     "Stewardship: de-escalation, oral step-down, short courses, not treating colonization, and drug interactions and toxicity."
+    ]
+   },
+   "mustKnow": [
+    "S. aureus in one blood culture is never a contaminant: ID consult, remove the source, repeat cultures until clear, echocardiogram. At least 14 days IV if uncomplicated, 4-6 weeks if complicated.",
+    "MSSA: cefazolin or nafcillin, never vancomycin by choice. MRSA: vancomycin (AUC 400-600) or daptomycin. Daptomycin is inactivated in the lung; follow CK.",
+    "Endocarditis surgery: heart failure from valve damage, abscess or new heart block, fungal or resistant organisms, persistent bacteremia, recurrent emboli with large vegetation.",
+    "E. faecalis endocarditis: ampicillin plus ceftriaxone for 6 weeks. Viridans, penicillin susceptible, native valve: penicillin G or ceftriaxone 4 weeks. S. gallolyticus: colonoscopy.",
+    "Dental prophylaxis only for prosthetic material, prior endocarditis, certain congenital disease or transplant valvulopathy: amoxicillin 2 g; if anaphylaxis, azithromycin or doxycycline, not clindamycin (AHA 2021).",
+    "Culture-negative endocarditis: prior antibiotics first; then Coxiella, Bartonella, Brucella, Tropheryma whipplei (serology and molecular testing).",
+    "HIV prophylaxis: CD4 below 200, TMP-SMX for Pneumocystis; below 100 with Toxoplasma IgG, TMP-SMX double strength. No primary MAC prophylaxis if ART starts promptly.",
+    "Pneumocystis: TMP-SMX 21 days; add prednisone if PaO2 below 70 mm Hg or A-a gradient 35 or more.",
+    "ART starts as soon as possible. With TB outside the CNS, within 2 weeks. With cryptococcal meningitis, wait about 4-6 weeks. Cryptococcus: liposomal amphotericin plus flucytosine and serial lumbar punctures for high pressure.",
+    "Check HLA-B*5701 before abacavir and HBsAg before any regimen: with hepatitis B use tenofovir plus emtricitabine or lamivudine. Avoid DTG/3TC in that case.",
+    "Candidemia: echinocandin, remove catheter, eye exam, 14 days past clearance. Aspergillosis: voriconazole or isavuconazole. Mucormycosis: liposomal amphotericin plus debridement.",
+    "Histoplasma and Blastomyces: itraconazole if mild to moderate, liposomal amphotericin if severe or CNS. Coccidioides: fluconazole or itraconazole; lifelong azole for meningitis.",
+    "Neutropenic fever (ANC below 500): cultures then antipseudomonal beta-lactam within 1 hour. Add vancomycin only for line, skin or lung infection, instability or MRSA risk; add mold coverage if fever persists 4-7 days.",
+    "Transplant timeline: first month, hospital and surgical infections; months 1-6, opportunists (CMV, Pneumocystis, BK, Aspergillus, Nocardia); later, community infections.",
+    "CMV risk is highest with donor positive, recipient negative. Diagnose by plasma PCR. Valganciclovir causes leukopenia; resistance calls for foscarnet or maribavir.",
+    "C. difficile (IDSA/SHEA 2021): fidaxomicin preferred for an initial episode, vancomycin acceptable. Fulminant: vancomycin 500 mg four times daily plus IV metronidazole. Do not test formed stool or test of cure.",
+    "Short courses: non-severe CAP stable, 3-5 days; cellulitis 5 days; complicated UTI and uncomplicated gram-negative bacteremia about 7 days (IDSA 2025 for complicated UTI).",
+    "ESBL bacteremia: carbapenem (IDSA 2026). AmpC risk organisms (Enterobacter cloacae): cefepime. Nitrofurantoin and oral fosfomycin only for cystitis. Do not treat asymptomatic bacteriuria except in pregnancy or before urologic procedures with mucosal trauma.",
+    "Latent TB: 3 months weekly isoniazid-rifapentine, 4 months rifampin, or 3 months isoniazid-rifampin preferred (CDC/NTCA 2020). Exclude active disease first; check rifamycin interactions.",
+    "Bacterial meningitis: dexamethasone with or before the first antibiotic; ceftriaxone plus vancomycin, add ampicillin if over 50 or immunocompromised. CT first only for immunocompromise, seizure, focal deficit, papilledema or low consciousness.",
+    "Fever after travel: smear for malaria first, repeat if negative. Severe falciparum: IV artesunate. Vivax and ovale need primaquine or tafenoquine after a G6PD test. Typhoid from Pakistan may be extensively resistant: azithromycin or carbapenem.",
+    "Before rituximab or other strong immunosuppression screen hepatitis B (including core antibody) and latent TB; treat Strongyloides risk with ivermectin before steroids."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "HARPE",
+     "meaning": [
+      "Heart failure from valve destruction",
+      "Abscess or new heart block",
+      "Resistant or fungal organism",
+      "Persistent bacteremia despite therapy",
+      "Emboli that recur with a large vegetation"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "HACEK",
+     "meaning": [
+      "Haemophilus species",
+      "Aggregatibacter species",
+      "Cardiobacterium hominis",
+      "Eikenella corrodens",
+      "Kingella kingae"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SPACE",
+     "meaning": [
+      "Serratia",
+      "Pseudomonas",
+      "Acinetobacter",
+      "Citrobacter",
+      "Enterobacter"
+     ],
+     "note": "Older memory aid for organisms with chromosomal resistance. For clinically important inducible AmpC, think Enterobacter cloacae complex, Klebsiella aerogenes and Citrobacter freundii (IDSA)."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "TB soon, crypto later",
+     "meaning": "Start ART early with tuberculosis and delay it with cryptococcal meningitis."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Mucor is wide and ribbony, Aspergillus is narrow and forked",
+     "meaning": "Few septa and wide angles versus regular septa and acute angles under the microscope."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "200, 100, and go",
+     "meaning": "CD4 below 200 covers Pneumocystis, below 100 covers Toxoplasma, and ART starts without delay."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Inhibitors intoxicate, inducers invite rejection",
+     "meaning": "Azoles and clarithromycin raise calcineurin inhibitor levels; rifampin lowers them."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "PIES",
+     "meaning": [
+      "Pull the central line",
+      "Initiate an echinocandin",
+      "Eye examination with dilation",
+      "Serial blood cultures until clear"
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Endocarditis: organism to therapy",
+     "headers": [
+      "Organism",
+      "Preferred therapy",
+      "Remember"
+     ],
+     "rows": [
+      [
+       "MSSA, native",
+       "Cefazolin or nafcillin, about 6 weeks",
+       "No gentamicin"
+      ],
+      [
+       "MRSA, native",
+       "Vancomycin or daptomycin",
+       "Clearance cultures"
+      ],
+      [
+       "Staph, prosthetic",
+       "Base drug + rifampin + gentamicin",
+       "Add rifampin once blood cultures clear"
+      ],
+      [
+       "Viridans, susceptible",
+       "Penicillin G or ceftriaxone, 4 weeks",
+       "Dental source"
+      ],
+      [
+       "E. faecalis",
+       "Ampicillin + ceftriaxone, 6 weeks",
+       "Spares kidneys"
+      ],
+      [
+       "HACEK",
+       "Ceftriaxone, 4 weeks native",
+       "No longer usually culture negative"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Antimicrobial toxicities",
+     "headers": [
+      "Drug",
+      "Watch for"
+     ],
+     "rows": [
+      [
+       "Vancomycin",
+       "Kidney injury, infusion reaction"
+      ],
+      [
+       "Daptomycin",
+       "Myopathy, eosinophilic pneumonia"
+      ],
+      [
+       "Linezolid",
+       "Cytopenias, neuropathy, serotonin syndrome"
+      ],
+      [
+       "TMP-SMX",
+       "Hyperkalemia, creatinine rise, rash, marrow"
+      ],
+      [
+       "Fluoroquinolones",
+       "Tendon, aorta, neuropathy, QT, delirium"
+      ],
+      [
+       "Cefepime",
+       "Neurotoxicity in kidney failure"
+      ],
+      [
+       "Voriconazole",
+       "Vision, liver, QT, periostitis"
+      ],
+      [
+       "Amphotericin B",
+       "Kidney injury, low potassium and magnesium"
+      ],
+      [
+       "Aminoglycosides",
+       "Kidney and ear toxicity"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "HIV opportunistic infections",
+     "headers": [
+      "Infection",
+      "CD4 usually",
+      "Clue",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Pneumocystis",
+       "<200",
+       "Diffuse ground glass, high beta-glucan",
+       "TMP-SMX +/- steroids"
+      ],
+      [
+       "Toxoplasma",
+       "<100",
+       "Multiple ring lesions",
+       "Pyrimethamine-sulfadiazine-leucovorin"
+      ],
+      [
+       "Cryptococcus",
+       "<100",
+       "Headache, high pressure, antigen",
+       "Amphotericin + flucytosine"
+      ],
+      [
+       "PML",
+       "<200",
+       "Nonenhancing white matter lesions",
+       "ART"
+      ],
+      [
+       "CMV retinitis",
+       "<50",
+       "Floaters, hemorrhage",
+       "Ganciclovir or valganciclovir"
+      ],
+      [
+       "MAC",
+       "<50",
+       "Fever, wasting, anemia",
+       "Macrolide + ethambutol"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Travel fever by incubation",
+     "headers": [
+      "Onset after return",
+      "Think of"
+     ],
+     "rows": [
+      [
+       "Under 14 days",
+       "Malaria, dengue, chikungunya, Zika, rickettsia, typhoid, leptospirosis"
+      ],
+      [
+       "2 to 6 weeks",
+       "Malaria, typhoid, acute HIV, hepatitis A or E, acute schistosomiasis, amebic abscess"
+      ],
+      [
+       "Over 6 weeks",
+       "Vivax or ovale malaria, tuberculosis, hepatitis B, visceral leishmaniasis"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "S. aureus bacteremia",
+     "steps": [
+      "Treat at once: vancomycin until susceptibility, then cefazolin or nafcillin for MSSA.",
+      "Consult infectious disease and search for source and metastatic sites.",
+      "Remove infected catheters and drain collections.",
+      "Repeat blood cultures every 24-48 hours until negative.",
+      "Echocardiogram; use TEE with prosthetic material, device, persistence or unclear source.",
+      "Set duration: 14 days only if strictly uncomplicated, otherwise 4-6 weeks."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Neutropenic fever",
+     "steps": [
+      "Confirm ANC below 500 or expected to fall, with temperature 38.3°C once or 38.0°C sustained.",
+      "Blood cultures from each lumen and a vein, then antipseudomonal beta-lactam within 1 hour.",
+      "Add vancomycin only for a specific indication; stop it if cultures do not support it.",
+      "Selected low-risk outpatients may take oral ciprofloxacin plus amoxicillin-clavulanate.",
+      "Fever after 4-7 days: CT chest and add mold-active antifungal."
+     ]
+    }
+   ],
+   "traps": [
+    "Calling S. aureus or Candida in blood a contaminant: both demand full evaluation and treatment.",
+    "Staying on vancomycin for MSSA because the patient is improving: switch to cefazolin or nafcillin.",
+    "Treating a positive urine culture or catheter urine without symptoms, especially in older adults.",
+    "Using daptomycin for pneumonia, or nitrofurantoin for pyelonephritis or bacteremia.",
+    "Using piperacillin-tazobactam for ESBL bacteremia because it is reported susceptible.",
+    "Giving rifamycins without checking anticoagulants, calcineurin inhibitors, hormonal contraception and antiretrovirals.",
+    "Delaying antibiotics or dexamethasone in meningitis to obtain CT or lumbar puncture: draw blood cultures and treat first.",
+    "Using voriconazole for mucormycosis or an echinocandin for Cryptococcus: neither works.",
+    "Ordering IgG and IgM serology to diagnose active CMV in an immunosuppressed host instead of viral load PCR.",
+    "Stopping at one negative malaria smear when suspicion remains: repeat over 48-72 hours."
+   ]
+  },
+  {
+   "system": "endo",
+   "overview": "Board-level endocrinology is less about naming the disease than about the second step: which test localizes, which drug the comorbidity rules out, what to replace first and what to leave alone. Expect diabetes management across heart, kidney, frailty and hospital settings, thyroid results distorted by drugs and illness, bone therapy sequencing, and pituitary and adrenal emergencies.",
+   "focus": {
+    "im": [
+     "Choosing diabetes therapy by organ disease, hypoglycemia risk, frailty and hospital context, including when A1c misleads.",
+     "Biochemistry before imaging, then localization: petrosal sinus and adrenal venous sampling, radionuclide scans.",
+     "Drug-induced disease: amiodarone, immune checkpoint inhibitors, glucocorticoids, lithium, SGLT2 inhibitors.",
+     "What not to do: treating sick euthyroid results, thyroxine before cortisol, radioiodine in active eye disease, biopsy before excluding pheochromocytoma."
+    ]
+   },
+   "mustKnow": [
+    "Atherosclerotic disease: GLP-1 agonist or SGLT2 inhibitor with proven benefit. Heart failure or CKD: SGLT2 inhibitor (eGFR 20 or more). Albuminuric T2D CKD on RAS blocker: consider finerenone.",
+    "DKA (2024 consensus): glucose 200 or more or known diabetes, ketones, pH under 7.3 or bicarbonate under 18. Insulin once potassium is 3.5 or more; add dextrose under 250.",
+    "Overlap insulin infusion with subcutaneous basal by 1-2 hours. Bicarbonate only if pH is under 7.0.",
+    "Hospital glucose goals (ADA 2026): 140-180 mg/dL in most ICU patients, 100-180 outside the ICU if lows are avoided. Use scheduled basal-based insulin, not sliding scale alone.",
+    "Morning prednisone causes afternoon hyperglycemia: use NPH. Stop most SGLT2 inhibitors 3 days (ertugliflozin 4) before surgery.",
+    "A1c is falsely low with hemolysis, transfusion and erythropoietin; use glucose monitoring.",
+    "Amiodarone thyrotoxicosis: type 1 (diseased gland, flow present) gets methimazole; type 2 (destructive, no flow) gets glucocorticoid.",
+    "Thyroid storm order: beta blocker, thionamide (PTU), then iodine at least 1 hour later, glucocorticoid. Myxedema coma: hydrocortisone then IV levothyroxine.",
+    "Active moderate-severe Graves orbitopathy: methimazole or surgery, not radioiodine.",
+    "Cushing: confirm with two abnormal tests, then ACTH. Low ACTH: adrenal CT. High: pituitary MRI, petrosal sinus sampling if unclear.",
+    "Primary aldosteronism: screen with aldosterone and renin, confirm when needed, CT, then venous sampling for surgical candidates. MRA for bilateral disease.",
+    "Adrenal incidentaloma: 1-mg dexamethasone test for all; metanephrines unless CT shows a clearly lipid-rich benign mass; aldosterone-renin if hypertensive or hypokalemic. No biopsy before excluding pheochromocytoma.",
+    "Central adrenal insufficiency spares aldosterone. Replace hydrocortisone before levothyroxine.",
+    "Sick days: double or triple glucocorticoid; vomiting needs parenteral hydrocortisone.",
+    "MEN1: parathyroid, pituitary, pancreas. MEN2A: medullary thyroid, pheochromocytoma, parathyroid. Exclude pheochromocytoma before surgery.",
+    "Severe hypercalcemia: saline, calcitonin, bisphosphonate (denosumab if kidney failure). Steroids for calcitriol-mediated causes.",
+    "Asymptomatic hyperparathyroidism surgery: age under 50, calcium more than 1 mg/dL above normal, T-score -2.5 or lower or vertebral fracture, eGFR under 60, stones or high urine calcium.",
+    "Very high fracture risk: anabolic first then antiresorptive. No romosozumab after recent MI or stroke. Never stop denosumab without a following agent.",
+    "Macroprolactinoma: cabergoline first even with field defect. Other large pituitary tumors with field loss: surgery.",
+    "Diagnose SIADH only after thyroid and adrenal function are shown to be normal."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "MPH",
+     "meaning": [
+      "Medullary thyroid carcinoma",
+      "Pheochromocytoma",
+      "Hyperparathyroidism"
+     ],
+     "note": "MEN2A."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Adrenal before thyroid",
+     "meaning": "Give hydrocortisone before levothyroxine whenever both may be lacking."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Type 1 makes, type 2 leaks",
+     "meaning": "Amiodarone thyrotoxicosis: synthesis needs a thionamide, leakage needs a steroid."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Build, then lock",
+     "meaning": "Anabolic bone drug first, antiresorptive after."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Prove, then picture",
+     "meaning": "Establish hormone excess biochemically before imaging."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Block, stop, cap, soothe",
+     "meaning": "Thyroid storm: beta blocker, thionamide, iodine after an hour, steroid."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "PPP",
+     "meaning": [
+      "Parathyroid",
+      "Pituitary",
+      "Pancreas"
+     ],
+     "note": "MEN1."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Drug-induced endocrine disease",
+     "headers": [
+      "Drug",
+      "Effect",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Amiodarone",
+       "Hypo- or hyperthyroidism",
+       "TSH every 6 months"
+      ],
+      [
+       "Lithium",
+       "Hypothyroidism, nephrogenic DI, high calcium",
+       "Monitor TSH, calcium, sodium"
+      ],
+      [
+       "Checkpoint inhibitor",
+       "Hypophysitis, thyroiditis, diabetes",
+       "Cortisol, ACTH, TSH, glucose"
+      ],
+      [
+       "Glucocorticoid",
+       "Hyperglycemia, bone loss, adrenal suppression",
+       "Afternoon glucose, bone protection, taper"
+      ],
+      [
+       "SGLT2 inhibitor",
+       "Ketoacidosis with modest glucose",
+       "Sick-day and surgery holds"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Calcium patterns",
+     "headers": [
+      "Condition",
+      "Ca",
+      "Phos",
+      "PTH"
+     ],
+     "rows": [
+      [
+       "Primary hyperparathyroidism",
+       "High",
+       "Low",
+       "High or normal"
+      ],
+      [
+       "Familial hypocalciuric",
+       "High",
+       "Low-normal",
+       "Normal or high, low urine Ca"
+      ],
+      [
+       "Granulomatous",
+       "High",
+       "Normal or high",
+       "Low"
+      ],
+      [
+       "Hypoparathyroidism",
+       "Low",
+       "High",
+       "Low"
+      ],
+      [
+       "Osteomalacia",
+       "Low",
+       "Low",
+       "High"
+      ],
+      [
+       "Hungry bone",
+       "Low",
+       "Low",
+       "Normal or high"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Osteoporosis drugs",
+     "headers": [
+      "Drug",
+      "Use",
+      "Caution"
+     ],
+     "rows": [
+      [
+       "Bisphosphonate",
+       "Usual first line",
+       "Low clearance, esophageal disease"
+      ],
+      [
+       "Denosumab",
+       "Kidney impairment, failure of others",
+       "Rebound fractures if stopped; low Ca in CKD"
+      ],
+      [
+       "Teriparatide or abaloparatide",
+       "Very high risk",
+       "Prior radiation, bone cancer"
+      ],
+      [
+       "Romosozumab",
+       "Very high risk, 12 months",
+       "Recent MI or stroke"
+      ],
+      [
+       "Raloxifene",
+       "Vertebral risk with breast cancer concern",
+       "Thrombosis"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Adrenal incidentaloma",
+     "steps": [
+      "Review CT features: size, density in Hounsfield units, washout.",
+      "Test every patient with 1-mg overnight dexamethasone suppression.",
+      "Measure plasma or urine metanephrines unless the mass is clearly lipid-rich.",
+      "Check aldosterone and renin if hypertensive or hypokalemic.",
+      "Resect functioning or suspicious masses, after alpha blockade when needed.",
+      "Follow indeterminate masses with repeat assessment."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Low TSH workup",
+     "steps": [
+      "Repeat with free T4 and total T3.",
+      "Review drugs: amiodarone, glucocorticoids, dopamine, biotin, thyroid hormone.",
+      "Check thyrotropin receptor antibodies or radioiodine uptake.",
+      "High diffuse uptake: Graves; focal: toxic nodule.",
+      "Low uptake: thyroiditis, iodine load or exogenous hormone (low thyroglobulin)."
+     ]
+    }
+   ],
+   "traps": [
+    "Treating abnormal thyroid tests in critically ill patients without clinical disease.",
+    "Giving iodine before a thionamide in thyroid storm.",
+    "Adding more basal insulin when fasting glucose is already at goal.",
+    "Sending a patient to adrenalectomy on CT findings alone in primary aldosteronism.",
+    "Giving a bisphosphonate to unrecognized osteomalacia or to someone with low calcium.",
+    "Forgetting that biotin supplements can falsify thyroid and other immunoassays.",
+    "Beginning a beta blocker before alpha blockade in pheochromocytoma.",
+    "Waiting for test results before hydrocortisone in suspected adrenal crisis or apoplexy."
+   ]
+  },
+  {
+   "system": "rheum",
+   "overview": "The outline lists inflammatory arthritis, crystal disease, lupus and related disorders, vasculitis, myositis, osteoporosis, osteoarthritis and regional musculoskeletal pain. At this level the question is usually the next step: which test settles it, which drug is safe with this patient's kidneys, heart or other medicines, what to monitor, and what not to order. Study each disease with its antibody, its organ threat and its treatment ladder.",
+   "focus": {
+    "im": [
+     "Treatment after first-line failure: steroid-sparing and biologic agents, their screening before use and their boxed warnings.",
+     "Organ-threatening disease that needs urgent action: giant cell arteritis, ANCA vasculitis, lupus nephritis, scleroderma renal crisis, cord compression, septic joint.",
+     "Comorbidity and interaction problems (CKD, heart disease, anticoagulants, azathioprine), bone health, and avoiding unhelpful tests."
+    ]
+   },
+   "mustKnow": [
+    "Gout flare: NSAID, low-dose colchicine (1.2 mg then 0.6 mg an hour later) or glucocorticoid. In CKD or on anticoagulation, a glucocorticoid is often safest.",
+    "Urate lowering (ACR 2020): tophi, erosions or 2 or more flares a year. Allopurinol 100 mg or less to start, titrate to urate below 6 mg/dL, with 3 to 6 months or more of prophylaxis.",
+    "Test HLA-B*58:01 before allopurinol in people of Southeast Asian or African American ancestry. Never combine xanthine oxidase inhibitors with full-dose azathioprine.",
+    "Colchicine toxicity rises with CKD and strong CYP3A4 or P-gp inhibitors such as clarithromycin and cyclosporine.",
+    "CPPD in a person under about 55 or with severe disease: check iron studies, calcium and PTH, magnesium and phosphate.",
+    "Rheumatoid arthritis (ACR 2021): methotrexate first, with folic acid. If not at target, add a biologic or targeted agent (or triple therapy). Screen for TB and hepatitis B and C first.",
+    "Methotrexate: avoid with significant CKD (CrCl under about 30), liver disease, heavy alcohol use or pregnancy; watch counts, liver tests and new cough.",
+    "JAK inhibitors carry an FDA boxed warning: infection, cancer, cardiac events, thrombosis and death. Prefer a TNF inhibitor first in older smokers and those with cardiac disease.",
+    "Anti-TNF: reactivates TB and hepatitis B; avoid in advanced heart failure and demyelinating disease. No live vaccines on biologics.",
+    "Axial spondyloarthritis: NSAIDs and exercise, then TNF or IL-17 inhibitor. With IBD use a monoclonal TNF antibody; avoid IL-17 inhibitors and etanercept.",
+    "Lupus: hydroxychloroquine for all (5 mg/kg actual weight or less, retinal screening); keep prednisone as low as possible, ideally 5 mg or less (ACR 2025).",
+    "Lupus nephritis: biopsy at proteinuria above 0.5 g/g (ACR 2024). Proliferative classes need glucocorticoids with combination immunosuppression.",
+    "Antiphospholipid syndrome with thrombosis: warfarin, not a DOAC, especially if triple positive. In pregnancy use heparin with low-dose aspirin.",
+    "Systemic sclerosis: ACE inhibitor for renal crisis; yearly echocardiogram and PFT with DLCO for pulmonary hypertension; CT for interstitial lung disease; avoid high-dose steroids.",
+    "Sjogren disease: anti-Ro and anti-La, dry eyes and mouth; lymphoma risk (persistent parotid enlargement, purpura, low C4). Anti-Ro in pregnancy risks fetal heart block.",
+    "Giant cell arteritis: start glucocorticoids before biopsy; tocilizumab spares steroids; watch for aortic aneurysm. Polymyalgia: prednisone about 12.5 to 25 mg.",
+    "ANCA vasculitis: severe disease is induced with glucocorticoids plus rituximab or cyclophosphamide; maintain with rituximab.",
+    "Polyarteritis nodosa: medium vessels, hepatitis B, mononeuritis, gut and testicular pain; no glomerulonephritis, ANCA negative.",
+    "Myositis: check creatine kinase and myositis antibodies; dermatomyositis needs cancer screening; anti-Jo-1 signals interstitial lung disease; anti-HMGCR follows statins.",
+    "Adult-onset Still disease: daily spiking fever, salmon rash, arthritis, leukocytosis, very high ferritin; exclude infection and lymphoma; watch for macrophage activation.",
+    "Osteoporosis: oral or IV bisphosphonate first; anabolic first for very high risk. Reassess after 3 to 5 years; never stop denosumab without a bisphosphonate.",
+    "Native septic arthritis or stable vertebral osteomyelitis: get the organism first (aspiration, blood cultures, biopsy) unless the patient is septic or has neurologic deficit."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SOAP BRAIN MD",
+     "meaning": [
+      "Serositis",
+      "Oral ulcers",
+      "Arthritis",
+      "Photosensitivity",
+      "Blood disorders",
+      "Renal disease",
+      "ANA positive",
+      "Immunologic antibodies",
+      "Neurologic disease",
+      "Malar rash",
+      "Discoid rash"
+     ],
+     "note": "Older lupus criteria, useful as a clinical checklist; the 2019 criteria require a positive ANA first."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "CREST",
+     "meaning": [
+      "Calcinosis",
+      "Raynaud phenomenon",
+      "Esophageal dysmotility",
+      "Sclerodactyly",
+      "Telangiectasia"
+     ],
+     "note": "Limited cutaneous systemic sclerosis."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "ELK",
+     "meaning": [
+      "Ear, nose and sinus disease",
+      "Lung nodules and hemorrhage",
+      "Kidney glomerulonephritis"
+     ],
+     "note": "Granulomatosis with polyangiitis."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Jo has lungs and rough hands",
+     "meaning": "Anti-Jo-1: antisynthetase syndrome with interstitial lung disease, mechanic's hands, arthritis and fever."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Smith is specific, DNA drives the kidney",
+     "meaning": "Anti-Smith is highly specific for lupus; anti-dsDNA tracks activity and nephritis."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Yellow when parallel is gout",
+     "meaning": "Urate needles are yellow when parallel to the polarizer axis; CPPD rhomboids are blue when parallel."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "No denosumab holiday",
+     "meaning": "Bisphosphonates linger in bone; denosumab does not, so stopping it needs a bisphosphonate."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Statin stopped, weakness did not",
+     "meaning": "Think anti-HMGCR necrotizing myopathy and treat with immunosuppression."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Antibodies",
+     "headers": [
+      "Antibody",
+      "Points to"
+     ],
+     "rows": [
+      [
+       "Anti-dsDNA, anti-Smith",
+       "Lupus"
+      ],
+      [
+       "Antihistone",
+       "Drug-induced lupus"
+      ],
+      [
+       "Anti-CCP",
+       "Rheumatoid arthritis"
+      ],
+      [
+       "Anti-Ro, anti-La",
+       "Sjogren, neonatal lupus"
+      ],
+      [
+       "Anticentromere",
+       "Limited systemic sclerosis"
+      ],
+      [
+       "Anti-Scl-70, RNA polymerase III",
+       "Diffuse systemic sclerosis"
+      ],
+      [
+       "Anti-Jo-1, anti-Mi-2",
+       "Antisynthetase, dermatomyositis"
+      ],
+      [
+       "PR3, MPO ANCA",
+       "GPA, MPA"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Antirheumatic drugs: safety",
+     "headers": [
+      "Drug",
+      "Watch for",
+      "Avoid in"
+     ],
+     "rows": [
+      [
+       "Methotrexate",
+       "Liver, marrow, lung toxicity",
+       "Pregnancy, CKD, liver disease"
+      ],
+      [
+       "Leflunomide",
+       "Liver, hypertension; cholestyramine washout",
+       "Pregnancy, liver disease"
+      ],
+      [
+       "Hydroxychloroquine",
+       "Retinopathy, QT",
+       "Existing maculopathy"
+      ],
+      [
+       "TNF inhibitors",
+       "TB, infection",
+       "Heart failure III-IV, demyelination"
+      ],
+      [
+       "IL-6 inhibitors",
+       "Masked infection, lipids, neutropenia",
+       "Diverticulitis history"
+      ],
+      [
+       "JAK inhibitors",
+       "Zoster, clots, cardiac events, cancer",
+       "High cardiovascular or cancer risk"
+      ],
+      [
+       "Cyclophosphamide",
+       "Cystitis, infertility, bladder cancer",
+       "Pregnancy"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Vasculitis look-alikes",
+     "headers": [
+      "Disease",
+      "Vessels",
+      "Clue"
+     ],
+     "rows": [
+      [
+       "Giant cell arteritis",
+       "Large, age over 50",
+       "Jaw claudication, vision"
+      ],
+      [
+       "Takayasu",
+       "Large, young women",
+       "Arm claudication, pulse deficit"
+      ],
+      [
+       "Polyarteritis nodosa",
+       "Medium",
+       "Hepatitis B, microaneurysms"
+      ],
+      [
+       "GPA",
+       "Small",
+       "Sinus, lung, kidney, PR3"
+      ],
+      [
+       "EGPA",
+       "Small",
+       "Asthma, eosinophilia"
+      ],
+      [
+       "Cryoglobulinemic",
+       "Small",
+       "Hepatitis C, low C4, purpura"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Inflammatory arthritis",
+     "headers": [
+      "Disease",
+      "Pattern",
+      "Radiograph"
+     ],
+     "rows": [
+      [
+       "Rheumatoid",
+       "Symmetric MCP, PIP, wrists",
+       "Periarticular osteopenia, marginal erosions"
+      ],
+      [
+       "Psoriatic",
+       "DIP, dactylitis, asymmetric",
+       "Pencil-in-cup, new bone"
+      ],
+      [
+       "Gout",
+       "First MTP, ankle, knee",
+       "Punched-out erosions, overhanging edge"
+      ],
+      [
+       "CPPD",
+       "Knee, wrist, MCP",
+       "Chondrocalcinosis"
+      ],
+      [
+       "Axial spondyloarthritis",
+       "Spine, sacroiliac",
+       "Sacroiliitis, syndesmophytes"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Acute hot joint",
+     "steps": [
+      "Ask about prior crystal disease, prosthesis, immunosuppression, injection drug use and sexual history.",
+      "Draw blood cultures and aspirate the joint before antibiotics; send cell count, Gram stain, culture and crystals.",
+      "Start empiric antibiotics after sampling if infection is likely, guided by Gram stain and risk factors.",
+      "Arrange drainage for septic arthritis and orthopedic care for any prosthetic joint.",
+      "If cultures are negative and crystals present, treat the flare with drugs chosen around kidney function and comorbidity."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected giant cell arteritis",
+     "steps": [
+      "New headache, jaw claudication, visual symptoms or polymyalgia after age 50 with raised markers.",
+      "Start high-dose glucocorticoid at once; consider IV pulses if vision is threatened.",
+      "Confirm with temporal artery biopsy or vascular imaging soon after.",
+      "Add tocilizumab to spare steroids; taper by symptoms.",
+      "Watch for relapse, bone loss, glucose and aortic aneurysm."
+     ]
+    }
+   ],
+   "traps": [
+    "Ordering antibody panels for fatigue or pain without clinical features produces false positives and worry.",
+    "A normal serum urate during a flare does not rule out gout; aspirate and recheck later.",
+    "Crystals in joint fluid do not exclude infection; send cultures.",
+    "Do not give high-dose glucocorticoids for joint pain in diffuse systemic sclerosis: renal crisis can follow.",
+    "Do not use a DOAC for triple-positive antiphospholipid syndrome.",
+    "Do not wait for biopsy before treating suspected giant cell arteritis.",
+    "Stopping denosumab or delaying a dose without a bisphosphonate invites multiple vertebral fractures.",
+    "C-reactive protein can be falsely reassuring on tocilizumab; judge infection and disease activity clinically.",
+    "Forgetting the cervical spine before intubation in long-standing rheumatoid arthritis can injure the cord."
+   ]
+  },
+  {
+   "system": "heme",
+   "overview": "Board-level hematology is about the second decision: which hemolysis or thrombocytopenia this is, what cannot wait for confirmation, which anticoagulant and for how long, how to manage bleeding and procedures, and which abnormal count is a marrow disease. Learn the emergencies first (TTP, HIT, APL, sickle crises, hyperviscosity, reversal), then the long-term management of clots and myeloid and plasma cell disorders.",
+   "focus": {
+    "im": [
+     "Thrombocytopenia and hemolysis with a time course: separate HIT, TTP, DIC, drug effect, liver disease and ITP, and know which needs treatment before the confirming test.",
+     "Anticoagulation decisions: duration, cancer, kidney failure, antiphospholipid syndrome, pregnancy, periprocedural interruption without bridging, and reversal.",
+     "Marrow and plasma cell disorders: myeloproliferative neoplasms, myelodysplasia, acute leukemia emergencies, MGUS to myeloma, and hyperviscosity.",
+     "Transfusion medicine: restrictive thresholds, special products and reaction types."
+    ]
+   },
+   "mustKnow": [
+    "Restrictive transfusion: threshold 7 g/dL for most stable inpatients (AABB 2023); about 8 g/dL with preexisting cardiac disease or orthopedic surgery. Acute MI with anemia may justify a threshold near 10.",
+    "Iron (ASH 2026): ferritin 30 ng/mL or less is diagnostic, up to 50 may count with symptoms or risk; with inflammation, ferritin under 100 or saturation under 20% supports it. Give IV iron for intolerance, malabsorption, ongoing losses or dialysis.",
+    "Before an erythropoiesis-stimulating agent in CKD, replete iron (KDIGO). Do not target a normal hemoglobin: stroke and thrombosis rise. Use great caution with active cancer or prior stroke.",
+    "Warm autoimmune hemolysis: IgG-positive DAT, spherocytes; glucocorticoids, rituximab. Cold agglutinin disease: C3-positive, IgG-negative, cold-induced symptoms; rituximab-based therapy or sutimlimab, steroids do not work.",
+    "Paroxysmal nocturnal hemoglobinuria: hemolysis, cytopenias and thrombosis in odd veins; flow cytometry for GPI-anchored proteins; complement inhibitors after meningococcal vaccination.",
+    "TTP: microangiopathy with thrombocytopenia and often little kidney injury; ADAMTS13 below 10%. Start plasma exchange and glucocorticoids without waiting; add rituximab and caplacizumab for immune TTP.",
+    "Complement-mediated HUS: microangiopathy with marked kidney injury and normal ADAMTS13; treat with eculizumab or ravulizumab.",
+    "HIT: platelet fall over 50%, days 5 to 10, with thrombosis. 4T score 3 or less: do not test, continue heparin. Intermediate or high: stop all heparin, start a non-heparin anticoagulant, send PF4 antibody then functional assay.",
+    "Adult ITP: treat for platelets under about 30,000 or bleeding. ASH 2026 suggests steroids (6 weeks or less) plus rituximab or a thrombopoietic agent over steroids alone; IVIG for a fast rise. After steroids: thrombopoietic agent (preferred) or rituximab. Delay splenectomy 1 year.",
+    "Unprovoked proximal DVT or PE with low or moderate bleeding risk: extended anticoagulation; after 6 months apixaban 2.5 mg or rivaroxaban 10 mg is an option.",
+    "Do not use direct oral anticoagulants for mechanical valves, moderate or severe mitral stenosis, or triple-positive antiphospholipid syndrome.",
+    "Cancer-associated thrombosis: apixaban, edoxaban or rivaroxaban, or LMWH. Favor LMWH with unresected luminal gastrointestinal or urothelial tumors, severe thrombocytopenia or major drug interactions.",
+    "Reversal: warfarin with 4-factor PCC plus IV vitamin K; dabigatran with idarucizumab; factor Xa inhibitors with 4-factor PCC (andexanet was withdrawn from the US market in 2025); heparin with protamine.",
+    "Periprocedural DOAC: no bridging. With normal kidney function, omit 1 day before low-bleed-risk and 2 days before high-bleed-risk procedures (longer for dabigatran with low CrCl). Neuraxial block: allow 72 hours after a full dose.",
+    "Mixing study: correction means factor deficiency; failure to correct means an inhibitor. New bleeding with isolated long aPTT in an older or postpartum patient suggests acquired factor VIII inhibitor.",
+    "APL: blasts or abnormal promyelocytes with Auer rods and coagulopathy. Start all-trans retinoic acid at first suspicion and support fibrinogen and platelets; watch for differentiation syndrome (treat with dexamethasone).",
+    "Polycythemia vera: phlebotomy to hematocrit under 45% and low-dose aspirin; add cytoreduction if age 60 or more or prior thrombosis. Essential thrombocythemia high risk: hydroxyurea plus aspirin.",
+    "CML: BCR-ABL1, high white count with basophilia and all myeloid stages; tyrosine kinase inhibitor. Myelofibrosis: teardrop cells, big spleen, dry tap; JAK inhibitor or transplant.",
+    "Myeloma needs treatment with 10% or more clonal plasma cells plus CRAB damage or a biomarker (plasma cells 60% or more, light chain ratio 100 or more, more than one MRI focal lesion). Smoldering disease is observed; high risk may be offered therapy or a trial.",
+    "Waldenstrom macroglobulinemia: IgM with hyperviscosity (blurred vision, bleeding, confusion): plasma exchange first, then systemic therapy.",
+    "Sickle cell disease: hydroxyurea for recurrent pain or acute chest; delayed hemolytic reaction 5 to 14 days after transfusion with a falling hemoglobin and new antibody.",
+    "Irradiated cellular products prevent transfusion-associated graft-versus-host disease: Hodgkin lymphoma, purine analogues, stem cell transplant, relative donors. Washed products for IgA deficiency with anaphylaxis."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "CRAB",
+     "meaning": [
+      "Calcium elevation",
+      "Renal insufficiency",
+      "Anemia",
+      "Bone lesions"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "TAPS",
+     "meaning": [
+      "Timing of the platelet fall, days 5 to 10",
+      "Amount of the fall, more than half",
+      "Proof of thrombosis or skin necrosis",
+      "Some other cause excluded"
+     ]
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "One day off for low risk, two for high",
+     "meaning": "Factor Xa inhibitor with normal kidneys: omit the drug 1 day before a low-bleed-risk procedure and 2 days before a high-bleed-risk one. No heparin bridge."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Warm is IgG and steroids; cold is C3 and no steroids",
+     "meaning": "Warm autoimmune hemolysis has an IgG-positive antiglobulin test and responds to glucocorticoids. Cold agglutinin disease coats cells with complement and needs B-cell or complement therapy."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Fibrin nets slicing cells versus glue clumping platelets",
+     "meaning": "DIC uses up factors and fibrinogen (long PT and aPTT). TTP is a platelet clumping disease from missing ADAMTS13 (normal PT and aPTT)."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Promyelocytes: pill first, proof later",
+     "meaning": "When acute promyelocytic leukemia is suspected, give all-trans retinoic acid before the genetic result returns, because early bleeding is the main killer."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Mix it: fixed means missing, stuck means blocker",
+     "meaning": "A mixing study that corrects points to a factor deficiency; one that stays long points to an inhibitor or lupus anticoagulant."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Thrombocytopenia with clot or hemolysis",
+     "headers": [
+      "",
+      "HIT",
+      "TTP",
+      "DIC",
+      "Catastrophic APS"
+     ],
+     "rows": [
+      [
+       "Coagulation times",
+       "Usually normal",
+       "Normal",
+       "Prolonged, low fibrinogen",
+       "aPTT may be long"
+      ],
+      [
+       "Smear",
+       "No schistocytes typical",
+       "Many schistocytes",
+       "Some schistocytes",
+       "Variable"
+      ],
+      [
+       "Key test",
+       "PF4 antibody, functional assay",
+       "ADAMTS13",
+       "Fibrinogen, D-dimer, trend",
+       "Antiphospholipid antibodies"
+      ],
+      [
+       "Treatment",
+       "Non-heparin anticoagulant",
+       "Plasma exchange, steroids, rituximab, caplacizumab",
+       "Treat cause; replace for bleeding",
+       "Anticoagulation, steroids, plasma exchange or IVIG"
+      ],
+      [
+       "Avoid",
+       "Platelets and warfarin early",
+       "Platelets unless life-threatening bleed",
+       "Routine products without bleeding",
+       "Stopping anticoagulation"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Myeloproliferative neoplasms",
+     "headers": [
+      "Disease",
+      "Clue",
+      "Marker",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Polycythemia vera",
+       "High hematocrit, low EPO, pruritus",
+       "JAK2",
+       "Phlebotomy, aspirin, hydroxyurea if high risk"
+      ],
+      [
+       "Essential thrombocythemia",
+       "Platelets 450,000 or more",
+       "JAK2, CALR or MPL",
+       "Aspirin; hydroxyurea if high risk"
+      ],
+      [
+       "Myelofibrosis",
+       "Teardrops, massive spleen",
+       "JAK2, CALR or MPL",
+       "Ruxolitinib; transplant"
+      ],
+      [
+       "CML",
+       "Basophilia, left shift",
+       "BCR-ABL1",
+       "Tyrosine kinase inhibitor"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Transfusion reactions",
+     "headers": [
+      "Reaction",
+      "Clue",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Acute hemolytic",
+       "Fever, flank pain, red urine, hypotension",
+       "Stop; saline; recheck identity"
+      ],
+      [
+       "TRALI",
+       "Hypoxemia within 6 h, hypotension, normal filling pressure",
+       "Stop; respiratory support"
+      ],
+      [
+       "Circulatory overload",
+       "Hypertension, high BNP, JVD",
+       "Stop; diuretic"
+      ],
+      [
+       "Febrile nonhemolytic",
+       "Fever and chills only",
+       "Stop and exclude hemolysis; antipyretic"
+      ],
+      [
+       "Anaphylactic",
+       "Hypotension, wheeze within minutes",
+       "Epinephrine; test for IgA deficiency"
+      ],
+      [
+       "Delayed hemolytic",
+       "5-14 days later, falling hemoglobin",
+       "Antibody screen, DAT; give antigen-negative units"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected HIT",
+     "steps": [
+      "Calculate the 4T score using platelet fall, timing, thrombosis and other causes.",
+      "Score 3 or less: look for another cause; no antibody test and no change in heparin needed.",
+      "Score 4 or more: stop every heparin source, including flushes and coated lines.",
+      "Start argatroban, bivalirudin, fondaparinux or a direct oral anticoagulant, chosen for liver, kidney and bleeding status.",
+      "Send PF4 immunoassay; confirm a positive with a functional assay; ultrasound the legs.",
+      "Do not start warfarin until platelets recover to about 150,000, then overlap."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "How long to anticoagulate",
+     "steps": [
+      "Proximal DVT or PE: treat at least 3 months.",
+      "Major transient trigger (surgery, major trauma): stop at 3 months.",
+      "Unprovoked, persistent risk factor or recurrence: extend, reassessing bleeding risk yearly.",
+      "Active cancer: continue while the cancer is active or being treated.",
+      "Antiphospholipid syndrome: indefinite, warfarin if high-risk antibody profile."
+     ]
+    }
+   ],
+   "traps": [
+    "Testing for HIT and stopping heparin when the 4T score is low. False-positive antibodies lead to harm.",
+    "Waiting for ADAMTS13 before plasma exchange, or giving platelets to a patient with TTP without life-threatening bleeding.",
+    "Testing protein C, protein S or antithrombin during acute thrombosis or on anticoagulants. Results are falsely low and rarely change care.",
+    "Bridging a direct oral anticoagulant with heparin around a procedure. It adds bleeding without benefit.",
+    "Using steroids for cold agglutinin disease or transfusing its patients with unwarmed blood.",
+    "Starting an erythropoiesis-stimulating agent with empty iron stores, or aiming for a normal hemoglobin.",
+    "Observing suspected promyelocytic leukemia overnight while cytogenetics are pending.",
+    "Calling every monoclonal protein myeloma. Without end-organ damage or a defining biomarker it is MGUS or smoldering disease."
+   ]
+  },
+  {
+   "system": "onc",
+   "overview": "Internal medicine oncology tests the decisions a generalist makes around the oncologist: what must be done before treatment (tissue and stage), which complication is an emergency, how to recognize immunotherapy and drug toxicity, what to follow in a survivor, and when a syndrome points to a hidden tumor. Regimen details matter less than intent, stage, biomarkers and safety.",
+   "focus": {
+    "im": [
+     "Emergencies: cord compression, superior vena cava syndrome, tumor lysis, hypercalcemia, febrile neutropenia, raised intracranial pressure and cytokine release.",
+     "Immune checkpoint inhibitor toxicity can affect any organ at any time: grade it, hold the drug, give steroids, replace hormones.",
+     "Screening ages and intervals, staging before curative treatment, biomarker-driven therapy, and late effects in survivors.",
+     "Goals of care and performance status shape whether cancer-directed therapy helps."
+    ]
+   },
+   "mustKnow": [
+    "USPSTF: colorectal screening ages 45 to 75 (2021); mammography every 2 years ages 40 to 74 (2024); yearly low-dose CT ages 50 to 80 with 20 pack-years, smoking now or quit within 15 years (2021).",
+    "Cord compression: new back pain in a patient with cancer needs MRI of the whole spine. Dexamethasone at once; surgery then radiation for unstable spine, single level or radioresistant tumor with reasonable prognosis; otherwise radiation.",
+    "Superior vena cava syndrome without stridor or cerebral edema: get tissue first, because lymphoma, small cell and germ cell tumors are treated differently. Life-threatening signs: stent urgently.",
+    "Tumor lysis: high potassium, phosphate and uric acid with low calcium. High-risk: IV fluids plus rasburicase (not with G6PD deficiency); do not give calcium for asymptomatic hypocalcemia.",
+    "Malignant hypercalcemia: isotonic saline, calcitonin for speed, IV bisphosphonate for durability, denosumab if refractory or kidney failure. Lymphoma may make calcitriol, which responds to glucocorticoids.",
+    "Febrile neutropenia (ANC under 500, temperature 38.3 C once or 38.0 C sustained): antipseudomonal beta-lactam within 1 hour. Selected low-risk patients (MASCC 21 or more) may take oral ciprofloxacin plus amoxicillin-clavulanate.",
+    "Checkpoint inhibitor toxicity: grade 1 usually continue with monitoring; grade 2 hold and consider prednisone 0.5-1 mg/kg; grade 3-4 high-dose steroids and usually permanent stop. Endocrine loss needs hormone replacement, not stopping.",
+    "Checkpoint myocarditis: troponin, ECG, imaging; high-dose methylprednisolone (about 1 g daily) at once and never rechallenge. Look for myositis and myasthenia overlap.",
+    "Hypophysitis or adrenal insufficiency: give glucocorticoid before thyroid hormone.",
+    "CAR T-cell and bispecific therapy: cytokine release syndrome is treated with tocilizumab; neurotoxicity (ICANS) with dexamethasone.",
+    "Anthracyclines: dose-related, usually irreversible cardiomyopathy. Trastuzumab: often reversible; monitor ejection fraction about every 3 months. Bleomycin: lung injury; cisplatin: kidney, ears, nerves; cyclophosphamide: hemorrhagic cystitis.",
+    "Fluoropyrimidines: check DPYD deficiency risk; severe early mucositis and cytopenia suggest it. Capecitabine and 5-fluorouracil can cause coronary vasospasm.",
+    "Tamoxifen: endometrial cancer and clots; avoid strong CYP2D6 inhibitors (paroxetine, fluoxetine, bupropion). Aromatase inhibitors (postmenopause): bone loss and arthralgia; check DXA.",
+    "Colon cancer staging: examine at least 12 lymph nodes. Stage III gets adjuvant oxaliplatin plus a fluoropyrimidine, with atezolizumab added if mismatch repair deficient. Test every colorectal cancer for mismatch repair deficiency.",
+    "Non-small cell lung cancer: stage with PET-CT, brain MRI when advanced or stage II or higher, and biopsy suspicious mediastinal nodes before surgery. Test EGFR, ALK and other drivers before immunotherapy, in resectable as well as metastatic disease.",
+    "Testicular mass: ultrasound, AFP, beta-hCG and LDH, then radical inguinal orchiectomy; no scrotal biopsy. Offer sperm banking. Raised AFP means nonseminoma.",
+    "Low-risk localized prostate cancer (grade group 1, PSA under 10, stage T1-T2a): active surveillance is preferred.",
+    "Survivors: breast MRI plus mammogram after chest radiation at a young age; thyroid, coronary and valve disease after mediastinal radiation; secondary myeloid neoplasm after alkylators and topoisomerase inhibitors.",
+    "Paraneoplastic: small cell lung cancer (SIADH, ectopic ACTH, Lambert-Eaton), squamous cell (PTHrP), thymoma (myasthenia, red cell aplasia), ovarian teratoma (anti-NMDA encephalitis).",
+    "Dermatomyositis, unprovoked migratory thrombophlebitis and membranous nephropathy in adults should prompt a cancer search guided by age and findings."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "HOLD",
+     "meaning": [
+      "Halt the checkpoint inhibitor when grade 2 or higher",
+      "Order tests to exclude infection",
+      "Load glucocorticoids by grade",
+      "Discharge only with a slow taper plan"
+     ]
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Sugar before spark",
+     "meaning": "With pituitary injury give hydrocortisone before levothyroxine: thyroid hormone speeds cortisol clearance and can precipitate adrenal crisis."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Anthracycline scars, trastuzumab stuns",
+     "meaning": "Anthracycline injury depends on cumulative dose and tends to be permanent; trastuzumab dysfunction usually recovers when the drug is held."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Tissue is the issue, unless the airway is",
+     "meaning": "In superior vena cava obstruction get a diagnosis first unless stridor, coma or hemodynamic collapse force immediate relief."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Small cell, loud hormones",
+     "meaning": "Picture one tiny tumor shouting: antidiuretic hormone (low sodium), ACTH (low potassium and high glucose) and antibodies that weaken the legs."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Twelve nodes for colon",
+     "meaning": "A colon resection needs at least 12 examined lymph nodes before stage II can be trusted."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Immunotherapy toxicity",
+     "headers": [
+      "Organ",
+      "Presentation",
+      "First action"
+     ],
+     "rows": [
+      [
+       "Colon",
+       "Diarrhea, pain",
+       "Exclude C. difficile; hold; steroids; infliximab or vedolizumab if refractory"
+      ],
+      [
+       "Lung",
+       "Cough, hypoxemia, ground glass",
+       "Hold; exclude infection; prednisone"
+      ],
+      [
+       "Thyroid",
+       "Brief hyperthyroidism then hypothyroidism",
+       "Beta blocker, later levothyroxine; usually continue"
+      ],
+      [
+       "Pituitary",
+       "Headache, fatigue, low sodium",
+       "Morning cortisol and ACTH; hydrocortisone first"
+      ],
+      [
+       "Pancreas",
+       "Abrupt diabetes, ketoacidosis",
+       "Insulin permanently"
+      ],
+      [
+       "Heart",
+       "Troponin rise, block, weakness",
+       "Methylprednisolone 1 g; stop permanently"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Tumor markers",
+     "headers": [
+      "Marker",
+      "Main use"
+     ],
+     "rows": [
+      [
+       "CEA",
+       "Colorectal surveillance after resection"
+      ],
+      [
+       "AFP",
+       "Hepatocellular and nonseminoma"
+      ],
+      [
+       "Beta-hCG",
+       "Germ cell and trophoblastic tumors"
+      ],
+      [
+       "CA-125",
+       "Ovarian cancer follow-up, not screening"
+      ],
+      [
+       "CA 19-9",
+       "Pancreaticobiliary follow-up"
+      ],
+      [
+       "PSA",
+       "Prostate detection and follow-up"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Surveillance after curative treatment",
+     "headers": [
+      "Cancer",
+      "Follow with",
+      "Do not routinely order"
+     ],
+     "rows": [
+      [
+       "Colon stage II-III",
+       "History and CEA, yearly or 6-monthly CT for up to 5 years, colonoscopy at 1 year",
+       "PET-CT"
+      ],
+      [
+       "Early breast",
+       "History, exam, yearly mammogram",
+       "Tumor markers, body CT, bone scan without symptoms"
+      ],
+      [
+       "Hodgkin lymphoma",
+       "History, exam, late-effect screening",
+       "Repeated PET without symptoms"
+      ],
+      [
+       "Lung stage I-II",
+       "Chest CT every 6 months early on, then yearly",
+       "PET-CT"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Approach to a new suspected cancer",
+     "steps": [
+      "Obtain tissue from the site that is safest and that would give the highest stage.",
+      "Test the biomarkers that change therapy for that tumor type.",
+      "Stage with the imaging appropriate to the tumor; avoid tests that will not change care.",
+      "Assess performance status, organ function, fertility wishes and goals.",
+      "Decide intent (curative or palliative) in a multidisciplinary discussion, with early palliative care for advanced disease."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Fever during chemotherapy",
+     "steps": [
+      "Treat as febrile neutropenia until the count is known.",
+      "Draw blood cultures and give an antipseudomonal beta-lactam within 1 hour.",
+      "Add vancomycin only for instability, suspected line or skin infection, pneumonia or known resistant gram-positive organisms.",
+      "Score risk (MASCC or CISNE) once stable to choose inpatient or outpatient care.",
+      "Persistent fever after 4 to 7 days of expected long neutropenia: evaluate for and treat invasive fungal infection."
+     ]
+    }
+   ],
+   "traps": [
+    "Starting steroids or radiation for a mediastinal mass before biopsy in a stable patient. It can erase the lymphoma diagnosis.",
+    "Giving levothyroxine first when the pituitary is injured.",
+    "Attributing new dyspnea or diarrhea on immunotherapy to infection alone and delaying steroids.",
+    "Performing a transscrotal biopsy of a testicular mass.",
+    "Ordering tumor markers or PET scans for surveillance where they do not improve outcomes.",
+    "Prescribing paroxetine or fluoxetine for hot flashes to a patient taking tamoxifen.",
+    "Operating on a lung cancer with a PET-avid mediastinal node without sampling the node."
+   ]
+  },
+  {
+   "system": "renal",
+   "overview": "Nephrology at board level rewards method: read every blood gas with gap and compensation, work sodium and potassium from volume status and urine chemistry, sort kidney injury by sediment, and know which glomerular diseases cannot wait. Chronic kidney disease questions turn on drug layering, dialysis preparation and what to avoid. Urology items cover stones, prostate, hematuria and obstruction.",
+   "focus": {
+    "im": [
+     "Mixed acid-base disorders, delta ratio, osmolar gap, urine anion gap and urine chloride.",
+     "Sodium correction limits and calculations, and rescue of overcorrection.",
+     "Acute kidney injury in cirrhosis, heart failure, after procedures and from drugs; when to start dialysis.",
+     "Layered kidney protection in diabetic and albuminuric disease, and safe prescribing at low eGFR.",
+     "Rapidly progressive glomerulonephritis: recognizing it and starting therapy before delay costs nephrons."
+    ]
+   },
+   "mustKnow": [
+    "Metabolic acidosis: expected PCO2 = 1.5 x HCO3 + 8 plus or minus 2. Metabolic alkalosis: PCO2 rises about 0.7 mm Hg per 1 mEq/L of bicarbonate.",
+    "Delta ratio = (AG - 12)/(24 - HCO3): under 1 adds non-gap acidosis, over 2 adds alkalosis. Correct AG up 2.5 per 1 g/dL albumin below 4.",
+    "Osmolar gap = measured - (2Na + glucose/18 + BUN/2.8); over 10 suggests toxic alcohol.",
+    "Normal gap acidosis: urine anion gap negative in diarrhea, positive in renal tubular acidosis.",
+    "Alkalosis: low urine chloride is saline responsive; high chloride means diuretics, Bartter, Gitelman or mineralocorticoid excess.",
+    "Chronic hyponatremia: limit rise to about 8 mEq/L per day in high-risk patients; relower with water and desmopressin if overshot.",
+    "Free water deficit = total body water x (Na/140 - 1). Lithium nephrogenic DI is treated with amiloride.",
+    "CKD with albuminuria: maximal ACE inhibitor or ARB, SGLT2 inhibitor (eGFR 20 or more), then finerenone in type 2 diabetes; statin from age 50.",
+    "Refer for transplant evaluation well before dialysis (6-12 months ahead); US waiting time can accrue from eGFR 20 or less; avoid PICCs and subclavian lines in advanced CKD.",
+    "Dialysis: refractory acidosis, potassium or overload, dialyzable toxin, uremic pericarditis or encephalopathy. Early start without these does not help.",
+    "Anemia of CKD: replete iron first; do not target hemoglobin above 11.5 with ESAs (stroke and thrombosis).",
+    "Nephritic with low complement: lupus, infection-related, membranoproliferative, cryoglobulins. Normal complement: IgA, ANCA, anti-GBM.",
+    "Membranous: anti-PLA2R; clot risk highest with low albumin. IgA nephropathy (KDIGO 2025): aim proteinuria under 0.5 g/day.",
+    "Lupus class III or IV: glucocorticoids plus mycophenolate or cyclophosphamide, with possible belimumab or calcineurin inhibitor.",
+    "Hepatorenal AKI: albumin plus terlipressin (not if hypoxemic) or norepinephrine.",
+    "ADPKD rapid progression: tolvaptan with liver monitoring; ACE inhibitor or ARB for pressure.",
+    "Stones: thiazide for hypercalciuria, citrate for low citrate or uric acid, fluids for all; infected obstruction needs decompression.",
+    "Gross hematuria needs cystoscopy and upper tract imaging. Microhematuria is risk stratified (AUA/SUFU 2025); high risk needs cystoscopy and CT urography."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "GOLDMARK",
+     "meaning": [
+      "Glycols",
+      "Oxoproline",
+      "L-lactate",
+      "D-lactate",
+      "Methanol",
+      "Aspirin",
+      "Renal failure",
+      "Ketoacidosis"
+     ],
+     "note": "High anion gap acidosis."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "AEIOU",
+     "meaning": [
+      "Acidosis not responding to treatment",
+      "Electrolytes, mainly refractory potassium",
+      "Ingestion of a dialyzable toxin",
+      "Overload of fluid not responding to diuretics",
+      "Uremic signs such as pericarditis or encephalopathy"
+     ],
+     "note": "Urgent dialysis."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "1 has stones, 4 has high K",
+     "meaning": "Distal RTA makes stones; type 4 raises potassium."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Gitelman holds calcium, Bartter wastes it",
+     "meaning": "Thiazide-like versus loop-like."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Save the veins",
+     "meaning": "No PICC or subclavian line when dialysis is in the future."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "CRAB",
+     "meaning": [
+      "Calcium raised",
+      "Renal injury",
+      "Anemia",
+      "Bone lesions"
+     ],
+     "note": "Myeloma organ damage."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Squeeze and fill",
+     "meaning": "Hepatorenal syndrome: vasoconstrictor plus albumin."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Renal tubular acidosis",
+     "headers": [
+      "Type",
+      "Potassium",
+      "Urine pH",
+      "Causes"
+     ],
+     "rows": [
+      [
+       "1 distal",
+       "Low",
+       "Above 5.5",
+       "Sjogren, lupus, amphotericin"
+      ],
+      [
+       "2 proximal",
+       "Low",
+       "Below 5.5 when stable",
+       "Myeloma, tenofovir, acetazolamide"
+      ],
+      [
+       "4",
+       "High",
+       "Usually below 5.5",
+       "Diabetes, RAS blockers, trimethoprim, heparin"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Glomerular disease by complement",
+     "headers": [
+      "Disease",
+      "C3/C4",
+      "Clue",
+      "Treatment idea"
+     ],
+     "rows": [
+      [
+       "Infection-related",
+       "Low C3",
+       "Recent infection",
+       "Supportive"
+      ],
+      [
+       "Lupus",
+       "Low both",
+       "Anti-dsDNA",
+       "Immunosuppression by class"
+      ],
+      [
+       "Cryoglobulinemic",
+       "Low C4",
+       "Hepatitis C, purpura",
+       "Antivirals, rituximab"
+      ],
+      [
+       "IgA",
+       "Normal",
+       "Gross hematuria with URI",
+       "RAS blocker, SGLT2 inhibitor"
+      ],
+      [
+       "ANCA",
+       "Normal",
+       "Sinus, lung, nerves",
+       "Rituximab or cyclophosphamide, steroids"
+      ],
+      [
+       "Anti-GBM",
+       "Normal",
+       "Lung hemorrhage",
+       "Plasma exchange plus immunosuppression"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Drugs and the kidney",
+     "headers": [
+      "Drug",
+      "Problem",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "NSAIDs",
+       "Hemodynamic AKI, high K",
+       "Avoid in CKD"
+      ],
+      [
+       "Trimethoprim",
+       "Raises K and creatinine",
+       "Watch with RAS blockers"
+      ],
+      [
+       "Metformin",
+       "Accumulation",
+       "Halve at eGFR 30-44, stop under 30"
+      ],
+      [
+       "PPIs",
+       "Interstitial nephritis, low Mg",
+       "Stop if unneeded"
+      ],
+      [
+       "Lithium",
+       "Nephrogenic DI, chronic injury",
+       "Monitor level and sodium"
+      ],
+      [
+       "Tenofovir disoproxil",
+       "Proximal tubulopathy",
+       "Switch agent"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Hypokalemia",
+     "steps": [
+      "Exclude shift: insulin, beta agonists, periodic paralysis.",
+      "Check urine potassium: low means gut loss or past diuretics.",
+      "If renal wasting, check blood pressure.",
+      "Hypertensive: measure renin and aldosterone.",
+      "Normotensive: use acid-base status and urine chloride.",
+      "Replace magnesium along with potassium."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Rapidly rising creatinine with active sediment",
+     "steps": [
+      "Treat hyperkalemia and overload.",
+      "Send complements, ANCA, anti-GBM, ANA, hepatitis and HIV tests.",
+      "Image the kidneys and arrange biopsy.",
+      "Give pulse glucocorticoids if suspicion is high and infection is excluded.",
+      "Add plasma exchange for anti-GBM disease and cyclophosphamide or rituximab as indicated."
+     ]
+    }
+   ],
+   "traps": [
+    "Accepting a normal pH without computing the anion gap.",
+    "Stopping diuretics in a still-congested patient for a modest creatinine rise.",
+    "Correcting chronic hyponatremia too quickly, especially with potassium repletion and after volume restoration, when water diuresis begins.",
+    "Trusting a dipstick to exclude light chain proteinuria.",
+    "Giving terlipressin to a hypoxemic patient with cirrhosis.",
+    "Placing a PICC in stage G4 or G5 disease.",
+    "Attributing delayed kidney injury after catheterization to contrast when the skin shows emboli.",
+    "Attributing hematuria to anticoagulation without evaluating it."
+   ]
+  },
+  {
+   "system": "neuro",
+   "overview": "Board-level neurology is about the decision after the diagnosis: who gets reperfusion, what pressure target applies, which drug is dangerous in this patient, and when weakness or coma needs monitoring or a ventilator. Study stroke in depth, then seizures, neuromuscular emergencies, meningitis and encephalitis, movement and cognitive disorders, and headache, always with comorbidity and drug interactions in mind.",
+   "focus": {
+    "im": [
+     "The outline lists cerebrovascular disease, seizures, headache, cognitive, movement, demyelinating, neuromuscular and central nervous system infections.",
+     "Expect management questions: thrombolysis eligibility, post-reperfusion pressure, anticoagulant reversal, secondary prevention and status escalation.",
+     "Know what not to do: intensive pressure lowering after thrombectomy, steroids in Guillain-Barre, fluoroquinolones in myasthenia, anti-amyloid therapy with anticoagulants."
+    ]
+   },
+   "mustKnow": [
+    "Thrombolysis within 4.5 hours of last known well for a disabling deficit: tenecteplase 0.25 mg/kg (max 25 mg) or alteplase 0.9 mg/kg (max 90 mg) (AHA/ASA 2026).",
+    "Nondisabling minor stroke: dual antiplatelet therapy, not thrombolysis. Disabling hemianopia or aphasia qualifies even with a low stroke scale score.",
+    "Wake-up or unknown-onset stroke, or 4.5-9 hours: thrombolysis may be considered with MRI diffusion-FLAIR or perfusion mismatch.",
+    "Thrombectomy: large vessel occlusion within 24 hours in selected patients, including basilar occlusion and some large cores. Give thrombolysis first if eligible; do not wait to see its effect.",
+    "Pressure: below 185/110 before thrombolysis, below 180/105 for 24 hours after. Without reperfusion, treat above 220/120. After successful thrombectomy do not target systolic below 140.",
+    "Secondary prevention: LDL below 70 mg/dL, pressure below 130/80 for most, antiplatelet or anticoagulant by mechanism; carotid stenosis 70-99% symptomatic: revascularize within 2 weeks.",
+    "Severe intracranial stenosis: aspirin plus clopidogrel up to 90 days, statin and risk factor control; stenting is not first line. Cryptogenic stroke: prolonged rhythm monitoring.",
+    "Intracerebral hemorrhage: systolic about 140 mm Hg; reverse anticoagulants (4F-PCC plus vitamin K for warfarin; idarucizumab for dabigatran; 4F-PCC for Xa inhibitors).",
+    "Aneurysmal SAH: secure the aneurysm early, oral nimodipine 21 days, euvolemia; delayed ischemia days 4-14 is treated with induced hypertension.",
+    "Status epilepticus: benzodiazepine, then levetiracetam 60 mg/kg (max 4.5 g), fosphenytoin 20 mg PE/kg or valproate 40 mg/kg (max 3 g); then intubation and anesthetic infusion with EEG.",
+    "Failure to wake after a convulsion: emergent continuous EEG for nonconvulsive status.",
+    "Meningitis: CT before LP if immunocompromised, known brain disease, new seizure, papilledema, altered consciousness or focal sign; cultures, dexamethasone and antibiotics first.",
+    "HSV encephalitis: start IV acyclovir 10 mg/kg every 8 hours (kidney adjusted) on suspicion; CSF PCR confirms, temporal lobe changes on MRI.",
+    "Guillain-Barre and myasthenic crisis: follow vital capacity (20 mL/kg), inspiratory pressure (-30 cm H2O) and expiratory pressure (40 cm H2O); immune globulin or plasma exchange.",
+    "Myasthenia drugs to avoid: fluoroquinolones, aminoglycosides, magnesium, and with caution macrolides and beta blockers. Start steroids cautiously: early worsening can occur.",
+    "Anti-amyloid antibodies: only early Alzheimer disease with confirmed amyloid; APOE genotype and MRI surveillance for ARIA; avoid with anticoagulants.",
+    "Parkinson disease with psychosis: stop anticholinergics, amantadine, MAO-B inhibitors and agonists before levodopa; then pimavanserin or low-dose quetiapine or clozapine.",
+    "Lewy body dementia: fluctuations, visual hallucinations, parkinsonism, REM sleep behavior disorder; severe sensitivity to antipsychotics; cholinesterase inhibitors help.",
+    "Migraine prevention (AAN/AHS 2026) includes propranolol, topiramate, CGRP antibodies and atogepant; choose by comorbidity and pregnancy plans.",
+    "Brain death requires a known irreversible cause, no confounders (temperature, drugs, metabolic), coma, absent brainstem reflexes and a positive apnea test."
+   ],
+   "mnemonics": [
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "185 before, 180 after, never chase 140",
+     "meaning": "Pressure ceilings around thrombolysis, and no intensive lowering below 140 systolic after successful thrombectomy."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Disabling gets the clot drug; nondisabling gets two tablets",
+     "meaning": "Eligibility for thrombolysis turns on whether the deficit matters to function, not on the score alone."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "CAST",
+     "meaning": [
+      "Cultures of blood",
+      "Adjunctive dexamethasone and antibiotics",
+      "Scan the head",
+      "Tap the spine"
+     ],
+     "note": "Order for suspected bacterial meningitis when imaging is needed first."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "20, 30, 40",
+     "meaning": "Vital capacity under 20 mL/kg, inspiratory pressure weaker than 30 and expiratory pressure under 40 cm H2O predict ventilation in neuromuscular weakness."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "LEMS",
+     "meaning": [
+      "Lower limb proximal weakness",
+      "Exercise briefly improves strength",
+      "Malignancy: small cell lung cancer",
+      "Sluggish reflexes and dry mouth"
+     ],
+     "note": "Lambert-Eaton versus myasthenia."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Neck gets a surgeon, skull gets a pharmacy",
+     "meaning": "Symptomatic cervical carotid stenosis is revascularized; intracranial stenosis is treated medically."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "ARIA",
+     "meaning": [
+      "Amyloid confirmed",
+      "Risk genotype APOE e4 checked",
+      "Imaging by MRI on schedule",
+      "Anticoagulants exclude"
+     ]
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Still out? Put the wires on",
+     "meaning": "A patient who does not regain awareness after a seizure needs EEG."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Acute stroke pressure and drug targets",
+     "headers": [
+      "Situation",
+      "Target or action"
+     ],
+     "rows": [
+      [
+       "Candidate for thrombolysis",
+       "Lower to below 185/110 with labetalol or nicardipine"
+      ],
+      [
+       "First 24 h after thrombolysis",
+       "Below 180/105; no antithrombotics until follow-up imaging"
+      ],
+      [
+       "No reperfusion therapy",
+       "Treat only above 220/120 or for another organ threat"
+      ],
+      [
+       "After successful thrombectomy",
+       "At or below 180/105; do not target below 140 systolic"
+      ],
+      [
+       "Intracerebral hemorrhage",
+       "About 140 systolic, smooth control"
+      ],
+      [
+       "Unsecured subarachnoid aneurysm",
+       "Avoid surges; commonly systolic below 160"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Anticoagulant reversal in brain hemorrhage",
+     "headers": [
+      "Agent",
+      "Reversal"
+     ],
+     "rows": [
+      [
+       "Warfarin",
+       "4-factor PCC plus IV vitamin K"
+      ],
+      [
+       "Dabigatran",
+       "Idarucizumab"
+      ],
+      [
+       "Apixaban, rivaroxaban",
+       "4-factor PCC (andexanet withdrawn from the US market, December 2025)"
+      ],
+      [
+       "Unfractionated heparin",
+       "Protamine"
+      ],
+      [
+       "Low-molecular-weight heparin",
+       "Protamine (partial)"
+      ],
+      [
+       "Aspirin alone",
+       "No routine platelet transfusion"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Neuromuscular look-alikes",
+     "headers": [
+      "Disorder",
+      "Clues",
+      "Test",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Myasthenia gravis",
+       "Fatigable eyes and bulbar muscles",
+       "AChR or MuSK antibodies, repetitive stimulation",
+       "Pyridostigmine, immunotherapy, thymectomy"
+      ],
+      [
+       "Lambert-Eaton",
+       "Legs, autonomic, improves with exercise",
+       "Calcium channel antibodies; screen for small cell cancer",
+       "Treat tumor, amifampridine"
+      ],
+      [
+       "Botulism",
+       "Descending paralysis, dilated pupils",
+       "Toxin assay",
+       "Antitoxin early"
+      ],
+      [
+       "Guillain-Barre",
+       "Ascending, areflexia",
+       "CSF protein, nerve studies",
+       "IVIG or plasma exchange"
+      ],
+      [
+       "ALS",
+       "Upper and lower signs, no sensory loss",
+       "Electromyography",
+       "Riluzole; breathing and nutrition support"
+      ],
+      [
+       "Inflammatory myopathy",
+       "Proximal weakness, high CK",
+       "Antibodies, biopsy",
+       "Immunosuppression"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Dementia syndromes",
+     "headers": [
+      "Type",
+      "Early feature",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Alzheimer",
+       "Episodic memory loss",
+       "Cholinesterase inhibitor; memantine later"
+      ],
+      [
+       "Vascular",
+       "Stepwise, executive slowing",
+       "Control vascular risk"
+      ],
+      [
+       "Lewy body",
+       "Hallucinations, fluctuation, parkinsonism",
+       "Avoid antipsychotics"
+      ],
+      [
+       "Frontotemporal",
+       "Behavior or language change, younger",
+       "No cholinesterase benefit"
+      ],
+      [
+       "Normal pressure hydrocephalus",
+       "Gait first, then urine and cognition",
+       "Tap test, shunt"
+      ],
+      [
+       "Creutzfeldt-Jakob",
+       "Weeks to months, myoclonus",
+       "RT-QuIC in CSF, diffusion MRI"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Acute ischemic stroke pathway",
+     "steps": [
+      "Airway, glucose, last-known-well time, stroke scale score and anticoagulant history.",
+      "Noncontrast CT to exclude hemorrhage; CT angiography for large vessel occlusion.",
+      "Within 4.5 hours and disabling: control pressure below 185/110 and give thrombolysis.",
+      "Large vessel occlusion: move to thrombectomy without waiting for a thrombolysis response.",
+      "Outside 4.5 hours or unknown onset: advanced imaging to select for late therapy.",
+      "Admit to a stroke unit: swallow screen, telemetry, venous thrombosis prevention, statin, antithrombotic timed by therapy received."
+     ]
+    }
+   ],
+   "traps": [
+    "Withholding thrombolysis because the stroke scale score is low when the deficit is clearly disabling, or giving it for an isolated mild sensory loss.",
+    "Lowering pressure aggressively in ischemic stroke without reperfusion, or below 140 systolic after successful thrombectomy.",
+    "Accepting a normal serum B12 as excluding deficiency, especially with nitrous oxide exposure; check methylmalonic acid.",
+    "Fluid restricting hyponatremia after subarachnoid hemorrhage; volume depletion worsens delayed ischemia.",
+    "Giving glucocorticoids for Guillain-Barre, or relying on pulse oximetry to judge neuromuscular respiratory failure.",
+    "Prescribing magnesium, fluoroquinolones or aminoglycosides to a patient with myasthenia.",
+    "Waiting for CSF results or imaging before acyclovir or antibiotics in suspected central nervous system infection.",
+    "Treating Lewy body hallucinations with haloperidol, which can cause severe, sometimes fatal, sensitivity reactions."
+   ]
+  },
+  {
+   "system": "psych",
+   "overview": "For the internist, psychiatry means safe prescribing in sick people: which antidepressant after infarction or hyponatremia, what to do with lithium, antipsychotics and QT, how to manage withdrawal and addiction medicines around organ failure, surgery and pain, and how to recognize delirium, catatonia and drug toxicity on the ward. Learn the interactions and the next step after first-line treatment fails.",
+   "focus": {
+    "im": [
+     "The outline lists mood, anxiety, psychotic, personality, somatic and eating disorders, delirium, and substance use with intoxication and withdrawal.",
+     "Expect comorbidity choices: kidney or liver disease, heart disease, older age, QT prolongation, pregnancy potential and interacting drugs.",
+     "Know toxidromes and their specific treatments, and the medicines for alcohol, opioid and tobacco use disorders."
+    ]
+   },
+   "mustKnow": [
+    "Alcohol withdrawal: symptom-triggered benzodiazepines; lorazepam or oxazepam with advanced liver disease or old age; thiamine before glucose.",
+    "Benzodiazepine-resistant withdrawal or delirium tremens: escalate, add phenobarbital in a monitored setting; antipsychotics and dexmedetomidine are only adjuncts.",
+    "Alcohol use disorder: naltrexone (not with opioids or liver failure) or acamprosate (not if creatinine clearance 30 or less). Second line: topiramate, gabapentin.",
+    "Wernicke encephalopathy: confusion, eye signs, ataxia (often incomplete); treat with high-dose IV thiamine, such as 500 mg three times daily.",
+    "Opioid use disorder: buprenorphine or methadone lowers mortality. Start buprenorphine in withdrawal (or low-dose induction); continue it around surgery and add analgesics.",
+    "No special federal waiver is needed to prescribe buprenorphine for opioid use disorder. Methadone for addiction is dispensed through opioid treatment programs.",
+    "Methadone: ECG monitoring; corrected QT above 500 ms calls for dose reduction or a switch to buprenorphine. CYP3A4 inhibitors raise levels, inducers cause withdrawal.",
+    "Stimulant use disorder: contingency management has the best evidence; bupropion with injectable naltrexone is an option for methamphetamine. Cocaine chest pain: benzodiazepine.",
+    "SSRIs: hyponatremia in older adults, bleeding with antiplatelets or NSAIDs. Sertraline is preferred after acute coronary syndrome; citalopram limit 20 mg over 60.",
+    "Serotonin syndrome: clonus, hyperreflexia, agitation, diarrhea; linezolid, methylene blue, tramadol, fentanyl add risk. Stop drugs, benzodiazepines, cyproheptadine.",
+    "Neuroleptic malignant syndrome: rigidity, fever, high CK after an antipsychotic or withdrawal of a dopaminergic drug; supportive care, then bromocriptine or dantrolene if severe.",
+    "Lithium: dialyze for level above 4 mEq/L with kidney impairment, or decreased consciousness, seizures or dangerous rhythm; consider above 5 (EXTRIP).",
+    "Lithium long term: hypothyroidism, hyperparathyroidism, nephrogenic diabetes insipidus (amiloride), kidney disease. Interactions: NSAIDs, thiazides, ACE inhibitors, ARBs.",
+    "Tricyclic overdose: wide QRS or arrhythmia is treated with IV sodium bicarbonate. Acetaminophen level in every intentional ingestion.",
+    "Antipsychotics: monitor weight, glucose, lipids and QT. Olanzapine and clozapine are worst metabolically. Dementia: increased mortality.",
+    "Clozapine: neutropenia, myocarditis, ileus, seizures; smoking cessation in hospital raises levels. The REMS ended in 2025 but neutrophil monitoring is still recommended.",
+    "Catatonia: lorazepam challenge; electroconvulsive therapy if poor response or malignant features.",
+    "Delirium: find and treat the cause, nonpharmacologic care; low-dose antipsychotic only for dangerous distress; benzodiazepines only for withdrawal or seizures.",
+    "Capacity is decision specific: understand, appreciate, reason and express a choice. Psychiatric illness alone does not remove it.",
+    "Medical instability in anorexia (bradycardia, hypotension, hypothermia, electrolytes) needs admission; watch phosphate, potassium and magnesium during refeeding."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "LOT",
+     "meaning": [
+      "Lorazepam",
+      "Oxazepam",
+      "Temazepam"
+     ],
+     "note": "Benzodiazepines cleared by glucuronidation."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Naltrexone needs no opioids; acamprosate needs kidneys",
+     "meaning": "The first check before choosing either drug for alcohol use disorder."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Over 500, change the drug",
+     "meaning": "A corrected QT above 500 ms means reducing or replacing the offending medicine."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Serotonin jumps, neuroleptic freezes",
+     "meaning": "Clonus and hyperreflexia over hours versus rigidity and fever over days."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "PINCH",
+     "meaning": [
+      "Pain",
+      "Infection",
+      "Nutrition and hydration",
+      "Constipation and retention",
+      "Hazardous medications"
+     ],
+     "note": "Triggers to check before treating agitation or delirium."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "CURE",
+     "meaning": [
+      "Communicate a choice",
+      "Understand the information",
+      "Reason about options",
+      "Evaluate how it applies to oneself"
+     ],
+     "note": "The four elements of decision-making capacity."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Keep the base, build on top",
+     "meaning": "Continue buprenorphine or methadone and layer acute pain treatment over it."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "A plug in the sodium door",
+     "meaning": "Amiloride blocks the channel through which lithium enters the collecting duct."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Toxidromes and antidotes",
+     "headers": [
+      "Syndrome or drug",
+      "Clues",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Opioid",
+       "Small pupils, hypoventilation",
+       "Naloxone; infusion for long-acting drugs"
+      ],
+      [
+       "Anticholinergic",
+       "Hot, dry, delirious, retention",
+       "Benzodiazepine; physostigmine if no QRS widening"
+      ],
+      [
+       "Tricyclic",
+       "Wide QRS, hypotension, seizures",
+       "Sodium bicarbonate"
+      ],
+      [
+       "Serotonin",
+       "Clonus, diarrhea",
+       "Benzodiazepine, cyproheptadine"
+      ],
+      [
+       "Neuroleptic malignant",
+       "Rigidity, high CK",
+       "Cooling, fluids, bromocriptine or dantrolene"
+      ],
+      [
+       "Benzodiazepine",
+       "Sedation",
+       "Supportive; flumazenil rarely"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Antidepressant choice by comorbidity",
+     "headers": [
+      "Situation",
+      "Prefer",
+      "Avoid"
+     ],
+     "rows": [
+      [
+       "Coronary disease",
+       "Sertraline",
+       "Tricyclics, high-dose citalopram"
+      ],
+      [
+       "Chronic pain or neuropathy",
+       "Duloxetine",
+       "Duloxetine in liver disease or severe CKD"
+      ],
+      [
+       "Hyponatremia on SSRI",
+       "Mirtazapine or bupropion",
+       "Another SSRI or SNRI"
+      ],
+      [
+       "Insomnia, weight loss",
+       "Mirtazapine",
+       "Bupropion"
+      ],
+      [
+       "Obesity, smoking",
+       "Bupropion",
+       "Bupropion with seizures"
+      ],
+      [
+       "Tamoxifen use",
+       "Escitalopram or venlafaxine",
+       "Paroxetine, fluoxetine"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Addiction medicines and organ function",
+     "headers": [
+      "Drug",
+      "Liver disease",
+      "Kidney disease",
+      "Key point"
+     ],
+     "rows": [
+      [
+       "Naltrexone",
+       "Avoid in acute hepatitis or failure",
+       "Caution",
+       "Blocks opioids"
+      ],
+      [
+       "Acamprosate",
+       "Safe",
+       "Reduce; none at 30 or less",
+       "Three times daily"
+      ],
+      [
+       "Buprenorphine",
+       "Monitor",
+       "Generally safe",
+       "Precipitated withdrawal"
+      ],
+      [
+       "Methadone",
+       "Caution",
+       "Usually acceptable",
+       "QT, interactions"
+      ],
+      [
+       "Varenicline",
+       "Safe",
+       "Reduce in severe disease",
+       "Most effective single agent"
+      ],
+      [
+       "Disulfiram",
+       "Avoid",
+       "Caution",
+       "Needs abstinence"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Acute agitation or confusion on the ward",
+     "steps": [
+      "Ensure safety and check vital signs, glucose and oxygen saturation.",
+      "Review drugs and withdrawal history; examine for infection, pain, retention and new neurologic signs.",
+      "Treat the cause and use reorientation, sleep protection, mobility and family presence.",
+      "Suspect withdrawal: benzodiazepine. Suspect catatonia: lorazepam challenge.",
+      "Dangerous distress from delirium or psychosis: lowest dose antipsychotic after ECG; avoid in Parkinson or Lewy body disease.",
+      "Avoid restraints where possible; review daily and stop added drugs."
+     ]
+    }
+   ],
+   "traps": [
+    "Giving long-acting benzodiazepines to a patient with cirrhosis, or antipsychotics alone for alcohol withdrawal.",
+    "Stopping buprenorphine before surgery or withholding opioids for severe acute pain in a patient on maintenance therapy.",
+    "Starting naltrexone in someone taking opioids, or acamprosate in advanced kidney disease.",
+    "Using haloperidol for catatonia or for agitation in Lewy body dementia.",
+    "Missing serotonin syndrome when linezolid or methylene blue is added to an antidepressant.",
+    "Restarting an SSRI after it caused severe hyponatremia, or using citalopram 40 mg in an older adult.",
+    "Treating a lithium level alone: chronic toxicity can be severe at modest levels, so follow symptoms and kidney function.",
+    "Assuming a psychiatric diagnosis or a refusal of treatment means a patient lacks capacity."
+   ]
+  },
+  {
+   "system": "general",
+   "overview": "This area gathers what an internist meets outside the organ systems: care of older adults, skin, allergy, eye and ear complaints, gynecology, perioperative medicine, prevention and obesity. Board-level items ask for the next step when the obvious answer is unsafe: a drug to stop rather than start, a test not to order, or a red flag hidden in a routine complaint.",
+   "focus": {
+    "im": [
+     "Older adults: deprescribing, Beers Criteria, falls, delirium, incontinence, pressure injury and goals of care.",
+     "Perioperative medicine: risk estimation, which tests add nothing, and which drugs to stop or continue.",
+     "Recognition of severe drug eruptions, blistering disease, anaphylaxis and angioedema.",
+     "Office gynecology, preventive screening and vaccines, and obesity pharmacotherapy contraindications."
+    ]
+   },
+   "mustKnow": [
+    "AGS Beers Criteria 2023: avoid benzodiazepines, Z-drugs, strong anticholinergics, sliding-scale insulin alone and sulfonylureas as early choices in older adults; avoid long-term NSAIDs, and avoid antipsychotics for dementia or delirium behavior unless there is danger and other measures fail.",
+    "Falls: ask yearly from age 65; exercise for gait, balance and strength plus deprescribing sedatives are the best interventions (USPSTF 2024 supports exercise).",
+    "Delirium: acute fluctuating inattention. Prevent with multicomponent nonpharmacologic care; antipsychotics only for dangerous distress.",
+    "Incontinence: urge (bladder training, then beta-3 agonist or antimuscarinic), stress (pelvic floor, pessary, sling), overflow (check residual), functional.",
+    "Pressure injury: stage 3 shows fat, stage 4 muscle or bone; stable dry heel eschar is left in place and offloaded.",
+    "DRESS: 2-8 weeks after drug, eosinophilia and organ injury; long steroid taper. SJS/TEN: mucositis and detachment; burn-unit care.",
+    "Bullous pemphigoid: tense blisters in the elderly, linear IgG and C3 at the basement membrane; consider gliptins as triggers.",
+    "Anaphylaxis: intramuscular epinephrine 0.3-0.5 mg first, repeat every 5-15 minutes; glucagon if beta blocked and unresponsive.",
+    "Penicillin allergy with a remote benign history (PEN-FAST under 3): direct oral challenge.",
+    "Angioedema without hives is bradykinin mediated: ACE inhibitor (stop permanently) or C1 inhibitor deficiency (low C4). Antihistamines do not work.",
+    "Eye urgencies: zoster near the eye, wet macular degeneration, endophthalmitis, detachment, artery occlusion, angle closure.",
+    "ENT red flags: continuous vertigo with normal head impulse (stroke), sudden sensorineural loss, adult neck mass over 2 weeks, unilateral serous otitis.",
+    "Postmenopausal bleeding (ACOG 2026): ultrasound plus endometrial sampling for most. Biopsy may be skipped only for one episode, a fully seen endometrium of 4 mm or less and no strong cancer risk factors.",
+    "Menopausal hormone therapy: best under 60 or within 10 years; add progestogen if uterus present; transdermal for thrombosis or triglyceride risk.",
+    "Estrogen contraindications: migraine with aura, smoker 35 or older (15 or more a day is category 4), prior thrombosis, breast cancer, severe hypertension.",
+    "Perioperative (AHA/ACC 2024): no routine stress test if functional capacity is 4 METs or more; emergency surgery is not delayed for testing.",
+    "Hold SGLT2 inhibitors 3 days (ertugliflozin 4) before surgery. Continue statins and long-term beta blockers. Delay elective noncardiac surgery ideally 12 months after stent for acute coronary syndrome, at least 6 months after elective stent.",
+    "DOAC interruption: stop 1 day before low-bleeding-risk and 2 days before high-risk procedures (longer for dabigatran with low clearance); no heparin bridging.",
+    "Screening (USPSTF): breast every 2 years 40-74 (2024); colorectal 45-75; lung CT yearly at 50-80 with 20 pack-years, current or quit within 15 years; osteoporosis in women 65 and older (2025).",
+    "Obesity drugs at BMI 30, or 27 with a comorbidity; incretin drugs avoided with medullary thyroid cancer or MEN2; surgery at BMI 35, or 30 with metabolic disease (ASMBS/IFSO 2022).",
+    "Pyoderma gangrenosum: painful ulcer with violet undermined edge and pathergy; immunosuppression, no debridement. Erythema nodosum: tender shin nodules; look for strep, sarcoidosis, bowel disease, tuberculosis and drugs.",
+    "Hidradenitis suppurativa: nodules and tunnels in skin folds; stop smoking, antibiotics, then adalimumab or another approved biologic, with surgery for fixed tunnels.",
+    "Bilateral itchy scaly red-brown legs with edema and no fever are stasis dermatitis, not cellulitis: check arterial flow, then compress."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SHINE",
+     "meaning": [
+      "Sleep protection",
+      "Hearing and vision aids",
+      "Intake of fluid and food",
+      "Never restrain if avoidable",
+      "Early mobility"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "DIAPPERS",
+     "meaning": [
+      "Delirium",
+      "Infection",
+      "Atrophic urethritis",
+      "Pharmaceuticals",
+      "Psychological causes",
+      "Excess urine output",
+      "Restricted mobility",
+      "Stool impaction"
+     ]
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "New symptom, old drug",
+     "meaning": "Look for a prescribing cascade before adding another medicine."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Histamine itches, bradykinin does not",
+     "meaning": "Hives point to mast cells; swelling without hives points to bradykinin."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Three days, ertu four",
+     "meaning": "Preoperative hold times for SGLT2 inhibitors."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Beta block? Glucagon unlocks",
+     "meaning": "Use glucagon when epinephrine fails in a beta-blocked patient."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Pemphigoid tense, pemphigus torn",
+     "meaning": "Deep splits make firm blisters; superficial splits make fragile ones with mouth erosions."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Severe drug eruptions",
+     "headers": [
+      "Reaction",
+      "Onset",
+      "Features",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "SJS/TEN",
+       "4-28 days",
+       "Mucositis, detachment",
+       "Stop drug, burn or intensive care"
+      ],
+      [
+       "DRESS",
+       "2-8 weeks",
+       "Eosinophils, nodes, organ injury",
+       "Systemic steroid, slow taper"
+      ],
+      [
+       "AGEP",
+       "Hours to days",
+       "Sterile pustules, neutrophils, fever",
+       "Stop drug, supportive"
+      ],
+      [
+       "Simple exanthem",
+       "4-14 days",
+       "No mucosa or organ injury",
+       "Stop drug if needed, symptomatic"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Deprescribing targets in older adults",
+     "headers": [
+      "Drug",
+      "Harm",
+      "Safer approach"
+     ],
+     "rows": [
+      [
+       "Benzodiazepine or Z-drug",
+       "Falls, delirium",
+       "Behavioral insomnia therapy; taper"
+      ],
+      [
+       "Oxybutynin, diphenhydramine",
+       "Confusion, retention",
+       "Beta-3 agonist; avoid sedating antihistamines"
+      ],
+      [
+       "NSAID",
+       "Kidney injury, bleeding, heart failure",
+       "Acetaminophen, topical NSAID"
+      ],
+      [
+       "Glyburide",
+       "Prolonged hypoglycemia",
+       "Metformin or other low-risk agent"
+      ],
+      [
+       "Proton pump inhibitor over 8 weeks without reason",
+       "Fracture, C. difficile",
+       "Taper"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Obesity medications",
+     "headers": [
+      "Drug",
+      "Do not use with",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Semaglutide, tirzepatide, liraglutide",
+       "Medullary thyroid cancer, MEN2, pregnancy",
+       "Gastrointestinal effects, gallstones"
+      ],
+      [
+       "Phentermine-topiramate",
+       "Pregnancy, glaucoma, hyperthyroidism",
+       "Helps migraine; watch heart rate"
+      ],
+      [
+       "Naltrexone-bupropion",
+       "Opioids, seizures, eating disorder, uncontrolled hypertension",
+       "May aid smoking cessation"
+      ],
+      [
+       "Orlistat",
+       "Cholestasis, malabsorption",
+       "Replace fat-soluble vitamins"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Adult vaccines (check current CDC schedule)",
+     "headers": [
+      "Vaccine",
+      "Who"
+     ],
+     "rows": [
+      [
+       "Influenza",
+       "Every adult yearly"
+      ],
+      [
+       "Tdap or Td",
+       "Every 10 years; Tdap each pregnancy"
+      ],
+      [
+       "Recombinant zoster",
+       "50 and older, and immunocompromised from 19; 2 doses"
+      ],
+      [
+       "Pneumococcal conjugate",
+       "50 and older, and younger adults with risk conditions"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Preoperative cardiac evaluation",
+     "steps": [
+      "Emergency surgery: proceed, manage risk during and after.",
+      "Look for active conditions: acute coronary syndrome, decompensated heart failure, serious arrhythmia, severe valve disease; treat first.",
+      "Estimate risk with a validated tool such as the Revised Cardiac Risk Index.",
+      "Low risk, or functional capacity 4 METs or more: proceed without stress testing.",
+      "Elevated risk and poor or unknown capacity: consider testing only if the result would change management."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Anaphylaxis",
+     "steps": [
+      "Recognize rapid skin or mucosal signs with breathing or circulation compromise, or hypotension after a likely allergen.",
+      "Give intramuscular epinephrine in the outer thigh at once.",
+      "Call for help, lay flat, give oxygen and isotonic fluid.",
+      "Repeat epinephrine every 5-15 minutes; start an infusion if refractory.",
+      "Add adjuncts (bronchodilator, antihistamine) only after epinephrine; glucagon if beta blocked.",
+      "Observe, then discharge with two epinephrine devices, an action plan and allergy referral."
+     ]
+    }
+   ],
+   "traps": [
+    "Giving antibiotics for red legs on both sides without fever: think stasis or contact dermatitis.",
+    "Debriding a pyoderma gangrenosum ulcer: trauma enlarges it.",
+    "Treating amlodipine edema with a diuretic instead of changing the drug.",
+    "Using antipsychotics or benzodiazepines to prevent delirium.",
+    "Starting oxybutynin in a patient with dementia who takes a cholinesterase inhibitor.",
+    "Relying on antihistamines or steroids instead of epinephrine in anaphylaxis.",
+    "Excluding stroke in acute vertigo with a normal head CT.",
+    "Accepting a thin endometrium when postmenopausal bleeding returns.",
+    "Prescribing paroxetine or fluoxetine for hot flashes to a patient on tamoxifen.",
+    "Ordering routine preoperative stress tests, coagulation studies or chest films in asymptomatic low-risk patients."
+   ]
+  },
+  {
+   "system": "pro",
+   "overview": "Ethics, statistics, safety and palliative care are spread through internal medicine exams and reward a method more than memory. For ethics, settle capacity and then whose wishes count. For statistics, rebuild the two-by-two table, convert to absolute risk and hunt for the bias built into the design. For safety, choose the system fix over blame. For palliative care, know opioid conversion and breakthrough dosing, drug choice in kidney failure, and symptom drugs that are dangerous in particular patients.",
+   "focus": {
+    "im": [
+     "Decision-making: capacity assessment, advance directives, surrogate standards, withholding versus withdrawing, death by neurologic criteria, donation after circulatory death and requests the team judges inappropriate.",
+     "Evidence appraisal: absolute and relative effects, likelihood ratios, confidence intervals, non-inferiority, survival curves, common biases (lead-time, length, immortal time, confounding by indication) and why subgroup findings mislead.",
+     "Safety and quality: disclosure, just culture, root cause analysis, the hierarchy of corrective actions, outcome, process and balancing measures, handoffs, diagnostic error and support for staff after harm.",
+     "Palliative care: early referral alongside disease treatment, hospice eligibility, opioid titration and rotation, renal failure, dyspnea, nausea by mechanism, bowel obstruction, delirium, device deactivation and prognosis talks.",
+     "Prevention: apply current USPSTF advice and recognise when limited life expectancy means a screening test or a preventive drug should stop."
+    ]
+   },
+   "mustKnow": [
+    "Capacity is decision-specific and can fluctuate. It needs a stable choice, understanding, appreciation and reasoning. A psychiatric or dementia diagnosis alone does not remove it.",
+    "Surrogates use substituted judgment (what the patient would have chosen) first, and best interest only when wishes and values are unknown. The order of surrogates without a named proxy varies by state.",
+    "Withholding and withdrawing life-sustaining treatment are ethically and legally equivalent. A capable patient may refuse or stop any therapy, including ventilation, dialysis, feeding, pacing or a defibrillator.",
+    "Double effect: drugs titrated to relieve distress are acceptable even if they might shorten life, when the intent is relief and the dose is proportionate to symptoms.",
+    "Hospice under Medicare: a physician certifies a prognosis of 6 months or less if the disease runs its usual course. Palliative care has no prognosis requirement and can accompany curative treatment.",
+    "Breakthrough opioid dose: about 10-20% of the total 24-hour dose as an immediate-release drug. If several doses are needed daily, add them into the scheduled dose.",
+    "Opioid rotation: convert through oral morphine equivalents, then reduce the new dose by about 25-50% for incomplete cross-tolerance. Methadone conversion needs expert dosing and QT monitoring.",
+    "Kidney failure: avoid morphine, codeine, meperidine and tramadol because of accumulating metabolites; fentanyl, methadone and buprenorphine are safer. Myoclonus and delirium signal neurotoxicity.",
+    "Start a bowel regimen (stimulant with or without osmotic) with every scheduled opioid; tolerance to constipation does not develop.",
+    "Dyspnea at the end of life: treat causes; low-dose opioids are first line for refractory breathlessness. Oxygen does not relieve dyspnea without hypoxemia; a fan to the face may help.",
+    "Nausea by mechanism: avoid haloperidol, metoclopramide and prochlorperazine in Parkinson disease; avoid metoclopramide in complete bowel obstruction.",
+    "Advanced dementia with eating problems: offer careful hand feeding. Feeding tubes do not prolong life, prevent aspiration or heal pressure injuries.",
+    "Likelihood ratios: LR+ = sensitivity/(1 - specificity); LR- = (1 - sensitivity)/specificity. Post-test odds = pretest odds x LR. Above 10 or below 0.1 shifts probability greatly.",
+    "NNT = 1/absolute risk reduction over a stated period. Sample size rises with the inverse square of the difference to be detected: half the difference needs about four times the patients.",
+    "Intention-to-treat preserves randomization. In non-inferiority trials crossover and poor adherence bias toward similarity, so per-protocol results should agree.",
+    "Immortal time bias: exposed patients must survive until exposure begins. Lead-time bias: earlier diagnosis lengthens measured survival without delaying death. Length bias: screening finds slower tumors.",
+    "With competing risks, such as death in the elderly, treating the competing event as censoring overstates cumulative incidence; use a cumulative incidence function.",
+    "Disclose harmful errors promptly: facts known, apology, what will be done, follow-up. A root cause analysis looks for system causes; just culture coaches at-risk behavior and disciplines reckless behavior.",
+    "Strongest corrective actions are forcing functions and removing hazards; middle are standardization and checklists; weakest are training, warnings and new policies.",
+    "Death by neurologic criteria is death: coma, absent brainstem reflexes, apnea, known irreversible cause, no confounders. Notify the organ procurement organization; the transplant team takes no part in declaring death."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SPIKES",
+     "meaning": [
+      "Setting",
+      "Perception",
+      "Invitation",
+      "Knowledge",
+      "Emotions",
+      "Strategy and summary"
+     ],
+     "note": "A sequence for breaking serious news."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Lead time versus length",
+     "meaning": "Lead-time bias moves the diagnosis earlier; length bias picks up the slower disease. Only mortality in a randomized trial settles either."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Half the effect, four times the people",
+     "meaning": "Sample size changes with the square of the effect size, so chasing a difference half as large needs about four times as many patients."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Kidneys down, morphine out",
+     "meaning": "Morphine metabolites build up in kidney failure, causing sedation, myoclonus and delirium."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Push, mush, move",
+     "meaning": "Every opioid prescription needs a bowel plan: a stimulant to push, an osmotic to soften, and activity when possible."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "The surrogate speaks in the patient's voice",
+     "meaning": "Picture the family member holding the patient's own microphone: they report what the patient would say, not what they want."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Remove, standardize, remind",
+     "meaning": "Rank safety fixes: removing the hazard beats standardizing the step, which beats reminding people to be careful."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Biases that change an answer",
+     "headers": [
+      "Bias",
+      "What happens",
+      "Fix"
+     ],
+     "rows": [
+      [
+       "Selection",
+       "Groups differ from the start",
+       "Randomize"
+      ],
+      [
+       "Confounding by indication",
+       "Sicker patients get the drug",
+       "Randomize or adjust for severity"
+      ],
+      [
+       "Immortal time",
+       "Exposed group must survive to be exposed",
+       "Time-varying exposure or landmark analysis"
+      ],
+      [
+       "Lead time",
+       "Earlier diagnosis, same death date",
+       "Compare mortality, not survival after diagnosis"
+      ],
+      [
+       "Length",
+       "Screening catches indolent disease",
+       "Randomized screening trial"
+      ],
+      [
+       "Recall",
+       "Cases remember exposures better",
+       "Use records made before the outcome"
+      ],
+      [
+       "Verification",
+       "Only positives get the reference test",
+       "Apply reference test to all"
+      ],
+      [
+       "Attrition",
+       "Uneven dropout",
+       "Intention-to-treat, track losses"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Symptom drugs near the end of life",
+     "headers": [
+      "Symptom",
+      "First choice",
+      "Avoid or watch"
+     ],
+     "rows": [
+      [
+       "Pain",
+       "Opioid, scheduled plus breakthrough",
+       "Morphine in kidney failure"
+      ],
+      [
+       "Dyspnea",
+       "Low-dose opioid, fan",
+       "Oxygen if not hypoxemic adds little"
+      ],
+      [
+       "Delirium",
+       "Treat causes; low-dose antipsychotic if distressing",
+       "Benzodiazepines alone can worsen it"
+      ],
+      [
+       "Secretions",
+       "Repositioning; glycopyrrolate",
+       "Deep suction"
+      ],
+      [
+       "Obstruction",
+       "Antiemetic, octreotide, dexamethasone, gastric decompression if needed",
+       "Metoclopramide if complete"
+      ],
+      [
+       "Constipation from opioids",
+       "Senna, polyethylene glycol; methylnaltrexone if refractory",
+       "Methylnaltrexone in obstruction"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Quality measures and methods",
+     "headers": [
+      "Term",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Outcome measure",
+       "Effect on patients",
+       "Infection rate"
+      ],
+      [
+       "Process measure",
+       "Whether the step was done",
+       "Share with daily catheter review"
+      ],
+      [
+       "Balancing measure",
+       "Harm elsewhere from the change",
+       "Readmissions after faster discharge"
+      ],
+      [
+       "Root cause analysis",
+       "After an event, find system causes",
+       "Wrong-drug death"
+      ],
+      [
+       "Failure mode analysis",
+       "Before a process, predict failures",
+       "New infusion pumps"
+      ],
+      [
+       "Control chart",
+       "Separates common from special variation",
+       "Run of points on one side of the mean"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Who decides for a patient",
+     "steps": [
+      "Ask whether the patient has capacity for this decision; if yes, the patient decides.",
+      "Treat reversible causes and use communication aids or an interpreter before concluding capacity is absent.",
+      "Follow a valid advance directive or portable medical order that fits the situation.",
+      "Turn to the named health care proxy, then the surrogate order set by state law.",
+      "Guide the surrogate to substituted judgment, then best interest if wishes are unknown.",
+      "If conflict persists, hold a family meeting, then involve ethics consultation and, rarely, the court."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Appraising a treatment claim",
+     "steps": [
+      "Name the design, the population and the comparator, including its dose.",
+      "Check randomization, concealment, blinding and follow-up.",
+      "Find the prespecified primary outcome; treat secondary and subgroup findings as hypotheses.",
+      "Turn percentages into absolute risk reduction, NNT and NNH over a time period.",
+      "Read the confidence interval for both significance and clinical size.",
+      "Ask whether your patient would have been eligible."
+     ]
+    }
+   ],
+   "traps": [
+    "Asking for a psychiatry consult before assessing capacity. Any treating clinician can assess it; consult for hard or disputed cases.",
+    "Letting a relative override a capable patient or a clear advance directive.",
+    "Withholding opioids from a dying patient in distress for fear of hastening death, or giving a fixed large dose unrelated to symptoms.",
+    "Reading a p value as the chance that the null hypothesis is true, or a non-significant result as proof of no effect.",
+    "Multiplying pretest probability directly by a likelihood ratio. Convert to odds, multiply, then convert back.",
+    "Choosing retraining or a warning memo when the hazard could be removed or a forcing function built in.",
+    "Waiting for the investigation to finish before telling the patient anything about a harmful event.",
+    "Referring to palliative care only when treatment has stopped. Offer it early for serious illness with symptoms or hard decisions."
+   ]
+  }
+ ]
+}

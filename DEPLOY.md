@@ -11,6 +11,7 @@ Static site on GitHub Pages (repo root = site root). The landing-train orchestra
     node tests/check-referrer.mjs
     node tests/check-seo.mjs
     node tests/check-qbank.mjs
+    node tests/check-exam-prep.mjs && node tests/exam-prep.test.mjs
 
 `check-seo.mjs` fails if an indexable page lacks a self canonical, a unique title (<= 65 chars) or description (<= 160), `tb-beacon.js`, or a sitemap entry; if a noindex page is in `sitemap.xml`; if an outbound link to tebiq.com / tebchart.com / tebdictate.com has no UTMs; or if the homepage JSON-LD, the globe mount, `robots.txt` or the claims rules regress.
 

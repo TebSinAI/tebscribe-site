@@ -1,0 +1,4291 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "note": "Original study guides drafted with AI assistance; awaiting physician review. For study only.",
+ "guides": [
+  {
+   "system": "cardio",
+   "overview": "Questions here ask you to recognise a pattern (chest pain, murmur, rhythm strip, swollen leg), pick the first test or first drug, and know who cannot wait. Learn the outpatient numbers for blood pressure and lipids, the handful of murmurs, the common rhythms and the emergencies that need aspirin, a shock or an ambulance. Then practise saying what you would tell the patient and when you would refer.",
+   "focus": {
+    "pa": [
+     "Acute presentations: chest pain, ST elevation patterns, unstable rhythms, dissection, tamponade and ruptured aneurysm, with the first action in each.",
+     "Classic associations: murmur and manoeuvre, endocarditis organisms, rheumatic fever, congenital defects in children.",
+     "ECG reading: atrial fibrillation and flutter, SVT, ventricular tachycardia, heart blocks, preexcitation, pericarditis and electrolyte changes."
+    ],
+    "np": [
+     "Primary care management across the life span: hypertension, lipids, stable coronary disease, heart failure follow-up and atrial fibrillation stroke prevention.",
+     "Screening and prevention: blood pressure confirmation, statin decisions, aneurysm ultrasound, aspirin use and sports preparticipation history.",
+     "When to manage in the office and when to refer or call emergency services; drug side effects, monitoring and patient education."
+    ]
+   },
+   "mustKnow": [
+    "Blood pressure (ACC/AHA 2025): normal under 120/80, elevated 120-129 and under 80, stage 1 130-139 or 80-89, stage 2 at least 140 or 90. Confirm with home or ambulatory readings.",
+    "Start drug therapy at 130/80 or higher with cardiovascular disease, diabetes, chronic kidney disease or 10-year PREVENT risk 7.5% or more; otherwise at 140/90, or at 130/80 if still raised after 3-6 months of lifestyle change (ACC/AHA 2025). Goal under 130/80.",
+    "First-line antihypertensives: thiazide-type diuretic, dihydropyridine calcium channel blocker, ACE inhibitor or ARB. Stage 2: start two, ideally in one pill. Never combine an ACE inhibitor with an ARB.",
+    "Albuminuria or CKD: use an ACE inhibitor or ARB. Pregnancy: labetalol, nifedipine or methyldopa; ACE inhibitors and ARBs are contraindicated.",
+    "Severe hypertension (above 180/120) without new organ damage: restart or adjust oral drugs and follow up soon. With encephalopathy, chest pain, kidney injury or papilledema: emergency department for IV therapy.",
+    "Statin (ACC/AHA 2026): LDL 190 or more, clinical ASCVD, or age 40-75 with diabetes, CKD stage 3 or higher or HIV. Otherwise use the PREVENT risk estimate: 5% or more over 10 years favours a statin, 3 to under 5% makes it reasonable.",
+    "Suspected acute coronary syndrome in the office: call emergency services, chew aspirin 162-325 mg, obtain an ECG, give nitroglycerin unless hypotensive or a PDE5 inhibitor was taken recently. Do not wait for a troponin.",
+    "STEMI: ST elevation in two contiguous leads. Primary PCI within 90 minutes (120 if transferred); if that is impossible, fibrinolysis within 30 minutes of arrival. II, III, aVF = inferior; V1-V4 = anteroseptal or anterior; I, aVL, V5-V6 = lateral.",
+    "Heart failure with EF 40% or less: ARNI (or ACE inhibitor or ARB), evidence-based beta-blocker, mineralocorticoid antagonist and SGLT2 inhibitor. Loop diuretic for congestion. Avoid NSAIDs, verapamil, diltiazem and pioglitazone.",
+    "Atrial fibrillation: anticoagulate for CHA2DS2-VASc 2 or more in men, 3 or more in women; consider at 1 and 2. A DOAC is preferred; warfarin for mechanical valves and moderate or severe mitral stenosis. Aspirin is not a substitute.",
+    "Unstable tachycardia: synchronized cardioversion. Stable narrow regular SVT: vagal manoeuvres, then adenosine 6 mg, then 12 mg. Pulseless VT or ventricular fibrillation: defibrillate.",
+    "Symptomatic bradycardia: atropine 1 mg IV, repeat every 3-5 minutes (maximum 3 mg), then pacing or a dopamine or epinephrine infusion. Mobitz II and complete block need a pacemaker.",
+    "Severe aortic stenosis: syncope, angina or heart failure mean valve replacement. Murmur is systolic, right upper sternal border, radiating to the carotids, with a weak late pulse.",
+    "Any diastolic murmur, a murmur of grade 3 or louder, or a murmur with symptoms needs echocardiography.",
+    "Endocarditis prophylaxis (AHA 2021) only for high-risk hearts (prosthetic valve, prior endocarditis, certain congenital disease, transplant valve disease) before gum work: amoxicillin 2 g once, 30-60 minutes before.",
+    "Deep vein thrombosis: low clinical probability, check D-dimer; likely, do compression ultrasound. Proximal DVT: anticoagulate at least 3 months.",
+    "Abdominal aortic aneurysm: one-time ultrasound for men 65-75 who have ever smoked (USPSTF 2019). Repair usually at 5.5 cm in men, 5.0 cm in women, or with symptoms or rapid growth.",
+    "Peripheral artery disease: ankle-brachial index 0.90 or less is diagnostic; above 1.40 is noncompressible. Treat with exercise, stopping smoking, statin and antiplatelet therapy.",
+    "Acute limb ischemia (pain, pallor, pulselessness, paresthesia, paralysis, cold): heparin and immediate vascular referral.",
+    "Acute pericarditis: sharp pain eased by leaning forward, friction rub, diffuse ST elevation with PR depression. Treat with an NSAID plus 3 months of colchicine."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "CHADS",
+     "meaning": [
+      "Congestive heart failure",
+      "Hypertension",
+      "Age 75 or older (2 points)",
+      "Diabetes",
+      "Stroke or TIA (2 points)"
+     ],
+     "note": "Core of CHA2DS2-VASc; add vascular disease, age 65-74 and female sex, 1 point each."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SAD",
+     "meaning": [
+      "Syncope",
+      "Angina",
+      "Dyspnea from heart failure"
+     ],
+     "note": "Symptoms of severe aortic stenosis that call for valve replacement."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "A rumble gets no rest: every diastolic murmur gets an echo",
+     "meaning": "Diastolic murmurs are never called innocent. A soft systolic murmur that changes with position in a well child can be; a diastolic one cannot."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Standing shrinks most murmurs but feeds the thick septum",
+     "meaning": "Less venous return (standing, Valsalva) softens most murmurs, but makes the murmur of hypertrophic cardiomyopathy louder and moves the mitral prolapse click earlier."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "JONES",
+     "meaning": [
+      "Joints: migratory arthritis",
+      "O, the heart: carditis",
+      "Nodules, subcutaneous",
+      "Erythema marginatum",
+      "Sydenham chorea"
+     ],
+     "note": "Major criteria for acute rheumatic fever; also needs evidence of recent streptococcal infection."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Longer, longer, drop: then you have a Wenckebach",
+     "meaning": "In Mobitz I the PR interval lengthens before a dropped beat and is usually benign. In Mobitz II the PR stays fixed and a beat drops without warning: pacemaker."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Four pillars holding up a weak ventricle",
+     "meaning": "Picture four columns: renin-angiotensin blocker (ARNI best), beta-blocker, mineralocorticoid antagonist, SGLT2 inhibitor. A diuretic is the mop for the water, not a pillar."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "PAINS",
+     "meaning": [
+      "Pallor and Perishing cold",
+      "Absent pulses",
+      "Intense pain",
+      "Numbness",
+      "Stillness (paralysis)"
+     ],
+     "note": "Acute limb ischemia; numbness and weakness mean the limb is threatened."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Common murmurs",
+     "headers": [
+      "Lesion",
+      "Timing and place",
+      "Discriminator"
+     ],
+     "rows": [
+      [
+       "Aortic stenosis",
+       "Systolic ejection, right upper sternal border",
+       "Radiates to carotids, slow weak pulse"
+      ],
+      [
+       "Hypertrophic cardiomyopathy",
+       "Systolic ejection, left sternal border",
+       "Louder with Valsalva and standing, softer with squatting"
+      ],
+      [
+       "Mitral regurgitation",
+       "Holosystolic, apex",
+       "Radiates to axilla"
+      ],
+      [
+       "Mitral valve prolapse",
+       "Mid-systolic click then late systolic murmur",
+       "Click earlier on standing"
+      ],
+      [
+       "Aortic regurgitation",
+       "Early diastolic decrescendo, left sternal border",
+       "Wide pulse pressure; best leaning forward"
+      ],
+      [
+       "Mitral stenosis",
+       "Diastolic rumble with opening snap, apex",
+       "Rheumatic heart disease, atrial fibrillation"
+      ],
+      [
+       "Ventricular septal defect",
+       "Harsh holosystolic, left lower sternal border",
+       "Small defects are loud"
+      ],
+      [
+       "Atrial septal defect",
+       "Systolic flow murmur, left upper sternal border",
+       "Wide fixed splitting of S2"
+      ],
+      [
+       "Patent ductus arteriosus",
+       "Continuous machine-like, left infraclavicular",
+       "Bounding pulses"
+      ],
+      [
+       "Innocent (Still) murmur",
+       "Soft musical systolic, left lower sternal border",
+       "Softer standing; normal S2; well child"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Antihypertensive drugs",
+     "headers": [
+      "Class",
+      "Good choice for",
+      "Watch for or avoid"
+     ],
+     "rows": [
+      [
+       "ACE inhibitor",
+       "Diabetes with albuminuria, CKD, HFrEF, after MI",
+       "Cough, angioedema, high potassium; never in pregnancy"
+      ],
+      [
+       "ARB",
+       "Same, when ACE cough occurs",
+       "High potassium, creatinine rise; never in pregnancy"
+      ],
+      [
+       "Amlodipine",
+       "Most adults, older adults, Black adults",
+       "Ankle edema, flushing"
+      ],
+      [
+       "Thiazide-type (chlorthalidone)",
+       "Most adults, osteoporosis",
+       "Low sodium and potassium, gout, high glucose"
+      ],
+      [
+       "Beta-blocker",
+       "Coronary disease, HFrEF, rate control",
+       "Not first-line for uncomplicated hypertension; bradycardia"
+      ],
+      [
+       "Spironolactone",
+       "Resistant hypertension, HFrEF",
+       "High potassium, gynecomastia"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Rhythm strips at a glance",
+     "headers": [
+      "Rhythm",
+      "ECG clue",
+      "First move"
+     ],
+     "rows": [
+      [
+       "Atrial fibrillation",
+       "No P waves, irregularly irregular",
+       "Rate control, assess stroke risk"
+      ],
+      [
+       "Atrial flutter",
+       "Sawtooth waves, often rate 150",
+       "Rate control or cardioversion; anticoagulate as for AF"
+      ],
+      [
+       "SVT (AV nodal reentry)",
+       "Regular narrow, 150-250, hidden P",
+       "Vagal manoeuvre, adenosine"
+      ],
+      [
+       "Ventricular tachycardia",
+       "Regular wide complex",
+       "Unstable: cardiovert; no pulse: defibrillate"
+      ],
+      [
+       "Torsades de pointes",
+       "Twisting axis, long QT",
+       "Magnesium; defibrillate if pulseless"
+      ],
+      [
+       "Preexcitation",
+       "Short PR, delta wave",
+       "Refer; no AV node blockers if in AF"
+      ],
+      [
+       "Third-degree block",
+       "P and QRS unrelated",
+       "Pace; pacemaker"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Chest pain in the outpatient setting",
+     "steps": [
+      "Check appearance and vital signs; unstable patients go by ambulance at once.",
+      "Obtain an ECG within 10 minutes.",
+      "Possible acute coronary syndrome (pain at rest, new or worsening, ECG change): call emergency services and give aspirin.",
+      "Consider other killers: dissection, pulmonary embolism, tension pneumothorax, tamponade.",
+      "Stable exertional pattern: estimate risk, then arrange stress testing or coronary CT angiography.",
+      "Treat risk factors and give clear return precautions."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "New elevated blood pressure reading",
+     "steps": [
+      "Repeat correctly: seated 5 minutes, arm supported, right cuff size, two readings.",
+      "Confirm with home or ambulatory monitoring.",
+      "Check creatinine, potassium, sodium, glucose or A1c, lipids, urinalysis, urine albumin to creatinine ratio, TSH and ECG.",
+      "Start lifestyle change: weight, less salt, more potassium from food, exercise, limit alcohol.",
+      "Start drugs by threshold and risk; recheck in about 1 month until at goal.",
+      "Still high on three drugs including a diuretic: check adherence, interfering drugs and secondary causes, then refer or add spironolactone."
+     ]
+    }
+   ],
+   "traps": [
+    "Treating a single office reading as hypertension. Confirm out of the office unless the pressure is very high or there is organ damage.",
+    "Giving rapid-acting nifedipine or clonidine doses for high pressure without symptoms. Fast falls can cause stroke.",
+    "Waiting for troponin results before sending a patient with possible acute coronary syndrome to hospital.",
+    "Using aspirin in place of anticoagulation for atrial fibrillation with stroke risk factors.",
+    "Giving adenosine, diltiazem or digoxin for an irregular wide tachycardia with preexcitation: it can cause ventricular fibrillation.",
+    "Giving nitroglycerin after a PDE5 inhibitor, or to a hypotensive patient with right ventricular infarction.",
+    "Starting aspirin for primary prevention at age 60 or older (USPSTF 2022 advises against starting it).",
+    "Ordering antibiotic prophylaxis for mitral prolapse, innocent murmurs or coronary stents: these do not need it.",
+    "Applying compression to a venous ulcer before checking the arterial supply with an ankle-brachial index."
+   ]
+  },
+  {
+   "system": "pulm",
+   "overview": "Pulmonary questions reward pattern recognition and a safe first step: name the disease from the history, examination and one simple test, choose first-line treatment, and know who needs the emergency department. Study asthma and COPD stepwise care, pneumonia, upper airway infections in children, pulmonary embolism, lung cancer screening, tuberculosis, sleep apnea, and vaccines. For each, learn what makes it urgent.",
+   "focus": {
+    "pa": [
+     "PANCE and PANRE outlines list obstructive disease, infections, tumors, pleural disease, pulmonary circulation and restrictive disease: know the classic findings and the confirming test for each.",
+     "Expect acute presentations: tension pneumothorax, pulmonary embolism, severe asthma, epiglottitis, foreign body aspiration.",
+     "Interpret chest radiograph patterns, spirometry and arterial blood gases at a basic level."
+    ],
+    "np": [
+     "Family NP exams stress office care across ages: asthma and COPD stepwise therapy, inhaler teaching, action plans and follow-up.",
+     "Know screening and prevention: lung cancer screening, tobacco treatment, influenza, pneumococcal, RSV, Tdap and COVID-19 vaccines.",
+     "Children and older adults: croup, bronchiolitis, pertussis, pneumonia disposition, and atypical presentation in the old."
+    ]
+   },
+   "mustKnow": [
+    "Asthma in adults and adolescents: preferred treatment at steps 1-2 is as-needed low-dose ICS-formoterol (GINA 2025). No one with asthma should use a short-acting beta-agonist without any inhaled corticosteroid.",
+    "Before stepping up asthma or COPD therapy, watch the inhaler technique, check adherence and look for triggers and other illnesses such as reflux, rhinitis and smoke exposure.",
+    "Acute asthma: inhaled albuterol (plus ipratropium if severe), oral corticosteroid early, oxygen. A quiet chest, exhaustion, confusion or a normal or rising PaCO2 means impending respiratory failure.",
+    "Spirometry: obstruction is a low FEV1/FVC. Asthma reverses (FEV1 rises at least 12% and 200 mL); COPD keeps a post-bronchodilator ratio below 0.70.",
+    "COPD: stopping smoking slows decline. Start LABA plus LAMA when symptomatic or exacerbating; add inhaled corticosteroid for asthma, at the start if eosinophils are 300/µL or more, or if exacerbations continue with 100 or more (GOLD 2026).",
+    "Long-term oxygen improves survival in COPD when resting PaO2 is 55 mm Hg or less or SpO2 88% or less; use it at least 15 hours a day. Recheck after recovery from an exacerbation.",
+    "COPD exacerbation: short-acting bronchodilators, prednisone 40 mg for 5 days, and antibiotics when sputum purulence increases with more volume or breathlessness.",
+    "Healthy adult outpatient with pneumonia: amoxicillin 1 g three times daily or doxycycline. With comorbidities: amoxicillin-clavulanate or a cephalosporin plus a macrolide or doxycycline, or a respiratory fluoroquinolone (ATS/IDSA 2019).",
+    "Acute bronchitis: no antibiotics. Cough may last 3 weeks. Yellow or green sputum does not mean bacteria.",
+    "Influenza: treat high-risk and severely ill patients with oseltamivir as soon as possible, even after 48 hours.",
+    "Pertussis: paroxysms, inspiratory whoop, post-cough vomiting. Treat with azithromycin and give prophylaxis to close contacts without waiting for results.",
+    "Croup: barking cough, hoarseness, parainfluenza virus. Oral dexamethasone for all severities; add nebulized epinephrine for stridor at rest and observe afterward.",
+    "Bronchiolitis (infant, usually RSV): suction, fluids, oxygen if needed. Routine bronchodilators, steroids and antibiotics do not help.",
+    "Pulmonary embolism: low pretest probability and all PERC items negative means no testing; otherwise D-dimer; high probability goes straight to CT pulmonary angiography.",
+    "Latent tuberculosis: positive IGRA or skin test, then symptoms and chest radiograph. Preferred regimens: 3 months weekly isoniazid-rifapentine, 4 months rifampin, or 3 months isoniazid-rifampin.",
+    "Lung cancer screening: yearly low-dose CT at ages 50-80 with 20 or more pack-years, currently smoking or quit within 15 years (USPSTF 2021). Some societies no longer apply the quit limit.",
+    "Obstructive sleep apnea: snoring, witnessed pauses, sleepiness, resistant hypertension. Confirm with a sleep study; CPAP and weight loss. In children, look at the tonsils.",
+    "Adult vaccines: influenza yearly; PCV20 or PCV21 once at 50 and older (CDC 2024); RSV once at 75 and older, or 50-74 if at increased risk.",
+    "Tension pneumothorax is a clinical diagnosis: hypotension, absent breath sounds, distended neck veins. Decompress before imaging.",
+    "Hemoptysis with weight loss in a smoker needs chest CT even if the radiograph looks normal.",
+    "Pleural effusion: exudate if pleural/serum protein above 0.5, LDH ratio above 0.6, or pleural LDH above two thirds of the serum upper limit."
+   ],
+   "mnemonics": [
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "CURB-65",
+     "meaning": "Confusion, Urea raised, Respiratory rate 30 or more, Blood pressure low, age 65 or older: one point each to judge where pneumonia should be treated."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "STOP",
+     "meaning": [
+      "Snoring loudly",
+      "Tiredness in the daytime",
+      "Observed pauses in breathing",
+      "Pressure (high blood pressure)"
+     ],
+     "note": "First half of the STOP-BANG sleep apnea screen; BANG adds body mass index, age, neck size and gender."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Barks are calm, drool is danger",
+     "meaning": "Croup barks and the child usually looks fairly well; epiglottitis drools, sits forward and looks toxic."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Fluid muffles, solid carries",
+     "meaning": "Effusion lowers fremitus and breath sounds; consolidation raises fremitus and gives bronchial breathing."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "55 and 88",
+     "meaning": "Home oxygen qualifies at a resting PaO2 of 55 mm Hg or less or a saturation of 88% or less."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "50, 20, 15",
+     "meaning": "Lung cancer screening numbers: from age 50, 20 pack-years, quit within 15 years."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "A silent chest is a shouting alarm",
+     "meaning": "No wheeze in a struggling asthmatic means too little air is moving to make a sound."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Asthma versus COPD",
+     "headers": [
+      "Feature",
+      "Asthma",
+      "COPD"
+     ],
+     "rows": [
+      [
+       "Typical onset",
+       "Childhood or young adult",
+       "After 40"
+      ],
+      [
+       "History",
+       "Allergy, variable symptoms, night waking",
+       "Smoking or other exposure, steady progression"
+      ],
+      [
+       "After bronchodilator",
+       "Largely reversible",
+       "Ratio stays below 0.70"
+      ],
+      [
+       "Maintenance base",
+       "Inhaled corticosteroid",
+       "Long-acting bronchodilators"
+      ],
+      [
+       "Never use",
+       "LABA without ICS",
+       "ICS alone"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Upper and lower airway illness in children",
+     "headers": [
+      "Illness",
+      "Clues",
+      "First treatment"
+     ],
+     "rows": [
+      [
+       "Croup",
+       "6 months to 3 years, barking cough, stridor",
+       "Dexamethasone; epinephrine if stridor at rest"
+      ],
+      [
+       "Epiglottitis",
+       "Toxic, drooling, tripod posture",
+       "Secure airway, then antibiotics"
+      ],
+      [
+       "Bronchiolitis",
+       "Under 2 years, wheeze and crackles after a cold",
+       "Supportive care"
+      ],
+      [
+       "Foreign body",
+       "Sudden choking, one-sided wheeze",
+       "Bronchoscopy"
+      ],
+      [
+       "Pertussis",
+       "Paroxysms, whoop, vomiting",
+       "Azithromycin"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Chest findings",
+     "headers": [
+      "Condition",
+      "Percussion",
+      "Fremitus",
+      "Trachea"
+     ],
+     "rows": [
+      [
+       "Consolidation",
+       "Dull",
+       "Increased",
+       "Midline"
+      ],
+      [
+       "Effusion",
+       "Dull",
+       "Decreased",
+       "Away if large"
+      ],
+      [
+       "Pneumothorax",
+       "Hyperresonant",
+       "Decreased",
+       "Away if tension"
+      ],
+      [
+       "Atelectasis",
+       "Dull",
+       "Decreased",
+       "Toward the lesion"
+      ],
+      [
+       "Emphysema",
+       "Hyperresonant",
+       "Decreased",
+       "Midline"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected pulmonary embolism",
+     "steps": [
+      "Check blood pressure and oxygenation; if unstable, send by emergency services for bedside echo and reperfusion.",
+      "Estimate pretest probability with clinical judgment or a Wells score.",
+      "If low probability, apply PERC; if every item is negative, stop.",
+      "If low or intermediate probability and not ruled out, order a D-dimer (age-adjusted cut-off after 50).",
+      "If D-dimer is positive or probability is high, order CT pulmonary angiography.",
+      "If CT is unsuitable (kidney failure, contrast allergy), consider a ventilation-perfusion scan.",
+      "Confirmed clot: start a direct oral anticoagulant if eligible and arrange care by severity."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Inhaler and cessation drug safety",
+     "headers": [
+      "Drug",
+      "Watch for",
+      "Avoid or caution"
+     ],
+     "rows": [
+      [
+       "Inhaled corticosteroid",
+       "Thrush, hoarseness, pneumonia in COPD",
+       "Rinse mouth after use"
+      ],
+      [
+       "Albuterol",
+       "Tremor, tachycardia, low potassium",
+       "Caution with arrhythmia"
+      ],
+      [
+       "Tiotropium",
+       "Dry mouth, urinary retention",
+       "Caution with narrow-angle glaucoma"
+      ],
+      [
+       "Montelukast",
+       "Mood change, nightmares (boxed warning)",
+       "Not first line"
+      ],
+      [
+       "Varenicline",
+       "Nausea, vivid dreams",
+       "Adjust in severe kidney disease"
+      ],
+      [
+       "Bupropion",
+       "Insomnia, dry mouth",
+       "Seizure or eating disorder"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Calling every cough with colored sputum bacterial. Normal vital signs and a clear chest point to viral bronchitis, which needs no antibiotic.",
+    "Reassuring on a normal pulse oximeter or PaCO2 in a tiring asthmatic. A normal PaCO2 during a severe attack is a warning sign.",
+    "Examining the throat or sending for radiographs when a child drools and leans forward. Secure the airway first.",
+    "Ordering a D-dimer in a high-probability patient. A negative result will not be trusted; go to imaging.",
+    "Treating a positive TB test with a single drug before excluding active disease with symptoms and a chest radiograph.",
+    "Stepping up inhalers without watching the patient use them.",
+    "Assuming a normal chest radiograph excludes lung cancer or an inhaled foreign body.",
+    "Prescribing bupropion to a patient with a seizure or eating disorder history."
+   ]
+  },
+  {
+   "system": "gi",
+   "overview": "Gastrointestinal and nutrition questions reward pattern recognition and safe first steps. Learn the classic presentation of each cause of abdominal pain, vomiting, diarrhea and jaundice by age, the alarm features that change management, the first test and first-line treatment, and who must go to the emergency department now. Finish with screening, liver serology and vitamin deficiencies.",
+   "focus": {
+    "pa": [
+     "The physician assistant outlines list gastrointestinal and nutritional disease across all ages: expect diagnosis from a short history, the best first test and the next treatment step.",
+     "Surgical abdomen recognition matters: appendicitis, cholecystitis, cholangitis, obstruction, perforation, ischemia and incarcerated hernia.",
+     "Know hepatitis serology, liver test patterns, vitamin deficiencies, and pediatric emergencies such as pyloric stenosis, intussusception and malrotation."
+    ],
+    "np": [
+     "Family nurse practitioner outlines stress assessment, diagnosis, planning and evaluation in primary care for infants through older adults.",
+     "Expect GERD, dyspepsia, constipation, IBS, diarrhea, hemorrhoids, fatty liver and hepatitis, with patient education and follow-up.",
+     "Know the screening and prevention rules: colorectal cancer, hepatitis B and C screening, hepatitis vaccines, infant feeding and vitamin D, and when to refer."
+    ]
+   },
+   "mustKnow": [
+    "Alarm features with upper symptoms (dysphagia, weight loss, GI bleeding, iron deficiency anemia, persistent vomiting, mass, or new dyspepsia at 60 or older) call for upper endoscopy.",
+    "Typical heartburn without alarm features: once-daily PPI 30 to 60 minutes before a meal for 8 weeks, plus weight loss if overweight and raised head of bed for night symptoms.",
+    "H. pylori: urea breath test or stool antigen. Stop PPIs for 2 weeks and antibiotics and bismuth for 4 weeks first, and confirm cure at least 4 weeks after therapy. Serology cannot show cure.",
+    "When susceptibility is unknown, the preferred H. pylori regimen is 14 days of bismuth quadruple therapy: PPI, bismuth, tetracycline and metronidazole (ACG 2024).",
+    "Average-risk colorectal cancer screening runs from age 45 through 75 (USPSTF 2021): colonoscopy every 10 years or FIT yearly, among other options. A positive stool test needs colonoscopy.",
+    "One first-degree relative with colorectal cancer before 60: colonoscopy from age 40, or 10 years before the relative's diagnosis if earlier, then every 5 years.",
+    "IBS (Rome IV): pain at least 1 day a week for 3 months linked to defecation or stool change. Rome V (2026) also counts discomfort, at least 3 days a month. Diagnose positively with limited tests; check celiac serology if diarrhea predominates.",
+    "Celiac disease: tissue transglutaminase IgA with total IgA while still eating gluten; confirm in adults with duodenal biopsy. Think of it with iron deficiency, bone loss or dermatitis herpetiformis.",
+    "Dehydration in children with mild to moderate gastroenteritis: oral rehydration solution in small frequent amounts, then early return to a normal diet. Avoid loperamide in young children.",
+    "Bloody diarrhea with possible Shiga toxin-producing E. coli: no antibiotics and no antimotility drugs because of the risk of hemolytic uremic syndrome.",
+    "C. difficile, first episode in adults: oral fidaxomicin preferred, oral vancomycin acceptable. Alcohol gel does not kill spores, so wash hands with soap and water.",
+    "HBsAg = infection now; anti-HBs = immunity; anti-HBc = natural infection (never from vaccine); IgM anti-HBc = recent. Screen all adults for hepatitis B once (CDC 2023; USPSTF 2020 limits it to higher risk) and adults 18 to 79 for hepatitis C (USPSTF 2020).",
+    "Appendicitis: periumbilical pain moving to the right lower quadrant, anorexia, fever. Image with ultrasound first in children and pregnancy, CT in most other adults.",
+    "Right upper quadrant ultrasound is first for biliary pain. Fever, jaundice and RUQ pain mean cholangitis: antibiotics and urgent drainage.",
+    "Acute pancreatitis needs 2 of 3: typical pain, lipase or amylase at least 3 times normal, or imaging findings. Gallstones and alcohol lead; get an ultrasound and triglyceride level.",
+    "Bilious vomiting in a newborn is midgut volvulus until proven otherwise: emergency upper GI contrast study and surgery consult.",
+    "Pyloric stenosis: nonbilious projectile vomiting at 3 to 6 weeks with hypochloremic hypokalemic alkalosis. Intussusception: colicky pain, currant jelly stool, ultrasound then enema.",
+    "Exclusively or partly breastfed infants need vitamin D 400 IU daily from the first days. Iron is advised from 4 months for breastfed infants; no honey before 12 months.",
+    "B12 deficiency causes macrocytosis and neuropathy or dorsal column signs (metformin, PPI, vegan diet, pernicious anemia). Methylmalonic acid is high; in folate deficiency it is normal.",
+    "Give thiamine before or with glucose to anyone malnourished or with heavy alcohol use. Wernicke triad: confusion, eye movement signs, ataxia; often incomplete.",
+    "Fatty liver with metabolic risk (MASLD): calculate FIB-4. Below 1.3 is low risk; 1.3 or higher needs elastography; above 2.67 refer. Weight loss of 7 to 10 percent is the core treatment.",
+    "Older adult with new iron deficiency anemia: evaluate the whole gut with colonoscopy and usually upper endoscopy, even if the stool test is negative."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "ABCDE",
+     "meaning": [
+      "Alcohol use and anemia",
+      "Bleeding (black stool or hematemesis)",
+      "Choking or difficulty swallowing",
+      "Disappearing weight",
+      "Emesis that persists"
+     ],
+     "note": "A checklist of reflux alarm features; also add new symptoms at 60 or older and a mass."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "2 of 3 makes pancreatitis",
+     "meaning": "Pain, enzymes at least 3 times normal, and imaging. Two are enough, so typical pain with a high lipase needs no CT on admission."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Green vomit is a red flag",
+     "meaning": "Bilious vomiting in a young infant means obstruction distal to the ampulla, including volvulus, until imaging proves otherwise."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Crohn skips and digs, UC spreads and skims",
+     "meaning": "Crohn disease is patchy and transmural (fistulas, strictures); ulcerative colitis is continuous from the rectum and mucosal."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "Surface, shield, scar",
+     "meaning": "Surface antigen says the virus is here, the surface antibody is the shield of immunity, and the core antibody is the scar left only by real infection."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Fissure: a paper cut on a tight ring",
+     "meaning": "Picture a cut held open by a clenched sphincter. Healing means soft stool, warm baths and relaxing the ring with a topical muscle relaxant."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Rule of 2s for Meckel diverticulum",
+     "meaning": "About 2 percent of people, 2 feet from the ileocecal valve, 2 inches long, often symptomatic before age 2: painless rectal bleeding."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Thiamine first, sugar second",
+     "meaning": "Glucose uses up the last thiamine in a depleted patient and can bring on or worsen Wernicke encephalopathy."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Abdominal pain: pattern to first step",
+     "headers": [
+      "Pattern",
+      "Think of",
+      "First step"
+     ],
+     "rows": [
+      [
+       "RUQ pain after fatty meals, Murphy sign",
+       "Biliary colic or cholecystitis",
+       "RUQ ultrasound"
+      ],
+      [
+       "Epigastric pain to the back",
+       "Pancreatitis",
+       "Lipase, then ultrasound for stones"
+      ],
+      [
+       "Pain moving to the RLQ",
+       "Appendicitis",
+       "Surgical evaluation; ultrasound or CT"
+      ],
+      [
+       "LLQ pain and fever, older adult",
+       "Diverticulitis",
+       "CT if first episode or severe"
+      ],
+      [
+       "Pain out of proportion, atrial fibrillation",
+       "Mesenteric ischemia",
+       "Emergency CT angiography"
+      ],
+      [
+       "Sudden pain, rigid abdomen",
+       "Perforation",
+       "Upright film or CT; surgery"
+      ],
+      [
+       "Pelvic pain, missed period",
+       "Ectopic pregnancy",
+       "Pregnancy test and transvaginal ultrasound"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Infant and child vomiting or bleeding",
+     "headers": [
+      "Condition",
+      "Clue",
+      "Test or action"
+     ],
+     "rows": [
+      [
+       "Physiologic reflux",
+       "Happy spitter, normal growth",
+       "Reassure; avoid acid drugs"
+      ],
+      [
+       "Pyloric stenosis",
+       "Projectile, nonbilious, 3 to 6 weeks",
+       "Ultrasound; correct electrolytes"
+      ],
+      [
+       "Malrotation with volvulus",
+       "Bilious vomiting",
+       "Upper GI series; urgent surgery"
+      ],
+      [
+       "Intussusception",
+       "Intermittent colic, lethargy",
+       "Ultrasound, then air enema"
+      ],
+      [
+       "Hirschsprung disease",
+       "No meconium in 48 hours",
+       "Rectal suction biopsy"
+      ],
+      [
+       "Biliary atresia",
+       "Jaundice past 2 weeks, pale stool",
+       "Direct bilirubin; urgent referral"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Hepatitis serology",
+     "headers": [
+      "Picture",
+      "HBsAg",
+      "Anti-HBs",
+      "Anti-HBc"
+     ],
+     "rows": [
+      [
+       "Susceptible",
+       "Negative",
+       "Negative",
+       "Negative"
+      ],
+      [
+       "Vaccinated",
+       "Negative",
+       "Positive",
+       "Negative"
+      ],
+      [
+       "Past infection, immune",
+       "Negative",
+       "Positive",
+       "Positive (IgG)"
+      ],
+      [
+       "Acute infection",
+       "Positive",
+       "Negative",
+       "IgM positive"
+      ],
+      [
+       "Chronic infection",
+       "Positive over 6 months",
+       "Negative",
+       "IgG positive"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Common drugs",
+     "headers": [
+      "Drug",
+      "Use",
+      "Watch for"
+     ],
+     "rows": [
+      [
+       "PPI",
+       "GERD, ulcer",
+       "Fracture, C. difficile, low magnesium and B12; use lowest dose"
+      ],
+      [
+       "Polyethylene glycol",
+       "Constipation, all ages",
+       "Bloating; avoid in obstruction"
+      ],
+      [
+       "Ondansetron",
+       "Vomiting",
+       "QT prolongation, constipation"
+      ],
+      [
+       "Metoclopramide",
+       "Gastroparesis",
+       "Tardive dyskinesia; limit duration"
+      ],
+      [
+       "Loperamide",
+       "Nonbloody diarrhea in adults",
+       "Avoid with fever, blood or in young children"
+      ],
+      [
+       "Bismuth",
+       "H. pylori, diarrhea",
+       "Black tongue and stool; salicylate"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Heartburn or dyspepsia in primary care",
+     "steps": [
+      "Check for cardiac causes when pain is exertional or risk is high.",
+      "Look for alarm features or new dyspepsia at 60 or older; if present, refer for upper endoscopy.",
+      "Typical heartburn without alarms: 8-week once-daily PPI trial before a meal and lifestyle advice.",
+      "Dyspepsia without heartburn under 60: test for H. pylori and treat if positive, then confirm cure.",
+      "If better, step down to the lowest dose or on-demand use.",
+      "If not better, check adherence and timing, then refer for endoscopy or reflux testing."
+     ]
+    }
+   ],
+   "traps": [
+    "Ordering a gluten-free trial before celiac serology: the tests turn falsely negative. Keep gluten in the diet until testing is done.",
+    "Testing for H. pylori cure with serology: antibodies persist. Use breath or stool antigen testing after stopping PPIs for 2 weeks.",
+    "Using a stool blood test in a patient with symptoms, a positive prior stool test or high-risk family history: these need colonoscopy.",
+    "Treating a happy spitting infant with acid suppression: reflux with normal growth is physiologic and drugs add infection risk.",
+    "Calling rectal bleeding hemorrhoids in an adult 45 or older without colonoscopy: hemorrhoids and cancer can coexist.",
+    "Giving plain water, juice or soda for child dehydration: use oral rehydration solution with the right sodium and glucose.",
+    "Missing an extraintestinal or cardiac cause of epigastric pain: get an ECG in older or diabetic patients.",
+    "Reading a positive anti-HBc with anti-HBs as vaccination: vaccine gives anti-HBs only."
+   ]
+  },
+  {
+   "system": "msk",
+   "overview": "Musculoskeletal questions reward a fixed routine: mechanism of injury, the exact spot of tenderness, one or two special maneuvers, the neurovascular check, then the right film and the right first treatment. Learn the injuries that are missed on the first radiograph, the children's hip and elbow conditions by age, and the findings that need a same-day referral. For joint disease, separate inflammatory from mechanical pain and know when a hot joint must be tapped.",
+   "focus": {
+    "pa": [
+     "Fracture recognition and description, initial immobilization, and which injuries need emergency or surgical referral (open fracture, compartment syndrome, hip fracture, dislocation).",
+     "Exam maneuvers for knee, shoulder, wrist, ankle and spine, and the nerve at risk with each fracture or dislocation.",
+     "Pediatric orthopedics by age, joint aspiration results, and first-line therapy for gout, rheumatoid arthritis and osteoporosis."
+    ],
+    "np": [
+     "Primary care problems: low back pain without red flags, knee and shoulder pain, overuse injuries and sprains, with conservative care first.",
+     "Education and prevention: activity advice, safe NSAID use in older adults, fall prevention and bone health.",
+     "Knowing when to image (Ottawa rules, red flags), and when to refer or send to the emergency department."
+    ]
+   },
+   "mustKnow": [
+    "Describe a fracture by open or closed, bone and segment, pattern, displacement, angulation and joint involvement. Always record pulses, sensation and movement before and after splinting.",
+    "Open fracture: sterile dressing, splint, IV antibiotic as early as possible (cefazolin; add gram-negative cover for severe wounds), tetanus update and urgent orthopedics.",
+    "Compartment syndrome: pain out of proportion and with passive stretch come first; pulses can stay normal. Treatment is emergency fasciotomy, not observation.",
+    "Scaphoid: snuffbox tenderness after a fall needs a thumb spica splint and repeat imaging in 10 to 14 days (or MRI), even with a normal first film.",
+    "Anterior shoulder dislocation is most common; check the axillary nerve (lateral deltoid sensation). Posterior dislocation follows seizure or electric shock.",
+    "Humeral shaft fracture: radial nerve (wrist drop). Supracondylar fracture in a child: anterior interosseous branch of the median nerve and the brachial artery.",
+    "Hip fracture: leg shortened and externally rotated; surgery within 24 to 48 hours. Posterior hip dislocation: shortened, flexed, adducted, internally rotated; reduce urgently.",
+    "Knee: Lachman for ACL (pop, swelling within hours), McMurray and joint line tenderness for meniscus, valgus stress for MCL, posterior drawer for PCL.",
+    "Ottawa rules: ankle films for malleolar pain with tenderness at the back edge or tip of either malleolus, foot films for midfoot pain with navicular or fifth metatarsal base tenderness; either if unable to take 4 steps.",
+    "Ankle sprain most often injures the anterior talofibular ligament. Pain with a mid-calf squeeze suggests a high (syndesmotic) sprain with longer recovery.",
+    "Achilles rupture: positive Thompson test (no plantar flexion on calf squeeze); fluoroquinolones and glucocorticoids raise the risk.",
+    "Back pain red flags: cancer history, fever, injection drug use, major trauma, progressive weakness, saddle anesthesia or urinary retention. Without them, no early imaging.",
+    "Lumbar roots: L4 knee reflex and medial leg; L5 great toe extension and top of foot; S1 ankle reflex, plantar flexion and lateral foot.",
+    "Children's hip by age: DDH in infants, transient synovitis and septic arthritis in young children, Perthes about 4 to 8 years, slipped capital femoral epiphysis in adolescents.",
+    "SCFE: often obesity, knee or thigh pain, obligatory external rotation with hip flexion. Stop weight bearing and refer urgently for pinning.",
+    "Radial head subluxation: toddler pulled by the arm, holds it pronated, no swelling. Reduce by hyperpronation or supination with flexion; no film when the story is typical.",
+    "Suspect abuse with metaphyseal corner fractures, posterior rib fractures, fractures in a non-mobile infant, or a story that does not fit.",
+    "Hot swollen joint: aspirate before antibiotics. Synovial WBC above 50,000 with mostly neutrophils suggests infection, but crystals and infection can coexist.",
+    "Gout: needle-shaped, negatively birefringent urate. CPPD: rhomboid, weakly positive. Flare: NSAID, colchicine or glucocorticoid; continue urate-lowering drug if already taking it.",
+    "Osteoarthritis: morning stiffness under 30 minutes. Rheumatoid arthritis: stiffness an hour or more, symmetric MCP, PIP and wrists, spares DIP; start methotrexate early.",
+    "Osteoporosis: T-score -2.5 or lower, or a hip or vertebral fragility fracture. Screen women 65 and older, and younger postmenopausal women at increased risk (USPSTF 2025).",
+    "Fibromyalgia: widespread pain, fatigue and poor sleep with normal tests. Exercise is first line; duloxetine, pregabalin or amitriptyline can help; avoid opioids."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SITS",
+     "meaning": [
+      "Supraspinatus: abduction",
+      "Infraspinatus: external rotation",
+      "Teres minor: external rotation",
+      "Subscapularis: internal rotation"
+     ],
+     "note": "Rotator cuff."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SALTR",
+     "meaning": [
+      "Slipped: through the growth plate (type I)",
+      "Above: plate and metaphysis (type II)",
+      "Lower: plate and epiphysis (type III)",
+      "Through: metaphysis, plate and epiphysis (type IV)",
+      "Rammed: crush of the plate (type V)"
+     ],
+     "note": "Salter-Harris types; II is the most common."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "TUNAFISH",
+     "meaning": [
+      "Trauma",
+      "Unexplained weight loss",
+      "Neurologic deficit",
+      "Age over 50",
+      "Fever",
+      "Intravenous drug use",
+      "Steroid use",
+      "History of cancer"
+     ],
+     "note": "Back pain red flags."
+    },
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "5 Ps: pain comes first",
+     "meaning": "Pain out of proportion, pallor, paresthesia, paralysis, pulselessness; only pain and paresthesia are early in compartment syndrome."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "FEW-E",
+     "meaning": [
+      "Fever above 38.5 C",
+      "ESR above 40 mm/h",
+      "Weight bearing refused",
+      "Elevated WBC above 12,000"
+     ],
+     "note": "Kocher criteria for a septic hip."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Elbow fat pad at the back, bone is cracked",
+     "meaning": "A visible posterior fat pad after trauma means hemarthrosis: supracondylar fracture in a child, radial head in an adult."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Young knee hides the hip",
+     "meaning": "A child or teenager with knee pain needs a hip examination; Perthes and SCFE often present in the knee."
+    },
+    {
+     "type": "contrast",
+     "source": "classic",
+     "text": "Colles up, Smith down",
+     "meaning": "Colles fracture displaces the distal radius dorsally (fall on extended wrist); Smith displaces it toward the palm."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Exam maneuvers",
+     "headers": [
+      "Test",
+      "Looks for"
+     ],
+     "rows": [
+      [
+       "Lachman, anterior drawer",
+       "ACL tear"
+      ],
+      [
+       "McMurray, Thessaly",
+       "Meniscal tear"
+      ],
+      [
+       "Empty can, drop arm",
+       "Supraspinatus tear"
+      ],
+      [
+       "Neer, Hawkins",
+       "Subacromial impingement"
+      ],
+      [
+       "Finkelstein",
+       "de Quervain tenosynovitis"
+      ],
+      [
+       "Phalen, Tinel",
+       "Carpal tunnel syndrome"
+      ],
+      [
+       "Thompson",
+       "Achilles rupture"
+      ],
+      [
+       "Straight leg raise",
+       "L5 or S1 root irritation"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Fractures and injuries that are easy to miss",
+     "headers": [
+      "Injury",
+      "Clue",
+      "First step"
+     ],
+     "rows": [
+      [
+       "Scaphoid",
+       "Snuffbox tenderness",
+       "Thumb spica, re-image"
+      ],
+      [
+       "Jones (fifth metatarsal)",
+       "Proximal shaft, not the tip",
+       "Non-weight-bearing, refer"
+      ],
+      [
+       "Occult elbow fracture",
+       "Posterior fat pad",
+       "Long arm splint"
+      ],
+      [
+       "Lisfranc",
+       "Midfoot pain, plantar bruise, cannot bear weight",
+       "Weight-bearing films, refer"
+      ],
+      [
+       "Occult hip fracture",
+       "Cannot walk, normal film",
+       "MRI"
+      ],
+      [
+       "Thumb ulnar collateral tear",
+       "Weak pinch",
+       "Spica, refer"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Children's hip",
+     "headers": [
+      "Condition",
+      "Typical child",
+      "Key finding",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Developmental dysplasia",
+       "Infant; female, breech",
+       "Ortolani or Barlow positive",
+       "Ultrasound before 4 to 6 months, refer"
+      ],
+      [
+       "Transient synovitis",
+       "3 to 8 years after a virus",
+       "Afebrile, bears weight",
+       "NSAID, recheck"
+      ],
+      [
+       "Septic arthritis",
+       "Any age",
+       "Fever, will not move hip",
+       "Aspirate, admit"
+      ],
+      [
+       "Perthes",
+       "4 to 8 years, often boys",
+       "Painless or mild limp",
+       "Radiograph, refer"
+      ],
+      [
+       "SCFE",
+       "10 to 16 years, obesity",
+       "Turns out on flexion",
+       "No weight bearing, surgery"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Joint fluid",
+     "headers": [
+      "Type",
+      "WBC per uL",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Normal",
+       "Under 200",
+       "Healthy joint"
+      ],
+      [
+       "Noninflammatory",
+       "200 to 2,000",
+       "Osteoarthritis, trauma"
+      ],
+      [
+       "Inflammatory",
+       "2,000 to 50,000",
+       "Rheumatoid, gout, CPPD, reactive"
+      ],
+      [
+       "Septic",
+       "Often above 50,000, mostly neutrophils",
+       "Bacterial arthritis"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "The injured limb",
+     "steps": [
+      "Check for open wounds, deformity, pulses, capillary refill, sensation and movement.",
+      "Treat pain, splint in the position of function and elevate; remove rings and tight items.",
+      "Image two views and include the joint above and below when indicated.",
+      "Send to the emergency department for open fracture, neurovascular deficit, dislocation, or suspected compartment syndrome.",
+      "If films are normal but tenderness suggests an occult fracture, immobilize and re-image.",
+      "Recheck neurovascular status after splinting and give return warnings."
+     ]
+    }
+   ],
+   "traps": [
+    "A normal first radiograph does not clear the scaphoid, a child's elbow or a growth plate. Immobilize and re-image.",
+    "Normal pulses do not exclude compartment syndrome; act on pain out of proportion and pain with passive stretch.",
+    "Weak plantar flexion can persist after Achilles rupture; do the Thompson test.",
+    "Knee pain in a child may come from the hip; examine and image the hip.",
+    "Ordering early MRI for back pain without red flags adds harm, not benefit.",
+    "Stopping allopurinol during a gout flare is wrong; continue it and treat the flare.",
+    "A positive ANA or rheumatoid factor without symptoms does not make a diagnosis.",
+    "Do not give antibiotics for a suspected septic joint before aspirating, unless the patient is septic and aspiration would delay care."
+   ]
+  },
+  {
+   "system": "id",
+   "overview": "Primary care infectious disease is mostly pattern recognition plus a first-line choice. Learn each childhood rash by its sequence, each tick illness by vector and lab clues, each STI by test and drug, and the few rules that protect others: when to isolate, who needs prophylaxis, and which vaccine to withhold. Always ask who is pregnant, immunocompromised or very young in the household, and know which findings mean the emergency department today.",
+   "focus": {
+    "pa": [
+     "Recognition from a short vignette: rash sequence, exposure history, key exam sign, then the single best test or drug.",
+     "Acute care decisions: meningitis, sepsis, necrotizing infection, febrile infant, and who must be admitted.",
+     "Microbiology and drug facts: usual organism by site, mechanism, major adverse effects and contraindications."
+    ],
+    "np": [
+     "Outpatient management across the lifespan: first-line antibiotic, allergy alternative, dose duration and follow-up.",
+     "Prevention: immunization principles, STI and HIV screening, PrEP and postexposure prophylaxis, patient counseling.",
+     "Stewardship: recognizing viral illness, watchful waiting, and explaining why an antibiotic will not help."
+    ]
+   },
+   "mustKnow": [
+    "Measles: cough, coryza, conjunctivitis and Koplik spots, then a rash from the hairline downward. Airborne; contagious 4 days before to 4 days after the rash. MMR within 72 hours or immune globulin within 6 days of exposure.",
+    "Varicella: itchy lesions in different stages, contagious from 1-2 days before rash until all crusted. Healthy nonimmune contacts: vaccine within 3 days (up to 5). High-risk contacts who cannot take live vaccine: VariZIG within 10 days.",
+    "Erythema infectiosum (parvovirus B19): slapped cheeks then lacy rash; no longer contagious once rash appears. Danger: fetal hydrops in pregnancy and aplastic crisis in sickle cell disease.",
+    "Roseola (HHV-6): 3-5 days of high fever, then a trunk rash as fever ends. Hand-foot-and-mouth (coxsackievirus): oral ulcers plus vesicles on hands and feet; hydration and analgesia.",
+    "Scarlet fever: sandpaper rash, strawberry tongue, Pastia lines. Penicillin V or amoxicillin for 10 days; cephalexin if a mild delayed rash; macrolide or clindamycin after anaphylaxis. Back to school after at least 12-24 hours of therapy.",
+    "Kawasaki disease: fever at least 5 days with conjunctivitis, oral changes, rash, hand and foot changes, cervical node. Send for IVIG and aspirin, ideally within 10 days, to prevent coronary aneurysm.",
+    "Febrile infant 21 days or younger: full sepsis evaluation including lumbar puncture, admission and IV antibiotics, even if well-looking. At 22-28 days this is still usual, with narrow exceptions (AAP 2021).",
+    "Lyme disease: erythema migrans is a clinical diagnosis, no serology. Doxycycline 10 days, or amoxicillin or cefuroxime for 14 days. Later disease uses two-tier antibody testing.",
+    "Lyme prophylaxis: single doxycycline 200 mg if an Ixodes tick was attached 36 hours or more in a highly endemic area and removal was within 72 hours.",
+    "Rocky Mountain spotted fever: fever, headache, rash from wrists and ankles inward. Start doxycycline at once at any age; do not wait for serology. Anaplasmosis and ehrlichiosis: low WBC and platelets, raised transaminases, also doxycycline.",
+    "Chlamydia: doxycycline 100 mg twice daily for 7 days (azithromycin 1 g in pregnancy). Gonorrhea: ceftriaxone 500 mg IM once (1 g if 150 kg or more), plus doxycycline if chlamydia is not excluded.",
+    "Retest about 3 months after treating chlamydia, gonorrhea or trichomoniasis. No sex for 7 days after therapy and until partners are treated. Screen sexually active women under 25 yearly for chlamydia and gonorrhea.",
+    "Early syphilis (primary, secondary, early latent): benzathine penicillin G 2.4 million units once. Late latent or unknown duration: weekly for 3 doses. Pregnant patients with allergy are desensitized.",
+    "Pelvic inflammatory disease: treat on pelvic pain with cervical motion, uterine or adnexal tenderness. Ceftriaxone 500 mg once plus doxycycline and metronidazole for 14 days.",
+    "Trichomoniasis: metronidazole 500 mg twice daily 7 days for women, 2 g once for men. Bacterial vaginosis: metronidazole 7 days, no routine partner test. Genital herpes first episode: acyclovir or valacyclovir for 7-10 days.",
+    "HIV screening at least once from age 15 to 65 (USPSTF 2019), more often with risk. Acute HIV looks like mononucleosis: order antigen/antibody test plus HIV RNA.",
+    "PrEP: confirm HIV negative first. F/TDF needs creatinine clearance 60 or more; F/TAF 30 or more (not for receptive vaginal sex). Injectable cabotegravir every 2 months or lenacapavir every 6 months are alternatives.",
+    "Nonoccupational or occupational HIV exposure: three-drug postexposure prophylaxis as soon as possible, within 72 hours, for 28 days.",
+    "Live vaccines (MMR, varicella, yellow fever, nasal influenza, rotavirus) are avoided in pregnancy and significant immunocompromise. Mild illness is not a contraindication, and neither is breastfeeding or antibiotic use for most (exceptions: yellow fever in breastfeeding, oral typhoid with antibiotics).",
+    "Tetanus: clean minor wound, booster if 10 years or more; other wounds if 5 years or more. Unknown or fewer than 3 doses with a dirty wound: vaccine plus immune globulin.",
+    "Rabies exposure (including a bat in a sleeper's room): wash wound well, give immune globulin once into the wound and vaccine on days 0, 3, 7 and 14; no immune globulin if previously vaccinated.",
+    "Antibiotics do not help colds, acute bronchitis or most sinusitis. Treat bacterial sinusitis when symptoms last 10 days, are severe, or worsen after improving; amoxicillin-clavulanate is the usual choice."
+   ],
+   "mnemonics": [
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "The 3 Cs of measles",
+     "meaning": "Cough, coryza and conjunctivitis come before the measles rash."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "CRASH",
+     "meaning": [
+      "Conjunctivitis, both eyes, without exudate",
+      "Rash on the trunk and body",
+      "Adenopathy of the neck",
+      "Strawberry tongue and cracked lips",
+      "Hands and feet swollen, red or peeling"
+     ],
+     "note": "Kawasaki disease: fever for 5 days or more plus at least four of these."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "36 in, 72 out",
+     "meaning": "Lyme prophylaxis needs at least 36 hours of attachment and a start within 72 hours of removal."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Ana in neutrophils, Ehrlichia in monocytes",
+     "meaning": "The white cell that holds the morulae separates the two infections."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Once, then three",
+     "meaning": "Early syphilis gets one penicillin dose; late or unknown duration gets three weekly doses."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "TDF 60, TAF 30",
+     "meaning": "The minimum creatinine clearance for each tenofovir-based PrEP pill."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Red cheeks, green light",
+     "meaning": "Once the parvovirus rash shows, the child can usually attend school."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "10 for tidy, 5 for filthy",
+     "meaning": "Years since the last tetanus dose that trigger a booster for clean versus dirty wounds."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Childhood rashes side by side",
+     "headers": [
+      "Illness",
+      "Before the rash",
+      "Rash",
+      "Key clue / action"
+     ],
+     "rows": [
+      [
+       "Measles",
+       "3-5 days high fever, 3 Cs",
+       "Hairline downward, confluent",
+       "Koplik spots; airborne isolation; report"
+      ],
+      [
+       "Rubella",
+       "Mild or none",
+       "Face downward, fades in 3 days",
+       "Postauricular nodes; danger to fetus"
+      ],
+      [
+       "Roseola",
+       "High fever 3-5 days",
+       "Trunk, as fever ends",
+       "Well infant; febrile seizure possible"
+      ],
+      [
+       "Fifth disease",
+       "Mild prodrome",
+       "Slapped cheek, then lacy",
+       "Check pregnancy and hemolytic disease exposure"
+      ],
+      [
+       "Scarlet fever",
+       "Fever, sore throat",
+       "Sandpaper, creases",
+       "Strep test; antibiotic"
+      ],
+      [
+       "Varicella",
+       "Brief malaise",
+       "Crops in all stages",
+       "No aspirin; isolate until crusted"
+      ],
+      [
+       "Hand-foot-and-mouth",
+       "Fever, sore mouth",
+       "Hands, feet, mouth",
+       "Watch hydration"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Tick-borne illness",
+     "headers": [
+      "Disease",
+      "Vector / region",
+      "Clues",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Lyme",
+       "Ixodes; Northeast, upper Midwest",
+       "Erythema migrans, facial palsy, heart block, arthritis",
+       "Doxycycline; ceftriaxone for severe cardiac or neuro disease"
+      ],
+      [
+       "Anaplasmosis",
+       "Ixodes",
+       "Low WBC and platelets; morulae in neutrophils",
+       "Doxycycline"
+      ],
+      [
+       "Ehrlichiosis",
+       "Lone star tick; south",
+       "Same labs; morulae in monocytes",
+       "Doxycycline"
+      ],
+      [
+       "Spotted fever",
+       "Dog ticks; south central, southeast",
+       "Rash wrists and ankles to trunk, palms",
+       "Doxycycline at once"
+      ],
+      [
+       "Babesiosis",
+       "Ixodes",
+       "Hemolysis, ring forms; severe if asplenic",
+       "Atovaquone plus azithromycin"
+      ],
+      [
+       "Alpha-gal",
+       "Lone star tick",
+       "Hives hours after red meat",
+       "Avoid meat; epinephrine"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Common STIs: test and first-line therapy (CDC 2021)",
+     "headers": [
+      "Infection",
+      "Test",
+      "First line",
+      "Partners / follow-up"
+     ],
+     "rows": [
+      [
+       "Chlamydia",
+       "NAAT",
+       "Doxycycline 7 days",
+       "Treat partners; retest 3 months"
+      ],
+      [
+       "Gonorrhea",
+       "NAAT",
+       "Ceftriaxone 500 mg IM",
+       "Treat partners; retest 3 months"
+      ],
+      [
+       "Trichomoniasis",
+       "NAAT or wet mount",
+       "Metronidazole (women 7 days, men 2 g)",
+       "Treat partners"
+      ],
+      [
+       "Syphilis",
+       "Treponemal plus nontreponemal serology",
+       "Benzathine penicillin G",
+       "Follow titer for fourfold fall"
+      ],
+      [
+       "Genital herpes",
+       "PCR of lesion",
+       "Acyclovir or valacyclovir",
+       "Counsel on shedding without lesions"
+      ],
+      [
+       "Genital warts",
+       "Clinical",
+       "Imiquimod, podofilox or cryotherapy",
+       "HPV vaccine prevents"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Isolation and return to school",
+     "headers": [
+      "Condition",
+      "Return when"
+     ],
+     "rows": [
+      [
+       "Strep pharyngitis or scarlet fever",
+       "Afebrile and at least 12-24 hours of antibiotic"
+      ],
+      [
+       "Pertussis",
+       "After 5 days of antibiotic (21 days of cough if untreated)"
+      ],
+      [
+       "Varicella",
+       "All lesions crusted"
+      ],
+      [
+       "Measles",
+       "4 days after rash onset"
+      ],
+      [
+       "Mumps",
+       "5 days after gland swelling begins"
+      ],
+      [
+       "Bacterial conjunctivitis, impetigo",
+       "Per local policy, usually about 24 hours after treatment starts"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Tick bite in the office",
+     "steps": [
+      "Remove with fine tweezers, pulling straight up; clean the site.",
+      "Identify the tick and estimate hours attached from history and engorgement.",
+      "Already ill or expanding rash: treat for disease, not prophylaxis.",
+      "Ixodes, endemic area, 36 hours or more, within 72 hours: single doxycycline dose.",
+      "Otherwise no drug and no testing.",
+      "Counsel to return for fever, rash, joint swelling or facial weakness within 30 days."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "After a possible HIV exposure",
+     "steps": [
+      "Assess the exposure: route, source status, time elapsed.",
+      "Within 72 hours and substantial risk: start three drugs now without waiting for source results.",
+      "Obtain HIV, hepatitis B and C, STI, pregnancy and kidney tests.",
+      "Continue 28 days; support adherence and side effects.",
+      "Repeat HIV testing on follow-up; offer PrEP if risk continues."
+     ]
+    }
+   ],
+   "traps": [
+    "Ordering Lyme serology for a typical erythema migrans rash: antibodies are not yet present, so treat on appearance.",
+    "Waiting for rash or serology before giving doxycycline for suspected spotted fever, or withholding it because the patient is a young child.",
+    "Giving amoxicillin for sore throat and fatigue without thinking of mononucleosis, which often produces a rash with that drug.",
+    "Sending a well-looking febrile newborn home. Age 21 days or younger needs the full workup and admission, and at 22-28 days that is still the usual course (AAP 2021).",
+    "Ordering a chlamydia test of cure within 3 weeks: dead organisms can give a false positive.",
+    "Treating only the patient and not the partner, then calling the recurrence treatment failure.",
+    "Starting PrEP on an antibody result alone when recent exposure and symptoms suggest acute HIV; add HIV RNA.",
+    "Using a fluoroquinolone for gonorrhea without susceptibility results.",
+    "Restarting a vaccine series because of a long gap: continue where it stopped.",
+    "Using aspirin for fever in a child with influenza or varicella (Reye syndrome); the exception is Kawasaki disease under supervision."
+   ]
+  },
+  {
+   "system": "neuro",
+   "overview": "This subject rewards pattern recognition: where is the lesion, how fast did it start, and is it dangerous. Sort every complaint by time course (seconds, hours, weeks, years) and look for red flags before naming a benign cause. Learn the first-line drug and the main contraindication for headache, seizure, tremor and neuropathic pain, and know which presentations go straight to the emergency department.",
+   "focus": {
+    "pa": [
+     "The outline lists stroke, seizure, headache, movement, neuromuscular, infectious and traumatic disorders: know presentation, first test and first treatment for each.",
+     "Practise localization: upper versus lower motor neuron, cortex versus cord versus nerve, and dermatome and reflex levels.",
+     "Expect emergency recognition: thrombolysis timing, status epilepticus, subarachnoid and epidural bleeding, meningitis and cord compression."
+    ],
+    "np": [
+     "Focus on office problems: migraine and tension headache, dizziness, neuropathy, carpal tunnel, Bell palsy, memory loss and concussion.",
+     "Know when to refer or send by ambulance, and what patient education goes with each drug (driving, pregnancy, sedation, rash).",
+     "Cover every age: febrile seizures and headache red flags in children, falls and cognitive screening in older adults."
+    ]
+   },
+   "mustKnow": [
+    "Sudden focal deficit is stroke until proven otherwise: check fingerstick glucose, record last-known-well time, call emergency services, and get noncontrast CT before any antithrombotic.",
+    "Thrombolysis (tenecteplase or alteplase) is given within 4.5 hours for a disabling deficit; blood pressure must be below 185/110 mm Hg first. Thrombectomy for large vessel occlusion extends to 24 hours in selected patients.",
+    "Transient ischemic attack needs same-day evaluation: brain and vessel imaging, rhythm monitoring. High-risk TIA or minor noncardioembolic stroke: aspirin plus clopidogrel about 21 days, then one antiplatelet.",
+    "Thunderclap headache (maximal within about 1 minute): urgent noncontrast CT. If a CT done more than about 6 hours after onset is negative, do lumbar puncture or CT angiography for subarachnoid hemorrhage.",
+    "Migraine: unilateral, pulsating, moderate to severe, with nausea or light and sound sensitivity, lasting 4-72 hours. Acute: NSAID or triptan. Triptans are contraindicated with vascular disease.",
+    "Migraine prevention is offered for frequent or disabling attacks (about 4 or more days a month): options include propranolol, topiramate, amitriptyline and CGRP-targeted drugs. Avoid valproate and topiramate in pregnancy.",
+    "Medication overuse headache: headache 15 or more days a month with over 3 months of acute drug use on 10 or more days (triptans, combinations, opioids) or 15 or more days (acetaminophen, NSAIDs).",
+    "Cluster headache: severe orbital pain 15-180 minutes with tearing and restlessness. Acute: 100% oxygen or subcutaneous sumatriptan. Prevention: verapamil with ECG monitoring.",
+    "Giant cell arteritis: age over 50, new headache, jaw claudication, high ESR or CRP. Start glucocorticoids at once, then biopsy or ultrasound.",
+    "Seizure lasting 5 minutes or more is status epilepticus: benzodiazepine first (IM midazolam or IV lorazepam), then levetiracetam, fosphenytoin or valproate.",
+    "Simple febrile seizure: age 6 months to 5 years, generalized, under 15 minutes, once in 24 hours. No routine EEG, imaging or daily antiseizure drug.",
+    "Absence seizures: brief staring, 3-Hz spike-and-wave, ethosuximide first line. Juvenile myoclonic epilepsy: morning jerks; avoid carbamazepine.",
+    "Bacterial meningitis: fever, stiff neck, altered mind. Blood cultures, then dexamethasone and antibiotics without delay. Vancomycin plus ceftriaxone; add ampicillin over age 50 or if immunocompromised.",
+    "Essential tremor: action tremor, both hands, helped by alcohol: propranolol or primidone. Parkinson disease: asymmetric rest tremor, rigidity, bradykinesia; levodopa is most effective.",
+    "Guillain-Barre: ascending weakness and areflexia after infection; raised CSF protein with normal cells; monitor vital capacity; immune globulin or plasma exchange, not steroids.",
+    "Myasthenia gravis: fatigable ptosis, diplopia and bulbar weakness with normal reflexes and sensation. Acetylcholine receptor antibodies; pyridostigmine; look for thymoma.",
+    "Multiple sclerosis: young adult, episodes separated in time and place, optic neuritis, internuclear ophthalmoplegia. MRI is key; IV methylprednisolone for disabling relapse.",
+    "Bell palsy: whole half of the face including forehead. Prednisone within 72 hours plus eye protection. Forehead sparing suggests a central lesion.",
+    "Delirium is acute, fluctuating inattention; find the cause. Dementia is gradual decline that impairs daily function; check B12, TSH and depression.",
+    "Cauda equina (saddle anesthesia, urinary retention, bilateral leg weakness) and spinal cord compression need immediate MRI."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "BEFAST",
+     "meaning": [
+      "Balance loss",
+      "Eyes: sudden vision loss",
+      "Face droop",
+      "Arm weakness",
+      "Speech difficulty",
+      "Time to call emergency services"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SNOOP",
+     "meaning": [
+      "Systemic features: fever, weight loss, cancer, HIV",
+      "Neurologic deficit or confusion",
+      "Onset sudden",
+      "Older age at onset, over 50",
+      "Pattern change, positional or progressive"
+     ],
+     "note": "Headache red flags that justify imaging or further testing."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "POUND",
+     "meaning": [
+      "Pulsating",
+      "One-day duration, 4 to 72 hours",
+      "Unilateral",
+      "Nausea or vomiting",
+      "Disabling"
+     ],
+     "note": "Four or more features make migraine very likely."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Seconds, hours, days",
+     "meaning": "Vertigo for seconds on head movement: positional. Hours with ear symptoms: Meniere. Days of constant vertigo: vestibular neuritis, but exclude stroke with eye movement testing."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Upper goes up, lower goes limp",
+     "meaning": "Upper motor neuron: brisk reflexes, spasticity, upgoing toe. Lower motor neuron: weak, wasted, fasciculating, absent reflexes."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Guillain climbs from the ground; myasthenia tires from the eyes",
+     "meaning": "Guillain-Barre: ascending weakness with lost reflexes. Myasthenia: eye and bulbar fatigue with preserved reflexes."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Forehead spared: fear the brain",
+     "meaning": "A central facial palsy spares the forehead because both hemispheres supply it; peripheral Bell palsy takes the whole side."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "DEMENTIA",
+     "meaning": [
+      "Drugs",
+      "Emotional illness such as depression",
+      "Metabolic and endocrine disease",
+      "Eyes and ears",
+      "Nutrition, including B12",
+      "Tumor and trauma",
+      "Infection",
+      "Alcohol"
+     ],
+     "note": "Reversible contributors to check."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Primary headaches and dangerous mimics",
+     "headers": [
+      "Type",
+      "Clues",
+      "Acute",
+      "Prevention or next step"
+     ],
+     "rows": [
+      [
+       "Migraine",
+       "Pulsating, nausea, light sensitivity, 4-72 h",
+       "NSAID, triptan, gepant",
+       "Propranolol, topiramate, amitriptyline, CGRP drugs"
+      ],
+      [
+       "Tension type",
+       "Bilateral band, mild to moderate, no nausea",
+       "Acetaminophen or NSAID",
+       "Amitriptyline if chronic"
+      ],
+      [
+       "Cluster",
+       "Orbital, tearing, restless, clusters for weeks",
+       "Oxygen, SC sumatriptan",
+       "Verapamil"
+      ],
+      [
+       "Trigeminal neuralgia",
+       "Seconds of triggered shocks",
+       "Not applicable",
+       "Carbamazepine or oxcarbazepine; MRI"
+      ],
+      [
+       "Subarachnoid bleed",
+       "Thunderclap, stiff neck",
+       "CT now",
+       "Lumbar puncture or CT angiography if a late CT is negative"
+      ],
+      [
+       "Intracranial hypertension",
+       "Obesity, papilledema, pulsatile tinnitus",
+       "MRI with venography",
+       "LP opening pressure; acetazolamide, weight loss"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Tremor and movement disorders",
+     "headers": [
+      "Disorder",
+      "Tremor or movement",
+      "Other clues",
+      "First treatment"
+     ],
+     "rows": [
+      [
+       "Essential tremor",
+       "Action and posture, both sides",
+       "Family history, better with alcohol",
+       "Propranolol or primidone"
+      ],
+      [
+       "Parkinson disease",
+       "Rest, starts on one side",
+       "Bradykinesia, rigidity, small writing",
+       "Levodopa-carbidopa"
+      ],
+      [
+       "Restless legs",
+       "Urge to move at evening rest",
+       "Check ferritin and transferrin saturation",
+       "Iron if low; gabapentinoid"
+      ],
+      [
+       "Tourette",
+       "Motor and vocal tics over 1 year",
+       "Onset in childhood",
+       "Behavioral therapy"
+      ],
+      [
+       "Huntington",
+       "Chorea",
+       "Psychiatric change, dominant inheritance",
+       "Genetic counseling; VMAT2 inhibitor"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Weakness: where is the lesion?",
+     "headers": [
+      "Site",
+      "Pattern",
+      "Reflexes",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Cortex",
+       "Face, arm, leg on one side; aphasia or neglect",
+       "Increased",
+       "Stroke"
+      ],
+      [
+       "Spinal cord",
+       "Sensory level, bladder involvement",
+       "Increased below level",
+       "Compression, myelitis"
+      ],
+      [
+       "Anterior horn and tracts",
+       "Weakness with wasting, no sensory loss",
+       "Mixed",
+       "ALS"
+      ],
+      [
+       "Peripheral nerve",
+       "Distal, sensory loss",
+       "Reduced",
+       "Diabetes, Guillain-Barre"
+      ],
+      [
+       "Neuromuscular junction",
+       "Fatigable, eyes and swallow",
+       "Normal",
+       "Myasthenia"
+      ],
+      [
+       "Muscle",
+       "Proximal, high CK",
+       "Normal until late",
+       "Myositis, statin injury"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Seizure drugs: what to remember",
+     "headers": [
+      "Drug",
+      "Main use",
+      "Watch for"
+     ],
+     "rows": [
+      [
+       "Levetiracetam",
+       "Focal and generalized",
+       "Irritability, mood change"
+      ],
+      [
+       "Valproate",
+       "Broad spectrum",
+       "Birth defects, liver, pancreas, weight"
+      ],
+      [
+       "Lamotrigine",
+       "Focal and generalized",
+       "Stevens-Johnson; titrate slowly"
+      ],
+      [
+       "Carbamazepine",
+       "Focal, trigeminal neuralgia",
+       "Low sodium, enzyme induction, HLA-B*1502"
+      ],
+      [
+       "Ethosuximide",
+       "Absence only",
+       "Stomach upset"
+      ],
+      [
+       "Phenytoin",
+       "Focal, status",
+       "Gum overgrowth, ataxia, induction"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "New headache in primary care",
+     "steps": [
+      "Ask about onset speed, age, fever, cancer or immune compromise, pregnancy, trauma and change in pattern.",
+      "Examine vitals, optic discs, neck, temporal arteries and a focused neurologic screen.",
+      "Thunderclap, new deficit, fever with stiff neck or papilledema: send to the emergency department.",
+      "Age over 50 with jaw claudication or visual symptoms: ESR and CRP, start glucocorticoids, arrange biopsy.",
+      "No red flags: classify as migraine, tension or cluster and treat; no imaging needed.",
+      "Count headache days and acute drug days with a diary; address overuse and offer prevention."
+     ]
+    }
+   ],
+   "traps": [
+    "Giving aspirin before imaging in an acute deficit. Hemorrhage and ischemia look alike at the bedside.",
+    "Treating a thunderclap headache as migraine because a triptan or analgesic helped. Response to treatment does not exclude bleeding.",
+    "Imaging a typical Bell palsy, BPPV or uncomplicated migraine. Look for red flags first; without them imaging adds little.",
+    "Calling acute confusion dementia. Sudden onset and fluctuating attention mean delirium and a medical cause.",
+    "Forgetting contraception counseling: enzyme-inducing antiseizure drugs cause pill failure, and valproate harms the fetus.",
+    "Missing thymoma or respiratory weakness in myasthenia, or relying on oxygen saturation in neuromuscular weakness; measure vital capacity.",
+    "Ordering a lumbar puncture before CT when there is papilledema, focal deficit or reduced consciousness, and delaying antibiotics for either test.",
+    "Returning an athlete to play the same day after a suspected concussion."
+   ]
+  },
+  {
+   "system": "psych",
+   "overview": "Most items here turn on three things: how long symptoms have lasted, whether a medical condition or substance explains them, and whether the person is safe. Learn the duration cut-offs, first-line drug and psychotherapy for each disorder, the dangerous adverse effects of psychiatric medicines, and the office approach to alcohol, tobacco and drug use. Ask about suicide directly in every depressed patient.",
+   "focus": {
+    "pa": [
+     "The outline lists mood, anxiety, trauma, psychotic, personality, eating, neurodevelopmental, somatic and substance use disorders.",
+     "Know diagnostic time frames and first-line treatment, plus emergencies: suicide risk, withdrawal, serotonin syndrome, neuroleptic malignant syndrome and lithium toxicity.",
+     "Practise separating look-alikes by duration, trigger and insight, and naming the medicine that is contraindicated in a given patient."
+    ],
+    "np": [
+     "Primary care management dominates: depression and anxiety screening, starting and monitoring SSRIs, insomnia, ADHD, tobacco and alcohol counseling.",
+     "Cover the lifespan: autism and ADHD in children, adolescent depression, perinatal mood disorders, grief, dementia behaviors and late-life depression.",
+     "Know when to refer: bipolar disorder, psychosis, eating disorders with instability and high suicide risk."
+    ]
+   },
+   "mustKnow": [
+    "Major depression: at least 5 symptoms for 2 weeks, including depressed mood or anhedonia. First line: psychotherapy, a second-generation antidepressant, or both.",
+    "Screen for mania or hypomania before any antidepressant: an antidepressant alone can trigger a switch in bipolar disorder.",
+    "Antidepressants carry a boxed warning for suicidal thoughts in children, adolescents and young adults: follow closely in the first weeks and after dose changes.",
+    "Suicide risk: ask directly about thoughts, plan, intent, preparation and past attempts. Imminent risk needs emergency evaluation; otherwise safety plan, lethal means counseling, follow-up. US line: 988.",
+    "Antidepressant trial: judge after 4-8 weeks at an adequate dose; partial response, raise the dose; continue at least 4-9 months after remission for a first episode.",
+    "Generalized anxiety: 6 months of hard-to-control worry. Panic disorder: unexpected attacks plus 1 month of worry or avoidance. First line: SSRI or SNRI and CBT.",
+    "PTSD lasts over 1 month after trauma; acute stress disorder 3 days to 1 month. Treatment: trauma-focused psychotherapy; sertraline, paroxetine or venlafaxine.",
+    "OCD: exposure and response prevention or high-dose SSRI. Performance-only anxiety: propranolol beforehand.",
+    "Bipolar I needs a manic episode (1 week or hospitalization); bipolar II needs hypomania (4 days) plus major depression. Mania: lithium, valproate or antipsychotic.",
+    "Lithium: narrow range (about 0.6-1.2 mEq/L); toxicity with dehydration, NSAIDs, thiazides, ACE inhibitors. Monitor kidney, thyroid, calcium.",
+    "Schizophrenia: symptoms 6 months or more; schizophreniform 1-6 months; brief psychotic disorder under 1 month. Clozapine after 2 failed antipsychotics; monitor neutrophils.",
+    "Serotonin syndrome: within hours, clonus, hyperreflexia, diarrhea. Neuroleptic malignant syndrome: over days, lead-pipe rigidity, fever, high CK. Stop the drug.",
+    "Alcohol withdrawal: tremor 6-24 hours, seizures 12-48, delirium tremens 48-96. Treat with benzodiazepines; thiamine before glucose.",
+    "Screen adults 18 and older for unhealthy alcohol use and give brief counseling (USPSTF). Risky occasion: 5+ drinks for men, 4+ for women.",
+    "Tobacco: varenicline or combination nicotine replacement plus counseling. Opioid use disorder: buprenorphine or methadone; give naloxone.",
+    "Insomnia over 3 months: cognitive behavioral therapy for insomnia first.",
+    "ADHD: symptoms before age 12 in two or more settings. Ages 4-5: parent training first. Age 6 and up: stimulant plus behavior support.",
+    "Autism screening at 18 and 24 months; a positive screen means referral for evaluation, hearing test and early intervention.",
+    "Anorexia: restriction and low weight; bulimia: binge and purge with near-normal weight. Fluoxetine for bulimia; never bupropion with either.",
+    "Postpartum blues resolve within 2 weeks; depression persists; psychosis is an emergency. Sertraline is preferred with breastfeeding."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SIGECAPS",
+     "meaning": [
+      "Sleep change",
+      "Interest lost",
+      "Guilt or worthlessness",
+      "Energy low",
+      "Concentration poor",
+      "Appetite change",
+      "Psychomotor change",
+      "Suicidal thoughts"
+     ],
+     "note": "With depressed mood, count symptoms over 2 weeks."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "DIGFAST",
+     "meaning": [
+      "Distractibility",
+      "Indiscretion: risky acts",
+      "Grandiosity",
+      "Flight of ideas",
+      "Activity increase",
+      "Sleep need decreased",
+      "Talkativeness"
+     ]
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "One, six: brief, form, schizophrenia",
+     "meaning": "Psychosis under 1 month is brief psychotic disorder, 1 to 6 months schizophreniform, 6 months or more schizophrenia."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SAFE",
+     "meaning": [
+      "Safety plan written",
+      "Access to lethal means reduced",
+      "Family or friend involved",
+      "Early follow-up"
+     ]
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Serotonin jumps, neuroleptic freezes",
+     "meaning": "Serotonin syndrome: fast onset, clonus and hyperreflexia. Neuroleptic malignant syndrome: slow onset, rigidity and sluggish reflexes."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Weird, wild, worried",
+     "meaning": "Personality clusters: A odd (paranoid, schizoid, schizotypal), B dramatic (antisocial, borderline, histrionic, narcissistic), C anxious (avoidant, dependent, obsessive-compulsive)."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "CAGE",
+     "meaning": [
+      "Cut down",
+      "Annoyed by criticism",
+      "Guilty",
+      "Eye-opener drink"
+     ],
+     "note": "Detects dependence better than risky drinking; AUDIT-C is preferred for screening."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Preschool: parents before pills",
+     "meaning": "Behavior training is first for ADHD at ages 4 and 5."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Antidepressants at a glance",
+     "headers": [
+      "Drug or class",
+      "Good for",
+      "Watch or avoid"
+     ],
+     "rows": [
+      [
+       "SSRI (sertraline, fluoxetine, escitalopram)",
+       "First line for depression and anxiety",
+       "Sexual effects, GI upset, bleeding, low sodium"
+      ],
+      [
+       "Citalopram",
+       "Depression",
+       "QT: max 40 mg, 20 mg over age 60"
+      ],
+      [
+       "SNRI (duloxetine, venlafaxine)",
+       "Pain plus depression",
+       "Blood pressure; discontinuation symptoms"
+      ],
+      [
+       "Bupropion",
+       "Fatigue, smoking, sexual side effects",
+       "Seizures, eating disorders"
+      ],
+      [
+       "Mirtazapine",
+       "Insomnia, poor appetite",
+       "Weight gain, sedation"
+      ],
+      [
+       "Tricyclics",
+       "Pain, migraine prevention",
+       "Overdose cardiotoxicity, anticholinergic"
+      ],
+      [
+       "MAO inhibitors",
+       "Refractory depression",
+       "Tyramine, serotonergic drugs"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Duration rules",
+     "headers": [
+      "Disorder",
+      "Time needed"
+     ],
+     "rows": [
+      [
+       "Major depressive episode",
+       "2 weeks"
+      ],
+      [
+       "Persistent depressive disorder",
+       "2 years (1 year in youth)"
+      ],
+      [
+       "Generalized anxiety",
+       "6 months"
+      ],
+      [
+       "Acute stress disorder / PTSD",
+       "3 days to 1 month / over 1 month"
+      ],
+      [
+       "Adjustment disorder",
+       "Starts within 3 months of stressor"
+      ],
+      [
+       "Manic / hypomanic episode",
+       "1 week / 4 days"
+      ],
+      [
+       "Prolonged grief disorder (adults)",
+       "At least 12 months after death"
+      ],
+      [
+       "Insomnia disorder",
+       "3 months"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Intoxication and withdrawal",
+     "headers": [
+      "Substance",
+      "Intoxication",
+      "Withdrawal",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Alcohol",
+       "Slurring, ataxia",
+       "Tremor, seizures, delirium",
+       "Benzodiazepine, thiamine"
+      ],
+      [
+       "Opioid",
+       "Small pupils, slow breathing",
+       "Yawning, gooseflesh, diarrhea",
+       "Naloxone; buprenorphine"
+      ],
+      [
+       "Stimulant",
+       "Agitation, big pupils, chest pain",
+       "Fatigue, low mood",
+       "Benzodiazepine for agitation"
+      ],
+      [
+       "Sedative",
+       "Like alcohol",
+       "Seizures possible",
+       "Slow taper"
+      ],
+      [
+       "Cannabis",
+       "Red eyes, hunger, anxiety",
+       "Irritability, poor sleep",
+       "Support"
+      ],
+      [
+       "Nicotine",
+       "Nausea, tachycardia",
+       "Craving, irritability",
+       "Varenicline, replacement"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Starting treatment for depression",
+     "steps": [
+      "Score severity with PHQ-9 and ask directly about suicide.",
+      "Screen for bipolar disorder, substance use, thyroid disease and medicines that lower mood.",
+      "Choose therapy, an antidepressant or both, guided by preference and comorbidity; severe depression favors both.",
+      "See or call within 1-2 weeks, sooner for young people or higher risk.",
+      "At 4-8 weeks, repeat the score: raise the dose, switch or augment if not in remission.",
+      "Continue at least 4-9 months after remission; longer after repeated episodes."
+     ]
+    }
+   ],
+   "traps": [
+    "Starting an antidepressant without asking about past manic or hypomanic episodes.",
+    "Calling normal grief, medical illness or substance effects a primary psychiatric disorder. Check thyroid, glucose, medicines and drugs first.",
+    "Believing that asking about suicide plants the idea, or relying on a no-suicide contract instead of a safety plan.",
+    "Using benzodiazepines as long-term treatment for anxiety, PTSD or insomnia, especially in older adults or with opioids.",
+    "Giving bupropion to someone who purges or is withdrawing from alcohol: seizure risk.",
+    "Judging an antidepressant failed after 1 or 2 weeks, or stopping it as soon as the person feels better.",
+    "Mixing up schizoid (does not want relationships) with avoidant (wants them but fears rejection), and OCD with obsessive-compulsive personality."
+   ]
+  },
+  {
+   "system": "repro",
+   "overview": "Gynecology, contraception, pregnancy, postpartum, breast and menopause. Questions reward a few habits: pregnancy test first, stability before imaging, gestational age before any obstetric decision, and knowing which drugs are unsafe in pregnancy. Learn the screening ages with the body that issued them, then drill vaginitis, contraception contraindications and the causes of bleeding by trimester.",
+   "focus": {
+    "pa": [
+     "Acute recognition: ectopic pregnancy, ovarian torsion, placental abruption, previa, preeclampsia with severe features and postpartum hemorrhage, with the first action for each.",
+     "Discriminate causes of abnormal uterine bleeding, pelvic pain, breast masses and vaginal discharge from history, exam and one or two tests.",
+     "Know the first-line drug or procedure and the key contraindication for common gynecologic and obstetric problems."
+    ],
+    "np": [
+     "Primary care counseling: choosing and starting contraception, missed pills, emergency contraception and preconception advice.",
+     "Screening by age: cervical, breast, chlamydia and gonorrhea, with the guideline body named; vaccines in pregnancy.",
+     "Routine prenatal and postpartum care, menopause symptom management, and when to refer or send to labor and delivery."
+    ]
+   },
+   "mustKnow": [
+    "Any patient who could be pregnant with pain, bleeding or amenorrhea gets an hCG test first. Unstable with a positive test means ectopic pregnancy until proven otherwise: emergency surgery.",
+    "Cervical screening (USPSTF 2018): Pap every 3 years at 21 to 29; at 30 to 65 primary HPV every 5 years, cotest every 5 years, or Pap every 3 years. HRSA 2025-2026 updates also allow self-collected HPV testing at 30 to 65.",
+    "Do not start cervical screening before 21 in average-risk patients, whatever the sexual history. Stop after 65 with adequate prior negative screens.",
+    "Breast screening (USPSTF 2024): mammogram every 2 years from 40 through 74. A palpable mass needs diagnostic imaging: ultrasound first under 30, mammogram plus ultrasound at 30 and older.",
+    "Estrogen is contraindicated with migraine with aura, age 35 or older smoking 15 or more cigarettes a day, BP 160/100 or higher, past venous thrombosis, breast cancer, stroke, ischemic heart disease and breastfeeding before 21 days.",
+    "IUDs and the implant are the most effective reversible methods (under 1% failure) and suit teens and nulliparous patients. Depot medroxyprogesterone lowers bone density and delays return of fertility.",
+    "Emergency contraception: copper or 52 mg levonorgestrel IUD within 5 days is most effective; ulipristal up to 5 days; levonorgestrel 1.5 mg best within 72 hours.",
+    "Endometrial sampling: abnormal bleeding at 45 or older, or younger with unopposed estrogen (obesity, anovulation) or failed therapy. Postmenopausal bleeding (ACOG 2026): transvaginal ultrasound plus tissue sampling for most; a thin lining alone does not exclude cancer.",
+    "PID: treat on cervical motion, uterine or adnexal tenderness. Outpatient: ceftriaxone once plus doxycycline and metronidazole for 14 days.",
+    "Prenatal: folic acid 0.4 mg daily before conception; 4 mg after a prior neural tube defect. Screen for HIV, syphilis, hepatitis B and C, rubella immunity, blood type and antibodies, and urine culture.",
+    "Vaccines in pregnancy: Tdap at 27 to 36 weeks every pregnancy, inactivated influenza in season, RSV vaccine at 32 to 36 weeks in September through January. No live vaccines (MMR, varicella).",
+    "Gestational diabetes screen at 24 to 28 weeks. After delivery, 75-g glucose tolerance test at 4 to 12 weeks, then screening every 1 to 3 years.",
+    "Preeclampsia: new BP 140/90 or higher after 20 weeks with proteinuria or organ dysfunction. Severe: 160/110, platelets under 100,000, doubled liver enzymes, creatinine over 1.1, pulmonary edema, headache or visual symptoms.",
+    "Low-dose aspirin (81 mg) from 12 to 28 weeks, ideally before 16, for those at high risk of preeclampsia: prior preeclampsia, chronic hypertension, diabetes, kidney disease, autoimmune disease or multiple gestation.",
+    "Anti-D immune globulin for Rh-negative patients at about 28 weeks, within 72 hours of birth of an Rh-positive baby, and after bleeding, trauma or procedures. ACOG 2024 allows forgoing it for loss or abortion before 12 weeks.",
+    "Third-trimester bleeding: ultrasound before any digital cervical exam. Painless = previa; painful with a tense tender uterus = abruption.",
+    "Postpartum hemorrhage: uterine massage and oxytocin first. Methylergonovine is avoided with hypertension, carboprost with asthma. Add tranexamic acid within 3 hours of birth.",
+    "Screen for depression in pregnancy and postpartum. Blues resolve within 2 weeks; symptoms longer than that or severe need treatment. Sertraline is compatible with breastfeeding. Suicidal or psychotic features are an emergency.",
+    "Lactational mastitis: keep feeding, NSAIDs, and an antistaphylococcal antibiotic (dicloxacillin or cephalexin) if symptoms persist or are systemic. A fluctuant mass needs ultrasound and drainage.",
+    "Menopause is diagnosed clinically after 12 months without menses at the typical age. Hormone therapy is the most effective for hot flashes; benefit is greatest under 60 or within 10 years of menopause.",
+    "Systemic estrogen with a uterus needs a progestogen. Avoid with breast cancer, thrombosis, stroke, coronary disease, active liver disease or unexplained bleeding. Nonhormonal: SSRIs, SNRIs, gabapentin, fezolinetant (check liver tests).",
+    "Teratogens to stop: ACE inhibitors, ARBs, warfarin, isotretinoin, methotrexate, valproate, mycophenolate, tetracyclines and, after 20 weeks, NSAIDs."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "GTPAL",
+     "meaning": [
+      "Gravidity",
+      "Term births",
+      "Preterm births",
+      "Abortions and early losses",
+      "Living children"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "HELLP",
+     "meaning": [
+      "Hemolysis",
+      "Elevated",
+      "Liver enzymes",
+      "Low",
+      "Platelets"
+     ]
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "The four T's of postpartum hemorrhage",
+     "meaning": "Tone (atony, most common), Trauma (lacerations), Tissue (retained placenta), Thrombin (coagulopathy)."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "ACHES",
+     "meaning": [
+      "Abdominal pain",
+      "Chest pain or breathlessness",
+      "Headache that is severe",
+      "Eye or vision problems",
+      "Severe leg pain"
+     ]
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Previa is painless, abruption aches",
+     "meaning": "Bright painless bleeding suggests previa; painful bleeding with a firm uterus suggests abruption."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "VEAL CHOP",
+     "meaning": "Variable = Cord, Early = Head, Accelerations = Okay, Late = Placental insufficiency."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Fish, clue, strawberry, cheese",
+     "meaning": "Fishy odor with clue cells is BV; strawberry cervix is trichomoniasis; cheesy discharge is yeast."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Pill, patch, ring: check the three H",
+     "meaning": "Hypertension, hypercoagulability and headache with aura rule out estrogen."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Vaginitis at a glance",
+     "headers": [
+      "Feature",
+      "Bacterial vaginosis",
+      "Trichomoniasis",
+      "Candidiasis"
+     ],
+     "rows": [
+      [
+       "Discharge",
+       "Thin, gray, fishy",
+       "Frothy, yellow-green",
+       "Thick, white"
+      ],
+      [
+       "pH",
+       "Above 4.5",
+       "Above 4.5",
+       "Below 4.5"
+      ],
+      [
+       "Microscopy",
+       "Clue cells",
+       "Motile flagellates (NAAT preferred)",
+       "Yeast, pseudohyphae"
+      ],
+      [
+       "Treatment",
+       "Metronidazole 7 days",
+       "Women: metronidazole 7 days; men: 2 g once",
+       "Topical azole or oral fluconazole (not in pregnancy)"
+      ],
+      [
+       "Partner",
+       "Consider for recurrent BV (ACOG 2025)",
+       "Always",
+       "Not routinely"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Contraception choices",
+     "headers": [
+      "Method",
+      "Good for",
+      "Watch out / avoid"
+     ],
+     "rows": [
+      [
+       "Levonorgestrel IUD",
+       "Heavy menses, estrogen contraindicated",
+       "Irregular spotting; current breast cancer, active pelvic infection"
+      ],
+      [
+       "Copper IUD",
+       "No hormones, emergency use",
+       "Heavier cramps and bleeding; Wilson disease"
+      ],
+      [
+       "Etonogestrel implant",
+       "Highest efficacy, postpartum",
+       "Unpredictable bleeding"
+      ],
+      [
+       "Depot medroxyprogesterone",
+       "Every 3 months, sickle cell disease, seizures",
+       "Bone loss, weight gain, slow return of fertility"
+      ],
+      [
+       "Combined pill, patch, ring",
+       "Acne, cramps, cycle control",
+       "Thrombosis, aura, older smokers, high BP"
+      ],
+      [
+       "Progestin-only pill",
+       "Estrogen contraindicated",
+       "Timing matters (norethindrone 3-hour window)"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Early pregnancy bleeding",
+     "headers": [
+      "Condition",
+      "Cervix",
+      "Ultrasound",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Threatened loss",
+       "Closed",
+       "Live pregnancy",
+       "Observe, Rh status"
+      ],
+      [
+       "Inevitable loss",
+       "Open",
+       "Pregnancy still in uterus",
+       "Expectant, medication or aspiration"
+      ],
+      [
+       "Incomplete loss",
+       "Open",
+       "Retained tissue",
+       "Same; urgent aspiration if heavy"
+      ],
+      [
+       "Complete loss",
+       "Closed",
+       "Empty uterus",
+       "Follow; confirm not ectopic"
+      ],
+      [
+       "Ectopic",
+       "Usually closed",
+       "No uterine sac, adnexal mass",
+       "Methotrexate if criteria met, else surgery"
+      ],
+      [
+       "Molar pregnancy",
+       "Variable",
+       "Cystic, snowstorm pattern; very high hCG",
+       "Suction curettage, follow hCG"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Breast findings",
+     "headers": [
+      "Finding",
+      "Typical clue",
+      "Next step"
+     ],
+     "rows": [
+      [
+       "Fibroadenoma",
+       "Young, mobile, rubbery",
+       "Ultrasound; follow or biopsy"
+      ],
+      [
+       "Cyst",
+       "Tender, cyclic, smooth",
+       "Ultrasound; aspirate if symptomatic"
+      ],
+      [
+       "Cancer",
+       "Hard, fixed, skin dimpling",
+       "Mammogram, ultrasound, core biopsy"
+      ],
+      [
+       "Intraductal papilloma",
+       "Bloody discharge from one duct",
+       "Imaging, surgical referral"
+      ],
+      [
+       "Inflammatory cancer",
+       "Red, thick peau d'orange, no response to antibiotics",
+       "Urgent biopsy"
+      ],
+      [
+       "Paget disease",
+       "Eczema-like nipple",
+       "Mammogram and biopsy"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Secondary amenorrhea",
+     "steps": [
+      "Pregnancy test first.",
+      "Check TSH and prolactin; treat thyroid disease, review drugs and image the pituitary if prolactin stays high.",
+      "Check FSH and estradiol: high FSH with low estradiol suggests ovarian insufficiency.",
+      "Low or normal FSH with low estrogen suggests hypothalamic causes (weight, exercise, stress).",
+      "With androgen excess and normal tests, consider polycystic ovary syndrome after excluding mimics.",
+      "After uterine instrumentation with normal hormones, look for intrauterine adhesions."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Abnormal cervical screen (ASCCP risk-based)",
+     "steps": [
+      "HPV negative with normal or ASC-US cytology: return per risk, usually 3 to 5 years.",
+      "ASC-US with negative HPV: repeat HPV-based testing in 3 years.",
+      "HPV 16 or 18 positive: colposcopy.",
+      "ASC-US or LSIL with a positive high-risk HPV result: usually colposcopy.",
+      "ASC-H or HSIL: colposcopy (expedited treatment can be considered for HSIL with HPV 16).",
+      "Atypical glandular cells: colposcopy, endocervical sampling and, at 35 or older or with risk factors, endometrial sampling."
+     ]
+    }
+   ],
+   "traps": [
+    "Doing a digital cervical exam in late bleeding before ultrasound has excluded placenta previa.",
+    "Ruling out ovarian torsion because Doppler shows blood flow. Sudden pain with an enlarged ovary still needs urgent surgery.",
+    "Reassuring about a palpable breast mass because the mammogram is negative. Persisting masses need ultrasound and often biopsy.",
+    "Giving estrogen to a person with migraine with aura, or to an older heavy smoker.",
+    "Using oral fluconazole, fluoroquinolones or tetracyclines in pregnancy when safer drugs exist.",
+    "Waiting for culture results to treat suspected pelvic inflammatory disease.",
+    "Assuming postmenopausal bleeding is atrophy, or stopping at a thin lining on ultrasound: most patients also need endometrial sampling (ACOG 2026).",
+    "Treating preeclampsia with severe features by observation: give magnesium, control severe blood pressure within an hour and plan delivery.",
+    "Starting a progestin or other treatment for amenorrhea before a pregnancy test."
+   ]
+  },
+  {
+   "system": "endo",
+   "overview": "Endocrine questions turn on recognizing a pattern, ordering the right first test and choosing safe first-line treatment. Diabetes carries the most weight: diagnosis thresholds, drug choice by comorbidity, yearly complication checks and hypoglycemia teaching. Then learn the thyroid ladder that starts with TSH, bone health, and the handful of adrenal, pituitary and calcium emergencies that must be sent to the emergency department.",
+   "focus": {
+    "pa": [
+     "Acute presentations: ketoacidosis, hyperosmolar state, adrenal crisis, thyroid storm and severe calcium disorders, with the first action for each.",
+     "Choosing the first test: TSH, aldosterone-renin ratio, metanephrines, dexamethasone suppression, cosyntropin, IGF-1.",
+     "Signature physical findings that separate look-alikes, such as Graves eye signs, Cushing striae and Addison pigmentation."
+    ],
+    "np": [
+     "Screening and prevention: diabetes from age 35, osteoporosis in women 65 and older, lifestyle programs for prediabetes.",
+     "Long-term diabetes care: individualized A1c goals, drug choice by heart and kidney disease, yearly eyes, feet and urine albumin.",
+     "Patient teaching: hypoglycemia treatment, sick days, levothyroxine and bisphosphonate administration."
+    ]
+   },
+   "mustKnow": [
+    "Diabetes: A1c 6.5% or more, fasting glucose 126 or more, 2-hour OGTT 200 or more, or random glucose 200 or more with classic symptoms. Without clear symptoms, confirm with a second abnormal result.",
+    "Prediabetes: A1c 5.7-6.4%, fasting glucose 100-125, 2-hour glucose 140-199. First-line is 150 minutes of activity weekly and 7% weight loss.",
+    "ADA 2026: screen all adults from age 35, and earlier with overweight plus another risk factor.",
+    "A1c goal is under 7% for many adults; under 8% or looser for frail people with limited life expectancy or frequent hypoglycemia.",
+    "Atherosclerotic disease: add a GLP-1 receptor agonist or SGLT2 inhibitor with proven benefit, whatever the A1c. Heart failure or CKD: SGLT2 inhibitor.",
+    "Start insulin for catabolic symptoms, ketosis, or very high glucose (A1c above about 10% or glucose 300 or more).",
+    "Metformin: do not start below eGFR 45, reduce dose at 30-44, stop below 30. Check vitamin B12 periodically.",
+    "Yearly: urine albumin-creatinine ratio, eGFR, foot examination with 10-g monofilament. Retinal exam at diagnosis in type 2, within 5 years in type 1.",
+    "Hypoglycemia below 70: 15 g fast sugar, recheck in 15 minutes. Severe episodes: glucagon.",
+    "DKA: ketosis and acidosis; fluids, then insulin only once potassium is at least 3.5. Hyperosmolar state: very high glucose, high osmolality, little ketosis.",
+    "TSH is the first thyroid test. High TSH with low free T4 is primary hypothyroidism; low TSH with high free T4 or T3 is hyperthyroidism.",
+    "Levothyroxine is taken fasting, apart from calcium and iron; recheck TSH about 6 weeks after a dose change. Pregnancy raises the dose need early.",
+    "Hyperthyroidism: beta blocker for symptoms; methimazole preferred except first trimester (propylthiouracil). Stop and check CBC for fever or sore throat.",
+    "Thyroid nodule: TSH, then ultrasound; a low TSH calls for a radionuclide scan first.",
+    "Hypercalcemia: PTH first. High or inappropriately normal means primary hyperparathyroidism; suppressed suggests cancer, vitamin D or granulomas.",
+    "Osteoporosis: T-score -2.5 or lower or a fragility fracture. Alendronate is usual first-line; fasting, plain water, upright 30 minutes.",
+    "Adrenal insufficiency: cosyntropin test; primary disease adds hyperpigmentation and high potassium. Crisis gets IV hydrocortisone at once.",
+    "Cushing syndrome screen: overnight 1-mg dexamethasone, late-night salivary cortisol or 24-hour urine free cortisol. Exclude steroid medicines first.",
+    "Screen for primary aldosteronism with aldosterone and renin; the Endocrine Society (2025) suggests testing all people with hypertension.",
+    "Pheochromocytoma: plasma free metanephrines; alpha blockade before any beta blocker.",
+    "High prolactin: exclude pregnancy, hypothyroidism and drugs (antipsychotics, metoclopramide) before MRI. Prolactinoma is treated with cabergoline."
+   ],
+   "mnemonics": [
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "15 - 15 - repeat",
+     "meaning": "15 grams of fast sugar, wait 15 minutes, recheck, repeat if still low."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SMASH",
+     "meaning": [
+      "Steroids stopped suddenly or missed doses",
+      "Major illness, surgery or trauma",
+      "Abdominal pain with vomiting",
+      "Sodium low and potassium high",
+      "Hypotension that fluids do not fix"
+     ],
+     "note": "Clues to adrenal crisis: give hydrocortisone before waiting for results."
+    },
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "Stones, bones, groans and psychiatric overtones",
+     "meaning": "Hypercalcemia causes kidney stones, bone pain, abdominal complaints and mood or thinking changes."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "GLP for plaque and pounds, SGLT for pump and kidney",
+     "meaning": "GLP-1 agonists suit atherosclerosis and weight; SGLT2 inhibitors suit heart failure and kidney disease."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "The thermostat",
+     "meaning": "TSH is a thermostat that shouts when the house is cold (hypothyroid) and goes silent when it is too hot."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Alpha before beta",
+     "meaning": "In pheochromocytoma block alpha receptors first, or unopposed vasoconstriction raises pressure."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Two now, one within five",
+     "meaning": "Retinal examination at diagnosis for type 2, within five years for type 1."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Diabetes drug choices",
+     "headers": [
+      "Drug",
+      "Main benefit",
+      "Key problem",
+      "Avoid or caution"
+     ],
+     "rows": [
+      [
+       "Metformin",
+       "Cheap, weight neutral",
+       "GI upset, low B12",
+       "eGFR under 30"
+      ],
+      [
+       "SGLT2 inhibitor",
+       "Heart failure and kidney protection",
+       "Genital infection, ketoacidosis, volume loss",
+       "Type 1, dialysis, acute illness"
+      ],
+      [
+       "GLP-1 agonist",
+       "Weight loss, fewer cardiac events",
+       "Nausea",
+       "MEN2 or medullary thyroid cancer"
+      ],
+      [
+       "DPP-4 inhibitor",
+       "Well tolerated",
+       "Modest effect",
+       "Saxagliptin or alogliptin in heart failure"
+      ],
+      [
+       "Sulfonylurea",
+       "Cheap, potent",
+       "Hypoglycemia, weight gain",
+       "Older or kidney disease (glyburide)"
+      ],
+      [
+       "Pioglitazone",
+       "Insulin sensitizer",
+       "Edema, fractures",
+       "Heart failure"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Thyroid patterns",
+     "headers": [
+      "TSH",
+      "Free T4",
+      "Think"
+     ],
+     "rows": [
+      [
+       "High",
+       "Low",
+       "Primary hypothyroidism"
+      ],
+      [
+       "High",
+       "Normal",
+       "Subclinical hypothyroidism: repeat"
+      ],
+      [
+       "Low",
+       "High",
+       "Hyperthyroidism"
+      ],
+      [
+       "Low",
+       "Normal",
+       "Subclinical hyperthyroidism or T3 toxicosis: check T3"
+      ],
+      [
+       "Low or normal",
+       "Low",
+       "Pituitary cause or severe illness"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Adrenal look-alikes",
+     "headers": [
+      "Disorder",
+      "Clues",
+      "First test"
+     ],
+     "rows": [
+      [
+       "Adrenal insufficiency",
+       "Weight loss, hypotension, low sodium",
+       "Morning cortisol, cosyntropin"
+      ],
+      [
+       "Cushing syndrome",
+       "Central weight, purple striae, weak thighs",
+       "1-mg dexamethasone suppression"
+      ],
+      [
+       "Primary aldosteronism",
+       "Hypertension, sometimes low potassium",
+       "Aldosterone and renin"
+      ],
+      [
+       "Pheochromocytoma",
+       "Spells of headache, sweating, palpitations",
+       "Plasma free metanephrines"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Working up hypercalcemia",
+     "steps": [
+      "Repeat the calcium and correct for albumin, or measure ionized calcium.",
+      "Send symptomatic or very high values (about 14 mg/dL or more) to the emergency department for saline.",
+      "Stop thiazides, calcium and vitamin D.",
+      "Measure PTH.",
+      "High or normal PTH: check urine calcium to separate hyperparathyroidism from familial hypocalciuric hypercalcemia.",
+      "Low PTH: measure PTH-related protein and vitamin D metabolites and look for cancer or granulomas."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Stepwise care of new type 2 diabetes",
+     "steps": [
+      "Check for ketosis or catabolic symptoms; start insulin if present.",
+      "Offer diabetes education, nutrition therapy and activity goals.",
+      "Choose drugs by heart disease, heart failure, kidney disease, weight and cost.",
+      "Set blood pressure and statin therapy.",
+      "Arrange retinal, foot and urine albumin screening.",
+      "Recheck A1c about every 3 months until at goal, then twice a year."
+     ]
+    }
+   ],
+   "traps": [
+    "Do not treat a single mildly abnormal TSH; repeat it, especially after recent illness.",
+    "Do not give levothyroxine before hydrocortisone if adrenal insufficiency is possible; it can trigger crisis.",
+    "Do not rely on A1c after transfusion, with hemolysis, advanced kidney disease or in pregnancy.",
+    "Do not stop basal insulin in type 1 diabetes when the patient is not eating; adjust it and check ketones.",
+    "A modest glucose does not exclude ketoacidosis on an SGLT2 inhibitor.",
+    "Do not image the pituitary or adrenal before proving the hormone abnormality.",
+    "Do not diagnose low testosterone from one afternoon sample.",
+    "Calcium and iron block levothyroxine absorption: ask before raising the dose."
+   ]
+  },
+  {
+   "system": "eent",
+   "overview": "Eye, ear, nose, throat and dental items reward sorting: what can be managed in clinic and what must go today. Learn the red flags for the red eye and vision loss, the first-line antibiotic for ear, sinus and throat infections and when not to give one, tuning fork interpretation, and simple dental emergencies and prevention in children and adults.",
+   "focus": {
+    "pa": [
+     "Recognize eye and airway emergencies and choose the first action before transfer.",
+     "Interpret otoscopy, tuning forks, fluorescein staining and the Dix-Hallpike test.",
+     "Procedures and their contraindications: irrigation, cerumen removal, epistaxis control, hematoma drainage.",
+     "First-line antibiotics and alternatives with penicillin allergy."
+    ],
+    "np": [
+     "Antibiotic stewardship in otitis media, sinusitis, pharyngitis and conjunctivitis.",
+     "Children: red reflex, strabismus and amblyopia, hearing and speech follow-up, fluoride varnish.",
+     "Older adults: presbycusis, cataract, glaucoma and macular degeneration referral.",
+     "Patient education on contact lenses, ear care, nasal sprays and oral health."
+    ]
+   },
+   "mustKnow": [
+    "Red eye referral signs: pain, reduced vision, light sensitivity, contact lens use, abnormal pupil, corneal opacity or hypopyon.",
+    "Viral conjunctivitis: watery, preauricular node, supportive care. Bacterial: purulent, topical antibiotic optional for mild adult cases. Allergic: itch, topical antihistamine.",
+    "Newborn conjunctivitis: gonococcus days 2-5 (ceftriaxone, admit); chlamydia days 5-14 (oral erythromycin or azithromycin).",
+    "Contact lens wearer with pain or a corneal white spot: same-day ophthalmology, topical fluoroquinolone, no patch, no steroid.",
+    "Chemical eye splash: irrigate at once until pH is about 7.0-7.4; alkali is worse than acid.",
+    "Acute angle closure: painful red eye, halos, mid-dilated fixed pupil, hard globe. Emergency pressure lowering and laser iridotomy.",
+    "Sudden painless vision loss: retinal detachment (flashes, curtain), artery occlusion (cherry-red spot, stroke pathway), vein occlusion (hemorrhages), giant cell arteritis (give steroid at once).",
+    "Preseptal cellulitis spares vision and eye movement; proptosis, painful movement or diplopia means orbital disease: admit and image.",
+    "White pupil or constant eye turn in an infant: prompt pediatric ophthalmology referral.",
+    "Acute otitis media needs a bulging membrane or new drainage. Amoxicillin 80-90 mg/kg/day; add clavulanate if amoxicillin in last 30 days or purulent conjunctivitis.",
+    "Otitis media duration: under 2 years 10 days; 2-5 years 7 days; 6 and older 5-7 days; severe disease 10 days at any age. Effusion without infection: observe 3 months, then test hearing.",
+    "Otitis externa: tragal pain, topical fluoroquinolone with or without steroid; non-ototoxic drops if perforation. Diabetic with severe pain: necrotizing disease.",
+    "Weber goes to the ear with conductive loss and away from the ear with sensorineural loss. Sudden sensorineural loss: audiometry and steroids within 2 weeks.",
+    "Vertigo: seconds is BPPV (Epley), hours is Meniere, days is vestibular neuritis; continuous vertigo with vascular risk may be stroke.",
+    "Epistaxis: lean forward and compress the soft nose 10-15 minutes. Septal or ear hematoma: drain urgently.",
+    "Allergic rhinitis: intranasal corticosteroid first; topical decongestants no longer than about 3 days.",
+    "Bacterial sinusitis: 10 days without improvement or double worsening. Watchful waiting, or amoxicillin with or without clavulanate 5-7 days (AAO-HNS 2025).",
+    "Strep pharyngitis: test when features suggest it and viral signs are absent; penicillin V or amoxicillin 10 days; children with a negative rapid test need a culture.",
+    "Drooling and stridor: epiglottitis, secure airway. Trismus and uvular shift: peritonsillar abscess, drain.",
+    "Avulsed permanent tooth: replant at once or store in cold milk. Never replant a baby tooth.",
+    "Endocarditis prophylaxis for high-risk hearts before gingival procedures: amoxicillin 2 g 30-60 minutes before; clindamycin no longer advised (AHA 2021).",
+    "Dental pain: an NSAID, with or without acetaminophen, is preferred over opioids; antibiotics only for spreading infection or systemic signs, plus dental treatment.",
+    "Stye: acute tender lid-margin nodule; chalazion: painless chronic lump. Both start with warm compresses; a recurrent lesion in the same place needs biopsy.",
+    "Mastoiditis: fever with tender red swelling behind the ear and a protruding pinna after otitis media. Admit for intravenous antibiotics and ENT care.",
+    "A white or red mouth patch or ulcer lasting over 2 weeks, especially with tobacco or alcohol use, needs biopsy."
+   ],
+   "mnemonics": [
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Itch is allergy, crust is bacteria, water is virus",
+     "meaning": "The leading symptom or discharge suggests the cause of conjunctivitis."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Conductive to the bad, sensory to the good",
+     "meaning": "Where the Weber sound goes relative to the affected ear."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "10, 7, 5",
+     "meaning": "Otitis media antibiotic days by age: under 2, 2 to 5, 6 and older."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "PODS",
+     "meaning": [
+      "Proptosis",
+      "Ophthalmoplegia or pain on movement",
+      "Double vision",
+      "Sight reduced"
+     ]
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Seconds, hours, days",
+     "meaning": "Attack length in BPPV, Meniere disease and vestibular neuritis."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "JAWS",
+     "meaning": [
+      "Jaw claudication",
+      "Age over 50",
+      "Weak or tender temporal artery",
+      "Sedimentation rate high"
+     ]
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Crown in hand, root in socket",
+     "meaning": "Handle an avulsed permanent tooth by the crown and put it back."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "PTS",
+     "meaning": [
+      "Perforation",
+      "Tubes",
+      "Surgery on the ear"
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Red eye comparison",
+     "headers": [
+      "Condition",
+      "Pain and vision",
+      "Key sign",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Conjunctivitis",
+       "Irritation, vision normal",
+       "Discharge",
+       "Clinic care"
+      ],
+      [
+       "Corneal abrasion",
+       "Sharp pain, mild blur",
+       "Fluorescein uptake",
+       "Topical antibiotic, no patch, recheck"
+      ],
+      [
+       "Keratitis",
+       "Pain, blur, photophobia",
+       "White infiltrate or dendrite",
+       "Same-day ophthalmology"
+      ],
+      [
+       "Anterior uveitis",
+       "Ache, photophobia",
+       "Small pupil, ciliary flush",
+       "Same-day ophthalmology"
+      ],
+      [
+       "Angle closure",
+       "Severe pain, halos",
+       "Mid-dilated fixed pupil",
+       "Emergency"
+      ],
+      [
+       "Subconjunctival hemorrhage",
+       "None",
+       "Flat red patch",
+       "Reassure, check blood pressure"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Chronic vision loss",
+     "headers": [
+      "Disease",
+      "Pattern",
+      "Management"
+     ],
+     "rows": [
+      [
+       "Cataract",
+       "Glare, hazy, dim red reflex",
+       "Surgery when function affected"
+      ],
+      [
+       "Open-angle glaucoma",
+       "Silent peripheral loss, cupped disc",
+       "Prostaglandin drops, laser"
+      ],
+      [
+       "Macular degeneration",
+       "Central loss, drusen",
+       "Smoking cessation, AREDS2; anti-VEGF if wet"
+      ],
+      [
+       "Diabetic retinopathy",
+       "Microaneurysms, exudates",
+       "Glucose and pressure control, regular retinal exams"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Throat look-alikes",
+     "headers": [
+      "Condition",
+      "Clue",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Strep",
+       "Fever, exudate, tender anterior nodes, no cough",
+       "Test then penicillin"
+      ],
+      [
+       "Mononucleosis",
+       "Posterior nodes, fatigue, splenomegaly",
+       "Monospot or serology; avoid contact sports 3 weeks or more"
+      ],
+      [
+       "Peritonsillar abscess",
+       "Trismus, uvula shift",
+       "Drain and antibiotics"
+      ],
+      [
+       "Epiglottitis",
+       "Drool, stridor, normal throat",
+       "Airway"
+      ],
+      [
+       "Diphtheria",
+       "Gray adherent membrane, unvaccinated",
+       "Antitoxin, isolate, report"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Antibiotics with penicillin allergy",
+     "headers": [
+      "Problem",
+      "Non-severe history",
+      "Severe history"
+     ],
+     "rows": [
+      [
+       "Otitis media",
+       "Cefdinir, cefuroxime or cefpodoxime",
+       "Macrolide or specialist advice"
+      ],
+      [
+       "Strep pharyngitis",
+       "Cephalexin or cefadroxil",
+       "Azithromycin, clarithromycin or clindamycin"
+      ],
+      [
+       "Dental prophylaxis",
+       "Cephalexin 2 g",
+       "Azithromycin, clarithromycin or doxycycline"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Sudden vision loss",
+     "steps": [
+      "Ask: one eye or both, painful or painless, transient or persistent.",
+      "Painful red eye: check pupils and cornea for angle closure, keratitis or uveitis.",
+      "Flashes, floaters or curtain: same-day ophthalmology for detachment.",
+      "Painless profound loss with afferent defect: emergency stroke pathway.",
+      "Age over 50 with headache or jaw pain: ESR and CRP, start glucocorticoid at once.",
+      "Field loss in both eyes: suspect brain lesion and image urgently."
+     ]
+    }
+   ],
+   "traps": [
+    "Patching a corneal abrasion in a contact lens wearer.",
+    "Sending a patient home with anesthetic eye drops: they delay healing and damage the cornea.",
+    "Calling a red eardrum without bulging or effusion acute otitis media.",
+    "Giving antibiotics for middle ear fluid that has no acute signs.",
+    "Irrigating an ear with a possible perforation, tubes or past ear surgery.",
+    "Diagnosing eustachian tube dysfunction without a tuning fork test in sudden hearing loss.",
+    "Using azithromycin first for sinusitis or otitis media despite common pneumococcal resistance.",
+    "Testing or treating for strep when cough, runny nose and hoarseness point to a virus.",
+    "Waiting for a temporal artery biopsy before treating suspected giant cell arteritis."
+   ]
+  },
+  {
+   "system": "heme",
+   "overview": "Primary care blood and cancer problems: sort an anemia by cell size, spot the patient who needs the emergency department today, start and monitor anticoagulants safely, care for people with sickle cell disease or no spleen, and offer the right cancer screening. Study by pattern: a blood count, one or two clues, then the next test or the first treatment.",
+   "focus": {
+    "pa": [
+     "The outline lists anemias, coagulation disorders, clots and blood cancers: practise naming the diagnosis from a blood count, smear and iron or coagulation studies.",
+     "Know the emergencies to recognize and transfer: fever with neutropenia or no spleen, new blasts, spinal cord compression, acute chest syndrome, platelets near zero with bleeding.",
+     "Link each drug to its monitoring and reversal: warfarin and INR, heparin and platelet count, direct oral anticoagulants and kidney function."
+    ],
+    "np": [
+     "Family practice stresses screening and prevention across the life span: infant iron, sickle cell care, vaccines without a spleen, and adult cancer screening ages and intervals.",
+     "Patient teaching matters: how to take oral iron, what interacts with warfarin, which fever cannot wait until morning.",
+     "Expect outpatient choices: what to order first for fatigue with pallor, when to refer, and which contraceptive is safe after a clot."
+    ]
+   },
+   "mustKnow": [
+    "Microcytosis (MCV under 80 fL): iron deficiency, thalassemia, anemia of chronic disease (sometimes), sideroblastic anemia including lead poisoning.",
+    "Ferritin 30 ng/mL or less indicates iron deficiency in an adult (ASH 2026); up to 50 may count with symptoms or ongoing risk. With inflammation a normal ferritin does not exclude it: saturation under 20% or ferritin under 100 supports it.",
+    "Iron deficiency in an adult man or a postmenopausal woman is gastrointestinal blood loss until shown otherwise: refer for endoscopy and colonoscopy.",
+    "Oral iron: one tablet once daily or every other day, away from calcium, tea, coffee and antacids. Hemoglobin should rise about 1 g/dL or more in 2 to 4 weeks; continue about 3 months after it normalizes.",
+    "Toddlers who drink more than about 24 ounces of cow milk a day are at high risk of iron deficiency.",
+    "Thalassemia trait: very low MCV with a mild anemia, high or normal red cell count, normal iron. Beta trait has raised hemoglobin A2; alpha trait has a normal electrophoresis in adults.",
+    "Macrocytosis: vitamin B12 or folate deficiency, alcohol, liver disease, hypothyroidism, drugs (methotrexate, hydroxyurea) and marrow disease. B12 deficiency causes nerve damage; folate deficiency does not.",
+    "G6PD deficiency: X-linked; hemolysis days after an oxidant (dapsone, primaquine, rasburicase, nitrofurantoin, fava beans). Bite cells. The enzyme level can look normal during the episode, so repeat it months later.",
+    "Sickle cell disease in children: penicillin prophylaxis to at least age 5, pneumococcal vaccines, yearly transcranial Doppler from age 2 to 16, and hydroxyurea offered from 9 months of age.",
+    "A person without a working spleen with fever 38.0 C (100.4 F) or more needs blood cultures and an immediate broad antibiotic such as ceftriaxone, in an emergency department.",
+    "Without a spleen, vaccinate against pneumococcus, meningococcus (ACWY and B) and Haemophilus influenzae type b, ideally at least 2 weeks before a planned splenectomy, plus yearly influenza.",
+    "Low pretest probability of deep vein thrombosis: a normal D-dimer rules it out. Moderate or high probability: compression ultrasound.",
+    "Apixaban and rivaroxaban can start without heparin. Dabigatran and edoxaban need 5 to 10 days of parenteral anticoagulant first. Pregnancy: low-molecular-weight heparin.",
+    "Warfarin: target INR 2.0 to 3.0 for most uses. TMP-SMX, metronidazole, fluconazole and amiodarone raise the INR; rifampin, carbamazepine and St. John's wort lower it.",
+    "Do not use combined estrogen contraception with a current or past deep vein thrombosis or pulmonary embolism, or a known thrombogenic mutation. Copper or levonorgestrel intrauterine devices are options.",
+    "Acute leukemia in a child: fatigue, pallor, bruising, fever, bone pain or limp, hepatosplenomegaly. Order a blood count with differential and refer the same day.",
+    "Worrying lymph node: supraclavicular, hard or fixed, over about 2 cm, present more than 4 to 6 weeks, or with fever, night sweats or weight loss. Refer for excisional biopsy.",
+    "USPSTF screening: colorectal ages 45 to 75 (2021); breast mammogram every 2 years ages 40 to 74 (2024); lung yearly low-dose CT ages 50 to 80 with 20 pack-years, currently smoking or quit within 15 years (2021).",
+    "USPSTF cervical screening (2018): cytology every 3 years at 21 to 29; at 30 to 65, cytology every 3 years, HPV testing every 5 years, or both every 5 years.",
+    "Prostate screening (USPSTF 2018): ages 55 to 69 an individual shared decision about PSA; routine screening at 70 and older is not recommended.",
+    "A positive stool blood or stool DNA screening test is followed by colonoscopy, never by a repeat stool test."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "TAILS",
+     "meaning": [
+      "Thalassemia",
+      "Anemia of chronic disease",
+      "Iron deficiency",
+      "Lead poisoning",
+      "Sideroblastic anemia"
+     ]
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Iron deficiency has few, unequal cells; thalassemia trait has many, equal cells",
+     "meaning": "Iron deficiency: low red cell count and high red cell distribution width. Thalassemia trait: high red cell count and normal width, with a very low MCV."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "An empty warehouse",
+     "meaning": "Picture ferritin as the iron warehouse and transferrin as delivery trucks. In iron deficiency the warehouse is empty and many empty trucks drive around: low ferritin, high binding capacity, low saturation."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "No spleen, no waiting",
+     "meaning": "Any fever in a person without a working spleen is treated as sepsis: cultures and an antibiotic immediately, not an office visit tomorrow."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "A and R start right away",
+     "meaning": "Apixaban and rivaroxaban begin without a heparin lead-in (with a higher first-phase dose). Dabigatran and edoxaban wait until after 5 to 10 days of heparin."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "45 bowel, 40 breast, 50 lung",
+     "meaning": "USPSTF starting ages: colorectal screening at 45, mammograms at 40, lung CT at 50 for people with a 20 pack-year history."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Microcytic anemia compared",
+     "headers": [
+      "Condition",
+      "Iron studies",
+      "Other clues",
+      "First step"
+     ],
+     "rows": [
+      [
+       "Iron deficiency",
+       "Low ferritin, high TIBC, low saturation",
+       "High RDW, pica, high platelets",
+       "Find the blood loss; give iron"
+      ],
+      [
+       "Thalassemia trait",
+       "Normal",
+       "High RBC count, target cells, family origin",
+       "Hemoglobin analysis; counsel before pregnancy"
+      ],
+      [
+       "Chronic disease",
+       "Normal or high ferritin, low TIBC, low iron",
+       "Inflammation, kidney disease, cancer",
+       "Treat the cause"
+      ],
+      [
+       "Lead poisoning",
+       "Normal unless also deficient",
+       "Child in old housing, basophilic stippling",
+       "Venous lead level; remove the source"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Bleeding pattern to cause",
+     "headers": [
+      "Problem",
+      "Bleeding type",
+      "Platelets",
+      "PT / aPTT"
+     ],
+     "rows": [
+      [
+       "Low platelets (ITP)",
+       "Petechiae, gums, nose",
+       "Low",
+       "Normal / normal"
+      ],
+      [
+       "Von Willebrand disease",
+       "Heavy menses, nose, gums",
+       "Normal",
+       "Normal / normal or high"
+      ],
+      [
+       "Hemophilia",
+       "Joints and muscles",
+       "Normal",
+       "Normal / high"
+      ],
+      [
+       "Warfarin or vitamin K lack",
+       "Bruising, any site",
+       "Normal",
+       "High / normal or mildly high"
+      ],
+      [
+       "Liver disease",
+       "Any site",
+       "Often low",
+       "High / high"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Oral anticoagulants",
+     "headers": [
+      "Drug",
+      "Start",
+      "Watch",
+      "Avoid in"
+     ],
+     "rows": [
+      [
+       "Apixaban",
+       "No lead-in; 10 mg twice daily for 7 days for clot",
+       "Bleeding, kidney and liver function",
+       "Mechanical valve, pregnancy"
+      ],
+      [
+       "Rivaroxaban",
+       "No lead-in; 15 mg twice daily for 21 days for clot",
+       "Take with food at higher doses",
+       "Mechanical valve, pregnancy, very low CrCl"
+      ],
+      [
+       "Dabigatran",
+       "After heparin",
+       "Dyspepsia, kidney function",
+       "Mechanical valve, poor kidney function"
+      ],
+      [
+       "Warfarin",
+       "Overlap heparin at least 5 days and until INR 2 or more",
+       "INR, diet, many drugs",
+       "Pregnancy (teratogenic)"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Adult with new anemia",
+     "steps": [
+      "Confirm on a repeat blood count and look for bleeding, hemolysis and symptoms that need same-day care.",
+      "Check the MCV, red cell count, RDW, other cell lines and a reticulocyte count.",
+      "Microcytic: iron studies first; if normal, hemoglobin analysis.",
+      "Macrocytic: B12, folate, TSH, liver tests and a review of alcohol and drugs.",
+      "High reticulocytes: bleeding or hemolysis (LDH, bilirubin, haptoglobin, smear).",
+      "Refer for two or more low cell lines, blasts, or anemia with no explanation."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected deep vein thrombosis",
+     "steps": [
+      "Estimate pretest probability with a validated score such as the Wells score.",
+      "Low probability: order a D-dimer; a normal result ends the workup.",
+      "Moderate or high probability, or positive D-dimer: compression ultrasound.",
+      "Check blood count, creatinine, liver tests and bleeding risk before anticoagulating.",
+      "Send to the emergency department for limb threat, symptoms of pulmonary embolism, or high bleeding risk."
+     ]
+    }
+   ],
+   "traps": [
+    "Treating microcytosis with iron without iron studies. Thalassemia trait will not respond and iron can accumulate.",
+    "Repeating a stool test after a positive result, or blaming iron deficiency on diet or hemorrhoids in an older adult. Refer for colonoscopy.",
+    "Accepting a normal G6PD level drawn during hemolysis. Young red cells have more enzyme; repeat about 3 months later.",
+    "Giving folic acid alone for a macrocytic anemia. It can correct the blood count while B12 nerve damage progresses.",
+    "Ordering a D-dimer when clinical probability is high. A negative result does not rule out thrombosis there; image.",
+    "Prescribing an estrogen pill, patch or ring to someone with a past clot.",
+    "Sending a febrile patient on chemotherapy or without a spleen home to watch. Both need immediate antibiotics.",
+    "Screening for lung cancer with a chest radiograph. The screening test is low-dose CT."
+   ]
+  },
+  {
+   "system": "renal",
+   "overview": "Kidney, electrolyte and acid-base items reward a fixed method. Stage chronic disease by filtration and albuminuria, sort acute injury into before, inside and after the kidney, read electrolytes with volume status and the drug list, and work every blood gas in the same order. Much of primary care here is protection: blood pressure, albuminuria, safe prescribing and timely referral.",
+   "focus": {
+    "pa": [
+     "Acute care: hyperkalemia with ECG changes, severe hyponatremia, acute kidney injury sorting and the obstructed infected kidney.",
+     "Urinalysis patterns: casts, dysmorphic cells, heavy protein, and what each points to.",
+     "Blood gas reading with anion gap and compensation."
+    ],
+    "np": [
+     "Finding and staging chronic kidney disease in people with diabetes and hypertension, and slowing it with drugs and blood pressure control.",
+     "Safe prescribing: NSAIDs, metformin, sick-day holds and renal dosing.",
+     "When to refer to nephrology and how to counsel on stones and diet."
+    ]
+   },
+   "mustKnow": [
+    "CKD: kidney damage or eGFR under 60 for more than 3 months. G3a 45-59, G3b 30-44, G4 15-29, G5 under 15.",
+    "Albuminuria: A1 under 30, A2 30-300, A3 over 300 mg/g. Screen with urine albumin-creatinine ratio, not dipstick alone.",
+    "Refer to nephrology for eGFR under 30, albuminuria 300 mg/g or more, rapid decline, red cell casts, or unexplained or resistant problems.",
+    "Kidney protection: ACE inhibitor or ARB for albuminuria (never both), SGLT2 inhibitor when eGFR is 20 or more, blood pressure control, statin from age 50.",
+    "A creatinine rise up to about 30% after starting an ACE inhibitor or ARB is acceptable; recheck creatinine and potassium in 2-4 weeks.",
+    "AKI: creatinine up 0.3 mg/dL in 48 hours or 1.5 times baseline in 7 days, or urine under 0.5 mL/kg/h for 6 hours.",
+    "Prerenal: BUN-creatinine ratio often above 20, urine sodium low, concentrated urine. Acute tubular necrosis: muddy brown casts. Always exclude obstruction.",
+    "Red cell casts: glomerulonephritis. White cell casts: interstitial nephritis or pyelonephritis. Fatty casts and protein over 3.5 g/day: nephrotic syndrome.",
+    "Nephrotic syndrome: heavy proteinuria, low albumin, edema, high lipids, clot risk. Children: usually minimal change disease, steroid responsive.",
+    "Hyperkalemia with ECG changes: IV calcium first, then insulin with dextrose and albuterol, then remove potassium.",
+    "Hypokalemia: weakness, U waves. Replace by mouth when possible and check magnesium.",
+    "Hyponatremia: assess symptoms, then osmolality, volume status and urine. Seizure or coma needs 3% saline; avoid rapid correction of chronic cases.",
+    "Hypernatremia: almost always water deficit from poor access or diabetes insipidus.",
+    "Anion gap = Na - (Cl + HCO3), normal about 8-12. High gap: ketones, lactate, renal failure, toxic alcohols, salicylates.",
+    "Metabolic acidosis compensation: PCO2 = 1.5 x HCO3 + 8, plus or minus 2.",
+    "Metformin: halve at eGFR 30-44, stop under 30. Avoid oral NSAIDs in CKD.",
+    "Uncomplicated distal ureteral stone 10 mm or less: analgesia, tamsulosin, strain urine. Fever with obstruction is an emergency.",
+    "Calcium stone prevention: fluid for 2.5 L urine daily, normal dietary calcium, less salt and animal protein; thiazide or citrate by urine findings."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "MUDPILES",
+     "meaning": [
+      "Methanol",
+      "Uremia",
+      "Diabetic ketoacidosis",
+      "Propylene glycol",
+      "Iron or isoniazid",
+      "Lactic acidosis",
+      "Ethylene glycol",
+      "Salicylates"
+     ],
+     "note": "High anion gap metabolic acidosis."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SADMANS",
+     "meaning": [
+      "Sulfonylureas",
+      "ACE inhibitors",
+      "Diuretics",
+      "Metformin",
+      "Angiotensin receptor blockers",
+      "NSAIDs",
+      "SGLT2 inhibitors"
+     ],
+     "note": "Drugs to pause during vomiting, diarrhea or poor intake."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "AEIOU",
+     "meaning": [
+      "Acidosis not responding to treatment",
+      "Electrolytes, mainly refractory potassium",
+      "Ingestion of a dialyzable toxin",
+      "Overload of fluid not responding to diuretics",
+      "Uremic signs such as pericarditis or encephalopathy"
+     ],
+     "note": "Urgent dialysis indications."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "45 halve, 30 halt",
+     "meaning": "Metformin dose is reduced below an eGFR of 45 and stopped below 30."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Casts are molds",
+     "meaning": "A cast is a plaster mold of a tubule, so whatever is in it came from the kidney."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "From above alkaline, from below acid",
+     "meaning": "Vomiting causes alkalosis; diarrhea causes acidosis."
+    },
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "The triple whammy",
+     "meaning": "NSAID plus ACE inhibitor or ARB plus diuretic drops filtration."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Acute kidney injury patterns",
+     "headers": [
+      "Type",
+      "Clues",
+      "First action"
+     ],
+     "rows": [
+      [
+       "Prerenal",
+       "Volume loss, low urine sodium, BUN ratio high",
+       "Restore volume, hold diuretics"
+      ],
+      [
+       "Tubular necrosis",
+       "Shock or toxin, muddy brown casts",
+       "Remove cause, supportive care"
+      ],
+      [
+       "Interstitial nephritis",
+       "New drug, white cells or casts, sometimes rash",
+       "Stop the drug"
+      ],
+      [
+       "Glomerulonephritis",
+       "Red cell casts, hypertension, protein",
+       "Urgent nephrology"
+      ],
+      [
+       "Obstruction",
+       "Old man, anuria or retention, hydronephrosis",
+       "Catheter or decompression"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Potassium and sodium emergencies",
+     "headers": [
+      "Problem",
+      "Warning sign",
+      "First step"
+     ],
+     "rows": [
+      [
+       "High potassium",
+       "Peaked T, wide QRS",
+       "IV calcium"
+      ],
+      [
+       "Low potassium",
+       "Weakness, U waves, arrhythmia",
+       "Potassium plus magnesium"
+      ],
+      [
+       "Low sodium",
+       "Seizure, coma",
+       "3% saline bolus"
+      ],
+      [
+       "High sodium",
+       "Confusion, thirst",
+       "Water replacement, restore volume first"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Reading a blood gas",
+     "steps": [
+      "Check pH: acidemia or alkalemia.",
+      "Match PCO2 and bicarbonate to find the primary disorder.",
+      "Check expected compensation.",
+      "Calculate the anion gap, even if the pH is normal.",
+      "If the gap is high, compare the rise in gap with the fall in bicarbonate.",
+      "Match the pattern to the history."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Approach to hyponatremia",
+     "steps": [
+      "Look for severe symptoms and treat those first with 3% saline.",
+      "Check glucose and serum osmolality.",
+      "Check urine osmolality: very dilute suggests excess water intake or low solute.",
+      "Judge volume status.",
+      "Check urine sodium and review drugs, especially thiazides and SSRIs.",
+      "Exclude hypothyroidism and adrenal insufficiency before naming SIADH."
+     ]
+    }
+   ],
+   "traps": [
+    "A normal creatinine can hide reduced function in a small older person; use eGFR.",
+    "A negative dipstick does not exclude albuminuria.",
+    "Do not stop an ACE inhibitor or ARB for a small, stable creatinine rise.",
+    "Do not combine ACE inhibitor, ARB or aliskiren.",
+    "Do not restrict dietary calcium for calcium stones; it raises urine oxalate.",
+    "A normal pH can hide two opposing disorders: always compute the anion gap.",
+    "Do not treat a surprising potassium result in a well patient without confirming it, but never delay if the ECG is abnormal.",
+    "Ask about over-the-counter NSAIDs and supplements whenever kidney function changes."
+   ]
+  },
+  {
+   "system": "derm",
+   "overview": "Skin questions are pattern recognition followed by one first-line action. For each condition learn the primary lesion, the usual site, one confirming test if there is one, and the first treatment. Know which findings mean same-day referral: skin pain with mucosal erosions, a fast-spreading infection, or a changing pigmented lesion. Practise describing colour on dark skin, where redness often looks violet, brown or gray.",
+   "focus": {
+    "pa": [
+     "Recognize lesion morphology from a written description and name the most likely diagnosis.",
+     "Choose bedside tests: potassium hydroxide preparation, scraping for mites, Tzanck or PCR, and the right type of biopsy.",
+     "Know the procedural and emergency side: abscess drainage, burn size and referral, necrotizing infection, severe drug reactions.",
+     "Drug safety: isotretinoin, systemic antifungals, allopurinol and anticonvulsant reactions."
+    ],
+    "np": [
+     "First-line outpatient management across the lifespan, especially infant, child and older adult rashes.",
+     "Patient and caregiver education: emollient use, topical steroid strength, school and sport return, sun protection.",
+     "When to refer: suspected skin cancer, severe acne, high-risk infant hemangioma, refractory disease.",
+     "Screening history for sexually transmitted infection, medicines and household contacts when a rash is unclear."
+    ]
+   },
+   "mustKnow": [
+    "Macule and patch are flat (under or over 1 cm); papule and plaque are raised; vesicle and bulla hold clear fluid; pustule holds pus; a wheal is transient dermal edema.",
+    "Acne: comedonal disease gets a topical retinoid; inflammatory disease adds benzoyl peroxide and, if moderate, oral doxycycline for about 3-4 months. Severe nodular or scarring disease: isotretinoin with pregnancy prevention.",
+    "Rosacea has flushing, telangiectasias and no comedones. Papules: topical metronidazole, azelaic acid or ivermectin. Ask about eye symptoms.",
+    "Atopic dermatitis: daily emollient plus a topical corticosteroid for flares; use low potency or a calcineurin inhibitor on the face and folds. Eczema herpeticum (punched-out erosions, fever) needs urgent antiviral therapy.",
+    "Contact dermatitis: localized disease gets a topical steroid; face or large-area plant dermatitis gets oral prednisone tapered over 2-3 weeks.",
+    "Psoriasis: sharply bordered scaly plaques on extensors and scalp, nail pitting. Screen for psoriatic arthritis. Avoid systemic steroid bursts.",
+    "Pityriasis rosea: herald patch then oval scaly patches along cleavage lines; test for syphilis in sexually active patients.",
+    "Dermatophytes show septate hyphae on KOH. Body, groin and feet: topical azole or terbinafine. Scalp and most nail disease: oral therapy.",
+    "Tinea versicolor: fine-scaled light or dark macules on the trunk, short hyphae and yeast on KOH; topical selenium sulfide or ketoconazole.",
+    "Impetigo: few lesions, topical mupirocin; many lesions or outbreak, oral cephalexin or dicloxacillin, with MRSA coverage when suspected.",
+    "Nonpurulent cellulitis is usually streptococcal (cephalexin about 5 days); an abscess needs incision and drainage, with MRSA coverage if antibiotics are added.",
+    "Necrotizing infection: pain out of proportion, bullae, crepitus, gray skin or rapid spread. Emergency surgery, not imaging first.",
+    "Scabies: permethrin 5% neck to toes, repeat in 1-2 weeks, treat contacts together. Head lice: permethrin 1%, repeat about day 9.",
+    "Zoster: dermatomal vesicles; antiviral ideally within 72 hours. Nose tip or eyelid involvement needs urgent eye care.",
+    "Skin cancer: actinic keratosis precedes squamous cell carcinoma; basal cell is pearly with rolled edge; melanoma needs excisional biopsy with 1-3 mm margins.",
+    "Urticaria: each wheal lasts under 24 hours; second-generation antihistamine first. Add epinephrine for anaphylaxis.",
+    "SJS under 10% detachment, overlap 10-30%, toxic epidermal necrolysis over 30%: stop the drug and transfer to burn or intensive care.",
+    "Burns: rule of nines counts partial and full thickness only. Refer partial thickness of 10% or more, any full thickness, and face, hands, feet, genitals, perineum or major joints.",
+    "Lyme erythema migrans is diagnosed by sight in endemic areas; doxycycline 10 days, or amoxicillin or cefuroxime 14 days. Do not wait for serology.",
+    "Infant hemangioma near the eye, airway or lip, large, ulcerating or in the diaper area: early referral for propranolol."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "ABCDE",
+     "meaning": [
+      "Asymmetry",
+      "Border irregularity",
+      "Color variation",
+      "Diameter over 6 mm",
+      "Evolving"
+     ]
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Pemphigus is flaccid, pemphigoid is tense",
+     "meaning": "Pemphigus splits within the epidermis and involves mouth; bullous pemphigoid splits beneath it and makes firm blisters in older adults."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SATAN",
+     "meaning": [
+      "Sulfonamides",
+      "Allopurinol",
+      "Tetracyclines",
+      "Anticonvulsants",
+      "NSAIDs"
+     ]
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Scale at the edge, scrape it",
+     "meaning": "An annular lesion with a scaly active border should have a KOH test before any steroid."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Under 24 hours is a hive",
+     "meaning": "A wheal that stays longer, hurts or bruises suggests urticarial vasculitis."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Honey on the nose",
+     "meaning": "Golden crust around a child's nose or mouth is nonbullous impetigo."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "PEN",
+     "meaning": [
+      "Pitting of nails",
+      "Enthesitis",
+      "Nocturnal or morning stiffness"
+     ]
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Fingertip unit",
+     "meaning": "One adult fingertip of cream covers two palm-sized areas; use it to dose topical steroids."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Itchy rash look-alikes",
+     "headers": [
+      "Condition",
+      "Clue",
+      "First treatment"
+     ],
+     "rows": [
+      [
+       "Atopic dermatitis",
+       "Flexures, dry skin, atopy",
+       "Emollient and topical steroid"
+      ],
+      [
+       "Allergic contact dermatitis",
+       "Shape matches exposure, streaks",
+       "Remove allergen; topical or oral steroid"
+      ],
+      [
+       "Scabies",
+       "Night itch, web spaces, others itching",
+       "Permethrin 5% for all contacts"
+      ],
+      [
+       "Tinea corporis",
+       "Scaly ring, KOH positive",
+       "Topical azole or terbinafine"
+      ],
+      [
+       "Urticaria",
+       "Moving wheals under 24 hours",
+       "Second-generation antihistamine"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Childhood rashes with fever or without",
+     "headers": [
+      "Illness",
+      "Pattern",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Measles",
+       "Cough, coryza, conjunctivitis, Koplik spots, rash head down",
+       "Airborne isolation, report, vitamin A"
+      ],
+      [
+       "Varicella",
+       "Lesions in all stages, itchy",
+       "Supportive; antiviral for high risk"
+      ],
+      [
+       "Roseola",
+       "3-5 days high fever, rash as fever stops",
+       "Supportive"
+      ],
+      [
+       "Fifth disease",
+       "Slapped cheeks, lacy rash",
+       "Supportive; warn pregnant contacts"
+      ],
+      [
+       "Hand, foot and mouth",
+       "Oral ulcers, palm and sole vesicles",
+       "Fluids and pain relief"
+      ],
+      [
+       "Kawasaki disease",
+       "Fever 5 days or more with mucocutaneous signs",
+       "Admit: immune globulin and aspirin"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Topical corticosteroid strength",
+     "headers": [
+      "Potency",
+      "Example",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Low",
+       "Hydrocortisone 1-2.5%",
+       "Face, folds, infants"
+      ],
+      [
+       "Medium",
+       "Triamcinolone 0.1%",
+       "Trunk and limbs"
+      ],
+      [
+       "High",
+       "Fluocinonide 0.05%",
+       "Thick plaques, palms, soles"
+      ],
+      [
+       "Very high",
+       "Clobetasol 0.05%",
+       "Short courses; never face or folds"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Skin cancers",
+     "headers": [
+      "Type",
+      "Appearance",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Basal cell",
+       "Pearly, rolled edge, telangiectasias",
+       "Invades locally"
+      ],
+      [
+       "Squamous cell",
+       "Scaly or ulcerated firm papule",
+       "Higher risk on lip, ear, scars, after transplant"
+      ],
+      [
+       "Melanoma",
+       "Changing irregular pigment",
+       "Depth sets prognosis; check soles and nails"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Approach to a red, tender skin area",
+     "steps": [
+      "Check vital signs and look for pain out of proportion, bullae or crepitus: if present, send to emergency surgery.",
+      "Feel for fluctuance or use ultrasound: a collection needs incision and drainage.",
+      "If purulent, cover Staphylococcus aureus including MRSA when antibiotics are indicated.",
+      "If flat, spreading and nonpurulent, treat streptococcus with cephalexin and mark the border.",
+      "If both legs are red, itchy and chronic, consider stasis or contact dermatitis instead.",
+      "Reassess in 48-72 hours; admit for systemic illness, failure or immune compromise."
+     ]
+    }
+   ],
+   "traps": [
+    "Giving a topical antibiotic alone for acne: resistance follows; always pair with benzoyl peroxide.",
+    "Treating a ring-shaped rash with a steroid before a KOH test hides and spreads fungus.",
+    "Using a cream alone for tinea capitis or most nail fungus: these need oral therapy.",
+    "Treating only the symptomatic person for scabies: contacts must be treated at the same time.",
+    "Shaving a suspected melanoma superficially: remove the whole lesion so depth can be measured.",
+    "Looking only for redness: on dark skin inflammation may look violet, brown or gray, so feel for warmth and induration.",
+    "Giving a 6-day steroid pack for severe poison ivy invites rebound.",
+    "Stopping at 'viral rash' when a new drug was started weeks ago and the mouth or eyes are sore.",
+    "Injecting or incising a kerion as if it were a bacterial abscess: it needs oral antifungal therapy."
+   ]
+  },
+  {
+   "system": "gu",
+   "overview": "Urinary infection, stones, prostate, testis and penis, incontinence, pediatric genitourinary problems and male sexual health. Most marks come from separating the emergency (torsion, obstructed infected kidney, priapism, paraphimosis, necrotizing infection) from the routine, picking the right antibiotic for the level of infection, and knowing when not to test or treat.",
+   "focus": {
+    "pa": [
+     "Urologic emergencies and the first action: torsion, obstructing infected stone, retention, priapism, paraphimosis and Fournier gangrene.",
+     "Choose imaging and antibiotics for infections, stones and scrotal complaints in emergency and inpatient settings.",
+     "Recognize findings that need urology referral: hematuria, testicular mass, new right-sided varicocele."
+    ],
+    "np": [
+     "Office management of cystitis, recurrent infection, incontinence, benign prostatic hyperplasia and erectile dysfunction.",
+     "Shared decisions and counseling: PSA testing, stone prevention, behavioral bladder therapy and drug safety in older adults.",
+     "Pediatric well-care: undescended testis, hydrocele, phimosis, bedwetting and fever with urinary infection in infants."
+    ]
+   },
+   "mustKnow": [
+    "Uncomplicated cystitis: nitrofurantoin 5 days, trimethoprim-sulfamethoxazole 3 days (if resistance under 20%) or fosfomycin 3 g once.",
+    "Pyelonephritis: culture first; fluoroquinolone outpatient if resistance is low. Ceftriaxone for pregnancy or admission. No nitrofurantoin or fosfomycin for routine treatment.",
+    "Do not treat asymptomatic bacteriuria except in pregnancy and before urologic procedures that breach the mucosa.",
+    "Recurrent UTI: 2 in 6 months or 3 in 12 months. Options: postcoital dose, vaginal estrogen after menopause, methenamine hippurate, low-dose continuous antibiotic.",
+    "Urethritis: test by NAAT. Gonorrhea: ceftriaxone 500 mg IM (1 g at 150 kg or more); add doxycycline 100 mg twice daily for 7 days if chlamydia is not excluded.",
+    "Epididymitis: under 35 or STI risk, ceftriaxone plus doxycycline; with insertive anal sex, ceftriaxone plus levofloxacin; older with enteric risk, levofloxacin.",
+    "Testicular torsion: sudden pain, high-riding transverse testis, absent cremasteric reflex. Surgery within about 6 hours; never delay for imaging when the picture is clear.",
+    "Stones: noncontrast CT in adults, ultrasound first in pregnancy and children. Up to 10 mm distal ureteral stone: tamsulosin and NSAIDs.",
+    "Fever with an obstructing stone: antibiotics and emergency stent or nephrostomy.",
+    "Calcium stones: urine output of 2.5 L a day, normal dietary calcium, less salt and animal protein. Uric acid stones: alkalinize urine with potassium citrate.",
+    "BPH: alpha blocker for symptoms; add a 5-alpha-reductase inhibitor for large glands (PSA falls about 50%). Tadalafil helps with coexisting erectile dysfunction.",
+    "PSA (USPSTF 2018): individual decision at 55 to 69, against at 70 and older. Start the discussion earlier for Black men and strong family or genetic risk.",
+    "Testicular mass: ultrasound, then alpha-fetoprotein, hCG and LDH, then inguinal orchiectomy. No scrotal biopsy.",
+    "Painless gross hematuria in an adult: cystoscopy and CT urography, even on anticoagulants.",
+    "Incontinence: stress = pelvic floor training; urgency = bladder training, then beta-3 agonist or antimuscarinic; overflow = check residual volume. Look for reversible causes first.",
+    "Undescended testis: refer at 6 months, orchiopexy by about 18 months. Hydrocele in infants usually resolves by 1 to 2 years.",
+    "Hypospadias: do not circumcise; refer. The foreskin may be needed for repair.",
+    "Febrile UTI in an infant: obtain a catheter or suprapubic specimen (a bag sample cannot confirm infection), treat, and get renal and bladder ultrasound.",
+    "Erectile dysfunction: assess vascular risk and testosterone. PDE5 inhibitors are contraindicated with nitrates.",
+    "Ischemic priapism over 4 hours: emergency aspiration and intracavernosal phenylephrine. Sickle cell disease and intracavernosal or psychiatric drugs (trazodone) are causes."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "DIAPPERS",
+     "meaning": [
+      "Delirium",
+      "Infection",
+      "Atrophic vaginitis or urethritis",
+      "Pharmaceuticals",
+      "Psychological causes",
+      "Excess urine output",
+      "Restricted mobility",
+      "Stool impaction"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SEEKPP",
+     "meaning": [
+      "Serratia",
+      "Escherichia coli",
+      "Enterobacter",
+      "Klebsiella",
+      "Proteus",
+      "Pseudomonas"
+     ],
+     "note": "Common urinary pathogens; also think of Staphylococcus saprophyticus and enterococcus."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Blue dot, not torsion of the testis",
+     "meaning": "A blue dot with focal upper pole tenderness and a present cremasteric reflex suggests torsion of the appendix testis: analgesia and rest."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Prehn: lift and see",
+     "meaning": "Lifting the scrotum may ease epididymitis and not torsion, but it is unreliable and never excludes torsion."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Point and Shoot",
+     "meaning": "Parasympathetic nerves give erection (point); sympathetic nerves give ejaculation (shoot)."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Staghorn built by a splitting bacterium",
+     "meaning": "Proteus splits urea into ammonia, raising pH and laying down struvite antlers that fill the kidney."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Fever turns it upstairs",
+     "meaning": "Urinary symptoms with fever or flank pain mean kidney or prostate: change drug and duration."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Left goes long",
+     "meaning": "The left gonadal vein is long and enters the renal vein, so benign varicocele is left-sided; question a right one."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Acute scrotal pain",
+     "headers": [
+      "Feature",
+      "Testicular torsion",
+      "Appendix testis torsion",
+      "Epididymitis"
+     ],
+     "rows": [
+      [
+       "Onset",
+       "Sudden, often nausea",
+       "Gradual to sudden",
+       "Gradual"
+      ],
+      [
+       "Exam",
+       "High, horizontal testis",
+       "Tender upper pole, blue dot",
+       "Tender epididymis"
+      ],
+      [
+       "Cremasteric reflex",
+       "Usually absent",
+       "Present",
+       "Present"
+      ],
+      [
+       "Doppler",
+       "Reduced flow",
+       "Normal or increased",
+       "Increased"
+      ],
+      [
+       "Action",
+       "Immediate surgery",
+       "Rest and NSAIDs",
+       "Antibiotics"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Scrotal swelling",
+     "headers": [
+      "Condition",
+      "Clue",
+      "Next step"
+     ],
+     "rows": [
+      [
+       "Hydrocele",
+       "Transilluminates, smooth",
+       "Watch in infants; ultrasound in adults if testis not felt"
+      ],
+      [
+       "Varicocele",
+       "Bag of worms, bigger upright",
+       "Image abdomen if right-sided or nonreducing"
+      ],
+      [
+       "Spermatocele",
+       "Separate cyst above testis",
+       "Reassure"
+      ],
+      [
+       "Inguinal hernia",
+       "Cannot get above it",
+       "Surgical referral; urgent if incarcerated"
+      ],
+      [
+       "Tumor",
+       "Firm, painless, intratesticular",
+       "Ultrasound, markers, urology"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Incontinence types",
+     "headers": [
+      "Type",
+      "Pattern",
+      "First-line",
+      "Avoid"
+     ],
+     "rows": [
+      [
+       "Stress",
+       "Leak with cough",
+       "Pelvic floor training, pessary",
+       "Antimuscarinics"
+      ],
+      [
+       "Urgency",
+       "Sudden need to void",
+       "Bladder training, beta-3 agonist",
+       "Anticholinergics in frail older adults"
+      ],
+      [
+       "Overflow",
+       "Dribbling, high residual",
+       "Relieve obstruction, catheterize",
+       "Anticholinergics, opioids"
+      ],
+      [
+       "Functional",
+       "Cannot reach toilet",
+       "Mobility aids, scheduled voiding",
+       "Sedatives"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Common urologic drugs",
+     "headers": [
+      "Drug",
+      "Use",
+      "Watch for"
+     ],
+     "rows": [
+      [
+       "Tamsulosin",
+       "BPH, distal stone",
+       "Orthostasis, floppy iris at cataract surgery"
+      ],
+      [
+       "Finasteride",
+       "Large prostate",
+       "PSA halves, sexual effects"
+      ],
+      [
+       "Oxybutynin",
+       "Urgency",
+       "Dry mouth, confusion, retention, glaucoma"
+      ],
+      [
+       "Mirabegron",
+       "Urgency",
+       "Raised blood pressure"
+      ],
+      [
+       "Sildenafil",
+       "Erectile dysfunction",
+       "Nitrates contraindicated"
+      ],
+      [
+       "Testosterone",
+       "Confirmed deficiency",
+       "Erythrocytosis, infertility"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Flank pain with suspected stone",
+     "steps": [
+      "Check vital signs, urinalysis, creatinine and pregnancy status.",
+      "Give NSAIDs if kidney function allows; opioids if needed.",
+      "Image: noncontrast CT in adults, ultrasound if pregnant or a child.",
+      "Infected and obstructed, anuric, solitary kidney or kidney injury: urgent urology and drainage.",
+      "Stable and 10 mm or less: tamsulosin for distal stones, strain urine, recheck in 4 to 6 weeks.",
+      "Larger or not passed: ureteroscopy or lithotripsy."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Lower urinary symptoms in an older man",
+     "steps": [
+      "Take a history, symptom score and medication review.",
+      "Examine the abdomen, genitals and prostate; check urinalysis.",
+      "Refer for retention, hematuria, recurrent infection, kidney injury or a suspicious nodule.",
+      "Mild and not bothersome: fluid and caffeine advice, watchful waiting.",
+      "Bothersome: alpha blocker; add a 5-alpha-reductase inhibitor if the prostate is large.",
+      "Persistent: check residual volume and refer for procedural options."
+     ]
+    }
+   ],
+   "traps": [
+    "Waiting for an ultrasound when the story and exam already say torsion.",
+    "Treating cloudy or smelly urine in an older adult who has no urinary symptoms.",
+    "Using nitrofurantoin for pyelonephritis or prostatitis.",
+    "Massaging the prostate in acute bacterial prostatitis.",
+    "Telling a calcium stone former to stop eating calcium.",
+    "Blaming visible hematuria on anticoagulants and skipping cystoscopy.",
+    "Starting testosterone after a single afternoon value, or in someone trying to conceive.",
+    "Forcing back a child's physiologic phimosis, or leaving a retracted foreskin unreduced.",
+    "Prescribing a strongly anticholinergic bladder drug to a person with dementia."
+   ]
+  },
+  {
+   "system": "pro",
+   "overview": "This subject covers how you practise: law and ethics, scope and team roles, patient safety, public health, prevention and enough statistics to judge a study. The answers rarely need rare knowledge. They need a reliable order: protect the patient, respect a capable adult's choice, follow the law that applies, then document. Learn the screening table cold, practise the two-by-two table by hand, and know which rules are federal and which change from state to state.",
+   "focus": {
+    "pa": [
+     "The PANCE and PANRE outline lists professional practice as its own category: legal and medical ethics, the PA role, patient safety, quality and public health. Expect short scenarios that ask what the PA should do next.",
+     "Know the PA's working relationship: scope comes from state law, employer or facility privileges and the PA's own training. Some states require supervision, others a collaborative agreement, and some have relaxed both.",
+     "Credentials are separate things: graduation, NCCPA certification, state license, facility privileges and DEA registration. Certification maintenance is 100 CME credits every 2 years and a recertification assessment by the end of each 10-year cycle.",
+     "Billing and reporting come up as practical judgment: whose identifier goes on the claim, when a service cannot be billed incident to, and which events must be reported even if the patient objects."
+    ],
+    "np": [
+     "The family NP outlines weigh the professional role heavily: practice authority, population focus, research appraisal, translating evidence into practice, policy and reimbursement. Learn the named models, not only the clinical answer.",
+     "State practice authority is full, reduced or restricted. The state nurse practice act and board of nursing set scope and prescriptive authority. National certification does not override state law.",
+     "The APRN Consensus Model ties practice to the population you were educated and certified in. Family preparation covers primary care across the lifespan, not acute care of the unstable or ventilated patient.",
+     "Expect growth and development across the lifespan: milestones, developmental and autism screening ages, puberty order, Erikson and Piaget stages, and age-appropriate anticipatory guidance.",
+     "Health promotion theory matters: stages of change, motivational interviewing, the health belief model, self-efficacy, Lewin's change model, diffusion of innovation and cultural humility."
+    ]
+   },
+   "mustKnow": [
+    "Informed consent needs capacity, disclosure (nature, risks, benefits, alternatives including doing nothing), understanding and a voluntary choice. A signed form alone is not consent. The clinician doing the procedure leads the discussion.",
+    "Capacity is a bedside judgment for one decision at one time: communicate a choice, understand, appreciate how it applies to oneself, and reason. Competence is decided by a court.",
+    "Emergency exception: if delay risks death or serious harm, the patient cannot decide and no surrogate is available, treat. It does not override a known prior refusal.",
+    "Minors: most states let adolescents consent to some care, such as testing and treatment for sexually transmitted infections; contraception and mental health rules vary. Emancipated minors consent for themselves.",
+    "HIPAA allows sharing without written authorization for treatment, payment and health care operations, and for required public health, abuse and law reporting. Employers need the patient's authorization.",
+    "The HIPAA minimum necessary standard limits most uses and disclosures, but not sharing between clinicians for treatment. Patients may see and copy their records, in general within 30 days; a November 2026 final rule cuts this to 15 days from July 19, 2027.",
+    "Mandated reports include suspected child abuse and notifiable diseases in every state. Reporting of elder abuse, intimate partner violence, unsafe drivers and certain injuries differs by state.",
+    "Report on reasonable suspicion. Proof is not required, good-faith reporters are protected, and failing to report can bring penalties.",
+    "Prevention levels: primary stops disease before it starts (vaccines, smoking prevention), secondary finds it early (screening), tertiary limits harm from established disease (cardiac rehabilitation).",
+    "Sensitivity = TP/(TP+FN). Specificity = TN/(TN+FP). PPV = TP/(TP+FP). NPV = TN/(TN+FN). Higher prevalence raises PPV and lowers NPV; sensitivity and specificity do not change with prevalence alone.",
+    "Absolute risk reduction = control rate minus treatment rate. NNT = 1 divided by that reduction. Relative risk reduction can look large when the absolute change is tiny.",
+    "A 95% confidence interval for a ratio that includes 1, or for a difference that includes 0, is not statistically significant at the 0.05 level.",
+    "Cohort studies start with exposure and give relative risk. Case-control studies start with disease, suit rare outcomes and give odds ratios. Randomization controls known and unknown confounders.",
+    "USPSTF cancer screening: breast, mammogram every 2 years at 40-74 (2024); colorectal at 45-75 (2021); lung, yearly low-dose CT at 50-80 with 20 pack-years, smoking now or quit within 15 years (2021).",
+    "USPSTF cervical screening (2018): cytology every 3 years at 21-29; at 30-65 cytology every 3 years, high-risk HPV testing every 5 years, or both every 5 years. A final update may change details. HRSA (2026) adds self-collected HPV testing as an option at 30-65.",
+    "Other USPSTF items: one-time aortic ultrasound for men 65-75 who ever smoked (2019); bone density for women 65 and older and younger postmenopausal women at raised risk (2025); diabetes screening at 35-70 with overweight or obesity (2021).",
+    "Scope of practice is set first by state law, then narrowed by facility privileges and by individual education and competence. If you are not competent, say so and get help or training.",
+    "Medicare generally pays PAs and NPs billing under their own identifier at 85% of the physician fee schedule. Incident-to billing pays 100% but needs an established plan of care and required supervision.",
+    "Office visit level is chosen by medical decision making or total time on the date of the encounter. A new patient has had no face-to-face service from that specialty in that group for 3 years.",
+    "Safety: report errors and near misses, tell the patient about harmful errors promptly with an apology and next steps, and correct records only with a dated addendum. Never alter or delete.",
+    "Developmental screening with a validated tool: 9, 18 and 30 months; autism screening at 18 and 24 months (American Academy of Pediatrics). Loss of a skill at any age needs prompt evaluation.",
+    "Puberty usually starts with breast budding in girls (8-13 years) and testicular enlargement in boys (9-14 years). Menarche follows breast budding by about 2 to 3 years."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "CURA",
+     "meaning": [
+      "Communicates a choice",
+      "Understands the information",
+      "Reasons about the options",
+      "Appreciates how it applies"
+     ],
+     "note": "The four abilities that make up decision-making capacity."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "BRAIN",
+     "meaning": [
+      "Benefits",
+      "Risks",
+      "Alternatives",
+      "If nothing is done",
+      "Note understanding in their words"
+     ]
+    },
+    {
+     "type": "contrast",
+     "source": "classic",
+     "text": "SnNout and SpPin",
+     "meaning": "A highly Sensitive test that is Negative rules disease out; a highly Specific test that is Positive rules it in."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Stop it, spot it, soften it",
+     "meaning": "Primary prevention stops disease, secondary spots it early, tertiary softens its effects."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "The two-by-two table read down, then across",
+     "meaning": "Picture truth on top: read down the columns for sensitivity and specificity, then across the rows for predictive values."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Law, then building, then self",
+     "meaning": "Check scope in this order: what state law allows, what the facility has granted, and what you are trained to do. All three must say yes."
+    },
+    {
+     "type": "story",
+     "source": "original",
+     "text": "The patient, the chart, the phone",
+     "meaning": "After a harmful error: first look after the patient, then write the facts in the chart, then pick up the phone to tell the right people and report it."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "PICOT",
+     "meaning": [
+      "Population",
+      "Intervention",
+      "Comparison",
+      "Outcome",
+      "Time"
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Adult screening at a glance (USPSTF)",
+     "headers": [
+      "Condition",
+      "Who",
+      "How and how often",
+      "Year"
+     ],
+     "rows": [
+      [
+       "Breast cancer",
+       "Women 40-74",
+       "Mammogram every 2 years",
+       "2024"
+      ],
+      [
+       "Colorectal cancer",
+       "Adults 45-75",
+       "Stool test, sigmoidoscopy, CT or colonoscopy at test-specific intervals",
+       "2021"
+      ],
+      [
+       "Lung cancer",
+       "50-80, 20 pack-years, current or quit within 15 years",
+       "Low-dose CT yearly",
+       "2021"
+      ],
+      [
+       "Abdominal aortic aneurysm",
+       "Men 65-75 who ever smoked",
+       "Ultrasound once",
+       "2019"
+      ],
+      [
+       "Osteoporosis",
+       "Women 65+, or younger postmenopausal at risk",
+       "Bone density testing",
+       "2025"
+      ],
+      [
+       "Prostate cancer",
+       "Men 55-69",
+       "Shared decision about PSA; not advised at 70+",
+       "2018"
+      ],
+      [
+       "HIV",
+       "Ages 15-65, and pregnancy",
+       "Blood test at least once",
+       "2019"
+      ],
+      [
+       "Hepatitis C",
+       "Ages 18-79",
+       "Antibody test once",
+       "2020"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Study designs",
+     "headers": [
+      "Design",
+      "Starts with",
+      "Measure",
+      "Best for",
+      "Weak point"
+     ],
+     "rows": [
+      [
+       "Randomized trial",
+       "Assigned treatment",
+       "Relative risk, NNT",
+       "Testing a treatment",
+       "Cost, narrow population"
+      ],
+      [
+       "Cohort",
+       "Exposure",
+       "Relative risk, incidence",
+       "Rare exposures, several outcomes",
+       "Confounding, loss to follow-up"
+      ],
+      [
+       "Case-control",
+       "Outcome",
+       "Odds ratio",
+       "Rare diseases",
+       "Recall and selection bias"
+      ],
+      [
+       "Cross-sectional",
+       "One point in time",
+       "Prevalence",
+       "Burden of disease",
+       "Cannot show which came first"
+      ],
+      [
+       "Systematic review",
+       "Published studies",
+       "Pooled estimate",
+       "Summing up evidence",
+       "Publication bias, mixed studies"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Privacy and reporting: share or not",
+     "headers": [
+      "Request",
+      "Without authorization?"
+     ],
+     "rows": [
+      [
+       "Another clinician treating the patient",
+       "Yes"
+      ],
+      [
+       "Health department, notifiable disease",
+       "Yes"
+      ],
+      [
+       "Child protective services, suspected abuse",
+       "Yes"
+      ],
+      [
+       "Employer asking for a diagnosis",
+       "No"
+      ],
+      [
+       "Adult patient's family, patient present and objecting",
+       "No"
+      ],
+      [
+       "Attorney letter with no court order or authorization",
+       "No"
+      ],
+      [
+       "Psychotherapy notes for another provider",
+       "No, needs authorization"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Development and life stages",
+     "headers": [
+      "Age",
+      "Watch for",
+      "Erikson stage"
+     ],
+     "rows": [
+      [
+       "2 months",
+       "Social smile",
+       "Trust vs mistrust"
+      ],
+      [
+       "9 months",
+       "Sits without support",
+       "Trust vs mistrust"
+      ],
+      [
+       "18 months",
+       "Walks without holding on",
+       "Autonomy vs shame"
+      ],
+      [
+       "24 months",
+       "Puts two words together",
+       "Autonomy vs shame"
+      ],
+      [
+       "3-5 years",
+       "Pretend play",
+       "Initiative vs guilt"
+      ],
+      [
+       "6-11 years",
+       "School and peer skills",
+       "Industry vs inferiority"
+      ],
+      [
+       "12-18 years",
+       "Puberty, independence",
+       "Identity vs role confusion"
+      ],
+      [
+       "Older adult",
+       "Life review",
+       "Integrity vs despair"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Change and health behavior models",
+     "headers": [
+      "Model",
+      "Core idea",
+      "Clue in a stem"
+     ],
+     "rows": [
+      [
+       "Stages of change",
+       "Precontemplation, contemplation, preparation, action, maintenance",
+       "Readiness to quit or start"
+      ],
+      [
+       "Health belief model",
+       "Perceived risk, severity, benefit, barriers, cues",
+       "'It will not happen to me'"
+      ],
+      [
+       "Social cognitive theory",
+       "Self-efficacy, modeling",
+       "Confidence in doing the task"
+      ],
+      [
+       "Lewin",
+       "Unfreeze, change, refreeze",
+       "Changing a unit's habit"
+      ],
+      [
+       "Diffusion of innovation",
+       "Innovators to laggards",
+       "Who adopts a new practice first"
+      ],
+      [
+       "Plan-Do-Study-Act",
+       "Small repeated tests",
+       "Quality improvement cycle"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Ethical or legal problem: order of steps",
+     "steps": [
+      "Protect the patient and others from immediate harm.",
+      "Decide whether the patient has capacity for this decision; fix reversible causes such as intoxication or delirium.",
+      "If capable, inform, listen and respect the choice; if not, use the advance directive, then the legal surrogate.",
+      "Check for a duty that overrides privacy or choice: abuse, notifiable disease, credible threat, emergency hold.",
+      "Ask for help when unsure: supervising or collaborating clinician, ethics service, risk management.",
+      "Document facts, discussion, decision and follow-up plan."
+     ]
+    }
+   ],
+   "traps": [
+    "Calling a patient incapable because the choice seems unwise or because of a psychiatric diagnosis. Test understanding, appreciation and reasoning for the decision at hand.",
+    "Using a child or relative to interpret. Use a qualified medical interpreter, free to the patient, and speak directly to the patient.",
+    "Waiting for proof before reporting suspected abuse or a suspected notifiable disease. Reasonable suspicion is enough.",
+    "Mixing up prevalence effects: it moves predictive values, not sensitivity or specificity.",
+    "Quoting relative risk reduction as if it were absolute. Work out both event rates and the NNT.",
+    "Assuming one state's rule on practice authority, minor consent or reporting applies everywhere. Read the stem for the rule.",
+    "Thinking certification equals permission to practise. A state license, and often facility privileges and DEA registration, are also needed.",
+    "Counting a screening test in someone with symptoms. Symptoms call for diagnostic evaluation, whatever the screening age.",
+    "Jumping straight to an ethics committee, lawyer or police when a direct, respectful conversation is the first step and nobody is in immediate danger."
+   ]
+  }
+ ]
+}

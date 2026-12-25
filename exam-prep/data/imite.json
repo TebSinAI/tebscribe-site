@@ -1,0 +1,294 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "steps": [
+  {
+   "id": "imite",
+   "label": "IM-ITE"
+  }
+ ],
+ "exam": {
+  "imite": {
+   "label": "IM-ITE",
+   "blocks": 6,
+   "blockSize": 50,
+   "blockSeconds": 4200,
+   "breakSeconds": 6000,
+   "note": "From the American College of Physicians (ACP), checked December 25, 2026: six 50-question sections of 70 minutes, with breaks."
+  }
+ },
+ "readiness": {
+  "minQuestions": 100
+ },
+ "files": [
+  {
+   "file": "cardio.json",
+   "count": 24,
+   "step": "imite",
+   "title": "Cardiovascular disease"
+  },
+  {
+   "file": "cardio-2.json",
+   "count": 45,
+   "step": "imite",
+   "title": "Cardiovascular disease: second set"
+  },
+  {
+   "file": "pulm.json",
+   "count": 20,
+   "step": "imite",
+   "title": "Pulmonary & critical care"
+  },
+  {
+   "file": "pulm-2.json",
+   "count": 31,
+   "step": "imite",
+   "title": "Pulmonary & critical care: second set"
+  },
+  {
+   "file": "gi.json",
+   "count": 20,
+   "step": "imite",
+   "title": "Gastroenterology & hepatology"
+  },
+  {
+   "file": "gi-2.json",
+   "count": 37,
+   "step": "imite",
+   "title": "Gastroenterology & hepatology: second set"
+  },
+  {
+   "file": "id.json",
+   "count": 20,
+   "step": "imite",
+   "title": "Infectious disease"
+  },
+  {
+   "file": "id-2.json",
+   "count": 25,
+   "step": "imite",
+   "title": "Infectious disease: second set"
+  },
+  {
+   "file": "endo.json",
+   "count": 20,
+   "step": "imite",
+   "title": "Endocrinology, diabetes & metabolism"
+  },
+  {
+   "file": "endo-2.json",
+   "count": 33,
+   "step": "imite",
+   "title": "Endocrinology, diabetes & metabolism: second set"
+  },
+  {
+   "file": "rheum.json",
+   "count": 20,
+   "step": "imite",
+   "title": "Rheumatology & orthopedics"
+  },
+  {
+   "file": "rheum-2.json",
+   "count": 25,
+   "step": "imite",
+   "title": "Rheumatology & orthopedics: second set"
+  },
+  {
+   "file": "heme.json",
+   "count": 16,
+   "step": "imite",
+   "title": "Hematology"
+  },
+  {
+   "file": "heme-2.json",
+   "count": 18,
+   "step": "imite",
+   "title": "Hematology: second set"
+  },
+  {
+   "file": "onc.json",
+   "count": 18,
+   "step": "imite",
+   "title": "Medical oncology"
+  },
+  {
+   "file": "onc-2.json",
+   "count": 11,
+   "step": "imite",
+   "title": "Medical oncology: second set"
+  },
+  {
+   "file": "renal.json",
+   "count": 16,
+   "step": "imite",
+   "title": "Nephrology, urology & acid-base"
+  },
+  {
+   "file": "renal-2.json",
+   "count": 31,
+   "step": "imite",
+   "title": "Nephrology, urology & acid-base: second set"
+  },
+  {
+   "file": "neuro.json",
+   "count": 12,
+   "step": "imite",
+   "title": "Neurology"
+  },
+  {
+   "file": "neuro-2.json",
+   "count": 29,
+   "step": "imite",
+   "title": "Neurology: second set"
+  },
+  {
+   "file": "psych.json",
+   "count": 12,
+   "step": "imite",
+   "title": "Psychiatry & substance use"
+  },
+  {
+   "file": "psych-2.json",
+   "count": 23,
+   "step": "imite",
+   "title": "Psychiatry & substance use: second set"
+  },
+  {
+   "file": "general.json",
+   "count": 24,
+   "step": "imite",
+   "title": "Outpatient, geriatric & multispecialty care"
+  },
+  {
+   "file": "general-2.json",
+   "count": 44,
+   "step": "imite",
+   "title": "Outpatient, geriatric & multispecialty care: second set"
+  },
+  {
+   "file": "pro.json",
+   "count": 16,
+   "step": "imite",
+   "title": "Ethics, statistics, safety & palliative care"
+  },
+  {
+   "file": "pro-2.json",
+   "count": 43,
+   "step": "imite",
+   "title": "Ethics, statistics, safety & palliative care: second set"
+  }
+ ],
+ "blueprint": {
+  "imite": {
+   "approximate": true,
+   "source": "https://www.acponline.org/featured-products/medical-educator-resources/im-ite/im-ite-faq",
+   "note": "Percentages from the published outline. \"Outpatient, geriatric and multispecialty care\" is the sum of dermatology, geriatrics, obstetrics and gynecology, allergy, ophthalmology, and otolaryngology and dental medicine. Ethics, statistics, safety and palliative care run through every subject; the outline's \"miscellaneous\" share is shown for them.",
+   "areas": [
+    {
+     "label": "Cardiovascular disease",
+     "systems": [
+      "cardio"
+     ],
+     "min": 14,
+     "max": 14
+    },
+    {
+     "label": "Endocrinology, diabetes & metabolism",
+     "systems": [
+      "endo"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Gastroenterology & hepatology",
+     "systems": [
+      "gi"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Infectious disease",
+     "systems": [
+      "id"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Pulmonary & critical care",
+     "systems": [
+      "pulm"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Rheumatology & orthopedics",
+     "systems": [
+      "rheum"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Hematology",
+     "systems": [
+      "heme"
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "label": "Medical oncology",
+     "systems": [
+      "onc"
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "label": "Nephrology, urology & acid-base",
+     "systems": [
+      "renal"
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "label": "Neurology",
+     "systems": [
+      "neuro"
+     ],
+     "min": 4,
+     "max": 4
+    },
+    {
+     "label": "Psychiatry & substance use",
+     "systems": [
+      "psych"
+     ],
+     "min": 4,
+     "max": 4
+    },
+    {
+     "label": "Outpatient, geriatric & multispecialty care",
+     "systems": [
+      "general"
+     ],
+     "min": 13,
+     "max": 13
+    },
+    {
+     "label": "Ethics, statistics, safety & palliative care",
+     "systems": [
+      "pro"
+     ],
+     "min": 2,
+     "max": 2
+    }
+   ]
+  }
+ }
+}

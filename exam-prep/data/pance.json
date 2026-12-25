@@ -1,0 +1,334 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "steps": [
+  {
+   "id": "pance",
+   "label": "PANCE"
+  }
+ ],
+ "exam": {
+  "pance": {
+   "label": "PANCE",
+   "blocks": 5,
+   "blockSize": 60,
+   "blockSeconds": 3600,
+   "breakSeconds": 2700,
+   "note": "From the National Commission on Certification of Physician Assistants (NCCPA), checked December 25, 2026: five 60-question blocks of 60 minutes, with 45 minutes of break time."
+  }
+ },
+ "readiness": {
+  "minQuestions": 100
+ },
+ "files": [
+  {
+   "file": "cardio.json",
+   "count": 16,
+   "step": "pance",
+   "title": "Cardiovascular"
+  },
+  {
+   "file": "cardio-2.json",
+   "count": 54,
+   "step": "pance",
+   "title": "Cardiovascular: second set"
+  },
+  {
+   "file": "pulm.json",
+   "count": 14,
+   "step": "pance",
+   "title": "Pulmonary"
+  },
+  {
+   "file": "pulm-2.json",
+   "count": 37,
+   "step": "pance",
+   "title": "Pulmonary: second set"
+  },
+  {
+   "file": "gi.json",
+   "count": 14,
+   "step": "pance",
+   "title": "Gastrointestinal & nutrition"
+  },
+  {
+   "file": "gi-2.json",
+   "count": 42,
+   "step": "pance",
+   "title": "Gastrointestinal & nutrition: second set"
+  },
+  {
+   "file": "msk.json",
+   "count": 18,
+   "step": "pance",
+   "title": "Musculoskeletal"
+  },
+  {
+   "file": "msk-2.json",
+   "count": 38,
+   "step": "pance",
+   "title": "Musculoskeletal: second set"
+  },
+  {
+   "file": "id.json",
+   "count": 14,
+   "step": "pance",
+   "title": "Infectious disease"
+  },
+  {
+   "file": "id-2.json",
+   "count": 26,
+   "step": "pance",
+   "title": "Infectious disease: second set"
+  },
+  {
+   "file": "neuro.json",
+   "count": 12,
+   "step": "pance",
+   "title": "Neurologic"
+  },
+  {
+   "file": "neuro-2.json",
+   "count": 50,
+   "step": "pance",
+   "title": "Neurologic: second set"
+  },
+  {
+   "file": "psych.json",
+   "count": 16,
+   "step": "pance",
+   "title": "Psychiatry & behavioral health"
+  },
+  {
+   "file": "psych-2.json",
+   "count": 35,
+   "step": "pance",
+   "title": "Psychiatry & behavioral health: second set"
+  },
+  {
+   "file": "repro.json",
+   "count": 14,
+   "step": "pance",
+   "title": "Reproductive & pregnancy"
+  },
+  {
+   "file": "repro-2.json",
+   "count": 56,
+   "step": "pance",
+   "title": "Reproductive & pregnancy: second set"
+  },
+  {
+   "file": "endo.json",
+   "count": 14,
+   "step": "pance",
+   "title": "Endocrine"
+  },
+  {
+   "file": "endo-2.json",
+   "count": 41,
+   "step": "pance",
+   "title": "Endocrine: second set"
+  },
+  {
+   "file": "eent.json",
+   "count": 28,
+   "step": "pance",
+   "title": "Eyes, ears, nose & throat"
+  },
+  {
+   "file": "eent-2.json",
+   "count": 7,
+   "step": "pance",
+   "title": "Eyes, ears, nose & throat: second set"
+  },
+  {
+   "file": "heme.json",
+   "count": 14,
+   "step": "pance",
+   "title": "Hematology & oncology"
+  },
+  {
+   "file": "heme-2.json",
+   "count": 40,
+   "step": "pance",
+   "title": "Hematology & oncology: second set"
+  },
+  {
+   "file": "renal.json",
+   "count": 12,
+   "step": "pance",
+   "title": "Renal & electrolytes"
+  },
+  {
+   "file": "renal-2.json",
+   "count": 30,
+   "step": "pance",
+   "title": "Renal & electrolytes: second set"
+  },
+  {
+   "file": "derm.json",
+   "count": 24,
+   "step": "pance",
+   "title": "Dermatology"
+  },
+  {
+   "file": "derm-2.json",
+   "count": 19,
+   "step": "pance",
+   "title": "Dermatology: second set"
+  },
+  {
+   "file": "gu.json",
+   "count": 22,
+   "step": "pance",
+   "title": "Genitourinary"
+  },
+  {
+   "file": "gu-2.json",
+   "count": 12,
+   "step": "pance",
+   "title": "Genitourinary: second set"
+  },
+  {
+   "file": "pro.json",
+   "count": 14,
+   "step": "pance",
+   "title": "Professional practice, prevention & statistics"
+  },
+  {
+   "file": "pro-2.json",
+   "count": 39,
+   "step": "pance",
+   "title": "Professional practice, prevention & statistics: second set"
+  }
+ ],
+ "blueprint": {
+  "pance": {
+   "approximate": true,
+   "source": "https://www.nccpa.net/become-certified/pance-blueprint/",
+   "note": "Percentages from the published content blueprint, by organ system.",
+   "areas": [
+    {
+     "label": "Cardiovascular",
+     "systems": [
+      "cardio"
+     ],
+     "min": 11,
+     "max": 11
+    },
+    {
+     "label": "Pulmonary",
+     "systems": [
+      "pulm"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Gastrointestinal & nutrition",
+     "systems": [
+      "gi"
+     ],
+     "min": 8,
+     "max": 8
+    },
+    {
+     "label": "Musculoskeletal",
+     "systems": [
+      "msk"
+     ],
+     "min": 8,
+     "max": 8
+    },
+    {
+     "label": "Infectious disease",
+     "systems": [
+      "id"
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "label": "Neurologic",
+     "systems": [
+      "neuro"
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "label": "Psychiatry & behavioral health",
+     "systems": [
+      "psych"
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "label": "Reproductive & pregnancy",
+     "systems": [
+      "repro"
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "label": "Endocrine",
+     "systems": [
+      "endo"
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "label": "Eyes, ears, nose & throat",
+     "systems": [
+      "eent"
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "label": "Hematology & oncology",
+     "systems": [
+      "heme"
+     ],
+     "min": 5,
+     "max": 5
+    },
+    {
+     "label": "Renal & electrolytes",
+     "systems": [
+      "renal"
+     ],
+     "min": 5,
+     "max": 5
+    },
+    {
+     "label": "Dermatology",
+     "systems": [
+      "derm"
+     ],
+     "min": 4,
+     "max": 4
+    },
+    {
+     "label": "Genitourinary",
+     "systems": [
+      "gu"
+     ],
+     "min": 4,
+     "max": 4
+    },
+    {
+     "label": "Professional practice, prevention & statistics",
+     "systems": [
+      "pro"
+     ],
+     "min": 6,
+     "max": 6
+    }
+   ]
+  }
+ }
+}

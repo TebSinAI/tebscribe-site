@@ -1,0 +1,836 @@
+[
+ {
+  "id": "pn-renal-001",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "diagnosis",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Staging chronic kidney disease",
+  "difficulty": 1,
+  "tags": [
+   "ckd",
+   "staging",
+   "albuminuria"
+  ],
+  "stem": "A 64-year-old man with a 15-year history of hypertension comes for follow-up. He feels well. Laboratory results today match those from 5 months ago.\n\nEstimated glomerular filtration rate is 38 mL/min/1.73 m2. Urine albumin-to-creatinine ratio is 420 mg/g. Renal ultrasonography shows slightly small kidneys without obstruction.",
+  "lead": "Which of the following is the correct classification of his chronic kidney disease?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Stage G3b, albuminuria category A3"
+   },
+   {
+    "id": "B",
+    "text": "Stage G3a, albuminuria category A2"
+   },
+   {
+    "id": "C",
+    "text": "Stage G3b, albuminuria category A2"
+   },
+   {
+    "id": "D",
+    "text": "Stage G3a, albuminuria category A3"
+   },
+   {
+    "id": "E",
+    "text": "Stage G4, albuminuria category A3"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Classify chronic kidney disease by GFR and albuminuria.",
+   "correct": "Chronic kidney disease requires abnormality for more than 3 months, met here. An eGFR of 30 to 44 is G3b, and a urine albumin-to-creatinine ratio above 300 mg/g is A3. KDIGO (2024) uses cause, GFR and albuminuria together because both filtration and albuminuria predict kidney failure and cardiovascular risk.",
+   "distractors": {
+    "B": "G3a is an eGFR of 45 to 59, and A2 is a ratio of 30 to 300 mg/g; both underestimate his disease.",
+    "C": "The filtration stage is right, but a ratio above 300 mg/g is category A3.",
+    "D": "The albuminuria category is right, but an eGFR of 38 falls in the 30 to 44 range.",
+    "E": "G4 is an eGFR of 15 to 29 mL/min/1.73 m2."
+   },
+   "pearl": "Stage both numbers: G for filtration, A for albumin.",
+   "highYield": [
+    "G1 90+, G2 60-89, G3a 45-59, G3b 30-44, G4 15-29, G5 under 15.",
+    "A1 under 30, A2 30-300, A3 over 300 mg/g.",
+    "Abnormality must persist more than 3 months to be called chronic.",
+    "Higher albuminuria raises risk at every GFR level."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "30 and 300",
+    "meaning": "Albuminuria category changes at 30 mg/g and at 300 mg/g."
+   }
+  },
+  "refs": [
+   "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-002",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "prevention",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Kidney screening in diabetes",
+  "difficulty": 1,
+  "tags": [
+   "albuminuria",
+   "screening",
+   "diabetes"
+  ],
+  "stem": "A 50-year-old woman with type 2 diabetes for 6 years comes for an annual visit. She takes metformin and atorvastatin. Blood pressure is 126/76 mm Hg. A urine dipstick is negative for protein, and serum creatinine is normal with an estimated glomerular filtration rate of 92 mL/min/1.73 m2.",
+  "lead": "Which of the following is the most appropriate additional test to screen for diabetic kidney disease?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Renal ultrasonography"
+   },
+   {
+    "id": "B",
+    "text": "24-hour urine total protein"
+   },
+   {
+    "id": "C",
+    "text": "Serum cystatin C every month"
+   },
+   {
+    "id": "D",
+    "text": "Spot urine albumin-to-creatinine ratio"
+   },
+   {
+    "id": "E",
+    "text": "Urine sediment microscopy for cellular casts"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Screen for diabetic kidney disease with urine albumin measurement.",
+   "correct": "A standard dipstick misses moderately increased albuminuria. Screening uses a spot urine albumin-to-creatinine ratio together with eGFR at least yearly, from diagnosis in type 2 diabetes. An abnormal result is confirmed with two of three samples over 3 to 6 months.",
+   "distractors": {
+    "A": "Ultrasound assesses size and obstruction and does not detect early diabetic kidney disease.",
+    "B": "A timed collection is cumbersome and measures total protein rather than low levels of albumin.",
+    "C": "Cystatin C can refine a GFR estimate but is not a monthly screening test and misses albuminuria.",
+    "E": "Microscopy looks for glomerular or tubular injury, not early albumin leakage."
+   },
+   "pearl": "A negative dipstick does not clear the kidneys in diabetes.",
+   "highYield": [
+    "Screen yearly with urine albumin-creatinine ratio and eGFR.",
+    "Type 2: from diagnosis. Type 1: after 5 years.",
+    "Confirm abnormal results with 2 of 3 samples in 3-6 months.",
+    "Fever, exercise, infection and high glucose can raise albuminuria temporarily."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Dipstick is coarse, ratio is fine",
+    "meaning": "The albumin ratio detects leakage long before the dipstick turns positive."
+   }
+  },
+  "refs": [
+   "American Diabetes Association, Standards of Care in Diabetes, 2026"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-003",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "pharm",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "NSAID avoidance in chronic kidney disease",
+  "difficulty": 1,
+  "tags": [
+   "nsaids",
+   "ckd",
+   "safety"
+  ],
+  "stem": "A 68-year-old man with stage G3b chronic kidney disease, hypertension and knee osteoarthritis comes to the clinic because of worsening knee pain. He takes losartan and chlorthalidone. He asks for a stronger pill. There is no liver disease.\n\nThe knee has crepitus without warmth or effusion. Estimated glomerular filtration rate is 36 mL/min/1.73 m2.",
+  "lead": "Which of the following is the most appropriate first choice for his pain?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Oral naproxen twice daily with food"
+   },
+   {
+    "id": "B",
+    "text": "Oral celecoxib once daily"
+   },
+   {
+    "id": "C",
+    "text": "Oral ibuprofen as needed up to 2,400 mg daily"
+   },
+   {
+    "id": "D",
+    "text": "Oral extended-release oxycodone"
+   },
+   {
+    "id": "E",
+    "text": "Topical diclofenac gel with exercise therapy"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Choose safe analgesia for osteoarthritis in chronic kidney disease.",
+   "correct": "Oral NSAIDs, including COX-2 inhibitors, reduce renal prostaglandins and can cause acute kidney injury, hyperkalemia and fluid retention, particularly with a diuretic plus an angiotensin receptor blocker. A topical NSAID has little systemic exposure and, with exercise and weight management, is a preferred first step. Acetaminophen can be added.",
+   "distractors": {
+    "A": "Systemic NSAIDs lower kidney perfusion, raise potassium and blood pressure, and are hazardous with his drugs.",
+    "B": "COX-2 selective drugs have the same kidney effects as other NSAIDs.",
+    "C": "Intermittent high doses still risk acute kidney injury, especially with a diuretic and an angiotensin blocker.",
+    "D": "Long-acting opioids add falls and sedation and are not first-line for osteoarthritis."
+   },
+   "pearl": "In kidney disease, put the anti-inflammatory on the knee, not in the bloodstream.",
+   "highYield": [
+    "Avoid oral NSAIDs in chronic kidney disease, heart failure and with anticoagulants.",
+    "NSAID plus ACE inhibitor or ARB plus diuretic is a classic cause of acute kidney injury.",
+    "Ask specifically about over-the-counter pain relievers.",
+    "Topical NSAIDs and acetaminophen are safer choices."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "classic",
+    "text": "The triple whammy",
+    "meaning": "NSAID, renin-angiotensin blocker and diuretic together can abruptly drop kidney filtration."
+   }
+  },
+  "refs": [
+   "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-004",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "prevention",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Sick-day medicine holding",
+  "difficulty": 2,
+  "tags": [
+   "aki",
+   "sick-day",
+   "education"
+  ],
+  "stem": "A 72-year-old woman calls the clinic because of 2 days of vomiting and watery diarrhea. She can take small sips. She has type 2 diabetes, hypertension and stage G3a chronic kidney disease and takes metformin, empagliflozin, lisinopril, furosemide and amlodipine. She reports dizziness when standing but is alert.\n\nA same-day visit and laboratory tests are being arranged.",
+  "lead": "Which of the following is the most appropriate advice until she is seen?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Continue all medicines and add loperamide"
+   },
+   {
+    "id": "B",
+    "text": "Pause metformin, empagliflozin, lisinopril and furosemide"
+   },
+   {
+    "id": "C",
+    "text": "Stop amlodipine only and continue the others"
+   },
+   {
+    "id": "D",
+    "text": "Double furosemide to protect the kidneys"
+   },
+   {
+    "id": "E",
+    "text": "Stop every medicine until symptoms have been gone for 2 weeks"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Counsel on temporarily holding kidney-affecting drugs during acute volume depletion.",
+   "correct": "Vomiting and diarrhea with postural dizziness indicate volume depletion. Diuretics, SGLT2 inhibitors, ACE inhibitors and metformin can each worsen acute kidney injury or metabolic complications in this state. They should be paused briefly and restarted when intake returns to normal, with creatinine and electrolytes checked.",
+   "distractors": {
+    "A": "Continuing drugs that deplete volume or impair autoregulation during dehydration risks acute kidney injury.",
+    "C": "Amlodipine matters less than the diuretic, ACE inhibitor, SGLT2 inhibitor and metformin here.",
+    "D": "A diuretic worsens volume depletion and does not protect the kidneys.",
+    "E": "Stopping longer than needed loses benefit; drugs resume once she is eating and drinking normally."
+   },
+   "pearl": "Dry and vomiting: pause the diuretic, SGLT2 inhibitor, ACE inhibitor and metformin, then restart.",
+   "highYield": [
+    "Sick-day holds: sulfonylureas, ACE inhibitors, diuretics, metformin, ARBs, NSAIDs, SGLT2 inhibitors.",
+    "Write down when to restart, usually 24-48 hours after normal eating.",
+    "Seek emergency care for confusion, fainting or inability to keep fluids down.",
+    "Sulfonylureas are also held when not eating because of hypoglycemia."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "SADMANS",
+    "meaning": [
+     "Sulfonylureas",
+     "ACE inhibitors",
+     "Diuretics",
+     "Metformin",
+     "Angiotensin receptor blockers",
+     "NSAIDs",
+     "SGLT2 inhibitors"
+    ],
+    "note": "A widely used sick-day list."
+   }
+  },
+  "refs": [
+   "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-005",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "diagnosis",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Thiazide-induced hyponatremia",
+  "difficulty": 2,
+  "tags": [
+   "hyponatremia",
+   "thiazide",
+   "older-adult"
+  ],
+  "stem": "A 78-year-old woman comes to the clinic with 1 week of nausea, fatigue and unsteadiness. Three weeks ago hydrochlorothiazide was added for hypertension. She takes no antidepressants and eats mostly tea and toast.\n\nBlood pressure is 128/72 mm Hg without postural change, and there is no edema. Serum sodium is 124 mEq/L, potassium 3.1 mEq/L and glucose 98 mg/dL (5.4 mmol/L). TSH and morning cortisol are normal.",
+  "lead": "Which of the following is the most likely cause of her hyponatremia?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Primary polydipsia"
+   },
+   {
+    "id": "B",
+    "text": "Congestive heart failure"
+   },
+   {
+    "id": "C",
+    "text": "Primary adrenal insufficiency"
+   },
+   {
+    "id": "D",
+    "text": "Thiazide diuretic"
+   },
+   {
+    "id": "E",
+    "text": "Hyperglycemia"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Recognize thiazide-associated hyponatremia in an older adult.",
+   "correct": "Hyponatremia with low potassium beginning within weeks of a thiazide in a small-intake older woman is typical. Thiazides block urinary dilution, and low solute intake further limits water excretion. Stop the drug, check the sodium again promptly and do not restart it; symptoms or a falling value warrant emergency evaluation.",
+   "distractors": {
+    "A": "This produces very dilute urine after large water intake, which the history does not suggest.",
+    "B": "Heart failure causes hypervolemic hyponatremia with edema and congestion.",
+    "C": "Adrenal failure raises potassium and lowers blood pressure; her cortisol is normal.",
+    "E": "High glucose lowers measured sodium, but her glucose is normal."
+   },
+   "pearl": "New thiazide plus older woman plus nausea or falls: check the sodium.",
+   "highYield": [
+    "Thiazides impair urine dilution; loop diuretics much less so.",
+    "Risk factors: older age, female sex, low weight, low dietary solute.",
+    "Check sodium and potassium a couple of weeks after starting a thiazide.",
+    "Correct chronic hyponatremia slowly to avoid osmotic demyelination."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Tea and toast with a thiazide",
+    "meaning": "Picture a small meal with almost no salt or protein and a water pill: the kidney cannot get rid of water."
+   }
+  },
+  "refs": [
+   "Clinical practice guidance on diagnosis and treatment of hyponatremia"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-006",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "workup",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Pseudohyperkalemia",
+  "difficulty": 2,
+  "tags": [
+   "potassium",
+   "lab-error"
+  ],
+  "stem": "A 45-year-old woman with essential thrombocythemia has a routine blood test. She feels well and takes hydroxyurea and aspirin. The phlebotomist had difficulty and asked her to pump her fist repeatedly.\n\nSerum potassium is 6.1 mEq/L and platelet count is 940,000/mm3. Kidney function and bicarbonate are normal. An electrocardiogram is normal.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Give intravenous calcium gluconate"
+   },
+   {
+    "id": "B",
+    "text": "Prescribe a potassium binder for 1 week"
+   },
+   {
+    "id": "C",
+    "text": "Give insulin with dextrose"
+   },
+   {
+    "id": "D",
+    "text": "Start oral furosemide and recheck the level in a month"
+   },
+   {
+    "id": "E",
+    "text": "Repeat a plasma potassium without fist pumping"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Recognize spurious hyperkalemia and confirm before treating.",
+   "correct": "Fist clenching and traumatic draws release potassium from muscle and red cells, and marked thrombocytosis releases it during clotting in the serum tube. With normal kidney function and a normal ECG, repeat a plasma sample, collected without fist pumping and processed promptly.",
+   "distractors": {
+    "A": "Calcium protects the heart in true hyperkalemia with ECG changes; neither is established.",
+    "B": "Treating an artifact could produce real hypokalemia.",
+    "C": "Insulin shifts potassium in true hyperkalemia and risks hypoglycemia without benefit here.",
+    "D": "A diuretic is not indicated and the month-long delay would miss a true abnormality."
+   },
+   "pearl": "Unexpected high potassium in a well patient: recheck plasma potassium first.",
+   "highYield": [
+    "Causes: hemolysis, fist clenching, very high platelets or white cells, delayed processing.",
+    "Serum potassium can exceed plasma when platelets are very high.",
+    "A normal ECG does not exclude true hyperkalemia, so repeat promptly.",
+    "True hyperkalemia with ECG changes is treated at once with IV calcium."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Squeezed cells spill",
+    "meaning": "Clenched fists, crushed red cells and clotting platelets all leak potassium into the tube."
+   }
+  },
+  "refs": [
+   "Clinical practice guidance on the evaluation of hyperkalemia"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-007",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "workup",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Orthostatic proteinuria",
+  "difficulty": 2,
+  "tags": [
+   "proteinuria",
+   "adolescent"
+  ],
+  "stem": "A 15-year-old boy has 2+ protein on a urine dipstick during a sports physical performed in the afternoon. He feels well. There is no hematuria, edema or family history of kidney disease.\n\nBlood pressure is 108/66 mm Hg and examination is normal. A repeat afternoon dipstick again shows protein, and serum creatinine is normal.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Test a first-morning urine protein-to-creatinine ratio"
+   },
+   {
+    "id": "B",
+    "text": "Refer to nephrology now for a percutaneous kidney biopsy"
+   },
+   {
+    "id": "C",
+    "text": "Start lisinopril and recheck in 3 months"
+   },
+   {
+    "id": "D",
+    "text": "Order CT of the abdomen with contrast"
+   },
+   {
+    "id": "E",
+    "text": "Restrict sports until the protein clears"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Evaluate isolated proteinuria in an adolescent.",
+   "correct": "Orthostatic proteinuria is common in adolescents: protein is excreted when upright but not when recumbent. A normal protein-to-creatinine ratio on urine collected immediately on waking, with an afternoon sample that is positive, confirms a benign pattern that only needs periodic recheck.",
+   "distractors": {
+    "B": "Biopsy is not indicated for isolated proteinuria before postural proteinuria is excluded.",
+    "C": "Treatment before a diagnosis is inappropriate, and orthostatic proteinuria needs no drug.",
+    "D": "Imaging of this kind adds radiation and contrast without explaining dipstick protein.",
+    "E": "The condition is benign and exercise restriction is unnecessary."
+   },
+   "pearl": "Teen with protein only in the daytime: test the first morning urine.",
+   "highYield": [
+    "Empty the bladder at bedtime and collect immediately on rising.",
+    "Normal morning ratio is under about 0.2 mg/mg in older children.",
+    "Persistent morning proteinuria, hematuria, hypertension or edema need nephrology.",
+    "Exercise and fever cause transient proteinuria."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Flat is fine",
+    "meaning": "If protein disappears after lying flat overnight, the cause is postural and benign."
+   }
+  },
+  "refs": [
+   "Clinical guidance on proteinuria in children and adolescents"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-008",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Medical expulsive therapy for a ureteral stone",
+  "difficulty": 2,
+  "tags": [
+   "nephrolithiasis",
+   "tamsulosin"
+  ],
+  "stem": "A 41-year-old man is seen the day after an emergency visit for right flank pain. CT showed a 7-mm stone in the distal right ureter with mild hydronephrosis. His pain is now controlled with ibuprofen. He has two kidneys and normal kidney function.\n\nTemperature is 36.8 C (98.2 F). Urinalysis shows blood without nitrites, leukocyte esterase or bacteria.",
+  "lead": "Which of the following is the most appropriate management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ciprofloxacin for 14 days"
+   },
+   {
+    "id": "B",
+    "text": "Tamsulosin, urine straining and follow-up imaging"
+   },
+   {
+    "id": "C",
+    "text": "Immediate percutaneous nephrostomy"
+   },
+   {
+    "id": "D",
+    "text": "High-volume intravenous fluids with scheduled furosemide"
+   },
+   {
+    "id": "E",
+    "text": "Potassium citrate to dissolve the stone"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Manage an uncomplicated distal ureteral stone.",
+   "correct": "An uninfected distal ureteral stone of 10 mm or less with controlled pain and normal function can be given a trial of passage. An alpha blocker such as tamsulosin improves passage of distal stones. He should strain urine for analysis, return for fever or uncontrolled pain, and have repeat imaging; urology intervenes if the stone has not passed in about 4 to 6 weeks.",
+   "distractors": {
+    "A": "There is no evidence of infection.",
+    "C": "Urgent decompression is for infection, anuria, a threatened solitary kidney or uncontrolled symptoms.",
+    "D": "Extra fluid and diuretics do not speed passage and can increase pain.",
+    "E": "Citrate alkalinization dissolves uric acid stones over weeks but is not expulsive therapy for an unidentified stone."
+   },
+   "pearl": "Small distal stone, no infection: alpha blocker, strain, recheck.",
+   "highYield": [
+    "Stones under 5 mm usually pass on their own.",
+    "Alpha blockers help most with distal stones larger than 5 mm and up to 10 mm.",
+    "Fever with obstruction is an emergency: antibiotics and decompression.",
+    "Analyze the stone to guide prevention."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Relax, strain, recheck",
+    "meaning": "Alpha blocker relaxes the ureter, the strainer catches the stone, imaging confirms passage."
+   }
+  },
+  "refs": [
+   "American Urological Association guidance on ureteral stones"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-009",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "pharm",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Metformin dose with declining kidney function",
+  "difficulty": 2,
+  "tags": [
+   "metformin",
+   "ckd",
+   "dosing"
+  ],
+  "stem": "A 69-year-old man with type 2 diabetes and chronic kidney disease comes for follow-up. He takes metformin 1,000 mg twice daily, empagliflozin, losartan and atorvastatin and feels well. Hemoglobin A1c is 6.9%.\n\nEstimated glomerular filtration rate has declined over 1 year from 52 to 37 mL/min/1.73 m2 and was 38 mL/min/1.73 m2 on repeat testing.",
+  "lead": "Which of the following is the most appropriate change to his metformin?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Continue the current dose"
+   },
+   {
+    "id": "B",
+    "text": "Stop metformin permanently at this visit"
+   },
+   {
+    "id": "C",
+    "text": "Reduce the total dose to 1,000 mg daily"
+   },
+   {
+    "id": "D",
+    "text": "Increase the dose to 2,550 mg daily"
+   },
+   {
+    "id": "E",
+    "text": "Switch to glyburide 5 mg daily"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Adjust metformin according to eGFR.",
+   "correct": "Metformin is cleared by the kidney. KDIGO (2022, diabetes in chronic kidney disease) advises reducing the dose to 1,000 mg a day when eGFR is 30 to 44, monitoring every 3 months, and stopping below 30. Empagliflozin is continued for kidney protection.",
+   "distractors": {
+    "A": "At an eGFR of 30 to 44 the full dose raises drug levels and the risk of lactic acidosis.",
+    "B": "Discontinuation is required below an eGFR of 30, not at 37.",
+    "D": "Raising the dose with falling clearance is unsafe.",
+    "E": "Glyburide accumulates in kidney disease and causes prolonged hypoglycemia."
+   },
+   "pearl": "Metformin: review under 45, stop under 30.",
+   "highYield": [
+    "eGFR 45 or more: usual dose with monitoring.",
+    "eGFR 30-44: halve the dose, to about 1,000 mg daily.",
+    "eGFR under 30 or dialysis: stop.",
+    "Hold around iodinated contrast when eGFR is reduced, and in acute illness with hypoxia or shock."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "45 halve, 30 halt",
+    "meaning": "Below 45 cut the dose; below 30 stop it."
+   }
+  },
+  "refs": [
+   "KDIGO 2022 Guideline for Diabetes Management in Chronic Kidney Disease"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-010",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "mechanism",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Acid-base pattern with diarrhea",
+  "difficulty": 2,
+  "tags": [
+   "acid-base",
+   "anion-gap",
+   "diarrhea"
+  ],
+  "stem": "A 33-year-old man comes to urgent care after 5 days of profuse watery diarrhea following travel. He is weak and thirsty. Respirations are 22/min and blood pressure drops on standing.\n\nSerum sodium is 137 mEq/L, potassium 3.0 mEq/L, chloride 113 mEq/L and bicarbonate 14 mEq/L. Arterial pH is 7.29 and PCO2 is 30 mm Hg.",
+  "lead": "Which of the following best describes his acid-base disorder?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "High anion gap metabolic lactic acidosis"
+   },
+   {
+    "id": "B",
+    "text": "Metabolic alkalosis"
+   },
+   {
+    "id": "C",
+    "text": "Normal anion gap metabolic acidosis"
+   },
+   {
+    "id": "D",
+    "text": "Acute respiratory acidosis"
+   },
+   {
+    "id": "E",
+    "text": "Primary respiratory alkalosis"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Interpret a metabolic acidosis from diarrhea.",
+   "correct": "The low pH with low bicarbonate is a metabolic acidosis. The anion gap is 10, so it is a normal gap (hyperchloremic) acidosis from intestinal loss of bicarbonate. Expected PCO2 is 1.5 x 14 + 8 = 29 plus or minus 2, so respiratory compensation is appropriate. Diarrhea also wastes potassium.",
+   "distractors": {
+    "A": "The anion gap is 137 - (113 + 14) = 10, which is normal.",
+    "B": "The pH is low and bicarbonate is reduced, the opposite of alkalosis.",
+    "D": "Respiratory acidosis has a raised PCO2; here it is low.",
+    "E": "The pH is acidemic; the low PCO2 is compensation."
+   },
+   "pearl": "Diarrhea loses bicarbonate and potassium: normal gap acidosis with low potassium.",
+   "highYield": [
+    "Anion gap = sodium - (chloride + bicarbonate); normal about 8-12.",
+    "Winters formula: PCO2 = 1.5 x bicarbonate + 8, plus or minus 2.",
+    "Vomiting causes alkalosis; diarrhea causes acidosis.",
+    "Normal gap causes: diarrhea, renal tubular acidosis, large saline volumes."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "From above, alkaline; from below, acid",
+    "meaning": "Vomiting from above causes alkalosis; diarrhea from below causes acidosis."
+   }
+  },
+  "refs": [
+   "Acid-base interpretation, standard physiology"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-011",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "diagnosis",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Glomerular bleeding on urinalysis",
+  "difficulty": 2,
+  "tags": [
+   "glomerulonephritis",
+   "rbc-casts",
+   "referral"
+  ],
+  "stem": "A 26-year-old woman comes to the clinic with 1 week of dark urine and ankle swelling. She has had joint pains for 2 months. She is not menstruating.\n\nBlood pressure is 152/96 mm Hg. Urinalysis shows 3+ blood, 3+ protein, dysmorphic red cells and red cell casts. Serum creatinine is 1.6 mg/dL (141 micromol/L); it was 0.8 mg/dL last year.",
+  "lead": "Which of the following is the most likely source of her hematuria?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Glomerulus"
+   },
+   {
+    "id": "B",
+    "text": "Bladder mucosa"
+   },
+   {
+    "id": "C",
+    "text": "Renal pelvis stone"
+   },
+   {
+    "id": "D",
+    "text": "Urethra"
+   },
+   {
+    "id": "E",
+    "text": "Renal cyst rupture"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Identify glomerular hematuria and its urgency.",
+   "correct": "Red cell casts and dysmorphic red cells show that bleeding starts in the glomerulus. With new hypertension, proteinuria, edema and a doubled creatinine this is a nephritic picture, possibly lupus nephritis given the joint pains. She needs urgent nephrology referral, serologies, complement levels and likely biopsy.",
+   "distractors": {
+    "B": "Bladder bleeding produces normally shaped red cells without casts or heavy protein.",
+    "C": "Stones cause pain and isomorphic red cells, not casts or heavy proteinuria.",
+    "D": "Urethral bleeding does not form casts, which are molded in renal tubules.",
+    "E": "Cyst bleeding causes flank pain and normal red cell shapes."
+   },
+   "pearl": "Red cell casts mean glomerulonephritis until proved otherwise.",
+   "highYield": [
+    "Dysmorphic cells and red cell casts indicate glomerular bleeding.",
+    "Nephritic: hematuria, hypertension, reduced GFR, some proteinuria.",
+    "Low complement: lupus, postinfectious, membranoproliferative disease.",
+    "Rising creatinine with active sediment needs same-week or same-day specialist care."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Casts are molds of tubules",
+    "meaning": "Only blood that passed through the tubule can be molded into a red cell cast."
+   }
+  },
+  "refs": [
+   "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "pn-renal-012",
+  "step": "pn",
+  "system": "renal",
+  "discipline": "prevention",
+  "exams": [
+   "pa",
+   "np"
+  ],
+  "topic": "Statin therapy in chronic kidney disease",
+  "difficulty": 2,
+  "tags": [
+   "ckd",
+   "statin",
+   "cardiovascular"
+  ],
+  "stem": "A 58-year-old woman with hypertension and stage G3b chronic kidney disease comes for a preventive visit. She does not have diabetes or known cardiovascular disease. She takes losartan.\n\nBlood pressure is 122/74 mm Hg. Estimated glomerular filtration rate is 42 mL/min/1.73 m2 and LDL cholesterol is 108 mg/dL (2.8 mmol/L).",
+  "lead": "Which of the following is the most appropriate recommendation to lower her cardiovascular risk?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Start fenofibrate"
+   },
+   {
+    "id": "B",
+    "text": "Start low-dose aspirin"
+   },
+   {
+    "id": "C",
+    "text": "Start omega-3 capsules"
+   },
+   {
+    "id": "D",
+    "text": "Delay therapy until LDL exceeds 190 mg/dL"
+   },
+   {
+    "id": "E",
+    "text": "Start a moderate-intensity statin"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Apply statin therapy to non-dialysis chronic kidney disease.",
+   "correct": "KDIGO (2024) recommends a statin, or statin with ezetimibe, for adults aged 50 or older with eGFR below 60 who are not on dialysis, regardless of a particular LDL value, because cardiovascular disease is the leading threat to these patients.",
+   "distractors": {
+    "A": "Fibrates raise creatinine and do not reduce events in this setting.",
+    "B": "Aspirin for primary prevention is not routine and bleeding risk is higher with kidney disease.",
+    "C": "Over-the-counter fish oil has not been shown to lower events here.",
+    "D": "Kidney disease itself raises risk enough to treat at much lower LDL values."
+   },
+   "pearl": "Age 50 plus reduced GFR: statin.",
+   "highYield": [
+    "Most people with kidney disease die of cardiovascular causes before kidney failure.",
+    "Age 50+ with eGFR under 60: statin or statin plus ezetimibe.",
+    "Do not newly start a statin only because dialysis has begun.",
+    "Also address blood pressure, smoking, albuminuria and SGLT2 inhibitor eligibility."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "50 and under 60",
+    "meaning": "Age 50 or more with eGFR under 60 earns a statin."
+   }
+  },
+  "refs": [
+   "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease"
+  ],
+  "status": "draft-ai"
+ }
+]

@@ -1,0 +1,256 @@
+{
+ "system": "pro",
+ "overview": "Ethics, statistics, safety and palliative care are spread through internal medicine exams and reward a method more than memory. For ethics, settle capacity and then whose wishes count. For statistics, rebuild the two-by-two table, convert to absolute risk and hunt for the bias built into the design. For safety, choose the system fix over blame. For palliative care, know opioid conversion and breakthrough dosing, drug choice in kidney failure, and symptom drugs that are dangerous in particular patients.",
+ "focus": {
+  "im": [
+   "Decision-making: capacity assessment, advance directives, surrogate standards, withholding versus withdrawing, death by neurologic criteria, donation after circulatory death and requests the team judges inappropriate.",
+   "Evidence appraisal: absolute and relative effects, likelihood ratios, confidence intervals, non-inferiority, survival curves, common biases (lead-time, length, immortal time, confounding by indication) and why subgroup findings mislead.",
+   "Safety and quality: disclosure, just culture, root cause analysis, the hierarchy of corrective actions, outcome, process and balancing measures, handoffs, diagnostic error and support for staff after harm.",
+   "Palliative care: early referral alongside disease treatment, hospice eligibility, opioid titration and rotation, renal failure, dyspnea, nausea by mechanism, bowel obstruction, delirium, device deactivation and prognosis talks.",
+   "Prevention: apply current USPSTF advice and recognise when limited life expectancy means a screening test or a preventive drug should stop."
+  ]
+ },
+ "mustKnow": [
+  "Capacity is decision-specific and can fluctuate. It needs a stable choice, understanding, appreciation and reasoning. A psychiatric or dementia diagnosis alone does not remove it.",
+  "Surrogates use substituted judgment (what the patient would have chosen) first, and best interest only when wishes and values are unknown. The order of surrogates without a named proxy varies by state.",
+  "Withholding and withdrawing life-sustaining treatment are ethically and legally equivalent. A capable patient may refuse or stop any therapy, including ventilation, dialysis, feeding, pacing or a defibrillator.",
+  "Double effect: drugs titrated to relieve distress are acceptable even if they might shorten life, when the intent is relief and the dose is proportionate to symptoms.",
+  "Hospice under Medicare: a physician certifies a prognosis of 6 months or less if the disease runs its usual course. Palliative care has no prognosis requirement and can accompany curative treatment.",
+  "Breakthrough opioid dose: about 10-20% of the total 24-hour dose as an immediate-release drug. If several doses are needed daily, add them into the scheduled dose.",
+  "Opioid rotation: convert through oral morphine equivalents, then reduce the new dose by about 25-50% for incomplete cross-tolerance. Methadone conversion needs expert dosing and QT monitoring.",
+  "Kidney failure: avoid morphine, codeine, meperidine and tramadol because of accumulating metabolites; fentanyl, methadone and buprenorphine are safer. Myoclonus and delirium signal neurotoxicity.",
+  "Start a bowel regimen (stimulant with or without osmotic) with every scheduled opioid; tolerance to constipation does not develop.",
+  "Dyspnea at the end of life: treat causes; low-dose opioids are first line for refractory breathlessness. Oxygen does not relieve dyspnea without hypoxemia; a fan to the face may help.",
+  "Nausea by mechanism: avoid haloperidol, metoclopramide and prochlorperazine in Parkinson disease; avoid metoclopramide in complete bowel obstruction.",
+  "Advanced dementia with eating problems: offer careful hand feeding. Feeding tubes do not prolong life, prevent aspiration or heal pressure injuries.",
+  "Likelihood ratios: LR+ = sensitivity/(1 - specificity); LR- = (1 - sensitivity)/specificity. Post-test odds = pretest odds x LR. Above 10 or below 0.1 shifts probability greatly.",
+  "NNT = 1/absolute risk reduction over a stated period. Sample size rises with the inverse square of the difference to be detected: half the difference needs about four times the patients.",
+  "Intention-to-treat preserves randomization. In non-inferiority trials crossover and poor adherence bias toward similarity, so per-protocol results should agree.",
+  "Immortal time bias: exposed patients must survive until exposure begins. Lead-time bias: earlier diagnosis lengthens measured survival without delaying death. Length bias: screening finds slower tumors.",
+  "With competing risks, such as death in the elderly, treating the competing event as censoring overstates cumulative incidence; use a cumulative incidence function.",
+  "Disclose harmful errors promptly: facts known, apology, what will be done, follow-up. A root cause analysis looks for system causes; just culture coaches at-risk behavior and disciplines reckless behavior.",
+  "Strongest corrective actions are forcing functions and removing hazards; middle are standardization and checklists; weakest are training, warnings and new policies.",
+  "Death by neurologic criteria is death: coma, absent brainstem reflexes, apnea, known irreversible cause, no confounders. Notify the organ procurement organization; the transplant team takes no part in declaring death."
+ ],
+ "mnemonics": [
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "SPIKES",
+   "meaning": [
+    "Setting",
+    "Perception",
+    "Invitation",
+    "Knowledge",
+    "Emotions",
+    "Strategy and summary"
+   ],
+   "note": "A sequence for breaking serious news."
+  },
+  {
+   "type": "contrast",
+   "source": "original",
+   "text": "Lead time versus length",
+   "meaning": "Lead-time bias moves the diagnosis earlier; length bias picks up the slower disease. Only mortality in a randomized trial settles either."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "Half the effect, four times the people",
+   "meaning": "Sample size changes with the square of the effect size, so chasing a difference half as large needs about four times as many patients."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Kidneys down, morphine out",
+   "meaning": "Morphine metabolites build up in kidney failure, causing sedation, myoclonus and delirium."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Push, mush, move",
+   "meaning": "Every opioid prescription needs a bowel plan: a stimulant to push, an osmotic to soften, and activity when possible."
+  },
+  {
+   "type": "image",
+   "source": "original",
+   "text": "The surrogate speaks in the patient's voice",
+   "meaning": "Picture the family member holding the patient's own microphone: they report what the patient would say, not what they want."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "Remove, standardize, remind",
+   "meaning": "Rank safety fixes: removing the hazard beats standardizing the step, which beats reminding people to be careful."
+  }
+ ],
+ "tools": [
+  {
+   "kind": "table",
+   "title": "Biases that change an answer",
+   "headers": [
+    "Bias",
+    "What happens",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Selection",
+     "Groups differ from the start",
+     "Randomize"
+    ],
+    [
+     "Confounding by indication",
+     "Sicker patients get the drug",
+     "Randomize or adjust for severity"
+    ],
+    [
+     "Immortal time",
+     "Exposed group must survive to be exposed",
+     "Time-varying exposure or landmark analysis"
+    ],
+    [
+     "Lead time",
+     "Earlier diagnosis, same death date",
+     "Compare mortality, not survival after diagnosis"
+    ],
+    [
+     "Length",
+     "Screening catches indolent disease",
+     "Randomized screening trial"
+    ],
+    [
+     "Recall",
+     "Cases remember exposures better",
+     "Use records made before the outcome"
+    ],
+    [
+     "Verification",
+     "Only positives get the reference test",
+     "Apply reference test to all"
+    ],
+    [
+     "Attrition",
+     "Uneven dropout",
+     "Intention-to-treat, track losses"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Symptom drugs near the end of life",
+   "headers": [
+    "Symptom",
+    "First choice",
+    "Avoid or watch"
+   ],
+   "rows": [
+    [
+     "Pain",
+     "Opioid, scheduled plus breakthrough",
+     "Morphine in kidney failure"
+    ],
+    [
+     "Dyspnea",
+     "Low-dose opioid, fan",
+     "Oxygen if not hypoxemic adds little"
+    ],
+    [
+     "Delirium",
+     "Treat causes; low-dose antipsychotic if distressing",
+     "Benzodiazepines alone can worsen it"
+    ],
+    [
+     "Secretions",
+     "Repositioning; glycopyrrolate",
+     "Deep suction"
+    ],
+    [
+     "Obstruction",
+     "Antiemetic, octreotide, dexamethasone, gastric decompression if needed",
+     "Metoclopramide if complete"
+    ],
+    [
+     "Constipation from opioids",
+     "Senna, polyethylene glycol; methylnaltrexone if refractory",
+     "Methylnaltrexone in obstruction"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Quality measures and methods",
+   "headers": [
+    "Term",
+    "Meaning",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Outcome measure",
+     "Effect on patients",
+     "Infection rate"
+    ],
+    [
+     "Process measure",
+     "Whether the step was done",
+     "Share with daily catheter review"
+    ],
+    [
+     "Balancing measure",
+     "Harm elsewhere from the change",
+     "Readmissions after faster discharge"
+    ],
+    [
+     "Root cause analysis",
+     "After an event, find system causes",
+     "Wrong-drug death"
+    ],
+    [
+     "Failure mode analysis",
+     "Before a process, predict failures",
+     "New infusion pumps"
+    ],
+    [
+     "Control chart",
+     "Separates common from special variation",
+     "Run of points on one side of the mean"
+    ]
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Who decides for a patient",
+   "steps": [
+    "Ask whether the patient has capacity for this decision; if yes, the patient decides.",
+    "Treat reversible causes and use communication aids or an interpreter before concluding capacity is absent.",
+    "Follow a valid advance directive or portable medical order that fits the situation.",
+    "Turn to the named health care proxy, then the surrogate order set by state law.",
+    "Guide the surrogate to substituted judgment, then best interest if wishes are unknown.",
+    "If conflict persists, hold a family meeting, then involve ethics consultation and, rarely, the court."
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Appraising a treatment claim",
+   "steps": [
+    "Name the design, the population and the comparator, including its dose.",
+    "Check randomization, concealment, blinding and follow-up.",
+    "Find the prespecified primary outcome; treat secondary and subgroup findings as hypotheses.",
+    "Turn percentages into absolute risk reduction, NNT and NNH over a time period.",
+    "Read the confidence interval for both significance and clinical size.",
+    "Ask whether your patient would have been eligible."
+   ]
+  }
+ ],
+ "traps": [
+  "Asking for a psychiatry consult before assessing capacity. Any treating clinician can assess it; consult for hard or disputed cases.",
+  "Letting a relative override a capable patient or a clear advance directive.",
+  "Withholding opioids from a dying patient in distress for fear of hastening death, or giving a fixed large dose unrelated to symptoms.",
+  "Reading a p value as the chance that the null hypothesis is true, or a non-significant result as proof of no effect.",
+  "Multiplying pretest probability directly by a likelihood ratio. Convert to odds, multiply, then convert back.",
+  "Choosing retraining or a warning memo when the hazard could be removed or a forcing function built in.",
+  "Waiting for the investigation to finish before telling the patient anything about a harmful event.",
+  "Referring to palliative care only when treatment has stopped. Offer it early for serious illness with symptoms or hard decisions."
+ ]
+}

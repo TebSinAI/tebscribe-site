@@ -1,0 +1,299 @@
+{
+ "system": "cardio",
+ "overview": "Questions here ask you to recognise a pattern (chest pain, murmur, rhythm strip, swollen leg), pick the first test or first drug, and know who cannot wait. Learn the outpatient numbers for blood pressure and lipids, the handful of murmurs, the common rhythms and the emergencies that need aspirin, a shock or an ambulance. Then practise saying what you would tell the patient and when you would refer.",
+ "focus": {
+  "pa": [
+   "Acute presentations: chest pain, ST elevation patterns, unstable rhythms, dissection, tamponade and ruptured aneurysm, with the first action in each.",
+   "Classic associations: murmur and manoeuvre, endocarditis organisms, rheumatic fever, congenital defects in children.",
+   "ECG reading: atrial fibrillation and flutter, SVT, ventricular tachycardia, heart blocks, preexcitation, pericarditis and electrolyte changes."
+  ],
+  "np": [
+   "Primary care management across the life span: hypertension, lipids, stable coronary disease, heart failure follow-up and atrial fibrillation stroke prevention.",
+   "Screening and prevention: blood pressure confirmation, statin decisions, aneurysm ultrasound, aspirin use and sports preparticipation history.",
+   "When to manage in the office and when to refer or call emergency services; drug side effects, monitoring and patient education."
+  ]
+ },
+ "mustKnow": [
+  "Blood pressure (ACC/AHA 2025): normal under 120/80, elevated 120-129 and under 80, stage 1 130-139 or 80-89, stage 2 at least 140 or 90. Confirm with home or ambulatory readings.",
+  "Start drug therapy at 130/80 or higher with cardiovascular disease, diabetes, chronic kidney disease or 10-year PREVENT risk 7.5% or more; otherwise at 140/90, or at 130/80 if still raised after 3-6 months of lifestyle change (ACC/AHA 2025). Goal under 130/80.",
+  "First-line antihypertensives: thiazide-type diuretic, dihydropyridine calcium channel blocker, ACE inhibitor or ARB. Stage 2: start two, ideally in one pill. Never combine an ACE inhibitor with an ARB.",
+  "Albuminuria or CKD: use an ACE inhibitor or ARB. Pregnancy: labetalol, nifedipine or methyldopa; ACE inhibitors and ARBs are contraindicated.",
+  "Severe hypertension (above 180/120) without new organ damage: restart or adjust oral drugs and follow up soon. With encephalopathy, chest pain, kidney injury or papilledema: emergency department for IV therapy.",
+  "Statin (ACC/AHA 2026): LDL 190 or more, clinical ASCVD, or age 40-75 with diabetes, CKD stage 3 or higher or HIV. Otherwise use the PREVENT risk estimate: 5% or more over 10 years favours a statin, 3 to under 5% makes it reasonable.",
+  "Suspected acute coronary syndrome in the office: call emergency services, chew aspirin 162-325 mg, obtain an ECG, give nitroglycerin unless hypotensive or a PDE5 inhibitor was taken recently. Do not wait for a troponin.",
+  "STEMI: ST elevation in two contiguous leads. Primary PCI within 90 minutes (120 if transferred); if that is impossible, fibrinolysis within 30 minutes of arrival. II, III, aVF = inferior; V1-V4 = anteroseptal or anterior; I, aVL, V5-V6 = lateral.",
+  "Heart failure with EF 40% or less: ARNI (or ACE inhibitor or ARB), evidence-based beta-blocker, mineralocorticoid antagonist and SGLT2 inhibitor. Loop diuretic for congestion. Avoid NSAIDs, verapamil, diltiazem and pioglitazone.",
+  "Atrial fibrillation: anticoagulate for CHA2DS2-VASc 2 or more in men, 3 or more in women; consider at 1 and 2. A DOAC is preferred; warfarin for mechanical valves and moderate or severe mitral stenosis. Aspirin is not a substitute.",
+  "Unstable tachycardia: synchronized cardioversion. Stable narrow regular SVT: vagal manoeuvres, then adenosine 6 mg, then 12 mg. Pulseless VT or ventricular fibrillation: defibrillate.",
+  "Symptomatic bradycardia: atropine 1 mg IV, repeat every 3-5 minutes (maximum 3 mg), then pacing or a dopamine or epinephrine infusion. Mobitz II and complete block need a pacemaker.",
+  "Severe aortic stenosis: syncope, angina or heart failure mean valve replacement. Murmur is systolic, right upper sternal border, radiating to the carotids, with a weak late pulse.",
+  "Any diastolic murmur, a murmur of grade 3 or louder, or a murmur with symptoms needs echocardiography.",
+  "Endocarditis prophylaxis (AHA 2021) only for high-risk hearts (prosthetic valve, prior endocarditis, certain congenital disease, transplant valve disease) before gum work: amoxicillin 2 g once, 30-60 minutes before.",
+  "Deep vein thrombosis: low clinical probability, check D-dimer; likely, do compression ultrasound. Proximal DVT: anticoagulate at least 3 months.",
+  "Abdominal aortic aneurysm: one-time ultrasound for men 65-75 who have ever smoked (USPSTF 2019). Repair usually at 5.5 cm in men, 5.0 cm in women, or with symptoms or rapid growth.",
+  "Peripheral artery disease: ankle-brachial index 0.90 or less is diagnostic; above 1.40 is noncompressible. Treat with exercise, stopping smoking, statin and antiplatelet therapy.",
+  "Acute limb ischemia (pain, pallor, pulselessness, paresthesia, paralysis, cold): heparin and immediate vascular referral.",
+  "Acute pericarditis: sharp pain eased by leaning forward, friction rub, diffuse ST elevation with PR depression. Treat with an NSAID plus 3 months of colchicine."
+ ],
+ "mnemonics": [
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "CHADS",
+   "meaning": [
+    "Congestive heart failure",
+    "Hypertension",
+    "Age 75 or older (2 points)",
+    "Diabetes",
+    "Stroke or TIA (2 points)"
+   ],
+   "note": "Core of CHA2DS2-VASc; add vascular disease, age 65-74 and female sex, 1 point each."
+  },
+  {
+   "type": "acronym",
+   "source": "original",
+   "text": "SAD",
+   "meaning": [
+    "Syncope",
+    "Angina",
+    "Dyspnea from heart failure"
+   ],
+   "note": "Symptoms of severe aortic stenosis that call for valve replacement."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "A rumble gets no rest: every diastolic murmur gets an echo",
+   "meaning": "Diastolic murmurs are never called innocent. A soft systolic murmur that changes with position in a well child can be; a diastolic one cannot."
+  },
+  {
+   "type": "contrast",
+   "source": "original",
+   "text": "Standing shrinks most murmurs but feeds the thick septum",
+   "meaning": "Less venous return (standing, Valsalva) softens most murmurs, but makes the murmur of hypertrophic cardiomyopathy louder and moves the mitral prolapse click earlier."
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "JONES",
+   "meaning": [
+    "Joints: migratory arthritis",
+    "O, the heart: carditis",
+    "Nodules, subcutaneous",
+    "Erythema marginatum",
+    "Sydenham chorea"
+   ],
+   "note": "Major criteria for acute rheumatic fever; also needs evidence of recent streptococcal infection."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Longer, longer, drop: then you have a Wenckebach",
+   "meaning": "In Mobitz I the PR interval lengthens before a dropped beat and is usually benign. In Mobitz II the PR stays fixed and a beat drops without warning: pacemaker."
+  },
+  {
+   "type": "image",
+   "source": "original",
+   "text": "Four pillars holding up a weak ventricle",
+   "meaning": "Picture four columns: renin-angiotensin blocker (ARNI best), beta-blocker, mineralocorticoid antagonist, SGLT2 inhibitor. A diuretic is the mop for the water, not a pillar."
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "PAINS",
+   "meaning": [
+    "Pallor and Perishing cold",
+    "Absent pulses",
+    "Intense pain",
+    "Numbness",
+    "Stillness (paralysis)"
+   ],
+   "note": "Acute limb ischemia; numbness and weakness mean the limb is threatened."
+  }
+ ],
+ "tools": [
+  {
+   "kind": "table",
+   "title": "Common murmurs",
+   "headers": [
+    "Lesion",
+    "Timing and place",
+    "Discriminator"
+   ],
+   "rows": [
+    [
+     "Aortic stenosis",
+     "Systolic ejection, right upper sternal border",
+     "Radiates to carotids, slow weak pulse"
+    ],
+    [
+     "Hypertrophic cardiomyopathy",
+     "Systolic ejection, left sternal border",
+     "Louder with Valsalva and standing, softer with squatting"
+    ],
+    [
+     "Mitral regurgitation",
+     "Holosystolic, apex",
+     "Radiates to axilla"
+    ],
+    [
+     "Mitral valve prolapse",
+     "Mid-systolic click then late systolic murmur",
+     "Click earlier on standing"
+    ],
+    [
+     "Aortic regurgitation",
+     "Early diastolic decrescendo, left sternal border",
+     "Wide pulse pressure; best leaning forward"
+    ],
+    [
+     "Mitral stenosis",
+     "Diastolic rumble with opening snap, apex",
+     "Rheumatic heart disease, atrial fibrillation"
+    ],
+    [
+     "Ventricular septal defect",
+     "Harsh holosystolic, left lower sternal border",
+     "Small defects are loud"
+    ],
+    [
+     "Atrial septal defect",
+     "Systolic flow murmur, left upper sternal border",
+     "Wide fixed splitting of S2"
+    ],
+    [
+     "Patent ductus arteriosus",
+     "Continuous machine-like, left infraclavicular",
+     "Bounding pulses"
+    ],
+    [
+     "Innocent (Still) murmur",
+     "Soft musical systolic, left lower sternal border",
+     "Softer standing; normal S2; well child"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Antihypertensive drugs",
+   "headers": [
+    "Class",
+    "Good choice for",
+    "Watch for or avoid"
+   ],
+   "rows": [
+    [
+     "ACE inhibitor",
+     "Diabetes with albuminuria, CKD, HFrEF, after MI",
+     "Cough, angioedema, high potassium; never in pregnancy"
+    ],
+    [
+     "ARB",
+     "Same, when ACE cough occurs",
+     "High potassium, creatinine rise; never in pregnancy"
+    ],
+    [
+     "Amlodipine",
+     "Most adults, older adults, Black adults",
+     "Ankle edema, flushing"
+    ],
+    [
+     "Thiazide-type (chlorthalidone)",
+     "Most adults, osteoporosis",
+     "Low sodium and potassium, gout, high glucose"
+    ],
+    [
+     "Beta-blocker",
+     "Coronary disease, HFrEF, rate control",
+     "Not first-line for uncomplicated hypertension; bradycardia"
+    ],
+    [
+     "Spironolactone",
+     "Resistant hypertension, HFrEF",
+     "High potassium, gynecomastia"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Rhythm strips at a glance",
+   "headers": [
+    "Rhythm",
+    "ECG clue",
+    "First move"
+   ],
+   "rows": [
+    [
+     "Atrial fibrillation",
+     "No P waves, irregularly irregular",
+     "Rate control, assess stroke risk"
+    ],
+    [
+     "Atrial flutter",
+     "Sawtooth waves, often rate 150",
+     "Rate control or cardioversion; anticoagulate as for AF"
+    ],
+    [
+     "SVT (AV nodal reentry)",
+     "Regular narrow, 150-250, hidden P",
+     "Vagal manoeuvre, adenosine"
+    ],
+    [
+     "Ventricular tachycardia",
+     "Regular wide complex",
+     "Unstable: cardiovert; no pulse: defibrillate"
+    ],
+    [
+     "Torsades de pointes",
+     "Twisting axis, long QT",
+     "Magnesium; defibrillate if pulseless"
+    ],
+    [
+     "Preexcitation",
+     "Short PR, delta wave",
+     "Refer; no AV node blockers if in AF"
+    ],
+    [
+     "Third-degree block",
+     "P and QRS unrelated",
+     "Pace; pacemaker"
+    ]
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Chest pain in the outpatient setting",
+   "steps": [
+    "Check appearance and vital signs; unstable patients go by ambulance at once.",
+    "Obtain an ECG within 10 minutes.",
+    "Possible acute coronary syndrome (pain at rest, new or worsening, ECG change): call emergency services and give aspirin.",
+    "Consider other killers: dissection, pulmonary embolism, tension pneumothorax, tamponade.",
+    "Stable exertional pattern: estimate risk, then arrange stress testing or coronary CT angiography.",
+    "Treat risk factors and give clear return precautions."
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "New elevated blood pressure reading",
+   "steps": [
+    "Repeat correctly: seated 5 minutes, arm supported, right cuff size, two readings.",
+    "Confirm with home or ambulatory monitoring.",
+    "Check creatinine, potassium, sodium, glucose or A1c, lipids, urinalysis, urine albumin to creatinine ratio, TSH and ECG.",
+    "Start lifestyle change: weight, less salt, more potassium from food, exercise, limit alcohol.",
+    "Start drugs by threshold and risk; recheck in about 1 month until at goal.",
+    "Still high on three drugs including a diuretic: check adherence, interfering drugs and secondary causes, then refer or add spironolactone."
+   ]
+  }
+ ],
+ "traps": [
+  "Treating a single office reading as hypertension. Confirm out of the office unless the pressure is very high or there is organ damage.",
+  "Giving rapid-acting nifedipine or clonidine doses for high pressure without symptoms. Fast falls can cause stroke.",
+  "Waiting for troponin results before sending a patient with possible acute coronary syndrome to hospital.",
+  "Using aspirin in place of anticoagulation for atrial fibrillation with stroke risk factors.",
+  "Giving adenosine, diltiazem or digoxin for an irregular wide tachycardia with preexcitation: it can cause ventricular fibrillation.",
+  "Giving nitroglycerin after a PDE5 inhibitor, or to a hypotensive patient with right ventricular infarction.",
+  "Starting aspirin for primary prevention at age 60 or older (USPSTF 2022 advises against starting it).",
+  "Ordering antibiotic prophylaxis for mitral prolapse, innocent murmurs or coronary stents: these do not need it.",
+  "Applying compression to a venous ulcer before checking the arterial supply with an ankle-brachial index."
+ ]
+}

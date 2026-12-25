@@ -1,0 +1,303 @@
+{
+ "system": "id",
+ "overview": "Board-level infectious disease rewards the second step: which drug to switch to once the organism is known, how long to treat, when to get imaging or surgery, and what not to treat. Organize by host (normal, HIV with a CD4 count, neutropenic, transplant, asplenic, traveller) because the host decides the organisms. Then drill endocarditis, S. aureus bacteremia, opportunistic thresholds, antifungal choices, drug toxicities and interactions, and short-course stewardship.",
+ "focus": {
+  "im": [
+   "Inpatient syndromes: sepsis, bacteremia, endocarditis, meningitis, osteomyelitis, with source control and duration.",
+   "Immunocompromised hosts: HIV thresholds and ART timing, neutropenia, solid organ transplant, biologics and asplenia.",
+   "Stewardship: de-escalation, oral step-down, short courses, not treating colonization, and drug interactions and toxicity."
+  ]
+ },
+ "mustKnow": [
+  "S. aureus in one blood culture is never a contaminant: ID consult, remove the source, repeat cultures until clear, echocardiogram. At least 14 days IV if uncomplicated, 4-6 weeks if complicated.",
+  "MSSA: cefazolin or nafcillin, never vancomycin by choice. MRSA: vancomycin (AUC 400-600) or daptomycin. Daptomycin is inactivated in the lung; follow CK.",
+  "Endocarditis surgery: heart failure from valve damage, abscess or new heart block, fungal or resistant organisms, persistent bacteremia, recurrent emboli with large vegetation.",
+  "E. faecalis endocarditis: ampicillin plus ceftriaxone for 6 weeks. Viridans, penicillin susceptible, native valve: penicillin G or ceftriaxone 4 weeks. S. gallolyticus: colonoscopy.",
+  "Dental prophylaxis only for prosthetic material, prior endocarditis, certain congenital disease or transplant valvulopathy: amoxicillin 2 g; if anaphylaxis, azithromycin or doxycycline, not clindamycin (AHA 2021).",
+  "Culture-negative endocarditis: prior antibiotics first; then Coxiella, Bartonella, Brucella, Tropheryma whipplei (serology and molecular testing).",
+  "HIV prophylaxis: CD4 below 200, TMP-SMX for Pneumocystis; below 100 with Toxoplasma IgG, TMP-SMX double strength. No primary MAC prophylaxis if ART starts promptly.",
+  "Pneumocystis: TMP-SMX 21 days; add prednisone if PaO2 below 70 mm Hg or A-a gradient 35 or more.",
+  "ART starts as soon as possible. With TB outside the CNS, within 2 weeks. With cryptococcal meningitis, wait about 4-6 weeks. Cryptococcus: liposomal amphotericin plus flucytosine and serial lumbar punctures for high pressure.",
+  "Check HLA-B*5701 before abacavir and HBsAg before any regimen: with hepatitis B use tenofovir plus emtricitabine or lamivudine. Avoid DTG/3TC in that case.",
+  "Candidemia: echinocandin, remove catheter, eye exam, 14 days past clearance. Aspergillosis: voriconazole or isavuconazole. Mucormycosis: liposomal amphotericin plus debridement.",
+  "Histoplasma and Blastomyces: itraconazole if mild to moderate, liposomal amphotericin if severe or CNS. Coccidioides: fluconazole or itraconazole; lifelong azole for meningitis.",
+  "Neutropenic fever (ANC below 500): cultures then antipseudomonal beta-lactam within 1 hour. Add vancomycin only for line, skin or lung infection, instability or MRSA risk; add mold coverage if fever persists 4-7 days.",
+  "Transplant timeline: first month, hospital and surgical infections; months 1-6, opportunists (CMV, Pneumocystis, BK, Aspergillus, Nocardia); later, community infections.",
+  "CMV risk is highest with donor positive, recipient negative. Diagnose by plasma PCR. Valganciclovir causes leukopenia; resistance calls for foscarnet or maribavir.",
+  "C. difficile (IDSA/SHEA 2021): fidaxomicin preferred for an initial episode, vancomycin acceptable. Fulminant: vancomycin 500 mg four times daily plus IV metronidazole. Do not test formed stool or test of cure.",
+  "Short courses: non-severe CAP stable, 3-5 days; cellulitis 5 days; complicated UTI and uncomplicated gram-negative bacteremia about 7 days (IDSA 2025 for complicated UTI).",
+  "ESBL bacteremia: carbapenem (IDSA 2026). AmpC risk organisms (Enterobacter cloacae): cefepime. Nitrofurantoin and oral fosfomycin only for cystitis. Do not treat asymptomatic bacteriuria except in pregnancy or before urologic procedures with mucosal trauma.",
+  "Latent TB: 3 months weekly isoniazid-rifapentine, 4 months rifampin, or 3 months isoniazid-rifampin preferred (CDC/NTCA 2020). Exclude active disease first; check rifamycin interactions.",
+  "Bacterial meningitis: dexamethasone with or before the first antibiotic; ceftriaxone plus vancomycin, add ampicillin if over 50 or immunocompromised. CT first only for immunocompromise, seizure, focal deficit, papilledema or low consciousness.",
+  "Fever after travel: smear for malaria first, repeat if negative. Severe falciparum: IV artesunate. Vivax and ovale need primaquine or tafenoquine after a G6PD test. Typhoid from Pakistan may be extensively resistant: azithromycin or carbapenem.",
+  "Before rituximab or other strong immunosuppression screen hepatitis B (including core antibody) and latent TB; treat Strongyloides risk with ivermectin before steroids."
+ ],
+ "mnemonics": [
+  {
+   "type": "acronym",
+   "source": "original",
+   "text": "HARPE",
+   "meaning": [
+    "Heart failure from valve destruction",
+    "Abscess or new heart block",
+    "Resistant or fungal organism",
+    "Persistent bacteremia despite therapy",
+    "Emboli that recur with a large vegetation"
+   ]
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "HACEK",
+   "meaning": [
+    "Haemophilus species",
+    "Aggregatibacter species",
+    "Cardiobacterium hominis",
+    "Eikenella corrodens",
+    "Kingella kingae"
+   ]
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "SPACE",
+   "meaning": [
+    "Serratia",
+    "Pseudomonas",
+    "Acinetobacter",
+    "Citrobacter",
+    "Enterobacter"
+   ],
+   "note": "Older memory aid for organisms with chromosomal resistance. For clinically important inducible AmpC, think Enterobacter cloacae complex, Klebsiella aerogenes and Citrobacter freundii (IDSA)."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "TB soon, crypto later",
+   "meaning": "Start ART early with tuberculosis and delay it with cryptococcal meningitis."
+  },
+  {
+   "type": "contrast",
+   "source": "original",
+   "text": "Mucor is wide and ribbony, Aspergillus is narrow and forked",
+   "meaning": "Few septa and wide angles versus regular septa and acute angles under the microscope."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "200, 100, and go",
+   "meaning": "CD4 below 200 covers Pneumocystis, below 100 covers Toxoplasma, and ART starts without delay."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Inhibitors intoxicate, inducers invite rejection",
+   "meaning": "Azoles and clarithromycin raise calcineurin inhibitor levels; rifampin lowers them."
+  },
+  {
+   "type": "acronym",
+   "source": "original",
+   "text": "PIES",
+   "meaning": [
+    "Pull the central line",
+    "Initiate an echinocandin",
+    "Eye examination with dilation",
+    "Serial blood cultures until clear"
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "kind": "table",
+   "title": "Endocarditis: organism to therapy",
+   "headers": [
+    "Organism",
+    "Preferred therapy",
+    "Remember"
+   ],
+   "rows": [
+    [
+     "MSSA, native",
+     "Cefazolin or nafcillin, about 6 weeks",
+     "No gentamicin"
+    ],
+    [
+     "MRSA, native",
+     "Vancomycin or daptomycin",
+     "Clearance cultures"
+    ],
+    [
+     "Staph, prosthetic",
+     "Base drug + rifampin + gentamicin",
+     "Add rifampin once blood cultures clear"
+    ],
+    [
+     "Viridans, susceptible",
+     "Penicillin G or ceftriaxone, 4 weeks",
+     "Dental source"
+    ],
+    [
+     "E. faecalis",
+     "Ampicillin + ceftriaxone, 6 weeks",
+     "Spares kidneys"
+    ],
+    [
+     "HACEK",
+     "Ceftriaxone, 4 weeks native",
+     "No longer usually culture negative"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Antimicrobial toxicities",
+   "headers": [
+    "Drug",
+    "Watch for"
+   ],
+   "rows": [
+    [
+     "Vancomycin",
+     "Kidney injury, infusion reaction"
+    ],
+    [
+     "Daptomycin",
+     "Myopathy, eosinophilic pneumonia"
+    ],
+    [
+     "Linezolid",
+     "Cytopenias, neuropathy, serotonin syndrome"
+    ],
+    [
+     "TMP-SMX",
+     "Hyperkalemia, creatinine rise, rash, marrow"
+    ],
+    [
+     "Fluoroquinolones",
+     "Tendon, aorta, neuropathy, QT, delirium"
+    ],
+    [
+     "Cefepime",
+     "Neurotoxicity in kidney failure"
+    ],
+    [
+     "Voriconazole",
+     "Vision, liver, QT, periostitis"
+    ],
+    [
+     "Amphotericin B",
+     "Kidney injury, low potassium and magnesium"
+    ],
+    [
+     "Aminoglycosides",
+     "Kidney and ear toxicity"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "HIV opportunistic infections",
+   "headers": [
+    "Infection",
+    "CD4 usually",
+    "Clue",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "Pneumocystis",
+     "<200",
+     "Diffuse ground glass, high beta-glucan",
+     "TMP-SMX +/- steroids"
+    ],
+    [
+     "Toxoplasma",
+     "<100",
+     "Multiple ring lesions",
+     "Pyrimethamine-sulfadiazine-leucovorin"
+    ],
+    [
+     "Cryptococcus",
+     "<100",
+     "Headache, high pressure, antigen",
+     "Amphotericin + flucytosine"
+    ],
+    [
+     "PML",
+     "<200",
+     "Nonenhancing white matter lesions",
+     "ART"
+    ],
+    [
+     "CMV retinitis",
+     "<50",
+     "Floaters, hemorrhage",
+     "Ganciclovir or valganciclovir"
+    ],
+    [
+     "MAC",
+     "<50",
+     "Fever, wasting, anemia",
+     "Macrolide + ethambutol"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Travel fever by incubation",
+   "headers": [
+    "Onset after return",
+    "Think of"
+   ],
+   "rows": [
+    [
+     "Under 14 days",
+     "Malaria, dengue, chikungunya, Zika, rickettsia, typhoid, leptospirosis"
+    ],
+    [
+     "2 to 6 weeks",
+     "Malaria, typhoid, acute HIV, hepatitis A or E, acute schistosomiasis, amebic abscess"
+    ],
+    [
+     "Over 6 weeks",
+     "Vivax or ovale malaria, tuberculosis, hepatitis B, visceral leishmaniasis"
+    ]
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "S. aureus bacteremia",
+   "steps": [
+    "Treat at once: vancomycin until susceptibility, then cefazolin or nafcillin for MSSA.",
+    "Consult infectious disease and search for source and metastatic sites.",
+    "Remove infected catheters and drain collections.",
+    "Repeat blood cultures every 24-48 hours until negative.",
+    "Echocardiogram; use TEE with prosthetic material, device, persistence or unclear source.",
+    "Set duration: 14 days only if strictly uncomplicated, otherwise 4-6 weeks."
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Neutropenic fever",
+   "steps": [
+    "Confirm ANC below 500 or expected to fall, with temperature 38.3°C once or 38.0°C sustained.",
+    "Blood cultures from each lumen and a vein, then antipseudomonal beta-lactam within 1 hour.",
+    "Add vancomycin only for a specific indication; stop it if cultures do not support it.",
+    "Selected low-risk outpatients may take oral ciprofloxacin plus amoxicillin-clavulanate.",
+    "Fever after 4-7 days: CT chest and add mold-active antifungal."
+   ]
+  }
+ ],
+ "traps": [
+  "Calling S. aureus or Candida in blood a contaminant: both demand full evaluation and treatment.",
+  "Staying on vancomycin for MSSA because the patient is improving: switch to cefazolin or nafcillin.",
+  "Treating a positive urine culture or catheter urine without symptoms, especially in older adults.",
+  "Using daptomycin for pneumonia, or nitrofurantoin for pyelonephritis or bacteremia.",
+  "Using piperacillin-tazobactam for ESBL bacteremia because it is reported susceptible.",
+  "Giving rifamycins without checking anticoagulants, calcineurin inhibitors, hormonal contraception and antiretrovirals.",
+  "Delaying antibiotics or dexamethasone in meningitis to obtain CT or lumbar puncture: draw blood cultures and treat first.",
+  "Using voriconazole for mucormycosis or an echinocandin for Cryptococcus: neither works.",
+  "Ordering IgG and IgM serology to diagnose active CMV in an immunosuppressed host instead of viral load PCR.",
+  "Stopping at one negative malaria smear when suspicion remains: repeat over 48-72 hours."
+ ]
+}

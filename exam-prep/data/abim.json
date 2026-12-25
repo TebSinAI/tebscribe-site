@@ -1,0 +1,294 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "steps": [
+  {
+   "id": "abim",
+   "label": "ABIM"
+  }
+ ],
+ "exam": {
+  "abim": {
+   "label": "ABIM",
+   "blocks": 4,
+   "blockSize": 60,
+   "blockSeconds": 7200,
+   "breakSeconds": 6000,
+   "note": "From the American Board of Internal Medicine (ABIM), checked December 25, 2026: four 60-question sessions, with 100 minutes of break time (the two hours per session is our setting; ABIM's page gives the length of the whole day)."
+  }
+ },
+ "readiness": {
+  "minQuestions": 100
+ },
+ "files": [
+  {
+   "file": "cardio.json",
+   "count": 24,
+   "step": "abim",
+   "title": "Cardiovascular disease"
+  },
+  {
+   "file": "cardio-2.json",
+   "count": 45,
+   "step": "abim",
+   "title": "Cardiovascular disease: second set"
+  },
+  {
+   "file": "pulm.json",
+   "count": 20,
+   "step": "abim",
+   "title": "Pulmonary & critical care"
+  },
+  {
+   "file": "pulm-2.json",
+   "count": 31,
+   "step": "abim",
+   "title": "Pulmonary & critical care: second set"
+  },
+  {
+   "file": "gi.json",
+   "count": 20,
+   "step": "abim",
+   "title": "Gastroenterology & hepatology"
+  },
+  {
+   "file": "gi-2.json",
+   "count": 37,
+   "step": "abim",
+   "title": "Gastroenterology & hepatology: second set"
+  },
+  {
+   "file": "id.json",
+   "count": 20,
+   "step": "abim",
+   "title": "Infectious disease"
+  },
+  {
+   "file": "id-2.json",
+   "count": 25,
+   "step": "abim",
+   "title": "Infectious disease: second set"
+  },
+  {
+   "file": "endo.json",
+   "count": 20,
+   "step": "abim",
+   "title": "Endocrinology, diabetes & metabolism"
+  },
+  {
+   "file": "endo-2.json",
+   "count": 33,
+   "step": "abim",
+   "title": "Endocrinology, diabetes & metabolism: second set"
+  },
+  {
+   "file": "rheum.json",
+   "count": 20,
+   "step": "abim",
+   "title": "Rheumatology & orthopedics"
+  },
+  {
+   "file": "rheum-2.json",
+   "count": 25,
+   "step": "abim",
+   "title": "Rheumatology & orthopedics: second set"
+  },
+  {
+   "file": "heme.json",
+   "count": 16,
+   "step": "abim",
+   "title": "Hematology"
+  },
+  {
+   "file": "heme-2.json",
+   "count": 18,
+   "step": "abim",
+   "title": "Hematology: second set"
+  },
+  {
+   "file": "onc.json",
+   "count": 18,
+   "step": "abim",
+   "title": "Medical oncology"
+  },
+  {
+   "file": "onc-2.json",
+   "count": 11,
+   "step": "abim",
+   "title": "Medical oncology: second set"
+  },
+  {
+   "file": "renal.json",
+   "count": 16,
+   "step": "abim",
+   "title": "Nephrology, urology & acid-base"
+  },
+  {
+   "file": "renal-2.json",
+   "count": 31,
+   "step": "abim",
+   "title": "Nephrology, urology & acid-base: second set"
+  },
+  {
+   "file": "neuro.json",
+   "count": 12,
+   "step": "abim",
+   "title": "Neurology"
+  },
+  {
+   "file": "neuro-2.json",
+   "count": 29,
+   "step": "abim",
+   "title": "Neurology: second set"
+  },
+  {
+   "file": "psych.json",
+   "count": 12,
+   "step": "abim",
+   "title": "Psychiatry & substance use"
+  },
+  {
+   "file": "psych-2.json",
+   "count": 23,
+   "step": "abim",
+   "title": "Psychiatry & substance use: second set"
+  },
+  {
+   "file": "general.json",
+   "count": 24,
+   "step": "abim",
+   "title": "Outpatient, geriatric & multispecialty care"
+  },
+  {
+   "file": "general-2.json",
+   "count": 44,
+   "step": "abim",
+   "title": "Outpatient, geriatric & multispecialty care: second set"
+  },
+  {
+   "file": "pro.json",
+   "count": 16,
+   "step": "abim",
+   "title": "Ethics, statistics, safety & palliative care"
+  },
+  {
+   "file": "pro-2.json",
+   "count": 43,
+   "step": "abim",
+   "title": "Ethics, statistics, safety & palliative care: second set"
+  }
+ ],
+ "blueprint": {
+  "abim": {
+   "approximate": true,
+   "source": "https://www.abim.org/media/wvwoy3wi/internal-medicine-cert.pdf",
+   "note": "Percentages from the published outline. \"Outpatient, geriatric and multispecialty care\" is the sum of dermatology, geriatrics, obstetrics and gynecology, allergy, ophthalmology, and otolaryngology and dental medicine. Ethics, statistics, safety and palliative care run through every subject; the outline's \"miscellaneous\" share is shown for them.",
+   "areas": [
+    {
+     "label": "Cardiovascular disease",
+     "systems": [
+      "cardio"
+     ],
+     "min": 14,
+     "max": 14
+    },
+    {
+     "label": "Endocrinology, diabetes & metabolism",
+     "systems": [
+      "endo"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Gastroenterology & hepatology",
+     "systems": [
+      "gi"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Infectious disease",
+     "systems": [
+      "id"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Pulmonary & critical care",
+     "systems": [
+      "pulm"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Rheumatology & orthopedics",
+     "systems": [
+      "rheum"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Hematology",
+     "systems": [
+      "heme"
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "label": "Medical oncology",
+     "systems": [
+      "onc"
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "label": "Nephrology, urology & acid-base",
+     "systems": [
+      "renal"
+     ],
+     "min": 6,
+     "max": 6
+    },
+    {
+     "label": "Neurology",
+     "systems": [
+      "neuro"
+     ],
+     "min": 4,
+     "max": 4
+    },
+    {
+     "label": "Psychiatry & substance use",
+     "systems": [
+      "psych"
+     ],
+     "min": 4,
+     "max": 4
+    },
+    {
+     "label": "Outpatient, geriatric & multispecialty care",
+     "systems": [
+      "general"
+     ],
+     "min": 13,
+     "max": 13
+    },
+    {
+     "label": "Ethics, statistics, safety & palliative care",
+     "systems": [
+      "pro"
+     ],
+     "min": 2,
+     "max": 2
+    }
+   ]
+  }
+ }
+}

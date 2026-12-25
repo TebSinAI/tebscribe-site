@@ -53,6 +53,9 @@
     if (p === "/" || p === "/index.html" || p === "/classic.html" || p.indexOf("/3d/") === 0) return "home";
     if (p.indexOf("/img/practice") === 0) return "usmle_practice";
     if (p === "/surgery" || p.indexOf("/surgery/") === 0) return "absite_practice";
+    var ep = p.match(/^\/(pance|panre|aanp-fnp|ancc-fnp|im-ite|abim)(\/|$)/);
+    if (ep) return ep[1].replace(/-/g, "") + "_practice";
+    if (p.indexOf("/exams") === 0) return "exam_prep";
     if (p.indexOf("/img/interview") === 0) return "img_interview";
     if (p.indexOf("/img/") === 0 || p === "/img") return "img";
     if (p.indexOf("/apps/tebdictate") === 0 || p.indexOf("/free-dictation") === 0) return "tebdictate";

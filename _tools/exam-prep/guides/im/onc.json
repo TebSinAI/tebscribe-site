@@ -1,0 +1,216 @@
+{
+ "system": "onc",
+ "overview": "Internal medicine oncology tests the decisions a generalist makes around the oncologist: what must be done before treatment (tissue and stage), which complication is an emergency, how to recognize immunotherapy and drug toxicity, what to follow in a survivor, and when a syndrome points to a hidden tumor. Regimen details matter less than intent, stage, biomarkers and safety.",
+ "focus": {
+  "im": [
+   "Emergencies: cord compression, superior vena cava syndrome, tumor lysis, hypercalcemia, febrile neutropenia, raised intracranial pressure and cytokine release.",
+   "Immune checkpoint inhibitor toxicity can affect any organ at any time: grade it, hold the drug, give steroids, replace hormones.",
+   "Screening ages and intervals, staging before curative treatment, biomarker-driven therapy, and late effects in survivors.",
+   "Goals of care and performance status shape whether cancer-directed therapy helps."
+  ]
+ },
+ "mustKnow": [
+  "USPSTF: colorectal screening ages 45 to 75 (2021); mammography every 2 years ages 40 to 74 (2024); yearly low-dose CT ages 50 to 80 with 20 pack-years, smoking now or quit within 15 years (2021).",
+  "Cord compression: new back pain in a patient with cancer needs MRI of the whole spine. Dexamethasone at once; surgery then radiation for unstable spine, single level or radioresistant tumor with reasonable prognosis; otherwise radiation.",
+  "Superior vena cava syndrome without stridor or cerebral edema: get tissue first, because lymphoma, small cell and germ cell tumors are treated differently. Life-threatening signs: stent urgently.",
+  "Tumor lysis: high potassium, phosphate and uric acid with low calcium. High-risk: IV fluids plus rasburicase (not with G6PD deficiency); do not give calcium for asymptomatic hypocalcemia.",
+  "Malignant hypercalcemia: isotonic saline, calcitonin for speed, IV bisphosphonate for durability, denosumab if refractory or kidney failure. Lymphoma may make calcitriol, which responds to glucocorticoids.",
+  "Febrile neutropenia (ANC under 500, temperature 38.3 C once or 38.0 C sustained): antipseudomonal beta-lactam within 1 hour. Selected low-risk patients (MASCC 21 or more) may take oral ciprofloxacin plus amoxicillin-clavulanate.",
+  "Checkpoint inhibitor toxicity: grade 1 usually continue with monitoring; grade 2 hold and consider prednisone 0.5-1 mg/kg; grade 3-4 high-dose steroids and usually permanent stop. Endocrine loss needs hormone replacement, not stopping.",
+  "Checkpoint myocarditis: troponin, ECG, imaging; high-dose methylprednisolone (about 1 g daily) at once and never rechallenge. Look for myositis and myasthenia overlap.",
+  "Hypophysitis or adrenal insufficiency: give glucocorticoid before thyroid hormone.",
+  "CAR T-cell and bispecific therapy: cytokine release syndrome is treated with tocilizumab; neurotoxicity (ICANS) with dexamethasone.",
+  "Anthracyclines: dose-related, usually irreversible cardiomyopathy. Trastuzumab: often reversible; monitor ejection fraction about every 3 months. Bleomycin: lung injury; cisplatin: kidney, ears, nerves; cyclophosphamide: hemorrhagic cystitis.",
+  "Fluoropyrimidines: check DPYD deficiency risk; severe early mucositis and cytopenia suggest it. Capecitabine and 5-fluorouracil can cause coronary vasospasm.",
+  "Tamoxifen: endometrial cancer and clots; avoid strong CYP2D6 inhibitors (paroxetine, fluoxetine, bupropion). Aromatase inhibitors (postmenopause): bone loss and arthralgia; check DXA.",
+  "Colon cancer staging: examine at least 12 lymph nodes. Stage III gets adjuvant oxaliplatin plus a fluoropyrimidine, with atezolizumab added if mismatch repair deficient. Test every colorectal cancer for mismatch repair deficiency.",
+  "Non-small cell lung cancer: stage with PET-CT, brain MRI when advanced or stage II or higher, and biopsy suspicious mediastinal nodes before surgery. Test EGFR, ALK and other drivers before immunotherapy, in resectable as well as metastatic disease.",
+  "Testicular mass: ultrasound, AFP, beta-hCG and LDH, then radical inguinal orchiectomy; no scrotal biopsy. Offer sperm banking. Raised AFP means nonseminoma.",
+  "Low-risk localized prostate cancer (grade group 1, PSA under 10, stage T1-T2a): active surveillance is preferred.",
+  "Survivors: breast MRI plus mammogram after chest radiation at a young age; thyroid, coronary and valve disease after mediastinal radiation; secondary myeloid neoplasm after alkylators and topoisomerase inhibitors.",
+  "Paraneoplastic: small cell lung cancer (SIADH, ectopic ACTH, Lambert-Eaton), squamous cell (PTHrP), thymoma (myasthenia, red cell aplasia), ovarian teratoma (anti-NMDA encephalitis).",
+  "Dermatomyositis, unprovoked migratory thrombophlebitis and membranous nephropathy in adults should prompt a cancer search guided by age and findings."
+ ],
+ "mnemonics": [
+  {
+   "type": "acronym",
+   "source": "original",
+   "text": "HOLD",
+   "meaning": [
+    "Halt the checkpoint inhibitor when grade 2 or higher",
+    "Order tests to exclude infection",
+    "Load glucocorticoids by grade",
+    "Discharge only with a slow taper plan"
+   ]
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "Sugar before spark",
+   "meaning": "With pituitary injury give hydrocortisone before levothyroxine: thyroid hormone speeds cortisol clearance and can precipitate adrenal crisis."
+  },
+  {
+   "type": "contrast",
+   "source": "original",
+   "text": "Anthracycline scars, trastuzumab stuns",
+   "meaning": "Anthracycline injury depends on cumulative dose and tends to be permanent; trastuzumab dysfunction usually recovers when the drug is held."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Tissue is the issue, unless the airway is",
+   "meaning": "In superior vena cava obstruction get a diagnosis first unless stridor, coma or hemodynamic collapse force immediate relief."
+  },
+  {
+   "type": "image",
+   "source": "original",
+   "text": "Small cell, loud hormones",
+   "meaning": "Picture one tiny tumor shouting: antidiuretic hormone (low sodium), ACTH (low potassium and high glucose) and antibodies that weaken the legs."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "Twelve nodes for colon",
+   "meaning": "A colon resection needs at least 12 examined lymph nodes before stage II can be trusted."
+  }
+ ],
+ "tools": [
+  {
+   "kind": "table",
+   "title": "Immunotherapy toxicity",
+   "headers": [
+    "Organ",
+    "Presentation",
+    "First action"
+   ],
+   "rows": [
+    [
+     "Colon",
+     "Diarrhea, pain",
+     "Exclude C. difficile; hold; steroids; infliximab or vedolizumab if refractory"
+    ],
+    [
+     "Lung",
+     "Cough, hypoxemia, ground glass",
+     "Hold; exclude infection; prednisone"
+    ],
+    [
+     "Thyroid",
+     "Brief hyperthyroidism then hypothyroidism",
+     "Beta blocker, later levothyroxine; usually continue"
+    ],
+    [
+     "Pituitary",
+     "Headache, fatigue, low sodium",
+     "Morning cortisol and ACTH; hydrocortisone first"
+    ],
+    [
+     "Pancreas",
+     "Abrupt diabetes, ketoacidosis",
+     "Insulin permanently"
+    ],
+    [
+     "Heart",
+     "Troponin rise, block, weakness",
+     "Methylprednisolone 1 g; stop permanently"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Tumor markers",
+   "headers": [
+    "Marker",
+    "Main use"
+   ],
+   "rows": [
+    [
+     "CEA",
+     "Colorectal surveillance after resection"
+    ],
+    [
+     "AFP",
+     "Hepatocellular and nonseminoma"
+    ],
+    [
+     "Beta-hCG",
+     "Germ cell and trophoblastic tumors"
+    ],
+    [
+     "CA-125",
+     "Ovarian cancer follow-up, not screening"
+    ],
+    [
+     "CA 19-9",
+     "Pancreaticobiliary follow-up"
+    ],
+    [
+     "PSA",
+     "Prostate detection and follow-up"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Surveillance after curative treatment",
+   "headers": [
+    "Cancer",
+    "Follow with",
+    "Do not routinely order"
+   ],
+   "rows": [
+    [
+     "Colon stage II-III",
+     "History and CEA, yearly or 6-monthly CT for up to 5 years, colonoscopy at 1 year",
+     "PET-CT"
+    ],
+    [
+     "Early breast",
+     "History, exam, yearly mammogram",
+     "Tumor markers, body CT, bone scan without symptoms"
+    ],
+    [
+     "Hodgkin lymphoma",
+     "History, exam, late-effect screening",
+     "Repeated PET without symptoms"
+    ],
+    [
+     "Lung stage I-II",
+     "Chest CT every 6 months early on, then yearly",
+     "PET-CT"
+    ]
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Approach to a new suspected cancer",
+   "steps": [
+    "Obtain tissue from the site that is safest and that would give the highest stage.",
+    "Test the biomarkers that change therapy for that tumor type.",
+    "Stage with the imaging appropriate to the tumor; avoid tests that will not change care.",
+    "Assess performance status, organ function, fertility wishes and goals.",
+    "Decide intent (curative or palliative) in a multidisciplinary discussion, with early palliative care for advanced disease."
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Fever during chemotherapy",
+   "steps": [
+    "Treat as febrile neutropenia until the count is known.",
+    "Draw blood cultures and give an antipseudomonal beta-lactam within 1 hour.",
+    "Add vancomycin only for instability, suspected line or skin infection, pneumonia or known resistant gram-positive organisms.",
+    "Score risk (MASCC or CISNE) once stable to choose inpatient or outpatient care.",
+    "Persistent fever after 4 to 7 days of expected long neutropenia: evaluate for and treat invasive fungal infection."
+   ]
+  }
+ ],
+ "traps": [
+  "Starting steroids or radiation for a mediastinal mass before biopsy in a stable patient. It can erase the lymphoma diagnosis.",
+  "Giving levothyroxine first when the pituitary is injured.",
+  "Attributing new dyspnea or diarrhea on immunotherapy to infection alone and delaying steroids.",
+  "Performing a transscrotal biopsy of a testicular mass.",
+  "Ordering tumor markers or PET scans for surveillance where they do not improve outcomes.",
+  "Prescribing paroxetine or fluoxetine for hot flashes to a patient taking tamoxifen.",
+  "Operating on a lung cancer with a PET-avid mediastinal node without sampling the node."
+ ]
+}

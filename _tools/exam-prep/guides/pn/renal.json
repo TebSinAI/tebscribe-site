@@ -1,0 +1,209 @@
+{
+ "system": "renal",
+ "overview": "Kidney, electrolyte and acid-base items reward a fixed method. Stage chronic disease by filtration and albuminuria, sort acute injury into before, inside and after the kidney, read electrolytes with volume status and the drug list, and work every blood gas in the same order. Much of primary care here is protection: blood pressure, albuminuria, safe prescribing and timely referral.",
+ "focus": {
+  "pa": [
+   "Acute care: hyperkalemia with ECG changes, severe hyponatremia, acute kidney injury sorting and the obstructed infected kidney.",
+   "Urinalysis patterns: casts, dysmorphic cells, heavy protein, and what each points to.",
+   "Blood gas reading with anion gap and compensation."
+  ],
+  "np": [
+   "Finding and staging chronic kidney disease in people with diabetes and hypertension, and slowing it with drugs and blood pressure control.",
+   "Safe prescribing: NSAIDs, metformin, sick-day holds and renal dosing.",
+   "When to refer to nephrology and how to counsel on stones and diet."
+  ]
+ },
+ "mustKnow": [
+  "CKD: kidney damage or eGFR under 60 for more than 3 months. G3a 45-59, G3b 30-44, G4 15-29, G5 under 15.",
+  "Albuminuria: A1 under 30, A2 30-300, A3 over 300 mg/g. Screen with urine albumin-creatinine ratio, not dipstick alone.",
+  "Refer to nephrology for eGFR under 30, albuminuria 300 mg/g or more, rapid decline, red cell casts, or unexplained or resistant problems.",
+  "Kidney protection: ACE inhibitor or ARB for albuminuria (never both), SGLT2 inhibitor when eGFR is 20 or more, blood pressure control, statin from age 50.",
+  "A creatinine rise up to about 30% after starting an ACE inhibitor or ARB is acceptable; recheck creatinine and potassium in 2-4 weeks.",
+  "AKI: creatinine up 0.3 mg/dL in 48 hours or 1.5 times baseline in 7 days, or urine under 0.5 mL/kg/h for 6 hours.",
+  "Prerenal: BUN-creatinine ratio often above 20, urine sodium low, concentrated urine. Acute tubular necrosis: muddy brown casts. Always exclude obstruction.",
+  "Red cell casts: glomerulonephritis. White cell casts: interstitial nephritis or pyelonephritis. Fatty casts and protein over 3.5 g/day: nephrotic syndrome.",
+  "Nephrotic syndrome: heavy proteinuria, low albumin, edema, high lipids, clot risk. Children: usually minimal change disease, steroid responsive.",
+  "Hyperkalemia with ECG changes: IV calcium first, then insulin with dextrose and albuterol, then remove potassium.",
+  "Hypokalemia: weakness, U waves. Replace by mouth when possible and check magnesium.",
+  "Hyponatremia: assess symptoms, then osmolality, volume status and urine. Seizure or coma needs 3% saline; avoid rapid correction of chronic cases.",
+  "Hypernatremia: almost always water deficit from poor access or diabetes insipidus.",
+  "Anion gap = Na - (Cl + HCO3), normal about 8-12. High gap: ketones, lactate, renal failure, toxic alcohols, salicylates.",
+  "Metabolic acidosis compensation: PCO2 = 1.5 x HCO3 + 8, plus or minus 2.",
+  "Metformin: halve at eGFR 30-44, stop under 30. Avoid oral NSAIDs in CKD.",
+  "Uncomplicated distal ureteral stone 10 mm or less: analgesia, tamsulosin, strain urine. Fever with obstruction is an emergency.",
+  "Calcium stone prevention: fluid for 2.5 L urine daily, normal dietary calcium, less salt and animal protein; thiazide or citrate by urine findings."
+ ],
+ "mnemonics": [
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "MUDPILES",
+   "meaning": [
+    "Methanol",
+    "Uremia",
+    "Diabetic ketoacidosis",
+    "Propylene glycol",
+    "Iron or isoniazid",
+    "Lactic acidosis",
+    "Ethylene glycol",
+    "Salicylates"
+   ],
+   "note": "High anion gap metabolic acidosis."
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "SADMANS",
+   "meaning": [
+    "Sulfonylureas",
+    "ACE inhibitors",
+    "Diuretics",
+    "Metformin",
+    "Angiotensin receptor blockers",
+    "NSAIDs",
+    "SGLT2 inhibitors"
+   ],
+   "note": "Drugs to pause during vomiting, diarrhea or poor intake."
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "AEIOU",
+   "meaning": [
+    "Acidosis not responding to treatment",
+    "Electrolytes, mainly refractory potassium",
+    "Ingestion of a dialyzable toxin",
+    "Overload of fluid not responding to diuretics",
+    "Uremic signs such as pericarditis or encephalopathy"
+   ],
+   "note": "Urgent dialysis indications."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "45 halve, 30 halt",
+   "meaning": "Metformin dose is reduced below an eGFR of 45 and stopped below 30."
+  },
+  {
+   "type": "image",
+   "source": "original",
+   "text": "Casts are molds",
+   "meaning": "A cast is a plaster mold of a tubule, so whatever is in it came from the kidney."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "From above alkaline, from below acid",
+   "meaning": "Vomiting causes alkalosis; diarrhea causes acidosis."
+  },
+  {
+   "type": "phrase",
+   "source": "classic",
+   "text": "The triple whammy",
+   "meaning": "NSAID plus ACE inhibitor or ARB plus diuretic drops filtration."
+  }
+ ],
+ "tools": [
+  {
+   "kind": "table",
+   "title": "Acute kidney injury patterns",
+   "headers": [
+    "Type",
+    "Clues",
+    "First action"
+   ],
+   "rows": [
+    [
+     "Prerenal",
+     "Volume loss, low urine sodium, BUN ratio high",
+     "Restore volume, hold diuretics"
+    ],
+    [
+     "Tubular necrosis",
+     "Shock or toxin, muddy brown casts",
+     "Remove cause, supportive care"
+    ],
+    [
+     "Interstitial nephritis",
+     "New drug, white cells or casts, sometimes rash",
+     "Stop the drug"
+    ],
+    [
+     "Glomerulonephritis",
+     "Red cell casts, hypertension, protein",
+     "Urgent nephrology"
+    ],
+    [
+     "Obstruction",
+     "Old man, anuria or retention, hydronephrosis",
+     "Catheter or decompression"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Potassium and sodium emergencies",
+   "headers": [
+    "Problem",
+    "Warning sign",
+    "First step"
+   ],
+   "rows": [
+    [
+     "High potassium",
+     "Peaked T, wide QRS",
+     "IV calcium"
+    ],
+    [
+     "Low potassium",
+     "Weakness, U waves, arrhythmia",
+     "Potassium plus magnesium"
+    ],
+    [
+     "Low sodium",
+     "Seizure, coma",
+     "3% saline bolus"
+    ],
+    [
+     "High sodium",
+     "Confusion, thirst",
+     "Water replacement, restore volume first"
+    ]
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Reading a blood gas",
+   "steps": [
+    "Check pH: acidemia or alkalemia.",
+    "Match PCO2 and bicarbonate to find the primary disorder.",
+    "Check expected compensation.",
+    "Calculate the anion gap, even if the pH is normal.",
+    "If the gap is high, compare the rise in gap with the fall in bicarbonate.",
+    "Match the pattern to the history."
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Approach to hyponatremia",
+   "steps": [
+    "Look for severe symptoms and treat those first with 3% saline.",
+    "Check glucose and serum osmolality.",
+    "Check urine osmolality: very dilute suggests excess water intake or low solute.",
+    "Judge volume status.",
+    "Check urine sodium and review drugs, especially thiazides and SSRIs.",
+    "Exclude hypothyroidism and adrenal insufficiency before naming SIADH."
+   ]
+  }
+ ],
+ "traps": [
+  "A normal creatinine can hide reduced function in a small older person; use eGFR.",
+  "A negative dipstick does not exclude albuminuria.",
+  "Do not stop an ACE inhibitor or ARB for a small, stable creatinine rise.",
+  "Do not combine ACE inhibitor, ARB or aliskiren.",
+  "Do not restrict dietary calcium for calcium stones; it raises urine oxalate.",
+  "A normal pH can hide two opposing disorders: always compute the anion gap.",
+  "Do not treat a surprising potassium result in a well patient without confirming it, but never delay if the ECG is abnormal.",
+  "Ask about over-the-counter NSAIDs and supplements whenever kidney function changes."
+ ]
+}

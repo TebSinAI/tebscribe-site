@@ -1,0 +1,1099 @@
+[
+ {
+  "id": "im-renal-001",
+  "step": "im",
+  "system": "renal",
+  "discipline": "diagnosis",
+  "exams": [
+   "im"
+  ],
+  "topic": "Hidden mixed acid-base disorder",
+  "difficulty": 2,
+  "tags": [
+   "acid-base",
+   "delta-gap",
+   "alcohol"
+  ],
+  "stem": "A 48-year-old man with alcohol use disorder comes to the emergency department after 4 days of repeated vomiting and no food. He is tremulous and dry.\n\nSerum sodium is 140 mEq/L, potassium 3.3 mEq/L, chloride 89 mEq/L and bicarbonate 24 mEq/L. Arterial pH is 7.40 and PCO2 is 40 mm Hg.",
+  "lead": "Which of the following best describes his acid-base status?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "High anion gap metabolic acidosis with metabolic alkalosis"
+   },
+   {
+    "id": "B",
+    "text": "Normal acid-base status without a disturbance"
+   },
+   {
+    "id": "C",
+    "text": "Normal anion gap acidosis with respiratory alkalosis"
+   },
+   {
+    "id": "D",
+    "text": "Respiratory acidosis with compensatory alkalosis"
+   },
+   {
+    "id": "E",
+    "text": "High anion gap acidosis with full respiratory compensation"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Use the anion gap to uncover two opposing metabolic disorders.",
+   "correct": "The anion gap is 140 - (89 + 24) = 27, a rise of about 15. If that were the only process, bicarbonate would be about 9; it is 24. The difference shows a concurrent metabolic alkalosis from vomiting, on top of alcoholic ketoacidosis. Treat with isotonic fluid, dextrose after thiamine, and replace potassium, magnesium and phosphate.",
+   "distractors": {
+    "B": "The normal pH hides an anion gap of 27, which always signals an acidosis.",
+    "C": "The gap is high, and the PCO2 of 40 shows no respiratory alkalosis.",
+    "D": "PCO2 is normal, so there is no respiratory acidosis.",
+    "E": "Compensation never restores a fully normal pH with a normal PCO2 in metabolic acidosis."
+   },
+   "pearl": "A normal gas can hide two large disorders: calculate the gap every time.",
+   "highYield": [
+    "Delta ratio = (anion gap - 12) / (24 - bicarbonate); above 2 suggests added alkalosis.",
+    "Alcoholic ketoacidosis: give thiamine before dextrose.",
+    "Nitroprusside ketone tests miss beta-hydroxybutyrate.",
+    "Watch for refeeding hypophosphatemia."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Gap first, pH second",
+    "meaning": "Compute the anion gap even when pH, PCO2 and bicarbonate look normal."
+   }
+  },
+  "refs": [
+   "Acid-base interpretation, standard physiology"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-002",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Salicylate toxicity",
+  "difficulty": 2,
+  "tags": [
+   "salicylate",
+   "alkalinization",
+   "toxicology"
+  ],
+  "stem": "A 76-year-old woman with osteoarthritis is brought to the emergency department with tinnitus, nausea and rapid breathing. She has been taking more aspirin for pain. She is alert and oriented, and the lungs are clear.\n\nSodium 140, potassium 3.4, chloride 102 and bicarbonate 14 mEq/L; creatinine 0.9 mg/dL. Arterial pH 7.46, PCO2 20 mm Hg. Serum salicylate is 55 mg/dL.",
+  "lead": "Which of the following is the most appropriate treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Immediate hemodialysis"
+   },
+   {
+    "id": "B",
+    "text": "Endotracheal intubation with low minute ventilation"
+   },
+   {
+    "id": "C",
+    "text": "Intravenous acetazolamide"
+   },
+   {
+    "id": "D",
+    "text": "Intravenous N-acetylcysteine"
+   },
+   {
+    "id": "E",
+    "text": "Intravenous sodium bicarbonate with potassium"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Treat moderate salicylate toxicity with serum and urine alkalinization.",
+   "correct": "High gap metabolic acidosis with primary respiratory alkalosis and tinnitus is salicylate toxicity. Sodium bicarbonate keeps salicylate ionized, limiting brain entry and increasing urinary excretion; potassium must be repleted or the urine will not alkalinize. Mild alkalemia is not a contraindication. Check levels serially.",
+   "distractors": {
+    "A": "Dialysis is for very high levels, altered mentation, pulmonary edema, kidney failure or refractory acidemia.",
+    "B": "Loss of her high ventilation would drop the pH and drive salicylate into the brain.",
+    "C": "It alkalinizes urine but acidifies blood, increasing tissue salicylate.",
+    "D": "This treats acetaminophen toxicity."
+   },
+   "pearl": "Salicylate: alkalinize, give potassium, and do not slow their breathing.",
+   "highYield": [
+    "Classic mix: respiratory alkalosis plus high anion gap acidosis.",
+    "Older adults with chronic ingestion are sick at lower levels.",
+    "Urine pH target 7.5-8; keep blood pH under about 7.55-7.60.",
+    "Dialyze for confusion, pulmonary edema, very high levels or kidney failure."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Trap it in the urine",
+    "meaning": "Bicarbonate charges salicylate so it cannot slip back across membranes."
+   }
+  },
+  "refs": [
+   "EXTRIP recommendations for salicylate poisoning, 2015"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-003",
+  "step": "im",
+  "system": "renal",
+  "discipline": "diagnosis",
+  "exams": [
+   "im"
+  ],
+  "topic": "Gitelman syndrome versus other alkalosis",
+  "difficulty": 3,
+  "tags": [
+   "alkalosis",
+   "gitelman",
+   "urine-chloride"
+  ],
+  "stem": "A 27-year-old woman has muscle cramps and fatigue. She denies vomiting and takes no medications. Blood pressure is 104/66 mm Hg.\n\nPotassium 2.8 mEq/L, bicarbonate 32 mEq/L, magnesium 1.3 mg/dL. Urine chloride is 68 mEq/L and urine calcium is very low. Two urine screens for diuretics are negative.",
+  "lead": "Which of the following is the most likely diagnosis?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Surreptitious vomiting"
+   },
+   {
+    "id": "B",
+    "text": "Bartter syndrome"
+   },
+   {
+    "id": "C",
+    "text": "Primary aldosteronism"
+   },
+   {
+    "id": "D",
+    "text": "Liddle syndrome"
+   },
+   {
+    "id": "E",
+    "text": "Gitelman syndrome"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Classify metabolic alkalosis with blood pressure, urine chloride and urine calcium.",
+   "correct": "Normotensive hypokalemic alkalosis with high urine chloride means renal salt wasting: diuretics, Bartter or Gitelman. Negative screens, low magnesium and hypocalciuria point to Gitelman syndrome, a defect of the distal tubule sodium-chloride cotransporter that behaves like constant thiazide use.",
+   "distractors": {
+    "A": "Vomiting depletes chloride, giving a low urine chloride.",
+    "B": "Bartter mimics a loop diuretic, with normal or high urine calcium, usually presenting in childhood.",
+    "C": "It causes hypertension, which she lacks.",
+    "D": "Liddle causes hypertension with low renin and aldosterone."
+   },
+   "pearl": "Gitelman acts like a thiazide; Bartter acts like a loop.",
+   "highYield": [
+    "Urine chloride low: vomiting, nasogastric loss, remote diuretic use.",
+    "Urine chloride high with normal pressure: diuretic, Bartter, Gitelman.",
+    "Urine chloride high with hypertension: mineralocorticoid excess.",
+    "Treat Gitelman with salt, potassium, magnesium and sometimes spironolactone or amiloride."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Gitelman holds calcium, Bartter wastes it",
+    "meaning": "Thiazide-like versus loop-like urine calcium."
+   }
+  },
+  "refs": [
+   "KDIGO conference report on Gitelman syndrome, 2017"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-004",
+  "step": "im",
+  "system": "renal",
+  "discipline": "diagnosis",
+  "exams": [
+   "im"
+  ],
+  "topic": "Distal renal tubular acidosis",
+  "difficulty": 2,
+  "tags": [
+   "rta",
+   "sjogren",
+   "nephrocalcinosis"
+  ],
+  "stem": "A 42-year-old woman with dry eyes and dry mouth has weakness and a second kidney stone. She has no diarrhea.\n\nSodium 139, potassium 2.8, chloride 115 and bicarbonate 14 mEq/L; creatinine 0.9 mg/dL. Urine pH is 6.5 and urine anion gap is positive. Imaging shows nephrocalcinosis.",
+  "lead": "Which of the following is the most likely diagnosis?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Type 2 (proximal) renal tubular acidosis"
+   },
+   {
+    "id": "B",
+    "text": "Type 1 (distal) renal tubular acidosis"
+   },
+   {
+    "id": "C",
+    "text": "Type 4 renal tubular acidosis"
+   },
+   {
+    "id": "D",
+    "text": "Diarrheal bicarbonate loss"
+   },
+   {
+    "id": "E",
+    "text": "Toluene inhalation"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Diagnose distal renal tubular acidosis.",
+   "correct": "A normal anion gap acidosis (gap 10) with low potassium, urine pH above 5.5 despite acidemia and a positive urine anion gap shows failure to secrete hydrogen in the collecting duct. Sjogren syndrome is a classic cause; calcium phosphate stones follow from alkaline urine, low citrate and bone buffering. Treat with potassium citrate.",
+   "distractors": {
+    "A": "In a steady state the urine can be acidified below 5.5, and stones are uncommon.",
+    "C": "Type 4 causes high potassium, usually with diabetes and kidney disease.",
+    "D": "Gut loss gives a negative urine anion gap from high ammonium excretion.",
+    "E": "It can mimic this acutely but does not explain sicca symptoms and nephrocalcinosis."
+   },
+   "pearl": "Cannot acidify, low potassium, stones: distal RTA.",
+   "highYield": [
+    "Type 1: urine pH over 5.5, low K, stones. Causes: Sjogren, lupus, amphotericin.",
+    "Type 2: bicarbonate wasting, often Fanconi syndrome from myeloma or tenofovir.",
+    "Type 4: high K from aldosterone deficiency or resistance.",
+    "Positive urine anion gap means low ammonium excretion."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "1 has stones, 4 has high K",
+    "meaning": "Type 1 makes stones; type 4 raises potassium."
+   }
+  },
+  "refs": [
+   "Acid-base interpretation, standard physiology"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-005",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Hepatorenal syndrome",
+  "difficulty": 2,
+  "tags": [
+   "hepatorenal",
+   "cirrhosis",
+   "terlipressin"
+  ],
+  "stem": "A 57-year-old man with cirrhosis and ascites is admitted with creatinine 2.5 mg/dL, up from 1.0 last month. Diuretics were stopped and he received albumin 1 g/kg daily for 2 days without improvement. Infection has been excluded.\n\nMean arterial pressure is 67 mm Hg and oxygen saturation 97% on room air. Urinalysis is bland, urine sodium is under 10 mEq/L and kidney ultrasound is normal.",
+  "lead": "Which of the following is the most appropriate next treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Terlipressin with albumin"
+   },
+   {
+    "id": "B",
+    "text": "Transjugular portosystemic shunt"
+   },
+   {
+    "id": "C",
+    "text": "Large-volume normal saline"
+   },
+   {
+    "id": "D",
+    "text": "Low-dose dopamine"
+   },
+   {
+    "id": "E",
+    "text": "Immediate continuous dialysis"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Treat hepatorenal acute kidney injury with a vasoconstrictor plus albumin.",
+   "correct": "Acute kidney injury in cirrhosis with ascites, no response to diuretic withdrawal and volume, bland urine and no other cause is hepatorenal syndrome. Splanchnic vasoconstriction with terlipressin plus albumin raises renal perfusion. Avoid terlipressin with hypoxemia because of respiratory failure risk; norepinephrine is an alternative in intensive care. Refer for transplant.",
+   "distractors": {
+    "B": "It is not first-line for acute kidney injury and may be unsafe with advanced liver failure.",
+    "C": "Saline worsens ascites and edema without correcting splanchnic vasodilation.",
+    "D": "Dopamine does not improve kidney outcomes.",
+    "E": "Dialysis is a bridge for usual indications when vasoconstrictors fail."
+   },
+   "pearl": "HRS: squeeze the splanchnic bed, support with albumin, plan the transplant.",
+   "highYield": [
+    "Exclude shock, nephrotoxins, obstruction, infection and intrinsic disease first.",
+    "Terlipressin boxed warning: serious or fatal respiratory failure.",
+    "Alternatives: norepinephrine, or midodrine plus octreotide, each with albumin.",
+    "Liver transplant is the definitive treatment."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Squeeze and fill",
+    "meaning": "Vasoconstrictor plus albumin."
+   }
+  },
+  "refs": [
+   "American Association for the Study of Liver Diseases guidance on ascites and hepatorenal syndrome, 2021"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-006",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Worsening creatinine during decongestion",
+  "difficulty": 2,
+  "tags": [
+   "cardiorenal",
+   "diuretics",
+   "heart-failure"
+  ],
+  "stem": "A 71-year-old man with heart failure with reduced ejection fraction is in his third day of intravenous furosemide. Net fluid loss is 4 L. He still has orthopnea, jugular venous pressure of 13 cm and leg edema.\n\nBlood pressure is 114/70 mm Hg and extremities are warm. Creatinine has risen from 1.4 to 1.8 mg/dL; potassium is 4.2 mEq/L.",
+  "lead": "Which of the following is the most appropriate management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Stop diuretics until creatinine returns to baseline"
+   },
+   {
+    "id": "B",
+    "text": "Give an isotonic saline bolus"
+   },
+   {
+    "id": "C",
+    "text": "Start dopamine infusion"
+   },
+   {
+    "id": "D",
+    "text": "Continue intravenous diuresis with close monitoring"
+   },
+   {
+    "id": "E",
+    "text": "Begin ultrafiltration today"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Accept modest creatinine rise during effective decongestion.",
+   "correct": "With persistent congestion, good urine output, stable blood pressure and warm extremities, a modest creatinine rise reflects hemodynamic change and hemoconcentration rather than tubular injury. Continue diuresis, monitor electrolytes and weight, and intensify if output falls.",
+   "distractors": {
+    "A": "Leaving him congested raises readmission and death risk.",
+    "B": "He is clearly volume overloaded.",
+    "C": "Renal-dose dopamine has not improved decongestion or kidney outcomes.",
+    "E": "Ultrafiltration is for diuretic-refractory overload, and he is responding."
+   },
+   "pearl": "Still wet and still diuresing: keep going.",
+   "highYield": [
+    "Residual congestion at discharge predicts readmission.",
+    "Raised central venous pressure itself lowers kidney filtration.",
+    "Poor diuretic response: raise loop dose, then add a thiazide-type drug.",
+    "Stop to reassess for hypotension, low output or a large or progressive rise."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Treat the patient, not the creatinine",
+    "meaning": "Decongestion matters more than a small laboratory rise."
+   }
+  },
+  "refs": [
+   "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-007",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Proliferative lupus nephritis induction",
+  "difficulty": 2,
+  "tags": [
+   "lupus-nephritis",
+   "mycophenolate"
+  ],
+  "stem": "A 29-year-old woman with systemic lupus erythematosus has new edema and hypertension. Creatinine is 1.4 mg/dL, urine protein-to-creatinine ratio is 2.8 g/g, and the sediment has red cell casts. Complement is low and anti-double-stranded DNA is high.\n\nKidney biopsy shows diffuse proliferative (class IV) lupus nephritis. She takes hydroxychloroquine. A pregnancy test is negative.",
+  "lead": "Which of the following is the most appropriate additional therapy?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Glucocorticoids plus mycophenolate"
+   },
+   {
+    "id": "B",
+    "text": "Glucocorticoids alone"
+   },
+   {
+    "id": "C",
+    "text": "Naproxen plus low-dose prednisone"
+   },
+   {
+    "id": "D",
+    "text": "Methotrexate plus low-dose prednisone"
+   },
+   {
+    "id": "E",
+    "text": "Rituximab monotherapy"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Choose induction therapy for class III or IV lupus nephritis.",
+   "correct": "KDIGO (2024, lupus nephritis) advises glucocorticoids with mycophenolic acid analogs or low-dose intravenous cyclophosphamide, with options that add belimumab or a calcineurin inhibitor. Hydroxychloroquine continues. Contraception is required with mycophenolate and cyclophosphamide.",
+   "distractors": {
+    "B": "Steroids alone give inferior kidney survival in proliferative disease.",
+    "C": "NSAIDs are harmful in nephritis and this is inadequate immunosuppression.",
+    "D": "Methotrexate is not a treatment for lupus nephritis and accumulates in kidney impairment.",
+    "E": "Rituximab is reserved as add-on or for refractory disease."
+   },
+   "pearl": "Class III or IV lupus nephritis: steroids plus a second agent from the start.",
+   "highYield": [
+    "Biopsy guides therapy; serology alone cannot class nephritis.",
+    "Options: MPAA, low-dose cyclophosphamide, plus belimumab, or MPAA plus voclosporin or tacrolimus.",
+    "Azathioprine, not mycophenolate, is compatible with pregnancy.",
+    "Continue maintenance for at least 3 years in total."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Two to start, years to keep",
+    "meaning": "Combination induction followed by long maintenance."
+   }
+  },
+  "refs": [
+   "KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-008",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Anti-GBM disease treatment",
+  "difficulty": 2,
+  "tags": [
+   "anti-gbm",
+   "plasma-exchange",
+   "rpgn"
+  ],
+  "stem": "A 24-year-old man who smokes has hemoptysis and dark urine for 1 week. Creatinine is 3.8 mg/dL, up from normal 2 months ago. Urine shows red cell casts.\n\nChest imaging shows bilateral alveolar infiltrates. Anti-glomerular basement membrane antibodies are strongly positive; ANCA is negative. He is not on dialysis.",
+  "lead": "Which of the following is the most appropriate treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Glucocorticoids alone"
+   },
+   {
+    "id": "B",
+    "text": "Mycophenolate and hydroxychloroquine"
+   },
+   {
+    "id": "C",
+    "text": "Plasma exchange, glucocorticoids and cyclophosphamide"
+   },
+   {
+    "id": "D",
+    "text": "Supportive care until biopsy results return"
+   },
+   {
+    "id": "E",
+    "text": "Intravenous immune globulin with high-dose aspirin therapy"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Treat anti-glomerular basement membrane disease urgently.",
+   "correct": "Pulmonary hemorrhage with rapidly progressive glomerulonephritis and anti-GBM antibodies needs immediate plasma exchange to remove antibody, plus glucocorticoids and cyclophosphamide to stop new production. Kidney outcome depends on creatinine at the start; smoking cessation reduces lung bleeding.",
+   "distractors": {
+    "A": "Steroids alone do not remove the pathogenic antibody or stop its production.",
+    "B": "This suits some lupus, not a rapidly destructive antibody disease.",
+    "D": "Delay lets glomeruli be lost irreversibly; treatment starts on strong suspicion.",
+    "E": "This is not therapy for anti-GBM disease."
+   },
+   "pearl": "Anti-GBM: remove it, then stop it being made.",
+   "highYield": [
+    "Biopsy shows linear IgG along the basement membrane.",
+    "Start before biopsy when suspicion is high.",
+    "Relapse is uncommon, so long maintenance is usually unnecessary.",
+    "Delay transplant until antibodies have been negative for months."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "PGC",
+    "meaning": [
+     "Plasma exchange",
+     "Glucocorticoids",
+     "Cyclophosphamide"
+    ],
+    "note": "The three parts of treatment."
+   }
+  },
+  "refs": [
+   "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-009",
+  "step": "im",
+  "system": "renal",
+  "discipline": "diagnosis",
+  "exams": [
+   "im"
+  ],
+  "topic": "Myeloma cast nephropathy",
+  "difficulty": 2,
+  "tags": [
+   "myeloma",
+   "cast-nephropathy",
+   "proteinuria"
+  ],
+  "stem": "A 72-year-old man has back pain and fatigue for 2 months. He has been taking ibuprofen occasionally.\n\nHemoglobin 9.2 g/dL, calcium 11.3 mg/dL, creatinine 3.4 mg/dL (1.0 a year ago). Urine dipstick shows trace protein, but the urine protein-to-creatinine ratio is 4.6 g/g. The sediment is bland.",
+  "lead": "Which of the following is the most likely cause of the kidney injury?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "AL amyloidosis"
+   },
+   {
+    "id": "B",
+    "text": "Membranous nephropathy"
+   },
+   {
+    "id": "C",
+    "text": "Hypertensive nephrosclerosis"
+   },
+   {
+    "id": "D",
+    "text": "Diabetic kidney disease"
+   },
+   {
+    "id": "E",
+    "text": "Light chain cast nephropathy"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Use the dipstick and protein ratio gap to detect light chains.",
+   "correct": "The dipstick detects mainly albumin. A large total protein with a trace dipstick means the protein is not albumin: monoclonal light chains. With anemia, hypercalcemia and bone pain this is myeloma with cast nephropathy. Send serum free light chains and electrophoresis, give fluids, stop NSAIDs, treat calcium and start anti-plasma cell therapy quickly.",
+   "distractors": {
+    "A": "Amyloid causes mainly albuminuria, which the dipstick would detect strongly.",
+    "B": "Heavy albuminuria and edema would be expected.",
+    "C": "It progresses slowly with little proteinuria.",
+    "D": "There is no diabetes, and it causes albuminuria."
+   },
+   "pearl": "Lots of protein, little on the dipstick: think light chains.",
+   "highYield": [
+    "Precipitants: dehydration, hypercalcemia, NSAIDs, contrast.",
+    "Rapid lowering of light chains predicts kidney recovery.",
+    "Albumin-dominant proteinuria suggests amyloid or deposition disease.",
+    "Anion gap may be low with IgG paraproteins."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "CRAB",
+    "meaning": [
+     "Calcium raised",
+     "Renal injury",
+     "Anemia",
+     "Bone lesions"
+    ],
+    "note": "Organ damage of myeloma."
+   }
+  },
+  "refs": [
+   "International Myeloma Working Group recommendations on myeloma kidney disease"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-010",
+  "step": "im",
+  "system": "renal",
+  "discipline": "diagnosis",
+  "exams": [
+   "im"
+  ],
+  "topic": "Cholesterol atheroembolism",
+  "difficulty": 2,
+  "tags": [
+   "atheroemboli",
+   "catheterization",
+   "aki"
+  ],
+  "stem": "A 74-year-old man with peripheral artery disease had coronary angiography 3 weeks ago. He now has painful blue toes and a lacy rash on the thighs. Foot pulses are unchanged.\n\nCreatinine was 1.2 mg/dL before the procedure, 1.6 after 1 week and is now 2.7. Eosinophils are raised, C3 is low and urinalysis is nearly bland.",
+  "lead": "Which of the following is the most likely cause of his kidney injury?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Contrast-associated acute kidney injury"
+   },
+   {
+    "id": "B",
+    "text": "Acute interstitial nephritis"
+   },
+   {
+    "id": "C",
+    "text": "ANCA-associated vasculitis"
+   },
+   {
+    "id": "D",
+    "text": "Cholesterol crystal embolism"
+   },
+   {
+    "id": "E",
+    "text": "Renal artery thrombosis"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Recognize atheroembolic kidney disease after vascular instrumentation.",
+   "correct": "A delayed, stepwise creatinine rise after arterial catheterization with livedo reticularis, blue toes with palpable pulses, eosinophilia and low complement is cholesterol embolism. Care is supportive with statin therapy and avoidance of further instrumentation; anticoagulation may worsen it.",
+   "distractors": {
+    "A": "It peaks within a few days and then recovers, without skin findings.",
+    "B": "It does not explain blue toes and livedo.",
+    "C": "Active urine sediment with red cell casts would be expected.",
+    "E": "This causes abrupt flank pain and infarction rather than stepwise decline."
+   },
+   "pearl": "Blue toes and good pulses after catheterization: atheroemboli.",
+   "highYield": [
+    "Onset is days to weeks, unlike contrast injury.",
+    "Eosinophilia and low complement can occur.",
+    "Retinal Hollenhorst plaques support the diagnosis.",
+    "Prognosis for kidney recovery is often limited."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Contrast is quick and recovers; emboli are slow and stick",
+    "meaning": "Timing separates the two."
+   }
+  },
+  "refs": [
+   "Review: atheroembolic renal disease"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-011",
+  "step": "im",
+  "system": "renal",
+  "discipline": "workup",
+  "exams": [
+   "im"
+  ],
+  "topic": "Free water deficit",
+  "difficulty": 2,
+  "tags": [
+   "hypernatremia",
+   "free-water",
+   "calculation"
+  ],
+  "stem": "An 82-year-old man weighing 70 kg is admitted from home confused, with dry mucous membranes. He has had little access to water for several days.\n\nSerum sodium is 160 mEq/L and glucose is normal. After blood pressure is restored with isotonic fluid, the team plans water replacement, estimating total body water at 50% of weight.",
+  "lead": "Which of the following is closest to his free water deficit?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "2 L"
+   },
+   {
+    "id": "B",
+    "text": "3.5 L"
+   },
+   {
+    "id": "C",
+    "text": "5 L"
+   },
+   {
+    "id": "D",
+    "text": "7 L"
+   },
+   {
+    "id": "E",
+    "text": "10 L"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Calculate free water deficit in hypernatremia.",
+   "correct": "Total body water is 0.5 x 70 = 35 L. Deficit = 35 x (160/140 - 1) = 35 x 0.143 = 5.0 L. Ongoing urine and insensible losses are added, and sodium is checked often while the deficit is replaced over about 48 hours or more.",
+   "distractors": {
+    "A": "This underestimates the deficit; it would correct sodium only to about 151 mEq/L.",
+    "B": "This would leave sodium near 145 mEq/L and reflects too small a body water estimate.",
+    "D": "This overestimates body water for his age and sex.",
+    "E": "This is double the calculated deficit and would cause hyponatremia."
+   },
+   "pearl": "Deficit = body water x (sodium/140 - 1), plus ongoing losses.",
+   "highYield": [
+    "Older men about 50% and older women about 45% body water.",
+    "Restore circulation with isotonic fluid first.",
+    "Add ongoing losses to the calculated deficit.",
+    "Enteral water is preferred when the gut works."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Water times the excess fraction",
+    "meaning": "Body water multiplied by how far sodium is above 140, as a fraction."
+   }
+  },
+  "refs": [
+   "Clinical practice guidance on hypernatremia"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-012",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Tolvaptan in polycystic kidney disease",
+  "difficulty": 2,
+  "tags": [
+   "adpkd",
+   "tolvaptan"
+  ],
+  "stem": "A 33-year-old man with autosomal dominant polycystic kidney disease comes for follow-up. His father started dialysis at 48. Blood pressure is 112/72 mm Hg on lisinopril.\n\neGFR is 66 mL/min/1.73 m2, down from 78 two years ago. MRI height-adjusted total kidney volume places him in Mayo imaging class 1D. Liver tests are normal.",
+  "lead": "Which of the following is the most appropriate addition to slow progression?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Losartan"
+   },
+   {
+    "id": "B",
+    "text": "Empagliflozin"
+   },
+   {
+    "id": "C",
+    "text": "Sirolimus"
+   },
+   {
+    "id": "D",
+    "text": "Tolvaptan"
+   },
+   {
+    "id": "E",
+    "text": "Amlodipine"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Identify rapid progression in polycystic kidney disease and treat it.",
+   "correct": "Mayo class 1C to 1E or a fall in eGFR of 3 or more per year marks rapid progression. KDIGO (2025) advises tolvaptan for such adults with eGFR 25 or more. It causes marked thirst and polyuria and can injure the liver, so liver tests are monitored monthly for 18 months and then every 3 months.",
+   "distractors": {
+    "A": "Combining an ACE inhibitor and ARB adds harm without benefit.",
+    "B": "Polycystic disease was excluded from the key outcome trials, and it is not advised for slowing this disease.",
+    "C": "mTOR inhibitors did not preserve kidney function and are not recommended.",
+    "E": "His blood pressure is already controlled."
+   },
+   "pearl": "Big kidneys growing fast: tolvaptan, with liver tests.",
+   "highYield": [
+    "Blocks the vasopressin V2 receptor and slows cyst growth.",
+    "Side effects: polyuria, thirst, liver injury, hypernatremia.",
+    "Hold when water access is limited; avoid in pregnancy.",
+    "Screen for intracranial aneurysm with family history of aneurysm or bleed."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Thirsty but slower",
+    "meaning": "Tolvaptan trades thirst for slower cyst growth."
+   }
+  },
+  "refs": [
+   "KDIGO 2025 Clinical Practice Guideline for Autosomal Dominant Polycystic Kidney Disease"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-013",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Residual albuminuria in diabetic kidney disease",
+  "difficulty": 2,
+  "tags": [
+   "finerenone",
+   "diabetes",
+   "ckd"
+  ],
+  "stem": "A 62-year-old woman with type 2 diabetes and chronic kidney disease takes losartan at maximum dose, empagliflozin, metformin and atorvastatin. Blood pressure is 126/76 mm Hg.\n\neGFR is 48 mL/min/1.73 m2, potassium 4.3 mEq/L and urine albumin-to-creatinine ratio 520 mg/g on repeated testing.",
+  "lead": "Which of the following is the most appropriate medication to add?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Lisinopril"
+   },
+   {
+    "id": "B",
+    "text": "Finerenone"
+   },
+   {
+    "id": "C",
+    "text": "Aliskiren"
+   },
+   {
+    "id": "D",
+    "text": "Amlodipine"
+   },
+   {
+    "id": "E",
+    "text": "Sacubitril-valsartan"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Add a nonsteroidal mineralocorticoid antagonist for persistent albuminuria.",
+   "correct": "KDIGO and ADA advise finerenone for type 2 diabetes with albuminuria despite maximal renin-angiotensin blockade when eGFR is 25 or more and potassium is normal. It lowers kidney and cardiovascular events. Potassium is checked about 4 weeks after starting.",
+   "distractors": {
+    "A": "Dual renin-angiotensin blockade raises hyperkalemia and kidney injury without benefit.",
+    "C": "Adding a direct renin inhibitor to an ARB in diabetes is harmful.",
+    "D": "Her blood pressure is near goal and amlodipine does not lower albuminuria much.",
+    "E": "It cannot be added to losartan and has no indication here."
+   },
+   "pearl": "Diabetic albuminuria pillars: RAS blocker, SGLT2 inhibitor, finerenone, plus GLP-1 therapy.",
+   "highYield": [
+    "Finerenone: do not start if potassium is above 5.0; from 4.8 to 5.0 monitor closely.",
+    "Recheck potassium and eGFR at 4 weeks.",
+    "Semaglutide also reduced kidney outcomes in type 2 diabetes with CKD.",
+    "Avoid strong CYP3A4 inhibitors with finerenone."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "A stool with four legs",
+    "meaning": "RAS blocker, SGLT2 inhibitor, finerenone and GLP-1 therapy hold up the kidney."
+   }
+  },
+  "refs": [
+   "KDIGO 2022 Diabetes in Chronic Kidney Disease Guideline",
+   "American Diabetes Association, Standards of Care in Diabetes, 2026"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-014",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Vein preservation in advanced kidney disease",
+  "difficulty": 2,
+  "tags": [
+   "vascular-access",
+   "picc",
+   "ckd"
+  ],
+  "stem": "A 68-year-old man with stage G4 chronic kidney disease (eGFR 19) is being discharged with vertebral osteomyelitis and needs 6 weeks of intravenous antibiotics. He plans to start hemodialysis if needed and is right handed.\n\nOral therapy is not suitable for the organism. Peripheral veins are limited.",
+  "lead": "Which of the following is the most appropriate vascular access?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Peripherally inserted central catheter in the left arm"
+   },
+   {
+    "id": "B",
+    "text": "Tunneled central catheter in the internal jugular vein"
+   },
+   {
+    "id": "C",
+    "text": "Peripherally inserted central catheter in the right arm"
+   },
+   {
+    "id": "D",
+    "text": "Tunneled catheter in the subclavian vein"
+   },
+   {
+    "id": "E",
+    "text": "Midline catheter in the cephalic vein"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Preserve veins for future dialysis access.",
+   "correct": "In stage G4 or G5 disease, arm and subclavian veins should be protected for arteriovenous fistula creation. A small-bore tunneled catheter in an internal jugular vein delivers long-term antibiotics with the least harm to future access, ideally agreed with nephrology.",
+   "distractors": {
+    "A": "PICCs cause venous thrombosis and stenosis that can ruin a future fistula, even in the nondominant arm.",
+    "C": "The same venous injury applies to either arm.",
+    "D": "Subclavian catheters cause central stenosis that compromises the whole arm for access.",
+    "E": "The cephalic vein is especially valuable for fistula creation."
+   },
+   "pearl": "Advanced kidney disease: no PICC.",
+   "highYield": [
+    "Save the veins: avoid PICCs, midlines and subclavian lines.",
+    "Use hand veins for blood draws when possible.",
+    "Refer early for access planning and transplant evaluation.",
+    "A fistula needs months to mature."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Save the veins",
+    "meaning": "The arm veins are the patient's future lifeline."
+   }
+  },
+  "refs": [
+   "KDOQI Clinical Practice Guideline for Vascular Access, 2019"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-015",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Uric acid stones",
+  "difficulty": 2,
+  "tags": [
+   "uric-acid",
+   "stones",
+   "alkalinization"
+  ],
+  "stem": "A 56-year-old man with obesity, type 2 diabetes and gout has passed two kidney stones. A stone analysis shows pure uric acid. CT shows a small nonobstructing renal stone not visible on plain radiograph.\n\nUrine pH is 5.1, urine volume is 1.4 L per day, urinary uric acid excretion is normal and kidney function is normal.",
+  "lead": "Which of the following is the most appropriate therapy, along with higher fluid intake?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Allopurinol"
+   },
+   {
+    "id": "B",
+    "text": "Hydrochlorothiazide"
+   },
+   {
+    "id": "C",
+    "text": "Potassium citrate"
+   },
+   {
+    "id": "D",
+    "text": "Ammonium chloride"
+   },
+   {
+    "id": "E",
+    "text": "Probenecid"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Treat uric acid stones by alkalinizing the urine.",
+   "correct": "Persistently acidic urine, typical of insulin resistance, is the main driver: uric acid is poorly soluble below pH 5.5. Raising urine pH to about 6.0 to 6.5 with potassium citrate prevents and can even dissolve these stones.",
+   "distractors": {
+    "A": "Xanthine oxidase inhibitors help when urate excretion is high or alkalinization fails, not first here.",
+    "B": "Thiazides lower urine calcium and raise serum urate.",
+    "D": "Acidifying the urine would make uric acid even less soluble.",
+    "E": "Uricosurics increase urine urate and promote stones."
+   },
+   "pearl": "Uric acid stones melt in less acidic urine.",
+   "highYield": [
+    "Radiolucent on plain film, visible on CT.",
+    "Aim urine volume of at least 2.5 L daily.",
+    "Target urine pH about 6.0-6.5; much higher favors calcium phosphate.",
+    "Reduce animal protein."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Raise the pH, not just the water",
+    "meaning": "Alkalinization matters more than urate lowering."
+   }
+  },
+  "refs": [
+   "American Urological Association guideline on medical management of kidney stones"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-renal-016",
+  "step": "im",
+  "system": "renal",
+  "discipline": "treatment",
+  "exams": [
+   "im"
+  ],
+  "topic": "Adding a 5-alpha reductase inhibitor",
+  "difficulty": 1,
+  "tags": [
+   "bph",
+   "finasteride"
+  ],
+  "stem": "A 69-year-old man with benign prostatic hyperplasia still has weak stream and nocturia after 6 months of tamsulosin. He drinks little in the evening and takes no decongestants or diuretics.\n\nThe prostate is smooth and enlarged, estimated at 65 mL on ultrasound. PSA is 2.4 ng/mL, urinalysis is normal and postvoid residual is 90 mL.",
+  "lead": "Which of the following is the most appropriate addition?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Oxybutynin"
+   },
+   {
+    "id": "B",
+    "text": "Doxazosin"
+   },
+   {
+    "id": "C",
+    "text": "Desmopressin"
+   },
+   {
+    "id": "D",
+    "text": "Finasteride"
+   },
+   {
+    "id": "E",
+    "text": "Testosterone"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Add a 5-alpha reductase inhibitor for a large prostate.",
+   "correct": "With persistent symptoms and a prostate above about 30 mL, combining a 5-alpha reductase inhibitor with an alpha blocker reduces progression, retention and need for surgery. Benefit takes 3 to 6 months. It roughly halves PSA, so double the value when interpreting it.",
+   "distractors": {
+    "A": "Antimuscarinics treat storage symptoms and can worsen emptying with a raised residual.",
+    "B": "A second alpha blocker adds hypotension without benefit.",
+    "C": "It risks hyponatremia in older men and does not address obstruction.",
+    "E": "Androgen therapy does not relieve obstruction."
+   },
+   "pearl": "Large gland: alpha blocker for now, finasteride for later.",
+   "highYield": [
+    "5-alpha reductase inhibitors shrink the gland over months.",
+    "Double the PSA of a man on finasteride to compare.",
+    "Side effects: lower libido, erectile and ejaculatory problems.",
+    "Refer for retention, hematuria, recurrent infection or kidney injury."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Alpha relaxes, finasteride shrinks",
+    "meaning": "Fast symptom relief versus slow size reduction."
+   }
+  },
+  "refs": [
+   "American Urological Association guideline on benign prostatic hyperplasia"
+  ],
+  "status": "draft-ai"
+ }
+]

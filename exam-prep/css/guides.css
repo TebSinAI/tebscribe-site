@@ -1,0 +1,36 @@
+/* guides.css — study guides (#/guides) for the exam pages. Classes tbg-*. Uses the tokens of practice.css. */
+.tbg-grid{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+.tbg-card{display:flex;flex-direction:column;gap:.5rem;height:100%}
+.tbg-card__t{font-weight:700;font-size:var(--tbq-fs-md);line-height:1.3}
+.tbg-card__m{display:flex;flex-wrap:wrap;gap:.4rem}
+.tbg-weak{border-inline-start:4px solid var(--tbq-warn)}
+.tbg-weak__list{margin:.5rem 0 0;padding-inline-start:1.2em}
+.tbg-weak__list li+li{margin-block-start:.35rem}
+.tbg-weak__list a{font-weight:600}
+.tbg-sec>*+*{margin-block-start:.8rem}
+.tbg-actions{margin-block-start:.4rem}
+.tbg-facts{list-style:none;margin:0;padding:0}
+.tbg-facts li{display:grid;grid-template-columns:auto 1fr;gap:.7rem;align-items:start;padding:.55rem 0;border-block-end:1px solid var(--tbq-line)}
+.tbg-facts li:last-child{border-block-end:0}
+.tbg-facts input{inline-size:1.25rem;block-size:1.25rem;margin-block-start:.15rem;accent-color:var(--tbq-accent)}
+.tbg-facts label{line-height:1.5;cursor:pointer}
+.tbg-facts input:checked+label{color:var(--tbq-fg2)}
+.tbg-mns{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.tbg-mns>*{margin:0}
+.tbg-tool+.tbg-tool{margin-block-start:1.1rem}
+.tbg-algo{padding:.9rem 1rem;border-radius:12px;background:var(--tbq-panel2);border-inline-start:4px solid var(--tbq-accent)}
+.tbg-algo__h{font-size:var(--tbq-fs-md);font-weight:700;margin:0 0 .5rem}
+.tbg-algo__steps{margin:0;padding-inline-start:1.4em}
+.tbg-algo__steps li{line-height:1.5}
+.tbg-algo__steps li+li{margin-block-start:.4rem}
+.tbg-algo__steps li::marker{font-weight:700;color:var(--tbq-accent)}
+.tbg-traps{border-inline-start:4px solid var(--tbq-bad)}
+.tbg-traps__list{margin:0;padding-inline-start:1.3em}
+.tbg-traps__list li{line-height:1.5}
+.tbg-traps__list li+li{margin-block-start:.45rem}
+.tbg-pager{justify-content:space-between}
+@media print{
+  .tbg-actions,.tbg-pager,.tbg-facts input{display:none!important}
+  .tbg-facts li{grid-template-columns:1fr}
+  .tbg-sec{break-inside:auto;box-shadow:none!important}
+}

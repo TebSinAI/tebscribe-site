@@ -1,0 +1,269 @@
+{
+ "system": "cardio",
+ "overview": "At board level the diagnosis is usually not the hard part. The questions ask what comes next when first-line therapy is already in place, which drug the comorbidity forbids, whether a number crosses an intervention threshold, and when the right answer is to do nothing more. Revise guideline-directed therapy for heart failure and coronary disease, anticoagulation around procedures, valve and aortic thresholds, and the discriminators between look-alike conditions.",
+ "focus": {
+  "im": [
+   "Cardiovascular disease is one of the largest sections of the published internal medicine outline: coronary disease, heart failure and arrhythmia carry much of it.",
+   "Expect management with constraints: kidney function, bleeding risk, pregnancy, drug interactions, frailty and a failed first-line choice.",
+   "Know intervention thresholds with exact numbers for valves, aorta, defibrillators and resynchronization.",
+   "Know when testing adds nothing: preoperative stress tests, revascularization in stable disease, routine surveillance."
+  ]
+ },
+ "mustKnow": [
+  "HFrEF (EF 40% or less): ARNI preferred, beta-blocker (carvedilol, metoprolol succinate or bisoprolol), MRA (potassium under 5.0, eGFR above 30) and SGLT2 inhibitor, started early together. Stop an ACE inhibitor 36 hours before an ARNI.",
+  "HFrEF add-ons: hydralazine-isosorbide dinitrate for Black patients still in NYHA III-IV; ivabradine if sinus rhythm 70/min or more on maximal beta-blocker; IV iron if ferritin under 100, or 100-299 with transferrin saturation under 20%; vericiguat after worsening.",
+  "ICD for primary prevention: EF 35% or less with NYHA II-III (or 30% or less with NYHA I) despite GDMT, at least 40 days after MI and 90 days after revascularization, with over 1 year expected survival. CRT strongest: sinus rhythm, LBBB, QRS 150 ms or more, EF 35% or less.",
+  "HFpEF (EF 50% or more): diuretic for congestion, SGLT2 inhibitor, finerenone or spironolactone, semaglutide or tirzepatide with obesity (ACC pathway 2026). Treat pressure, AF and sleep apnea. Look for amyloid, pericardial and valve mimics.",
+  "NSTE-ACS: refractory angina, shock, acute heart failure or ventricular arrhythmia need angiography within 2 hours; high risk (GRACE above 140, rising troponin, ST changes) within 24 hours. No fibrinolysis without ST elevation.",
+  "After ACS (ACC/AHA 2025): aspirin plus ticagrelor or prasugrel for 12 months by default; with ticagrelor, aspirin may be stopped after 1 month or more to cut bleeding. Prasugrel is contraindicated after stroke or TIA. High-intensity statin, then ezetimibe or PCSK9 antibody.",
+  "LDL goals (ACC/AHA 2026): very high-risk ASCVD under 55 mg/dL, other ASCVD under 70; primary prevention under 100 at borderline or intermediate risk and under 70 at high risk.",
+  "AF (ACC/AHA/ACCP/HRS 2023): DOAC over warfarin except mechanical valve or moderate-severe mitral stenosis. Early rhythm control is favoured; ablation is first-line for selected patients and for HFrEF. No flecainide or propafenone with structural or coronary disease.",
+  "AF with PCI: DOAC plus clopidogrel, stop aspirin after 1-4 weeks; after 12 months (6 for stable disease with high bleeding risk) continue the DOAC alone. AF of 48 hours or unknown duration: 3 weeks of anticoagulation or TEE before cardioversion, then at least 4 weeks after.",
+  "Preexcited AF: cardiovert if unstable; if stable, IV procainamide or ibutilide. Never adenosine, beta-blocker, diltiazem, verapamil, digoxin or IV amiodarone.",
+  "Severe aortic stenosis: Vmax 4.0 m/s or more, mean gradient 40 mm Hg or more, area 1.0 cm2 or less. Replace if symptomatic or EF under 50%. Low-gradient with low EF: low-dose dobutamine echo.",
+  "Chronic severe primary MR: operate (repair preferred) for symptoms, EF 60% or less, or end-systolic diameter 40 mm or more. Chronic severe AR: symptoms, EF 55% or less, or end-systolic diameter above 50 mm.",
+  "Rheumatic mitral stenosis, symptomatic with area 1.5 cm2 or less and pliable valve: percutaneous balloon commissurotomy, if no left atrial thrombus and less than moderate MR.",
+  "Mechanical valves: warfarin only. INR 2.5 for a bileaflet aortic valve without risk factors, 3.0 for mitral or with AF, prior embolism or low EF. DOACs are contraindicated.",
+  "Thoracic aorta (ACC/AHA 2022): repair the root or ascending aorta at 5.5 cm, or 5.0 cm with Marfan, bicuspid valve with risk factors or an experienced center; lower for Loeys-Dietz. Type A dissection: surgery; type B: blood pressure and heart rate control, TEVAR if complicated.",
+  "Pericarditis: NSAID plus colchicine 3 months (6 if recurrent). For recurrent disease with inflammation despite these, IL-1 blockade is preferred over steroids (ACC 2025). Fever, large effusion, tamponade, anticoagulation or NSAID failure mean admission.",
+  "Perioperative (ACC/AHA 2024, reaffirmed 2026): no stress test if functional capacity is 4 METs or more. Stop SGLT2 inhibitors 3 days before (ertugliflozin 4). Do not start a beta-blocker on the day of surgery. Continue statins.",
+  "Elective noncardiac surgery after PCI: ideally 12 months after ACS, at least 6 months after a drug-eluting stent for stable disease, 3 months only if time-sensitive; at least 14 days after balloon angioplasty. No routine bridging for AF.",
+  "Syncope with exertion, while supine, without prodrome, with structural heart disease or abnormal ECG needs admission or urgent cardiac workup.",
+  "Endocarditis: three sets of cultures before antibiotics; early surgery for heart failure, abscess, heart block, fungal or resistant organisms, persistent bacteremia, or large mobile vegetations with emboli. Streptococcus gallolyticus calls for colonoscopy."
+ ],
+ "mnemonics": [
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "RCRI",
+   "meaning": [
+    "Renal: creatinine above 2.0 mg/dL",
+    "Cerebrovascular disease, coronary disease or congestive heart failure",
+    "Risky surgery: intraperitoneal, intrathoracic or suprainguinal vascular",
+    "Insulin-treated diabetes"
+   ],
+   "note": "Revised Cardiac Risk Index; six items in total, 2 or more means elevated risk."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "40 and 90: wait before the box",
+   "meaning": "No primary-prevention ICD until 40 days after MI and 90 days after revascularization, because the ventricle may recover."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "MR 60-40, AR 55-50",
+   "meaning": "Operate on silent severe primary MR at EF 60% or less or end-systolic diameter 40 mm or more; on AR at EF 55% or less or end-systolic diameter above 50 mm."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Delta wave: do not dam the node",
+   "meaning": "In preexcited AF, blocking the AV node forces impulses down the fast accessory pathway and can cause ventricular fibrillation."
+  },
+  {
+   "type": "contrast",
+   "source": "original",
+   "text": "Constriction shares, restriction does not",
+   "meaning": "In constriction the ventricles compete inside a fixed shell: septal bounce, respiratory variation, ventricular interdependence, calcified pericardium. In restriction the stiff muscle shows high natriuretic peptide and low tissue velocity."
+  },
+  {
+   "type": "image",
+   "source": "original",
+   "text": "A thick wall with a quiet ECG",
+   "meaning": "Picture a heavy stone wall that sends almost no signal: increased wall thickness with low or normal voltage suggests amyloid, especially with carpal tunnel or neuropathy."
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "HAS",
+   "meaning": [
+    "Hypertension uncontrolled",
+    "Abnormal kidney or liver function",
+    "Stroke history"
+   ],
+   "note": "Start of HAS-BLED; then bleeding, labile INR, elderly, drugs or alcohol. It finds risks to fix, not a reason by itself to withhold anticoagulation."
+  },
+  {
+   "type": "story",
+   "source": "original",
+   "text": "The gut leaves a calling card on the valve",
+   "meaning": "An older adult has endocarditis with Streptococcus gallolyticus. Treat the valve, then look in the colon, where a neoplasm often let the organism through."
+  }
+ ],
+ "tools": [
+  {
+   "kind": "table",
+   "title": "Murmurs and dynamic manoeuvres",
+   "headers": [
+    "Manoeuvre",
+    "Effect",
+    "Use"
+   ],
+   "rows": [
+    [
+     "Inspiration",
+     "Right-sided murmurs louder",
+     "Tricuspid regurgitation versus mitral"
+    ],
+    [
+     "Valsalva or standing",
+     "HCM louder, AS softer; prolapse click earlier",
+     "Separates HCM from AS"
+    ],
+    [
+     "Squatting or passive leg raise",
+     "HCM softer, AS louder",
+     "Same"
+    ],
+    [
+     "Handgrip (more afterload)",
+     "MR, AR and VSD louder; HCM and AS softer",
+     "Separates MR from AS"
+    ],
+    [
+     "Beat after a pause",
+     "AS louder, MR unchanged",
+     "Irregular rhythms"
+    ],
+    [
+     "Austin Flint",
+     "Apical diastolic rumble without opening snap",
+     "Severe AR, not mitral stenosis"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Valve intervention thresholds (ACC/AHA 2020)",
+   "headers": [
+    "Lesion",
+    "Intervene when",
+    "Preferred procedure"
+   ],
+   "rows": [
+    [
+     "Severe aortic stenosis",
+     "Symptoms, EF under 50%, or other cardiac surgery; consider if very severe (5 m/s) and low risk",
+     "Under 65: surgery; over 80 or high risk: TAVR; between: shared decision"
+    ],
+    [
+     "Chronic severe AR",
+     "Symptoms, EF 55% or less, end-systolic diameter above 50 mm",
+     "Surgical replacement"
+    ],
+    [
+     "Chronic severe primary MR",
+     "Symptoms, EF 60% or less, end-systolic diameter 40 mm or more",
+     "Repair; transcatheter edge-to-edge if surgery too risky"
+    ],
+    [
+     "Secondary MR",
+     "Persistent severe symptoms after GDMT (and CRT)",
+     "Transcatheter edge-to-edge repair in suitable anatomy"
+    ],
+    [
+     "Rheumatic mitral stenosis",
+     "Symptoms with area 1.5 cm2 or less",
+     "Balloon commissurotomy if favourable"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Antiarrhythmic choice in AF",
+   "headers": [
+    "Situation",
+    "Reasonable",
+    "Avoid"
+   ],
+   "rows": [
+    [
+     "No structural disease",
+     "Flecainide or propafenone (with AV nodal blocker), dronedarone, sotalol, dofetilide",
+     "Amiodarone as first choice (toxicity)"
+    ],
+    [
+     "Coronary disease, normal EF",
+     "Sotalol, dofetilide, dronedarone",
+     "Flecainide, propafenone"
+    ],
+    [
+     "HFrEF",
+     "Ablation; amiodarone or dofetilide",
+     "Flecainide, propafenone, dronedarone in advanced failure"
+    ],
+    [
+     "Kidney disease",
+     "Amiodarone",
+     "Dofetilide or sotalol with low clearance"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Pericardial disease look-alikes",
+   "headers": [
+    "Condition",
+    "Bedside clue",
+    "Key test or treatment"
+   ],
+   "rows": [
+    [
+     "Acute pericarditis",
+     "Positional pain, rub, diffuse ST elevation",
+     "NSAID plus colchicine"
+    ],
+    [
+     "Tamponade",
+     "Hypotension, high JVP, pulsus paradoxus, alternans",
+     "Echo and pericardiocentesis"
+    ],
+    [
+     "Constriction",
+     "Kussmaul sign, knock, ascites",
+     "Echo, CT or MRI; pericardiectomy if chronic"
+    ],
+    [
+     "Restrictive cardiomyopathy",
+     "High natriuretic peptide, thick walls",
+     "MRI, amyloid workup"
+    ]
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Anticoagulant around a procedure",
+   "steps": [
+    "Decide whether it must be stopped: many minor skin, dental and cataract procedures do not require it.",
+    "DOAC, low bleeding risk: skip 1 day before; high bleeding risk: skip 2 days before (longer for dabigatran with reduced kidney function).",
+    "Restart about 24 hours after low-risk and 48-72 hours after high-risk procedures once hemostasis is secure.",
+    "Warfarin: stop about 5 days before and check INR.",
+    "Bridge warfarin only for high thrombotic risk (mechanical mitral valve, recent stroke or embolism, severe thrombophilia); not for routine AF."
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Preoperative cardiac assessment",
+   "steps": [
+    "Emergency surgery: proceed with monitoring.",
+    "Active condition (ACS, decompensated heart failure, unstable arrhythmia, severe symptomatic valve disease): treat first.",
+    "Estimate risk with a validated tool such as RCRI; low risk goes to surgery.",
+    "Elevated risk: assess functional capacity; 4 METs or more goes to surgery.",
+    "Poor or unknown capacity: consider BNP and, only if the result would change management, stress testing or coronary CT."
+   ]
+  }
+ ],
+ "traps": [
+  "Revascularizing or stress testing before surgery just to get clearance. Do it only if it would be indicated anyway.",
+  "Placing an ICD within 40 days of MI, or before GDMT has had a chance to raise the EF.",
+  "Stopping guideline therapy because creatinine rose modestly during effective decongestion.",
+  "Using a DOAC with a mechanical valve or moderate-severe rheumatic mitral stenosis.",
+  "Continuing aspirin with a DOAC in stable coronary disease more than a year after PCI: bleeding rises without benefit.",
+  "Giving a vasodilator or heavy diuresis in severe aortic stenosis or tamponade without recognising preload dependence.",
+  "Reaching for steroids first in pericarditis, which raises the risk of recurrence.",
+  "Lowering blood pressure in type B dissection with a vasodilator before the heart rate is controlled.",
+  "Calling low-gradient aortic stenosis mild when the ejection fraction is low and the valve area is small."
+ ]
+}

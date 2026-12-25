@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-tb-nav-pad-off>
+<head>
+<script>
+/* Campaign tags from the landing URL, kept for this tab only (sessionStorage "tb_utm"),
+   same as the rest of the site. Values cut to 64 chars. */
+(function () {
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], u = {}, found = false;
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = (q.get(k) || "").trim().slice(0, 64); if (v) { u[k] = v; found = true; } });
+  } catch (e) {}
+  try {
+    if (found) sessionStorage.setItem("tb_utm", JSON.stringify(u));
+    else {
+      var saved = JSON.parse(sessionStorage.getItem("tb_utm") || "{}") || {};
+      KEYS.forEach(function (k) { if (typeof saved[k] === "string" && saved[k]) u[k] = saved[k].slice(0, 64); });
+    }
+  } catch (e) {}
+  window.tbUtm = u;
+})();
+</script>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Free PANRE and PANRE-LA Practice Questions | TebScribe</title>
+<meta name="description" content="Free PANRE and PANRE-LA practice questions with a timed 240-question simulation and a study guide for each system. No sign-up. Not affiliated with NCCPA." />
+<link rel="canonical" href="https://tebscribe.com/panre/" />
+<meta property="og:title" content="Free PANRE and PANRE-LA Practice Questions | TebScribe" />
+<meta property="og:description" content="Free PANRE and PANRE-LA practice questions with a timed 240-question simulation and a study guide for each system. No sign-up. Not affiliated with NCCPA." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tebscribe.com/panre/" />
+<meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#06070C" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" type="image/png" sizes="32x32" href="/exam-prep/icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="/exam-prep/icons/apple-touch-icon.png" />
+<link rel="manifest" href="manifest.webmanifest" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="PANRE Practice" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"PANRE Practice by TebScribe","alternateName":"PANRE Practice","url":"https://tebscribe.com/panre/","description":"Free practice questions and study guides for the PANRE (Physician Assistant National Recertifying Examination), for certified PAs who are recertifying. Original questions drafted with AI assistance; not yet reviewed by a physician. Runs in the browser with no account. For study practice only. PANRE and PANRE-LA are exams of the National Commission on Certification of Physician Assistants (NCCPA), which is not affiliated with and does not sponsor or endorse this site.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"student","audienceType":"Physician assistants"},"isPartOf":{"@type":"WebSite","name":"TebScribe","url":"https://tebscribe.com/"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"}}</script>
+<script src="/tb-nav.js?v=2"></script>
+<script defer src="/tb-consent.js?v=4" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-beacon.js" data-property="tebscribe"></script>
+<link rel="stylesheet" href="/exam-prep/css/practice.css?v=1" />
+<link rel="stylesheet" href="/exam-prep/css/exam.css?v=1" />
+<link rel="stylesheet" href="/exam-prep/css/sim.css?v=1" />
+<link rel="stylesheet" href="/exam-prep/css/views.css?v=1" />
+<link rel="stylesheet" href="/exam-prep/css/report.css?v=1" />
+<link rel="stylesheet" href="/exam-prep/css/learn.css?v=1" />
+<link rel="stylesheet" href="/exam-prep/css/guides.css?v=1" />
+</head>
+<body>
+<a class="tbq-skip" href="#tbq-app">Skip to the practice app</a>
+
+<main id="tbq-app" tabindex="-1">
+ <!-- Static intro: what a reader or a search engine gets without JavaScript. app.js lifts it into the Home view.
+      Written by _tools/exam-prep/build.mjs. -->
+ <section id="tbq-intro" class="tbq-intro">
+  <div class="tbq-intro__hero">
+  <div class="tbq-intro__main">
+  <p class="tbq-crumb"><span class="tbq-crumb__back"><a href="/exams/">&larr; All exams</a> · </span><a href="#/guides">Study guides by subject</a></p>
+  <h1>Free PANRE and PANRE-LA practice for certified PAs</h1>
+  <p class="tbq-lede"><strong class="tbq-start">Start now. No sign-up, no ads, no cost.</strong> 772 original practice questions for the Physician Assistant National Recertifying Examination, with exam-style timing, an explanation for every choice, memory aids and 15 study guides. Add it to your phone&#39;s home screen and it works offline, between patients or on the train.</p>
+  </div>
+  <div class="tbq-intro__side">
+  <p class="tbq-ask">All we ask is honest feedback: tell us what works, what doesn't and what you need next. <a href="#/feedback">Tell us what you need</a>.</p>
+
+  <noscript>
+   <p class="tbq-banner tbq-banner--warning">This practice tool needs JavaScript to run tests and save your progress. Turn JavaScript on in your browser and reload this page. To send us feedback, email <a href="mailto:support@tebscribe.com?subject=PANRE%20practice%20feedback">support@tebscribe.com</a>.</p>
+  </noscript>
+  </div>
+  </div>
+
+  <div class="tbq-intro__more">
+  <section class="tbq-intro__part" aria-labelledby="the-exam">
+  <h2 id="the-exam">What the exam looks like</h2>
+  <p>The PANRE is the test-center exam that certified PAs can take in years 9 and 10 of the certification cycle: 240 multiple-choice questions in four blocks of 60, with 60 minutes for each block, a 15-minute tutorial and 45 minutes of break time in all. Scores run from 200 to 800 and the passing score is 379. The other route is the PANRE-LA, a longitudinal assessment done online: 25 questions each quarter, 5 minutes for each question, references allowed, over up to 12 quarters, with the best eight quarters counted. Both use the same content blueprint, which gives the most weight to cardiovascular (12%), gastrointestinal (10%) and pulmonary (10%) topics and stresses core knowledge for practice.</p>
+  <p class="tbq-small">Source: <a href="https://www.nccpa.net/maintain-certification/" rel="noopener">Maintain certification (NCCPA)</a> · <a href="https://www.nccpa.net/wp-content/uploads/PANRE-PANRELA-CB.pdf" rel="noopener">PANRE and PANRE-LA content blueprint (PDF)</a>, checked December 25, 2026. Formats change, so confirm on the official page.</p>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="subjects">
+  <h2 id="subjects">Subjects and study guides</h2>
+  <p>The published outline gives each subject a share of the exam, and the simulation here follows it. Each name opens the study guide:</p>
+  <ul>
+   <li><a href="#/guides/cardio">Cardiovascular</a>: 12%</li>
+   <li><a href="#/guides/gi">Gastrointestinal &amp; nutrition</a>: 10%</li>
+   <li><a href="#/guides/pulm">Pulmonary</a>: 10%</li>
+   <li><a href="#/guides/endo">Endocrine</a>: 8%</li>
+   <li><a href="#/guides/eent">Eyes, ears, nose &amp; throat</a>: 8%</li>
+   <li><a href="#/guides/msk">Musculoskeletal</a>: 8%</li>
+   <li><a href="#/guides/id">Infectious disease</a>: 7%</li>
+   <li><a href="#/guides/psych">Psychiatry &amp; behavioral health</a>: 7%</li>
+   <li><a href="#/guides/derm">Dermatology</a>: 5%</li>
+   <li><a href="#/guides/gu">Genitourinary</a>: 5%</li>
+   <li><a href="#/guides/neuro">Neurologic</a>: 5%</li>
+   <li><a href="#/guides/repro">Reproductive &amp; pregnancy</a>: 5%</li>
+   <li><a href="#/guides/heme">Hematology &amp; oncology</a>: 4%</li>
+   <li><a href="#/guides/renal">Renal &amp; electrolytes</a>: 4%</li>
+   <li><a href="#/guides/pro">Professional practice, prevention &amp; statistics</a>: 2%</li>
+  </ul>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="whats-in">
+  <h2 id="whats-in">What is in it</h2>
+  <ul>
+   <li><strong>Study guides.</strong> One for each subject: where to focus for this exam, must-know facts, memory aids, compare tables, decision pathways and common traps. <a href="#/guides">Open the study guides</a>.</li>
+   <li><strong>An exam simulation.</strong> Four 60-question blocks of 60 minutes, with 45 minutes of break time. It is TebScribe&#39;s own practice screen, not the official software.</li>
+   <li><strong>Build your own test.</strong> Choose the subjects and question types, the number of questions, when to see the explanations, and whether a timer runs.</li>
+   <li><strong>An explanation for every question.</strong> Why the answer is right, why each other choice is wrong, the high-yield points and what to review next.</li>
+   <li><strong>Your own performance view.</strong> Accuracy by subject and question type, shown as a range, plus a study plan built from your exam date, the reviews that are due and the questions you missed.</li>
+   <li><strong>Saved in this browser only.</strong> No account and no sign-up. Your answers and notes stay on this device, and you can export a backup file, move it to another device or delete everything at any time. Only if you accepted analytics on the site&#39;s cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions, and the choices ticked on the feedback form), with no notes, written text or personal details. No ads, and we never sell your data.</li>
+   <li><strong>Works offline.</strong> Add it to your home screen from the browser (<a href="#/install">how</a>). After the first visit it works without a connection, except in private windows.</li>
+   <li><strong>Doing the PANRE-LA?</strong> Use short untimed tests of 25 questions with explanations after each one, and open the study guide for any subject you miss. That mirrors one quarter.</li>
+  </ul>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="how-made">
+  <h2 id="how-made">How the questions were made, and what this is not</h2>
+  <ul>
+   <li><strong>Drafted with AI, not yet physician-reviewed.</strong> All questions are original. An independent AI reader checked each one a second time. Unless a question says so, no physician has reviewed it yet, and it carries the label &ldquo;Draft: awaiting physician review&rdquo;. Drafts can contain mistakes: check anything that looks wrong against a current reference, and report it.</li>
+   <li><strong>Shared questions.</strong> Some questions also appear in TebScribe&#39;s <a href="/IMG/practice/">USMLE practice</a>, where the same medicine is tested.</li>
+   <li><strong>Not official.</strong> PANRE and PANRE-LA are exams of the National Commission on Certification of Physician Assistants (NCCPA), which is not affiliated with and does not sponsor or endorse this site.</li>
+   <li><strong>Not real exam questions.</strong> Nothing here is copied or recalled from an actual examination.</li>
+   <li><strong>Not a score predictor.</strong> The tool does not estimate your score or your chance of passing.</li>
+   <li><strong>Not medical advice.</strong> It is for study practice only and must not be used to make decisions about patient care.</li>
+  </ul>
+  </section>
+  </div>
+ </section>
+</main>
+
+<div id="tbq-status" class="tbq-vh" role="status" aria-live="polite"></div>
+<div id="tbq-overlays"></div>
+
+<footer class="tbq-foot"><p>PANRE Practice by TebScribe is for study only and is not medical advice. PANRE and PANRE-LA are exams of the National Commission on Certification of Physician Assistants (NCCPA), which is not affiliated with and does not sponsor or endorse this site. <a href="/exams/">All exams</a> · <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+
+<script defer src="exam.js?v=1"></script>
+<script defer src="/exam-prep/js/store.js?v=1"></script>
+<script defer src="/exam-prep/js/report.js?v=1"></script>
+<script defer src="/exam-prep/js/analytics.js?v=1"></script>
+<script defer src="/exam-prep/js/app.js?v=1"></script>
+<script defer src="/exam-prep/js/grow.js?v=1"></script>
+<script defer src="/exam-prep/js/exam.js?v=1"></script>
+<script defer src="/exam-prep/js/sim.js?v=1"></script>
+<script defer src="/exam-prep/js/views.js?v=1"></script>
+<script defer src="/exam-prep/js/report-ui.js?v=1"></script>
+<script defer src="/exam-prep/js/learn.js?v=1"></script>
+<script defer src="/exam-prep/js/guides.js?v=1"></script>
+<script defer src="/exam-prep/js/memorize.js?v=1"></script>
+<script defer src="/exam-prep/js/feedback.js?v=1"></script>
+</body>
+</html>

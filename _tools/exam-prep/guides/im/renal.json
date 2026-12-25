@@ -1,0 +1,254 @@
+{
+ "system": "renal",
+ "overview": "Nephrology at board level rewards method: read every blood gas with gap and compensation, work sodium and potassium from volume status and urine chemistry, sort kidney injury by sediment, and know which glomerular diseases cannot wait. Chronic kidney disease questions turn on drug layering, dialysis preparation and what to avoid. Urology items cover stones, prostate, hematuria and obstruction.",
+ "focus": {
+  "im": [
+   "Mixed acid-base disorders, delta ratio, osmolar gap, urine anion gap and urine chloride.",
+   "Sodium correction limits and calculations, and rescue of overcorrection.",
+   "Acute kidney injury in cirrhosis, heart failure, after procedures and from drugs; when to start dialysis.",
+   "Layered kidney protection in diabetic and albuminuric disease, and safe prescribing at low eGFR.",
+   "Rapidly progressive glomerulonephritis: recognizing it and starting therapy before delay costs nephrons."
+  ]
+ },
+ "mustKnow": [
+  "Metabolic acidosis: expected PCO2 = 1.5 x HCO3 + 8 plus or minus 2. Metabolic alkalosis: PCO2 rises about 0.7 mm Hg per 1 mEq/L of bicarbonate.",
+  "Delta ratio = (AG - 12)/(24 - HCO3): under 1 adds non-gap acidosis, over 2 adds alkalosis. Correct AG up 2.5 per 1 g/dL albumin below 4.",
+  "Osmolar gap = measured - (2Na + glucose/18 + BUN/2.8); over 10 suggests toxic alcohol.",
+  "Normal gap acidosis: urine anion gap negative in diarrhea, positive in renal tubular acidosis.",
+  "Alkalosis: low urine chloride is saline responsive; high chloride means diuretics, Bartter, Gitelman or mineralocorticoid excess.",
+  "Chronic hyponatremia: limit rise to about 8 mEq/L per day in high-risk patients; relower with water and desmopressin if overshot.",
+  "Free water deficit = total body water x (Na/140 - 1). Lithium nephrogenic DI is treated with amiloride.",
+  "CKD with albuminuria: maximal ACE inhibitor or ARB, SGLT2 inhibitor (eGFR 20 or more), then finerenone in type 2 diabetes; statin from age 50.",
+  "Refer for transplant evaluation well before dialysis (6-12 months ahead); US waiting time can accrue from eGFR 20 or less; avoid PICCs and subclavian lines in advanced CKD.",
+  "Dialysis: refractory acidosis, potassium or overload, dialyzable toxin, uremic pericarditis or encephalopathy. Early start without these does not help.",
+  "Anemia of CKD: replete iron first; do not target hemoglobin above 11.5 with ESAs (stroke and thrombosis).",
+  "Nephritic with low complement: lupus, infection-related, membranoproliferative, cryoglobulins. Normal complement: IgA, ANCA, anti-GBM.",
+  "Membranous: anti-PLA2R; clot risk highest with low albumin. IgA nephropathy (KDIGO 2025): aim proteinuria under 0.5 g/day.",
+  "Lupus class III or IV: glucocorticoids plus mycophenolate or cyclophosphamide, with possible belimumab or calcineurin inhibitor.",
+  "Hepatorenal AKI: albumin plus terlipressin (not if hypoxemic) or norepinephrine.",
+  "ADPKD rapid progression: tolvaptan with liver monitoring; ACE inhibitor or ARB for pressure.",
+  "Stones: thiazide for hypercalciuria, citrate for low citrate or uric acid, fluids for all; infected obstruction needs decompression.",
+  "Gross hematuria needs cystoscopy and upper tract imaging. Microhematuria is risk stratified (AUA/SUFU 2025); high risk needs cystoscopy and CT urography."
+ ],
+ "mnemonics": [
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "GOLDMARK",
+   "meaning": [
+    "Glycols",
+    "Oxoproline",
+    "L-lactate",
+    "D-lactate",
+    "Methanol",
+    "Aspirin",
+    "Renal failure",
+    "Ketoacidosis"
+   ],
+   "note": "High anion gap acidosis."
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "AEIOU",
+   "meaning": [
+    "Acidosis not responding to treatment",
+    "Electrolytes, mainly refractory potassium",
+    "Ingestion of a dialyzable toxin",
+    "Overload of fluid not responding to diuretics",
+    "Uremic signs such as pericarditis or encephalopathy"
+   ],
+   "note": "Urgent dialysis."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "1 has stones, 4 has high K",
+   "meaning": "Distal RTA makes stones; type 4 raises potassium."
+  },
+  {
+   "type": "contrast",
+   "source": "original",
+   "text": "Gitelman holds calcium, Bartter wastes it",
+   "meaning": "Thiazide-like versus loop-like."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Save the veins",
+   "meaning": "No PICC or subclavian line when dialysis is in the future."
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "CRAB",
+   "meaning": [
+    "Calcium raised",
+    "Renal injury",
+    "Anemia",
+    "Bone lesions"
+   ],
+   "note": "Myeloma organ damage."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Squeeze and fill",
+   "meaning": "Hepatorenal syndrome: vasoconstrictor plus albumin."
+  }
+ ],
+ "tools": [
+  {
+   "kind": "table",
+   "title": "Renal tubular acidosis",
+   "headers": [
+    "Type",
+    "Potassium",
+    "Urine pH",
+    "Causes"
+   ],
+   "rows": [
+    [
+     "1 distal",
+     "Low",
+     "Above 5.5",
+     "Sjogren, lupus, amphotericin"
+    ],
+    [
+     "2 proximal",
+     "Low",
+     "Below 5.5 when stable",
+     "Myeloma, tenofovir, acetazolamide"
+    ],
+    [
+     "4",
+     "High",
+     "Usually below 5.5",
+     "Diabetes, RAS blockers, trimethoprim, heparin"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Glomerular disease by complement",
+   "headers": [
+    "Disease",
+    "C3/C4",
+    "Clue",
+    "Treatment idea"
+   ],
+   "rows": [
+    [
+     "Infection-related",
+     "Low C3",
+     "Recent infection",
+     "Supportive"
+    ],
+    [
+     "Lupus",
+     "Low both",
+     "Anti-dsDNA",
+     "Immunosuppression by class"
+    ],
+    [
+     "Cryoglobulinemic",
+     "Low C4",
+     "Hepatitis C, purpura",
+     "Antivirals, rituximab"
+    ],
+    [
+     "IgA",
+     "Normal",
+     "Gross hematuria with URI",
+     "RAS blocker, SGLT2 inhibitor"
+    ],
+    [
+     "ANCA",
+     "Normal",
+     "Sinus, lung, nerves",
+     "Rituximab or cyclophosphamide, steroids"
+    ],
+    [
+     "Anti-GBM",
+     "Normal",
+     "Lung hemorrhage",
+     "Plasma exchange plus immunosuppression"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Drugs and the kidney",
+   "headers": [
+    "Drug",
+    "Problem",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "NSAIDs",
+     "Hemodynamic AKI, high K",
+     "Avoid in CKD"
+    ],
+    [
+     "Trimethoprim",
+     "Raises K and creatinine",
+     "Watch with RAS blockers"
+    ],
+    [
+     "Metformin",
+     "Accumulation",
+     "Halve at eGFR 30-44, stop under 30"
+    ],
+    [
+     "PPIs",
+     "Interstitial nephritis, low Mg",
+     "Stop if unneeded"
+    ],
+    [
+     "Lithium",
+     "Nephrogenic DI, chronic injury",
+     "Monitor level and sodium"
+    ],
+    [
+     "Tenofovir disoproxil",
+     "Proximal tubulopathy",
+     "Switch agent"
+    ]
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Hypokalemia",
+   "steps": [
+    "Exclude shift: insulin, beta agonists, periodic paralysis.",
+    "Check urine potassium: low means gut loss or past diuretics.",
+    "If renal wasting, check blood pressure.",
+    "Hypertensive: measure renin and aldosterone.",
+    "Normotensive: use acid-base status and urine chloride.",
+    "Replace magnesium along with potassium."
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Rapidly rising creatinine with active sediment",
+   "steps": [
+    "Treat hyperkalemia and overload.",
+    "Send complements, ANCA, anti-GBM, ANA, hepatitis and HIV tests.",
+    "Image the kidneys and arrange biopsy.",
+    "Give pulse glucocorticoids if suspicion is high and infection is excluded.",
+    "Add plasma exchange for anti-GBM disease and cyclophosphamide or rituximab as indicated."
+   ]
+  }
+ ],
+ "traps": [
+  "Accepting a normal pH without computing the anion gap.",
+  "Stopping diuretics in a still-congested patient for a modest creatinine rise.",
+  "Correcting chronic hyponatremia too quickly, especially with potassium repletion and after volume restoration, when water diuresis begins.",
+  "Trusting a dipstick to exclude light chain proteinuria.",
+  "Giving terlipressin to a hypoxemic patient with cirrhosis.",
+  "Placing a PICC in stage G4 or G5 disease.",
+  "Attributing delayed kidney injury after catheterization to contrast when the skin shows emboli.",
+  "Attributing hematuria to anticoagulation without evaluating it."
+ ]
+}

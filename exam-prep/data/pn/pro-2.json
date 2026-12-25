@@ -1,0 +1,2801 @@
+[
+ {
+  "id": "pn-s2-b1-q40",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Positive predictive value and prevalence",
+  "difficulty": 2,
+  "tags": [
+   "predictive-values",
+   "screening"
+  ],
+  "stem": "A new blood test for a rare cancer has 99% sensitivity and 99% specificity. It is used to screen a general population in which the cancer's prevalence is 0.1%. A patient's test result is positive.",
+  "lead": "Which statement is correct?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "The positive predictive value will be high because specificity is 99%"
+   },
+   {
+    "id": "B",
+    "text": "Sensitivity decreases as prevalence decreases"
+   },
+   {
+    "id": "C",
+    "text": "Most positive results in this population will be false positives"
+   },
+   {
+    "id": "D",
+    "text": "The negative predictive value will be low in this population"
+   },
+   {
+    "id": "E",
+    "text": "Raising the prevalence would lower the positive predictive value"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Understand that predictive values depend on prevalence, whereas sensitivity and specificity are properties of the test.",
+   "correct": "With a prevalence of only 0.1%, even a test with 99% specificity generates far more false positives (1% of the 99.9% without disease) than true positives, so most positives are false and the PPV is low, roughly 9%. In 100,000 people, 100 have the cancer and 99 test positive, while 999 of the 99,900 healthy people also test positive: 99 of 1,098 positives are true.",
+   "distractors": {
+    "A": "High specificity does not guarantee a high PPV; at a prevalence of 0.1% the PPV is only about 9%.",
+    "B": "Sensitivity and specificity are properties of the test and do not change with prevalence.",
+    "D": "The NPV in a low-prevalence population is very high, not low; here it is above 99.99%.",
+    "E": "Raising prevalence raises, not lowers, the PPV, because more of the positives are true positives."
+   },
+   "pearl": "Screening for a rare disease: even an excellent test gives mostly false positives. PPV rises with prevalence.",
+   "highYield": [
+    "When a disease is rare, even a very accurate test gives mostly false positives, so the positive predictive value is low.",
+    "Sensitivity and specificity belong to the test and do not change with prevalence.",
+    "As prevalence rises, PPV rises and NPV falls; as prevalence falls, PPV falls and NPV rises.",
+    "PPV = true positives / all positives; NPV = true negatives / all negatives.",
+    "To check quickly, imagine 100,000 people and count true and false positives."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Positive predictive value follows prevalence",
+    "meaning": "PPV moves in the same direction as prevalence: more disease in the population means more of the positive results are true. NPV moves the opposite way."
+   }
+  },
+  "refs": [
+   "Review: sensitivity, specificity, predictive values, and the effect of prevalence"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2-ebp-004",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Emergency exception to informed consent",
+  "difficulty": 1,
+  "tags": [
+   "implied-consent",
+   "emergency"
+  ],
+  "stem": "A woman who appears to be about 40 years old is brought to the emergency department by ambulance after being struck by a car. She carries no identification, and her mobile phone is locked. She opens her eyes only to pain and makes incomprehensible sounds. The left pupil is dilated and nonreactive. CT of the head shows a large left epidural hematoma with midline shift. The neurosurgeon states that she will die or be left with severe disability unless the hematoma is evacuated within the hour. Police are trying to identify her and locate relatives but have no leads.",
+  "lead": "Which of the following is the most appropriate next step regarding consent for surgery?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask the hospital administrator on call to sign the consent form"
+   },
+   {
+    "id": "B",
+    "text": "Delay surgery until the police have located a family member"
+   },
+   {
+    "id": "C",
+    "text": "Obtain an emergency court order authorizing the operation"
+   },
+   {
+    "id": "D",
+    "text": "Present the case to the ethics committee for approval"
+   },
+   {
+    "id": "E",
+    "text": "Proceed with surgery immediately without consent"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "In a life- or limb-threatening emergency, when the patient lacks capacity and no surrogate is available, treatment proceeds under implied consent.",
+   "correct": "All conditions for the emergency exception are met: she cannot make decisions (depressed consciousness from a brain injury), the threat to life is immediate (expanding epidural hematoma with a blown pupil and midline shift), no surrogate can be reached in the time available, and nothing suggests she would refuse. The law presumes that a reasonable person would consent to life-saving treatment in these circumstances. The team operates, documents why consent could not be obtained, and continues trying to find her family.",
+   "distractors": {
+    "A": "A hospital administrator has no legal authority to consent on behalf of a patient. Some hospitals ask a second physician to document agreement that an emergency exists, but that is documentation, not consent, and must not delay care.",
+    "B": "Waiting for relatives is right when the situation is urgent but not immediately life-threatening. Here a delay beyond the hour means death or severe disability.",
+    "C": "A court order takes hours and is unnecessary because the emergency exception already applies. Courts are used for non-emergency treatment of patients with no surrogate, or to override parents who refuse life-saving care for a child.",
+    "D": "Ethics committees advise in uncertain or contested situations and do not grant permission to operate. There is no ethical uncertainty here and no time."
+   },
+   "pearl": "Emergency exception: no capacity, no surrogate reachable in time, immediate threat to life or limb, and no known prior refusal. Treat first, document, keep looking for family.",
+   "highYield": [
+    "Emergency exception (implied consent): no capacity + no surrogate reachable in time + immediate threat to life or limb + no known refusal -> treat now.",
+    "Document why consent could not be obtained and keep trying to find the family.",
+    "Hospital administrators cannot consent for a patient; a second physician's note documents the emergency but is not consent.",
+    "Court orders are for non-emergency care without a surrogate, or to override parents refusing life-saving care for a child.",
+    "The exception does not cover a treatment the patient is known to have refused, such as blood products on a signed card, or CPR under a valid DNR order."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Emergency versus urgent: cannot wait versus can wait",
+    "meaning": "Treat without consent when life or limb is threatened now, the patient lacks capacity, no surrogate can be reached in time and there is no known refusal. If the problem can safely wait, keep searching for a surrogate before treating."
+   }
+  },
+  "refs": [
+   "Review: exceptions to informed consent (emergency, waiver, incapacity, therapeutic privilege)"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2-ebp-008",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Disclosure of intimate partner violence",
+  "difficulty": 2,
+  "tags": [
+   "intimate-partner-violence",
+   "confidentiality"
+  ],
+  "stem": "A 31-year-old woman comes to the emergency department because of left wrist pain after a fall. Examination shows a swollen, tender wrist and several bruises of different colors on both upper arms. Radiographs show no fracture. When her husband steps out to move the car, she begins to cry and says that he grabs and pushes her when he has been drinking, and that this caused today's injury. He has never used or threatened her with a weapon. They have no children. She says, \"I am not ready to leave him, and please do not call the police. It will only make things worse.\"",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Advise her firmly that she must leave her husband tonight"
+   },
+   {
+    "id": "B",
+    "text": "Bring her husband into the room to discuss his drinking and behavior"
+   },
+   {
+    "id": "C",
+    "text": "File a report with Adult Protective Services"
+   },
+   {
+    "id": "D",
+    "text": "Notify the police because she has a physical injury"
+   },
+   {
+    "id": "E",
+    "text": "Assess her immediate safety and help her prepare a safety plan"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "After a capable adult discloses intimate partner violence, the physician offers support, assesses immediate danger, makes a safety plan and provides resources, while respecting her decision about leaving and reporting.",
+   "correct": "She is a capable adult who has just disclosed abuse and asked for two things: not to be pushed to leave and not to have police involved. The physician's tasks are to believe and support her, document the injuries and her account carefully, ask about immediate danger (escalating violence, threats to kill, weapons in the home, strangulation), and help her build a safety plan: where she could go, a packed bag, important documents, a code word, hotline and shelter contacts given in a form her husband will not find. Leaving is the most dangerous period in an abusive relationship, so the timing must be hers. Keeping her trust means she is likely to return.",
+   "distractors": {
+    "A": "Leaving may be the eventual goal, but ordering her to do it ignores her stated wishes and the real increase in risk around separation, and it may stop her from seeking care again. Offer shelter options; do not insist.",
+    "B": "Confronting the abuser or offering joint counseling breaks her confidence and can provoke retaliation at home. Interview and counsel the patient alone.",
+    "C": "Adult Protective Services handles abuse and neglect of elderly or dependent adults. She is neither. A report would be expected if the patient were an older or cognitively impaired adult abused by a caregiver.",
+    "D": "In most states, physicians are not required to report intimate partner violence against a capable adult, and reporting against her wishes breaches confidentiality. Reporting duties do exist for child abuse, for elder or dependent-adult abuse, and in many states for specific injuries such as gunshot or stab wounds. Where state law does require a report, the physician tells the patient about it and still does the safety assessment first."
+   },
+   "pearl": "Intimate partner violence in a capable adult: support, document, assess danger, safety plan, resources. Child abuse and elder abuse: mandatory report.",
+   "highYield": [
+    "Capable adult discloses intimate partner violence -> support, document, assess immediate danger, make a safety plan, give resources; she decides about leaving and reporting.",
+    "Danger signs to ask about: escalating violence, threats to kill, weapons in the home, strangulation.",
+    "Leaving is the most dangerous period, so do not insist that she leave now; interview and counsel her alone, never with the partner.",
+    "In most states, IPV against a capable adult is not a mandatory report; where state law requires one, tell her and still do the safety plan first.",
+    "Mandatory reports: child abuse and elder or dependent-adult abuse (Adult Protective Services); many states also require reports of gunshot or stab wounds."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Child or dependent elder versus capable partner",
+    "meaning": "Abuse of a child or a dependent elder requires a mandatory report. Intimate partner violence against a capable adult requires support, a safety assessment, a safety plan and resources, while she decides about leaving and reporting."
+   }
+  },
+  "refs": [
+   "Review: intimate partner violence screening and safety planning; mandatory reporting (child, elder, specified injuries)"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2-ebp-010",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Medication reconciliation at discharge",
+  "difficulty": 1,
+  "tags": [
+   "transitions-of-care",
+   "medication-safety"
+  ],
+  "stem": "An 81-year-old woman with atrial fibrillation and hypertension is admitted with a hip fracture. Her home medications are apixaban, metoprolol and lisinopril. Apixaban is held before surgical fixation and for 2 days afterward because of wound bleeding. On hospital day 6 she is discharged to a skilled nursing facility. The discharge medication list, generated from the active inpatient orders, contains metoprolol, lisinopril, acetaminophen and a 4-week course of prophylactic enoxaparin. Five weeks later she is readmitted with an acute ischemic stroke. She has received no anticoagulant since the enoxaparin course ended.",
+  "lead": "Which of the following safety practices would most likely have prevented this outcome?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Bar-code scanning at medication administration"
+   },
+   {
+    "id": "B",
+    "text": "Computerized order entry with allergy alerts"
+   },
+   {
+    "id": "C",
+    "text": "Medication reconciliation at discharge"
+   },
+   {
+    "id": "D",
+    "text": "Tall-man lettering for look-alike drug names"
+   },
+   {
+    "id": "E",
+    "text": "Two-identifier patient verification"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Medication reconciliation at every transition of care compares what the patient was taking with what is now ordered and resolves each discrepancy; it prevents unintended omissions such as a held drug that is never restarted.",
+   "correct": "Apixaban was appropriately held around surgery, but the discharge list was built from the inpatient orders alone, so the held drug silently disappeared. Nobody decided to stop her long-term anticoagulation; it was an unintended omission. Reconciliation at discharge means comparing the pre-admission list, the inpatient orders and the discharge list line by line, and recording for every home medication whether it is continued, changed or stopped, and why. That step would have exposed the missing apixaban and prompted a plan to resume it when the enoxaparin ended. Transitions (admission, transfer between units, discharge) are where most such errors arise.",
+   "distractors": {
+    "A": "Bar-code scanning checks that the right patient receives the right drug and dose at the bedside. It prevents administration errors, and cannot detect a drug that was never ordered. It would be the answer if the wrong drug, dose or patient had been involved at the bedside.",
+    "B": "Order entry with decision support prevents illegible orders, allergy conflicts and dosing errors. It does not notice that a home medication is absent from a discharge list. It would be the answer if the error had come from an illegible order, an allergy conflict or a dosing mistake.",
+    "D": "Tall-man lettering (for example hydrOXYzine and hydrALAZINE) reduces mix-ups between similar drug names. No drug was confused with another here. It would be the answer if two drugs with similar names had been mixed up.",
+    "E": "Checking two identifiers such as name and date of birth prevents wrong-patient errors. She was correctly identified throughout. It would be the answer for a wrong-patient error."
+   },
+   "pearl": "A drug that is 'held' in hospital needs a named restart plan. Reconcile medications at admission, at every transfer and at discharge.",
+   "highYield": [
+    "Medication reconciliation compares home medications, inpatient orders and discharge medications line by line at every transition of care.",
+    "For each home drug, record whether it is continued, changed or stopped, and why; a 'held' drug needs a named restart plan.",
+    "Transitions (admission, transfer between units, discharge) are where most omissions and duplications happen.",
+    "Bar-code scanning prevents wrong drug or dose at the bedside; it cannot catch a drug that was never ordered.",
+    "Two identifiers prevent wrong-patient errors; tall-man lettering prevents look-alike name mix-ups (hydrOXYzine vs hydrALAZINE)."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Bottles on the shelf",
+    "meaning": "Picture each home medicine as a bottle placed on a shelf when it is 'held' in the hospital. At discharge someone must take every bottle off the shelf and decide: restart or stop. Medication reconciliation is that check, done at admission, transfer and discharge."
+   }
+  },
+  "refs": [
+   "Review: medication reconciliation, transitions of care, types of medication error (prescribing, transcribing, dispensing, administering)"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2-ebp-013",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Strength of corrective actions after an error",
+  "difficulty": 2,
+  "tags": [
+   "root-cause-analysis",
+   "forcing-function",
+   "high-alert-medications"
+  ],
+  "stem": "A 58-year-old woman on a medical ward has a cardiac arrest seconds after her intravenous line is flushed. She is resuscitated. Investigation shows that the nurse, who was covering 8 patients during a night shift, flushed the line with concentrated potassium chloride instead of normal saline. Both are supplied in 10-mL vials of similar appearance and were stored in adjacent bins in the ward's medication room. A root cause analysis is performed, and the committee considers several corrective actions.",
+  "lead": "Which of the following actions is most likely to prevent this error from happening again?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Place a bright warning label on each vial of concentrated potassium chloride"
+   },
+   {
+    "id": "B",
+    "text": "Remove concentrated potassium chloride vials from ward stock"
+   },
+   {
+    "id": "C",
+    "text": "Require all ward nurses to complete an annual course on high-alert medications"
+   },
+   {
+    "id": "D",
+    "text": "Require a second nurse to verify every vial before an intravenous flush is given"
+   },
+   {
+    "id": "E",
+    "text": "Suspend the nurse and require retraining before she returns to work"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Corrective actions differ in strength: forcing functions and removal of the hazard are the most reliable, while labels, policies, education and discipline depend on human vigilance and are the weakest.",
+   "correct": "The root causes are system conditions: a lethal concentrate stocked on the ward, look-alike vials, adjacent storage and a heavy workload at night. The strongest fix makes the error physically impossible. If concentrated potassium chloride is not present on the ward (potassium infusions arrive premixed from the pharmacy), no one can draw it up by mistake, however tired or busy. This is a forcing function, at the top of the hierarchy of effectiveness of safety interventions. Removing concentrated electrolytes from patient care areas is a long-established national safety practice for precisely this reason.",
+   "distractors": {
+    "A": "Warning labels help but must be noticed and read. People under time pressure see what they expect to see, and familiar labels are soon ignored. Labels are reasonable as a supporting measure when the hazard itself cannot be removed.",
+    "C": "Education assumes a knowledge deficit. The nurse knew that potassium is dangerous; she picked up the wrong look-alike vial. Training is appropriate when an error comes from lack of knowledge or skill.",
+    "D": "Independent double checks are worthwhile for selected high-risk steps, but they are still a human check, are often skipped or done superficially when staffing is short, and add workload to the very conditions that contributed here.",
+    "E": "Blaming the individual leaves the hazard in place for the next nurse and discourages error reporting. Discipline fits reckless behavior, not a slip made in an error-prone environment."
+   },
+   "pearl": "Hierarchy of effectiveness, strongest to weakest: forcing functions and hazard removal, automation, standardization, checklists and double checks, rules and policies, education and warnings.",
+   "highYield": [
+    "Strongest safety fixes make the error impossible (forcing functions, removing the hazard); weakest rely on people remembering (education, warnings, policies).",
+    "Removing concentrated potassium chloride from ward stock, with premixed infusions from pharmacy, is a long-established safety practice.",
+    "Root cause analysis looks for system causes: look-alike vials, adjacent storage, heavy workload.",
+    "Independent double checks help for selected high-risk steps but are still a human check that fails under short staffing.",
+    "Training fits a knowledge gap; discipline fits reckless behavior; neither fits a slip in an error-prone setting."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Take the knife off the table",
+    "meaning": "Picture a dangerous knife lying next to the bread knife. Labels, lectures and a second checker all leave it there; only removing it from the table makes the mistake impossible.",
+    "note": "When one answer changes the system design and the others warn, retrain or punish, choose the design change."
+   }
+  },
+  "refs": [
+   "Review: root cause analysis, Swiss cheese model (active failures vs latent conditions), hierarchy of effectiveness, high-alert medications"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2-ebp-018",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Drug advertisement: confidence interval including 1",
+  "difficulty": 2,
+  "tags": [
+   "drug-advertisement",
+   "confidence-interval",
+   "relative-risk"
+  ],
+  "stem": "A pharmaceutical representative leaves an advertisement for a new antiplatelet drug, Strokard, at a neurology clinic. The headline reads: \"Strokard cuts the risk of another stroke by 20%.\" The small print states: \"Randomized, double-blind trial of 2,400 patients with a recent transient ischemic attack who were receiving standard therapy. Stroke within 2 years occurred in 48 of 1,200 patients assigned to Strokard (4.0%) and in 60 of 1,200 patients assigned to placebo (5.0%). Relative risk, 0.80; 95% confidence interval, 0.55 to 1.16.\" The trial was funded by the manufacturer.",
+  "lead": "Which of the following is the most appropriate interpretation of these data?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "One stroke is prevented for every 5 patients treated for 2 years"
+   },
+   {
+    "id": "B",
+    "text": "The drug reduces stroke risk, because the relative risk is below 1.0"
+   },
+   {
+    "id": "C",
+    "text": "The trial proves that the drug has no effect on stroke risk"
+   },
+   {
+    "id": "D",
+    "text": "The observed difference may be due to chance alone"
+   },
+   {
+    "id": "E",
+    "text": "The result is significant, because the interval does not include 0"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "A 95% confidence interval for a relative risk that includes 1.0 means the result is not statistically significant at the 0.05 level, however impressive the headline relative risk reduction.",
+   "correct": "The relative risk is 4.0% divided by 5.0%, which is 0.80, so the headline's 20% relative risk reduction is arithmetically correct. But the 95% confidence interval runs from 0.55 to 1.16 and therefore includes 1.0, the value that means no difference. The data are compatible with anything from a 45% reduction to a 16% increase in stroke risk, and the corresponding p value is above 0.05. The trial has not shown that the drug works; the difference of 12 events could be chance. The advertisement also highlights a relative figure while the absolute risk reduction is only 1 percentage point.",
+   "distractors": {
+    "A": "This misreads the 20% relative reduction as an absolute one. The absolute risk reduction is 5.0% minus 4.0%, which is 1%, so even if the effect were real the number needed to treat would be 1 divided by 0.01, which is 100 patients for 2 years.",
+    "B": "A point estimate below 1.0 is not enough. The estimate has uncertainty, and the interval shows that a true relative risk of 1.0 or higher is plausible. This would be correct if the upper limit were below 1.0.",
+    "C": "Failure to show a difference is not proof of no difference. The interval also includes a clinically important benefit, so the trial is inconclusive and may have been underpowered. 'No effect' would be supported by a narrow interval centered close to 1.0.",
+    "E": "Zero is the null value for differences (risk difference, mean difference). For ratios (relative risk, odds ratio, hazard ratio) the null value is 1.0."
+   },
+   "pearl": "Ratio measures: interval includes 1.0, not significant. Difference measures: interval includes 0, not significant. Always convert a headline relative risk reduction to the absolute reduction.",
+   "highYield": [
+    "A 95% CI for a ratio (RR, OR, HR) that includes 1.0 -> not statistically significant at the 0.05 level; the difference may be chance.",
+    "RR = risk treated / risk control = 4.0% / 5.0% = 0.80, so RRR = 1 - RR = 20%.",
+    "ARR = 5.0% - 4.0% = 1%; NNT = 1 / ARR = 1 / 0.01 = 100 patients for 2 years.",
+    "Not significant does not mean 'no effect': a wide CI that includes a real benefit means inconclusive, possibly underpowered.",
+    "Ads often show relative instead of absolute figures, non-significant results as benefits, surrogate endpoints and selected subgroups."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Ratios cross 1, differences cross 0",
+    "meaning": "For ratio measures (relative risk, odds ratio, hazard ratio) the no-effect value is 1; for difference measures (risk difference, mean difference) it is 0. A CI that crosses the no-effect value is not significant."
+   }
+  },
+  "refs": [
+   "Review: confidence intervals and statistical significance; relative vs absolute risk reduction; critical reading of drug advertisements"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2-ebp-019",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Effect of lowering a diagnostic cutoff",
+  "difficulty": 2,
+  "tags": [
+   "sensitivity-specificity",
+   "cutoff",
+   "predictive-value"
+  ],
+  "stem": "The emergency department of a community hospital uses a single high-sensitivity cardiac troponin measurement at arrival to help exclude myocardial infarction in adults with chest pain. Under the current protocol, a value below 14 ng/L is treated as negative. An audit finds that several patients later shown to have had a myocardial infarction had arrival values between 6 and 13 ng/L and were sent home. The quality committee proposes changing the protocol so that only values below 5 ng/L are treated as negative. The population of patients tested will not change.",
+  "lead": "Compared with the current protocol, which of the following sets of changes in test performance is most likely under the proposed protocol?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Sensitivity increased; specificity decreased; negative predictive value increased"
+   },
+   {
+    "id": "B",
+    "text": "Sensitivity increased; specificity decreased; negative predictive value decreased"
+   },
+   {
+    "id": "C",
+    "text": "Sensitivity increased; specificity increased; negative predictive value increased"
+   },
+   {
+    "id": "D",
+    "text": "Sensitivity decreased; specificity increased; negative predictive value decreased"
+   },
+   {
+    "id": "E",
+    "text": "Sensitivity decreased; specificity increased; negative predictive value increased"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Lowering the cutoff for a positive result on a test in which disease gives higher values raises sensitivity and negative predictive value and lowers specificity and positive predictive value.",
+   "correct": "Under the new protocol every value of 5 ng/L or more counts as positive, so results of 5 to 13 ng/L move from negative to positive. Patients with infarction in that range, the ones missed in the audit, change from false negatives to true positives, so sensitivity rises. Patients without infarction in that range change from true negatives to false positives, so specificity falls. Infarction is more common among patients with values of 5 to 13 ng/L than among those below 5 ng/L, so removing that band from the negative group leaves a group with a smaller proportion of missed infarctions: the negative predictive value rises. The price is more false positives, more additional testing and a lower positive predictive value. For a rule-out test in a dangerous condition, that trade is usually accepted.",
+   "distractors": {
+    "B": "The direction of sensitivity and specificity is right, but the negative group loses the band of results in which infarction is more frequent, so the proportion of negatives that are truly disease-free (negative predictive value) goes up, not down.",
+    "C": "With a single test and overlapping distributions, moving the cutoff cannot improve sensitivity and specificity together. Both improve only with a better test, which shifts the whole ROC curve.",
+    "D": "This is the effect of raising the cutoff: fewer positives, more missed disease, higher specificity and positive predictive value. It suits a confirmatory (rule-in) test.",
+    "E": "Sensitivity and specificity move in the directions expected from raising the cutoff, and the predictive value is inconsistent with that. Fewer cases detected cannot make a negative result more reliable."
+   },
+   "pearl": "Lower the threshold: more sensitive, rules out (SnNout). Raise the threshold: more specific, rules in (SpPin). Moving a cutoff trades one error for the other.",
+   "highYield": [
+    "Lowering the positive cutoff (when disease gives higher values) -> sensitivity up, specificity down, NPV up, PPV down.",
+    "Raising the cutoff -> specificity up, sensitivity down, PPV up, NPV down; suits a rule-in (confirmatory) test.",
+    "With one test, moving the cutoff trades false negatives for false positives; only a better test improves both (shifts the ROC curve).",
+    "Sensitivity and specificity do not change with prevalence; predictive values do.",
+    "For a rule-out test in a dangerous disease such as MI, more false positives is usually an accepted price."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "classic",
+    "text": "SnNout and SpPin",
+    "meaning": "A highly Sensitive test, when Negative, rules OUT disease. A highly Specific test, when Positive, rules IN disease.",
+    "note": "A negative sensitive test rules out disease reliably only when pretest probability is not high."
+   }
+  },
+  "refs": [
+   "Review: cutoff values and ROC curves; relationship of sensitivity, specificity and predictive values"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2-ebp-020",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Attributable risk percent in the exposed",
+  "difficulty": 3,
+  "tags": [
+   "attributable-risk",
+   "cohort-study",
+   "occupational-exposure"
+  ],
+  "stem": "A 54-year-old man who has worked for 25 years in a dye factory is found to have urothelial carcinoma of the bladder. He has never smoked. He asks how likely it is that his work caused the cancer. The physician finds a cohort study from a similar factory in which 2,000 workers exposed to aromatic amines and 4,000 unexposed office workers of similar age were followed for 20 years. The results are shown in the table. Assume that the association is causal and free of confounding.",
+  "table": {
+   "caption": "Bladder cancer over 20 years of follow-up",
+   "headers": [
+    "Group",
+    "Workers followed",
+    "Bladder cancer cases"
+   ],
+   "rows": [
+    [
+     "Exposed to aromatic amines",
+     "2,000",
+     "60"
+    ],
+    [
+     "Not exposed",
+     "4,000",
+     "40"
+    ]
+   ]
+  },
+  "lead": "Based on this study, approximately what percentage of bladder cancer cases among exposed workers is attributable to the exposure?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "2%"
+   },
+   {
+    "id": "B",
+    "text": "33%"
+   },
+   {
+    "id": "C",
+    "text": "67%"
+   },
+   {
+    "id": "D",
+    "text": "200%"
+   },
+   {
+    "id": "E",
+    "text": "300%"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "The attributable risk percent (attributable fraction in the exposed) is the proportion of disease among exposed people that is due to the exposure: (risk in exposed minus risk in unexposed) divided by risk in exposed, or (RR - 1) / RR.",
+   "correct": "Risk in exposed workers is 60 / 2,000 = 0.03, or 30 per 1,000. Risk in unexposed workers is 40 / 4,000 = 0.01, or 10 per 1,000. Of the 30 cases per 1,000 exposed workers, 10 would have occurred without the exposure (the background risk), and the remaining 20 are excess cases due to it. The attributable fraction among the exposed is therefore 20 / 30 = 0.67, or about 67%. The same answer comes from the relative risk: RR = 0.03 / 0.01 = 3, and (3 - 1) / 3 = 0.67. For this patient, about two of every three bladder cancers in workers like him are explained by the exposure.",
+   "distractors": {
+    "A": "2% is the attributable risk (risk difference): 0.03 - 0.01 = 0.02, meaning 20 excess cases per 1,000 exposed workers. It answers 'how much extra risk does exposure add', not 'what share of cases in the exposed is due to exposure'.",
+    "B": "33% is 1 / RR, the share of cases in exposed workers that would have occurred anyway from background risk. It is the complement of the correct answer.",
+    "D": "200% is the relative risk increase, (RR - 1) x 100. A proportion of cases cannot exceed 100%.",
+    "E": "300% is the relative risk of 3 written as a percentage. It describes how many times higher the risk is, not the attributable proportion."
+   },
+   "pearl": "Attributable risk = risk difference. Attributable risk percent in the exposed = (RR - 1) / RR. With RR = 2 half of the exposed cases are due to exposure; with RR = 3, two thirds.",
+   "highYield": [
+    "Attributable risk percent (exposed) = (risk exposed - risk unexposed) / risk exposed = (RR - 1) / RR.",
+    "Here: risk exposed = 60/2,000 = 3%; unexposed = 40/4,000 = 1%; RR = 3; (3 - 1) / 3 = 67%.",
+    "Attributable risk (risk difference) = 3% - 1% = 2%, i.e. 20 extra cases per 1,000 exposed.",
+    "1/RR (33%) is the share of exposed cases that would have happened anyway; a proportion of cases can never exceed 100%.",
+    "Always calculate the two risks first; RR, risk difference, attributable fraction and NNH all come from them."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Extra over total",
+    "meaning": "Attributable risk percent = the extra risk (exposed minus unexposed) divided by the total risk in the exposed. RR 2 -> one half; RR 3 -> two thirds."
+   }
+  },
+  "refs": [
+   "Review: measures of association and impact (relative risk, attributable risk, attributable risk percent, population attributable risk)"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2-pop-006",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Suspected child physical abuse: evaluation and reporting",
+  "difficulty": 2,
+  "tags": [
+   "child-abuse",
+   "mandatory-reporting",
+   "next-best-step"
+  ],
+  "stem": "A 4-month-old girl is brought to the emergency department by her father because she has cried when her right leg is moved since yesterday morning. He says she rolled off the couch onto a carpeted floor two days ago while he was in another room. At a clinic visit 1 week ago she was not yet able to roll over. She is irritable but consolable. There is swelling of the right thigh, and there are yellow-green and purple bruises on the chest and behind the left ear. Radiograph of the right leg shows a spiral fracture of the femoral shaft. The fracture is splinted and she is given analgesia.",
+  "lead": "Which of the following is the most appropriate next step in management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Discharge home with orthopedic follow-up in 1 week"
+   },
+   {
+    "id": "B",
+    "text": "Genetic testing for osteogenesis imperfecta before further action"
+   },
+   {
+    "id": "C",
+    "text": "Measurement of serum calcium and vitamin D, then discharge"
+   },
+   {
+    "id": "D",
+    "text": "Questioning each parent to determine who injured the child"
+   },
+   {
+    "id": "E",
+    "text": "Skeletal survey and report to child protective services"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Recognize sentinel features of physical abuse in an infant and know that reasonable suspicion alone requires a full injury evaluation and a report to child protective services.",
+   "correct": "Several features make inflicted injury likely: a femur fracture in an infant who cannot yet walk or even roll, a history that does not match her developmental ability or the severity of the injury, a delay in seeking care, and bruises of different colors on the torso and behind the ear, which are sites that accidental bruising rarely involves. The physician's duties are to look for other injuries (a skeletal survey in children younger than 2 years, with head imaging and a retinal examination as indicated), to keep the child safe, which usually means admission, and to report the suspicion to child protective services. Proof is not required and the report must not wait for it.",
+   "distractors": {
+    "A": "Sending the infant back to a possibly unsafe home without evaluation or a report exposes her to repeat and often more severe injury, and it violates the physician's legal duty to report.",
+    "B": "Osteogenesis imperfecta is in the differential diagnosis of unexplained fractures (blue sclerae, family history, osteopenia, wormian bones) and may be evaluated later, but testing must not delay protection of the child or the report. It would not explain the bruises on the chest and behind the ear.",
+    "C": "Rickets can predispose to fractures and laboratory studies may be part of the workup, but they do not explain the bruises and discharge would leave the child unprotected.",
+    "D": "The physician's role is to treat, document objectively and report, not to investigate or assign blame. Accusatory questioning can end cooperation and endanger the child; identifying the perpetrator is the task of child protective services and law enforcement."
+   },
+   "pearl": "Those who do not cruise rarely bruise. Any fracture or bruise in a non-mobile infant, especially with a mismatched story, means evaluate for other injuries and report.",
+   "highYield": [
+    "Reasonable suspicion of child abuse is enough to report to child protective services; proof and parental consent are not needed.",
+    "Red flags: injury that does not fit the child's development, a changing or mismatched history, delay in care, bruises of different ages at unusual sites.",
+    "Suspected physical abuse under 2 years -> skeletal survey, plus head imaging and a retinal exam as indicated.",
+    "Keep the child safe (often admit), document objectively and report; do not investigate or accuse the parents.",
+    "Osteogenesis imperfecta or rickets can be evaluated later; testing must not delay protection, and neither explains the bruises."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "TEN-4",
+    "meaning": [
+     "Torso bruises",
+     "Ear bruises",
+     "Neck bruises",
+     "4: any of these in a child 4 years or younger, or any bruise at all in an infant 4 months or younger"
+    ],
+    "note": "A screening rule for bruises that need an abuse evaluation; it does not cover fractures or burns."
+   }
+  },
+  "refs": [
+   "Review: recognition of child physical abuse, sentinel injuries, skeletal survey indications, mandatory reporting law"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-007",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Releasing results to a relative without the patient's permission",
+  "difficulty": 1,
+  "tags": [
+   "confidentiality",
+   "hipaa",
+   "bad-news"
+  ],
+  "stem": "A 62-year-old woman underwent a core needle biopsy of a breast mass 3 days ago. This morning the pathology report shows invasive ductal carcinoma. Before you are able to reach the patient, her adult daughter, a nurse at another hospital, calls your office. She says that her mother asked her to find out the results and requests them by telephone. The patient's record contains no authorization to share information with the daughter. The patient has no cognitive impairment.",
+  "lead": "Which of the following is the most appropriate response to the daughter?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Give her the results, since she is a health professional"
+   },
+   {
+    "id": "B",
+    "text": "Give her the results, since she says her mother agreed"
+   },
+   {
+    "id": "C",
+    "text": "Say you must first speak with her mother about the results"
+   },
+   {
+    "id": "D",
+    "text": "Ask her to come to the office to receive the results in person"
+   },
+   {
+    "id": "E",
+    "text": "Say the results are not yet available until you reach her mother"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "A competent adult controls who receives her health information; results, especially a new cancer diagnosis, are given to the patient first unless she has clearly authorized someone else.",
+   "correct": "The patient is competent and has not authorized disclosure to her daughter, and a phone call cannot confirm the daughter's statement that her mother agreed. A new diagnosis of breast cancer is also bad news that the patient deserves to hear directly from her physician, in a planned conversation with time for questions and support. The right response is to tell the daughter politely that you cannot discuss the results and will contact her mother, then call the patient promptly, arrange to give the results, and ask her whom she wants involved. With the patient's permission, the daughter can then be included fully.",
+   "distractors": {
+    "A": "Being a nurse gives the daughter no right to her mother's information. Health professionals may access records only for patients they are treating, and she is not part of her mother's care team.",
+    "B": "The privacy rule allows sharing with family when the patient agrees or does not object, but an unverified claim made by telephone is not reliable agreement. If the patient were present and said yes, sharing would be appropriate.",
+    "D": "Meeting the daughter in person does not solve the problem: the patient still has not authorized disclosure, and the diagnosis should first be given to the patient herself.",
+    "E": "The results are available, so this statement is false. Lying damages trust; a truthful statement that you need to speak with the patient first protects both confidentiality and honesty."
+   },
+   "pearl": "The patient hears her results first; family members receive information when the patient says so, not when they ask.",
+   "highYield": [
+    "A competent adult decides who receives her health information; get her permission before telling relatives.",
+    "HIPAA lets clinicians share with family who are involved in care if the patient agrees or does not object when given the chance.",
+    "Being a health professional gives a relative no extra right to a patient's information.",
+    "Give bad news directly to the patient, in person when possible, then involve family as she wishes.",
+    "Never lie to protect confidentiality; say truthfully that you need to speak with the patient first."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Patient first, then whoever she names",
+    "meaning": "Results go to the patient first; after that, information goes to the people she chooses. A relative's request, even from a health professional, is not the patient's permission."
+   }
+  },
+  "refs": [
+   "Review: confidentiality and the HIPAA Privacy Rule; sharing information with family; delivering bad news"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-008",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Mandatory reporting of a notifiable infection",
+  "difficulty": 1,
+  "tags": [
+   "confidentiality",
+   "public-health",
+   "reportable-disease"
+  ],
+  "stem": "A 29-year-old man comes to the clinic because of a painless ulcer on his penis for 1 week. Examination shows a 1-cm clean-based ulcer with indurated edges and painless inguinal lymphadenopathy. A rapid plasma reagin test and a treponemal antibody test are both positive. He receives intramuscular benzathine penicillin G. He asks you not to report the infection to the government because he works for a city agency and fears that his employer will find out.",
+  "lead": "Which of the following is the most appropriate response?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Agree not to report, since his confidentiality comes first"
+   },
+   {
+    "id": "B",
+    "text": "Report the infection only if he misses his follow-up testing"
+   },
+   {
+    "id": "C",
+    "text": "Report the infection only if he gives written consent"
+   },
+   {
+    "id": "D",
+    "text": "Report the infection without his name or other identifiers"
+   },
+   {
+    "id": "E",
+    "text": "Report the infection to the health department as required"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Syphilis and other notifiable diseases must be reported to public health authorities with identifying information, whether or not the patient agrees; public health keeps the report confidential.",
+   "correct": "A painless indurated chancre with positive nontreponemal and treponemal tests is primary syphilis, a nationally notifiable infection. Reporting to the state or local health department is required by law and is one of the accepted exceptions to confidentiality, because public health staff need the information to track disease and to notify and treat sexual partners. The physician should explain this to him and reassure him: health department records are confidential, are not shared with employers, and partners who are notified are not told who named them. He should also be offered HIV testing and partner treatment, and should return for repeat nontreponemal titers.",
+   "distractors": {
+    "A": "Confidentiality is important but not absolute. Reporting of notifiable diseases is a legal duty that overrides the patient's wish, because the risk to others is serious.",
+    "B": "The duty to report begins at diagnosis. It does not depend on whether he follows up, although public health staff can help if he is lost to follow-up.",
+    "C": "Patient consent is not required for mandated public health reporting. Written authorization is needed for most other disclosures, such as sending records to an employer or insurer.",
+    "D": "Syphilis case reports include the patient's identity so that the health department can confirm treatment and offer partner services. Some data are reported in aggregate, but not individual syphilis cases."
+   },
+   "pearl": "Notifiable diseases are reported with the patient's identity, consent or not; reassure the patient that public health keeps the report confidential.",
+   "highYield": [
+    "Reporting a notifiable disease to the health department is a legal exception to confidentiality; patient consent is not needed.",
+    "Reports go to the state or local health department, include identifiers and are kept confidential from employers.",
+    "Health department partner services notify partners without revealing the index patient's name.",
+    "Primary syphilis: painless indurated chancre; treat with benzathine penicillin G and test for HIV.",
+    "Other confidentiality exceptions: threats to identifiable others, child or elder abuse, and some impaired-driving rules (by state)."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Employer no, health department yes",
+    "meaning": "His employer can never receive his diagnosis without his written permission, but the health department must receive it whether he agrees or not, and it keeps the information confidential."
+   }
+  },
+  "refs": [
+   "Review: exceptions to confidentiality; notifiable diseases; partner notification"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-009",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Living will versus a relative's demand for intubation",
+  "difficulty": 2,
+  "tags": [
+   "advance-directive",
+   "end-of-life",
+   "surrogate"
+  ],
+  "stem": "An 81-year-old woman with severe chronic obstructive pulmonary disease is brought to the emergency department by her son because of increasing shortness of breath for 2 days. She is somnolent and cannot answer questions. Arterial blood gas shows pH 7.21 and PaCO2 78 mm Hg. Her chart contains a witnessed living will signed 2 years ago stating that she does not want intubation or mechanical ventilation under any circumstances; her PCP documented last month that she confirmed these wishes. She has not named a health care proxy. Her son insists that she be intubated.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Intubate her, because a family member is requesting it"
+   },
+   {
+    "id": "B",
+    "text": "Honor her living will and do not intubate her"
+   },
+   {
+    "id": "C",
+    "text": "Intubate her temporarily until an ethics committee meets"
+   },
+   {
+    "id": "D",
+    "text": "Ask a court to appoint her son as her legal guardian"
+   },
+   {
+    "id": "E",
+    "text": "Ask her son to sign a consent form for intubation"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "A clear, applicable advance directive expresses the patient's own decision and must be followed, even when a family member requests a different treatment.",
+   "correct": "She now lacks capacity, so the team must act on her previously stated wishes. Her living will is specific (no intubation or mechanical ventilation under any circumstances), applies directly to this situation and was recently confirmed with her PCP, so there is no doubt about what she wanted. Her son's wishes cannot override her own decision; even an appointed surrogate must decide as the patient would, not as the surrogate would. The team should explain this to the son with compassion, continue treatments she has not refused (bronchodilators, corticosteroids, antibiotics if indicated and, if consistent with her wishes, noninvasive ventilation) and relieve breathlessness with palliative measures such as opioids.",
+   "distractors": {
+    "A": "A relative's request does not override a valid advance directive. Family input is decisive only when the patient's wishes are unknown and the relative is the appropriate surrogate.",
+    "C": "A 'temporary' intubation is still the treatment she explicitly refused, and removing the tube later would be harder for everyone. An ethics consultation can help the family, but it should not delay honoring her clear wishes.",
+    "D": "Guardianship is a slow court process used when a patient has no valid way to make decisions. Here her own documented decision already answers the question.",
+    "E": "The son has no authority to consent to a treatment that the patient herself refused in advance. A surrogate's signature cannot replace the patient's own documented choice."
+   },
+   "pearl": "A clear advance directive is the patient's own voice: it outranks the wishes of any relative or surrogate.",
+   "highYield": [
+    "A valid, applicable living will must be followed even if family members disagree.",
+    "Order of guidance for an incapacitated patient: patient's own stated wishes > substituted judgment by a surrogate > best interests.",
+    "A surrogate decides as the patient would have decided, not according to the surrogate's own wishes.",
+    "Refusing intubation does not mean refusing all care: continue other wanted treatments and palliation of dyspnea.",
+    "Opioids are appropriate to relieve breathlessness at the end of life."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Her words, then her voice, then her good",
+    "meaning": "First follow her own written or spoken wishes (advance directive). If none fit, ask a surrogate what she would choose (substituted judgment). Only if that is unknown, decide by her best interests."
+   }
+  },
+  "refs": [
+   "Review: advance directives; surrogate decision standards; palliative care for dyspnea"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-011",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Involuntary emergency hold for a patient with suicidal intent",
+  "difficulty": 1,
+  "tags": [
+   "involuntary-commitment",
+   "suicide",
+   "emergency"
+  ],
+  "stem": "A 34-year-old woman is brought to the emergency department by police after her roommate found a note in which she said goodbye to her family. The patient says she lost her job last week and plans to jump from a nearby bridge tonight. She has not eaten for 2 days and has not used drugs or alcohol. Her vital signs and physical examination are normal. When told that the physician wants her to stay for psychiatric evaluation, she stands up, says she is an adult, and walks toward the exit.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Allow her to leave after she signs a form refusing care"
+   },
+   {
+    "id": "B",
+    "text": "Discharge her into the care of her roommate overnight"
+   },
+   {
+    "id": "C",
+    "text": "Arrange an urgent outpatient psychiatry visit for tomorrow"
+   },
+   {
+    "id": "D",
+    "text": "Discharge her with the number of a crisis telephone line"
+   },
+   {
+    "id": "E",
+    "text": "Place her on an involuntary emergency psychiatric hold"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "A person who is an imminent danger to herself because of a mental disorder may be held involuntarily for emergency psychiatric evaluation, even if she wants to leave.",
+   "correct": "She has a specific plan (jumping from a bridge), a time frame (tonight), a recent stressor and a goodbye note: she is at imminent risk of suicide. Every U.S. state allows a short involuntary emergency hold for evaluation and treatment of a person who, because of mental illness, is a danger to self or others or is gravely disabled. The physician should explain the reason to her, keep her safe (one-to-one observation, removal of dangerous items) and arrange emergency psychiatric evaluation. The length of the hold and the process for longer commitment, which requires a court hearing, vary by state.",
+   "distractors": {
+    "A": "A refusal form is appropriate when a capable patient leaves against medical advice and the main risk is medical. An imminently suicidal patient is a danger to herself, and the law permits, and the physician's duty requires, keeping her safe.",
+    "B": "A roommate cannot provide the constant supervision and treatment she needs, and has no legal authority over her. Discharge to family or friends may be part of a plan for a patient at low risk with a safety plan.",
+    "C": "She plans to act tonight, so an appointment tomorrow is too late. Urgent outpatient follow-up suits a patient with suicidal thoughts but no plan or intent and good support.",
+    "D": "Crisis line numbers are part of every safety plan, but a phone number does not protect someone with a plan and intent to die tonight."
+   },
+   "pearl": "Plan, intent and a time frame mean imminent danger: hold for emergency psychiatric evaluation, even against her wishes.",
+   "highYield": [
+    "Involuntary emergency hold criteria: mental illness causing danger to self, danger to others or grave disability.",
+    "Signs of imminent suicide risk: specific plan, intent, access to means, time frame and recent loss.",
+    "During the hold: one-to-one observation, removal of dangerous objects and emergency psychiatric evaluation.",
+    "A 'no-suicide contract' is not an effective safety measure; use a written safety plan when discharge is appropriate.",
+    "Longer involuntary commitment requires a court hearing; hold length varies by state."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Three doors to a hold",
+    "meaning": "A mental illness opens one of three doors to an involuntary hold: danger to self, danger to others or grave disability (cannot provide food, clothing or shelter). Any one door is enough."
+   }
+  },
+  "refs": [
+   "Review: involuntary psychiatric holds; suicide risk assessment; safety planning"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-012",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Patient leaving against medical advice",
+  "difficulty": 2,
+  "tags": [
+   "against-medical-advice",
+   "autonomy",
+   "harm-reduction"
+  ],
+  "stem": "A 52-year-old man was admitted to the hospital yesterday with cellulitis of the left lower leg and started on intravenous cefazolin. Today he is afebrile, the erythema has receded from the marked border and he can walk without difficulty. Blood cultures show no growth so far. He tells you he must go home now because his wife has had a stroke and there is no one else to care for her. He explains that the infection could worsen or spread to his blood and that he could need surgery or die, and he still wishes to leave. He is alert, oriented and calm.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Discharge him with oral antibiotics and an early follow-up plan"
+   },
+   {
+    "id": "B",
+    "text": "Warn him that insurance will not pay if he leaves against advice"
+   },
+   {
+    "id": "C",
+    "text": "Keep him in the hospital until his intravenous antibiotics are done"
+   },
+   {
+    "id": "D",
+    "text": "Discharge him without prescriptions, since he is leaving against advice"
+   },
+   {
+    "id": "E",
+    "text": "Request a psychiatric consultation to confirm his capacity first"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "When a patient with capacity leaves against medical advice, the physician still offers the best available alternative care: prescriptions, follow-up and an open invitation to return.",
+   "correct": "He clearly understands the risks of leaving, has a reasonable reason and shows no sign of impaired capacity, so he may refuse continued hospitalization. The physician's duty does not end there: the goal is to reduce harm. He is improving, so an oral antibiotic active against streptococci and Staphylococcus aureus is a reasonable alternative. The physician should give the prescription, arrange follow-up within 1 to 2 days, explain the warning signs (spreading redness, fever, severe pain) and make clear that he is welcome to return at any time. The discussion, his capacity and the risks explained should be documented.",
+   "distractors": {
+    "B": "This claim is a common myth; published studies have found no evidence that insurers refuse payment because a patient left against medical advice. Using it as pressure is both inaccurate and coercive.",
+    "C": "Keeping a capable adult in the hospital against his will is battery or false imprisonment. Patients may be held only in narrow situations, such as an emergency psychiatric hold or a public health order.",
+    "D": "Leaving against advice does not end the physician's duty to care. Withholding a prescription punishes the patient and makes a bad outcome more likely; the best available alternative should always be offered.",
+    "E": "Capacity can be assessed by the treating physician, and his reasoning is clear and consistent. Psychiatry is consulted when capacity is genuinely uncertain, such as with delirium or psychosis."
+   },
+   "pearl": "Against medical advice does not mean against medical care: give the best alternative plan, follow-up and a welcome to return.",
+   "highYield": [
+    "A capable adult may leave the hospital against medical advice; restraining him would be battery or false imprisonment.",
+    "Offer the best alternative: prescriptions, early follow-up, return precautions and an invitation to come back.",
+    "Document capacity, the risks explained, the alternatives offered and the patient's decision.",
+    "Insurers refusing payment after an AMA discharge is a myth and should not be used to pressure patients.",
+    "Nonpurulent cellulitis is usually streptococcal; oral options include cephalexin."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Leaving is not losing care",
+    "meaning": "When a capable patient leaves early, he loses the hospital bed, not your care: he still gets the safest alternative, follow-up and a way back."
+   }
+  },
+  "refs": [
+   "Review: discharge against medical advice; capacity; harm reduction"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-014",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Closed-loop communication during a resuscitation",
+  "difficulty": 2,
+  "tags": [
+   "teamwork",
+   "communication-failure",
+   "resuscitation"
+  ],
+  "stem": "A 66-year-old woman develops ventricular fibrillation on a medical ward, and a resuscitation is started. The room is crowded and noisy. After a shock, the team leader calls out to the room, \"Somebody give epinephrine.\" Two nurses each draw up and give a dose of epinephrine within the same minute, and the recorder documents only one. The patient regains a pulse and survives without injury. In the debriefing, each nurse says she assumed the order was meant for her.",
+  "lead": "Which of the following practices would most likely have prevented this error?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Adding a second recorder to document all medications"
+   },
+   {
+    "id": "B",
+    "text": "Giving the order to a named person who repeats it back"
+   },
+   {
+    "id": "C",
+    "text": "Limiting the team to the smallest possible number of members"
+   },
+   {
+    "id": "D",
+    "text": "Requiring a written order for each resuscitation medication"
+   },
+   {
+    "id": "E",
+    "text": "Allowing only the pharmacist to prepare resuscitation drugs"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Closed-loop communication (a directed order, read-back by the receiver and confirmation when done) prevents omitted and duplicated actions in team settings such as resuscitations.",
+   "correct": "The error came from an order called out to no one in particular, so two people acted on it and neither confirmed it. In closed-loop communication the leader addresses a specific person by name or role ('Maria, give 1 mg of epinephrine IV'), the receiver repeats it back ('Giving 1 mg of epinephrine IV'), and then reports when it is done ('Epinephrine is in'). Each step closes the loop so that every task has one owner, the leader knows it was done, and misheard doses are caught. This is a core element of team training in resuscitation.",
+   "distractors": {
+    "A": "A second recorder might document both doses, but the duplicate dose would still have been given. Documentation records errors; it does not prevent unclear orders.",
+    "C": "Crowding adds noise, and good teams assign clear roles, but even a small team can duplicate or omit a task when orders are not directed to a specific person.",
+    "D": "Written orders are too slow for a cardiac arrest, and verbal orders are accepted in resuscitations. The safe way to use verbal orders is closed-loop communication.",
+    "E": "Pharmacists help in some resuscitations, but restricting drug preparation to one person would delay medications when no pharmacist is present and does not address the unclear order."
+   },
+   "pearl": "In a crisis, never order 'somebody': name the person, hear the read-back, hear 'done'.",
+   "highYield": [
+    "Closed-loop communication: directed order -> read-back by the receiver -> report when the task is done.",
+    "Orders called out to 'somebody' lead to duplicated or omitted tasks.",
+    "Verbal orders are acceptable in emergencies but must be repeated back; read-back also applies to critical results given by phone.",
+    "Team training (for example TeamSTEPPS) teaches closed-loop communication, clear roles and debriefing.",
+    "Debriefing after a resuscitation is used to find system and communication problems without blame."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Name, repeat, done",
+    "meaning": "Three beats for every crisis order: the leader names the person, the person repeats the order back, and the person says 'done' when finished. If any beat is missing, the loop is open."
+   }
+  },
+  "refs": [
+   "Review: closed-loop communication; teamwork in resuscitation; verbal orders and read-back"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-025",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Number needed to treat from trial event rates",
+  "difficulty": 1,
+  "tags": [
+   "nnt",
+   "absolute-risk-reduction",
+   "drug-advertisement"
+  ],
+  "stem": "A 70-year-old man with atrial fibrillation asks how much a new anticoagulant would lower his risk of stroke. His physician reviews a randomized controlled trial in which 4000 patients with atrial fibrillation received either the new drug or placebo and were followed for 3 years. The company's advertisement states that the drug \"cuts stroke risk by 40%.\" The trial results are shown.",
+  "table": {
+   "caption": "Stroke during 3 years of follow-up",
+   "headers": [
+    "Group",
+    "Patients",
+    "Patients with stroke",
+    "Stroke rate"
+   ],
+   "rows": [
+    [
+     "New drug",
+     "2000",
+     "60",
+     "3.0%"
+    ],
+    [
+     "Placebo",
+     "2000",
+     "100",
+     "5.0%"
+    ]
+   ]
+  },
+  "lead": "How many patients must be treated with the new drug for 3 years to prevent one stroke?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "3"
+   },
+   {
+    "id": "B",
+    "text": "20"
+   },
+   {
+    "id": "C",
+    "text": "33"
+   },
+   {
+    "id": "D",
+    "text": "50"
+   },
+   {
+    "id": "E",
+    "text": "100"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "The number needed to treat is the reciprocal of the absolute risk reduction, not of the relative risk reduction that advertisements often quote.",
+   "correct": "The absolute risk reduction (ARR) is the control event rate minus the treatment event rate: 5.0% - 3.0% = 2.0%, or 0.02. The number needed to treat (NNT) is 1/ARR = 1/0.02 = 50. So 50 patients like those in the trial must take the drug for 3 years to prevent one stroke. The advertisement's '40%' is the relative risk reduction: (5.0 - 3.0)/5.0 = 0.40. The relative figure sounds larger and stays the same whatever the baseline risk, while the ARR and NNT depend on how common the outcome is, so they tell a patient more about his own expected benefit. When the calculation does not give a whole number, the NNT is rounded up.",
+   "distractors": {
+    "A": "This is 1 divided by the relative risk reduction (1/0.40 = 2.5, rounded up to 3). The NNT must use the absolute, not the relative, risk reduction.",
+    "B": "This is 1 divided by the placebo stroke rate (1/0.05). The placebo rate alone says how many untreated patients have one stroke, not how many must be treated to prevent one.",
+    "C": "This is 1 divided by the stroke rate on the new drug (1/0.03, about 33). It ignores the comparison with placebo.",
+    "E": "This would be the NNT if the absolute risk reduction were 1%. The difference between 5% and 3% is 2 percentage points, giving an NNT of 50."
+   },
+   "pearl": "NNT = 1/ARR; advertisements quote relative risk reduction because it sounds bigger.",
+   "highYield": [
+    "ARR = control event rate - treatment event rate; NNT = 1/ARR, rounded up.",
+    "RRR = ARR/control event rate; it stays constant across baseline risks, which makes small benefits sound large.",
+    "The same RRR gives a smaller NNT (more benefit) in patients at higher baseline risk.",
+    "Always state the NNT with its time frame (here, 3 years of treatment).",
+    "NNH = 1/absolute risk increase for an adverse effect."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Subtract, then flip",
+    "meaning": "To get the NNT, subtract the two event rates (control minus treatment) to get the ARR, then flip it (1 divided by ARR). Never flip a single rate or the relative risk reduction."
+   }
+  },
+  "refs": [
+   "Review: absolute and relative risk reduction; number needed to treat; reading drug advertisements"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-026",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "prevention",
+  "topic": "Length-time bias in cancer screening",
+  "difficulty": 2,
+  "tags": [
+   "screening",
+   "bias",
+   "length-time-bias"
+  ],
+  "stem": "Investigators review all breast cancers diagnosed in women enrolled in a regional mammography screening program. They compare cancers detected at a scheduled screening mammogram with interval cancers, which became symptomatic and were diagnosed between scheduled screenings in women from the same program. Screen-detected cancers are smaller and more often low grade with a low proliferation rate, and women with screen-detected cancers survive longer. The survival advantage remains after the investigators add to each interval cancer the estimated time by which screening would have advanced its diagnosis.",
+  "lead": "Which of the following best explains the survival difference that remains?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Length-time bias"
+   },
+   {
+    "id": "B",
+    "text": "Lead-time bias"
+   },
+   {
+    "id": "C",
+    "text": "Healthy volunteer bias"
+   },
+   {
+    "id": "D",
+    "text": "Recall bias"
+   },
+   {
+    "id": "E",
+    "text": "Attrition bias"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Length-time bias occurs because periodic screening preferentially detects slow-growing tumors, which have a long preclinical phase and a better prognosis, so screen-detected cases look better even if screening changes nothing.",
+   "correct": "A tumor that grows slowly spends a long time in the detectable but symptom-free phase, so it is likely to be found at a scheduled screening. A fast-growing tumor spends little time in that phase and is more likely to appear as a symptomatic interval cancer between screenings. Screen-detected cancers therefore include more slow-growing, low-grade tumors with a naturally better prognosis, as seen here. Because the investigators corrected for the time by which screening advances diagnosis, lead-time bias is accounted for, and the remaining difference reflects tumor biology selected by the screening interval. The fair test of a screening program is a randomized trial comparing disease-specific mortality in screened and unscreened groups.",
+   "distractors": {
+    "B": "Lead-time bias is an apparent survival gain because diagnosis is made earlier while the time of death is unchanged. The investigators corrected for lead time, so it cannot explain the difference that remains.",
+    "C": "Healthy volunteer bias arises when people who choose to be screened are healthier than those who do not. Both groups here come from women enrolled in the same screening program, which limits this bias.",
+    "D": "Recall bias is a difference in how accurately groups remember past exposures, mainly in case-control studies using interviews. Tumor size, grade and survival are recorded data, not memories.",
+    "E": "Attrition bias results from unequal loss to follow-up between groups. Nothing suggests that one group was lost to follow-up more than the other."
+   },
+   "pearl": "Screening catches the slow tumors; the fast ones show up between screens. That is length-time bias.",
+   "highYield": [
+    "Length-time bias: screening preferentially finds slow-growing disease with a better prognosis.",
+    "Lead-time bias: earlier diagnosis lengthens measured survival without delaying death.",
+    "Overdiagnosis is the extreme of length-time bias: finding disease that would never have caused harm.",
+    "Interval cancers (found between screenings) are, on average, faster growing and more aggressive.",
+    "Screening benefit is judged by disease-specific mortality in randomized trials, not by survival from diagnosis."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "A slow fish in the net",
+    "meaning": "Picture a net lowered into a river once a year: slow fish linger long enough to be caught, while fast fish swim through between nettings. Screening, like the net, catches mostly slow (less aggressive) tumors."
+   }
+  },
+  "refs": [
+   "Review: biases in screening studies: lead-time, length-time, overdiagnosis, volunteer bias"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-028",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Recall bias in a case-control study of birth defects",
+  "difficulty": 2,
+  "tags": [
+   "bias",
+   "case-control",
+   "recall-bias"
+  ],
+  "stem": "Investigators conduct a case-control study of a prescription antiemetic taken in the first trimester of pregnancy and congenital heart defects. Mothers of 400 infants with major congenital heart defects and mothers of 800 infants without birth defects are interviewed 6 to 12 months after delivery about medications used in early pregnancy. Based on the interviews, the odds ratio for antiemetic use is 2.0 (95% CI, 1.3 to 3.1). In a subset of participants, pharmacy dispensing records from early pregnancy are available; using these records, the odds ratio is 1.0 (95% CI, 0.7 to 1.5).",
+  "lead": "Which of the following best explains the association found in the interview data?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Confounding by indication"
+   },
+   {
+    "id": "B",
+    "text": "Lead-time bias"
+   },
+   {
+    "id": "C",
+    "text": "Recall bias"
+   },
+   {
+    "id": "D",
+    "text": "Hawthorne effect"
+   },
+   {
+    "id": "E",
+    "text": "Berkson bias"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Recall bias occurs when cases remember or report past exposures differently from controls; it typically exaggerates associations in interview-based case-control studies.",
+   "correct": "Mothers of infants with heart defects have often thought hard about what might have caused them and recall medications in more detail than mothers of healthy infants, who have less reason to search their memories. This differential misclassification of exposure inflates the odds ratio. The pharmacy records measure exposure the same way in cases and controls, independent of memory, and show no association (odds ratio 1.0 with a confidence interval including 1). The difference between the two methods in the same population points to reporting, not to a true effect of the drug. Using records collected before the outcome was known, or choosing controls with other birth defects, reduces recall bias.",
+   "distractors": {
+    "A": "Confounding by indication would mean that the condition treated (for example severe nausea) itself raises the risk of the outcome. It would affect the record-based analysis too, because the records measure real use; the record data show no association.",
+    "B": "Lead-time bias concerns earlier diagnosis making survival appear longer, usually in screening studies. It does not apply to reported medication exposure.",
+    "D": "The Hawthorne effect is a change in behavior because people know they are being observed. Medication use happened before the study, so being studied could not change it.",
+    "E": "Berkson bias is a selection bias that arises when cases and controls are both drawn from hospitalized patients, whose admission rates differ by exposure and disease. It would not explain a difference between interview and record data within the same participants."
+   },
+   "pearl": "Interview data show an association that disappears with records: think recall bias.",
+   "highYield": [
+    "Recall bias: cases recall past exposures more completely than controls; it mainly affects case-control studies.",
+    "It inflates odds ratios (differential misclassification of exposure).",
+    "Reduce it with records made before the outcome, or controls with a different disease (for example other birth defects).",
+    "Confounding by indication: the reason for treatment, not the treatment, causes the outcome.",
+    "A 95% confidence interval for an odds ratio that includes 1.0 means no statistically significant association."
+   ],
+   "mnemonic": {
+    "type": "story",
+    "source": "original",
+    "text": "The mother who searched her memory",
+    "meaning": "A mother whose baby has a heart defect lies awake replaying every pill and cold; a mother of a healthy baby barely remembers early pregnancy. The difference is in memory, not in exposure, and that difference creates recall bias."
+   }
+  },
+  "refs": [
+   "Review: biases in observational studies: recall, selection, confounding by indication"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-029",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Choosing a study design for a very rare disease",
+  "difficulty": 1,
+  "tags": [
+   "study-design",
+   "case-control"
+  ],
+  "stem": "A state health department wants to identify maternal exposures during pregnancy that might increase the risk of a rare childhood cancer. Only a few dozen new cases are diagnosed in the state each year among several million children. The department has a limited budget and wants results within 2 years. A statewide cancer registry lists all children diagnosed with the cancer in the past 10 years, and birth certificates are available for all children born in the state.",
+  "lead": "Which of the following study designs is most appropriate?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Prospective cohort study"
+   },
+   {
+    "id": "B",
+    "text": "Case-control study"
+   },
+   {
+    "id": "C",
+    "text": "Randomized controlled trial"
+   },
+   {
+    "id": "D",
+    "text": "Cross-sectional survey"
+   },
+   {
+    "id": "E",
+    "text": "Ecological study"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "A case-control study, which starts from people who already have the disease, is the most efficient design for studying many possible exposures for a rare disease.",
+   "correct": "The disease is rare, so a cohort that starts from exposure would need to follow huge numbers of children for years to collect enough cases, which the budget and time limit rule out. In a case-control study, investigators start with the children who already have the cancer (identified from the registry), select comparable control children without it (for example from birth certificates), and compare earlier maternal exposures between the two groups. The design is fast and inexpensive, can study many exposures at once and yields an odds ratio, which approximates the relative risk when the disease is rare.",
+   "distractors": {
+    "A": "A prospective cohort is best for rare exposures and gives incidence and relative risk directly, but for a rare outcome it would need an enormous sample and many years of follow-up.",
+    "C": "Randomizing pregnant women to possibly harmful exposures would be unethical, and the outcome is too rare for a trial to be feasible. Trials test interventions expected to help.",
+    "D": "A cross-sectional survey measures exposure and disease at one time point and gives prevalence; it cannot establish that exposure in pregnancy came before the cancer and would find very few cases.",
+    "E": "An ecological study compares rates between populations, not individuals, so it cannot link a mother's exposure to her own child's cancer (the ecological fallacy). It may be used to generate hypotheses."
+   },
+   "pearl": "Rare disease: start from the cases (case-control). Rare exposure: start from the exposed (cohort).",
+   "highYield": [
+    "Case-control studies are efficient for rare diseases and for studying many exposures; they yield an odds ratio.",
+    "Cohort studies suit rare exposures and give incidence and relative risk.",
+    "When a disease is rare, the odds ratio approximates the relative risk.",
+    "Case-control studies are prone to recall and selection bias.",
+    "Ecological studies compare populations and risk the ecological fallacy."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Rare outcome versus rare exposure",
+    "meaning": "If the outcome is rare, begin with the people who have it (case-control). If the exposure is rare, begin with the people who have it (cohort). Begin with whatever is rare."
+   }
+  },
+  "refs": [
+   "Review: observational study designs and when to use them"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s2f-b-030",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Hawthorne effect in a hand hygiene audit",
+  "difficulty": 2,
+  "tags": [
+   "bias",
+   "quality-improvement",
+   "hawthorne-effect"
+  ],
+  "stem": "A hospital starts a project to improve hand hygiene on its medical wards. During 4 weeks of audits, trained observers wearing identification badges stand in the hallways during selected shifts and record whether staff clean their hands before and after patient contact. Observed compliance is 91%. Electronic counters on the alcohol hand-rub dispensers show that use per patient-day is much higher during shifts with observers than during shifts without them, and dispenser use during shifts without observers is unchanged from the months before the project.",
+  "lead": "Which of the following best explains the high compliance recorded by the observers?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Lead-time bias"
+   },
+   {
+    "id": "B",
+    "text": "Recall bias"
+   },
+   {
+    "id": "C",
+    "text": "Regression to the mean"
+   },
+   {
+    "id": "D",
+    "text": "Hawthorne effect"
+   },
+   {
+    "id": "E",
+    "text": "Selection bias"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "The Hawthorne effect is a change in behavior caused by the awareness of being observed; it makes directly observed performance look better than usual performance.",
+   "correct": "Staff could see the badged observers, and dispenser use rose only during observed shifts and stayed at the old level otherwise. Behavior improved because people knew they were being watched, not because of a lasting change in practice, so the 91% figure overestimates usual compliance. Ways to reduce the Hawthorne effect include unobtrusive or electronic monitoring, longer observation periods so that people grow used to observers, and comparing observed with unobserved data as this hospital did.",
+   "distractors": {
+    "A": "Lead-time bias is an apparent survival gain from earlier diagnosis in screening studies. It has nothing to do with observed behavior.",
+    "B": "Recall bias is inaccurate memory of past exposures. Compliance here was directly observed, not remembered.",
+    "C": "Regression to the mean is the tendency of extreme measurements to move toward the average on repeat measurement. It cannot explain why behavior differs between observed and unobserved shifts in the same period.",
+    "E": "Selection bias would apply if observed shifts systematically differed in staff or workload from unobserved ones. The difference between observed and unobserved shifts in dispenser use, with unobserved use unchanged from before, points to the effect of being watched."
+   },
+   "pearl": "Behavior that improves only while someone is watching is the Hawthorne effect.",
+   "highYield": [
+    "Hawthorne effect: people change their behavior because they know they are being observed.",
+    "It inflates measured performance in direct-observation audits and in study groups who know they are watched.",
+    "Reduce it with unobtrusive or electronic measurement and longer observation periods.",
+    "Regression to the mean: extreme values tend to move toward the average when measured again.",
+    "Pygmalion effect: an investigator's expectations influence participants' results."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "Hands washed only for the badge",
+    "meaning": "Picture staff reaching for the hand rub the moment they see a badged observer, and walking past it once the observer leaves. Good behavior that appears only in front of the badge is the Hawthorne effect."
+   }
+  },
+  "refs": [
+   "Review: Hawthorne effect and other observation-related biases; measurement in quality improvement"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3-amb-025",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "pharm",
+  "topic": "Deprescribing an anticholinergic sleep aid in an older adult",
+  "difficulty": 1,
+  "tags": [
+   "deprescribing",
+   "geriatrics",
+   "polypharmacy"
+  ],
+  "stem": "An 81-year-old woman is brought to the office by her daughter because of 2 months of daytime drowsiness, forgetfulness, constipation and dry mouth, and two falls at night on the way to the bathroom. She lives alone and until recently managed her own finances and shopping. Her medications are amlodipine, levothyroxine and acetaminophen as needed. For the past 3 months she has also taken an over-the-counter nighttime sleep aid containing diphenhydramine every evening.\n\nBlood pressure is 134/76 mm Hg sitting and 132/74 mm Hg standing. Neurologic examination shows no focal findings. She scores 23 of 30 on a cognitive screening test. Thyroid-stimulating hormone, vitamin B12, glucose, electrolytes and urinalysis are normal.",
+  "lead": "Which of the following is the most appropriate next step in management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Replace the sleep aid with lorazepam"
+   },
+   {
+    "id": "B",
+    "text": "Replace the sleep aid with zolpidem"
+   },
+   {
+    "id": "C",
+    "text": "Start donepezil"
+   },
+   {
+    "id": "D",
+    "text": "Stop amlodipine"
+   },
+   {
+    "id": "E",
+    "text": "Stop the sleep aid"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "New confusion, falls, constipation or urinary symptoms in an older adult should prompt a medication review, including nonprescription products; first-generation antihistamines are strongly anticholinergic and should be stopped.",
+   "correct": "Her symptoms began after she started nightly diphenhydramine, and together they form the anticholinergic picture: sedation, impaired memory, dry mouth and constipation, with falls as the consequence. Older adults clear the drug slowly and are especially sensitive to its central effects. Reversible metabolic causes of cognitive decline have been excluded and there is no orthostatic hypotension. The correct step is to stop the offending drug, treat the insomnia with sleep hygiene and behavioral measures, and repeat the cognitive assessment after several weeks before diagnosing dementia. The American Geriatrics Society Beers Criteria list first-generation antihistamines among the drugs to avoid in older adults.",
+   "distractors": {
+    "A": "Benzodiazepines increase falls, hip fractures and cognitive impairment in older adults and would replace one harmful sedative with another.",
+    "B": "Zolpidem and related hypnotics carry similar risks of falls, fractures and confusion in older adults and are also on the list of drugs to avoid.",
+    "C": "A cholinesterase inhibitor should not be prescribed to counteract a drug with anticholinergic effects; this is a prescribing cascade. Donepezil is considered once Alzheimer disease has been diagnosed after reversible causes are removed.",
+    "D": "Amlodipine is not causing her symptoms: her blood pressure is controlled without an orthostatic drop. It may cause ankle edema but not sedation or cognitive impairment."
+   },
+   "pearl": "In an older patient, any new symptom is a drug adverse effect until proven otherwise, and 'PM' nonprescription products contain diphenhydramine.",
+   "highYield": [
+    "New confusion, falls or constipation in an older adult -> review every medication, including over-the-counter products.",
+    "Diphenhydramine (in many 'PM' sleep products) is strongly anticholinergic and is on the Beers list of drugs to avoid in older adults.",
+    "Do not replace it with a benzodiazepine or zolpidem: both increase falls, fractures and confusion in older adults.",
+    "Treating one drug's side effect with another drug (donepezil for anticholinergic symptoms) is a prescribing cascade.",
+    "Stop the offending drug and repeat cognitive testing after several weeks before diagnosing dementia."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "'PM' on the label means an anticholinergic",
+    "meaning": "Nonprescription nighttime products labeled 'PM' usually contain diphenhydramine or doxylamine, both anticholinergic. In an older adult with new confusion, constipation or urinary retention, stop the product rather than add a drug to treat its effects."
+   }
+  },
+  "refs": [
+   "Review: potentially inappropriate medications in older adults (AGS Beers Criteria, 2023); anticholinergic adverse effects"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3-fip-006",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "prevention",
+  "topic": "Evaluating a screening program: overdiagnosis",
+  "difficulty": 2,
+  "tags": [
+   "screening",
+   "overdiagnosis"
+  ],
+  "stem": "A physician serves on a regional health board that is reviewing a program begun 15 years ago, in which adults were offered neck ultrasonography to screen for thyroid cancer. Since the program began, the annual incidence of thyroid cancer in the region has risen from 5 to 15 per 100,000 population. Almost all of the additional cases are papillary carcinomas smaller than 1 cm, found in people without symptoms. Five-year survival after diagnosis has risen from 94% to 99%. The annual mortality rate from thyroid cancer has remained 0.5 per 100,000 throughout the period. No new environmental exposure has been identified, and treatment has not changed. The program's director describes the survival figures as proof of success.",
+  "lead": "Which of the following best explains these findings?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Detection of tumors that would never have caused symptoms or death"
+   },
+   {
+    "id": "B",
+    "text": "Earlier diagnosis of tumors, with death occurring at the same time as before"
+   },
+   {
+    "id": "C",
+    "text": "Improved outcome of treatment when tumors are found at a small size"
+   },
+   {
+    "id": "D",
+    "text": "Preferential participation in screening by people who are healthier"
+   },
+   {
+    "id": "E",
+    "text": "True increase in the occurrence of thyroid cancer in the region"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "A sustained rise in incidence with improved survival but unchanged mortality is the signature of overdiagnosis; population mortality, not survival after diagnosis, measures whether a screening program works.",
+   "correct": "Read the three population rates in order. Incidence tripled and has stayed high for 15 years. Survival after diagnosis improved. Mortality did not move. If screening were finding dangerous cancers earlier and curing them, deaths per 100,000 would fall. If more real disease were occurring, deaths would rise. Unchanged mortality with 10 extra cases per 100,000 each year means that the extra cases are tumors that would not have killed, or even been noticed, in the person's lifetime: overdiagnosis. Adding these harmless cases to the denominator inflates five-year survival automatically (almost none of them die), which is why survival statistics cannot be used to judge screening. The cost of overdiagnosis is real: thyroidectomy, lifelong thyroid hormone, surgical complications and the label of cancer.",
+   "distractors": {
+    "B": "This describes lead-time bias, which lengthens measured survival without changing the date of death. It contributes to the survival figure but does not explain a threefold rise in incidence persisting for 15 years; with lead time alone, incidence rises briefly when screening starts and then returns toward baseline.",
+    "C": "If small tumors found by screening were being cured that would otherwise have been fatal, the mortality rate would have fallen. It has not, and the stem states that treatment did not change. This would be the explanation if mortality had dropped as incidence rose.",
+    "D": "Volunteer (healthy-user) bias can make screened people appear to do better than unscreened people in an observational comparison. It does not create new cases in a whole population or explain unchanged population mortality.",
+    "E": "A true rise in disease would be expected to bring more symptomatic and advanced cases and, in time, more deaths. Here the extra cases are subcentimeter tumors in people without symptoms, no exposure has been found, and mortality is flat."
+   },
+   "pearl": "Screening success is shown by lower disease-specific mortality in the screened population (best of all in a randomized trial). Rising incidence plus rising survival plus flat mortality equals overdiagnosis.",
+   "highYield": [
+    "Incidence up + survival after diagnosis up + disease-specific mortality flat -> overdiagnosis.",
+    "Screening works only if disease-specific mortality falls in the screened population, ideally shown in a randomized trial.",
+    "Overdiagnosed cases rarely die, so adding them inflates survival statistics; never judge screening by survival.",
+    "Lead-time bias lengthens measured survival without changing the date of death; incidence rises only briefly when screening starts.",
+    "Length-time bias: screening finds slow-growing disease more often; overdiagnosis is its extreme form."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Up, up, flat",
+    "meaning": "Incidence up, survival up, mortality flat: the screening program is finding harmless disease (overdiagnosis), not saving lives."
+   }
+  },
+  "refs": [
+   "Review: overdiagnosis, lead-time and length-time bias, why mortality and not survival is the measure of screening benefit"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3-pop-021",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "prevention",
+  "topic": "Fall prevention in a community-dwelling older adult",
+  "difficulty": 2,
+  "tags": [
+   "falls",
+   "geriatrics",
+   "prevention"
+  ],
+  "stem": "A 78-year-old woman comes to the office after falling twice in the past 6 months, both times when she caught her foot while walking at home. She did not lose consciousness or feel lightheaded and was not injured. She lives independently. Her medications are amlodipine and levothyroxine, and she does not drink alcohol. New eyeglasses were fitted 1 month ago. Blood pressure is 132/76 mm Hg supine and 130/74 mm Hg after standing for 3 minutes. Cognitive screening is normal. Strength, sensation in the feet and reflexes are normal. She needs 17 seconds to rise from a chair, walk 3 m (10 ft), turn and sit down, and cannot hold a heel-to-toe stance. Serum 25-hydroxyvitamin D concentration is normal.",
+  "lead": "Which of the following is most likely to reduce her risk of future falls?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Advice to limit walking to essential activities"
+   },
+   {
+    "id": "B",
+    "text": "Exercise with balance and strength training"
+   },
+   {
+    "id": "C",
+    "text": "High-dose vitamin D supplementation"
+   },
+   {
+    "id": "D",
+    "text": "Hip protector garments"
+   },
+   {
+    "id": "E",
+    "text": "Magnetic resonance imaging of the brain"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "After a multifactorial fall assessment that finds impaired gait and balance as the main modifiable factor, prescribe the intervention with the best evidence: exercise that trains balance and strength.",
+   "correct": "Two falls in 6 months call for a multifactorial assessment, which has been done: there is no orthostatic hypotension, no sedating or other high-risk medication, no alcohol use, corrected vision, normal cognition and no neuropathy. The abnormal findings are a slow Timed Up and Go test (12 seconds or more indicates increased fall risk) and poor tandem balance. Exercise that includes balance, gait and strength training, such as supervised physical therapy or tai chi, is the single intervention most consistently shown to reduce falls in community-dwelling older adults and is recommended by the U.S. Preventive Services Task Force for those at increased risk. A home safety evaluation and review of footwear are useful additions.",
+   "distractors": {
+    "A": "Restricting activity leads to deconditioning, loss of strength and balance, fear of falling and social isolation, all of which increase falls.",
+    "C": "Vitamin D supplementation does not prevent falls in community-dwelling older adults who are not deficient, and intermittent very high doses have been associated with more falls. It is given to correct a documented deficiency.",
+    "D": "Hip protectors are intended to reduce fracture after a fall, mainly in nursing-home residents, and adherence is poor. They do not reduce falls.",
+    "E": "Imaging is indicated for focal neurologic signs, a head injury, or features suggesting normal pressure hydrocephalus (magnetic gait, urinary incontinence, cognitive decline). Her neurologic and cognitive examinations are normal."
+   },
+   "pearl": "Fall assessment: medications, orthostatic blood pressure, vision, cognition, feet and neuropathy, gait and balance, home hazards. For impaired gait and balance, prescribe balance and strength exercise.",
+   "highYield": [
+    "Older adult with falls from impaired gait and balance -> exercise with balance and strength training (physical therapy or tai chi).",
+    "Timed Up and Go of 12 seconds or more indicates increased fall risk.",
+    "Vitamin D does not prevent falls in community-dwelling older adults who are not deficient; intermittent very high doses may increase falls.",
+    "Hip protectors aim to reduce fractures (mainly in nursing homes), not falls; restricting activity increases falls.",
+    "Brain imaging only for focal signs, head injury or features of normal pressure hydrocephalus.",
+    "Ask everyone 65 or older about falls each year (CDC STEADI: screen, assess, intervene)."
+   ],
+   "mnemonic": {
+    "type": "story",
+    "source": "original",
+    "text": "Move more to fall less",
+    "meaning": "Two older neighbors have each fallen twice. One joins a tai chi class and does balance and strength exercises at home and stops falling; the other stays in her chair to be safe, grows weaker and falls again."
+   }
+  },
+  "refs": [
+   "Review: multifactorial fall risk assessment, Timed Up and Go test, USPSTF recommendation on interventions to prevent falls in community-dwelling older adults"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3-pop-025",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Suspected elder mistreatment: first step",
+  "difficulty": 1,
+  "tags": [
+   "elder-abuse",
+   "geriatrics"
+  ],
+  "stem": "An 83-year-old woman is brought to the emergency department by her son because of a painful left wrist after what he calls a fall yesterday. She has mild cognitive impairment and has lived with him for 1 year; he manages her money. He answers every question addressed to her and stays at the bedside. She is thin, wears soiled clothing and looks at him before speaking. There are bruises of different colors on both upper arms and the left flank, a stage 2 pressure injury over the sacrum and overgrown toenails. A radiograph shows a distal radius fracture, which is splinted. She is alert and oriented to person, place and year.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask the son to explain how each injury occurred"
+   },
+   {
+    "id": "B",
+    "text": "Interview the patient in private"
+   },
+   {
+    "id": "C",
+    "text": "Obtain formal neuropsychological testing"
+   },
+   {
+    "id": "D",
+    "text": "Refer for home physical therapy and discharge"
+   },
+   {
+    "id": "E",
+    "text": "Tell the son that he is suspected of abusing her"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Recognize the signs of elder mistreatment and take the correct first step: separate the patient from the possible abuser and ask her directly, before deciding on safety planning and reporting.",
+   "correct": "Bruises of different ages in places rarely injured by falls (upper arms, flank), a pressure injury, poor hygiene, weight loss, financial dependence arranged by the caregiver, a caregiver who speaks for her and will not leave, and a patient who looks to him before answering are warning signs of physical abuse and neglect. The first step is to speak with her privately, in a routine and non-accusatory way, and to ask directly whether anyone hurts, threatens, neglects or takes money from her and whether she feels safe at home. She is alert and oriented, so her account is valuable. The physician then documents the findings carefully, assesses her capacity and immediate safety (admitting her if she is unsafe), involves social work and reports to Adult Protective Services as the law requires.",
+   "distractors": {
+    "A": "Questioning the son first, in her presence, gives no reliable information and may expose her to retaliation. A separate, neutral caregiver interview comes after she has been seen privately.",
+    "C": "Detailed cognitive testing is not needed to act on suspected mistreatment and would delay it. A bedside capacity assessment matters if she declines help.",
+    "D": "Discharge to the same home without assessing safety returns her to possible abuse; a fall-related therapy referral ignores findings that a fall does not explain.",
+    "E": "Confrontation and accusation are not the physician's role, may end the family's contact with medical care and may endanger the patient. Investigation belongs to Adult Protective Services and, where a crime is suspected, law enforcement."
+   },
+   "pearl": "Suspected abuse at any age: see the patient privately first. Then document, ensure safety and report; you need reasonable suspicion, not proof.",
+   "highYield": [
+    "Suspected elder abuse -> first interview the patient alone, in a routine, non-accusatory way.",
+    "Red flags: bruises of different ages on the upper arms or flank, pressure injuries, poor hygiene, weight loss, a caregiver who answers for the patient.",
+    "Then document, assess capacity and safety (admit if unsafe), involve social work, and report to Adult Protective Services as state law requires.",
+    "Do not confront or accuse the caregiver; investigation belongs to Adult Protective Services and law enforcement.",
+    "Child abuse reporting is mandatory in every state; elder abuse reporting rules vary by state, though most require physicians to report."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "See her alone first",
+    "meaning": "When elder mistreatment is suspected, the first step is a private, non-accusatory interview with the patient. Then document, assess safety and capacity, involve social work, and report to Adult Protective Services."
+   }
+  },
+  "refs": [
+   "Review: types and warning signs of elder mistreatment, screening and interview technique, Adult Protective Services and state reporting laws"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3a-d-022",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "workup",
+  "topic": "Preoperative cardiac evaluation with good functional capacity",
+  "difficulty": 1,
+  "tags": [
+   "perioperative-care",
+   "preoperative-evaluation",
+   "office"
+  ],
+  "stem": "A 66-year-old woman comes to the office for evaluation before an elective laparoscopic colectomy for a sigmoid adenocarcinoma. She has hypertension and type 2 diabetes mellitus treated with lisinopril and metformin. She has no history of coronary disease, heart failure, stroke or kidney disease. She has no chest pain or dyspnea, and she climbs two flights of stairs carrying laundry without stopping. Blood pressure is 128/76 mm Hg, and pulse is 70/min. Cardiac and lung examinations are normal. Hemoglobin A1c is 6.9%, and serum creatinine is 0.8 mg/dL (71 umol/L). A resting ECG is normal.",
+  "lead": "Which of the following is the most appropriate next step before surgery?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Coronary CT angiography"
+   },
+   {
+    "id": "B",
+    "text": "Pharmacologic nuclear stress test"
+   },
+   {
+    "id": "C",
+    "text": "Proceed to surgery without further testing"
+   },
+   {
+    "id": "D",
+    "text": "Start metoprolol on the morning of surgery"
+   },
+   {
+    "id": "E",
+    "text": "Transthoracic echocardiography"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "A patient without active cardiac conditions who can perform at least 4 metabolic equivalents of activity (such as climbing two flights of stairs) can proceed to elective noncardiac surgery without stress testing.",
+   "correct": "The American College of Cardiology/American Heart Association approach to preoperative evaluation starts by excluding active cardiac conditions (acute coronary syndrome, decompensated heart failure, significant arrhythmia, severe valve disease); she has none. Her estimated risk of a major adverse cardiac event is low to modest: her only Revised Cardiac Risk Index point is intraperitoneal surgery (her diabetes is not treated with insulin, and creatinine is normal). Even if her risk were considered elevated, functional capacity of 4 METs or more (two flights of stairs carrying a load) means she can proceed to surgery without further testing. Stress testing, echocardiography and coronary imaging would not change management, would delay cancer surgery, and could trigger unnecessary interventions. Her lisinopril is often held the morning of surgery, and metformin is held on the day of surgery.",
+   "distractors": {
+    "A": "Anatomic imaging of the coronary arteries is not a preoperative screening test; finding stable plaque would not change management and could lead to unnecessary procedures and delay of cancer surgery.",
+    "B": "Stress testing is considered only when perioperative risk is elevated and functional capacity is poor or unknown (below 4 METs), and only if the result would change management. She can do more than 4 METs.",
+    "D": "Starting a beta-blocker on the day of surgery in a beta-blocker-naive patient increases stroke and mortality. Patients already taking a beta-blocker should continue it.",
+    "E": "Echocardiography before surgery is for suspected heart failure, unexplained dyspnea or a murmur suggesting significant valve disease. She has none."
+   },
+   "pearl": "No active cardiac condition and able to climb two flights of stairs (4 METs or more): go to surgery without stress testing.",
+   "highYield": [
+    "Functional capacity of 4 METs or more (two flights of stairs, brisk walking) -> proceed to noncardiac surgery without stress testing.",
+    "Stress testing only if risk is elevated, capacity is poor or unknown, and the result would change management.",
+    "Revised Cardiac Risk Index items: high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes, creatinine above 2 mg/dL.",
+    "Do not start a beta-blocker on the day of surgery; continue it in patients already taking one.",
+    "Active cardiac conditions (unstable angina, decompensated heart failure, significant arrhythmia, severe valve disease) delay elective surgery."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Two flights, no tests",
+    "meaning": "If a patient without active heart disease can climb two flights of stairs (about 4 METs), no stress test is needed before noncardiac surgery."
+   }
+  },
+  "refs": [
+   "Review: preoperative cardiovascular risk assessment for noncardiac surgery"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa"
+  ]
+ },
+ {
+  "id": "pn-s3f-a-001",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Drug advertisement: causal claim from observational data",
+  "difficulty": 2,
+  "tags": [
+   "drug-advertisement",
+   "confounding",
+   "study-design"
+  ],
+  "stem": "A primary care physician in the office reviews a journal advertisement for a cholesterol-lowering drug. It reads:\n\n\"CORVASTIN (fictional drug). PROTECT YOUR PATIENTS' MEMORY. Adults taking Corvastin had 40% less dementia (hazard ratio 0.60, 95% CI 0.50 to 0.72).\"\n\nThe small print states that the result comes from a registry of 60,000 adults aged 65 years and older followed for 8 years. Participants who chose to fill Corvastin prescriptions were compared with those who did not; the analysis adjusted for age and sex. No randomized trial of Corvastin for dementia is cited.",
+  "lead": "Which of the following is the most important reason the advertisement's claim of protection is not established?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "The confidence interval is too wide to exclude no effect"
+   },
+   {
+    "id": "B",
+    "text": "The follow-up period is too short to detect dementia"
+   },
+   {
+    "id": "C",
+    "text": "The hazard ratio cannot be converted into an absolute risk for a patient"
+   },
+   {
+    "id": "D",
+    "text": "Drug users probably differed in other ways that affect dementia risk"
+   },
+   {
+    "id": "E",
+    "text": "The sample is too small to detect a modest effect"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "An association from an observational cohort, adjusted only for age and sex, cannot establish that a drug causes a benefit, because people who take a preventive drug differ systematically from those who do not (confounding, including the healthy user effect).",
+   "correct": "The data come from a registry in which participants chose whether to take the drug, so the comparison is observational. People who fill and keep taking a preventive drug tend to be healthier, better educated, more physically active and more engaged with health care than people who do not (the healthy user or healthy adherer effect), and each of these traits lowers dementia risk on its own. Adjustment for age and sex removes only two of many possible confounders. The association is precise and statistically significant, but precision does not remove bias. Only random assignment balances measured and unmeasured confounders, so a randomized trial with dementia as an outcome is needed before the advertisement's word \"protect\" can be accepted.",
+   "distractors": {
+    "A": "The 95% CI of 0.50 to 0.72 lies entirely below 1.0, so chance is an unlikely explanation. A CI that crossed 1.0 would be the main problem in a different advertisement, but here the estimate is precise and still possibly biased.",
+    "B": "Eight years of follow-up in adults aged 65 and older is long enough to observe many incident dementia cases. Short follow-up would matter for an outcome with a long latent period studied over months, not years.",
+    "C": "A hazard ratio can be combined with the baseline rate of dementia in the comparison group to estimate an absolute difference. The missing absolute figures limit how large the benefit looks, but the more basic problem is whether there is any causal benefit at all.",
+    "E": "With 60,000 participants and many outcome events the study has ample power; its narrow CI shows that. Small samples cause imprecision (random error); this study's problem is systematic error from confounding."
+   },
+   "pearl": "Observational data show association; only randomization supports a causal claim. Ask of every advertisement: was the drug assigned by chance or chosen by the patient?",
+   "highYield": [
+    "Observational studies show association, not causation; confounding can create or hide an effect.",
+    "Healthy user effect: people who take preventive drugs are healthier in many unmeasured ways, so the drug looks protective.",
+    "Adjustment only removes confounders that were measured; randomization balances measured and unmeasured confounders.",
+    "A narrow CI excludes chance, not bias; large registries give precise but possibly biased estimates."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Chosen versus assigned",
+    "meaning": "When patients choose the drug, their other habits come with it (confounding). When chance assigns the drug, those habits are spread evenly between groups, so any difference can be credited to the drug."
+   }
+  },
+  "refs": [
+   "Review: confounding, healthy user effect, observational versus randomized evidence in drug promotion"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-a-010",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Confounding by indication in an observational study",
+  "difficulty": 1,
+  "tags": [
+   "confounding",
+   "observational-study",
+   "bias"
+  ],
+  "stem": "A hospital's antimicrobial stewardship committee reviews records of 3,000 adults admitted with community-acquired pneumonia during 4 years. Patients started on a broad-spectrum intravenous antibiotic regimen had a 30-day mortality of 14%, compared with 5% among those started on a narrow-spectrum regimen. A committee member proposes restricting the broad-spectrum regimen because it \"increases mortality.\" Chart review shows that the broad-spectrum regimen was chosen mainly for patients admitted to the intensive care unit or with recent hospitalization.",
+  "lead": "Which of the following most likely explains the higher mortality with the broad-spectrum regimen?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Berkson bias"
+   },
+   {
+    "id": "B",
+    "text": "Lead-time bias"
+   },
+   {
+    "id": "C",
+    "text": "Confounding by indication"
+   },
+   {
+    "id": "D",
+    "text": "Recall bias"
+   },
+   {
+    "id": "E",
+    "text": "Differential loss to follow-up"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Confounding by indication occurs when the reason a treatment is chosen (here, more severe illness) is itself linked to the outcome, so treated patients do worse because they were sicker, not because of the treatment.",
+   "correct": "Physicians chose the broad-spectrum regimen for the sickest patients, those in the intensive care unit or with recent hospitalization and a higher risk of resistant organisms. Severity of illness is associated with the treatment choice and independently causes death, so it confounds the comparison. The higher mortality reflects who received the drug, not what the drug did. Adjustment for severity (for example a validated pneumonia severity score), stratification, or ideally a randomized comparison would be needed before concluding that the regimen is harmful.",
+   "distractors": {
+    "A": "Berkson bias is a selection bias that arises when cases and controls are both drawn from hospitalized patients, distorting the association between two conditions that each raise the chance of admission. Here all patients are hospitalized, but the distortion comes from how treatment was chosen.",
+    "B": "Lead-time bias affects survival comparisons between screen-detected and symptom-detected disease, because earlier diagnosis starts the survival clock earlier. It is not relevant to choosing between two antibiotic regimens at admission.",
+    "D": "Recall bias affects case-control studies that rely on participants remembering exposures. This study uses recorded treatment and mortality data, so memory plays no role.",
+    "E": "Differential loss to follow-up biases a cohort when patients drop out at different rates depending on exposure and outcome. Thirty-day mortality from hospital records is usually nearly complete, and chart review already points to a stronger explanation: the sickest patients received the broad-spectrum regimen."
+   },
+   "pearl": "In observational treatment comparisons, ask why each patient got the drug: if sicker patients get it, the drug will look harmful (confounding by indication).",
+   "highYield": [
+    "Confounding by indication: the reason for treatment (disease severity) also predicts the outcome.",
+    "Makes treatments given to sicker patients look harmful, or less beneficial than they are.",
+    "Remedies: adjust or stratify for severity, propensity scores, or best, randomization.",
+    "Healthy user effect is the mirror image: healthier people choose the treatment, so it looks protective."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Sickest get the strongest, and die more",
+    "meaning": "Doctors give the strongest treatments to the sickest patients, so those treatments are linked with more deaths even if they help. The illness, not the drug, explains the excess."
+   }
+  },
+  "refs": [
+   "Review: confounding by indication, observational comparisons of treatments"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-a-017",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Foodborne outbreak: identifying the vehicle from attack rates",
+  "difficulty": 2,
+  "tags": [
+   "outbreak",
+   "attack-rate",
+   "public-health"
+  ],
+  "stem": "A physician working for the county health department investigates an outbreak of vomiting and abdominal cramps that began 2 to 6 hours after a church picnic. All 100 attendees are interviewed; 51 became ill. The food histories are shown.",
+  "table": {
+   "caption": "Illness by food eaten",
+   "headers": [
+    "Food",
+    "Ate: ill / total",
+    "Did not eat: ill / total"
+   ],
+   "rows": [
+    [
+     "Deviled eggs",
+     "24 / 40",
+     "27 / 60"
+    ],
+    [
+     "Mixed green salad",
+     "28 / 50",
+     "23 / 50"
+    ],
+    [
+     "Ice cream",
+     "47 / 90",
+     "4 / 10"
+    ],
+    [
+     "Lemonade",
+     "38 / 70",
+     "13 / 30"
+    ],
+    [
+     "Chicken salad",
+     "45 / 60",
+     "6 / 40"
+    ]
+   ]
+  },
+  "lead": "Which of the following foods is the most likely source of the outbreak?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Deviled eggs"
+   },
+   {
+    "id": "B",
+    "text": "Mixed green salad"
+   },
+   {
+    "id": "C",
+    "text": "Ice cream"
+   },
+   {
+    "id": "D",
+    "text": "Lemonade"
+   },
+   {
+    "id": "E",
+    "text": "Chicken salad"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "In a foodborne outbreak, the likely vehicle is the food with a high attack rate among those who ate it, a low attack rate among those who did not, and therefore the largest relative risk (attack rate ratio), with most cases explained by exposure.",
+   "correct": "Calculate the attack rate in eaters and non-eaters for each food and their ratio. Chicken salad: 45/60 = 75% versus 6/40 = 15%, ratio 5.0. Deviled eggs: 60% versus 45%, ratio 1.33. Green salad: 56% versus 46%, ratio 1.22. Ice cream: 52% versus 40%, ratio 1.31. Lemonade: 54% versus 43%, ratio 1.25. Chicken salad has by far the largest difference and accounts for 45 of the 51 cases; the few ill people who did not eat it may have misremembered, tasted it, or had unrelated illness. Short incubation with vomiting suggests a preformed toxin (for example Staphylococcus aureus), commonly associated with handled foods such as chicken or egg salads left unrefrigerated.",
+   "distractors": {
+    "A": "Deviled eggs are a classic vehicle, but here the attack rate is only modestly higher in eaters (60%) than in non-eaters (45%), a ratio of about 1.3, and most eaters of eggs also ate other foods.",
+    "B": "Mixed green salad shows a small difference (56% versus 46%, ratio about 1.2), consistent with no real association once the true vehicle is considered.",
+    "C": "Ice cream was eaten by 47 of the 51 ill people, but it was also eaten by 90% of all attendees, so the attack rate in eaters (52%) is barely higher than in non-eaters (40%). Counting how many cases ate a food is misleading when nearly everyone ate it.",
+    "D": "Lemonade shows only a modest difference (54% versus 43%, ratio about 1.3). Beverages are vehicles in some outbreaks, but these data do not single it out."
+   },
+   "pearl": "The outbreak vehicle has a high attack rate in eaters, a low one in non-eaters and the largest ratio; do not simply pick the food most cases ate.",
+   "highYield": [
+    "Attack rate = ill / exposed during an outbreak; compare eaters with non-eaters for each food.",
+    "Vehicle = largest attack rate ratio (relative risk) with most cases exposed: chicken salad 75% vs 15%, ratio 5.0.",
+    "A food eaten by almost everyone will be eaten by most cases even if innocent.",
+    "Onset 1 to 6 hours with prominent vomiting suggests a preformed toxin (S. aureus, B. cereus emetic type).",
+    "Outbreak data from interviews form a retrospective cohort when the whole exposed group is surveyed."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Compare eaters with non-eaters, not cases with cases",
+    "meaning": "For each food, set the attack rate among those who ate it beside the rate among those who did not. The guilty food shows the biggest gap; a food everyone ate shows almost none."
+   }
+  },
+  "refs": [
+   "Review: outbreak investigation, attack rates and relative risk"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-a-020",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Secondary attack rate in household contacts",
+  "difficulty": 2,
+  "tags": [
+   "attack-rate",
+   "public-health",
+   "calculation"
+  ],
+  "stem": "A physician at the city health department investigates hepatitis A in 12 households. Each household has one index case, and the households contain 48 other members. At the time each index case was diagnosed, 8 of the household members had antibodies showing immunity from prior infection or vaccination. Over the next 50 days, 10 household members develop hepatitis A; none of them had been immune.",
+  "lead": "What is the secondary attack rate of hepatitis A among household contacts?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "17%"
+   },
+   {
+    "id": "B",
+    "text": "21%"
+   },
+   {
+    "id": "C",
+    "text": "25%"
+   },
+   {
+    "id": "D",
+    "text": "37%"
+   },
+   {
+    "id": "E",
+    "text": "46%"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "The secondary attack rate is the number of new cases among contacts within one incubation period divided by the number of susceptible contacts; index cases and immune contacts are excluded from the denominator.",
+   "correct": "Secondary attack rate = secondary cases / susceptible contacts. The numerator is the 10 contacts who developed hepatitis A within one incubation period (50 days covers the incubation period of hepatitis A). The denominator excludes the 12 index cases (they are the source, not people at risk) and the 8 immune contacts (they could not become cases): 48 - 8 = 40 susceptible contacts. Secondary attack rate = 10 / 40 = 25%. This measures how readily the infection spreads from a case to close contacts and helps guide postexposure prophylaxis.",
+   "distractors": {
+    "A": "17% is 10 / 60, using everyone in the households, including the 12 index cases and the immune members, as the denominator. Index cases cannot be secondary cases and immune contacts are not at risk.",
+    "B": "21% is 10 / 48, which correctly excludes the index cases but wrongly keeps the 8 immune contacts in the denominator.",
+    "D": "37% is 22 / 60, counting the index cases as cases and dividing by everyone in the households. That is an overall attack rate in the households, not a secondary attack rate.",
+    "E": "46% is 22 / 48, adding the index cases to the numerator. The index cases started the household outbreak and are not secondary cases."
+   },
+   "pearl": "Secondary attack rate = new cases among contacts / susceptible contacts (exclude the index case and anyone already immune).",
+   "highYield": [
+    "Secondary attack rate = secondary cases / susceptible contacts during one incubation period.",
+    "Exclude the index case from numerator and denominator; exclude immune contacts from the denominator.",
+    "Here 10 / (48 - 8) = 10 / 40 = 25%.",
+    "Attack rate is a cumulative incidence (a proportion) used for short outbreak periods.",
+    "Hepatitis A incubation is about 15 to 50 days; postexposure vaccine or immune globulin is given within 2 weeks of exposure."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Only the catchable count",
+    "meaning": "The denominator contains only people who could catch the infection: remove the index case (already sick) and the immune (cannot catch it). Then divide the new cases by who is left."
+   }
+  },
+  "refs": [
+   "Review: attack rate and secondary attack rate in outbreak investigation"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-a-021",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Herd immunity threshold and vaccine coverage",
+  "difficulty": 2,
+  "tags": [
+   "herd-immunity",
+   "vaccination",
+   "calculation"
+  ],
+  "stem": "A physician advising a state public health department is planning a vaccination campaign against a newly emerged respiratory virus. In a fully susceptible population, each infected person infects on average 5 others (basic reproduction number, R0, of 5). The available vaccine is 90% effective at preventing infection, and protection is assumed to be lasting. No one in the population has prior immunity.",
+  "lead": "Approximately what proportion of the population must be vaccinated to stop sustained transmission?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "20%"
+   },
+   {
+    "id": "B",
+    "text": "72%"
+   },
+   {
+    "id": "C",
+    "text": "80%"
+   },
+   {
+    "id": "D",
+    "text": "89%"
+   },
+   {
+    "id": "E",
+    "text": "100%"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "The herd immunity threshold is 1 - 1/R0; because vaccines are not 100% effective, the vaccination coverage needed is that threshold divided by vaccine effectiveness.",
+   "correct": "Transmission stops being sustained when each case infects fewer than one other person on average, which happens when the proportion immune exceeds 1 - 1/R0. With R0 = 5, the threshold is 1 - 1/5 = 0.80, so 80% of the population must be immune. A 90%-effective vaccine makes only 90% of vaccinated people immune, so the coverage needed is 0.80 / 0.90 = 0.89, about 89%. Higher R0 or lower effectiveness pushes the required coverage up; if effectiveness were below 80% here, even vaccinating everyone would not reach the threshold.",
+   "distractors": {
+    "A": "20% is 1/R0, the proportion that can remain susceptible at the threshold, not the proportion that must be immune or vaccinated.",
+    "B": "72% is 0.80 x 0.90, which multiplies by vaccine effectiveness instead of dividing. This would be the proportion immune if 80% were vaccinated, which falls short of the threshold.",
+    "C": "80% is the proportion that must be immune. It would be the required coverage only with a 100%-effective vaccine.",
+    "E": "Vaccinating everyone is unnecessary because herd immunity protects the remaining susceptible people once the threshold is passed. Coverage of 100% would be required only if effectiveness equaled the threshold."
+   },
+   "pearl": "Herd immunity threshold = 1 - 1/R0; required coverage = threshold / vaccine effectiveness.",
+   "highYield": [
+    "Herd immunity threshold = 1 - 1/R0 (R0 = 5 -> 80% immune).",
+    "Required vaccination coverage = (1 - 1/R0) / vaccine effectiveness = 0.80 / 0.90 = 89%.",
+    "Effective reproduction number R = R0 x proportion susceptible; transmission declines when R < 1.",
+    "The more contagious the infection (higher R0), the higher the threshold.",
+    "If vaccine effectiveness is lower than the threshold, vaccination alone cannot reach herd immunity."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "One minus one over R, then divide by the vaccine",
+    "meaning": "First find how many must be immune (1 - 1/R0). Then, because not every vaccinated person becomes immune, divide by the vaccine's effectiveness to get how many must be vaccinated."
+   }
+  },
+  "refs": [
+   "Review: basic reproduction number, herd immunity threshold and vaccine coverage"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-a-023",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Correct interpretation of a p value",
+  "difficulty": 1,
+  "tags": [
+   "research-abstract",
+   "p-value",
+   "hypothesis-testing"
+  ],
+  "stem": "A neurologist in an outpatient clinic reads the following abstract.\n\nMethods: 400 adults with episodic migraine were randomly assigned to a new preventive drug or placebo for 12 weeks in a double-blind trial. The primary outcome was the change in monthly migraine days. Results: Monthly migraine days fell by a mean of 3.1 with the drug and 2.2 with placebo (difference 0.9 days, 95% CI 0.1 to 1.7; p = 0.03). Conclusion: The drug reduced migraine frequency.\n\nA resident asks what the p value of 0.03 means.",
+  "lead": "Which of the following is the correct interpretation of this p value?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "If the drug had no effect, a difference at least this large would occur in 3% of trials"
+   },
+   {
+    "id": "B",
+    "text": "There is a 3% probability that the drug truly has no effect on monthly migraine frequency"
+   },
+   {
+    "id": "C",
+    "text": "There is a 97% probability that the drug truly reduces migraine frequency"
+   },
+   {
+    "id": "D",
+    "text": "The 0.9-day difference between the groups is large enough to be clinically important"
+   },
+   {
+    "id": "E",
+    "text": "There is a 3% chance that the observed result is due to bias in the trial's design"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "A p value is the probability of obtaining a result at least as extreme as the one observed if the null hypothesis were true; it is not the probability that the null hypothesis is true and says nothing about bias or clinical importance.",
+   "correct": "The p value is calculated assuming the null hypothesis (no true difference between drug and placebo). It tells you how often, under that assumption, chance alone would produce a difference of 0.9 days or more. Here that would happen about 3% of the time, which is below the conventional threshold of 0.05, so the result is called statistically significant. The p value does not give the probability that the null hypothesis is true or false, because that would require knowing how plausible the hypothesis was before the trial. It also does not address bias in the design or whether a 0.9-day difference matters to patients.",
+   "distractors": {
+    "B": "This is the most common misreading. The p value is computed assuming the null is true; it cannot also be the probability that the null is true. That probability depends on prior plausibility as well as on the data.",
+    "C": "This is the same error restated. One minus the p value is not the probability that the drug works.",
+    "D": "Statistical significance does not establish clinical importance. A reduction of 0.9 migraine days a month, with a lower confidence limit of 0.1 day, may be too small to matter to many patients.",
+    "E": "The p value addresses random error (chance) only. Bias is systematic error from flaws in design or conduct, such as broken blinding or loss to follow-up, and is judged from the methods, not the p value."
+   },
+   "pearl": "A p value answers: \"If nothing were going on, how surprising are these data?\" It does not tell you the chance that the hypothesis is true, or whether the effect matters.",
+   "highYield": [
+    "p value = probability of a result at least as extreme as observed, assuming the null hypothesis is true.",
+    "It is not the probability that the null (or the alternative) hypothesis is true.",
+    "p < 0.05 (alpha) is a convention for statistical significance, not a measure of effect size.",
+    "The p value addresses chance only, not bias or clinical importance.",
+    "The 95% CI gives the range of effects compatible with the data and shows effect size and precision."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "P is for 'Pretend nothing works'",
+    "meaning": "Every p value starts by pretending the null hypothesis is true (nothing works), then asks how often chance would produce data like these. It never tells you the chance that nothing works."
+   }
+  },
+  "refs": [
+   "Review: hypothesis testing, p values and their common misinterpretations"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-a-026",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "prevention",
+  "topic": "Regression to the mean in an uncontrolled before-after study",
+  "difficulty": 1,
+  "tags": [
+   "regression-to-the-mean",
+   "bias",
+   "quality-improvement"
+  ],
+  "stem": "A physician leading a quality improvement program at a community health center enrolls every adult whose systolic blood pressure is 160 mm Hg or higher at a single screening visit into a 3-month lifestyle program. At the 3-month visit, mean systolic pressure in participants has fallen from 168 to 156 mm Hg, with the largest falls in those with the highest initial readings. Adults who met the same screening criterion but declined the program, and who had no change in treatment, also showed a fall from 167 to 157 mm Hg at a routine follow-up visit 3 months later.",
+  "lead": "Which of the following best explains most of the fall in blood pressure seen in the participants?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Hawthorne effect"
+   },
+   {
+    "id": "B",
+    "text": "Regression to the mean"
+   },
+   {
+    "id": "C",
+    "text": "Lead-time bias"
+   },
+   {
+    "id": "D",
+    "text": "Placebo effect"
+   },
+   {
+    "id": "E",
+    "text": "Observer expectation bias"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "When people are selected because a measurement is extreme, their repeat measurements tend to be closer to the average even without any intervention (regression to the mean); a concurrent control group reveals it.",
+   "correct": "Blood pressure varies from visit to visit. Selecting people because of one high reading preferentially picks those whose reading that day was high partly by chance; on remeasurement many of them will be lower, and the effect is largest in those with the most extreme initial values. The decisive clue is that eligible adults who declined the program and received no new treatment fell by almost exactly as much (10 versus 12 mm Hg). Most of the apparent benefit is therefore regression to the mean, not the program. Remedies include basing eligibility on the average of several readings and comparing with a randomized or concurrent control group.",
+   "distractors": {
+    "A": "The Hawthorne effect is a change in behavior because people know they are being observed. It could affect participants in the program, but it would not explain the same fall in people who declined and were not being studied.",
+    "C": "Lead-time bias is the apparent prolongation of survival from earlier diagnosis in screening studies. It does not affect repeated measurements of blood pressure.",
+    "D": "A placebo effect requires receiving something perceived as treatment. Those who declined the program received nothing new, yet their pressures fell as much.",
+    "E": "Observer expectation bias could make staff record lower readings in program participants they hope have improved. It cannot explain the equal fall in decliners, whose pressures were measured at routine visits outside the program."
+   },
+   "pearl": "Select on an extreme value and the next measurement will usually look better by itself: always look for a control group before crediting an intervention.",
+   "highYield": [
+    "Regression to the mean: extreme initial values tend to move toward the average on remeasurement.",
+    "It is largest when selection is based on a single extreme reading of a variable measurement.",
+    "An uncontrolled before-after study cannot separate it from a true intervention effect.",
+    "Prevent it: average several baseline readings and use a concurrent or randomized control group.",
+    "Hawthorne effect requires awareness of being observed; it would not affect untreated decliners."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "The tallest wave falls back",
+    "meaning": "If you choose waves at their tallest moment, they will be lower when you look again whatever you do. Patients chosen at their highest reading drift back toward their usual level on their own."
+   }
+  },
+  "refs": [
+   "Review: regression to the mean, uncontrolled before-after designs"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-b-003",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Patient identification with two identifiers before transfusion",
+  "difficulty": 1,
+  "tags": [
+   "patient-safety",
+   "patient-identification",
+   "transfusion"
+  ],
+  "stem": "A 58-year-old man on the surgical ward of a teaching hospital has a hemoglobin concentration of 6.8 g/dL (68 g/L) on the second day after a hip replacement, and the surgeon orders 1 unit of packed red blood cells. The patient is drowsy after an opioid dose but opens his eyes and nods when spoken to. The nurse and the intern are at the bedside with the unit. The name on the door of his single room matches the name on the order.",
+  "lead": "Which of the following is the most appropriate way to confirm the patient's identity before the transfusion begins?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask him whether he is the patient named on the order"
+   },
+   {
+    "id": "B",
+    "text": "Compare the name on the room door with the unit label"
+   },
+   {
+    "id": "C",
+    "text": "Confirm the room and bed number with the charge nurse"
+   },
+   {
+    "id": "D",
+    "text": "Rely on the intern's recognition of him from rounds"
+   },
+   {
+    "id": "E",
+    "text": "Match his wristband name and date of birth to the unit"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Patients are identified with at least two person-specific identifiers (such as full name and date of birth or medical record number) checked against the order or product, never by room or bed number; transfusion is a high-risk point for wrong-patient errors.",
+   "correct": "Wrong-patient transfusion can cause a fatal ABO-incompatible hemolytic reaction, and most cases result from identification errors at the bedside. The standard is to use at least two identifiers that belong to the person, not the location: typically full name and date of birth or medical record number. Because he is drowsy and cannot reliably state his own details, the team checks the identifiers on his wristband against the blood unit label and the order. Most hospitals require two qualified staff to perform this bedside check together for blood products. When a patient is alert, asking him to state his name and date of birth (an open question) adds a further check.",
+   "distractors": {
+    "A": "A yes-or-no question invites a confused or drowsy patient to agree with whatever name he hears. If the patient is alert, he should be asked to state his name and date of birth in his own words.",
+    "B": "The name on a door identifies a room, not a person; patients are moved and doors are not updated. A location is never an acceptable identifier.",
+    "C": "Room and bed numbers are not person-specific identifiers, and asking another staff member about a location does not verify who is in the bed.",
+    "D": "Visual recognition is unreliable, especially with similar-looking patients or after a shift change, and is not an accepted identifier."
+   },
+   "pearl": "Two person-specific identifiers (name plus date of birth or record number), checked against the product at the bedside. Never a room or bed number, never a yes-or-no question.",
+   "highYield": [
+    "Use at least two person-specific identifiers (name, date of birth, medical record number) before tests, drugs or blood.",
+    "Room number, bed number and location are never identifiers.",
+    "Ask an alert patient to state his name and date of birth; do not ask \"Are you Mr. X?\"",
+    "ABO-incompatible transfusion is usually caused by identification error at the bedside or at specimen collection."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Two whos, never a where",
+    "meaning": "Identify the patient by two facts about who he is (name and date of birth or record number), never by where he is (room, bed, ward)."
+   }
+  },
+  "refs": [
+   "Review: patient identification standards, wrong-patient errors, bedside transfusion verification"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-b-004",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Do-not-use abbreviations: leading and trailing zeros",
+  "difficulty": 1,
+  "tags": [
+   "patient-safety",
+   "medication-error",
+   "abbreviations"
+  ],
+  "stem": "A physician who visits a skilled nursing facility once a week finds that the facility still uses handwritten paper orders. A nurse shows him an order he wrote last week for an 84-year-old woman with heart failure and atrial fibrillation: \"Digoxin .125 mg QD.\" She explains that a newly hired nurse nearly gave the wrong amount because the decimal point was faint, and that another nurse had read the frequency as four times daily. The physician rewrites the order.",
+  "lead": "Which of the following is the safest way to write this order?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Digoxin .125 mg daily"
+   },
+   {
+    "id": "B",
+    "text": "Digoxin 0.125 mg daily"
+   },
+   {
+    "id": "C",
+    "text": "Digoxin 0.1250 mg QD"
+   },
+   {
+    "id": "D",
+    "text": "Digoxin .1250 mg q.d."
+   },
+   {
+    "id": "E",
+    "text": "Digoxin 0.125 mg QD"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Error-prone notation is avoided in orders: always use a leading zero before a decimal point, never a trailing zero after it, and write \"daily\" instead of QD.",
+   "correct": "A missing leading zero (\".125\") lets a faint or overlooked decimal point turn the dose into 125 mg, a 1000-fold error. A trailing zero (\"1.0\" or \"0.1250\") causes the opposite problem, because \"1.0\" misread as \"10\" is a 10-fold overdose. \"QD\" can be misread as QID (four times daily) or as \"QOD\" and is on The Joint Commission's official \"Do Not Use\" list, along with QOD, U for units, IU, trailing zeros, missing leading zeros and ambiguous abbreviations for morphine and magnesium sulfate. \"Digoxin 0.125 mg daily\" removes all three hazards in the original order.",
+   "distractors": {
+    "A": "Writing \"daily\" fixes the frequency, but the missing leading zero remains; if the decimal point is missed, \".125 mg\" is read as 125 mg.",
+    "C": "The leading zero is correct, but the trailing zero (0.1250) is prohibited, and QD is still on the do-not-use list.",
+    "D": "This keeps both the missing leading zero and a trailing zero, and q.d. with periods is the same prohibited abbreviation.",
+    "E": "The dose is written correctly, but QD remains and can be misread as four times daily, the very error the nurse described."
+   },
+   "pearl": "Always a leading zero (0.5 mg), never a trailing zero (5 mg, not 5.0 mg), and write out \"daily,\" \"every other day\" and \"units.\"",
+   "highYield": [
+    "Leading zero always (0.125 mg); trailing zero never (5 mg, not 5.0 mg).",
+    "Do-not-use list includes U, IU, QD, QOD, trailing zero, missing leading zero, MS, MSO4 and MgSO4.",
+    "A lost decimal point without a leading zero causes a 10-fold or larger overdose.",
+    "Write \"units\" in full: \"U\" can be read as 0 or 4, causing large insulin or heparin overdoses."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Always lead, never trail",
+    "meaning": "A zero always leads a decimal point (0.5) and never trails one (5, not 5.0), so a faint or missed decimal point can never multiply the dose."
+   }
+  },
+  "refs": [
+   "Review: The Joint Commission do-not-use abbreviations, decimal-point and abbreviation errors in medication orders"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-b-006",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "prevention",
+  "topic": "Reporting anaphylaxis after vaccination to VAERS",
+  "difficulty": 2,
+  "tags": [
+   "vaccine-safety",
+   "reporting",
+   "pharmacovigilance"
+  ],
+  "stem": "A 35-year-old woman receives an inactivated influenza vaccine in a family medicine office. Ten minutes later she develops generalized urticaria, wheezing and a blood pressure of 84/50 mm Hg. She is treated with intramuscular epinephrine, oxygen and intravenous fluids, transferred to the ED by ambulance, observed for 6 hours and discharged well. The next day the physician documents the event in her record, lists the reaction in her allergy list, and considers what further steps are needed.",
+  "lead": "Which of the following is the most appropriate additional step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Report the event to the Vaccine Adverse Event Reporting System"
+   },
+   {
+    "id": "B",
+    "text": "Report the event to the state board of medicine"
+   },
+   {
+    "id": "C",
+    "text": "Report the event to the National Practitioner Data Bank"
+   },
+   {
+    "id": "D",
+    "text": "File a compensation claim on her behalf with the federal program"
+   },
+   {
+    "id": "E",
+    "text": "Notify the vaccine manufacturer only, through its sales representative"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Clinically significant adverse events after vaccination are reported to the Vaccine Adverse Event Reporting System (VAERS), run jointly by the CDC and FDA; reporting events listed in its reportable-events table, such as anaphylaxis, is required of health care providers by federal law.",
+   "correct": "Anaphylaxis shortly after a vaccine is a serious adverse event. VAERS is the national passive surveillance system that detects safety signals for vaccines. Under the National Childhood Vaccine Injury Act, health care providers are required to report events listed in the VAERS Table of Reportable Events (which includes anaphylaxis) after covered vaccines, and they are encouraged to report any clinically significant event, whether or not they think the vaccine caused it. Anyone, including the patient, may also report. She should be referred to an allergist before any future influenza vaccination.",
+   "distractors": {
+    "B": "The state medical board licenses physicians and investigates professional misconduct. A known vaccine reaction that was managed appropriately is not misconduct.",
+    "C": "The National Practitioner Data Bank records malpractice payments and adverse actions against clinicians' licenses or privileges, not drug or vaccine reactions.",
+    "D": "The National Vaccine Injury Compensation Program accepts claims filed by the injured person or her representative. The physician's role is to report the event and make sure she knows the program exists; filing a claim is her decision.",
+    "E": "Manufacturers do receive reports and must forward them to VAERS, but telling a sales representative does not meet the provider's reporting obligation."
+   },
+   "pearl": "Vaccine reactions go to VAERS (CDC and FDA); reactions to drugs, biologics other than vaccines, and devices go to FDA MedWatch.",
+   "highYield": [
+    "VAERS is the national passive reporting system for adverse events after vaccination, run by the CDC and FDA.",
+    "Providers must report events in the VAERS reportable-events table (such as anaphylaxis) and should report any significant event.",
+    "Report even if causation is uncertain; VAERS detects signals, it does not prove causation.",
+    "Drug and device adverse events go to FDA MedWatch; malpractice payments go to the National Practitioner Data Bank."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "VAERS for vaccines, MedWatch for medicines",
+    "meaning": "The V in VAERS stands for vaccine: reactions to vaccines go there. Reactions to other medicines and to devices go to FDA MedWatch."
+   }
+  },
+  "refs": [
+   "Review: vaccine safety surveillance, VAERS reporting requirements, the Vaccine Injury Compensation Program"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-b-015",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "prevention",
+  "topic": "Informed refusal of cancer screening",
+  "difficulty": 1,
+  "tags": [
+   "informed-refusal",
+   "autonomy",
+   "documentation"
+  ],
+  "stem": "A 55-year-old man comes to the office of his family physician for an annual examination. He has never had colorectal cancer screening. The physician explains the reasons for screening and the options, including colonoscopy and stool-based tests that can be done at home. The man understands that colorectal cancer can be found early and that skipping screening increases his risk of dying from it, and he can explain this back in his own words. He declines every option, saying that he prefers not to think about cancer at this point in his life.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Refer him to a psychiatrist to assess his capacity"
+   },
+   {
+    "id": "B",
+    "text": "Ask him to sign a form releasing the physician from liability"
+   },
+   {
+    "id": "C",
+    "text": "Order a stool-based test and have it mailed to his home"
+   },
+   {
+    "id": "D",
+    "text": "Document his informed refusal and revisit it at later visits"
+   },
+   {
+    "id": "E",
+    "text": "End the physician-patient relationship in writing"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "A capable, informed adult may decline recommended screening; the physician documents the discussion and the informed refusal, respects the decision and offers screening again at future visits.",
+   "correct": "He shows every element of decision-making capacity: he understands the information, appreciates how it applies to him, reasons about it and states a clear, consistent choice. A choice the physician disagrees with is not evidence of incapacity. The physician should respect it, document what was discussed (the recommendation, the options, the risks of declining and his reason), keep the door open by telling him he can change his mind at any time, and raise screening again at future visits, since his priorities may change. Exploring his reluctance gently is reasonable, but pressure is not.",
+   "distractors": {
+    "A": "A capacity evaluation is needed only when there is a reason to doubt capacity, such as confusion or inability to explain the decision. Disagreeing with medical advice is not such a reason, and any physician can assess capacity.",
+    "B": "Asking a patient to sign a release of liability puts the physician's interests first and does not legally protect against negligence. Careful documentation of the informed refusal is what is needed.",
+    "C": "Sending a test he has declined disregards his decision. Ordering tests without consent violates his autonomy.",
+    "E": "Declining a recommendation is not a reason to end a relationship; continued care gives him the best chance of accepting screening later."
+   },
+   "pearl": "Informed refusal is an informed decision: confirm capacity, explain the risks of declining, document, respect it and offer again later.",
+   "highYield": [
+    "A capable adult may refuse any test or treatment, including recommended screening.",
+    "Disagreement with the physician is not evidence of incapacity.",
+    "Document informed refusal: the recommendation, the risks of declining, the alternatives and the patient's reason.",
+    "Offer screening again at later visits; the patient may change his mind."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "A no today is not a no forever",
+    "meaning": "Respect and document an informed refusal, but keep offering: priorities change, and the next visit is another chance."
+   }
+  },
+  "refs": [
+   "Review: informed refusal, decision-making capacity, documentation of declined screening"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-b-016",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Mandated reporting of suspected child abuse",
+  "difficulty": 1,
+  "tags": [
+   "child-abuse",
+   "mandated-reporting",
+   "pediatrics"
+  ],
+  "stem": "A 7-month-old boy is brought to the ED of a community hospital by his mother because he has cried whenever his right leg is moved since yesterday. She says he rolled off a couch onto a carpeted floor. He sits with support but does not crawl or pull to stand. Examination shows swelling of the right thigh and small bruises on both ears. Radiographs show a spiral fracture of the right femoral shaft. The orthopedic surgeon is consulted, and a skeletal survey is ordered.",
+  "lead": "In addition to treating the fracture, which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Obtain the mother's consent before making any report"
+   },
+   {
+    "id": "B",
+    "text": "Report suspected abuse to child protective services"
+   },
+   {
+    "id": "C",
+    "text": "Wait for the skeletal survey to confirm abuse before reporting"
+   },
+   {
+    "id": "D",
+    "text": "Discharge him with orthopedic follow-up in 1 week"
+   },
+   {
+    "id": "E",
+    "text": "Ask the hospital's attorney whether reporting is needed"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Physicians in every U.S. state are mandated reporters: a reasonable suspicion of child abuse must be reported promptly to child protective services; proof is not required and parental consent is not needed.",
+   "correct": "A femoral fracture in a child who is not yet walking, with a history (a short fall onto carpet) that does not explain a spiral femur fracture, together with bruising of the ears (a protected area rarely bruised by accident), raises a reasonable suspicion of physical abuse. That suspicion is the legal threshold for reporting. The physician reports to child protective services (and, in some states, also to law enforcement) without waiting for the skeletal survey or other workup, and does not need the parent's permission. Reporters acting in good faith are protected from liability in every state. The infant should be kept in a safe setting, usually admitted, while the evaluation continues, and siblings may also need assessment.",
+   "distractors": {
+    "A": "Reporting is a legal duty that does not depend on the parent's consent. The family should usually be told that a report is being made, in a nonaccusatory way, but they cannot veto it.",
+    "C": "The threshold is reasonable suspicion, not confirmation. The skeletal survey is part of the evaluation, but the report should not be delayed for it.",
+    "D": "Discharging an infant to a possibly unsafe home before child protective services has assessed safety could expose him to further, potentially fatal, injury.",
+    "E": "The duty to report is personal to the physician and well established; consulting an attorney only delays a report the law already requires."
+   },
+   "pearl": "Suspicion, not proof, triggers the report. No parental consent needed; good-faith reporters are protected.",
+   "highYield": [
+    "Physicians must report reasonable suspicion of child abuse; proof is not required.",
+    "Parental consent is not needed, and good-faith reporters are immune from liability.",
+    "Red flags: fractures in a nonambulatory infant, a history that does not match the injury, bruises on the ears, neck or torso.",
+    "A skeletal survey is part of the workup for suspected abuse in children younger than 2 years."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Suspicion is the threshold",
+    "meaning": "The moment the injury and the story do not fit, the report is due. Do not wait for proof, a parent's permission or a lawyer's opinion."
+   }
+  },
+  "refs": [
+   "Review: mandated reporting of child abuse, red flags for nonaccidental trauma, skeletal survey"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-b-027",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Patient using a traditional herbal remedy with prescribed therapy",
+  "difficulty": 2,
+  "tags": [
+   "cultural-humility",
+   "communication",
+   "complementary-medicine"
+  ],
+  "stem": "A 68-year-old woman with type 2 diabetes comes to a community health center for follow-up. She takes metformin, and her hemoglobin A1c is 6.8%. Somewhat hesitantly, she says she also drinks a cinnamon tea prepared by a traditional healer in her community, as her mother did, and asks whether the physician disapproves. She has no symptoms, and her kidney function and liver enzymes are normal.",
+  "lead": "Which of the following is the most appropriate response?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask about the tea, check its safety and support its use"
+   },
+   {
+    "id": "B",
+    "text": "Advise her to stop all herbal remedies because they are unproven"
+   },
+   {
+    "id": "C",
+    "text": "Tell her she may stop metformin because the tea is working"
+   },
+   {
+    "id": "D",
+    "text": "Note the tea in the chart without discussing it further"
+   },
+   {
+    "id": "E",
+    "text": "Refer her to a dietitian to replace the tea with diet changes"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "When a patient uses a traditional or complementary remedy, the physician asks about it respectfully and without judgment, checks for interactions and harms, and supports its continued use alongside evidence-based treatment when it is safe.",
+   "correct": "She has taken a risk by disclosing the remedy and is watching for judgment. Responding with curiosity (what is in it, how much, how often, what it means to her) builds trust and keeps her disclosing in the future. Cinnamon tea in usual dietary amounts is unlikely to be harmful, her disease is well controlled on metformin, and her organ function is normal, so there is no medical reason to forbid it. The physician confirms that she continues metformin, asks her to mention any new remedies, and integrates her cultural practice into the care plan. This respects her autonomy and beliefs while keeping her safe.",
+   "distractors": {
+    "B": "A blanket prohibition of a harmless remedy is disrespectful, damages trust, and makes patients less likely to disclose other remedies that may matter.",
+    "C": "Her good control is attributable to metformin; stopping effective therapy on the basis of an unproven remedy would risk worsening diabetes.",
+    "D": "Documenting it is necessary, but she asked a direct question; ignoring it misses the chance to check safety and to build trust.",
+    "E": "She does not need the tea replaced. A dietitian may help with diabetes nutrition generally, but this is not a reason to refer."
+   },
+   "pearl": "Traditional remedy: ask with curiosity, check for harm and interactions, and integrate it if safe. Judgment drives disclosure underground.",
+   "highYield": [
+    "Ask about complementary and traditional remedies openly and without judgment.",
+    "Check each remedy for interactions and toxicity (for example, liver or kidney injury, anticoagulant effects).",
+    "Support harmless practices alongside evidence-based therapy; this builds trust and adherence.",
+    "Advise against a remedy only when it is harmful or replaces effective treatment."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Ask, check, include",
+    "meaning": "Ask about the remedy with curiosity, check it for harm and interactions, and include it in the plan if it is safe."
+   }
+  },
+  "refs": [
+   "Review: cultural humility, complementary and traditional medicine, patient-centered communication"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ },
+ {
+  "id": "pn-s3f-b-028",
+  "step": "pn",
+  "system": "pro",
+  "discipline": "professional",
+  "topic": "Palliative care alongside cancer-directed treatment",
+  "difficulty": 1,
+  "tags": [
+   "palliative-care",
+   "end-of-life-care"
+  ],
+  "stem": "A 58-year-old man is seen in an outpatient oncology clinic 2 weeks after a diagnosis of metastatic non-small cell lung cancer with bone metastases. He is about to start combined chemotherapy and immunotherapy and wants every treatment that may help him live longer. He reports hip pain that limits his walking, shortness of breath on exertion, poor sleep and anxiety about his family's future. His performance status is good.",
+  "lead": "Which of the following is the most appropriate recommendation regarding palliative care?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Wait until cancer-directed treatment has stopped"
+   },
+   {
+    "id": "B",
+    "text": "Refer him to hospice instead of starting chemotherapy"
+   },
+   {
+    "id": "C",
+    "text": "Refer him to palliative care now, alongside his treatment"
+   },
+   {
+    "id": "D",
+    "text": "Avoid palliative care, because he wants all treatment"
+   },
+   {
+    "id": "E",
+    "text": "Wait until his expected survival is less than 6 months"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Palliative care focuses on symptoms, quality of life and support for patients and families at any stage of serious illness and can be provided together with curative or life-prolonging treatment; hospice is a specific form of palliative care for the last months of life, generally instead of disease-directed treatment.",
+   "correct": "He has a serious illness with significant symptom burden (bone pain, dyspnea, insomnia, anxiety) and is starting life-prolonging treatment. Palliative care is not \"giving up\": it is added to his oncologic care to control symptoms, support coping and help with communication and advance care planning. In metastatic non-small cell lung cancer, early palliative care alongside standard oncologic care improved quality of life and mood in a well-known randomized trial, without reducing survival. Referral should therefore happen now, at diagnosis.",
+   "distractors": {
+    "A": "Palliative care does not require stopping treatment; waiting leaves his symptoms and distress under-treated during the period he is receiving chemotherapy.",
+    "B": "Hospice is for patients with a prognosis of about 6 months or less who choose to forgo disease-directed treatment; he wants treatment and is a good candidate for it.",
+    "D": "Wanting all treatment is compatible with palliative care, which is provided alongside life-prolonging therapy.",
+    "E": "The 6-month prognosis requirement applies to hospice eligibility under Medicare, not to palliative care."
+   },
+   "pearl": "Palliative care: any stage, any prognosis, alongside treatment. Hospice: prognosis of about 6 months or less, usually in place of disease-directed treatment.",
+   "highYield": [
+    "Palliative care is appropriate at any stage of serious illness, together with curative or life-prolonging treatment.",
+    "Hospice requires a prognosis of 6 months or less if the illness runs its usual course and generally replaces disease-directed treatment.",
+    "Early palliative care in metastatic lung cancer improves quality of life and mood.",
+    "Palliative care covers symptoms, psychosocial and spiritual support, communication and advance care planning."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Palliative: with treatment; hospice: instead of it",
+    "meaning": "Palliative care can start on the day of diagnosis and run with chemotherapy. Hospice begins when the prognosis is about 6 months or less and the patient chooses comfort over disease-directed treatment."
+   }
+  },
+  "refs": [
+   "Review: palliative care versus hospice, early palliative care in advanced cancer"
+  ],
+  "status": "draft-ai",
+  "exams": [
+   "pa",
+   "np"
+  ]
+ }
+]

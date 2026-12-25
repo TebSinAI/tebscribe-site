@@ -1,0 +1,826 @@
+[
+ {
+  "id": "im-psych-001",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "pharm",
+  "topic": "Alcohol withdrawal with cirrhosis",
+  "difficulty": 2,
+  "tags": [
+   "alcohol",
+   "withdrawal",
+   "cirrhosis"
+  ],
+  "stem": "A 54-year-old man with decompensated alcohol-associated cirrhosis is admitted for cellulitis. About 18 hours after his last drink he is tremulous, sweating and anxious. He had a withdrawal seizure 2 years ago.\n\nPulse is 114/min and blood pressure is 156/94 mm Hg. He is oriented and has mild asterixis. Albumin is 2.6 g/dL and total bilirubin is 4.2 mg/dL (72 micromol/L). Withdrawal scale score is 17.",
+  "lead": "Which of the following is the most appropriate pharmacotherapy?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Oral baclofen as the only treatment"
+   },
+   {
+    "id": "B",
+    "text": "Chlordiazepoxide in a fixed high-dose schedule"
+   },
+   {
+    "id": "C",
+    "text": "Haloperidol as the only treatment"
+   },
+   {
+    "id": "D",
+    "text": "Diazepam in front-loading doses"
+   },
+   {
+    "id": "E",
+    "text": "Lorazepam guided by repeated symptom scores"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Tests benzodiazepine selection in alcohol withdrawal with advanced liver disease.",
+   "correct": "He has moderately severe withdrawal and a prior seizure, so a benzodiazepine is required. Lorazepam (or oxazepam) is cleared by glucuronidation, which is relatively preserved in cirrhosis, and has no active metabolites. Symptom-triggered dosing with frequent reassessment limits oversedation and worsening encephalopathy. Give thiamine before glucose.",
+   "distractors": {
+    "A": "Baclofen is not adequate for moderate to severe withdrawal or seizure prevention.",
+    "B": "It has long-acting active metabolites cleared by liver oxidation and can accumulate, causing prolonged oversedation.",
+    "C": "Antipsychotics do not prevent seizures or delirium tremens and lower the seizure threshold.",
+    "D": "Diazepam and its metabolites accumulate in advanced liver disease."
+   },
+   "pearl": "Sick liver: lorazepam, oxazepam or temazepam.",
+   "highYield": [
+    "Seizures peak at 12-48 hours; delirium tremens at 48-96 hours.",
+    "Past seizures or delirium tremens predict severe withdrawal.",
+    "Treat hepatic encephalopathy and look for infection or bleeding as mimics.",
+    "Thiamine, folate, potassium, magnesium and phosphate as needed."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "LOT",
+    "meaning": [
+     "Lorazepam",
+     "Oxazepam",
+     "Temazepam"
+    ]
+   }
+  },
+  "refs": [
+   "ASAM clinical practice guideline on alcohol withdrawal management, 2020"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-002",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "treatment",
+  "topic": "Benzodiazepine-resistant alcohol withdrawal",
+  "difficulty": 3,
+  "tags": [
+   "withdrawal",
+   "phenobarbital",
+   "icu"
+  ],
+  "stem": "A 47-year-old man is in the intensive care unit with alcohol withdrawal delirium. Over the past 4 hours he has received escalating doses of intravenous lorazepam totaling 48 mg but remains severely agitated, tachycardic and hallucinating. He has no cirrhosis.\n\nTemperature is 38.1°C (100.6°F), pulse is 132/min and blood pressure is 172/102 mm Hg. Oxygen saturation is 96%. Glucose, electrolytes, head CT and infection evaluation show no other cause.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Add intravenous phenobarbital with close airway monitoring"
+   },
+   {
+    "id": "B",
+    "text": "Start dexmedetomidine and stop benzodiazepines"
+   },
+   {
+    "id": "C",
+    "text": "Start an intravenous ethanol infusion"
+   },
+   {
+    "id": "D",
+    "text": "Add intravenous haloperidol as the sole further agent"
+   },
+   {
+    "id": "E",
+    "text": "Add high-dose atenolol to control the heart rate"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Tests escalation of therapy when withdrawal is refractory to benzodiazepines.",
+   "correct": "Very large benzodiazepine requirements without control indicate resistant withdrawal, reflecting reduced GABA-A receptor responsiveness. Phenobarbital enhances GABA-A activity and reduces glutamate transmission and is the recommended addition in the intensive care setting; propofol is an option in intubated patients. Monitor for respiratory depression.",
+   "distractors": {
+    "B": "Dexmedetomidine can reduce autonomic signs but has no anticonvulsant effect and may mask progression; it is only an adjunct.",
+    "C": "Ethanol infusion is difficult to titrate, toxic and not recommended.",
+    "D": "It does not treat the GABA deficit, lowers the seizure threshold and prolongs the QT interval.",
+    "E": "Beta blockers hide signs of withdrawal and do not prevent seizures or delirium."
+   },
+   "pearl": "When benzodiazepines stop working, add phenobarbital, not more antipsychotic.",
+   "highYield": [
+    "Exclude other causes: infection, head injury, hepatic encephalopathy, hypoglycemia.",
+    "Delirium tremens: confusion with autonomic instability, typically days 2-4.",
+    "Phenobarbital has a long half-life, giving a gradual self-taper.",
+    "Dexmedetomidine and antipsychotics are adjuncts only."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Benzos open the door more often; phenobarbital holds it open",
+    "meaning": "Benzodiazepines increase how often the GABA channel opens and need GABA; barbiturates lengthen opening and can act directly."
+   }
+  },
+  "refs": [
+   "ASAM clinical practice guideline on alcohol withdrawal management, 2020"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-003",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "pharm",
+  "topic": "Alcohol use disorder with kidney disease",
+  "difficulty": 2,
+  "tags": [
+   "alcohol",
+   "naltrexone",
+   "ckd"
+  ],
+  "stem": "A 58-year-old woman comes to the office wanting to cut down her drinking. She has severe alcohol use disorder, last drank yesterday and has had no withdrawal. She has type 2 diabetes and chronic kidney disease. She takes no opioids.\n\nEstimated glomerular filtration rate is 24 mL/min/1.73 m2. AST and ALT are less than twice the upper limit of normal; bilirubin, albumin and international normalized ratio are normal.",
+  "lead": "Which of the following medications is most appropriate?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Gabapentin at full dose"
+   },
+   {
+    "id": "B",
+    "text": "Naltrexone"
+   },
+   {
+    "id": "C",
+    "text": "Disulfiram"
+   },
+   {
+    "id": "D",
+    "text": "Acamprosate"
+   },
+   {
+    "id": "E",
+    "text": "Topiramate at full dose"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests organ-function-guided choice of medication for alcohol use disorder.",
+   "correct": "Naltrexone and acamprosate are first line (APA, 2018). Severe kidney impairment rules out acamprosate. Naltrexone is mainly cleared by the liver, can be started while the patient still drinks and reduces heavy drinking; her liver function is acceptable and she uses no opioids.",
+   "distractors": {
+    "A": "It accumulates in kidney disease, causing sedation and falls, and is not first line.",
+    "C": "It is a poor choice with diabetes and comorbidity and is meant for patients committed to complete abstinence under supervision.",
+    "D": "Acamprosate is renally cleared and contraindicated when creatinine clearance is 30 mL/min or less.",
+    "E": "It needs major dose reduction in kidney disease and adds risk of acidosis and kidney stones."
+   },
+   "pearl": "Kidneys bad: naltrexone. Liver bad or on opioids: acamprosate.",
+   "highYield": [
+    "Naltrexone blocks opioid receptors: contraindicated with opioid use, acute hepatitis or liver failure.",
+    "Acamprosate: 666 mg three times daily, reduced for clearance 30-50.",
+    "Medication works best with psychosocial support.",
+    "Do not require abstinence before offering naltrexone."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Naltrexone needs no opioids; acamprosate needs kidneys",
+    "meaning": "The single check that decides between the two first-line drugs."
+   }
+  },
+  "refs": [
+   "APA practice guideline for alcohol use disorder, 2018"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-004",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "pharm",
+  "topic": "Buprenorphine around surgery",
+  "difficulty": 2,
+  "tags": [
+   "buprenorphine",
+   "perioperative"
+  ],
+  "stem": "A 39-year-old woman with opioid use disorder in sustained remission is scheduled for open colon resection in 1 week. She takes buprenorphine-naloxone 16 mg daily. She is worried about pain and about returning to drug use.\n\nVital signs and examination are unremarkable.",
+  "lead": "Which of the following is the most appropriate perioperative plan?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Switch to oral naltrexone before surgery"
+   },
+   {
+    "id": "B",
+    "text": "Avoid all full opioid agonists after surgery"
+   },
+   {
+    "id": "C",
+    "text": "Continue it and add multimodal analgesia"
+   },
+   {
+    "id": "D",
+    "text": "Replace buprenorphine with a fentanyl patch"
+   },
+   {
+    "id": "E",
+    "text": "Stop buprenorphine 5 days before surgery"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Tests perioperative management of buprenorphine maintenance.",
+   "correct": "Buprenorphine should generally be continued, sometimes in divided doses for better analgesia. Add acetaminophen, anti-inflammatory drugs when safe, regional or epidural techniques and, if needed, a high-affinity full agonist such as hydromorphone or fentanyl with close monitoring. This protects recovery while treating pain.",
+   "distractors": {
+    "A": "Naltrexone would block opioid analgesia and requires opioid-free days.",
+    "B": "Full agonists with high receptor affinity can be added for severe pain alongside buprenorphine.",
+    "D": "A patch is not suited to acute pain and abandons her addiction treatment.",
+    "E": "Stopping risks withdrawal, poor pain control, return to use and overdose; current guidance favors continuation."
+   },
+   "pearl": "Do not stop the addiction medicine to treat the pain.",
+   "highYield": [
+    "Splitting the daily dose every 6-8 hours improves analgesia.",
+    "Daily dose does not cover acute surgical pain by itself.",
+    "Plan discharge opioids, naloxone and follow-up in advance.",
+    "Methadone maintenance is also continued in hospital."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Keep the base, build on top",
+    "meaning": "Maintain buprenorphine and layer other analgesics over it."
+   }
+  },
+  "refs": [
+   "Multisociety guidance on perioperative management of buprenorphine, 2021"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-005",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "pharm",
+  "topic": "Methadone and QT prolongation",
+  "difficulty": 2,
+  "tags": [
+   "methadone",
+   "qt",
+   "buprenorphine"
+  ],
+  "stem": "A 50-year-old man with opioid use disorder, stable on methadone 110 mg daily for 4 years, comes to the office after an episode of fainting. He takes no other QT-prolonging drugs.\n\nECG shows sinus rhythm with a corrected QT interval of 540 ms; a year ago it was 470 ms. Potassium, magnesium and calcium are normal. Echocardiography is normal.",
+  "lead": "Which of the following is the most appropriate management?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Switch to extended-release naltrexone today"
+   },
+   {
+    "id": "B",
+    "text": "Continue the current dose and repeat the ECG in 1 year"
+   },
+   {
+    "id": "C",
+    "text": "Stop methadone and offer no opioid agonist"
+   },
+   {
+    "id": "D",
+    "text": "Arrange a monitored transition to buprenorphine"
+   },
+   {
+    "id": "E",
+    "text": "Add amiodarone to prevent arrhythmia"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Tests management of dangerous QT prolongation during methadone treatment.",
+   "correct": "Methadone blocks cardiac potassium channels in a dose-related way. A corrected QT above 500 ms with syncope calls for action: urgent cardiac monitoring, correction of contributors and moving to buprenorphine, which has much less QT effect (or reducing the dose if switching is not possible), while keeping him in treatment.",
+   "distractors": {
+    "A": "Naltrexone cannot be given to a patient on methadone; it would precipitate severe withdrawal.",
+    "B": "A QT interval over 500 ms with syncope carries a risk of torsades de pointes and cannot be left.",
+    "C": "Abrupt cessation causes withdrawal and a high risk of relapse and fatal overdose.",
+    "E": "Amiodarone further prolongs repolarization."
+   },
+   "pearl": "Methadone plus long QT and syncope: change to buprenorphine.",
+   "highYield": [
+    "Check an ECG before and during methadone, especially at high doses.",
+    "Added risks: low potassium or magnesium, macrolides, fluoroquinolones, antipsychotics.",
+    "Methadone to buprenorphine needs careful dose strategy to avoid precipitated withdrawal.",
+    "Keep naloxone available."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Over 500, change the drug",
+    "meaning": "A corrected QT above 500 ms is the point at which an offending drug is reduced or replaced."
+   }
+  },
+  "refs": [
+   "SAMHSA guidance on medications for opioid use disorder (TIP 63)"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-006",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "pharm",
+  "topic": "SSRI-associated hyponatremia",
+  "difficulty": 2,
+  "tags": [
+   "siadh",
+   "ssri",
+   "older"
+  ],
+  "stem": "An 81-year-old woman is admitted after 2 days of confusion and a fall. Escitalopram was started 3 weeks ago for major depression. She also reports poor appetite and insomnia.\n\nShe is euvolemic. Sodium is 122 mEq/L, serum osmolality is 256 mOsm/kg, urine osmolality is 480 mOsm/kg and urine sodium is 58 mEq/L. Thyroid and cortisol tests are normal. She takes no diuretic. Sodium returns to 136 mEq/L after escitalopram is stopped and fluids are restricted. Her depression remains significant.",
+  "lead": "Which of the following is the most appropriate antidepressant now?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Mirtazapine"
+   },
+   {
+    "id": "B",
+    "text": "Restart escitalopram with salt tablets"
+   },
+   {
+    "id": "C",
+    "text": "Venlafaxine"
+   },
+   {
+    "id": "D",
+    "text": "Amitriptyline"
+   },
+   {
+    "id": "E",
+    "text": "Sertraline"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Tests choice of antidepressant after drug-induced syndrome of inappropriate antidiuresis.",
+   "correct": "The studies show inappropriate antidiuresis from the reuptake inhibitor. Mirtazapine carries a lower risk of hyponatremia and helps insomnia and poor appetite. Monitor sodium after starting any antidepressant in an older adult. Bupropion is another low-risk option if seizures and eating disorder are excluded.",
+   "distractors": {
+    "B": "Rechallenge with the causative drug at this age is unsafe when alternatives exist.",
+    "C": "Serotonin-norepinephrine reuptake inhibitors also commonly cause this syndrome.",
+    "D": "Tricyclics are anticholinergic, cause orthostasis and falls and can also lower sodium.",
+    "E": "Other selective serotonin reuptake inhibitors carry a similar risk and recurrence is likely."
+   },
+   "pearl": "Older, low sodium from an SSRI: think mirtazapine.",
+   "highYield": [
+    "Risk factors: older age, low body weight, thiazides, female sex.",
+    "Onset is usually within the first weeks.",
+    "Correct chronic hyponatremia slowly, usually no more than about 8 mEq/L per day.",
+    "Also check for falls and fracture risk with SSRIs."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "A mirror that keeps salt",
+    "meaning": "Picture mirtazapine as a mirror reflecting the salt back into the blood: the least sodium-wasting common choice."
+   }
+  },
+  "refs": [
+   "Review: antidepressant-associated hyponatremia"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-007",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "pharm",
+  "topic": "Depression after acute coronary syndrome",
+  "difficulty": 2,
+  "tags": [
+   "depression",
+   "cad",
+   "sertraline"
+  ],
+  "stem": "A 62-year-old man comes to the office 8 weeks after a non-ST-elevation myocardial infarction with percutaneous coronary intervention. He has had depressed mood, anhedonia, insomnia and poor concentration since then. He has no suicidal thoughts or mania. He takes aspirin, ticagrelor, atorvastatin, metoprolol and lisinopril and attends cardiac rehabilitation.\n\nCorrected QT interval is 446 ms.",
+  "lead": "Which of the following is the most appropriate antidepressant?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Citalopram at 60 mg daily"
+   },
+   {
+    "id": "B",
+    "text": "Venlafaxine at high dose"
+   },
+   {
+    "id": "C",
+    "text": "Amitriptyline"
+   },
+   {
+    "id": "D",
+    "text": "Phenelzine"
+   },
+   {
+    "id": "E",
+    "text": "Sertraline"
+   }
+  ],
+  "answer": "E",
+  "explanation": {
+   "summary": "Tests antidepressant safety in coronary artery disease.",
+   "correct": "Sertraline has the best safety evidence after acute coronary syndrome and few cytochrome interactions. Treating depression improves quality of life and adherence. Note that any reuptake inhibitor adds bleeding risk with antiplatelet drugs, so watch for bleeding and consider gastric protection. Keep him in cardiac rehabilitation.",
+   "distractors": {
+    "A": "Citalopram prolongs the QT interval in a dose-dependent way; the maximum is 40 mg, and 20 mg over age 60.",
+    "B": "It raises blood pressure and heart rate.",
+    "C": "Tricyclics cause arrhythmia, orthostasis and tachycardia and are avoided after infarction.",
+    "D": "Monoamine oxidase inhibitors cause blood pressure instability and many interactions."
+   },
+   "pearl": "Heart patient with depression: sertraline, and watch for bleeding.",
+   "highYield": [
+    "Tricyclics are contraindicated soon after infarction.",
+    "Citalopram: maximum 20 mg over age 60.",
+    "SSRIs plus antiplatelets raise gastrointestinal bleeding risk.",
+    "Exercise-based rehabilitation also improves mood."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Sertraline is kind to the heart",
+    "meaning": "A reminder of the agent studied in patients with recent coronary events."
+   }
+  },
+  "refs": [
+   "Science advisory on depression and coronary heart disease; SADHART trial"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-008",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "pharm",
+  "topic": "Lithium-induced nephrogenic diabetes insipidus",
+  "difficulty": 3,
+  "tags": [
+   "lithium",
+   "polyuria",
+   "amiloride"
+  ],
+  "stem": "A 44-year-old woman with bipolar I disorder comes to the office because of thirst and urinating 5 liters a day. She has taken lithium for 10 years with excellent mood control after failure of other drugs, and she and her psychiatrist wish to continue it.\n\nSodium is 145 mEq/L, glucose is normal, estimated glomerular filtration rate is 72 mL/min/1.73 m2, urine osmolality is 160 mOsm/kg and lithium level is 0.8 mEq/L. Urine does not concentrate after desmopressin.",
+  "lead": "Which of the following is the most appropriate treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Restriction of water intake"
+   },
+   {
+    "id": "B",
+    "text": "Amiloride"
+   },
+   {
+    "id": "C",
+    "text": "Tolvaptan"
+   },
+   {
+    "id": "D",
+    "text": "Furosemide"
+   },
+   {
+    "id": "E",
+    "text": "Higher doses of desmopressin"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests treatment of lithium-induced nephrogenic diabetes insipidus when lithium must continue.",
+   "correct": "Dilute urine that fails to respond to desmopressin is nephrogenic diabetes insipidus. Lithium enters principal cells through epithelial sodium channels; amiloride blocks that entry and reduces urine volume. Monitor lithium level, potassium and kidney function. A thiazide is an alternative but raises lithium levels and needs dose reduction.",
+   "distractors": {
+    "A": "Restriction in someone unable to concentrate urine causes hypernatremia and lithium toxicity.",
+    "C": "It blocks vasopressin receptors and would increase water loss.",
+    "D": "Loop diuretics add volume depletion and do not correct the defect.",
+    "E": "The collecting duct does not respond to vasopressin, so more hormone has little effect."
+   },
+   "pearl": "Amiloride closes the door lithium uses.",
+   "highYield": [
+    "Lithium also causes hypothyroidism, hyperparathyroidism and chronic kidney disease.",
+    "Keep access to water and check levels after illness.",
+    "NSAIDs, thiazides and ACE inhibitors raise lithium levels.",
+    "Monitor creatinine, TSH and calcium regularly."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "A plug in the sodium door",
+    "meaning": "Picture amiloride as a plug in the channel through which lithium slips into the collecting duct."
+   }
+  },
+  "refs": [
+   "Review: lithium-induced nephrogenic diabetes insipidus"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-009",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "treatment",
+  "topic": "Agitation in advanced dementia",
+  "difficulty": 2,
+  "tags": [
+   "dementia",
+   "agitation",
+   "geriatrics"
+  ],
+  "stem": "An 86-year-old man with advanced Alzheimer disease, a nursing home resident, has become agitated over 3 days, shouting and striking out during morning care. He has osteoarthritis and constipation. The staff ask for an antipsychotic.\n\nVital signs are normal. He grimaces when his right hip is moved. No one has been injured.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Apply wrist restraints during care"
+   },
+   {
+    "id": "B",
+    "text": "Start donepezil for the behavior"
+   },
+   {
+    "id": "C",
+    "text": "Assess and treat possible pain"
+   },
+   {
+    "id": "D",
+    "text": "Start scheduled haloperidol"
+   },
+   {
+    "id": "E",
+    "text": "Start lorazepam three times daily"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Tests the search for unmet needs before medication for behavioral symptoms of dementia.",
+   "correct": "A new behavior change in advanced dementia often signals pain, constipation, urinary retention, infection or a medication effect. His grimace with hip movement calls for examination for fracture and arthritis pain and scheduled acetaminophen as appropriate, plus nonpharmacologic approaches. Antipsychotics are considered only for severe distress or danger, with consent and a plan to taper.",
+   "distractors": {
+    "A": "Restraints increase agitation and injury.",
+    "B": "Cholinesterase inhibitors do not treat acute agitation and can cause bradycardia and gastrointestinal effects.",
+    "D": "Antipsychotics raise mortality and stroke risk in dementia and are reserved for severe, dangerous symptoms after other measures.",
+    "E": "Benzodiazepines worsen confusion and falls."
+   },
+   "pearl": "Behavior is communication: look for pain first.",
+   "highYield": [
+    "All antipsychotics carry a boxed warning for increased mortality in dementia-related psychosis.",
+    "Brexpiprazole is approved for agitation in Alzheimer dementia but keeps the mortality warning.",
+    "Antipsychotics are especially hazardous in Lewy body dementia.",
+    "A fall may hide a hip fracture in a person unable to report it."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "PINCH",
+    "meaning": [
+     "Pain",
+     "Infection",
+     "Nutrition and hydration",
+     "Constipation and retention",
+     "Hazardous medications"
+    ]
+   }
+  },
+  "refs": [
+   "APA practice guideline on antipsychotics in dementia, 2016"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-010",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "pharm",
+  "topic": "Antipsychotic metabolic adverse effects",
+  "difficulty": 2,
+  "tags": [
+   "antipsychotic",
+   "diabetes",
+   "olanzapine"
+  ],
+  "stem": "A 36-year-old woman with schizophrenia, stable for 1 year on olanzapine, comes to the office for follow-up. She has gained 14 kg (31 lb). She has not tried other antipsychotics apart from this one.\n\nBody mass index is 34 kg/m2 and blood pressure is 138/86 mm Hg. Hemoglobin A1c has risen from 5.5% to 6.9%, confirmed on repeat, and triglycerides are 320 mg/dL (3.6 mmol/L). She has no current psychotic symptoms.",
+  "lead": "Which of the following is the most appropriate change to her antipsychotic treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Stop olanzapine without replacement"
+   },
+   {
+    "id": "B",
+    "text": "Double olanzapine and add metformin"
+   },
+   {
+    "id": "C",
+    "text": "Switch to clozapine"
+   },
+   {
+    "id": "D",
+    "text": "Cross-taper to aripiprazole"
+   },
+   {
+    "id": "E",
+    "text": "Switch to quetiapine"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Tests response to antipsychotic-induced weight gain and diabetes.",
+   "correct": "Olanzapine causes major weight gain, dyslipidemia and diabetes. In a stable patient with new diabetes, switching to a lower-risk agent such as aripiprazole, ziprasidone or lurasidone, coordinated with psychiatry and with close symptom monitoring, is reasonable. Treat diabetes and lipids at the same time; metformin is a useful addition.",
+   "distractors": {
+    "A": "Stopping antipsychotic therapy carries a high risk of relapse.",
+    "B": "A higher dose worsens the adverse effect; metformin helps but does not justify increasing the cause.",
+    "C": "Clozapine has the highest metabolic risk along with olanzapine and is reserved for treatment-resistant illness.",
+    "E": "Quetiapine also carries substantial metabolic risk."
+   },
+   "pearl": "Metabolic harm: change the drug if the illness allows, and treat the numbers.",
+   "highYield": [
+    "Highest metabolic risk: olanzapine and clozapine.",
+    "Monitor weight, glucose and lipids at baseline, about 12 weeks and then periodically.",
+    "Aripiprazole can cause akathisia and impulse control problems.",
+    "Ziprasidone prolongs the QT interval more than most."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Pines pile on pounds",
+    "meaning": "Drugs ending in -apine (olanzapine, clozapine, quetiapine) are the heavier ones."
+   }
+  },
+  "refs": [
+   "APA practice guideline for schizophrenia, 2020"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-011",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "treatment",
+  "topic": "Catatonia on a medical ward",
+  "difficulty": 2,
+  "tags": [
+   "catatonia",
+   "lorazepam"
+  ],
+  "stem": "A 33-year-old man with bipolar disorder is admitted because he has not eaten or spoken for 3 days. He lies motionless with eyes open, resists passive movement, holds an arm in the position the examiner places it and occasionally repeats the examiner's words. He has not taken antipsychotics for months.\n\nTemperature and vital signs are normal. Creatine kinase, metabolic panel, head MRI and EEG are unremarkable.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Give intravenous lorazepam and assess the response"
+   },
+   {
+    "id": "B",
+    "text": "Give intravenous naloxone"
+   },
+   {
+    "id": "C",
+    "text": "Give intramuscular haloperidol"
+   },
+   {
+    "id": "D",
+    "text": "Start benztropine"
+   },
+   {
+    "id": "E",
+    "text": "Place a feeding tube and observe for 2 weeks"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Tests recognition and first treatment of catatonia.",
+   "correct": "Mutism, immobility, resistance, waxy flexibility and echolalia meet criteria for catatonia. A test dose of intravenous lorazepam (1 to 2 mg) often produces rapid improvement and supports the diagnosis; scheduled benzodiazepines follow. Electroconvulsive therapy is used if response is inadequate or features become malignant. Provide thrombosis prophylaxis and nutrition.",
+   "distractors": {
+    "B": "There is no sign of opioid toxicity.",
+    "C": "Antipsychotics can worsen catatonia and trigger a malignant syndrome.",
+    "D": "Anticholinergics treat drug-induced parkinsonism and dystonia, which are not present.",
+    "E": "Delay risks venous thrombosis, aspiration, pressure injury and malignant progression."
+   },
+   "pearl": "Catatonia: lorazepam first, electroconvulsive therapy next, no antipsychotic push.",
+   "highYield": [
+    "Mood disorders are a very common underlying cause.",
+    "Malignant catatonia: fever and autonomic instability; urgent.",
+    "Exclude encephalitis, seizures and metabolic causes.",
+    "Watch for venous thromboembolism and dehydration."
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "A wax statue thawed by lorazepam",
+    "meaning": "Picture a wax figure holding its pose until a warm dose of lorazepam softens it."
+   }
+  },
+  "refs": [
+   "Review: catatonia in medical inpatients, Bush-Francis rating scale"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "im-psych-012",
+  "step": "im",
+  "exams": [
+   "im"
+  ],
+  "system": "psych",
+  "discipline": "pharm",
+  "topic": "Long-term benzodiazepine use in an older adult",
+  "difficulty": 2,
+  "tags": [
+   "benzodiazepine",
+   "taper",
+   "geriatrics"
+  ],
+  "stem": "A 76-year-old woman comes to the office after her second fall in 2 months. For 12 years she has taken lorazepam 1 mg three times daily for sleep and worry. Her daughter notes daytime drowsiness and forgetfulness. She takes no opioids and drinks no alcohol.\n\nVital signs show no orthostatic change. After discussion, she agrees to reduce the medicine.",
+  "lead": "Which of the following is the most appropriate plan?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Halve the dose each day until stopped"
+   },
+   {
+    "id": "B",
+    "text": "Taper gradually with added support"
+   },
+   {
+    "id": "C",
+    "text": "Stop lorazepam today"
+   },
+   {
+    "id": "D",
+    "text": "Replace lorazepam with zolpidem"
+   },
+   {
+    "id": "E",
+    "text": "Replace lorazepam with diphenhydramine"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Tests safe deprescribing of long-term benzodiazepines.",
+   "correct": "Benzodiazepines raise the risk of falls, fractures and cognitive impairment in older adults. A 2025 joint guideline advises a slow, patient-paced taper, generally starting with 5% to 10% reductions every 2 to 4 weeks (every 6 to 8 weeks or slower with strong dependence), typically no faster than 25% every 2 weeks, with cognitive behavioral therapy and an SSRI or SNRI for anxiety if needed.",
+   "distractors": {
+    "A": "A taper this fast is effectively abrupt withdrawal.",
+    "C": "Abrupt cessation after long use can cause seizures, delirium and severe rebound symptoms.",
+    "D": "Z-drugs carry similar risks of falls and confusion in older adults.",
+    "E": "Its anticholinergic effects worsen cognition and falls."
+   },
+   "pearl": "Years to build dependence, months to undo it.",
+   "highYield": [
+    "The Beers Criteria list benzodiazepines as drugs to avoid in older adults.",
+    "Withdrawal can include seizures.",
+    "CBT for insomnia is first line for chronic insomnia.",
+    "Smaller steps are often needed near the end of a taper."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Slow, small, supported",
+    "meaning": "Reduce in small steps at the patient's pace and treat the original symptoms."
+   }
+  },
+  "refs": [
+   "Joint clinical practice guideline on benzodiazepine tapering (ASAM and partner societies), 2025"
+  ],
+  "status": "draft-ai"
+ }
+]

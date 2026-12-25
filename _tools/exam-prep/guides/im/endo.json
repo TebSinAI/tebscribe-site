@@ -1,0 +1,243 @@
+{
+ "system": "endo",
+ "overview": "Board-level endocrinology is less about naming the disease than about the second step: which test localizes, which drug the comorbidity rules out, what to replace first and what to leave alone. Expect diabetes management across heart, kidney, frailty and hospital settings, thyroid results distorted by drugs and illness, bone therapy sequencing, and pituitary and adrenal emergencies.",
+ "focus": {
+  "im": [
+   "Choosing diabetes therapy by organ disease, hypoglycemia risk, frailty and hospital context, including when A1c misleads.",
+   "Biochemistry before imaging, then localization: petrosal sinus and adrenal venous sampling, radionuclide scans.",
+   "Drug-induced disease: amiodarone, immune checkpoint inhibitors, glucocorticoids, lithium, SGLT2 inhibitors.",
+   "What not to do: treating sick euthyroid results, thyroxine before cortisol, radioiodine in active eye disease, biopsy before excluding pheochromocytoma."
+  ]
+ },
+ "mustKnow": [
+  "Atherosclerotic disease: GLP-1 agonist or SGLT2 inhibitor with proven benefit. Heart failure or CKD: SGLT2 inhibitor (eGFR 20 or more). Albuminuric T2D CKD on RAS blocker: consider finerenone.",
+  "DKA (2024 consensus): glucose 200 or more or known diabetes, ketones, pH under 7.3 or bicarbonate under 18. Insulin once potassium is 3.5 or more; add dextrose under 250.",
+  "Overlap insulin infusion with subcutaneous basal by 1-2 hours. Bicarbonate only if pH is under 7.0.",
+  "Hospital glucose goals (ADA 2026): 140-180 mg/dL in most ICU patients, 100-180 outside the ICU if lows are avoided. Use scheduled basal-based insulin, not sliding scale alone.",
+  "Morning prednisone causes afternoon hyperglycemia: use NPH. Stop most SGLT2 inhibitors 3 days (ertugliflozin 4) before surgery.",
+  "A1c is falsely low with hemolysis, transfusion and erythropoietin; use glucose monitoring.",
+  "Amiodarone thyrotoxicosis: type 1 (diseased gland, flow present) gets methimazole; type 2 (destructive, no flow) gets glucocorticoid.",
+  "Thyroid storm order: beta blocker, thionamide (PTU), then iodine at least 1 hour later, glucocorticoid. Myxedema coma: hydrocortisone then IV levothyroxine.",
+  "Active moderate-severe Graves orbitopathy: methimazole or surgery, not radioiodine.",
+  "Cushing: confirm with two abnormal tests, then ACTH. Low ACTH: adrenal CT. High: pituitary MRI, petrosal sinus sampling if unclear.",
+  "Primary aldosteronism: screen with aldosterone and renin, confirm when needed, CT, then venous sampling for surgical candidates. MRA for bilateral disease.",
+  "Adrenal incidentaloma: 1-mg dexamethasone test for all; metanephrines unless CT shows a clearly lipid-rich benign mass; aldosterone-renin if hypertensive or hypokalemic. No biopsy before excluding pheochromocytoma.",
+  "Central adrenal insufficiency spares aldosterone. Replace hydrocortisone before levothyroxine.",
+  "Sick days: double or triple glucocorticoid; vomiting needs parenteral hydrocortisone.",
+  "MEN1: parathyroid, pituitary, pancreas. MEN2A: medullary thyroid, pheochromocytoma, parathyroid. Exclude pheochromocytoma before surgery.",
+  "Severe hypercalcemia: saline, calcitonin, bisphosphonate (denosumab if kidney failure). Steroids for calcitriol-mediated causes.",
+  "Asymptomatic hyperparathyroidism surgery: age under 50, calcium more than 1 mg/dL above normal, T-score -2.5 or lower or vertebral fracture, eGFR under 60, stones or high urine calcium.",
+  "Very high fracture risk: anabolic first then antiresorptive. No romosozumab after recent MI or stroke. Never stop denosumab without a following agent.",
+  "Macroprolactinoma: cabergoline first even with field defect. Other large pituitary tumors with field loss: surgery.",
+  "Diagnose SIADH only after thyroid and adrenal function are shown to be normal."
+ ],
+ "mnemonics": [
+  {
+   "type": "acronym",
+   "source": "original",
+   "text": "MPH",
+   "meaning": [
+    "Medullary thyroid carcinoma",
+    "Pheochromocytoma",
+    "Hyperparathyroidism"
+   ],
+   "note": "MEN2A."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "Adrenal before thyroid",
+   "meaning": "Give hydrocortisone before levothyroxine whenever both may be lacking."
+  },
+  {
+   "type": "contrast",
+   "source": "original",
+   "text": "Type 1 makes, type 2 leaks",
+   "meaning": "Amiodarone thyrotoxicosis: synthesis needs a thionamide, leakage needs a steroid."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Build, then lock",
+   "meaning": "Anabolic bone drug first, antiresorptive after."
+  },
+  {
+   "type": "phrase",
+   "source": "original",
+   "text": "Prove, then picture",
+   "meaning": "Establish hormone excess biochemically before imaging."
+  },
+  {
+   "type": "rule",
+   "source": "original",
+   "text": "Block, stop, cap, soothe",
+   "meaning": "Thyroid storm: beta blocker, thionamide, iodine after an hour, steroid."
+  },
+  {
+   "type": "acronym",
+   "source": "classic",
+   "text": "PPP",
+   "meaning": [
+    "Parathyroid",
+    "Pituitary",
+    "Pancreas"
+   ],
+   "note": "MEN1."
+  }
+ ],
+ "tools": [
+  {
+   "kind": "table",
+   "title": "Drug-induced endocrine disease",
+   "headers": [
+    "Drug",
+    "Effect",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Amiodarone",
+     "Hypo- or hyperthyroidism",
+     "TSH every 6 months"
+    ],
+    [
+     "Lithium",
+     "Hypothyroidism, nephrogenic DI, high calcium",
+     "Monitor TSH, calcium, sodium"
+    ],
+    [
+     "Checkpoint inhibitor",
+     "Hypophysitis, thyroiditis, diabetes",
+     "Cortisol, ACTH, TSH, glucose"
+    ],
+    [
+     "Glucocorticoid",
+     "Hyperglycemia, bone loss, adrenal suppression",
+     "Afternoon glucose, bone protection, taper"
+    ],
+    [
+     "SGLT2 inhibitor",
+     "Ketoacidosis with modest glucose",
+     "Sick-day and surgery holds"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Calcium patterns",
+   "headers": [
+    "Condition",
+    "Ca",
+    "Phos",
+    "PTH"
+   ],
+   "rows": [
+    [
+     "Primary hyperparathyroidism",
+     "High",
+     "Low",
+     "High or normal"
+    ],
+    [
+     "Familial hypocalciuric",
+     "High",
+     "Low-normal",
+     "Normal or high, low urine Ca"
+    ],
+    [
+     "Granulomatous",
+     "High",
+     "Normal or high",
+     "Low"
+    ],
+    [
+     "Hypoparathyroidism",
+     "Low",
+     "High",
+     "Low"
+    ],
+    [
+     "Osteomalacia",
+     "Low",
+     "Low",
+     "High"
+    ],
+    [
+     "Hungry bone",
+     "Low",
+     "Low",
+     "Normal or high"
+    ]
+   ]
+  },
+  {
+   "kind": "table",
+   "title": "Osteoporosis drugs",
+   "headers": [
+    "Drug",
+    "Use",
+    "Caution"
+   ],
+   "rows": [
+    [
+     "Bisphosphonate",
+     "Usual first line",
+     "Low clearance, esophageal disease"
+    ],
+    [
+     "Denosumab",
+     "Kidney impairment, failure of others",
+     "Rebound fractures if stopped; low Ca in CKD"
+    ],
+    [
+     "Teriparatide or abaloparatide",
+     "Very high risk",
+     "Prior radiation, bone cancer"
+    ],
+    [
+     "Romosozumab",
+     "Very high risk, 12 months",
+     "Recent MI or stroke"
+    ],
+    [
+     "Raloxifene",
+     "Vertebral risk with breast cancer concern",
+     "Thrombosis"
+    ]
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Adrenal incidentaloma",
+   "steps": [
+    "Review CT features: size, density in Hounsfield units, washout.",
+    "Test every patient with 1-mg overnight dexamethasone suppression.",
+    "Measure plasma or urine metanephrines unless the mass is clearly lipid-rich.",
+    "Check aldosterone and renin if hypertensive or hypokalemic.",
+    "Resect functioning or suspicious masses, after alpha blockade when needed.",
+    "Follow indeterminate masses with repeat assessment."
+   ]
+  },
+  {
+   "kind": "algorithm",
+   "title": "Low TSH workup",
+   "steps": [
+    "Repeat with free T4 and total T3.",
+    "Review drugs: amiodarone, glucocorticoids, dopamine, biotin, thyroid hormone.",
+    "Check thyrotropin receptor antibodies or radioiodine uptake.",
+    "High diffuse uptake: Graves; focal: toxic nodule.",
+    "Low uptake: thyroiditis, iodine load or exogenous hormone (low thyroglobulin)."
+   ]
+  }
+ ],
+ "traps": [
+  "Treating abnormal thyroid tests in critically ill patients without clinical disease.",
+  "Giving iodine before a thionamide in thyroid storm.",
+  "Adding more basal insulin when fasting glucose is already at goal.",
+  "Sending a patient to adrenalectomy on CT findings alone in primary aldosteronism.",
+  "Giving a bisphosphonate to unrecognized osteomalacia or to someone with low calcium.",
+  "Forgetting that biotin supplements can falsify thyroid and other immunoassays.",
+  "Beginning a beta blocker before alpha blockade in pheochromocytoma.",
+  "Waiting for test results before hydrocortisone in suspected adrenal crisis or apoplexy."
+ ]
+}
