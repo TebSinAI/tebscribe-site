@@ -26,7 +26,7 @@
   var CONTACT = "support@tebscribe.com";
   var SUBJECT = E.name + " practice feedback";
   // Keep in step with VERSION in ../sw-core.js.
-  var APP_VERSION = "tbx-shell-v1";
+  var APP_VERSION = "tbx-shell-v2";
   var MAX = 1500;
   // Training level (one exam here, so the first question asks the year instead). Ids are sent as the "exam" parameter.
   var EXAMS = E.stages;

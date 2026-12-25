@@ -8,7 +8,7 @@
  * Bump VERSION when shell files change (and APP_VERSION in js/feedback.js, and ASSET_V in _tools/exam-prep/build.mjs).
  */
 "use strict";
-var VERSION = "v1";
+var VERSION = "v2";
 var ID = self.TB_SW_ID;   // set by the page's own sw.js before importScripts
 var SHELL = "tbx-" + ID + "-shell-" + VERSION;
 var DATA = "tbx-" + ID + "-data-v1";

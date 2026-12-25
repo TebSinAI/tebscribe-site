@@ -27,7 +27,7 @@ for (const f of files) {
   const link = count(s, /data-tb-consent-open/g);
   // tb-track.js (site-wide click / scroll / form events): once on every page, before tb-consent.js, except the
   // practice app, which has its own allowlisted events (IMG/practice/js/analytics.js).
-  const isApp = ["IMG/practice/index.html", "surgery/index.html", "mcat/index.html", "pance/index.html", "panre/index.html", "aanp-fnp/index.html", "ancc-fnp/index.html", "im-ite/index.html", "abim/index.html"].includes(relative(ROOT, f).split("\\").join("/"));
+  const isApp = ["IMG/practice/index.html", "surgery/index.html", "mcat/index.html", "pance/index.html", "panre/index.html", "aanp-fnp/index.html", "ancc-fnp/index.html", "im-ite/index.html", "abim/index.html", "nclex-rn/index.html", "nclex-pn/index.html", "cen/index.html", "cmsrn/index.html"].includes(relative(ROOT, f).split("\\").join("/"));
   const trk = count(s, /<script[^>]*src=["']\/tb-track\.js(\?v=\d+)?["']/g);
   const order = s.indexOf("/tb-track.js") < s.indexOf("/tb-consent.js");
   if (trk !== (isApp ? 0 : 1) || (!isApp && !order)) {

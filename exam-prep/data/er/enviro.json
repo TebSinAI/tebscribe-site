@@ -1,0 +1,1190 @@
+[
+ {
+  "id": "er-enviro-001",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "meds",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Burn fluid calculation",
+  "difficulty": 3,
+  "tags": [
+   "burns",
+   "resuscitation",
+   "calculation"
+  ],
+  "stem": "An 80-kg man arrives shortly after a house fire with partial-thickness and full-thickness burns covering 30% of total body surface area. Lactated Ringer solution is ordered at 2 mL/kg/%TBSA over the first 24 hours, half in the first 8 hours from the time of the burn.",
+  "lead": "At what hourly rate should the nurse start the infusion, considering the burn just occurred?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "300 mL/h"
+   },
+   {
+    "id": "B",
+    "text": "150 mL/h"
+   },
+   {
+    "id": "C",
+    "text": "200 mL/h"
+   },
+   {
+    "id": "D",
+    "text": "600 mL/h"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Half of the 24-hour burn volume goes in the first 8 hours from injury.",
+   "correct": "Total volume is 2 x 80 x 30 = 4,800 mL. Half, 2,400 mL, is due in the first 8 hours, so 2,400 / 8 = 300 mL/h. After the start, the rate is titrated to urine output rather than held to the formula.",
+   "distractors": {
+    "B": "This is the rate for the following 16 hours (2,400 / 16), not the first 8.",
+    "C": "This spreads the whole 4,800 mL evenly over 24 hours and under-resuscitates early.",
+    "D": "This results from using 4 mL/kg/%TBSA, which is not the order given."
+   },
+   "pearl": "Multiply, halve, divide by eight.",
+   "highYield": [
+    "ABA 2024 guideline: start adults at about 2 mL/kg/%TBSA",
+    "The 8 hours start at the time of the burn, not arrival",
+    "Count only partial and full thickness burns"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Two times kilos times burn, half in eight",
+    "meaning": "The adult starting estimate."
+   }
+  },
+  "refs": [
+   "American Burn Association clinical practice guidelines on burn shock resuscitation, 2024"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-002",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "assess",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Burn resuscitation endpoint",
+  "difficulty": 1,
+  "tags": [
+   "burns",
+   "urine-output"
+  ],
+  "stem": "A 45-year-old woman weighing 70 kg is receiving fluid resuscitation for thermal burns over 35% of total body surface area. She has no electrical injury or dark urine.",
+  "lead": "Which finding best indicates that the infusion rate is adequate?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Total infused volume matches the formula"
+   },
+   {
+    "id": "B",
+    "text": "Urine output of 200 mL in the past hour"
+   },
+   {
+    "id": "C",
+    "text": "Urine output of 40 mL in the past hour"
+   },
+   {
+    "id": "D",
+    "text": "Heart rate has stayed at 128 per minute"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Titrate burn fluids to urine output.",
+   "correct": "Urine output is the main guide in burn resuscitation. The adult goal is about 0.5 mL/kg/h, roughly 30 to 50 mL per hour; 40 mL for a 70-kg adult is on target. Less suggests under-resuscitation, and much more suggests over-resuscitation with edema.",
+   "distractors": {
+    "A": "The formula is only a starting estimate; the patient's response sets the rate.",
+    "B": "This is excessive and raises the risk of compartment syndromes and pulmonary edema; the rate should be reduced.",
+    "D": "Burn patients stay tachycardic from pain and stress, and persistent tachycardia does not show adequacy."
+   },
+   "pearl": "Kidneys grade the fluid rate.",
+   "highYield": [
+    "Adult about 0.5 mL/kg/h; child under 30 kg about 1 mL/kg/h",
+    "Electrical injury with pigment in urine: 75 to 100 mL/h",
+    "Over-resuscitation causes compartment syndrome"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Half a mL per kilo per hour",
+    "meaning": "Adult urine goal."
+   }
+  },
+  "refs": [
+   "American Burn Association Advanced Burn Life Support"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-003",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "action",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Dry chemical decontamination",
+  "difficulty": 2,
+  "tags": [
+   "chemical-exposure",
+   "decontamination"
+  ],
+  "stem": "A 37-year-old farm worker arrives with dry lime powder covering both forearms and clothing. He reports burning pain. Staff are wearing protective equipment in the decontamination area.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Apply a neutralizing acid solution"
+   },
+   {
+    "id": "B",
+    "text": "Wipe the powder with a small wet cloth"
+   },
+   {
+    "id": "C",
+    "text": "Cover the arms with an ointment dressing"
+   },
+   {
+    "id": "D",
+    "text": "Remove clothing and brush off the powder"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Brush dry chemicals off before flushing.",
+   "correct": "Dry chemicals such as lime react with water and release heat. Remove contaminated clothing and brush away loose powder first, then irrigate with large volumes of running water for a long period.",
+   "distractors": {
+    "A": "Neutralization produces heat and adds injury.",
+    "B": "A little water activates the lime and spreads it without removing it.",
+    "C": "Ointment traps the chemical against the skin."
+   },
+   "pearl": "Brush first, then flood with water.",
+   "highYield": [
+    "Protect staff first and decontaminate before entering care areas",
+    "Irrigate alkali burns longer than acid burns",
+    "Hydrofluoric acid is treated with calcium"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Brush the dry, flush the rest",
+    "meaning": "Order of decontamination."
+   }
+  },
+  "refs": [
+   "CDC and ATSDR chemical emergency medical management guidance"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-004",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Electrical injury monitoring",
+  "difficulty": 2,
+  "tags": [
+   "electrical-injury",
+   "rhabdomyolysis"
+  ],
+  "stem": "A 29-year-old lineman touched a high-voltage wire. He is awake and has a small charred wound on his right hand and another on his left foot. Surface burns appear to cover less than 2% of body surface area.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Dress the entry wound and prepare discharge"
+   },
+   {
+    "id": "B",
+    "text": "Calculate fluids from the skin burn percentage"
+   },
+   {
+    "id": "C",
+    "text": "Attach continuous cardiac monitoring"
+   },
+   {
+    "id": "D",
+    "text": "Obtain a wound culture from the foot"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "High-voltage injury needs cardiac monitoring and assessment for deep damage.",
+   "correct": "Current passing from hand to foot crosses the chest and can cause dysrhythmias. After scene safety and primary survey, cardiac monitoring comes first. Deep muscle damage is usually far greater than the skin wounds suggest, so urine color, CK, potassium and compartments are also watched.",
+   "distractors": {
+    "A": "High-voltage injury needs monitoring and burn center care.",
+    "B": "Surface area badly underestimates electrical injury, so formulas based on it under-resuscitate.",
+    "D": "A fresh burn is not yet infected, and this does not address the dysrhythmia risk."
+   },
+   "pearl": "Small holes outside, big damage inside.",
+   "highYield": [
+    "High voltage is 1,000 volts or more",
+    "Dark urine: raise fluids to urine output of 75 to 100 mL/h",
+    "Watch for compartment syndrome and spine fractures"
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "HAM",
+    "meaning": [
+     "Heart rhythm",
+     "Arm and leg compartments",
+     "Myoglobin in urine"
+    ]
+   }
+  },
+  "refs": [
+   "American Burn Association Advanced Burn Life Support"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-005",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Submersion injury priority",
+  "difficulty": 1,
+  "tags": [
+   "drowning",
+   "ventilation"
+  ],
+  "stem": "A 6-year-old is pulled from a backyard pool and is not breathing. A bystander reports the child was underwater for about 2 minutes. A nurse at the gathering finds a slow, weak pulse.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Apply a cervical collar before any breaths"
+   },
+   {
+    "id": "B",
+    "text": "Wrap the child in blankets and await transport"
+   },
+   {
+    "id": "C",
+    "text": "Open the airway and give rescue breaths"
+   },
+   {
+    "id": "D",
+    "text": "Perform abdominal thrusts to expel water"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Ventilation first after drowning.",
+   "correct": "Drowning is a hypoxic injury. Restoring oxygenation and ventilation immediately is the priority and may be enough to restore circulation. Cervical spine precautions are used only when the history suggests trauma such as a dive.",
+   "distractors": {
+    "A": "Routine immobilization delays ventilation when there is no sign of trauma.",
+    "B": "Warming matters but not before breathing.",
+    "D": "Thrusts do not remove lung water and can cause vomiting and aspiration."
+   },
+   "pearl": "Drowning is about air: breathe first.",
+   "highYield": [
+    "Observe symptom-free patients several hours for delayed hypoxia",
+    "Watch for hypothermia and hypoglycemia",
+    "Management does not differ much between fresh and salt water"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Air before anything",
+    "meaning": "Hypoxia is the killer."
+   }
+  },
+  "refs": [
+   "AHA and AAP focused update on drowning resuscitation, 2024"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-006",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Exertional heat stroke cooling",
+  "difficulty": 1,
+  "tags": [
+   "heat-stroke",
+   "cooling"
+  ],
+  "stem": "A 17-year-old football player collapses at an August practice and is brought in confused and combative. Rectal temperature is 105.8 F (41 C) and the skin is sweaty.",
+  "lead": "Which intervention is the priority?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Immerse the body in ice water"
+   },
+   {
+    "id": "B",
+    "text": "Place him in a cool room with oral fluids"
+   },
+   {
+    "id": "C",
+    "text": "Give acetaminophen and ibuprofen"
+   },
+   {
+    "id": "D",
+    "text": "Obtain a head CT before cooling begins"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Rapid cooling is the priority in heat stroke.",
+   "correct": "Core temperature above about 104 F (40 C) with central nervous system dysfunction is heat stroke, even with sweating. Cold water immersion cools fastest and improves survival; it continues to a core temperature near 102 F (39 C), with airway support and continuous temperature monitoring.",
+   "distractors": {
+    "B": "This cools too slowly, and a confused patient cannot drink safely.",
+    "C": "Antipyretics do not work because the hypothalamic set point is not raised.",
+    "D": "Imaging delays the treatment that determines outcome."
+   },
+   "pearl": "Cool first, everything else second.",
+   "highYield": [
+    "Heat exhaustion keeps normal mentation",
+    "Treat shivering with benzodiazepines",
+    "Watch for rhabdomyolysis, kidney and liver injury"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Hot brain, cold bath",
+    "meaning": "Mental change makes it heat stroke."
+   }
+  },
+  "refs": [
+   "Wilderness Medical Society heat illness guideline"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-007",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "action",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Severe hypothermia handling",
+  "difficulty": 2,
+  "tags": [
+   "hypothermia",
+   "rewarming"
+  ],
+  "stem": "A 68-year-old man found outdoors overnight is barely responsive and not shivering. Core temperature is 80.6 F (27 C), heart rate 34/min and blood pressure 82/50 mm Hg.",
+  "lead": "Which approach should the nurse use?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Rub the arms and legs briskly to restore circulation"
+   },
+   {
+    "id": "B",
+    "text": "Sit him up and encourage him to walk and drink"
+   },
+   {
+    "id": "C",
+    "text": "Warm the hands and feet first with hot packs"
+   },
+   {
+    "id": "D",
+    "text": "Handle him gently while applying active rewarming to the trunk"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Gentle handling and core rewarming for severe hypothermia.",
+   "correct": "The cold heart is irritable, and rough movement can trigger ventricular fibrillation. Remove wet clothing, keep him horizontal and use forced warm air on the trunk with warmed IV fluids and humidified oxygen; extracorporeal rewarming is considered if unstable.",
+   "distractors": {
+    "A": "Friction damages tissue and moves cold acidotic blood centrally.",
+    "B": "Movement and upright position risk collapse, and he cannot swallow safely.",
+    "C": "Extremity-first warming causes core temperature afterdrop and can burn numb skin."
+   },
+   "pearl": "Gentle, flat, warm the core.",
+   "highYield": [
+    "Severe: below about 82 F (28 C), shivering stops",
+    "Osborn (J) waves on ECG",
+    "Resuscitation continues until rewarmed"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "classic",
+    "text": "Not dead until warm and dead",
+    "meaning": "Prolonged resuscitation is justified in hypothermia."
+   }
+  },
+  "refs": [
+   "Wilderness Medical Society accidental hypothermia guideline"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-008",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "meds",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Rabies prophylaxis after bat exposure",
+  "difficulty": 2,
+  "tags": [
+   "rabies",
+   "immune-globulin"
+  ],
+  "stem": "A healthy 30-year-old woman who has never had rabies vaccine woke to find a bat in her bedroom. She sees no bite, and the bat escaped.",
+  "lead": "Which plan should the nurse anticipate?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Immune globulin and the first vaccine dose combined in a single gluteal injection"
+   },
+   {
+    "id": "B",
+    "text": "Rabies immune globulin once and vaccine on days 0, 3, 7 and 14"
+   },
+   {
+    "id": "C",
+    "text": "Vaccine on days 0 and 3 without immune globulin"
+   },
+   {
+    "id": "D",
+    "text": "No treatment because no bite mark is visible"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Possible bat exposure needs full post-exposure prophylaxis.",
+   "correct": "Bat bites can be too small to see, so waking with a bat in the room counts as possible exposure. An unvaccinated, immunocompetent person gets HRIG 20 IU/kg on day 0 (into any wound, the rest IM away from the vaccine) and four vaccine doses in the deltoid.",
+   "distractors": {
+    "A": "Mixing inactivates the response, and gluteal vaccine gives poor immunity.",
+    "C": "This schedule is for people previously vaccinated.",
+    "D": "Absence of a mark does not exclude a bat bite, and rabies is nearly always fatal."
+   },
+   "pearl": "Never vaccinated: globulin plus four doses.",
+   "highYield": [
+    "Immunocompromised patients get a fifth dose on day 28",
+    "Wash wounds thoroughly for 15 minutes",
+    "Report to public health"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "0, 3, 7, 14",
+    "meaning": "Vaccine days for the unvaccinated."
+   }
+  },
+  "refs": [
+   "CDC and ACIP rabies post-exposure prophylaxis recommendations"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-009",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "action",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Pit viper bite first care",
+  "difficulty": 2,
+  "tags": [
+   "snakebite",
+   "envenomation"
+  ],
+  "stem": "A 43-year-old hiker was bitten on the ankle by a rattlesnake 45 minutes ago. There are two punctures with spreading swelling and bruising.",
+  "lead": "Which action should the nurse take?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Cut across the punctures and apply suction"
+   },
+   {
+    "id": "B",
+    "text": "Pack the leg in ice"
+   },
+   {
+    "id": "C",
+    "text": "Apply a tight tourniquet above the bite"
+   },
+   {
+    "id": "D",
+    "text": "Mark and time the edge of swelling repeatedly"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Track swelling and avoid harmful first aid in snakebite.",
+   "correct": "Marking the advancing edge of swelling and tenderness about every 15 to 30 minutes shows progression and guides antivenom. Remove rings and shoes, immobilize the limb in a neutral position, check CBC, platelets, fibrinogen and coagulation, and contact poison control.",
+   "distractors": {
+    "A": "Incision and suction add injury and remove little venom.",
+    "B": "Cold injures tissue and does not neutralize venom.",
+    "C": "A tourniquet worsens local tissue destruction and ischemia."
+   },
+   "pearl": "Mark, measure, immobilize, antivenom.",
+   "highYield": [
+    "Antivenom for progressing swelling, abnormal labs or systemic signs",
+    "Children get the same antivenom dose as adults",
+    "Poison center: 1-800-222-1222"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "No ice, no cut, no tie",
+    "meaning": "The three harmful myths."
+   }
+  },
+  "refs": [
+   "Unified treatment algorithm for US crotalid snakebite; Wilderness Medical Society guideline"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-010",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "action",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Caustic alkali ingestion",
+  "difficulty": 2,
+  "tags": [
+   "caustic-ingestion",
+   "airway"
+  ],
+  "stem": "A 3-year-old swallowed liquid drain cleaner 30 minutes ago. The child is drooling, has lip burns and cries with swallowing. Breathing is currently unlabored.",
+  "lead": "Which action should the nurse take?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Give lemon juice to neutralize the alkali"
+   },
+   {
+    "id": "B",
+    "text": "Keep the child nothing by mouth and watch the airway"
+   },
+   {
+    "id": "C",
+    "text": "Induce vomiting at once to empty the chemical from the stomach"
+   },
+   {
+    "id": "D",
+    "text": "Give activated charcoal"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "No vomiting, neutralizing or charcoal after caustic ingestion.",
+   "correct": "Alkali causes liquefaction necrosis that penetrates deeply. The airway can swell, so it is monitored closely, the child stays nothing by mouth and endoscopy is arranged, usually within about 24 hours.",
+   "distractors": {
+    "A": "Neutralization releases heat and worsens the burn.",
+    "C": "Vomiting brings the caustic back through the esophagus and risks aspiration.",
+    "D": "Charcoal does not bind caustics and obscures endoscopy."
+   },
+   "pearl": "Caustic in: nothing else goes in or comes out on purpose.",
+   "highYield": [
+    "Acids cause coagulation necrosis; alkalis liquefaction",
+    "Stridor or drooling predicts serious injury",
+    "Strictures are a late complication"
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Alkali liquefies, acid clots",
+    "meaning": "Why alkali penetrates deeper."
+   }
+  },
+  "refs": [
+   "Poison center guidance on caustic ingestion"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-011",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "assess",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Carbon monoxide pulse oximetry",
+  "difficulty": 1,
+  "tags": [
+   "carbon-monoxide",
+   "oxygen"
+  ],
+  "stem": "A family of four arrives in winter with headache, nausea and dizziness after using a generator indoors. The father's pulse oximeter reads 99% on room air.",
+  "lead": "Which action should the nurse take?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Leave all four of them on room air because the pulse oximeter saturation is normal"
+   },
+   {
+    "id": "B",
+    "text": "Treat for viral illness and send them home"
+   },
+   {
+    "id": "C",
+    "text": "Give 100% oxygen by nonrebreather and obtain carboxyhemoglobin levels"
+   },
+   {
+    "id": "D",
+    "text": "Give nasal cannula oxygen at 2 L per minute"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Treat suspected carbon monoxide poisoning with 100% oxygen regardless of SpO2.",
+   "correct": "Standard pulse oximeters read carboxyhemoglobin as oxyhemoglobin, so a normal SpO2 is falsely reassuring. High-flow oxygen shortens the half-life of carbon monoxide from about 4 to 6 hours to about 1 hour. Levels are measured by co-oximetry, and hyperbaric therapy is considered.",
+   "distractors": {
+    "A": "The reading does not reflect true oxygen content.",
+    "B": "Several people with the same symptoms indoors points to poisoning, and returning home is dangerous.",
+    "D": "Low flow removes carbon monoxide too slowly."
+   },
+   "pearl": "The oximeter lies about CO.",
+   "highYield": [
+    "Consider hyperbaric oxygen for pregnancy, syncope, neurologic signs, cardiac ischemia or very high levels",
+    "Fetal hemoglobin holds CO longer",
+    "Delayed neurologic effects can occur"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Whole house, same headache: think CO",
+    "meaning": "Shared symptoms are the clue."
+   }
+  },
+  "refs": [
+   "CDC clinical guidance for carbon monoxide poisoning"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-012",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "meds",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Cyanide antidote",
+  "difficulty": 3,
+  "tags": [
+   "cyanide",
+   "hydroxocobalamin",
+   "smoke"
+  ],
+  "stem": "A 40-year-old rescued from a burning apartment is unresponsive and hypotensive with soot in the mouth. Lactate is 12 mmol/L. The airway has been secured and 100% oxygen is running.",
+  "lead": "Which antidote should the nurse prepare?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Hydroxocobalamin"
+   },
+   {
+    "id": "B",
+    "text": "Methylene blue"
+   },
+   {
+    "id": "C",
+    "text": "Flumazenil"
+   },
+   {
+    "id": "D",
+    "text": "Sodium nitrite"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Hydroxocobalamin is the preferred antidote for smoke-related cyanide toxicity.",
+   "correct": "Burning plastics release cyanide; shock, altered mentation and very high lactate in a smoke victim suggest it. Hydroxocobalamin binds cyanide to form cyanocobalamin, excreted in urine. It turns skin and urine red and interferes with some laboratory tests, so draw blood first when this causes no delay, and use a separate line.",
+   "distractors": {
+    "B": "It treats methemoglobinemia, not cyanide.",
+    "C": "It reverses benzodiazepines and has no role here.",
+    "D": "Nitrites create methemoglobin, which further reduces oxygen carriage in a smoke victim who may have carbon monoxide poisoning."
+   },
+   "pearl": "Smoke plus shock plus lactate: give the red drug.",
+   "highYield": [
+    "Adult dose 5 g IV over about 15 minutes",
+    "Cyanide stops cells using oxygen, so venous blood stays bright",
+    "Red urine is expected"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Red drug for the poisoned cell",
+    "meaning": "Hydroxocobalamin is deep red."
+   }
+  },
+  "refs": [
+   "Hydroxocobalamin (Cyanokit) FDA prescribing information"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-013",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "action",
+  "exams": [
+   "cen"
+  ],
+  "topic": "C. difficile precautions",
+  "difficulty": 1,
+  "tags": [
+   "c-difficile",
+   "isolation"
+  ],
+  "stem": "An 81-year-old woman who finished a course of antibiotics presents with frequent watery, foul-smelling stool. A test for Clostridioides difficile is pending.",
+  "lead": "Which infection control measure should the nurse use now?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Contact precautions with soap-and-water hand washing"
+   },
+   {
+    "id": "B",
+    "text": "Standard precautions until the result is positive"
+   },
+   {
+    "id": "C",
+    "text": "Droplet precautions with a surgical mask and routine alcohol hand rub"
+   },
+   {
+    "id": "D",
+    "text": "Contact precautions with alcohol-based rub only"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Isolate suspected C. difficile and wash with soap and water.",
+   "correct": "Suspected C. difficile needs contact precautions before results return: private room, gown and gloves, dedicated equipment and hand washing with soap and water, because alcohol does not kill spores. Surfaces are cleaned with a sporicidal agent such as bleach.",
+   "distractors": {
+    "B": "Waiting allows spread while the patient is symptomatic.",
+    "C": "Spread is fecal-oral by contact, not respiratory droplets.",
+    "D": "Alcohol does not destroy spores."
+   },
+   "pearl": "Spores need soap, water and bleach.",
+   "highYield": [
+    "Stop the causative antibiotic when possible",
+    "Avoid antimotility drugs until infection is assessed",
+    "Oral vancomycin or fidaxomicin treats it (IDSA)"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Gel fails, soap prevails",
+    "meaning": "Hand hygiene for spores."
+   }
+  },
+  "refs": [
+   "CDC isolation precautions guideline, Appendix A"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-014",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Measles in the waiting room",
+  "difficulty": 2,
+  "tags": [
+   "measles",
+   "airborne"
+  ],
+  "stem": "A 7-year-old arrives with fever, cough, coryza, conjunctivitis and a rash that began at the hairline and spread downward. The family returned from international travel 10 days ago and has checked in at the front desk.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Verify vaccine records before moving the child"
+   },
+   {
+    "id": "B",
+    "text": "Mask the child and move to an airborne isolation room"
+   },
+   {
+    "id": "C",
+    "text": "Place the family in a curtained treatment area and give each a surgical mask"
+   },
+   {
+    "id": "D",
+    "text": "Collect specimens in the triage bay"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Suspected measles goes straight to airborne isolation.",
+   "correct": "This picture is measles, which is airborne and among the most contagious infections; the air can stay infectious for up to 2 hours. Immediate source control and an airborne infection isolation room come first, with only immune staff wearing N95 or higher, then public health notification and exposure tracking.",
+   "distractors": {
+    "A": "Records matter for exposed people but must not delay isolation.",
+    "C": "Curtains and droplet measures do not contain airborne virus.",
+    "D": "Testing is needed after isolation; doing it in triage prolongs exposure."
+   },
+   "pearl": "Cough, coryza, conjunctivitis, then rash: isolate now.",
+   "highYield": [
+    "Contagious 4 days before to 4 days after rash onset",
+    "Nonimmune contacts: MMR within 72 hours or immune globulin within 6 days",
+    "Koplik spots are diagnostic clues"
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "CCC",
+    "meaning": [
+     "Cough",
+     "Coryza",
+     "Conjunctivitis"
+    ]
+   }
+  },
+  "refs": [
+   "CDC measles infection control guidance"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-015",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "teach",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Influenza and respiratory virus precautions",
+  "difficulty": 1,
+  "tags": [
+   "influenza",
+   "droplet",
+   "discharge"
+  ],
+  "stem": "A 34-year-old woman with confirmed influenza is being discharged. She lives with a newborn and her 80-year-old grandfather.",
+  "lead": "Which statement shows that she understands how to protect them?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "I only need to worry while my temperature is high."
+   },
+   {
+    "id": "B",
+    "text": "I will take leftover antibiotics so they do not catch it."
+   },
+   {
+    "id": "C",
+    "text": "I will mask, wash my hands often and limit close contact."
+   },
+   {
+    "id": "D",
+    "text": "I am safe to be around them as soon as I start taking my antiviral."
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Source control and hand hygiene protect high-risk household members.",
+   "correct": "Influenza spreads mainly by droplets and contaminated hands. Masking around others, hand hygiene, covering coughs, distance and staying home until symptoms are improving and fever has been gone for 24 hours without fever reducers lower risk. High-risk contacts should ask about antiviral prophylaxis and vaccination.",
+   "distractors": {
+    "A": "Shedding can begin before fever and continue after it falls.",
+    "B": "Antibiotics do not act on viruses, and using leftovers is unsafe.",
+    "D": "Antivirals shorten illness but do not end contagiousness immediately."
+   },
+   "pearl": "Mask, wash and keep your distance.",
+   "highYield": [
+    "Stay home until symptoms improve and fever-free 24 hours without medicine (CDC 2024)",
+    "Antivirals work best within 48 hours",
+    "Hospital care uses droplet plus standard precautions for influenza"
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "MWS",
+    "meaning": [
+     "Mask",
+     "Wash",
+     "Space"
+    ]
+   }
+  },
+  "refs": [
+   "CDC influenza clinical and prevention guidance"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-016",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Tuberculosis isolation",
+  "difficulty": 2,
+  "tags": [
+   "tuberculosis",
+   "airborne"
+  ],
+  "stem": "A 48-year-old man living in a shelter reports 2 months of cough, night sweats and weight loss. Today he coughed up blood-streaked sputum.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Collect the first sputum specimen at the triage desk"
+   },
+   {
+    "id": "B",
+    "text": "Place him in an airborne infection isolation room"
+   },
+   {
+    "id": "C",
+    "text": "Place a tuberculin skin test and discharge"
+   },
+   {
+    "id": "D",
+    "text": "Seat him in a private corner of triage and have him wear an N95 respirator"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Isolate suspected active TB before testing.",
+   "correct": "Prolonged cough, night sweats, weight loss and hemoptysis in a high-risk setting suggest active pulmonary tuberculosis. Airborne isolation with a negative-pressure room and fitted N95 for staff, and a surgical mask on the patient during transport, come before the workup.",
+   "distractors": {
+    "A": "Sputum induction or collection outside isolation exposes others.",
+    "C": "A skin test takes 48 to 72 hours and does not diagnose active disease.",
+    "D": "He needs a surgical mask and a negative-pressure room; a fitted respirator is for staff."
+   },
+   "pearl": "Sweats, blood, weight loss: negative pressure first.",
+   "highYield": [
+    "Three sputum specimens 8 to 24 hours apart, at least one early morning",
+    "Rifampin turns body fluids orange",
+    "Report to public health"
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "SWCH",
+    "meaning": [
+     "Sweats at night",
+     "Weight loss",
+     "Cough for weeks",
+     "Hemoptysis"
+    ]
+   }
+  },
+  "refs": [
+   "CDC tuberculosis infection control guidelines"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-017",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Possible viral hemorrhagic fever",
+  "difficulty": 3,
+  "tags": [
+   "ebola",
+   "hemorrhagic-fever"
+  ],
+  "stem": "A 35-year-old aid worker reports fever, severe headache, vomiting and diarrhea. They returned 8 days ago from a region with an active Ebola disease outbreak, where they cared for sick patients.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Start a large-bore IV before putting on protective equipment"
+   },
+   {
+    "id": "B",
+    "text": "Draw routine blood work and send it to the main laboratory"
+   },
+   {
+    "id": "C",
+    "text": "Send the patient home to isolate until symptoms settle"
+   },
+   {
+    "id": "D",
+    "text": "Isolate the patient in a private room and notify infection control"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Identify, isolate and inform for suspected viral hemorrhagic fever.",
+   "correct": "Identify, isolate, inform: a travel or exposure history within 21 days plus compatible symptoms requires immediate isolation in a private room with a dedicated toilet or commode, minimal staff in full protective equipment and notification of infection prevention and public health before testing.",
+   "distractors": {
+    "A": "Sharps and blood exposure without full protection is very dangerous.",
+    "B": "Uncontrolled specimens can infect laboratory staff.",
+    "C": "A symptomatic exposed traveler needs immediate public health management."
+   },
+   "pearl": "Travel, fever, fluids: isolate first.",
+   "highYield": [
+    "Incubation up to 21 days",
+    "Spread by direct contact with body fluids",
+    "Limit needle sticks and aerosol procedures"
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "III",
+    "meaning": [
+     "Identify",
+     "Isolate",
+     "Inform"
+    ]
+   }
+  },
+  "refs": [
+   "CDC viral hemorrhagic fever infection control guidance"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-018",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "action",
+  "exams": [
+   "cen"
+  ],
+  "topic": "MDRO contact precautions",
+  "difficulty": 3,
+  "tags": [
+   "mdro",
+   "candida-auris"
+  ],
+  "stem": "A 74-year-old man transferred from a long-term acute care facility has a tracheostomy and a chart note of Candida auris colonization. He is being seen for a clogged feeding tube.",
+  "lead": "Which measure should the nurse use?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Contact precautions with disinfectant active against C. auris"
+   },
+   {
+    "id": "B",
+    "text": "Standard precautions, since he is only colonized"
+   },
+   {
+    "id": "C",
+    "text": "Airborne precautions in a negative-pressure room with staff wearing N95s"
+   },
+   {
+    "id": "D",
+    "text": "Routine quaternary ammonium wipes after he leaves"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Colonized patients with C. auris need contact precautions and effective disinfectant.",
+   "correct": "Candida auris is a multidrug-resistant yeast that persists on skin and surfaces and spreads even from colonized patients. Use a private room, gown and gloves, hand hygiene, dedicated equipment and a disinfectant with proven activity, since many routine quaternary ammonium products fail.",
+   "distractors": {
+    "B": "Colonized patients transmit it and can later develop invasive infection.",
+    "C": "It is not spread through the air.",
+    "D": "Many such products do not reliably kill this organism."
+   },
+   "pearl": "Auris hangs on: gown, glove, strong clean.",
+   "highYield": [
+    "Tell the receiving facility on transfer",
+    "MRSA, VRE, CRE: contact precautions",
+    "Do not stop precautions based on absence of symptoms"
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Colonized still counts",
+    "meaning": "Carriage alone warrants precautions."
+   }
+  },
+  "refs": [
+   "CDC Candida auris infection prevention and control guidance"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-enviro-019",
+  "step": "er",
+  "system": "enviro",
+  "discipline": "teach",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Gonorrhea and chlamydia partner teaching",
+  "difficulty": 2,
+  "tags": [
+   "sti",
+   "gonorrhea",
+   "chlamydia"
+  ],
+  "stem": "A 24-year-old man is treated in the emergency department with ceftriaxone for gonorrhea and given a 7-day doxycycline prescription for chlamydia.",
+  "lead": "Which statement shows that he understands the teaching?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "I can have sex again tonight because I had the shot."
+   },
+   {
+    "id": "B",
+    "text": "I will avoid sex for 7 days and until my partners are treated."
+   },
+   {
+    "id": "C",
+    "text": "I can stop the capsules when the discharge is gone."
+   },
+   {
+    "id": "D",
+    "text": "My partners only need to be seen and treated if they develop symptoms."
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Abstain 7 days and treat partners to prevent reinfection.",
+   "correct": "Reinfection is common. He abstains for 7 days after treatment and until symptoms resolve and partners are treated, finishes doxycycline and returns for retesting in about 3 months. Expedited partner therapy may be available where law allows.",
+   "distractors": {
+    "A": "The infection can still be transmitted for at least 7 days.",
+    "C": "Stopping early can leave chlamydia untreated.",
+    "D": "Many infected partners have no symptoms and still transmit infection."
+   },
+   "pearl": "Seven days, partners too, retest in three months.",
+   "highYield": [
+    "Ceftriaxone 500 mg IM once under 150 kg (CDC 2021)",
+    "Doxycycline: take upright with water, sun protection, not in pregnancy",
+    "Offer HIV and syphilis testing"
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "TAR",
+    "meaning": [
+     "Treat partners",
+     "Abstain seven days",
+     "Retest at three months"
+    ]
+   }
+  },
+  "refs": [
+   "CDC STI Treatment Guidelines, 2021"
+  ],
+  "status": "draft-ai"
+ }
+]

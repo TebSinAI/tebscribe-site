@@ -1,0 +1,990 @@
+[
+ {
+  "id": "ms-surgical-001",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "lead",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Consent with unanswered questions",
+  "difficulty": 1,
+  "tags": [
+   "consent",
+   "advocacy"
+  ],
+  "stem": "A 63-year-old man is scheduled for a colon resection in 1 hour. He has signed the consent form, but he tells the nurse he does not understand why part of his bowel must be removed.",
+  "lead": "Which action should the nurse take?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask his family to persuade him that surgery is needed"
+   },
+   {
+    "id": "B",
+    "text": "Notify the surgeon to explain before he goes to the procedure"
+   },
+   {
+    "id": "C",
+    "text": "Proceed because the signed form is already in the chart"
+   },
+   {
+    "id": "D",
+    "text": "Describe the operation, its risks, its benefits and the alternatives to him in plain words"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Act when a patient does not understand a signed consent.",
+   "correct": "Informed consent requires understanding. The surgeon explains diagnosis, procedure, risks, benefits and alternatives; the nurse witnesses the signature, verifies understanding and advocates, and holds preoperative sedation until questions are answered.",
+   "distractors": {
+    "A": "Consent belongs to a capable patient and must be free of pressure.",
+    "C": "A signature without understanding is not informed consent.",
+    "D": "Explaining the procedure for consent is the duty of the person performing it."
+   },
+   "pearl": "Questions after signing go back to the person doing the procedure.",
+   "highYield": [
+    "The nurse witnesses that the signature is genuine and voluntary.",
+    "Consent can be withdrawn at any time.",
+    "Sedating drugs should follow, not precede, consent."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Surgeon explains, nurse confirms",
+    "meaning": "The proceduralist gives the information; the nurse checks understanding and speaks up."
+   }
+  },
+  "refs": [
+   "Review: informed consent and the nurse's role"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-002",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "action",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Time-out before a bedside procedure",
+  "difficulty": 1,
+  "tags": [
+   "time-out",
+   "universal-protocol"
+  ],
+  "stem": "A physician is preparing to perform a right-sided thoracentesis at the bedside. The physician says, \"We all know this patient, so let's just get started.\"",
+  "lead": "Which action should the nurse take?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Skip it because bedside procedures are exempt from it"
+   },
+   {
+    "id": "B",
+    "text": "Fill in the time-out form from memory once the procedure is finished and the patient is stable"
+   },
+   {
+    "id": "C",
+    "text": "Check the wristband silently while the physician preps"
+   },
+   {
+    "id": "D",
+    "text": "Stop and complete a time-out with the whole team before starting"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Perform a time-out before any invasive procedure.",
+   "correct": "The Universal Protocol steps, now part of The Joint Commission National Performance Goals (2026), apply to invasive procedures wherever they occur. Immediately before the start, the team pauses and actively agrees on patient, procedure and site, with consent and images checked.",
+   "distractors": {
+    "A": "Invasive procedures outside the operating room are included.",
+    "B": "Verification after the fact cannot prevent a wrong site or patient.",
+    "C": "A time-out is spoken and involves everyone, not a private check."
+   },
+   "pearl": "No pause, no puncture.",
+   "highYield": [
+    "Three parts: verification, site marking, time-out.",
+    "The proceduralist marks the site with the patient involved when possible.",
+    "Any team member can stop the process for a discrepancy."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "PPS",
+    "meaning": [
+     "Patient",
+     "Procedure",
+     "Site"
+    ]
+   }
+  },
+  "refs": [
+   "Review: The Joint Commission National Performance Goals, 2026 (preprocedure verification, site marking, time-out)"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-003",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "priority",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Anticoagulant taken before procedure",
+  "difficulty": 2,
+  "tags": [
+   "preop",
+   "anticoagulant"
+  ],
+  "stem": "During preparation for an elective liver biopsy at 1000, a 59-year-old woman mentions that she took her apixaban at 0700 because no one told her to stop it.",
+  "lead": "Which action should the nurse take?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask her to skip the evening dose to balance it out"
+   },
+   {
+    "id": "B",
+    "text": "Record the dose and send her to the procedure as planned"
+   },
+   {
+    "id": "C",
+    "text": "Notify the proceduralist before the biopsy goes forward"
+   },
+   {
+    "id": "D",
+    "text": "Give vitamin K to reverse the morning dose"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Report recent anticoagulant use before a high bleeding risk procedure.",
+   "correct": "Liver tissue is very vascular. A dose 3 hours earlier means near-peak anticoagulant effect, so an elective biopsy is usually rescheduled; the decision belongs to the proceduralist, who needs to know now.",
+   "distractors": {
+    "A": "A later skipped dose does nothing for the bleeding risk now.",
+    "B": "An active anticoagulant before a liver biopsy risks serious hemorrhage.",
+    "D": "Vitamin K does not reverse apixaban."
+   },
+   "pearl": "Always ask when the last dose was, not just what the drugs are.",
+   "highYield": [
+    "Check anticoagulants, antiplatelets, NSAIDs and supplements.",
+    "Stop times depend on the drug, kidney function and procedure risk.",
+    "Apixaban major bleeding is managed with prothrombin complex concentrate per protocol, not vitamin K; andexanet alfa left the US market in December 2025."
+   ]
+  },
+  "refs": [
+   "Review: periprocedural anticoagulant management"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-004",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "priority",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Malignant hyperthermia history",
+  "difficulty": 2,
+  "tags": [
+   "malignant-hyperthermia",
+   "anesthesia"
+  ],
+  "stem": "While collecting a preoperative history, the nurse learns that a 28-year-old man's brother developed a very high temperature and muscle rigidity under general anesthesia. The patient has never had surgery.",
+  "lead": "Which action is most important?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Alert the anesthesia provider before he leaves the unit"
+   },
+   {
+    "id": "B",
+    "text": "Add a note to check temperature in the recovery room"
+   },
+   {
+    "id": "C",
+    "text": "Reassure him because he has had no personal reaction"
+   },
+   {
+    "id": "D",
+    "text": "Plan to give acetaminophen before he goes to surgery"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Identify inherited risk of malignant hyperthermia.",
+   "correct": "Malignant hyperthermia susceptibility is usually autosomal dominant. Anesthesia must know so that triggering agents, the volatile anesthetics and succinylcholine, are avoided and dantrolene is available.",
+   "distractors": {
+    "B": "Waiting until after anesthesia misses the chance to avoid triggers.",
+    "C": "The susceptibility is inherited and may appear at a first exposure.",
+    "D": "Antipyretics do not prevent this hypermetabolic crisis."
+   },
+   "pearl": "A relative's anesthesia fever is the patient's warning.",
+   "highYield": [
+    "Early signs: rising end-tidal carbon dioxide, tachycardia, rigidity (especially jaw).",
+    "Fever can be a late sign.",
+    "Treatment: stop triggers, give dantrolene, cool, treat high potassium."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Hot, stiff, fast: dantrolene",
+    "meaning": "Hypermetabolism with rigidity calls for dantrolene."
+   }
+  },
+  "refs": [
+   "Review: malignant hyperthermia preparedness (MHAUS recommendations)"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-005",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "lead",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Nurse role during moderate sedation",
+  "difficulty": 2,
+  "tags": [
+   "moderate-sedation",
+   "scope"
+  ],
+  "stem": "A nurse is assigned to monitor a patient receiving moderate sedation for a bedside procedure. Midway through, the physician asks the nurse to leave and retrieve supplies from the storeroom.",
+  "lead": "Which response is correct?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Stay with the patient and have another staff member get the supplies"
+   },
+   {
+    "id": "B",
+    "text": "Go if the last set of vital signs was within normal limits"
+   },
+   {
+    "id": "C",
+    "text": "Leave briefly after confirming that the monitor alarms are on and set to the right limits"
+   },
+   {
+    "id": "D",
+    "text": "Ask a family member to watch the patient until you return"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Keep a dedicated qualified person monitoring during sedation.",
+   "correct": "The nurse monitoring moderate sedation has that as the main duty and must not leave or take on tasks that pull attention away, because patients can slip into deeper sedation and lose airway protection.",
+   "distractors": {
+    "B": "Sedation depth can change within seconds.",
+    "C": "Alarms do not replace a trained person watching breathing and responsiveness.",
+    "D": "Family cannot assess or rescue a sedated patient."
+   },
+   "pearl": "The sedation nurse watches the patient, nothing competing.",
+   "highYield": [
+    "Moderate sedation: responds purposefully to voice or light touch, airway unaided.",
+    "Emergency airway, suction, oxygen and reversal agents must be ready.",
+    "Rescue skills for one level deeper than intended are required."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Eyes on, not errands",
+    "meaning": "Monitoring is the job until the patient recovers."
+   }
+  },
+  "refs": [
+   "Review: procedural sedation guidelines (ASA, 2018)"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-006",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "priority",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Capnography change during sedation",
+  "difficulty": 3,
+  "tags": [
+   "capnography",
+   "sedation",
+   "airway"
+  ],
+  "stem": "During moderate sedation, a 66-year-old man's SpO2 is 96% on 4 L of oxygen. The capnography waveform suddenly goes flat, and he does not respond to his name.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Give the next sedative dose so that he does not move"
+   },
+   {
+    "id": "B",
+    "text": "Replace the capnography sensor before doing anything else"
+   },
+   {
+    "id": "C",
+    "text": "Continue to monitor because the SpO2 is still normal"
+   },
+   {
+    "id": "D",
+    "text": "Stimulate him and open his airway with a chin lift or jaw thrust"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Act on early capnography signs of apnea or obstruction.",
+   "correct": "A flat waveform with no response signals apnea, obstruction or a displaced sensor. Assess the patient first: stimulate, open the airway, stop sedation, support breathing and prepare reversal agents.",
+   "distractors": {
+    "A": "More sedative worsens airway obstruction and apnea.",
+    "B": "Check the patient before the equipment.",
+    "C": "On supplemental oxygen, saturation falls late after breathing stops."
+   },
+   "pearl": "Capnography warns of no breathing long before the pulse oximeter does.",
+   "highYield": [
+    "Normal end-tidal carbon dioxide is about 35-45 mm Hg.",
+    "Flumazenil reverses benzodiazepines; naloxone reverses opioids.",
+    "Watch for resedation after reversal."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Air versus oxygen",
+    "meaning": "Capnography shows ventilation now; pulse oximetry shows oxygenation, which lags."
+   }
+  },
+  "refs": [
+   "Review: capnography during procedural sedation"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-007",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "priority",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Wound evisceration",
+  "difficulty": 1,
+  "tags": [
+   "evisceration",
+   "wound"
+  ],
+  "stem": "Six days after abdominal surgery, a 67-year-old woman coughs and says that something gave way. The nurse finds the incision open with a loop of bowel protruding.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Help her sit upright to reduce tension on the incision"
+   },
+   {
+    "id": "B",
+    "text": "Apply a dry abdominal binder firmly over the open wound"
+   },
+   {
+    "id": "C",
+    "text": "Cover the bowel with sterile saline-moistened dressings and call for help"
+   },
+   {
+    "id": "D",
+    "text": "Gently push the bowel back into the abdomen, close the edges with tape and apply a binder"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Manage wound evisceration as a surgical emergency.",
+   "correct": "Moist sterile dressings protect the bowel. The patient is placed in low Fowler position with knees bent, kept nothing by mouth, not left alone, monitored for shock and prepared for the operating room.",
+   "distractors": {
+    "A": "Sitting raises abdominal pressure; low Fowler with knees bent is used.",
+    "B": "Pressure can compromise the bowel's blood supply.",
+    "D": "Replacing bowel can injure it and introduce infection."
+   },
+   "pearl": "Moist, sterile, knees bent, surgeon now.",
+   "highYield": [
+    "Dehiscence: layers separate. Evisceration: organs come out.",
+    "A sudden gush of pink serous fluid can warn of dehiscence.",
+    "Risk: obesity, infection, malnutrition, diabetes, steroids, coughing."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "MKNS",
+    "meaning": [
+     "Moist sterile cover",
+     "Knees bent",
+     "Nothing by mouth",
+     "Surgeon notified"
+    ]
+   }
+  },
+  "refs": [
+   "Review: postoperative wound complications"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-008",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "priority",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Airway after thyroidectomy",
+  "difficulty": 2,
+  "tags": [
+   "thyroidectomy",
+   "airway",
+   "hypocalcemia"
+  ],
+  "stem": "Four hours after a total thyroidectomy, a 45-year-old woman says the dressing feels tight and she has trouble swallowing. Her voice is becoming hoarse and the front of her neck looks full.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Draw a calcium level and wait for the result"
+   },
+   {
+    "id": "B",
+    "text": "Give the ordered lozenge for throat irritation"
+   },
+   {
+    "id": "C",
+    "text": "Call rapid response and the surgeon while supporting her airway"
+   },
+   {
+    "id": "D",
+    "text": "Lay her flat and add a second dressing with pressure"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Recognize a compressive neck hematoma after thyroid surgery.",
+   "correct": "Tightness, trouble swallowing, voice change and neck swelling suggest bleeding that can obstruct the airway quickly. Keep the head raised, give oxygen, get immediate help and have the incision opening and airway equipment at the bedside per protocol.",
+   "distractors": {
+    "A": "Low calcium can cause spasm, but a swelling neck is the immediate threat.",
+    "B": "These are signs of a neck hematoma, not a sore throat.",
+    "D": "Lying flat and pressure worsen airway compression."
+   },
+   "pearl": "A tight neck after thyroid surgery is an airway emergency.",
+   "highYield": [
+    "Stridor is a late sign.",
+    "Check behind the neck for blood.",
+    "Hypocalcemia: tingling, Chvostek and Trousseau signs; usually 24-72 hours.",
+    "Keep calcium gluconate available."
+   ]
+  },
+  "refs": [
+   "Review: post-thyroidectomy nursing care"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-009",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "action",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Positioning after liver biopsy",
+  "difficulty": 2,
+  "tags": [
+   "liver-biopsy",
+   "positioning",
+   "bleeding"
+  ],
+  "stem": "A 57-year-old man returns to the unit after a percutaneous liver biopsy. Vital signs are stable, and the dressing over the right upper abdomen is dry.",
+  "lead": "Which positioning is correct at first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Sitting in a chair"
+   },
+   {
+    "id": "B",
+    "text": "On his left side"
+   },
+   {
+    "id": "C",
+    "text": "Prone with arms raised"
+   },
+   {
+    "id": "D",
+    "text": "On his right side"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Position after liver biopsy to reduce bleeding.",
+   "correct": "Lying on the right side presses the liver against the chest wall and tamponades the puncture. The patient stays on bed rest per protocol with frequent vital signs, watching for pain, right shoulder pain, tachycardia and falling pressure.",
+   "distractors": {
+    "A": "Early upright activity increases bleeding risk.",
+    "B": "The left side does not put pressure on the biopsy site.",
+    "C": "This is not used after biopsy and limits assessment."
+   },
+   "pearl": "After a liver biopsy, biopsy side goes down.",
+   "highYield": [
+    "Check INR and platelets beforehand.",
+    "Right shoulder pain can signal bleeding or bile leak.",
+    "Avoid heavy lifting for about a week."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "Lie on the liver",
+    "meaning": "The patient's own weight holds pressure where the needle went in."
+   }
+  },
+  "refs": [
+   "Review: post-liver biopsy monitoring"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-010",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "priority",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Retroperitoneal bleeding after catheterization",
+  "difficulty": 3,
+  "tags": [
+   "femoral",
+   "retroperitoneal",
+   "bleeding"
+  ],
+  "stem": "Three hours after a cardiac catheterization through the right femoral artery, a 70-year-old woman reports new right flank and back pain. The groin site is soft and dry. Heart rate has risen from 76 to 118/min and blood pressure is 88/50 mm Hg.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Raise the head of the bed to 60 degrees to relieve back pressure and recheck in 30 minutes"
+   },
+   {
+    "id": "B",
+    "text": "Notify rapid response for possible retroperitoneal bleeding"
+   },
+   {
+    "id": "C",
+    "text": "Reassure her that the pain is from lying flat so long"
+   },
+   {
+    "id": "D",
+    "text": "Recheck the groin in 1 hour since it has no swelling"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Suspect retroperitoneal hemorrhage despite a normal-looking site.",
+   "correct": "Flank or back pain with tachycardia and hypotension after femoral access is retroperitoneal bleeding until excluded. The team is called, she stays flat, fluids and blood work follow orders and imaging is arranged.",
+   "distractors": {
+    "A": "Sitting up can worsen hypotension and stresses the arterial site.",
+    "C": "Pain with tachycardia and hypotension is not positional.",
+    "D": "Retroperitoneal blood does not show at the groin."
+   },
+   "pearl": "A dry groin does not rule out bleeding.",
+   "highYield": [
+    "Check distal pulses, color and temperature of the limb.",
+    "Keep the leg straight during ordered bed rest.",
+    "For external bleeding, apply firm manual pressure above the puncture."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "FBI",
+    "meaning": [
+     "Flank or back pain",
+     "Blood pressure falling",
+     "Increasing heart rate"
+    ]
+   }
+  },
+  "refs": [
+   "Review: femoral arterial access complications"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-011",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "assess",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Pneumothorax after thoracentesis",
+  "difficulty": 2,
+  "tags": [
+   "thoracentesis",
+   "pneumothorax"
+  ],
+  "stem": "A 64-year-old man had 1.2 L of pleural fluid removed by thoracentesis 30 minutes ago and has just returned to his room. The nurse is assessing him.",
+  "lead": "Which finding requires immediate action?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Diminished breath sounds on that side with new dyspnea"
+   },
+   {
+    "id": "B",
+    "text": "Mild soreness at the puncture site"
+   },
+   {
+    "id": "C",
+    "text": "Improved breathing and less cough than before"
+   },
+   {
+    "id": "D",
+    "text": "A small amount of dried blood on the dressing"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Detect pneumothorax after thoracentesis.",
+   "correct": "Reduced or absent breath sounds with new dyspnea suggests the lung has collapsed. The nurse applies oxygen, keeps him upright and notifies the provider for imaging and possible chest tube.",
+   "distractors": {
+    "B": "Local soreness is expected.",
+    "C": "This is the intended effect of removing fluid.",
+    "D": "Slight spotting is common and is monitored."
+   },
+   "pearl": "Listen to both sides after any needle near the lung.",
+   "highYield": [
+    "Tension pneumothorax adds hypotension, neck vein distention and late tracheal shift.",
+    "Large-volume removal can cause reexpansion pulmonary edema.",
+    "Position upright, leaning on a table, during the procedure."
+   ]
+  },
+  "refs": [
+   "Review: thoracentesis complications"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-012",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "action",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Chest tube pulled out",
+  "difficulty": 2,
+  "tags": [
+   "chest-tube",
+   "supplies"
+  ],
+  "stem": "A patient turning in bed accidentally pulls his chest tube completely out of the chest wall. The tube had been placed for a pneumothorax.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Clamp the drainage tubing near the collection unit"
+   },
+   {
+    "id": "B",
+    "text": "Cover the site with a sterile dressing taped on three sides"
+   },
+   {
+    "id": "C",
+    "text": "Seal the opening on all sides and leave the room for help"
+   },
+   {
+    "id": "D",
+    "text": "Reinsert the tube through the same opening"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Respond to accidental chest tube dislodgement.",
+   "correct": "A three-sided dressing lets air escape during exhalation while limiting entry, which protects against tension pneumothorax when there was an air leak. Call for help, assess breathing and prepare for reinsertion. Facility policy guides the dressing type.",
+   "distractors": {
+    "A": "The tube is already out, so clamping does nothing.",
+    "C": "A fully sealed dressing can trap air, and the patient must not be left.",
+    "D": "Reinsertion by the nurse causes injury and infection."
+   },
+   "pearl": "Three sides: air can leave but not rush in.",
+   "highYield": [
+    "If the system disconnects or breaks, place the tube end in sterile water.",
+    "Keep the drainage unit below the chest.",
+    "Do not strip or routinely clamp chest tubes.",
+    "Keep sterile gauze, tape and water at the bedside."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Out of chest: cover. Off the box: water",
+    "meaning": "Dressing for a dislodged tube; sterile water seal for a disconnected one."
+   }
+  },
+  "refs": [
+   "Review: chest drainage emergencies"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-013",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "action",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Oral intake after bronchoscopy",
+  "difficulty": 1,
+  "tags": [
+   "bronchoscopy",
+   "gag",
+   "aspiration"
+  ],
+  "stem": "A 52-year-old woman returns from bronchoscopy done with topical throat anesthetic and sedation. She is awake and asks for a glass of water.",
+  "lead": "What should the nurse do first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Keep her nothing by mouth until the next morning"
+   },
+   {
+    "id": "B",
+    "text": "Offer ice chips to soothe her sore throat right away"
+   },
+   {
+    "id": "C",
+    "text": "Give small sips through a straw while she lies flat"
+   },
+   {
+    "id": "D",
+    "text": "Check that her gag and swallow reflexes have returned"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Protect the airway after topical anesthesia.",
+   "correct": "Throat anesthetic blunts protective reflexes. The patient stays nothing by mouth until gag and swallow return, usually within a couple of hours, while the nurse monitors breathing, sputum and sedation.",
+   "distractors": {
+    "A": "Fluids can resume once reflexes return and she is alert.",
+    "B": "Ice chips melt to liquid that can also be aspirated.",
+    "C": "Fluids with a numb airway can be aspirated, especially lying flat."
+   },
+   "pearl": "Check the gag reflex before any drink or food.",
+   "highYield": [
+    "Small blood streaks in sputum can follow biopsy; frank hemoptysis is urgent.",
+    "New dyspnea or chest pain can mean pneumothorax.",
+    "Watch for laryngospasm and stridor."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "original",
+    "text": "No gag, no glass",
+    "meaning": "Nothing goes down until the protective reflexes are back."
+   }
+  },
+  "refs": [
+   "Review: post-bronchoscopy care"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-014",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "priority",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Compartment syndrome",
+  "difficulty": 3,
+  "tags": [
+   "compartment-syndrome",
+   "fracture"
+  ],
+  "stem": "Eight hours after surgical fixation of a tibial fracture, a 30-year-old man has leg pain that keeps rising despite IV opioids and is much worse when the nurse passively moves his toes. Pedal pulses are present.",
+  "lead": "Which action should the nurse take?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Notify the surgeon now and keep the leg at heart level"
+   },
+   {
+    "id": "B",
+    "text": "Watch for loss of the pulse before reporting"
+   },
+   {
+    "id": "C",
+    "text": "Elevate the leg high on pillows and apply ice"
+   },
+   {
+    "id": "D",
+    "text": "Ask for a higher opioid dose and reassess at shift end"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Recognize early compartment syndrome.",
+   "correct": "Pain out of proportion and pain with passive stretch are the earliest reliable signs. Pulses are often intact. The surgeon must assess urgently for fasciotomy; tight dressings are loosened per order and the limb stays level with the heart.",
+   "distractors": {
+    "B": "Loss of pulse is very late, after muscle damage.",
+    "C": "High elevation and ice reduce blood flow to a compressed compartment.",
+    "D": "Escalating analgesia hides the key symptom."
+   },
+   "pearl": "Pain that will not quit and hurts with stretch: call, do not wait for the pulse.",
+   "highYield": [
+    "Late signs: pallor, pulselessness, paralysis.",
+    "Paresthesia is an early nerve sign.",
+    "Muscle damage can cause dark urine and kidney injury."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "PPPPP",
+    "meaning": [
+     "Pain",
+     "Pallor",
+     "Paresthesia",
+     "Paralysis",
+     "Pulselessness"
+    ]
+   }
+  },
+  "refs": [
+   "Review: acute compartment syndrome"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-015",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "action",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Postoperative urinary retention",
+  "difficulty": 2,
+  "tags": [
+   "urinary-retention",
+   "bladder-scan"
+  ],
+  "stem": "Eight hours after an inguinal hernia repair under spinal anesthesia, a 68-year-old man has not voided. He is restless and reports pressure in his lower abdomen.",
+  "lead": "Which action should the nurse take first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Increase the IV rate to stimulate urine production"
+   },
+   {
+    "id": "B",
+    "text": "Give the ordered opioid and reassess in 2 hours"
+   },
+   {
+    "id": "C",
+    "text": "Scan the bladder to measure the urine volume"
+   },
+   {
+    "id": "D",
+    "text": "Insert an indwelling catheter to remain overnight"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Assess suspected retention before intervening.",
+   "correct": "Spinal anesthesia, hernia surgery, age and male sex raise retention risk. A bladder scan is noninvasive and guides the next step: toileting measures, then intermittent catheterization per order or protocol if the volume is high.",
+   "distractors": {
+    "A": "More fluid further distends a bladder that cannot empty.",
+    "B": "Opioids can worsen retention and delay care.",
+    "D": "An indwelling catheter adds infection risk and is not the first step."
+   },
+   "pearl": "Scan before you cath.",
+   "highYield": [
+    "Try standing to void, privacy and running water.",
+    "Intermittent catheterization is preferred over indwelling.",
+    "Frequent small voids can be overflow."
+   ]
+  },
+  "refs": [
+   "Review: postoperative urinary retention"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "ms-surgical-016",
+  "step": "ms",
+  "system": "surgical",
+  "discipline": "priority",
+  "exams": [
+   "ms"
+  ],
+  "topic": "Sleep apnea and postoperative opioids",
+  "difficulty": 3,
+  "tags": [
+   "sleep-apnea",
+   "opioids",
+   "monitoring"
+  ],
+  "stem": "A 55-year-old man with obstructive sleep apnea is admitted to the unit after abdominal surgery. He uses CPAP at home and will receive IV opioids tonight.",
+  "lead": "Which plan is most appropriate?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Keep him supine and flat to protect the incision"
+   },
+   {
+    "id": "B",
+    "text": "Apply CPAP during sleep, with continuous oximetry and capnography"
+   },
+   {
+    "id": "C",
+    "text": "Hold CPAP until he can tolerate a full diet again"
+   },
+   {
+    "id": "D",
+    "text": "Add a bedtime benzodiazepine so that he can sleep through the night without pain or worry"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Protect patients with sleep apnea after surgery.",
+   "correct": "Opioids and residual anesthetic increase airway collapse. CPAP whenever sleeping, raised head of bed, continuous monitoring and opioid-sparing analgesia lower the risk.",
+   "distractors": {
+    "A": "Supine flat positioning worsens airway obstruction.",
+    "C": "Delaying CPAP leaves his airway unprotected during the highest-risk period.",
+    "D": "Sedatives with opioids increase the risk of respiratory arrest."
+   },
+   "pearl": "Sleep apnea plus opioid: mask on, monitor on, head up.",
+   "highYield": [
+    "STOP-Bang screens for unrecognized sleep apnea.",
+    "Ask families to bring the home device or order one.",
+    "Use nonopioid and regional analgesia when possible."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "STOPBANG",
+    "meaning": [
+     "Snoring",
+     "Tiredness",
+     "Observed apnea",
+     "Pressure (high)",
+     "BMI over 35",
+     "Age over 50",
+     "Neck large",
+     "Gender male"
+    ]
+   }
+  },
+  "refs": [
+   "Review: perioperative management of obstructive sleep apnea (ASA guideline)"
+  ],
+  "status": "draft-ai"
+ }
+]

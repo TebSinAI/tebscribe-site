@@ -38,3 +38,24 @@ revise the subject the week before the exam. Do not claim to know what is on a r
 content outlines ("the outline lists...") or in general terms.
 
 Check: `node tests/check-exam-prep.mjs exam-prep/data/pn/cardio.json` (any file; needs to print 0 failing).
+
+## Nursing pools (`nu`, `er`, `ms`)
+
+- `nu` = NCLEX-RN and NCLEX-PN (`exams`: `["rn","lpn"]`, or one of them when the answer depends on scope of practice).
+  `er` = CEN (`["cen"]`). `ms` = CMSRN (`["ms"]`). Subjects and question types (`NURSE_TYPES`) are in `taxonomy.mjs`.
+- **Write for the nurse, never the prescriber.** The question is what the nurse assesses, does first, reports, teaches,
+  delegates, gives or holds. Never ask the reader to choose a diagnosis or prescribe a drug. "The nurse" is the actor.
+  `nu` says "client"; `er` and `ms` say "patient".
+- One right answer = exactly **four** choices (A-D). `nu` also uses **select-all** questions, about 3 in 10: 5 or 6 choices,
+  `answer` = the right letters in order with no separators (`"ACE"`), 2 or more right and at least 1 wrong, a rationale in
+  `explanation.distractors` for every WRONG choice, and `explanation.correct` saying why each right one is right. Do not
+  write "select all that apply": the app adds it. Every choice must be clearly right or clearly wrong by itself.
+- LPN/VN items: the practical nurse collects data, contributes to the plan, reinforces teaching, gives care to stable
+  clients and reports changes. They do not do the initial assessment, the initial teaching or the care plan alone. State
+  rules (IV push, blood, central lines) differ: do not build an answer on a rule that varies by state.
+- UAP: hygiene, feeding a stable client without swallowing risk, ambulation, routine vital signs, intake and output. Never
+  assessment, teaching, evaluation or medicines.
+- Priority questions need one defensible order: airway, breathing, circulation; unstable before stable; acute before
+  chronic; actual before potential; unexpected before expected finding. Say in the explanation why each other one can wait.
+- Dose calculations: numbers that work out cleanly, the rounding stated in the lead, the arithmetic shown in the explanation.
+- Units: conventional US units; temperatures as in the other pools. Guideline facts: name the body and year.

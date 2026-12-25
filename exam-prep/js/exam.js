@@ -225,6 +225,18 @@
     return out.length ? out : null;
   }
 
+  /* ───────────────────────── select-all-that-apply ─────────────────────────
+   * A question whose answer has more than one letter ("ACE") takes several choices. The learner's selection is stored the
+   * same way: letters in order, so "right" is simply selection === answer (all or nothing). */
+  var multi = TBQ.multi = {
+    is: function (q) { return !!q && typeof q.answer === "string" && q.answer.length > 1; },
+    has: function (sel, id) { return typeof sel === "string" && sel.indexOf(id) > -1; },
+    toggle: function (sel, id) { var a = (sel || "").split(""), i = a.indexOf(id); if (i < 0) a.push(id); else a.splice(i, 1); return a.sort().join("") || null; },
+    say: function (sel) { return String(sel).split("").join(", "); },
+    answerIs: function (ans) { return String(ans).length > 1 ? "The correct answers are " + multi.say(ans) + "." : "The correct answer is " + ans + "."; },
+    hint: "Select all that apply."
+  };
+
   /* ───────────────────────── question + explanation rendering ───────────────────────── */
   function statusChip(q) {
     return q.status === "draft-ai"
@@ -252,7 +264,7 @@
    * Returns { el, sync(), drawText() }. sync() re-reads st without rebuilding (keeps focus). */
   function buildQuestion(q, st, h) {
     h = h || {};
-    var name = "tbx-c" + (++seq), leadId = name + "-lead";
+    var many = multi.is(q), name = "tbx-c" + (++seq), leadId = name + "-lead";
     var paras = splitParas(q.stem);
     var stemBox = el("div.tbx-stem"), leadBox = el("div.tbx-leadbox"), rows = [];
     function drawText() {
@@ -263,10 +275,11 @@
       var lead = paraNode("p.tbx-para.tbx-lead", q.lead, paras.length, st.highlights, live);
       lead.id = leadId;
       leadBox.appendChild(lead);
+      if (many) leadBox.appendChild(el("p.tbq-small.tbx-multi", { id: leadId + "-m" }, el("strong", null, multi.hint)));
     }
-    var group = el("div.tbx-choices", { role: "radiogroup", "aria-labelledby": leadId });
+    var group = el("div.tbx-choices", { role: many ? "group" : "radiogroup", "aria-labelledby": many ? leadId + " " + leadId + "-m" : leadId });
     q.choices.forEach(function (c) {
-      var input = el("input", { type: "radio", name: name, value: c.id });
+      var input = el("input", { type: many ? "checkbox" : "radio", name: name, value: c.id });
       var tag = el("span.tbx-choice__tag");
       var sr = el("span.tbq-vh");
       var strike = el("button.tbx-strike", { type: "button", "aria-pressed": "false", "aria-label": "Strike out choice " + c.id, title: "Strike out" }, el("span.tbx-strike__glyph", { "aria-hidden": "true" }, "abc"));
@@ -277,9 +290,10 @@
         if (st.locked) { e.preventDefault(); return; }
         if (st.strikeMode) { e.preventDefault(); if (h.onStrike) h.onStrike(c.id); return; }
         if (skipClick) { skipClick = false; e.preventDefault(); return; }
+        if (many) { if (h.onSelect) h.onSelect(multi.toggle(st.selected, c.id)); return; }
         if (st.selected === c.id) { if (h.onSelect) h.onSelect(null); } else if (h.onSelect) h.onSelect(c.id);
       });
-      input.addEventListener("change", function () { if (!st.locked && input.checked && st.selected !== c.id && h.onSelect) h.onSelect(c.id); });
+      input.addEventListener("change", function () { if (!many && !st.locked && input.checked && st.selected !== c.id && h.onSelect) h.onSelect(c.id); });
       strike.addEventListener("click", function () { if (!st.locked && h.onStrike) h.onStrike(c.id); });
       // Right-click, and long-press on touch screens, strike a choice out.
       // (Android fires contextmenu for a long-press, iOS does not: whichever comes first wins.)
@@ -300,8 +314,8 @@
     });
     function sync() {
       rows.forEach(function (r) {
-        var struck = (st.struck || []).indexOf(r.id) > -1, sel = st.selected === r.id;
-        var right = st.reveal && st.answer === r.id, wrong = st.reveal && sel && !right;
+        var struck = (st.struck || []).indexOf(r.id) > -1, sel = multi.has(st.selected, r.id);
+        var right = st.reveal && multi.has(st.answer, r.id), wrong = st.reveal && sel && !right;
         r.input.checked = sel;
         r.input.disabled = !!st.locked;
         r.row.classList.toggle("is-selected", sel);
@@ -368,14 +382,14 @@
     var why = el("div");
     if (ex.summary) why.appendChild(el("p.tbx-exp__goal", null, el("strong", null, "What this question tests: "), ex.summary));
     if (ex.correct) why.appendChild(ui.text(ex.correct));
-    if (why.childNodes.length) part("Why " + q.answer + " is correct: " + choiceText(q.answer), why, "tbx-exp__right");
-    var wrong = q.choices.filter(function (c) { return c.id !== q.answer; });
-    if (selected && selected !== q.answer) wrong.sort(function (a, b) { return (b.id === selected) - (a.id === selected); });
+    if (why.childNodes.length) part(multi.is(q) ? "Why " + multi.say(q.answer) + " are correct" : "Why " + q.answer + " is correct: " + choiceText(q.answer), why, "tbx-exp__right");
+    var wrong = q.choices.filter(function (c) { return !multi.has(q.answer, c.id); });
+    if (selected && selected !== q.answer) wrong.sort(function (a, b) { return multi.has(selected, b.id) - multi.has(selected, a.id); });
     var list = el("ul.tbx-exp__wrong");
     wrong.forEach(function (c) {
       if (!d[c.id]) return;
-      list.appendChild(el("li" + (c.id === selected ? ".is-yours" : ""), null,
-        el("p.tbx-exp__opt", null, el("strong", null, c.id + ". " + c.text), c.id === selected ? el("span.tbq-chip.tbq-chip--bad", null, "Your answer") : null),
+      list.appendChild(el("li" + (multi.has(selected, c.id) ? ".is-yours" : ""), null,
+        el("p.tbx-exp__opt", null, el("strong", null, c.id + ". " + c.text), multi.has(selected, c.id) ? el("span.tbq-chip.tbq-chip--bad", null, "Your answer") : null),
         el("p", null, d[c.id])));
     });
     if (list.children.length) part("Why the other options are wrong", list);
@@ -806,18 +820,18 @@
     function select(id) {
       if (locked(qid())) return;
       var patch = { selected: id, elapsedMs: it0().elapsedMs };
-      if (id && qst.struck.indexOf(id) > -1) { qst.struck = qst.struck.filter(function (x) { return x !== id; }); patch.struck = qst.struck; }
+      if (id && qst.struck.some(function (x) { return multi.has(id, x); })) { qst.struck = qst.struck.filter(function (x) { return !multi.has(id, x); }); patch.struck = qst.struck; }
       save(patch);
       qst.selected = id; qv.sync(); drawClock();
       if (id && chooseToast) { chooseToast.close(); chooseToast = null; }
-      say(id ? "Choice " + id + " selected." : "Answer cleared.");
+      say(id ? (id.length > 1 ? "Choices " + multi.say(id) : "Choice " + id) + " selected." : "Answer cleared.");
     }
     function strike(id) {
       if (locked(qid())) return;
       var on = qst.struck.indexOf(id) < 0, patch;
       qst.struck = on ? qst.struck.concat([id]) : qst.struck.filter(function (x) { return x !== id; });
       patch = { struck: qst.struck };
-      if (on && qst.selected === id) { qst.selected = null; patch.selected = null; }
+      if (on && multi.has(qst.selected, id)) { qst.selected = multi.toggle(qst.selected, id); patch.selected = qst.selected; }
       save(patch);
       qv.sync();
       say("Choice " + id + (on ? " struck out." : " restored."));
@@ -884,7 +898,7 @@
       asking = true;
       var sel = (items[qid()] || {}).selected;
       var m = modal(ui.modal({ title: "Submit your answer?", body: el("div.tbq-stack.tbq-stack--sm", null,
-        el("p", null, "You chose " + sel + " but did not submit it."),
+        el("p", null, "You chose " + multi.say(sel) + " but did not submit it."),
         el("p", null, "Submit to see whether it is right and read the explanation. If you skip, this answer is not scored and the question stays unused.")),
         actions: [{ label: "Skip this question", value: "skip", kind: "secondary" }, { label: "Submit", value: "submit", kind: "primary", autofocus: true }] }));
       held(m).then(function (v) {
@@ -909,7 +923,7 @@
     function drawReveal(announce) {
       var id = qid(), q = curQ(), it = items[id] || {}, ok = !!it.correct, b = blk(), last = pos >= b.end - 1;
       afterBox.textContent = "";
-      var head = el("h2.tbx-verdict" + (ok ? ".is-ok" : ".is-bad"), { tabindex: "-1" }, icon(ok ? "check" : "x"), ok ? "Correct" : "Incorrect. The correct answer is " + ses.key[id] + ".");
+      var head = el("h2.tbx-verdict" + (ok ? ".is-ok" : ".is-bad"), { tabindex: "-1" }, icon(ok ? "check" : "x"), ok ? "Correct" : "Incorrect. " + multi.answerIs(ses.key[id]));
       afterBox.appendChild(head);
       if (!ok) afterBox.appendChild(causeChips(id));
       afterBox.appendChild(buildExplanation(q, it.selected, { inTest: true }));
@@ -917,7 +931,7 @@
         last ? btn("tbq-btn tbq-btn--primary", "Finish test", openEnd) : btn("tbq-btn tbq-btn--primary", ["Next question", icon("chevron-right")], function () { go(pos + 1); }),
         btn("tbq-btn tbq-btn--secondary", [icon("note", { size: 18 }), "Note"], function () { modal(openNote(id)); })));
       afterBox.appendChild(reportBox(q, { selected: it.selected }));
-      if (announce) { xpane.scrollTop = 0; focus(head); head.scrollIntoView({ block: "nearest" }); say(ok ? "Correct." : "Incorrect. The correct answer is " + ses.key[id] + "."); }
+      if (announce) { xpane.scrollTop = 0; focus(head); head.scrollIntoView({ block: "nearest" }); say(ok ? "Correct." : "Incorrect. " + multi.answerIs(ses.key[id])); }
     }
 
     /* ── navigator, end-of-block review, tools sheet, help ── */
@@ -1105,7 +1119,7 @@
       var q = state === "question" ? curQ() : null;
       if (!q || i >= q.choices.length || locked(qid())) return null;
       var id = q.choices[i].id;
-      if (e.shiftKey || strikeMode) strike(id); else select(qst.selected === id ? null : id);
+      if (e.shiftKey || strikeMode) strike(id); else select(multi.is(q) ? multi.toggle(qst.selected, id) : qst.selected === id ? null : id);
       // keep the choice in view above the bottom bar (exam.css scroll-padding), also at high zoom
       var row = qv && qv.group.querySelector('.tbx-choice[data-id="' + id + '"]');
       if (row) { try { row.scrollIntoView({ block: "nearest" }); } catch (err) { /* old browser */ } }
@@ -1298,7 +1312,7 @@
         return el("li", null, el("a.tbx-qrow", { href: "#/review/" + sid + "/" + (it.index + 1) + (f !== "all" ? "?f=" + f : "") },
           el("span.tbx-qrow__n", null, String(it.index + 1)),
           el("span.tbx-qrow__t", null, el("span", null, q ? q.topic || lab("system", q.system) : "Question no longer in the bank"),
-            el("span.tbq-small.tbq-muted", null, (it.selected == null ? "No answer" : "You: " + it.selected) + " · Correct: " + it.answer + (it.ms ? " · " + secs(it.ms) : ""))),
+            el("span.tbq-small.tbq-muted", null, (it.selected == null ? "No answer" : "You: " + multi.say(it.selected)) + " · Correct: " + multi.say(it.answer) + (it.ms ? " · " + secs(it.ms) : ""))),
           el("span.tbx-qrow__c", null, it.flag ? icon("flag", { size: 16, label: "Flagged" }) : null, it.confidence === 1 ? el("span.tbq-chip", null, "Guessed") : null, verdictChip(it))));
       }));
     }
@@ -1425,7 +1439,7 @@
     var st = { selected: null, struck: [], highlights: [], locked: false, reveal: false, answer: null, glossary: settings().showGlossary !== false };
     var qv = buildQuestion(q, st, {
       onSelect: function (id) { st.selected = id; qv.sync(); },
-      onStrike: function (id) { st.struck = st.struck.indexOf(id) < 0 ? st.struck.concat([id]) : st.struck.filter(function (x) { return x !== id; }); if (st.selected === id) st.selected = null; qv.sync(); }
+      onStrike: function (id) { st.struck = st.struck.indexOf(id) < 0 ? st.struck.concat([id]) : st.struck.filter(function (x) { return x !== id; }); if (multi.has(st.selected, id)) st.selected = multi.toggle(st.selected, id); qv.sync(); }
     });
     var after = el("div.tbx-after");
     var showBtn = btn("tbq-btn tbq-btn--primary", "Show answer", function () {
@@ -1433,7 +1447,7 @@
       showBtn.hidden = true; hint.hidden = true;
       var ok = st.selected === q.answer;
       var head = el("h2.tbx-verdict" + (st.selected == null ? "" : ok ? ".is-ok" : ".is-bad"), { tabindex: "-1" }, st.selected == null ? null : icon(ok ? "check" : "x"),
-        st.selected == null ? "The correct answer is " + q.answer + "." : ok ? "Correct" : "Incorrect. The correct answer is " + q.answer + ".");
+        st.selected == null ? multi.answerIs(q.answer) : ok ? "Correct" : "Incorrect. " + multi.answerIs(q.answer));
       after.appendChild(head); after.appendChild(buildExplanation(q, st.selected));
       focus(head); ctx.announce(head.textContent);
     });
@@ -1462,9 +1476,9 @@
         el("span.tbx-revnav__pos", null, at > -1 ? (at + 1) + " of " + ids.length : "–"),
         next === null ? el("span.tbq-btn.tbq-btn--secondary", { "aria-disabled": "true" }, "Next", icon("chevron-right")) : el("a.tbq-btn.tbq-btn--primary", { href: href(next) }, "Next", icon("chevron-right")));
     }
-    var verdict = !last ? el("p.tbq-muted", null, "You have not answered this question yet. The correct answer is " + q.answer + ".")
+    var verdict = !last ? el("p.tbq-muted", null, "You have not answered this question yet. " + multi.answerIs(q.answer))
       : el("h2.tbx-verdict" + (ok ? ".is-ok" : ".is-bad"), null, icon(ok ? "check" : "x"),
-        sel == null ? "No answer. The correct answer is " + q.answer + "." : ok ? "Your most recent answer, " + sel + ", was correct." : "Your most recent answer was " + sel + ". The correct answer is " + q.answer + ".");
+        sel == null ? "No answer. " + multi.answerIs(q.answer) : ok ? "Your most recent answer, " + multi.say(sel) + ", was correct." : "Your most recent answer was " + multi.say(sel) + ". " + multi.answerIs(q.answer));
     var meta = [];
     if (last) {
       meta.push("Answered " + new Date(last.at).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }));

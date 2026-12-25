@@ -143,7 +143,7 @@
       ansInputs.push(inp);
       ansBox.appendChild(h("label", null, inp, h("span", null, a[1])));
     });
-    var ansSet = h("fieldset.tbr-set", null, h("legend.tbq-label", null, "Which answer do you think is correct? ", h("span.tbq-muted", null, "(optional)")), ansBox);
+    var ansSet = h("fieldset.tbr-set", { hidden: q.answer.length > 1 },  h("legend.tbq-label", null, "Which answer do you think is correct? ", h("span.tbq-muted", null, "(optional)")), ansBox);
     var taId = "tbr-msg-" + n, countId = taId + "-count", reqId = taId + "-req";
     var ta = h("textarea.tbq-textarea", { id: taId, maxlength: String(MAX), rows: "4", "aria-describedby": countId + " " + reqId });
     var count = h("span.tbq-hint.tbr-count", { id: countId }, "0 of " + MAX + " characters");

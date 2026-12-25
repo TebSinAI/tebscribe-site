@@ -127,7 +127,7 @@
     pg.appendChild(h("section.tbq-stack", { "aria-labelledby": "tbqg-m2" },
       h("h2.tbq-h2#tbqg-m2", null, "More free practice"),
       h("ul.tbqg-apps", null,
-        appRow({ href: "/exams/", badge: "Free", tone: "ok", name: "All exam practice", desc: "PANCE, PANRE, AANP and ANCC FNP, IM-ITE, ABIM, ABSITE, USMLE and MCAT: free questions and study guides." }),
+        appRow({ href: "/exams/", badge: "Free", tone: "ok", name: "All exam practice", desc: "NCLEX, CEN, CMSRN, PANCE, PANRE, AANP and ANCC FNP, IM-ITE, ABIM, ABSITE, USMLE and MCAT: free questions and study guides." }),
         appRow({ href: "/IMG/practice/", badge: "Free", tone: "ok", name: "USMLE practice questions", desc: "TebScribe's practice app for USMLE Step 1, Step 2 CK and Step 3, made for international medical graduates." }))));
     pg.appendChild(h("section.tbq-stack", { "aria-labelledby": "tbqg-m3" },
       h("h2.tbq-h2#tbqg-m3", null, "Coming soon"),

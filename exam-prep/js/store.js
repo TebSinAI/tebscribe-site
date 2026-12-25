@@ -555,7 +555,7 @@
         if (!c || !isStr(c.text)) e.push("choice " + i + " text missing");
       });
       if (new Set(ch.map((c) => String((c && c.text) || "").trim().toLowerCase())).size !== ch.length) e.push("duplicate choice text");
-      if (!ch.some((c) => c && c.id === q.answer)) e.push('answer "' + q.answer + '" is not a choice id');
+      if (!lettersOk(q.answer, ch)) e.push('answer "' + q.answer + '" is not a choice id');
       const ex = q.explanation;
       if (!isObj(ex)) e.push("explanation missing");
       else {
@@ -590,8 +590,8 @@
           }
         }
         const d = isObj(ex.distractors) ? ex.distractors : {};
-        for (const c of ch) if (c && c.id !== q.answer && !isStr(get(d, c.id), 25)) e.push("explanation.distractors." + c.id + " missing or too short");
-        for (const k of Object.keys(d)) if (!ch.some((c) => c && c.id === k) || k === q.answer) e.push("explanation.distractors." + k + " is not a wrong choice");
+        for (const c of ch) if (c && !inAnswer(q, c.id) && !isStr(get(d, c.id), 25)) e.push("explanation.distractors." + c.id + " missing or too short");
+        for (const k of Object.keys(d)) if (!ch.some((c) => c && c.id === k) || inAnswer(q, k)) e.push("explanation.distractors." + k + " is not a wrong choice");
       }
     }
     if (q.glossary !== undefined && (!Array.isArray(q.glossary) || q.glossary.some((g) => !g || !isStr(g.term) || !isStr(g.plain)))) e.push("glossary entries need term + plain");
@@ -604,11 +604,14 @@
     if (/\b(uworld|amboss|kaplan(?![- ]meier)|first aid for the usmle|nbme form|usmle-rx|boards and beyond|pathoma|sketchy)\b/i.test(blob)) e.push("names a commercial prep product");
     return e;
   }
+  // An answer is one letter ("C") or, for select-all-that-apply, two or more different letters in order ("ACE").
+  function lettersOk(v, ch) { return typeof v === "string" && /^[A-H]{1,8}$/.test(v) && v.split("").every((x, i, a) => (!i || a[i - 1] < x) && (!ch || ch.some((c) => c && c.id === x))); }
+  const inAnswer = (q, id) => typeof q.answer === "string" && q.answer.includes(id);
   // Minimum a question needs for the app to run it (bank files are fully validated in CI, not on every load).
   function usable(q) {
     return isObj(q) && typeof q.id === "string" && ID_RE.test(q.id) && typeof q.stem === "string" && typeof q.lead === "string" &&
       Array.isArray(q.choices) && q.choices.length >= 2 && q.choices.every((c) => c && typeof c.id === "string" && typeof c.text === "string") &&
-      q.choices.some((c) => c.id === q.answer) && Array.isArray(q.tags || []);
+      (q.choices.some((c) => c.id === q.answer) || lettersOk(q.answer, q.choices)) && Array.isArray(q.tags || []);
   }
 
   function schedule(prev, correct, confidence, at) {
@@ -718,7 +721,7 @@
     function cleanEntry(e) {
       if (!isObj(e)) return null;
       const attempts = (Array.isArray(e.attempts) ? e.attempts : []).filter((a) => isObj(a) && isNum(a.at) && typeof a.correct === "boolean").map((a) => ({
-        at: a.at, selected: typeof a.selected === "string" ? a.selected.slice(0, 2) : null, correct: a.correct, ms: isNum(a.ms) && a.ms >= 0 ? Math.round(a.ms) : 0,
+        at: a.at, selected: typeof a.selected === "string" ? a.selected.slice(0, 8) : null, correct: a.correct, ms: isNum(a.ms) && a.ms >= 0 ? Math.round(a.ms) : 0,
         confidence: [1, 2, 3].includes(a.confidence) ? a.confidence : null, sessionId: typeof a.sessionId === "string" ? a.sessionId.slice(0, 40) : null,
         mode: MODES.includes(a.mode) ? a.mode : "tutor", change: ["wrong-to-right", "right-to-wrong", "wrong-to-wrong"].includes(a.change) ? a.change : null,
         timed: typeof a.timed === "boolean" ? a.timed : a.mode === "timed" || a.mode === "exam"
@@ -1368,12 +1371,14 @@
       patch = isObj(patch) ? patch : {};
       if (own(patch, "selected") && patch.selected !== null) {
         const q = getQuestion(qid);
-        if (typeof patch.selected !== "string" || (q ? !q.choices.some((c) => c.id === patch.selected) : !/^[A-H]$/.test(patch.selected))) return fail("bad-choice");
+        if (typeof patch.selected !== "string" || !lettersOk(patch.selected, q && q.choices) || (patch.selected.length > 1 && q && q.answer.length < 2)) return fail("bad-choice");
       }
       const it = item(s, qid);
       if (own(patch, "selected")) {
         const v = patch.selected;
-        if (v !== null && it.first === null) it.first = v;
+        // select-all: building up the set letter by letter is not "changing the answer"
+        if (String((s.key || {})[qid] || "").length > 1) it.first = v;
+        else if (v !== null && it.first === null) it.first = v;
         else if (v !== null && it.selected !== v && (it.selected !== null || it.last !== v)) it.changes++;
         if (v === null && it.selected !== null) it.last = it.selected;
         it.selected = v;

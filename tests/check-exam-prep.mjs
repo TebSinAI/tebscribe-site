@@ -1,15 +1,15 @@
-// Question-bank and study-guide guard for /exam-prep/ (PA, NP and internal medicine exam pages).
-// Usage: node tests/check-exam-prep.mjs [file.json ...]   (no args = both pools, all guides)
+// Question-bank and study-guide guard for /exam-prep/ (PA, NP, internal medicine and nursing exam pages).
+// Usage: node tests/check-exam-prep.mjs [file.json ...]   (no args = every pool, all guides)
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join, basename, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { SYSTEMS, TYPES, AUDIENCES } from "../_tools/exam-prep/taxonomy.mjs";
+import { SYSTEMS, typesOf, AUDIENCES } from "../_tools/exam-prep/taxonomy.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "exam-prep", "data");
 let bad = 0;
 const fail = (m) => { bad++; console.error("FAIL " + m); };
 const str = (v, min = 1, max = 1e6) => typeof v === "string" && v.trim().length >= min && v.length <= max;
 const MARKUP = /<[a-z/][^>]*>/i;
-const BRANDS = /\b(uworld|amboss|kaplan(?![- ]meier)|first aid for the|nbme form|usmle-rx|boards and beyond|pathoma|sketchy|truelearn|boardvitals|statpearls|rosh|hippo education|smarty ?pance|fitzgerald|leik|barkley|mksap|picmonic|osmosis|medstudy|pance prep pearls|lange)\b/i;
+const BRANDS = /\b(uworld|amboss|kaplan(?![- ]meier)|first aid for the|nbme form|usmle-rx|boards and beyond|pathoma|sketchy|truelearn|boardvitals|statpearls|rosh|hippo education|smarty ?pance|fitzgerald|leik|barkley|mksap|picmonic|osmosis|medstudy|pance prep pearls|lange|saunders|hurst|nurseslabs|simplenursing|registerednursern|nurse\.org|bootcamp|sheehy|solheim)\b/i;
 function mnemonic(mn, w) {
   if (!["acronym", "phrase", "image", "story", "rule", "contrast"].includes(mn.type)) fail(`${w}: mnemonic.type`);
   if (!["classic", "original"].includes(mn.source)) fail(`${w}: mnemonic.source`);
@@ -27,7 +27,7 @@ export function question(q, w, pool) {
   if (!q || !str(q.id) || !/^[a-z0-9][a-z0-9-]{2,40}$/.test(q.id)) return fail(`${w}: id`);
   if (q.step !== pool) fail(`${w}: step must be "${pool}"`);
   if (!SYSTEMS[pool][q.system]) fail(`${w}: system "${q.system}"`);
-  if (!TYPES[q.discipline]) fail(`${w}: discipline "${q.discipline}"`);
+  if (!typesOf(pool)[q.discipline]) fail(`${w}: discipline "${q.discipline}"`);
   if (!Array.isArray(q.exams) || !q.exams.length || q.exams.some((x) => !AUDIENCES[pool].includes(x))) fail(`${w}: exams must list ${AUDIENCES[pool]}`);
   if (!str(q.topic, 3, 70)) fail(`${w}: topic (3-70 characters)`);
   if (![1, 2, 3].includes(q.difficulty)) fail(`${w}: difficulty`);
@@ -40,7 +40,13 @@ export function question(q, w, pool) {
   if (!Array.isArray(ch) || ch.length < 4 || ch.length > 8) return fail(`${w}: 4-8 choices`);
   ch.forEach((c, i) => { if (c.id !== "ABCDEFGH"[i] || !str(c.text)) fail(`${w}: choice ${i}`); });
   if (new Set(ch.map((c) => c.text.trim().toLowerCase())).size !== ch.length) fail(`${w}: duplicate choices`);
-  if (!ch.some((c) => c.id === q.answer)) fail(`${w}: answer`);
+  const ans = String(q.answer || ""), right = (id) => ans.includes(id);
+  if (!/^[A-H]+$/.test(ans) || ans.split("").some((x, i, a) => (i && a[i - 1] >= x) || !ch.some((c) => c.id === x))) fail(`${w}: answer (one letter, or letters in order for select-all)`);
+  if (ans.length > 1) {   // select all that apply: the NCLEX pool only
+    if (pool !== "nu") fail(`${w}: select-all questions are for the nu pool`);
+    if (ch.length < 5 || ch.length > 6 || ans.length > ch.length - 1) fail(`${w}: select-all needs 5-6 choices with at least one wrong`);
+    if (/select all/i.test(q.lead)) fail(`${w}: leave "Select all that apply" out of the lead, the app adds it`);
+  } else if (["nu", "er", "ms"].includes(pool) && ch.length !== 4) fail(`${w}: nursing questions with one answer have four choices`);
   if (!str(ex.summary, 30)) fail(`${w}: summary (min 30)`);
   if (!str(ex.correct, 150)) fail(`${w}: correct (min 150)`);
   if (!str(ex.pearl, 20)) fail(`${w}: pearl (min 20)`);
@@ -49,8 +55,8 @@ export function question(q, w, pool) {
   if (!Array.isArray(hy) || hy.length < 3 || hy.length > 6 || hy.some((x) => !str(x, 15, 240)) || new Set(hy).size !== hy.length) fail(`${w}: highYield needs 3-6 different points of 15-240 characters`);
   if (ex.mnemonic !== undefined) mnemonic(ex.mnemonic, w);
   const d = ex.distractors || {};
-  for (const c of ch) if (c.id !== q.answer && !str(d[c.id], 25)) fail(`${w}: distractors.${c.id}`);
-  for (const k of Object.keys(d)) if (k === q.answer || !ch.some((c) => c.id === k)) fail(`${w}: distractors.${k} is not a wrong choice`);
+  for (const c of ch) if (!right(c.id) && !str(d[c.id], 25)) fail(`${w}: distractors.${c.id}`);
+  for (const k of Object.keys(d)) if (right(k) || !ch.some((c) => c.id === k)) fail(`${w}: distractors.${k} is not a wrong choice`);
   for (const g of q.glossary || []) if (!str(g.term) || !str(g.plain) || !(q.stem + " " + q.lead).toLowerCase().includes(g.term.toLowerCase())) fail(`${w}: glossary "${g.term}"`);
   if (!Array.isArray(q.refs) || !q.refs.length || q.refs.some((r) => !str(r, 5))) fail(`${w}: refs`);
   if (!["draft-ai", "physician-reviewed"].includes(q.status)) fail(`${w}: status`);
@@ -76,25 +82,26 @@ export function guide(g, w, pool) {
 }
 function main() {
   const args = process.argv.slice(2).map((f) => resolve(f)), ids = new Map(), stat = {};
-  const files = args.length ? args : ["pn", "im"].flatMap((p) => readdirSync(join(ROOT, p)).filter((f) => f.endsWith(".json")).map((f) => join(ROOT, p, f)));
-  const guides = { pn: new Set(), im: new Set() };
+  const files = args.length ? args : Object.keys(SYSTEMS).flatMap((p) => readdirSync(join(ROOT, p)).filter((f) => f.endsWith(".json")).map((f) => join(ROOT, p, f)));
+  const guides = Object.fromEntries(Object.keys(SYSTEMS).map((p) => [p, new Set()]));
   for (const f of files) {
     const pool = basename(dirname(f)), name = pool + "/" + basename(f);
     let v; try { v = JSON.parse(readFileSync(f, "utf8")); } catch (e) { fail(`${name}: ${e.message}`); continue; }
     if (basename(f).startsWith("guide")) { for (const g of v.guides || [v]) { guide(g, name, pool); if (g.system) guides[pool].add(g.system); } continue; }
-    const fl = {}; let longest = 0;
+    const fl = {}; let longest = 0, multi = 0, single = 0;
     for (const q of v) {
       question(q, name, pool);
       if (ids.has(q.id)) fail(`${name}: duplicate id ${q.id} (${ids.get(q.id)})`); ids.set(q.id, name);
-      fl[q.answer] = (fl[q.answer] || 0) + 1;
+      if (String(q.answer).length > 1) { multi++; for (const x of q.exams || []) { const k = x + ":" + q.system; stat[k] = (stat[k] || 0) + 1; } continue; }
+      fl[q.answer] = (fl[q.answer] || 0) + 1; single++;
       const L = q.choices.map((c) => c.text.length), a = q.choices.findIndex((c) => c.id === q.answer), o = L.filter((_, i) => i !== a);
       if (L[a] > Math.max(...o) * 1.25) longest++;
       for (const x of q.exams || []) { const k = x + ":" + q.system; stat[k] = (stat[k] || 0) + 1; }
     }
-    if (v.length >= 12 && Math.max(...Object.values(fl)) / v.length > (/-2\.json/.test(name) ? 0.45 : 0.34)) fail(`${name}: one letter is correct too often ${JSON.stringify(fl)}`);
-    if (v.length >= 12 && longest / v.length > 0.3 && !/-2\.json/.test(name)) fail(`${name}: the correct choice is clearly the longest in ${longest}/${v.length}`);
+    if (single >= 12 && Math.max(...Object.values(fl)) / single > (/-2\.json/.test(name) ? 0.45 : v[0].choices.length === 4 || pool === "nu" ? 0.38 : 0.34)) fail(`${name}: one letter is correct too often ${JSON.stringify(fl)}`);
+    if (single >= 12 && longest / single > 0.3 && !/-2\.json/.test(name)) fail(`${name}: the correct choice is clearly the longest in ${longest}/${single}`);
   }
-  if (!args.length) for (const p of ["pn", "im"]) for (const s of Object.keys(SYSTEMS[p])) if (!guides[p].has(s)) fail(`${p}: no study guide for ${s}`);
+  if (!args.length) for (const p of Object.keys(SYSTEMS)) for (const s of Object.keys(SYSTEMS[p])) if (!guides[p].has(s)) fail(`${p}: no study guide for ${s}`);
   console.log(`${files.length} files, ${ids.size} questions, ${bad} failing\n${JSON.stringify(stat)}`);
   return bad;
 }

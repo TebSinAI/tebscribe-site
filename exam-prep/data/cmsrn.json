@@ -1,0 +1,146 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "steps": [
+  {
+   "id": "cmsrn",
+   "label": "CMSRN"
+  }
+ ],
+ "exam": {
+  "cmsrn": {
+   "label": "CMSRN",
+   "blocks": 1,
+   "blockSize": 150,
+   "blockSeconds": 10800,
+   "breakSeconds": 0,
+   "note": "From the Medical-Surgical Nursing Certification Board (MSNCB), checked December 25, 2026: 150 questions in one 3-hour sitting."
+  }
+ },
+ "readiness": {
+  "minQuestions": 100
+ },
+ "files": [
+  {
+   "file": "clinical.json",
+   "count": 16,
+   "step": "cmsrn",
+   "title": "Patient care: medical conditions & nutrition"
+  },
+  {
+   "file": "safety.json",
+   "count": 16,
+   "step": "cmsrn",
+   "title": "Patient care: safety & infection prevention"
+  },
+  {
+   "file": "meds.json",
+   "count": 16,
+   "step": "cmsrn",
+   "title": "Patient care: medications & pain"
+  },
+  {
+   "file": "surgical.json",
+   "count": 16,
+   "step": "cmsrn",
+   "title": "Patient care: surgery & procedures"
+  },
+  {
+   "file": "holistic.json",
+   "count": 26,
+   "step": "cmsrn",
+   "title": "Holistic patient care"
+  },
+  {
+   "file": "interpro.json",
+   "count": 30,
+   "step": "cmsrn",
+   "title": "Interprofessional care"
+  },
+  {
+   "file": "concepts.json",
+   "count": 26,
+   "step": "cmsrn",
+   "title": "Professional concepts"
+  },
+  {
+   "file": "team.json",
+   "count": 36,
+   "step": "cmsrn",
+   "title": "Nursing teamwork & collaboration"
+  }
+ ],
+ "blueprint": {
+  "cmsrn": {
+   "approximate": true,
+   "source": "https://www.msncb.org/CMSRN/Certification",
+   "note": "From the published blueprint: Patient/Care Management 32%, Teamwork and Collaboration 21%, Interprofessional Care 17%, Holistic Care 15% and Professional Concepts 15%. We split Patient/Care Management into four equal study subjects; that split is ours.",
+   "areas": [
+    {
+     "label": "Patient care: medical conditions & nutrition",
+     "systems": [
+      "clinical"
+     ],
+     "min": 8,
+     "max": 8
+    },
+    {
+     "label": "Patient care: safety & infection prevention",
+     "systems": [
+      "safety"
+     ],
+     "min": 8,
+     "max": 8
+    },
+    {
+     "label": "Patient care: medications & pain",
+     "systems": [
+      "meds"
+     ],
+     "min": 8,
+     "max": 8
+    },
+    {
+     "label": "Patient care: surgery & procedures",
+     "systems": [
+      "surgical"
+     ],
+     "min": 8,
+     "max": 8
+    },
+    {
+     "label": "Holistic patient care",
+     "systems": [
+      "holistic"
+     ],
+     "min": 15,
+     "max": 15
+    },
+    {
+     "label": "Interprofessional care",
+     "systems": [
+      "interpro"
+     ],
+     "min": 17,
+     "max": 17
+    },
+    {
+     "label": "Professional concepts",
+     "systems": [
+      "concepts"
+     ],
+     "min": 15,
+     "max": 15
+    },
+    {
+     "label": "Nursing teamwork & collaboration",
+     "systems": [
+      "team"
+     ],
+     "min": 21,
+     "max": 21
+    }
+   ]
+  }
+ }
+}

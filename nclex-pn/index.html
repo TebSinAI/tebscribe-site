@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-tb-nav-pad-off>
+<head>
+<script>
+/* Campaign tags from the landing URL, kept for this tab only (sessionStorage "tb_utm"),
+   same as the rest of the site. Values cut to 64 chars. */
+(function () {
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], u = {}, found = false;
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = (q.get(k) || "").trim().slice(0, 64); if (v) { u[k] = v; found = true; } });
+  } catch (e) {}
+  try {
+    if (found) sessionStorage.setItem("tb_utm", JSON.stringify(u));
+    else {
+      var saved = JSON.parse(sessionStorage.getItem("tb_utm") || "{}") || {};
+      KEYS.forEach(function (k) { if (typeof saved[k] === "string" && saved[k]) u[k] = saved[k].slice(0, 64); });
+    }
+  } catch (e) {}
+  window.tbUtm = u;
+})();
+</script>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Free NCLEX-PN Practice Questions and Study Guides | TebScribe</title>
+<meta name="description" content="Free NCLEX-PN practice questions with select-all items, a reason for every choice, study guides and a 150-question exam. No sign-up. Not affiliated with NCSBN." />
+<link rel="canonical" href="https://tebscribe.com/nclex-pn/" />
+<meta property="og:title" content="Free NCLEX-PN Practice Questions and Study Guides | TebScribe" />
+<meta property="og:description" content="Free NCLEX-PN practice questions with select-all items, a reason for every choice, study guides and a 150-question exam. No sign-up. Not affiliated with NCSBN." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tebscribe.com/nclex-pn/" />
+<meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#06070C" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" type="image/png" sizes="32x32" href="/exam-prep/icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="/exam-prep/icons/apple-touch-icon.png" />
+<link rel="manifest" href="manifest.webmanifest" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="NCLEX-PN Practice" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"NCLEX-PN Practice by TebScribe","alternateName":"NCLEX-PN Practice","url":"https://tebscribe.com/nclex-pn/","description":"Free practice questions and study guides for the NCLEX-PN (National Council Licensure Examination for Practical/Vocational Nurses), for practical and vocational nursing students. Original questions drafted with AI assistance; not yet reviewed by a physician. Runs in the browser with no account. For study practice only. NCLEX, NCLEX-RN and NCLEX-PN are registered trademarks of the National Council of State Boards of Nursing, Inc. (NCSBN), which is not affiliated with and does not sponsor or endorse this site.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"student","audienceType":"Nurses"},"isPartOf":{"@type":"WebSite","name":"TebScribe","url":"https://tebscribe.com/"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"}}</script>
+<script src="/tb-nav.js?v=2"></script>
+<script defer src="/tb-consent.js?v=4" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-beacon.js" data-property="tebscribe"></script>
+<link rel="stylesheet" href="/exam-prep/css/practice.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/exam.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/sim.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/views.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/report.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/learn.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/guides.css?v=2" />
+</head>
+<body>
+<a class="tbq-skip" href="#tbq-app">Skip to the practice app</a>
+
+<main id="tbq-app" tabindex="-1">
+ <!-- Static intro: what a reader or a search engine gets without JavaScript. app.js lifts it into the Home view.
+      Written by _tools/exam-prep/build.mjs. -->
+ <section id="tbq-intro" class="tbq-intro">
+  <div class="tbq-intro__hero">
+  <div class="tbq-intro__main">
+  <p class="tbq-crumb"><span class="tbq-crumb__back"><a href="/exams/">&larr; All exams</a> · </span><a href="#/guides">Study guides by subject</a></p>
+  <h1>Free NCLEX-PN practice for practical and vocational nursing students</h1>
+  <p class="tbq-lede"><strong class="tbq-start">Start now. No sign-up, no ads, no cost.</strong> 238 original practice questions for the National Council Licensure Examination for Practical/Vocational Nurses, with exam-style timing, an explanation for every choice, memory aids and 8 study guides. Add it to your phone&#39;s home screen and it works offline, between patients or on the train.</p>
+  </div>
+  <div class="tbq-intro__side">
+  <p class="tbq-ask">All we ask is honest feedback: tell us what works, what doesn't and what you need next. <a href="#/feedback">Tell us what you need</a>.</p>
+
+  <noscript>
+   <p class="tbq-banner tbq-banner--warning">This practice tool needs JavaScript to run tests and save your progress. Turn JavaScript on in your browser and reload this page. To send us feedback, email <a href="mailto:support@tebscribe.com?subject=NCLEX-PN%20practice%20feedback">support@tebscribe.com</a>.</p>
+  </noscript>
+  </div>
+  </div>
+
+  <div class="tbq-intro__more">
+  <section class="tbq-intro__part" aria-labelledby="the-exam">
+  <h2 id="the-exam">What the exam looks like</h2>
+  <p>The NCLEX-PN is the licensing exam for licensed practical and vocational nurses (LPN/VN) in the United States. It is adaptive: the computer chooses each question from your earlier answers, and you get at least 85 and at most 150 questions in up to five hours. Fifteen questions are unscored trial items. Three case studies of six questions each are part of every exam, and about 10% of the single questions also test clinical judgment. Questions with more than one right answer can earn partial credit. The current test plan runs from April 1, 2026 to March 31, 2029. The result is pass or fail.</p>
+  <p class="tbq-small">Source: <a href="https://www.nclex.com/files/2026_pn_test-plan.pdf" rel="noopener">NCLEX-PN test plan, April 2026 (PDF)</a> · <a href="https://www.nclex.com/test-plans.page" rel="noopener">NCLEX test plans (NCSBN)</a>, checked December 25, 2026. Formats change, so confirm on the official page.</p>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="subjects">
+  <h2 id="subjects">Subjects and study guides</h2>
+  <p>The published outline gives each subject a share of the exam, and the simulation here follows it. Each name opens the study guide:</p>
+  <ul>
+   <li><a href="#/guides/care">Management &amp; coordination of care</a>: 18 to 24%</li>
+   <li><a href="#/guides/safety">Safety &amp; infection prevention</a>: 10 to 16%</li>
+   <li><a href="#/guides/pharm">Medications &amp; IV therapy</a>: 10 to 16%</li>
+   <li><a href="#/guides/psych">Psychosocial integrity</a>: 9 to 15%</li>
+   <li><a href="#/guides/risk">Reduction of risk potential</a>: 9 to 15%</li>
+   <li><a href="#/guides/comfort">Basic care &amp; comfort</a>: 7 to 13%</li>
+   <li><a href="#/guides/adapt">Physiological adaptation</a>: 7 to 13%</li>
+   <li><a href="#/guides/promo">Health promotion &amp; maintenance</a>: 6 to 12%</li>
+  </ul>
+  <p class="tbq-small">Ranges from the April 2026 test plan, by client-needs category. The simulation here uses the middle of each range.</p>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="whats-in">
+  <h2 id="whats-in">What is in it</h2>
+  <ul>
+   <li><strong>Study guides.</strong> One for each subject: where to focus for this exam, must-know facts, memory aids, compare tables, decision pathways and common traps. <a href="#/guides">Open the study guides</a>.</li>
+   <li><strong>An exam simulation.</strong> 150 questions, the longest version of the exam, in one 5-hour sitting (the real exam is adaptive and can stop from question 85). It is TebScribe&#39;s own practice screen, not the official software.</li>
+   <li><strong>Build your own test.</strong> Choose the subjects and question types, the number of questions, when to see the explanations, and whether a timer runs.</li>
+   <li><strong>An explanation for every question.</strong> Why the answer is right, why each other choice is wrong, the high-yield points and what to review next.</li>
+   <li><strong>Your own performance view.</strong> Accuracy by subject and question type, shown as a range, plus a study plan built from your exam date, the reviews that are due and the questions you missed.</li>
+   <li><strong>Saved in this browser only.</strong> No account and no sign-up. Your answers and notes stay on this device, and you can export a backup file, move it to another device or delete everything at any time. Only if you accepted analytics on the site&#39;s cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions, and the choices ticked on the feedback form), with no notes, written text or personal details. No ads, and we never sell your data.</li>
+   <li><strong>Works offline.</strong> Add it to your home screen from the browser (<a href="#/install">how</a>). After the first visit it works without a connection, except in private windows.</li>
+   <li><strong>What is different from the real exam.</strong> This tool has single-answer and select-all-that-apply questions. It does not have case studies, drag-and-drop or highlight questions, it is not adaptive, and it marks select-all questions all or nothing instead of giving partial credit. Try NCSBN&#39;s own sample items for those formats.</li>
+  </ul>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="how-made">
+  <h2 id="how-made">How the questions were made, and what this is not</h2>
+  <ul>
+   <li><strong>Drafted with AI, not yet physician-reviewed.</strong> All questions are original. An independent AI reader checked each one a second time. Unless a question says so, no physician has reviewed it yet, and it carries the label &ldquo;Draft: awaiting physician review&rdquo;. Drafts can contain mistakes: check anything that looks wrong against a current reference, and report it.</li>
+   <li><strong>Shared questions.</strong> Many questions also appear in TebScribe&#39;s <a href="/nclex-rn/">NCLEX-RN practice</a>. Questions that depend on the scope of practice are written separately for each license.</li>
+   <li><strong>Not official.</strong> NCLEX, NCLEX-RN and NCLEX-PN are registered trademarks of the National Council of State Boards of Nursing, Inc. (NCSBN), which is not affiliated with and does not sponsor or endorse this site.</li>
+   <li><strong>Not real exam questions.</strong> Nothing here is copied or recalled from an actual examination.</li>
+   <li><strong>Not a score predictor.</strong> The tool does not estimate your score or your chance of passing.</li>
+   <li><strong>Not medical advice.</strong> It is for study practice only and must not be used to make decisions about patient care.</li>
+  </ul>
+  </section>
+  </div>
+ </section>
+</main>
+
+<div id="tbq-status" class="tbq-vh" role="status" aria-live="polite"></div>
+<div id="tbq-overlays"></div>
+
+<footer class="tbq-foot"><p>NCLEX-PN Practice by TebScribe is for study only and is not medical advice. NCLEX, NCLEX-RN and NCLEX-PN are registered trademarks of the National Council of State Boards of Nursing, Inc. (NCSBN), which is not affiliated with and does not sponsor or endorse this site. <a href="/exams/">All exams</a> · <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+
+<script defer src="exam.js?v=2"></script>
+<script defer src="/exam-prep/js/store.js?v=2"></script>
+<script defer src="/exam-prep/js/report.js?v=2"></script>
+<script defer src="/exam-prep/js/analytics.js?v=2"></script>
+<script defer src="/exam-prep/js/app.js?v=2"></script>
+<script defer src="/exam-prep/js/grow.js?v=2"></script>
+<script defer src="/exam-prep/js/exam.js?v=2"></script>
+<script defer src="/exam-prep/js/sim.js?v=2"></script>
+<script defer src="/exam-prep/js/views.js?v=2"></script>
+<script defer src="/exam-prep/js/report-ui.js?v=2"></script>
+<script defer src="/exam-prep/js/learn.js?v=2"></script>
+<script defer src="/exam-prep/js/guides.js?v=2"></script>
+<script defer src="/exam-prep/js/memorize.js?v=2"></script>
+<script defer src="/exam-prep/js/feedback.js?v=2"></script>
+</body>
+</html>

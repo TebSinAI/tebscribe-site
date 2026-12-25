@@ -1,0 +1,2353 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "note": "Original study guides drafted with AI assistance; awaiting physician review. For study only.",
+ "guides": [
+  {
+   "system": "care",
+   "overview": "This area is about running care safely: who to see first, what can be handed to whom, client rights, consent, privacy, communication, discharge and quality. RN items call it Management of Care and PN items Coordinated Care. Learn the scope lines between RN, LPN/VN and assistive personnel, the order of priorities and the legal duties. When two answers look right, choose the one that keeps the client safe and stays within your role.",
+   "focus": {
+    "rn": [
+     "Delegation and assignment across RN, LPN/VN and assistive personnel, including float and new staff, with follow-up and accountability.",
+     "Prioritizing several clients at once, using airway, breathing, circulation, change from baseline and unexpected findings.",
+     "Coordination and leadership: care pathways, case management, quality improvement, conflict, chain of command, transfers and ethics."
+    ],
+    "lpn": [
+     "Working within practical nursing scope: collecting data, reinforcing teaching, caring for stable clients and reporting changes to the registered nurse.",
+     "Directing and monitoring assistive personnel, and knowing which assignments to question.",
+     "Client rights and continuity: advance directives, confidentiality, consent, discharge follow-up, mandatory reporting and incident reports."
+    ]
+   },
+   "mustKnow": [
+    "Delegation has five rights: right task, right circumstance, right person, right direction and communication, right supervision and evaluation. The delegating nurse stays accountable.",
+    "The RN keeps the initial assessment, initial teaching, care planning, evaluation, clinical judgment and unstable or unpredictable clients.",
+    "LPN/VN: stable clients with expected outcomes, data collection, reinforcing teaching, routine dressings and medicines within state scope; reports changes and contributes to the plan.",
+    "Assistive personnel: hygiene, feeding stable clients without swallowing risk, ambulation, turning, routine vital signs, intake and output, weights. No assessment, teaching, evaluation or medicines.",
+    "Priority order: airway, breathing, circulation; then other urgent safety threats. Unstable before stable, acute before chronic, actual before potential, unexpected before expected.",
+    "New restlessness or confusion is an early sign of hypoxemia; also check glucose, infection, stroke and bleeding. Stridor means a threatened airway: go at once.",
+    "Informed consent: the provider doing the procedure explains purpose, risks, benefits and alternatives. The nurse witnesses voluntary signature and calls the provider back if the client has questions.",
+    "Consent is signed before sedatives. A capable client may withdraw it at any time. Emancipated minors consent for themselves; a guardian consents for a person declared incompetent.",
+    "Emergency with threat to life or limb, client unable to decide and no surrogate: treat under implied consent and document. A known valid refusal still applies.",
+    "A capable adult may refuse any care, even life-saving care. Explore the reason, explain risks, do not force, notify the provider, document the client's words.",
+    "Living will: written treatment wishes. Health care proxy (durable power of attorney for health care): names the decision maker when the client lacks capacity. A capable client can change either at any time.",
+    "HIPAA: use only the minimum information needed for your work. No looking up friends, no client photos on personal phones, no posts that could identify anyone, no details to unverified callers.",
+    "Mandated reports: suspected child abuse (all states), abuse of older or dependent adults and certain injuries and communicable diseases per state law. Reasonable suspicion is enough.",
+    "Telephone or verbal orders: take them only from the prescriber, record at once, read the whole order back and receive confirmation.",
+    "Never write: U or IU, QD or QOD, a trailing zero (5.0 mg), a naked decimal (.5 mg), MS, MSO4 or MgSO4.",
+    "Incident reports cover errors, falls and near misses. Chart the facts and care; do not mention or attach the report in the health record.",
+    "Unsafe order: question the prescriber; if unresolved, hold it and go up the chain of command (charge nurse, supervisor, medical leadership).",
+    "Impaired or unsafe colleague: stop the risk to clients, then tell the charge nurse or supervisor at once. Do not cover up.",
+    "Interpreters: use a trained medical interpreter at no cost to the client; never a child. Speak to the client, not the interpreter.",
+    "Discharge planning starts at admission. Confirm equipment such as oxygen before the client leaves, and give written teaching in the client's language with teach-back.",
+    "Leaving against medical advice: find out why, notify the provider, explain risks, ask (never force) a signature, remove the peripheral IV, give follow-up and warning signs, document.",
+    "Quality improvement looks at systems, not blame: measure the baseline, then Plan, Do, Study, Act and measure again."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SBAR",
+     "meaning": [
+      "Situation: what is happening now",
+      "Background: the relevant history",
+      "Assessment: what you think is wrong",
+      "Recommendation: what you need"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "TAPE",
+     "meaning": [
+      "Teaching",
+      "Assessment",
+      "Planning",
+      "Evaluation"
+     ],
+     "note": "Stays with the registered nurse (initial teaching and assessment)."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "CARE",
+     "meaning": [
+      "Code status and directives",
+      "Allergies with reactions",
+      "Regimen of medicines and last doses",
+      "Existing wounds, devices and function"
+     ],
+     "note": "Minimum checks for a transfer report."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "New, unstable or first time means RN",
+     "meaning": "Any one of these keeps the client or task with the registered nurse."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Nurse witnesses, provider explains",
+     "meaning": "The nurse's signature on a consent form does not mean the nurse explained the procedure."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Will is what, proxy is who",
+     "meaning": "A living will lists wishes; a health care proxy names the person who speaks."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "No care role, no chart",
+     "meaning": "Without an assigned need, do not open the record, even for a friend."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Lead, don't trail",
+     "meaning": "Zero before a decimal point, never after it."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Question, hold, climb",
+     "meaning": "Question the prescriber, hold the unsafe order, climb the chain of command."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Who does what",
+     "headers": [
+      "Activity",
+      "RN",
+      "LPN/VN",
+      "Assistive personnel"
+     ],
+     "rows": [
+      [
+       "Assessment",
+       "Initial and ongoing judgment",
+       "Collects data, reports",
+       "Reports observations only"
+      ],
+      [
+       "Teaching",
+       "Initial and discharge",
+       "Reinforces",
+       "None"
+      ],
+      [
+       "Care plan",
+       "Creates and revises",
+       "Contributes",
+       "Follows"
+      ],
+      [
+       "Clients",
+       "Any, including unstable",
+       "Stable, predictable",
+       "Stable, routine tasks"
+      ],
+      [
+       "Medicines",
+       "All within scope",
+       "Many, limits vary by state",
+       "None"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Legal and ethical terms",
+     "headers": [
+      "Term",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Autonomy",
+       "Client decides",
+       "Respecting a refusal"
+      ],
+      [
+       "Beneficence",
+       "Do good",
+       "Treating pain promptly"
+      ],
+      [
+       "Nonmaleficence",
+       "Do no harm",
+       "Holding an unsafe dose"
+      ],
+      [
+       "Justice",
+       "Fair treatment",
+       "Same care regardless of pay"
+      ],
+      [
+       "Fidelity",
+       "Keep promises",
+       "Returning when you said"
+      ],
+      [
+       "Veracity",
+       "Tell the truth",
+       "Honest answers"
+      ],
+      [
+       "Negligence",
+       "Failing to act as a reasonable nurse would",
+       "Not reporting a change"
+      ],
+      [
+       "Battery",
+       "Touching without consent",
+       "Forcing a tube"
+      ],
+      [
+       "False imprisonment",
+       "Unlawful restraint",
+       "Locking in a capable adult"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Which referral",
+     "headers": [
+      "Need",
+      "Refer to"
+     ],
+     "rows": [
+      [
+       "Swallowing, speech, language",
+       "Speech-language pathologist"
+      ],
+      [
+       "Dressing, bathing, feeding tools",
+       "Occupational therapist"
+      ],
+      [
+       "Gait, transfers, strength",
+       "Physical therapist"
+      ],
+      [
+       "Diet, tube feeding, weight loss",
+       "Registered dietitian"
+      ],
+      [
+       "Money, housing, community services",
+       "Social worker"
+      ],
+      [
+       "Coverage, equipment, discharge coordination",
+       "Case manager"
+      ],
+      [
+       "Breathing treatments, ventilator",
+       "Respiratory therapist"
+      ],
+      [
+       "Value conflict",
+       "Ethics committee"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Choosing who to see first",
+     "steps": [
+      "Look for airway threats: stridor, choking, inability to speak or swelling.",
+      "Then breathing: low saturation, fast or labored breathing, new restlessness.",
+      "Then circulation: bleeding, falling pressure, fast or irregular pulse, chest pain.",
+      "Then neurologic change, severe unexpected pain, glucose extremes and safety risks.",
+      "Then expected findings and chronic problems, routine medicines, teaching and discharge."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Before you delegate",
+     "steps": [
+      "Check the client: stable and predictable?",
+      "Check the task: routine, clear steps, no nursing judgment?",
+      "Check the person: allowed by scope and policy, and competent?",
+      "Give direction: what, when, how and what to report.",
+      "Follow up: review results, assess abnormal findings and give feedback."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "When a concern is not resolved",
+     "steps": [
+      "Protect the client now: hold the order or stop the unsafe act.",
+      "Speak directly with the person involved and state the concern.",
+      "Notify the charge nurse, then the supervisor.",
+      "Escalate to medical leadership, pharmacy, ethics or risk management per policy.",
+      "Document facts, times and people notified, and report the event."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing to explain surgical risks yourself when the client has questions. Call the provider back before the signature.",
+    "Picking the client with the worst pain over the one with a subtle breathing or mental status change.",
+    "Delegating a task that sounds simple for a client who is unstable, new or has a swallowing problem.",
+    "Letting the family decide for a capable adult, or hiding a diagnosis at their request.",
+    "Writing 'incident report filed' in the chart, or recording guesses about why a fall happened.",
+    "Using a child or visitor as interpreter for health information or consent.",
+    "Waiting for proof before reporting suspected abuse, or telling only a supervisor when the law requires a direct report.",
+    "Jumping to an action before assessing. If data are missing and the client is not in immediate danger, assess first.",
+    "Calling the provider when a nursing action is needed right now, such as repositioning a client who cannot breathe.",
+    "Treating DNR as 'do not treat'. Comfort and other ordered treatments continue."
+   ]
+  },
+  {
+   "system": "safety",
+   "overview": "This area protects clients and staff: isolation precautions, hand hygiene and sterile technique, falls, restraints, fire, disasters, equipment, identification, home safety and security. Most items turn on a few fixed rules and numbers. Memorize which germs need which precautions, the order for protective equipment, the restraint limits and the first action in an emergency. Choose the least restrictive, most protective option.",
+   "focus": {
+    "rn": [
+     "Selecting transmission-based precautions and room assignments, including immunocompromised and disseminated infections.",
+     "Emergency and disaster judgment: triage tags, discharge candidates, evacuation and escalation of unsafe conditions.",
+     "Restraint orders and monitoring, error and near-miss reporting, and supervising others' infection control."
+    ],
+    "lpn": [
+     "Applying standard and transmission-based precautions, sterile technique and correct protective equipment.",
+     "Preventing injury: identification, allergies, falls, seizures, safe transfers and least restrictive restraints with timed checks.",
+     "Reinforcing home and family safety: car seats, fire and fall hazards, sharps disposal and equipment use."
+    ]
+   },
+   "mustKnow": [
+    "Standard precautions apply to every client: hand hygiene and protective equipment based on expected contact with blood, body fluids, broken skin or mucous membranes.",
+    "Airborne: tuberculosis, measles, varicella, disseminated zoster. Negative-pressure room, door closed, N95 or higher respirator; client wears a surgical mask outside the room.",
+    "Droplet: influenza, pertussis, mumps, rubella, Neisseria meningitidis, group A strep pharyngitis in young children. Private room, surgical mask, mask on the client for transport.",
+    "Contact: MRSA, VRE, C. difficile, norovirus, scabies, draining wounds, RSV. Gown and gloves on entry; dedicated equipment.",
+    "Duration: meningococcus until 24 hours of effective antibiotics; pertussis until 5 days; measles 4 days after rash onset (whole illness if immunocompromised); varicella and disseminated zoster until all lesions crust.",
+    "Localized zoster with a healthy immune system: standard precautions and cover the lesions. Immunocompromised or disseminated: airborne plus contact.",
+    "C. difficile and norovirus: wash with soap and water and clean with bleach or another approved sporicidal or virucidal agent.",
+    "Alcohol rub (at least 60%) is preferred for routine care; wash at least 20 seconds if soiled, after the restroom and before eating.",
+    "Put on: gown, mask or respirator, goggles, gloves. Take off: gloves, goggles, gown, mask; remove an N95 after leaving the room. Then clean hands.",
+    "Neutropenia (ANC under 1,000; severe under 500): hand hygiene, no ill visitors, no fresh flowers, nothing rectal; fever of 100.4 F (38.0 C) is an emergency.",
+    "Enhanced barrier precautions (CDC, nursing homes): gown and gloves for high-contact care of residents with resistant organisms, wounds or indwelling devices; no room restriction.",
+    "Sterile field: above the waist, in view, outer 1 inch (2.5 cm) not sterile, no reaching across; wet or doubtful means replace.",
+    "Needlestick: wash with soap and water, report, get evaluated at once. HIV post-exposure medicine within hours, never later than 72 hours.",
+    "Fire: rescue, alarm, contain, extinguish (RACE). Extinguisher: pull, aim low, squeeze, sweep (PASS).",
+    "Restraints need a provider order, never as needed. Violent behavior orders: 4 hours adults, 2 hours ages 9-17, 1 hour under 9; face-to-face evaluation within 1 hour (CMS).",
+    "Restraint care: two fingers of slack, quick-release knot to the movable bed frame (never the rail), frequent checks per policy, remove as early as safe.",
+    "Seizure: time it, turn to the side, protect the head, nothing in the mouth, do not restrain; more than 5 minutes is an emergency.",
+    "Two identifiers, such as name and date of birth, never the room number. Label specimens at the bedside.",
+    "START triage: immediate if respirations over 30, capillary refill over 2 seconds or no radial pulse, or cannot follow commands. Walking wounded are minor; no breathing after airway opening is expectant.",
+    "Radiation implant: limit time, keep distance, use shielding; dislodged source goes into the lead container with long-handled forceps; no pregnant staff or child visitors.",
+    "Car seats: rear-facing in the back seat as long as the seat's limits allow; children under 13 ride in back.",
+    "Home: water heater at 120 F (49 C) or lower, no throw rugs, good lighting, grab bars, working smoke and carbon monoxide alarms, sharps in a hard lidded container."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "MTV",
+     "meaning": [
+      "Measles",
+      "Tuberculosis",
+      "Varicella and disseminated zoster"
+     ],
+     "note": "Core airborne infections."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "RACE",
+     "meaning": [
+      "Rescue",
+      "Alarm",
+      "Contain",
+      "Extinguish"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "PASS",
+     "meaning": [
+      "Pull the pin",
+      "Aim at the base",
+      "Squeeze the handle",
+      "Sweep side to side"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "BACK",
+     "meaning": [
+      "Banana",
+      "Avocado",
+      "Chestnut",
+      "Kiwi"
+     ],
+     "note": "Foods that cross-react with latex."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Alphabetical off",
+     "meaning": "Remove gloves, then goggles, then gown, then mask: the G items go first."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Spores need soap",
+     "meaning": "Alcohol does not kill C. difficile spores; wash them off."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Four, two, one",
+     "meaning": "Violent restraint order limits: adults, ages 9 to 17, under 9."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "RPM: 30, 2, can do",
+     "meaning": "Respirations over 30, perfusion over 2 seconds or unable to follow commands means immediate."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Big drops fall fast, tiny ones float",
+     "meaning": "Droplet germs need a surgical mask; airborne germs need a respirator and negative pressure."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Precautions at a glance",
+     "headers": [
+      "Type",
+      "Examples",
+      "Room and equipment"
+     ],
+     "rows": [
+      [
+       "Airborne",
+       "TB, measles, varicella",
+       "Negative pressure, N95 or higher"
+      ],
+      [
+       "Droplet",
+       "Influenza, pertussis, mumps, meningococcus",
+       "Private room, surgical mask"
+      ],
+      [
+       "Contact",
+       "MRSA, VRE, C. difficile, scabies, RSV",
+       "Private room preferred, gown and gloves"
+      ],
+      [
+       "Protective environment",
+       "Stem cell transplant",
+       "Positive pressure, HEPA filtered"
+      ],
+      [
+       "Enhanced barrier",
+       "Nursing home MDRO, wounds, devices",
+       "Gown and gloves for high-contact care"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Restraint order limits for violent behavior (CMS)",
+     "headers": [
+      "Age",
+      "Each order lasts up to"
+     ],
+     "rows": [
+      [
+       "18 and older",
+       "4 hours"
+      ],
+      [
+       "9 to 17",
+       "2 hours"
+      ],
+      [
+       "Under 9",
+       "1 hour"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Disaster triage tags",
+     "headers": [
+      "Color",
+      "Meaning",
+      "Typical example"
+     ],
+     "rows": [
+      [
+       "Red",
+       "Immediate",
+       "Breathing over 30, no radial pulse"
+      ],
+      [
+       "Yellow",
+       "Delayed",
+       "Stable fracture, cannot walk"
+      ],
+      [
+       "Green",
+       "Minor",
+       "Walking with small cuts"
+      ],
+      [
+       "Black",
+       "Expectant or dead",
+       "No breathing after airway opened"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Before any restraint",
+     "steps": [
+      "Look for causes: pain, toileting, hunger, hypoxia, low glucose, infection, medicines.",
+      "Meet needs and reorient; give glasses and hearing aids.",
+      "Increase observation: room near the desk, family, sitter, bed alarm.",
+      "Hide or remove lines and tubes where possible.",
+      "If danger persists, get an order and use the least restrictive device for the shortest time."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Fire response",
+     "steps": [
+      "Remove anyone in immediate danger.",
+      "Activate the alarm and call the emergency number.",
+      "Close doors and windows; shut off oxygen as policy directs.",
+      "Use an extinguisher only if the fire is small and you have a way out.",
+      "Evacuate sideways past fire doors first, then downward; no elevators."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "After a blood or body fluid exposure",
+     "steps": [
+      "Wash the skin with soap and water, or flush eyes and mouth with water or saline.",
+      "Tell the supervisor at once.",
+      "Go to occupational health or the emergency department the same hour if possible.",
+      "Source and exposed worker are tested and prophylaxis is decided.",
+      "Complete the report and keep follow-up testing appointments."
+     ]
+    }
+   ],
+   "traps": [
+    "Using a surgical mask for tuberculosis or measles. These need a fit-tested respirator and a negative-pressure room.",
+    "Mixing up positive pressure (protects the client) with negative pressure (protects everyone else).",
+    "Relying on alcohol rub after C. difficile care.",
+    "Raising all four side rails for safety. It counts as restraint and can make falls worse.",
+    "Tying restraints to side rails or writing them as needed.",
+    "Putting a tongue blade or fingers in the mouth of a person having a seizure.",
+    "Pulling the alarm before moving a client who is in immediate danger from fire.",
+    "Recapping a used needle instead of placing it straight into a sharps container.",
+    "Spending disaster triage time on CPR. In mass casualty events, resources go to those who can be saved."
+   ]
+  },
+  {
+   "system": "promo",
+   "overview": "This section follows people across the life span: pregnancy, birth and the newborn, child development, adult screening and vaccines, healthy habits and aging. Questions ask what is expected, what must be reported, what to teach and who qualifies. Learn the numbers (fetal heart rate, due date, milestones, screening ages), then sort each finding into expected or not. Practise teaching in plain words and checking that the client is ready to learn.",
+   "focus": {
+    "rn": [
+     "The test plan lists prenatal, labor, postpartum and newborn care, including interpreting findings and acting on complications.",
+     "Comprehensive assessment, targeted screening, readiness to learn and teaching about prevention are RN activities in the outline.",
+     "Expect judgment about which client, finding or developmental deviation needs follow-up first."
+    ],
+    "lpn": [
+     "The test plan lists assisting with antepartum and labor monitoring, monitoring the stable postpartum client and reinforcing newborn care teaching.",
+     "Collect health history and baseline data, compare children with milestones and report deviations.",
+     "Identify who needs immunizations or screening, note contraindications and report unexpected responses."
+    ]
+   },
+   "mustKnow": [
+    "Naegele's rule: first day of the last menstrual period + 7 days - 3 months + 1 year. It assumes 28-day cycles; early ultrasound is more accurate.",
+    "Normal fetal heart rate baseline is 110-160/min with moderate variability (6-25/min). Under 110 for 10 minutes or more is bradycardia; over 160 is tachycardia.",
+    "Reactive nonstress test at 32 weeks or later: 2 accelerations of at least 15/min lasting 15 s within 20 minutes. Before 32 weeks, 10/min for 10 s.",
+    "Prenatal timing: glucose screen 24-28 weeks; Tdap each pregnancy at 27-36 weeks (CDC); group B strep swab at 36 0/7 to 37 6/7 weeks (ACOG); Rho(D) immune globulin at about 28 weeks if Rh negative.",
+    "Preeclampsia: new BP 140/90 or higher after 20 weeks with protein or organ signs; 160/110 or higher is severe. Report headache, vision changes, right upper abdominal pain, sudden face or hand swelling.",
+    "Magnesium sulfate for preeclampsia: watch reflexes, respirations (hold and report under 12/min), urine output (at least 30 mL/h). Antidote is calcium gluconate.",
+    "Labor first stage: latent to about 6 cm, active from 6 to 10 cm. Second stage is full dilation to birth; third is delivery of the placenta.",
+    "Late decelerations mean poor placental oxygen supply: turn to side, stop oxytocin, give fluid per protocol, call the provider. Variable decelerations mean cord compression: reposition first.",
+    "Prolapsed cord: lift the presenting part with a gloved hand and keep it there, knee-chest or Trendelenburg, prepare for emergency birth. Never push the cord back.",
+    "Postpartum: fundus firm, midline, near the umbilicus at birth, falls about 1 cm a day. Boggy: massage. Deviated to the side: empty the bladder.",
+    "Lochia: rubra (days 1-3), serosa (about days 4-10), alba (to about 6 weeks). Saturating a pad in 1 hour, large clots or a return to bright red is abnormal.",
+    "Rh-negative parent with Rh-positive newborn: Rho(D) immune globulin within 72 hours. MMR and varicella are live: give postpartum if non-immune, breastfeeding is fine, avoid pregnancy for 4 weeks.",
+    "Term newborn: heart rate about 110-160/min, respirations 30-60/min, axillary temperature 97.7-99.5°F (36.5-37.5°C). Report grunting, flaring, retractions, central cyanosis and jaundice in the first 24 hours.",
+    "APGAR is scored at 1 and 5 minutes (0-10); 7-10 is reassuring. Never delay resuscitation to score it.",
+    "Feeding: 8-12 breastfeeds a day; 6 or more wet diapers by day 5; birth weight regained by 10-14 days. Vitamin D 400 IU daily for breastfed infants. No honey or cow's milk as a drink before 12 months.",
+    "Safe sleep (AAP 2022): on the back, firm flat surface, room sharing without bed sharing, no soft objects, avoid overheating and smoke.",
+    "Milestones: 2 months social smile; 6 months rolls, sits with support; 9 months sits alone; 12 months pulls to stand, a word or two; 18 months walks alone; 24 months 2-word phrases. Autism screening at 18 and 24 months (AAP).",
+    "Injury prevention: rear-facing car seat to the seat's height or weight limit; water heater 120°F (49°C) or less; Poison Control 1-800-222-1222; no ipecac.",
+    "Screening (USPSTF): breast, mammogram every 2 years age 40-74 (2024); colorectal age 45-75 (2021); lung, yearly low-dose CT age 50-80 with 20+ pack-years, smoking now or quit within 15 years (2021).",
+    "Combined estrogen contraception is unsafe at age 35+ with 15 or more cigarettes a day, with prior clot or stroke, migraine with aura, severe hypertension or current breast cancer.",
+    "Vaccine contraindications: anaphylaxis to a prior dose or component (all vaccines); pregnancy and severe immunosuppression (live vaccines). Mild illness without fever is not a reason to delay.",
+    "Normal aging: presbyopia, presbycusis, thinner skin, slower gut, less thirst, lower kidney function. New confusion, falls, incontinence or depression are not normal aging.",
+    "Before teaching, deal with pain, anxiety and fatigue, check language and literacy, and use teach-back or return demonstration."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "VEAL CHOP",
+     "meaning": [
+      "Variable decelerations",
+      "Early decelerations",
+      "Accelerations",
+      "Late decelerations",
+      "Cord compression",
+      "Head compression",
+      "Okay",
+      "Placental insufficiency"
+     ]
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "15 by 15, twice in 20",
+     "meaning": "Reactive nonstress test from 32 weeks: two accelerations of 15/min for 15 seconds within 20 minutes."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "BUBBLE",
+     "meaning": [
+      "Breasts",
+      "Uterus",
+      "Bladder",
+      "Bowels",
+      "Lochia",
+      "Episiotomy or incision"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "TONE",
+     "meaning": [
+      "Tone (atony, the most common)",
+      "Obstructing or retained tissue",
+      "Nicks and tears (trauma)",
+      "Errors in clotting"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "APGAR",
+     "meaning": [
+      "Appearance (color)",
+      "Pulse",
+      "Grimace (reflex)",
+      "Activity (tone)",
+      "Respiration"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "ABC",
+     "meaning": [
+      "Alone",
+      "Back",
+      "Crib"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "TAIII",
+     "meaning": [
+      "Trust (infant)",
+      "Autonomy (toddler)",
+      "Initiative (preschool)",
+      "Industry (school age)",
+      "Identity (adolescent)"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "ACHES",
+     "meaning": [
+      "Abdominal pain",
+      "Chest pain",
+      "Headache",
+      "Eye changes",
+      "Severe leg pain"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "SHAFT",
+     "meaning": [
+      "Shopping",
+      "Housework",
+      "Accounting (money)",
+      "Food preparation",
+      "Transportation and telephone"
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Fetal heart patterns",
+     "headers": [
+      "Pattern",
+      "Cause",
+      "Nurse's action"
+     ],
+     "rows": [
+      [
+       "Early deceleration",
+       "Head compression, mirrors contraction",
+       "Continue monitoring"
+      ],
+      [
+       "Late deceleration",
+       "Poor placental perfusion",
+       "Turn, stop oxytocin, fluid, call provider"
+      ],
+      [
+       "Variable deceleration",
+       "Cord compression",
+       "Reposition, call if persistent or severe"
+      ],
+      [
+       "Acceleration",
+       "Fetal movement, good oxygenation",
+       "Reassuring"
+      ],
+      [
+       "Absent variability with decelerations",
+       "Possible fetal acidosis",
+       "Urgent provider notification"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Development and play",
+     "headers": [
+      "Age",
+      "Stage and play",
+      "Nursing approach"
+     ],
+     "rows": [
+      [
+       "Infant",
+       "Trust; mobiles, rattles, peek-a-boo",
+       "Keep parent near, meet needs promptly"
+      ],
+      [
+       "Toddler",
+       "Autonomy; push-pull toys, parallel play",
+       "Offer two choices, keep routines"
+      ],
+      [
+       "Preschool",
+       "Initiative; pretend play",
+       "Let child handle equipment, simple literal words"
+      ],
+      [
+       "School age",
+       "Industry; games, collections, projects",
+       "Explain how things work, keep schoolwork"
+      ],
+      [
+       "Adolescent",
+       "Identity; peers",
+       "Private interview, respect body image"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Third-trimester bleeding and emergencies",
+     "headers": [
+      "Condition",
+      "Key clue",
+      "Priority"
+     ],
+     "rows": [
+      [
+       "Placenta previa",
+       "Painless bright red bleeding",
+       "No vaginal examination, monitor, call"
+      ],
+      [
+       "Placental abruption",
+       "Painful, rigid, tender uterus; dark blood or hidden bleeding",
+       "Monitor shock and fetus, urgent delivery"
+      ],
+      [
+       "Uterine rupture",
+       "Sudden pain, loss of station, fetal distress",
+       "Emergency surgery"
+      ],
+      [
+       "Preeclampsia with severe features",
+       "BP 160/110+, headache, vision change",
+       "Seizure precautions, magnesium, antihypertensive"
+      ],
+      [
+       "Cord prolapse",
+       "Cord seen or felt, sudden bradycardia",
+       "Lift presenting part, raise hips"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Contraception cautions",
+     "headers": [
+      "Method",
+      "Key caution"
+     ],
+     "rows": [
+      [
+       "Combined pill, patch, ring",
+       "Smoking at 35+, clots, stroke, migraine with aura, breast cancer"
+      ],
+      [
+       "Progestin injection",
+       "Bone density loss, delayed return of fertility"
+      ],
+      [
+       "Intrauterine device",
+       "Not with current pelvic infection or pregnancy"
+      ],
+      [
+       "Barrier methods",
+       "Only condoms also lower STI risk; no oil lubricant with latex"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Sorting a postpartum problem",
+     "steps": [
+      "Check the fundus: firm or boggy, midline or deviated.",
+      "Boggy: massage with the lower uterus supported and call for help.",
+      "Deviated or high: have the client void or catheterize.",
+      "Firm fundus with steady bleeding: suspect a laceration and notify the provider.",
+      "Severe perineal pressure with little bleeding: suspect a hematoma.",
+      "Count or weigh pads and watch pulse, which rises before blood pressure falls."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Teaching that sticks",
+     "steps": [
+      "Treat pain, fear or fatigue first.",
+      "Ask what the client already knows and wants to learn.",
+      "Use the preferred language with a qualified interpreter if needed.",
+      "Teach one or two points at a time in plain words.",
+      "Have the client explain back or demonstrate.",
+      "Correct gaps and document the response."
+     ]
+    }
+   ],
+   "traps": [
+    "Calling ankle swelling or heartburn a danger sign. Watch instead for headache, vision changes, bleeding, leaking fluid and fewer fetal movements.",
+    "Massaging a deviated uterus instead of emptying the bladder first, or catheterizing before massaging a boggy, bleeding one.",
+    "Using the 10-by-10 acceleration rule after 32 weeks. From 32 weeks it is 15 by 15.",
+    "Giving MMR or varicella during pregnancy, or withholding them because the client breastfeeds. Pregnancy is a contraindication; breastfeeding is not.",
+    "Treating acrocyanosis or milia as emergencies, or passing over jaundice in the first 24 hours.",
+    "Reassuring a parent to wait when a 9-month-old cannot sit. Report missed milestones.",
+    "Choosing side-lying or a raised mattress for an infant who spits up. Back and flat is still correct.",
+    "Calling confusion or incontinence normal aging. Look for a cause.",
+    "Teaching a client who is in severe pain or panic. Meet that need first.",
+    "Screening tests are for people without symptoms; bleeding, lumps or hemoptysis need diagnostic follow-up."
+   ]
+  },
+  {
+   "system": "psych",
+   "overview": "This section tests how the nurse talks with people under stress and keeps them safe: therapeutic communication, suicide and violence risk, abuse, substance withdrawal, common mental disorders, cognition, grief and end of life. Safety comes first, then physical needs, then feelings. Learn the warning signs and time lines, and practise picking the reply that reflects and explores over one that reassures, advises or argues.",
+   "focus": {
+    "rn": [
+     "The test plan stresses assessing suicide, violence, abuse, substance withdrawal and acute mental illness, and intervening or escalating.",
+     "Care planning for crisis, depression, dementia and eating disorders, plus milieu and room assignments.",
+     "Priority items: which client is unsafe now, and the first action."
+    ],
+    "lpn": [
+     "The test plan lists collecting psychosocial data, recognizing risk and reporting changes in behavior.",
+     "Use therapeutic communication, de-escalation, reality orientation, validation and reminiscence, and reinforce teaching.",
+     "Know withdrawal and overdose signs, abuse indicators and comfort care at the end of life."
+    ]
+   },
+   "mustKnow": [
+    "Therapeutic replies reflect, clarify, use open questions and silence. Avoid why questions, false reassurance, advice, judging and changing the subject.",
+    "Ask about suicide directly: thoughts, plan, means, intent. A specific lethal plan with access is highest risk. 988 is the Suicide and Crisis Lifeline.",
+    "Suicide warning signs: talk of being a burden, giving things away, sudden calm or cheerfulness, new energy early in treatment, recent loss, prior attempt (strongest predictor).",
+    "One-to-one precautions: within arm's reach at all times, remove cords, belts, sharps and glass, check that medicines are swallowed, check visitor items. No-harm contracts do not replace observation.",
+    "Antidepressants carry a boxed warning for suicidal thinking in children, adolescents and young adults through age 24; monitor closely early and at dose changes.",
+    "Hallucinations: ask what the voices say, especially commands. Do not argue or agree. Delusions: acknowledge the feeling, present reality briefly, meet the need.",
+    "Mania: low stimulation, private room if possible, firm consistent limits, finger foods and fluids, protect sleep and safety.",
+    "Panic: stay, speak in short simple sentences, reduce stimuli. Teach coping only after anxiety falls to mild or moderate.",
+    "Agitation: calm voice, space, clear exit for both, offer choices, set clear limits. Restraint is a last resort under a time-limited provider order, never as needed.",
+    "Alcohol withdrawal: tremor and fast pulse from 6-24 h; seizures often 12-48 h; delirium tremens 48-96 h. Benzodiazepines guided by a scale such as CIWA-Ar; thiamine is given before or with glucose.",
+    "Opioid overdose: pinpoint pupils, slow breathing, low consciousness; ventilate and give naloxone, then monitor for return. Withdrawal: yawning, tearing, aches, diarrhea, gooseflesh, dilated pupils.",
+    "Benzodiazepine or barbiturate withdrawal can cause seizures and death. Stimulant withdrawal causes fatigue, sleep and depression: watch for suicide risk.",
+    "Anorexia: watch heart rate, rhythm, temperature and electrolytes. Refeeding syndrome drops phosphorus, potassium and magnesium, mostly in the first week. Supervise meals and about 1 hour after.",
+    "Bulimia clues: normal or high weight, eroded tooth enamel, swollen parotid glands, scarred knuckles, low potassium.",
+    "Delirium is sudden, fluctuating, inattentive and usually reversible: find the cause. Dementia is gradual and progressive.",
+    "Dementia care: routine, simple one-step directions, validation in advanced stages, safe wandering space, check pain and toileting when behavior changes.",
+    "Nurses are mandated reporters of suspected child abuse; reasonable suspicion is enough. Elder and vulnerable adult reporting follows state law. Interview the possible victim alone.",
+    "Partner violence: screen privately, affirm, safety plan, respect the adult's choice. Leaving is a dangerous time. Hotline 1-800-799-7233.",
+    "Sexual assault: safety and injuries first; no washing before examination; paper bags; chain of custody; consent at each step.",
+    "Crisis usually lasts about 4-6 weeks: assess safety, calm, focus on the present problem, mobilize supports.",
+    "Approaching death: Cheyne-Stokes breathing, mottled cool limbs, more sleep, less intake and urine, noisy secretions. Turn to the side and give mouth care.",
+    "Culture and faith: ask the client, do not assume. Use a qualified interpreter, never a child. A capable adult may refuse treatment."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SADS",
+     "meaning": [
+      "Say the word suicide",
+      "Ask about plan and means",
+      "Do not leave the person alone",
+      "Summon help"
+     ]
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Explore, do not explain away",
+     "meaning": "A good reply opens the topic; a poor one closes it with reassurance, advice or why."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "6, 24, 48",
+     "meaning": "Alcohol withdrawal: tremor from about 6 hours, seizure risk around 24, delirium from about 48."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Overdose pins, withdrawal dilates",
+     "meaning": "Opioids: tiny pupils with overdose, wide pupils in withdrawal."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "AFIA",
+     "meaning": [
+      "Acute onset",
+      "Fluctuating course",
+      "Inattention",
+      "Altered thinking or alertness"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "TEN",
+     "meaning": [
+      "Torso",
+      "Ears",
+      "Neck"
+     ],
+     "note": "Bruising on these areas in a child under 4, or any bruise in an infant of 4 months or younger, raises concern for abuse (TEN-4 rule)."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "DABDA",
+     "meaning": [
+      "Denial",
+      "Anger",
+      "Bargaining",
+      "Depression",
+      "Acceptance"
+     ]
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SAFE",
+     "meaning": [
+      "Space kept",
+      "Acknowledge feelings",
+      "Friendly low voice",
+      "Exit clear"
+     ]
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Air before antidote",
+     "meaning": "In opioid overdose, open the airway and ventilate while naloxone is obtained."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Say this, not that",
+     "headers": [
+      "Situation",
+      "Helpful",
+      "Unhelpful"
+     ],
+     "rows": [
+      [
+       "Fear",
+       "\"Tell me what worries you most.\"",
+       "\"Do not worry, you will be fine.\""
+      ],
+      [
+       "Anger",
+       "\"I can see you are upset.\"",
+       "\"Calm down right now.\""
+      ],
+      [
+       "Voices",
+       "\"What are they saying to you?\"",
+       "\"There are no voices.\""
+      ],
+      [
+       "Grief",
+       "\"I am here with you.\"",
+       "\"At least they are not suffering.\""
+      ],
+      [
+       "Suicide hint",
+       "\"Are you thinking of killing yourself?\"",
+       "\"You have so much to live for.\""
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Defense mechanisms",
+     "headers": [
+      "Mechanism",
+      "What it looks like"
+     ],
+     "rows": [
+      [
+       "Denial",
+       "Refuses to accept a diagnosis"
+      ],
+      [
+       "Displacement",
+       "Yells at a partner after bad news from the provider"
+      ],
+      [
+       "Projection",
+       "Accuses others of one's own feelings"
+      ],
+      [
+       "Rationalization",
+       "Gives a logical excuse for behavior"
+      ],
+      [
+       "Regression",
+       "Adult or child returns to earlier behavior"
+      ],
+      [
+       "Sublimation",
+       "Turns anger into exercise or work"
+      ],
+      [
+       "Reaction formation",
+       "Acts the opposite of the real feeling"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Withdrawal and overdose",
+     "headers": [
+      "Substance",
+      "Overdose",
+      "Withdrawal",
+      "Antidote or treatment"
+     ],
+     "rows": [
+      [
+       "Alcohol",
+       "Stupor, slow breathing",
+       "Tremor, seizures, delirium",
+       "Supportive; benzodiazepines for withdrawal"
+      ],
+      [
+       "Opioids",
+       "Pinpoint pupils, apnea",
+       "Flu-like, dilated pupils",
+       "Naloxone; buprenorphine or methadone"
+      ],
+      [
+       "Benzodiazepines",
+       "Sedation, ataxia",
+       "Anxiety, seizures",
+       "Flumazenil used rarely (seizure risk); taper"
+      ],
+      [
+       "Stimulants",
+       "Hypertension, chest pain, agitation",
+       "Fatigue, low mood",
+       "Supportive care, cooling, safety"
+      ],
+      [
+       "Nicotine",
+       "Nausea, fast pulse",
+       "Irritability, craving",
+       "Replacement therapy, counseling"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Delirium, dementia, depression",
+     "headers": [
+      "Feature",
+      "Delirium",
+      "Dementia",
+      "Depression"
+     ],
+     "rows": [
+      [
+       "Onset",
+       "Hours to days",
+       "Months to years",
+       "Weeks"
+      ],
+      [
+       "Attention",
+       "Poor, fluctuates",
+       "Fairly intact early",
+       "May seem poor from low effort"
+      ],
+      [
+       "Memory answers",
+       "Disorganized",
+       "Covers gaps, tries",
+       "Often says \"I do not know\""
+      ],
+      [
+       "Action",
+       "Find and treat cause",
+       "Routine and safety",
+       "Screen for suicide, treat"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Safety first with any distressed client",
+     "steps": [
+      "Is anyone in immediate danger? Stay and call for help.",
+      "Check airway, breathing and physical causes such as low glucose or hypoxia.",
+      "Ask directly about suicide or harm to others.",
+      "Lower stimulation and use the least restrictive measure.",
+      "Listen, reflect and offer limited choices.",
+      "Report, document facts and arrange follow-up."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Responding to suspected abuse",
+     "steps": [
+      "Treat urgent injuries.",
+      "Interview the client alone in a private place.",
+      "Record exact words and describe injuries objectively.",
+      "Report to the required agency according to law and policy.",
+      "Plan for safety and give resources without confronting the suspected abuser."
+     ]
+    }
+   ],
+   "traps": [
+    "Picking reassurance because it sounds kind. It shuts the client down.",
+    "Avoiding the word suicide. Direct questions do not plant the idea.",
+    "Reading sudden cheerfulness in a depressed client as recovery without assessing risk.",
+    "Arguing with a delusion or agreeing that the voices are real.",
+    "Teaching relaxation or asking for reasons during panic.",
+    "Stopping a compulsive ritual abruptly early in treatment.",
+    "Expecting alcohol withdrawal only on day one. Delirium tremens comes days later, often on a surgical unit.",
+    "Calling sudden confusion in a person with dementia a progression of the disease.",
+    "Waiting for proof before reporting suspected child abuse, or confronting the family first.",
+    "Using a relative or child as interpreter for health information."
+   ]
+  },
+  {
+   "system": "comfort",
+   "overview": "Basic care and comfort covers moving, eating, eliminating, washing, sleeping and easing pain without drugs, plus the devices that help a client do these. The questions reward safe technique: which side the cane goes on, what a healthy stoma looks like, how much ice counts as intake, and which finding means stop. Learn the numbers, then practise choosing the action that protects the airway, skin, joints and dignity.",
+   "focus": {
+    "rn": [
+     "Judgment about complications: recognize what is unsafe in a mobility, feeding or comfort plan and decide the first action.",
+     "Planning and delegating basic care: what assistive staff may do for a stable client and what needs a registered nurse's assessment.",
+     "Evaluating whether care worked: intake and output trends, skin changes, pain relief, sleep and elimination patterns."
+    ],
+    "lpn": [
+     "Hands-on skills: transfers, positioning, range of motion, feeding, enteral tube care, irrigation and ostomy care.",
+     "Reinforcing teaching the client has already received about devices, diets and precautions, and checking that the client does it correctly.",
+     "Collecting data and reporting changes: skin, bowel sounds, urine output, pain scores and tolerance of activity."
+    ]
+   },
+   "mustKnow": [
+    "Cane: hold on the stronger side, handle at hip level, elbow bent about 15 to 30 degrees; move the cane with the weaker leg, then step through with the stronger leg.",
+    "Axillary crutches: top pad 1 to 2 inches (2 to 3 finger widths) below the axilla, elbows bent 20 to 30 degrees, weight on the hands. Tingling hands mean nerve pressure.",
+    "Crutch stairs: up with the unaffected leg first; down with the crutches and affected leg first.",
+    "Walker: advance the walker a short distance, step into it with the weaker leg first, then the stronger leg. Never pull up on the walker to stand; push up from the chair.",
+    "Transfers: chair on the client's stronger side, wheels locked, nonskid footwear, gait belt. Never lift under the arms. A client who cannot bear weight needs a mechanical lift.",
+    "Posterior hip replacement: no flexion past 90 degrees, no crossing the midline, no internal rotation. Raised toilet seat, pillow between legs.",
+    "Below-knee amputation: prone 20 to 30 minutes several times a day, knee kept straight, figure-eight compression wrap, no prolonged elevation on pillows after the first day.",
+    "Traction weights hang free; never lift or add weight without an order. Halo: never pull on the frame, keep the vest wrench at hand for CPR, report loose pins.",
+    "Pressure injuries: stage 1 intact nonblanchable redness; stage 2 partial thickness with pink moist base; stage 3 fat visible; stage 4 muscle, tendon or bone; unstageable if slough or eschar hides the base.",
+    "Immobility care: reposition at least every 2 hours (or per plan), range of motion, deep breathing and spirometer, compression devices, no massage of reddened bony areas or of a swollen calf.",
+    "Dysphagia: upright 90 degrees, small bites, chin tuck as recommended, ordered texture and thickness, check for pocketing, stay upright 30 minutes or more.",
+    "Feeding tubes: x-ray confirms a new blind-placed tube; then check external length, aspirate and symptoms. Head of bed 30 to 45 degrees. Flush before and after each medicine.",
+    "Intake: 1 ounce = 30 mL; ice chips count as half their volume; gelatin, ice cream and soup are fluids. Include IV fluids, flushes and tube feeds.",
+    "Urine output under 30 mL per hour (or under 0.5 mL/kg/h) in an adult needs attention. Bladder irrigation: true urine = total drainage minus irrigant.",
+    "Voiding after catheter removal is expected within about 6 to 8 hours. Try normal position, running water, privacy and warm water before catheterizing; use a bladder scan.",
+    "Enema: left side-lying, warm solution, insert toward the umbilicus. Cramping: lower the bag or clamp. Rigid abdomen, severe pain or bleeding: stop and report.",
+    "Ostomy: stoma pink-red and moist; dusky, black or pale is urgent. Cut the barrier about 1/8 inch larger than the stoma; empty at 1/3 to 1/2 full. Ileostomy means liquid stool and dehydration risk.",
+    "High potassium foods: banana, orange, potato, tomato, spinach, dried fruit, many salt substitutes. Lower: apple, berries, grapes, cabbage, rice.",
+    "Celiac disease: avoid wheat, barley and rye. Rice, corn, potato and plain meat are safe; oats only if certified gluten-free.",
+    "Cold for an acute injury: first 24 to 48 hours, 15 to 20 minutes at a time, cloth barrier. Heat for chronic stiffness; never heat over an acute injury, numb skin or a fentanyl patch.",
+    "Vision loss: announce yourself, offer your elbow and walk slightly ahead, describe the plate as a clock. Hearing loss: face the client, reduce noise, check the hearing aid, rephrase.",
+    "Sleep: same wake time daily, short early naps only, no late caffeine, quiet dark cool room, get up if awake about 20 minutes.",
+    "Postmortem: follow cultural wishes, pillow under the head, close eyes, insert dentures, clean and cover. Leave lines and tubes in for medical examiner cases."
+   ],
+   "mnemonics": [
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "COAL: Cane Opposite Affected Leg",
+     "meaning": "The cane is held in the hand opposite the weak or painful leg."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Up with the good, down with the bad",
+     "meaning": "Stair order for crutches and canes."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Don't bend deep, don't cross, don't turn in",
+     "meaning": "Posterior hip precautions: flexion, adduction and internal rotation."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Red, pink, fat, bone",
+     "meaning": "The key sight for pressure injury stages 1, 2, 3 and 4."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Up, small, chin down, check",
+     "meaning": "Safe feeding with dysphagia: posture, bite size, chin tuck, mouth check."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Ice melts to half",
+     "meaning": "Record ice chips as half their volume."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Cramp? Clamp",
+     "meaning": "Pause enema flow when cramping starts."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "One-eighth keeps skin safe",
+     "meaning": "Ostomy barrier opening is about one-eighth inch larger than the stoma."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Ice is nice for a short while",
+     "meaning": "Cold therapy is early, wrapped and intermittent."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Assistive devices",
+     "headers": [
+      "Device",
+      "Fit",
+      "Gait or use",
+      "Unsafe sign"
+     ],
+     "rows": [
+      [
+       "Cane",
+       "Handle at hip level",
+       "Strong side; moves with weak leg",
+       "Cane on the weak side"
+      ],
+      [
+       "Walker",
+       "Handgrips at wrist level",
+       "Walker, weak leg, strong leg",
+       "Pulling on it to stand"
+      ],
+      [
+       "Crutches",
+       "2 to 3 finger widths below axilla",
+       "Three-point for one non-weight-bearing leg",
+       "Leaning on armpits, tingling"
+      ],
+      [
+       "Gait belt",
+       "Snug at the waist",
+       "Hold from behind and slightly to the weak side",
+       "Lifting by the arms"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Positions and why",
+     "headers": [
+      "Position",
+      "Used for"
+     ],
+     "rows": [
+      [
+       "High Fowler",
+       "Breathing, eating, tube insertion"
+      ],
+      [
+       "Semi-Fowler 30 to 45 degrees",
+       "Tube feeding, aspiration prevention"
+      ],
+      [
+       "Left side-lying (Sims)",
+       "Enema, rectal medicine"
+      ],
+      [
+       "Prone",
+       "Prevent hip flexion contracture after amputation"
+      ],
+      [
+       "30-degree lateral",
+       "Offload sacrum and hip"
+      ],
+      [
+       "Supine with abduction pillow",
+       "After posterior hip replacement"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Therapeutic diets",
+     "headers": [
+      "Diet",
+      "Limit or avoid",
+      "Choose"
+     ],
+     "rows": [
+      [
+       "Low sodium",
+       "Canned soup, cured meat, pickles",
+       "Fresh foods, herbs, lemon"
+      ],
+      [
+       "Low potassium",
+       "Banana, orange, potato, tomato",
+       "Apple, berries, grapes"
+      ],
+      [
+       "Gluten-free",
+       "Wheat, barley, rye",
+       "Rice, corn, potato"
+      ],
+      [
+       "Clear liquid",
+       "Milk, pulp, solids",
+       "Broth, gelatin, apple juice"
+      ],
+      [
+       "High fiber",
+       "Refined grains",
+       "Bran, legumes, fruit with skin, plus fluids"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Who can do what",
+     "headers": [
+      "Task",
+      "Assistive staff",
+      "Practical nurse",
+      "Registered nurse"
+     ],
+     "rows": [
+      [
+       "Bathing, linen, ambulating a stable client",
+       "Yes",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Routine intake and output",
+       "Records",
+       "Records and reports",
+       "Evaluates trend"
+      ],
+      [
+       "Tube feeding through an established tube",
+       "No",
+       "Yes, per policy",
+       "Yes"
+      ],
+      [
+       "First assessment and care plan",
+       "No",
+       "Contributes data",
+       "Yes"
+      ],
+      [
+       "Teaching",
+       "No",
+       "Reinforces",
+       "Initial teaching"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Client cannot void after catheter removal",
+     "steps": [
+      "Ask about urge and discomfort and check the time since removal.",
+      "Scan the bladder to measure the volume held.",
+      "Help into a normal voiding position with privacy.",
+      "Add running water or warm water over the perineum.",
+      "Recheck; report pain, distention, large volume or continued inability.",
+      "Catheterize only with an order or protocol."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "New redness over a bony area",
+     "steps": [
+      "Relieve pressure on the area at once.",
+      "Check whether the redness blanches and feel for warmth or firmness.",
+      "Do not massage it.",
+      "Clean and dry the skin and apply barrier if moist.",
+      "Reposition on a set schedule and use a support surface.",
+      "Document, report and review nutrition."
+     ]
+    }
+   ],
+   "traps": [
+    "Putting the cane in the hand on the weak side. It goes on the strong side.",
+    "Counting ice chips at full volume, or forgetting gelatin and flushes in intake.",
+    "Recording total drainage as urine during bladder irrigation without subtracting the irrigant.",
+    "Massaging a reddened heel or a sore, swollen calf. Both can cause harm.",
+    "Confirming feeding tube position by injecting air and listening. It is unreliable.",
+    "Propping an amputated limb on pillows for comfort, which leads to contracture.",
+    "Choosing a catheter first for a client who cannot void but is not distressed.",
+    "Restricting fluids to treat incontinence; concentrated urine irritates the bladder.",
+    "Cutting the ostomy opening wide for comfort, leaving skin exposed to stool.",
+    "Letting assistive staff feed a client with a new swallowing problem."
+   ]
+  },
+  {
+   "system": "pharm",
+   "overview": "This subject is giving drugs safely: check before you give, calculate correctly, watch for harm and act first on the dangerous sign. It covers side effects and interactions, high-alert drugs, pain control, IV sites, blood, central lines and parenteral nutrition. Practise calculations until the setup is automatic, learn the antidotes, and for every drug ask what you assess before giving it and what would make you hold it.",
+   "focus": {
+    "rn": [
+     "Clinical judgment in high-risk care: blood transfusion, titrated infusions, parenteral nutrition, central lines and the first action in a reaction.",
+     "Evaluating appropriateness of orders: allergies, laboratory values, interactions and dose range before giving, and response afterward.",
+     "Pain management across routes, including patient-controlled and epidural analgesia, with sedation and respiratory monitoring."
+    ],
+    "lpn": [
+     "Safe administration by oral, tube, subcutaneous, intramuscular, topical and piggyback routes, with the rights of medication administration.",
+     "Monitoring and reporting: transfusions already running, IV sites and rates, adverse effects and laboratory values. State rules on IV tasks vary.",
+     "Calculations, controlled substance counts, medication lists and reinforcing teaching on effects and when to call."
+    ]
+   },
+   "mustKnow": [
+    "Check the right client (two identifiers), drug, dose, route, time, reason and documentation. Check allergies every time. Never leave medicine at the bedside unless ordered.",
+    "Anaphylaxis: stop the drug, call for help, support airway, give IM epinephrine in the outer thigh first; antihistamines and steroids are add-ons.",
+    "Digoxin: count the apical pulse 1 full minute; usually hold under 60 in adults. Toxicity: nausea, anorexia, vision changes, dysrhythmia; low potassium raises risk.",
+    "Warfarin: INR target usually 2 to 3 for atrial fibrillation or clot; antidote vitamin K. Heparin: aPTT or anti-Xa; antidote protamine. Watch platelets for heparin-induced thrombocytopenia.",
+    "Enoxaparin: subcutaneous abdomen, keep the air bubble in the prefilled syringe, do not aspirate or rub.",
+    "Potassium chloride IV is never pushed or given IM. Dilute, use a pump, usually no faster than 10 mEq/h peripherally, and confirm urine output first.",
+    "Insulin: rapid lispro or aspart onset about 15 minutes; regular 30 to 60 minutes; NPH peaks about 4 to 12 hours; glargine has no marked peak and is not mixed. Draw regular before NPH.",
+    "Hypoglycemia under 70 mg/dL and able to swallow: 15 to 20 g fast carbohydrate, recheck in 15 minutes, repeat. Unable to swallow: glucagon or IV dextrose.",
+    "Opioid oversedation: stimulate, oxygen and airway, naloxone, then keep monitoring because naloxone can wear off first. Constipation does not fade with tolerance.",
+    "PCA: only the client presses the button. Epidural: new leg weakness or numbness, or back pain with fever, is urgent.",
+    "Acetaminophen: adult maximum 4 g a day from all products, lower with liver disease or heavy alcohol use. Antidote acetylcysteine.",
+    "Nitrates are contraindicated after sildenafil or vardenafil within 24 hours and tadalafil within 48 hours, and with hypotension.",
+    "ACE inhibitors: cough, high potassium, angioedema (emergency), contraindicated in pregnancy. Beta-blockers: check pulse and pressure; do not stop abruptly.",
+    "Lithium about 0.6 to 1.2 mEq/L; NSAIDs, thiazides, low sodium and dehydration raise it. MAOIs: no aged, cured or fermented foods.",
+    "Do not crush extended-release or enteric-coated forms. Levothyroxine on an empty stomach, 4 hours from calcium and iron. Metronidazole: report numbness or tingling; labeling says no alcohol during and 3 days after.",
+    "Infiltration: cool, pale, swollen. Phlebitis: warm, red, tender cord. Stop, remove and restart elsewhere. Vesicant leaks may need an antidote (phentolamine for vasopressors).",
+    "Transfusion: two-person bedside check, baseline vital signs, filtered tubing with 0.9% saline only, stay 15 minutes, finish each unit within 4 hours.",
+    "Transfusion reaction: stop, run saline through new tubing, stay, call provider and blood bank, check vital signs and urine, return the bag.",
+    "Central line air embolism: clamp, left side with head low, 100% oxygen, call for help. Scrub the hub before every access; flush with a 10 mL or larger syringe.",
+    "Parenteral nutrition: central line for concentrated solutions, pump and filter, tubing changed every 24 hours, glucose checks. If the bag runs out, hang 10% dextrose per protocol.",
+    "Magnesium sulfate toxicity: lost reflexes, slow breathing, drowsiness, low urine output; antidote calcium gluconate.",
+    "Calculations: dose/on hand x volume; mL/h = mL divided by hours; gtt/min = mL x drop factor divided by minutes; 1 kg = 2.2 lb; 1 g = 1,000 mg; 1 mg = 1,000 mcg."
+   ],
+   "mnemonics": [
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Want over have",
+     "meaning": "Dose wanted divided by dose on hand, times the volume it comes in."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "RN: Regular then NPH",
+     "meaning": "Draw clear regular insulin before cloudy NPH."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Rule of 15",
+     "meaning": "15 grams of fast sugar, wait 15 minutes, recheck glucose."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "War with K, hep with protamine",
+     "meaning": "Warfarin is reversed by vitamin K, heparin by protamine."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Stop, switch, call, save",
+     "meaning": "Transfusion reaction: stop blood, switch to saline on new tubing, notify, save the bag."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Cold leak, hot vein",
+     "meaning": "Infiltration feels cool and puffy; phlebitis feels warm and tender."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Left and low",
+     "meaning": "Position for suspected air embolism: left side, head down."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "No knee jerk, no more mag",
+     "meaning": "Absent deep tendon reflexes mean stop magnesium."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "PCA: the P is for patient",
+     "meaning": "No one else presses the button."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Antidotes and reversal",
+     "headers": [
+      "Drug",
+      "Antidote or reversal"
+     ],
+     "rows": [
+      [
+       "Opioids",
+       "Naloxone"
+      ],
+      [
+       "Benzodiazepines",
+       "Flumazenil (seizure risk)"
+      ],
+      [
+       "Acetaminophen",
+       "Acetylcysteine"
+      ],
+      [
+       "Heparin",
+       "Protamine sulfate"
+      ],
+      [
+       "Warfarin",
+       "Vitamin K; clotting factor concentrate if urgent"
+      ],
+      [
+       "Dabigatran",
+       "Idarucizumab"
+      ],
+      [
+       "Digoxin",
+       "Digoxin immune Fab"
+      ],
+      [
+       "Magnesium sulfate",
+       "Calcium gluconate"
+      ],
+      [
+       "Vasopressor leak",
+       "Phentolamine"
+      ],
+      [
+       "Severe hypoglycemia",
+       "Glucagon or IV dextrose"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Check before giving",
+     "headers": [
+      "Drug",
+      "Check",
+      "Hold or report if"
+     ],
+     "rows": [
+      [
+       "Digoxin",
+       "Apical pulse, potassium, level",
+       "Pulse under 60, toxicity signs"
+      ],
+      [
+       "Beta-blocker",
+       "Pulse, blood pressure",
+       "Below ordered limits, wheeze"
+      ],
+      [
+       "ACE inhibitor",
+       "Pressure, potassium, creatinine",
+       "Swelling, high potassium, pregnancy"
+      ],
+      [
+       "Loop diuretic",
+       "Potassium, pressure, weight",
+       "Low potassium, dizziness"
+      ],
+      [
+       "Opioid",
+       "Sedation, respirations",
+       "Hard to rouse, slow breathing"
+      ],
+      [
+       "Insulin",
+       "Glucose, meal timing",
+       "Low glucose, no food"
+      ],
+      [
+       "Anticoagulant",
+       "INR or aPTT, platelets, bleeding",
+       "Bleeding, out of range"
+      ],
+      [
+       "Aminoglycoside",
+       "Creatinine, levels, hearing",
+       "Ringing ears, rising creatinine"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Transfusion reactions",
+     "headers": [
+      "Reaction",
+      "Clues",
+      "Extra action"
+     ],
+     "rows": [
+      [
+       "Acute hemolytic",
+       "Fever, back pain, dark urine, low pressure",
+       "Fluids, watch kidneys"
+      ],
+      [
+       "Febrile nonhemolytic",
+       "Fever, chills, otherwise stable",
+       "Stop and rule out hemolysis; antipyretic"
+      ],
+      [
+       "Allergic",
+       "Hives, itching; wheeze if severe",
+       "Antihistamine; epinephrine if anaphylaxis"
+      ],
+      [
+       "Circulatory overload",
+       "Dyspnea, high pressure, neck veins",
+       "Sit up, oxygen, diuretic"
+      ],
+      [
+       "Acute lung injury",
+       "Hypoxemia, lung edema, often low pressure",
+       "Airway and ventilatory support"
+      ],
+      [
+       "Bacterial",
+       "High fever, rigors, shock",
+       "Cultures and antibiotics"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Insulin timing (approximate)",
+     "headers": [
+      "Type",
+      "Onset",
+      "Peak",
+      "Duration"
+     ],
+     "rows": [
+      [
+       "Rapid (lispro, aspart)",
+       "15 minutes",
+       "1 to 2 hours",
+       "3 to 5 hours"
+      ],
+      [
+       "Short (regular)",
+       "30 to 60 minutes",
+       "2 to 4 hours",
+       "5 to 8 hours"
+      ],
+      [
+       "Intermediate (NPH)",
+       "1 to 2 hours",
+       "4 to 12 hours",
+       "14 to 24 hours"
+      ],
+      [
+       "Long (glargine)",
+       "1 to 2 hours",
+       "No marked peak",
+       "About 24 hours"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected reaction to any infusion",
+     "steps": [
+      "Stop the drug or blood at once.",
+      "Check airway, breathing and blood pressure and call for help.",
+      "Keep venous access with saline through new tubing.",
+      "Give ordered or protocol rescue drugs, epinephrine first for anaphylaxis.",
+      "Notify the provider (and blood bank for blood).",
+      "Monitor, document and record the reaction or allergy."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Solving a dose or rate problem",
+     "steps": [
+      "Write what is ordered and what is on hand.",
+      "Convert units first: lb to kg, g to mg, mg to mcg, minutes to hours.",
+      "Set up dose over concentration, or volume over time.",
+      "Calculate, then round only at the end as instructed.",
+      "Ask whether the answer is sensible for this client and device.",
+      "Have a second nurse check high-alert drugs."
+     ]
+    }
+   ],
+   "traps": [
+    "Rechecking or documenting while a reaction is still running. Stop the drug or blood first.",
+    "Using dextrose to prime or follow blood. Only normal saline.",
+    "Calculating with pounds instead of kilograms, or giving the daily total as one dose.",
+    "Letting family press the patient-controlled analgesia button.",
+    "Treating naloxone as a cure; sedation can return after it wears off.",
+    "Expelling the bubble from a prefilled enoxaparin syringe or rubbing the site.",
+    "Crushing controlled-release tablets to give by tube.",
+    "Catching up a late parenteral nutrition or IV fluid by speeding it up without an order.",
+    "Using protamine for warfarin or vitamin K for heparin.",
+    "Ignoring herbal and over-the-counter products during medication reconciliation."
+   ]
+  },
+  {
+   "system": "risk",
+   "overview": "The outline lists changes in vital signs, diagnostic tests, laboratory values, risk for body system problems, complications of tests, procedures and surgery, focused assessment and therapeutic procedures. Study it as one habit: know the normal value, know what each procedure can injure, compare now with baseline, and act on the trend. For every procedure learn what to check before, what position to use, and the one finding that cannot wait.",
+   "focus": {
+    "rn": [
+     "Judging trends: several readings moving the wrong way matter more than one value, and you decide who to call and how fast.",
+     "Care before, during and after procedures, including moderate sedation monitoring and discharge or home care teaching.",
+     "Interpreting maternal and fetal tests, neurologic checks and circulation checks, then choosing the first nursing action."
+    ],
+    "lpn": [
+     "Collecting data and specimens, point-of-care tests, ECG recording, catheters, nasogastric tubes and compression devices done safely.",
+     "Comparing findings with baseline and reporting changes promptly to the registered nurse or provider.",
+     "Reinforcing teaching about tests, procedures and self-care that has already been started."
+    ]
+   },
+   "mustKnow": [
+    "Adult ranges: sodium 135-145 mEq/L, potassium 3.5-5.0 mEq/L, total calcium 8.6-10.2 mg/dL, magnesium about 1.7-2.2 mg/dL. Laboratories differ slightly.",
+    "Hemoglobin about 12-16 g/dL in women and 13.5-17.5 g/dL in men; white cells 4,500-11,000/mm3; platelets 150,000-400,000/mm3.",
+    "Creatinine about 0.6-1.3 mg/dL; BUN about 8-20 mg/dL; fasting glucose 70-99 mg/dL; INR about 1 without anticoagulant and usually 2-3 on warfarin.",
+    "After arterial catheterization check site, pulses, color, warmth and sensation; keep the limb straight. Lost pulse or cold pale foot: report at once.",
+    "Back or flank pain with falling blood pressure and rising pulse after femoral access suggests retroperitoneal bleeding, even if the groin is soft.",
+    "Before IV iodinated contrast check creatinine or eGFR, prior contrast reaction, hydration and metformin use.",
+    "Before MRI screen for pacemaker, cochlear implant, aneurysm clip, metal fragments (especially in the eye) and patches with metal backing.",
+    "After endoscopy or bronchoscopy keep NPO until the gag reflex returns. Severe pain, fever or bleeding suggests perforation or injury.",
+    "Thoracentesis: sit leaning over a table. Afterward new dyspnea, quiet breath sounds on that side or falling saturation suggests pneumothorax.",
+    "Liver biopsy: check INR and platelets first; afterward lie on the right side. Paracentesis: void first, then watch blood pressure and weigh.",
+    "Lumbar puncture: side-lying curled or sitting bent forward. Report signs of raised intracranial pressure before the puncture is done.",
+    "Moderate sedation: end-tidal CO2 (normal 35-45 mm Hg) rises before saturation falls. Open the airway first.",
+    "After thyroidectomy watch the airway and calcium: tingling, Trousseau and Chvostek signs; keep calcium gluconate available.",
+    "Unilateral calf swelling, warmth and pain: keep the limb quiet, do not massage or compress it, and report. Sudden dyspnea suggests embolism.",
+    "Compartment syndrome: pain out of proportion and pain with passive stretch come first. Lost pulses are late. Keep the limb at heart level.",
+    "Head injury: a drop of 2 or more Glasgow Coma Scale points is urgent. Level of consciousness changes before pupils and vital signs.",
+    "A new blindly placed feeding tube needs radiograph confirmation before first use; afterward check external length and aspirate, head up 30-45 degrees.",
+    "Expect voiding within about 6-8 hours after surgery; use a bladder scanner before catheterizing.",
+    "Blood cultures (two sets, two sites) are drawn before the first antibiotic, without delaying treatment in sepsis.",
+    "Reactive nonstress test from 32 weeks: 2 accelerations of 15/min for 15 seconds within 20 minutes. Fetal heart rate baseline 110-160/min.",
+    "Late decelerations: stop oxytocin, turn to the side, give an IV fluid bolus as ordered, treat hypotension and notify the provider.",
+    "Severe thrombocytopenia: soft toothbrush, electric razor, no IM injections, rectal temperatures or NSAIDs; report headache or confusion.",
+    "24-hour urine: discard the first void, save everything after, include the final void at exactly 24 hours; restart if any is lost."
+   ],
+   "mnemonics": [
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Pale, cold, pulseless: phone now",
+     "meaning": "After arterial access, a changed foot goes to the proceduralist immediately."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "KRAM",
+     "meaning": [
+      "Kidney function",
+      "Reaction to contrast before",
+      "Adequate hydration",
+      "Metformin review"
+     ],
+     "note": "Checks before IV iodinated contrast."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "No gag, no sip",
+     "meaning": "Nothing by mouth after a numbed throat until the reflex returns."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Stretch hurts, call first",
+     "meaning": "Pain on passive movement of fingers or toes signals compartment syndrome."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "No film, no feed",
+     "meaning": "A new blind feeding tube is not used before radiograph confirmation."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "VEAL CHOP",
+     "meaning": [
+      "Variable deceleration",
+      "Early deceleration",
+      "Acceleration",
+      "Late deceleration",
+      "Cord compression",
+      "Head compression",
+      "Okay",
+      "Placental insufficiency"
+     ],
+     "note": "Read the two words side by side."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "15 x 15 x 2 in 20",
+     "meaning": "Reactive nonstress test: 15 beats, 15 seconds, twice, in 20 minutes."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Biopsy the right, lie on the right",
+     "meaning": "Body weight compresses the liver after biopsy."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SOFT",
+     "meaning": [
+      "Soft toothbrush",
+      "Only electric razor",
+      "Firm pressure on punctures",
+      "Tell about headache or confusion"
+     ],
+     "note": "Bleeding precautions."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Procedures: before, after and the red flag",
+     "headers": [
+      "Procedure",
+      "Before",
+      "After",
+      "Report at once"
+     ],
+     "rows": [
+      [
+       "Cardiac catheterization",
+       "Allergy, kidney function, mark pulses",
+       "Flat or limb straight, frequent pulse and site checks",
+       "Lost pulse, hematoma, back pain, chest pain, dysrhythmia"
+      ],
+      [
+       "Upper endoscopy or bronchoscopy",
+       "NPO, consent, remove dentures",
+       "NPO until gag returns",
+       "Severe pain, fever, stridor, bleeding"
+      ],
+      [
+       "Thoracentesis",
+       "Sit leaning forward, do not cough",
+       "Check breath sounds and saturation",
+       "Dyspnea, quiet side, tracheal shift"
+      ],
+      [
+       "Paracentesis",
+       "Void, weight, girth",
+       "Vital signs, site, weight",
+       "Low pressure, fever, pain"
+      ],
+      [
+       "Liver biopsy",
+       "INR and platelets",
+       "Right side-lying",
+       "Low pressure, shoulder or abdominal pain"
+      ],
+      [
+       "Lumbar puncture",
+       "Check for raised pressure signs",
+       "Lie flat if ordered, fluids",
+       "Severe headache, leg numbness, drainage"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Neurovascular check of a limb",
+     "headers": [
+      "Check",
+      "Early concern",
+      "Late concern"
+     ],
+     "rows": [
+      [
+       "Pain",
+       "Rising, worse on stretch",
+       "Sudden loss of pain with numbness"
+      ],
+      [
+       "Sensation",
+       "Tingling",
+       "No sensation"
+      ],
+      [
+       "Movement",
+       "Weak",
+       "Paralysis"
+      ],
+      [
+       "Color and warmth",
+       "Pale or dusky, cooler",
+       "Mottled, cold"
+      ],
+      [
+       "Pulse",
+       "Weaker than before",
+       "Absent"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Fetal heart rate patterns",
+     "headers": [
+      "Pattern",
+      "Shape and timing",
+      "Usual cause",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Early",
+       "Mirrors the contraction",
+       "Head compression",
+       "Continue to watch"
+      ],
+      [
+       "Variable",
+       "Abrupt, V or W shaped",
+       "Cord compression",
+       "Reposition; amnioinfusion if ordered"
+      ],
+      [
+       "Late",
+       "Gradual, after the peak",
+       "Placental insufficiency",
+       "Stop oxytocin, side, fluids, report"
+      ],
+      [
+       "Acceleration",
+       "Rise of 15 for 15 seconds",
+       "Healthy response",
+       "Reassuring"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "A result or vital sign looks wrong",
+     "steps": [
+      "Look at the client first: airway, breathing, circulation and level of consciousness.",
+      "Compare with the baseline and the trend; repeat a doubtful reading if the client is stable.",
+      "Act within nursing scope at once: position, oxygen as ordered, stop an offending infusion.",
+      "Call the rapid response team if the client is unstable.",
+      "Report to the provider with situation, background, assessment and recommendation.",
+      "Carry out prescriptions, reassess and document the response."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Before the client leaves for surgery",
+     "steps": [
+      "Confirm identity and a signed consent; the surgeon answers questions about the procedure.",
+      "Verify NPO status, allergies and medicines, especially anticoagulants and diabetes drugs.",
+      "Report abnormal laboratory results, fever, or possible pregnancy.",
+      "Record vital signs as the baseline.",
+      "Have the client void and remove dentures, jewelry and prostheses as policy says.",
+      "Join the site marking and time-out checks."
+     ]
+    }
+   ],
+   "traps": [
+    "A normal oxygen saturation on supplemental oxygen does not prove the sedated client is breathing enough; look at CO2 and the airway.",
+    "A soft, dry groin does not rule out bleeding after femoral access; back pain and shock trends do.",
+    "Do not elevate a limb with poor arterial flow or suspected compartment syndrome above the heart.",
+    "An air bolus heard over the stomach does not confirm feeding tube placement.",
+    "Shellfish allergy alone is not the key contrast history; a previous contrast reaction is.",
+    "Dribbling small amounts after surgery may be overflow from a full bladder, not recovery.",
+    "A low fever on day 1 is common after surgery. With basal crackles and shallow breaths, treat pain and expand the lungs, and keep watching for infection.",
+    "Never push back or reuse a contaminated urinary catheter; take a new sterile one.",
+    "In bladder irrigation, subtract the irrigant from total drainage to find true urine output.",
+    "Sleepiness after a head injury is a finding to assess, not a reason to let the client rest undisturbed."
+   ]
+  },
+  {
+   "system": "adapt",
+   "overview": "The outline lists alterations in body systems, fluid and electrolyte imbalances, hemodynamics, illness management, medical emergencies, pathophysiology and unexpected responses to therapy. Expect acutely ill adults, children and maternity clients. Know what is happening in the body, which finding is dangerous, and the first nursing action. Work airway, breathing, circulation, then act on the cause and check that the action worked.",
+   "focus": {
+    "rn": [
+     "Choosing the first action in emergencies and unstable situations, including which of several prescriptions to carry out first.",
+     "Titrating care for fluids, electrolytes, hemodynamics, ventilators, pacing and dialysis, then evaluating the response.",
+     "Recognizing complications early from trends and calling for help before the client deteriorates."
+    ],
+    "lpn": [
+     "Recognizing and reporting changes, including basic monitor abnormalities, and starting emergency measures such as CPR.",
+     "Care of tracheostomies, ventilators, drains, ostomies, wounds and dialysis clients within the practice setting's rules.",
+     "Reinforcing teaching on chronic illness self-care and reporting findings that show the plan is not working."
+    ]
+   },
+   "mustKnow": [
+    "High potassium above 5.0 mEq/L: peaked T waves, then wide QRS. With ECG changes give calcium first, then insulin with dextrose or albuterol, then remove potassium.",
+    "Low potassium below 3.5 mEq/L: weakness, ileus, flat T and U waves. IV potassium is diluted, on a pump, never pushed; check urine output.",
+    "Sodium below 135: confusion and seizures. SIADH: fluid restriction, seizure precautions, daily weight. Correct slowly.",
+    "Diabetes insipidus: very high dilute urine output, specific gravity below 1.005, rising sodium; replace fluid and expect desmopressin.",
+    "1 kg of weight change equals about 1 liter of fluid. Daily weight is the best fluid measure in every age group.",
+    "Heart failure: report a gain of 2-3 lb overnight or 5 lb in a week, new cough or needing more pillows.",
+    "Fluid overload: slow the infusion, sit the client up with legs down, give oxygen, call, expect a diuretic.",
+    "DKA: isotonic fluid first, then regular insulin infusion once potassium is adequate (delay it if below 3.5 mEq/L, 2024 consensus), add dextrose near 250 mg/dL.",
+    "Hypoglycemia below 70 mg/dL: awake, 15 g fast carbohydrate and recheck in 15 minutes; unresponsive, glucagon or IV dextrose, nothing by mouth.",
+    "COPD with CO2 retention: oxygen to 88-92% (GOLD). A quiet chest in asthma with exhaustion means respiratory failure.",
+    "Tension pneumothorax: dyspnea, one-sided absent sounds, hypotension, distended neck veins; decompression before imaging.",
+    "Chest tube out of the client: occlusive dressing taped on three sides. Tube off the drain unit: end in sterile water, then reconnect.",
+    "Autonomic dysreflexia (T6 or above): sit up, loosen clothing, then bladder, bowel and skin.",
+    "Raised intracranial pressure: head about 30 degrees, neck midline, no straining or clustered care, treat fever. Bradycardia with widened pulse pressure is late.",
+    "Anaphylaxis: stop the trigger, intramuscular epinephrine into the outer thigh first; adult 0.3-0.5 mg of 1 mg/mL.",
+    "CPR (AHA 2025): rate 100-120; adult depth 2-2.4 in; child about 2 in; infant about 1.5 in with 2 encircling thumbs or 1 heel. Adult 30:2; two-rescuer pediatric 15:2.",
+    "Choking (AHA 2025): conscious adult or child, 5 back blows then 5 abdominal thrusts; infant, 5 back blows then 5 chest thrusts; unresponsive, start CPR.",
+    "Ventricular fibrillation and pulseless ventricular tachycardia are shocked without delay; asystole and PEA are not.",
+    "Stroke: record time last known well, check glucose, CT quickly, NPO until swallow screen. Thrombolysis window is generally 4.5 hours; BP below 185/110 before and below 180/105 for 24 hours after (AHA/ASA 2026).",
+    "Sepsis: lactate, cultures, prompt antibiotic, fluids, vasopressor for an initial mean pressure of 65 mm Hg, or 60-65 from age 65 (Surviving Sepsis Campaign 2026). Confusion may be the first sign in older adults.",
+    "Magnesium toxicity: absent reflexes, respirations under 12, urine under 30 mL/hr; stop the infusion, give calcium gluconate.",
+    "Postpartum hemorrhage: massage a boggy fundus first. Prolapsed cord: hold the presenting part off the cord until birth.",
+    "Peritoneal dialysis: cloudy effluent means peritonitis. AV fistula: feel the thrill, no cuffs, needles or IVs in that arm."
+   ],
+   "mnemonics": [
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Protect, shift, remove",
+     "meaning": "Order for dangerous high potassium: calcium, then shift into cells, then get it out of the body."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "SIADH holds water, DI loses it",
+     "meaning": "SIADH gives low sodium and little urine; diabetes insipidus gives high sodium and huge urine volumes."
+    },
+    {
+     "type": "phrase",
+     "source": "original",
+     "text": "Fill the tank before turning on insulin",
+     "meaning": "In DKA fluids come first and potassium is checked before insulin."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "High = hindrance, Low = loose",
+     "meaning": "Ventilator high-pressure alarms mean obstruction; low-pressure alarms mean a leak or disconnection."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "HEAD",
+     "meaning": [
+      "Head up 30 degrees",
+      "Even, midline neck",
+      "Avoid straining",
+      "Damp down fever"
+     ],
+     "note": "Raised intracranial pressure."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "5 and 5",
+     "meaning": "Severe choking: five back blows, then five thrusts, repeated."
+    },
+    {
+     "type": "acronym",
+     "source": "original",
+     "text": "SAFE",
+     "meaning": [
+      "Side position",
+      "Area cleared",
+      "Follow the clock",
+      "Empty mouth, nothing inserted"
+     ],
+     "note": "Seizure care."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "TTTT",
+     "meaning": [
+      "Tone",
+      "Trauma",
+      "Tissue",
+      "Thrombin"
+     ],
+     "note": "Causes of postpartum hemorrhage; tone is the most common."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "BE-FAST",
+     "meaning": [
+      "Balance loss",
+      "Eyes, vision loss",
+      "Face droop",
+      "Arm weakness",
+      "Speech trouble",
+      "Time to call"
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Electrolyte imbalances",
+     "headers": [
+      "Imbalance",
+      "Key signs",
+      "Main nursing action"
+     ],
+     "rows": [
+      [
+       "Potassium high",
+       "Peaked T, weakness, bradycardia",
+       "Monitor, stop potassium, calcium then insulin and dextrose as ordered"
+      ],
+      [
+       "Potassium low",
+       "Cramps, ileus, U waves",
+       "Monitor, replace by mouth or pump"
+      ],
+      [
+       "Sodium high",
+       "Thirst, dry mouth, agitation",
+       "Replace free water slowly"
+      ],
+      [
+       "Sodium low",
+       "Headache, confusion, seizure",
+       "Seizure precautions, restrict water if overloaded"
+      ],
+      [
+       "Calcium low",
+       "Tingling, Trousseau, Chvostek",
+       "Airway watch, calcium"
+      ],
+      [
+       "Calcium high",
+       "Constipation, weakness, stones",
+       "Fluids, mobilize"
+      ],
+      [
+       "Magnesium high",
+       "Lost reflexes, slow breathing",
+       "Stop magnesium, calcium gluconate"
+      ],
+      [
+       "Magnesium low",
+       "Tremor, hyperreflexia, torsades",
+       "Replace and monitor rhythm"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Types of shock",
+     "headers": [
+      "Type",
+      "Clues",
+      "First priorities"
+     ],
+     "rows": [
+      [
+       "Hypovolemic",
+       "Flat neck veins, cool skin, fast pulse",
+       "Stop the loss, give fluid or blood"
+      ],
+      [
+       "Cardiogenic",
+       "Crackles, distended neck veins",
+       "Oxygen, drugs that support the heart, careful fluid"
+      ],
+      [
+       "Septic",
+       "Fever or low temperature, confusion, early warm skin",
+       "Cultures, antibiotic, fluid, vasopressor"
+      ],
+      [
+       "Anaphylactic",
+       "Hives, wheeze, swelling",
+       "IM epinephrine, airway, fluid"
+      ],
+      [
+       "Neurogenic",
+       "Low pressure with slow pulse, warm skin",
+       "Spine protection, fluid, vasopressor"
+      ],
+      [
+       "Obstructive",
+       "Distended neck veins (tension, tamponade)",
+       "Relieve the obstruction"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Monitor rhythms to know",
+     "headers": [
+      "Rhythm",
+      "Look",
+      "First move"
+     ],
+     "rows": [
+      [
+       "Sinus bradycardia",
+       "Normal shape, under 60",
+       "Check symptoms; atropine if unstable"
+      ],
+      [
+       "Atrial fibrillation",
+       "Irregularly irregular, no P waves",
+       "Check rate and stability; anticoagulation risk"
+      ],
+      [
+       "PVCs",
+       "Early wide beat",
+       "Check potassium, magnesium, oxygen"
+      ],
+      [
+       "Ventricular tachycardia",
+       "Fast, wide, regular",
+       "Check pulse; no pulse means shock"
+      ],
+      [
+       "Ventricular fibrillation",
+       "Chaotic, no QRS",
+       "CPR and defibrillate"
+      ],
+      [
+       "Asystole",
+       "Flat line",
+       "Check leads; CPR and epinephrine"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Unresponsive client",
+     "steps": [
+      "Check the scene is safe, tap and shout, and call for the resuscitation team and defibrillator.",
+      "Check breathing and pulse together for no more than 10 seconds.",
+      "No pulse: start compressions at 100-120 per minute, allowing full recoil.",
+      "Attach the defibrillator as soon as it arrives and shock a shockable rhythm.",
+      "Resume compressions at once and keep pauses short.",
+      "Pulse present but not breathing: give rescue breaths, 1 every 6 seconds for adults and 2-3 seconds for infants and children."
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Sudden breathing trouble",
+     "steps": [
+      "Sit the client up and look at chest movement, color and saturation.",
+      "Check the airway and clear or suction it if blocked.",
+      "Apply oxygen and stop any infusion that may be causing overload or allergy.",
+      "Listen: wheeze, crackles or absent sounds point to the cause.",
+      "Call the rapid response team for silent chest, stridor, falling saturation or low pressure.",
+      "Carry out prescriptions and reassess."
+     ]
+    }
+   ],
+   "traps": [
+    "Calcium protects the heart in high potassium but does not lower the level.",
+    "Never give insulin in DKA before knowing the potassium.",
+    "Do not withhold oxygen from a hypoxemic client with COPD; titrate it.",
+    "Wheezing that stops in a tiring asthmatic is deterioration, not improvement.",
+    "Do not restrain a seizing client or put anything in the mouth.",
+    "A pacing spike is not a heartbeat: check for a QRS after it and feel the pulse.",
+    "Do not push eviscerated bowel back; cover it with moist sterile dressings.",
+    "In autonomic dysreflexia sit the client up before hunting for the trigger; never lay them flat.",
+    "Do not use two-finger infant compressions; the 2025 guidance uses encircling thumbs or one heel.",
+    "Lab confirmation never delays treatment of obvious toxicity or severe hypoglycemia."
+   ]
+  }
+ ]
+}

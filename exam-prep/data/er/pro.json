@@ -1,0 +1,1077 @@
+[
+ {
+  "id": "er-pro-001",
+  "step": "er",
+  "system": "pro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "ESI high-risk chest pain",
+  "difficulty": 1,
+  "tags": [
+   "triage",
+   "esi",
+   "chest-pain"
+  ],
+  "stem": "A 54-year-old man walks to triage with 30 minutes of chest pressure and sweating. He is alert and speaking in full sentences. Heart rate is 96/min, blood pressure 138/84 mm Hg and saturation 97%.",
+  "lead": "Which Emergency Severity Index level and action are correct?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Level 3, because his vital signs are within an acceptable range for an adult"
+   },
+   {
+    "id": "B",
+    "text": "Level 1, because every patient with chest pain needs lifesaving intervention now"
+   },
+   {
+    "id": "C",
+    "text": "Level 4, because he walked in and needs only one test before a disposition"
+   },
+   {
+    "id": "D",
+    "text": "Level 2, with an immediate ECG and placement in a care area"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "A stable patient with a high-risk presentation such as possible ACS is ESI level 2.",
+   "correct": "Decision point A asks whether he needs immediate lifesaving intervention; he does not. Point B asks whether this is a high-risk situation, confusion or severe distress; possible acute coronary syndrome is high risk. An ECG is obtained within 10 minutes of arrival.",
+   "distractors": {
+    "A": "High-risk complaints are assigned at decision point B before vital signs are weighed.",
+    "B": "Level 1 requires an immediate lifesaving intervention, which he does not need at this moment.",
+    "C": "This ignores a potential acute coronary syndrome."
+   },
+   "pearl": "High risk earns a 2, even with calm vital signs.",
+   "highYield": [
+    "ESI 1: lifesaving intervention now.",
+    "ESI 2: high risk, new confusion or lethargy, severe pain or distress.",
+    "ESI 3-5: sorted by number of resources.",
+    "ECG within 10 minutes for possible ACS (AHA/ACC 2021)."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "ABCD",
+    "meaning": [
+     "A: immediate lifesaving intervention?",
+     "B: high-risk situation?",
+     "C: how many resources?",
+     "D: danger in the vital signs?"
+    ],
+    "note": "The four ESI decision points in order."
+   }
+  },
+  "refs": [
+   "Emergency Nurses Association, ESI Handbook, 5th edition"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-002",
+  "step": "er",
+  "system": "pro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "ESI resource counting",
+  "difficulty": 2,
+  "tags": [
+   "triage",
+   "esi",
+   "resources"
+  ],
+  "stem": "A healthy 22-year-old man has a 3 cm forearm laceration with controlled bleeding. He needs suturing and a tetanus booster. Vital signs are normal and pain is 3 of 10.",
+  "lead": "Which Emergency Severity Index level should the nurse assign?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Level 3"
+   },
+   {
+    "id": "B",
+    "text": "Level 4"
+   },
+   {
+    "id": "C",
+    "text": "Level 5"
+   },
+   {
+    "id": "D",
+    "text": "Level 2"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "A simple laceration repair with a tetanus shot uses one ESI resource.",
+   "correct": "Laceration repair is a simple procedure and counts as one resource. Intramuscular injections of tetanus toxoid are not counted as a resource in ESI. With stable vital signs and one resource, he is level 4.",
+   "distractors": {
+    "A": "Level 3 requires two or more resources; he needs only one.",
+    "C": "Level 5 means no resources, but suturing is a resource.",
+    "D": "He has no high-risk condition, confusion or severe distress."
+   },
+   "pearl": "Sutures count; the tetanus shot does not.",
+   "highYield": [
+    "Counted: labs, imaging, IV fluids, IV, IM or nebulized medicines (not the tetanus shot), consults, procedures.",
+    "All blood and urine tests together count as one resource.",
+    "Not counted: oral medicines, tetanus shot, prescriptions, splints, crutches, simple wound care.",
+    "Level 3: two or more; 4: one; 5: none."
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Two, one, none: 3, 4, 5",
+    "meaning": "Two or more resources is level 3, one is level 4, none is level 5."
+   }
+  },
+  "refs": [
+   "Emergency Nurses Association, ESI Handbook, 5th edition"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-003",
+  "step": "er",
+  "system": "pro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "START triage",
+  "difficulty": 2,
+  "tags": [
+   "mass-casualty",
+   "start",
+   "triage"
+  ],
+  "stem": "At a bus crash using START triage, an adult who cannot walk is breathing 24 times a minute, has a palpable radial pulse and capillary refill under 2 seconds, but does not follow simple commands.",
+  "lead": "Which triage color should the nurse assign?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Red (immediate)"
+   },
+   {
+    "id": "B",
+    "text": "Yellow (delayed)"
+   },
+   {
+    "id": "C",
+    "text": "Green (minor)"
+   },
+   {
+    "id": "D",
+    "text": "Black (expectant)"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "In START, failure to follow commands places an adult in the immediate category.",
+   "correct": "START checks walking, then respirations, perfusion and mental status. Breathing is under 30 and perfusion is adequate, but he cannot obey simple commands, so he is tagged red.",
+   "distractors": {
+    "B": "Delayed patients pass breathing, perfusion and mental status checks.",
+    "C": "Green is for those who can walk to a designated area.",
+    "D": "Black is used when there is no breathing after the airway is opened."
+   },
+   "pearl": "Respirations, perfusion, then commands.",
+   "highYield": [
+    "Walking: green.",
+    "Red: respirations over 30, no radial pulse or refill over 2 s, or cannot obey commands.",
+    "Not breathing after airway repositioning: black.",
+    "Triage takes under a minute per person."
+   ],
+   "mnemonic": {
+    "type": "phrase",
+    "source": "classic",
+    "text": "30-2-can do",
+    "meaning": "Respirations 30, capillary refill 2 seconds, can follow commands."
+   }
+  },
+  "refs": [
+   "Simple Triage and Rapid Treatment (START) system"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-004",
+  "step": "er",
+  "system": "pro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "SALT sorting order",
+  "difficulty": 3,
+  "tags": [
+   "mass-casualty",
+   "salt",
+   "sorting"
+  ],
+  "stem": "After an explosion, a nurse using SALT triage asks everyone who can walk to move to one side and those who can hear to wave. Several walk, some wave from the ground and one person lies still with heavy bleeding from a thigh.",
+  "lead": "Which person should the nurse assess first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "A person on the ground who is waving for help"
+   },
+   {
+    "id": "B",
+    "text": "The motionless person with the obvious life threat"
+   },
+   {
+    "id": "C",
+    "text": "A walking person who is crying loudly and asking for care"
+   },
+   {
+    "id": "D",
+    "text": "The first person the nurse reaches, in geographic order"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "SALT global sorting assesses the still or obviously threatened first, then wavers, then walkers.",
+   "correct": "SALT begins with voice commands to sort the crowd. People who do not move or have an obvious life threat are assessed first, and lifesaving interventions such as hemorrhage control are done before categorizing them.",
+   "distractors": {
+    "A": "Wavers are assessed second, after those still or with obvious threats.",
+    "C": "Walkers are assessed last.",
+    "D": "SALT uses global sorting to set the order."
+   },
+   "pearl": "Still first, wave second, walk third.",
+   "highYield": [
+    "SALT: Sort, Assess, Lifesaving interventions, Treatment/transport.",
+    "Interventions: control bleeding, open airway, chest decompression, antidote auto-injectors.",
+    "Categories: immediate, delayed, minimal, expectant, dead.",
+    "Expectant patients are reassessed when resources allow."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "SALT",
+    "meaning": [
+     "Sort",
+     "Assess",
+     "Lifesaving interventions",
+     "Treatment and transport"
+    ]
+   }
+  },
+  "refs": [
+   "SALT mass casualty triage consensus guideline"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-005",
+  "step": "er",
+  "system": "pro",
+  "discipline": "lead",
+  "exams": [
+   "cen"
+  ],
+  "topic": "EMTALA medical screening",
+  "difficulty": 1,
+  "tags": [
+   "emtala",
+   "registration",
+   "law"
+  ],
+  "stem": "A 41-year-old uninsured man arrives with abdominal pain. A registration clerk tells the triage nurse he should be redirected to a community clinic because he has an unpaid hospital bill.",
+  "lead": "Which of the following is the nurse's correct response?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "He must first sign a payment agreement before he can be examined by a clinician"
+   },
+   {
+    "id": "B",
+    "text": "He must receive a medical screening examination regardless of ability to pay"
+   },
+   {
+    "id": "C",
+    "text": "He may be turned away because the hospital has already provided care to him before"
+   },
+   {
+    "id": "D",
+    "text": "He can be redirected to the clinic once triage shows that his vital signs are normal"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "EMTALA requires a medical screening examination and stabilization without regard to payment.",
+   "correct": "A hospital with an emergency department that participates in Medicare must screen anyone who comes seeking care to find out whether an emergency medical condition exists, then stabilize or appropriately transfer. Triage only sets the order of care.",
+   "distractors": {
+    "A": "Screening and stabilization cannot be delayed for financial reasons.",
+    "C": "Prior debt does not remove the duty to screen.",
+    "D": "Triage is not a medical screening examination."
+   },
+   "pearl": "Screen first, bill later.",
+   "highYield": [
+    "Applies to anyone, regardless of insurance or status.",
+    "Triage is not the screening examination.",
+    "Screening is by qualified medical personnel designated by the hospital.",
+    "Active labor is covered."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "SST",
+    "meaning": [
+     "Screen",
+     "Stabilize",
+     "Transfer appropriately"
+    ]
+   }
+  },
+  "refs": [
+   "Emergency Medical Treatment and Labor Act, 42 CFR 489.24"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-006",
+  "step": "er",
+  "system": "pro",
+  "discipline": "lead",
+  "exams": [
+   "cen"
+  ],
+  "topic": "EMTALA interfacility transfer",
+  "difficulty": 2,
+  "tags": [
+   "emtala",
+   "transfer"
+  ],
+  "stem": "A patient with a traumatic brain injury needs a neurosurgeon who is not available at this hospital. The physician has decided to transfer the patient before the condition is fully stabilized because the benefits outweigh the risks.",
+  "lead": "Which of the following must happen before the patient leaves?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "The patient's insurer approves payment for the ambulance and the receiving stay"
+   },
+   {
+    "id": "B",
+    "text": "The records are mailed to the receiving hospital after the patient is discharged"
+   },
+   {
+    "id": "C",
+    "text": "The family drives the patient to the receiving hospital to avoid any further delay"
+   },
+   {
+    "id": "D",
+    "text": "The receiving hospital accepts the patient and has space and qualified staff"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "An appropriate EMTALA transfer needs acceptance, records, certification and suitable transport.",
+   "correct": "The sending hospital provides treatment within its capacity, obtains a physician certification of benefits and risks (or the patient's written request), confirms the receiving hospital's acceptance, sends records and uses qualified transport personnel and equipment.",
+   "distractors": {
+    "A": "Transfer cannot wait for payment authorization.",
+    "B": "Available records are sent with the patient or promptly.",
+    "C": "An appropriate transfer uses qualified personnel and equipment."
+   },
+   "pearl": "Accept, certify, send records, move safely.",
+   "highYield": [
+    "Receiving hospitals with specialized capability may not refuse an appropriate transfer if they have capacity.",
+    "Patient consent or written request is documented.",
+    "Nurse-to-nurse report is standard practice.",
+    "Qualified personnel and life support equipment travel with the patient."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "CARE",
+    "meaning": [
+     "Certification of benefit and risk",
+     "Acceptance by receiving hospital",
+     "Records sent",
+     "Equipment and staff suitable"
+    ]
+   }
+  },
+  "refs": [
+   "Emergency Medical Treatment and Labor Act, 42 CFR 489.24"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-007",
+  "step": "er",
+  "system": "pro",
+  "discipline": "lead",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Emergency consent for a minor",
+  "difficulty": 2,
+  "tags": [
+   "consent",
+   "minor",
+   "emergency"
+  ],
+  "stem": "An unaccompanied 9-year-old arrives after being struck by a car, with signs of internal bleeding. Repeated attempts to reach a parent or guardian have failed.",
+  "lead": "Which of the following is correct regarding consent?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Necessary emergency treatment proceeds under implied consent while contact continues"
+   },
+   {
+    "id": "B",
+    "text": "All treatment is held until a parent or legal guardian arrives to sign the consent form"
+   },
+   {
+    "id": "C",
+    "text": "A court order must be obtained before any blood product or surgery can be given"
+   },
+   {
+    "id": "D",
+    "text": "The child is asked to sign the consent form because the situation is life threatening"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Emergency doctrine permits lifesaving care for a minor when no guardian is available.",
+   "correct": "Consent is implied when delay would risk death or serious harm and a guardian cannot be reached. The team documents the emergency and the efforts to make contact, and explains care to the child in simple terms.",
+   "distractors": {
+    "B": "Delay in an emergency endangers the child.",
+    "C": "Courts are not required to treat a true emergency without a known objection.",
+    "D": "A 9-year-old cannot give legal consent."
+   },
+   "pearl": "Life first, keep calling.",
+   "highYield": [
+    "Implied consent covers emergencies.",
+    "Document attempts to reach guardians.",
+    "Emancipated minors consent for themselves.",
+    "Many states let minors consent for STI, pregnancy or substance use care; rules vary."
+   ]
+  },
+  "refs": [
+   "Standard emergency consent doctrine"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-008",
+  "step": "er",
+  "system": "pro",
+  "discipline": "lead",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Informed refusal of care",
+  "difficulty": 2,
+  "tags": [
+   "consent",
+   "refusal",
+   "ama",
+   "capacity"
+  ],
+  "stem": "A 60-year-old man with a probable heart attack says he has to leave now to look after his dog. He is alert, oriented and can explain his condition back to the nurse.",
+  "lead": "Which of the following actions is most appropriate?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask security to block the exit and tell him he is not allowed to leave the hospital"
+   },
+   {
+    "id": "B",
+    "text": "Remove the IV line and let him go without discussion because it is his choice"
+   },
+   {
+    "id": "C",
+    "text": "Have the provider explain risks and alternatives, document, and invite him to return"
+   },
+   {
+    "id": "D",
+    "text": "Place him in soft restraints until a family member can persuade him to stay here"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "A patient with decision-making capacity may refuse care after being informed.",
+   "correct": "The nurse notifies the provider, explores his reasons and helps solve them. If he still leaves, the discussion of risks, benefits and alternatives is documented, the IV is removed, instructions are given and he is told he may return at any time. A form is signed if he will; refusal to sign is documented.",
+   "distractors": {
+    "A": "This is false imprisonment.",
+    "B": "He is owed an informed discussion and instructions.",
+    "D": "A patient with capacity cannot be restrained to force treatment."
+   },
+   "pearl": "Inform, document, leave the door open.",
+   "highYield": [
+    "Capacity: understands, appreciates, reasons and states a choice.",
+    "Restraint of a competent refusing patient is battery or false imprisonment.",
+    "Leaving against advice does not end the duty to give instructions.",
+    "Intoxication or delirium may remove capacity."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "CURA",
+    "meaning": [
+     "Capacity checked",
+     "Understanding of risks",
+     "Record the discussion",
+     "Always welcome back"
+    ]
+   }
+  },
+  "refs": [
+   "Standard informed consent and refusal practice"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-009",
+  "step": "er",
+  "system": "pro",
+  "discipline": "lead",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Portable medical orders at end of life",
+  "difficulty": 1,
+  "tags": [
+   "end-of-life",
+   "polst",
+   "palliative"
+  ],
+  "stem": "An 84-year-old woman with advanced metastatic cancer arrives in respiratory distress with a signed POLST form indicating do not attempt resuscitation and comfort-focused treatment. She can no longer speak, and her family is at the bedside.",
+  "lead": "Which of the following should the nurse do?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Prepare for immediate intubation because the form applies only in a nursing home"
+   },
+   {
+    "id": "B",
+    "text": "Ask the family to vote on whether the signed form should be followed tonight"
+   },
+   {
+    "id": "C",
+    "text": "Withhold all care, including pain relief, because she declined resuscitation"
+   },
+   {
+    "id": "D",
+    "text": "Provide oxygen, ordered opioids and positioning for comfort, and notify the provider"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "A POLST directs care, and comfort treatment continues.",
+   "correct": "A POLST is an actionable medical order reflecting the patient's wishes. Comfort-focused care relieves dyspnea and pain with positioning, oxygen if it helps, opioids and calm presence, and involves family and palliative care.",
+   "distractors": {
+    "A": "A POLST is a medical order that travels across settings.",
+    "B": "Family preference does not override the patient's documented choice.",
+    "C": "Do not resuscitate is not do not treat."
+   },
+   "pearl": "No resuscitation never means no care.",
+   "highYield": [
+    "Advance directive states wishes; POLST is a portable order.",
+    "Comfort care treats dyspnea, pain and anxiety.",
+    "Patients with capacity can change their choices.",
+    "State form names vary (POLST, MOLST)."
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "A directive guides, a POLST orders",
+    "meaning": "An advance directive expresses preferences; a POLST is a signed medical order for now."
+   }
+  },
+  "refs": [
+   "National POLST program standards"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-010",
+  "step": "er",
+  "system": "pro",
+  "discipline": "action",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Family presence during resuscitation",
+  "difficulty": 2,
+  "tags": [
+   "family-presence",
+   "resuscitation",
+   "ethics"
+  ],
+  "stem": "A 6-year-old is being resuscitated after a drowning. The parents arrive during compressions, are crying but able to follow directions, and ask to stay in the room.",
+  "lead": "Which of the following is the best nursing response?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Allow them to stay with a dedicated staff member to explain and support them"
+   },
+   {
+    "id": "B",
+    "text": "Explain that hospital rules always forbid relatives from watching procedures"
+   },
+   {
+    "id": "C",
+    "text": "Escort them to the waiting room and give an update only after the outcome is known"
+   },
+   {
+    "id": "D",
+    "text": "Let them stand at the bedside without any assigned staff person to guide them"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Family presence with a support person is recommended when it is safe.",
+   "correct": "Emergency nursing and resuscitation guidance supports offering presence. A facilitator prepares the family, explains what is happening, watches their reactions and moves them if they interfere or cannot cope.",
+   "distractors": {
+    "B": "There is no universal rule, and guidelines support the option.",
+    "C": "Routine exclusion removes an option that helps families.",
+    "D": "Unsupported presence can be distressing and disruptive."
+   },
+   "pearl": "Offer presence, with a guide.",
+   "highYield": [
+    "Assign one facilitator.",
+    "Family presence can aid grieving.",
+    "Do not allow interference with care.",
+    "Cultural wishes are asked, not assumed."
+   ]
+  },
+  "refs": [
+   "Emergency Nurses Association guidance on family presence"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-011",
+  "step": "er",
+  "system": "pro",
+  "discipline": "lead",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Forensic clothing collection",
+  "difficulty": 2,
+  "tags": [
+   "forensics",
+   "evidence",
+   "chain-of-custody"
+  ],
+  "stem": "A patient arrives with a gunshot wound to the chest. Police are on the way, and the clothing must be removed quickly while the trauma team works.",
+  "lead": "Which of the following is the correct handling of the clothing?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Shake out the garments to look for bullet fragments, then fold them into one bag"
+   },
+   {
+    "id": "B",
+    "text": "Send the clothing home with the family so that it does not get lost in the department"
+   },
+   {
+    "id": "C",
+    "text": "Cut around the holes and place each item in its own paper bag, then label it"
+   },
+   {
+    "id": "D",
+    "text": "Cut straight through the bullet holes and bag all of the items together in plastic"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Preserve defects, bag items separately in paper and maintain chain of custody.",
+   "correct": "Paper lets moisture escape and prevents decay. Each item is bagged, sealed and labeled with the patient, date, time and collector, and every transfer is signed. Patient care always comes first.",
+   "distractors": {
+    "A": "Shaking loses trace evidence and mixing transfers it.",
+    "B": "This breaks chain of custody.",
+    "D": "Cutting through defects destroys evidence, and plastic promotes mold."
+   },
+   "pearl": "Paper, separate, sealed, signed.",
+   "highYield": [
+    "Never cut through bullet or knife holes.",
+    "Do not label wounds as entrance or exit; describe them.",
+    "Handle bullets without metal instruments.",
+    "Cover hands with paper bags if ordered by protocol."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "PSSS",
+    "meaning": [
+     "Paper bags",
+     "Separate items",
+     "Seal and label",
+     "Sign every transfer"
+    ]
+   }
+  },
+  "refs": [
+   "International Association of Forensic Nurses practice guidance"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-012",
+  "step": "er",
+  "system": "pro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Recognizing human trafficking",
+  "difficulty": 3,
+  "tags": [
+   "trafficking",
+   "screening",
+   "safety"
+  ],
+  "stem": "A 19-year-old woman has a pelvic infection and old bruises. An older man answers every question for her, holds her identification and refuses to leave. She avoids eye contact and does not know the local address.",
+  "lead": "Which of the following should the nurse do first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Discharge her with antibiotics and a printed list of shelters given to the man"
+   },
+   {
+    "id": "B",
+    "text": "Confront the man with the suspicion and tell him that police are being called now"
+   },
+   {
+    "id": "C",
+    "text": "Arrange to assess her privately, using a professional interpreter if needed"
+   },
+   {
+    "id": "D",
+    "text": "Ask her in front of him whether she is being forced to work against her will"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Separate the patient from the possible controller before asking sensitive questions.",
+   "correct": "Control of documents, speaking for the patient and inability to give an address are warning signs. A private reason, such as a urine sample or examination, allows a safe, trauma-informed conversation. For adults, involve authorities with consent except where law requires; suspected trafficking of a minor is reported.",
+   "distractors": {
+    "A": "Giving him resources exposes her and misses the chance to help.",
+    "B": "Confrontation can endanger her and staff.",
+    "D": "She cannot answer safely in his presence."
+   },
+   "pearl": "Separate first, then ask gently.",
+   "highYield": [
+    "National Human Trafficking Hotline: 1-888-373-7888.",
+    "Adults usually decide whether to accept help.",
+    "Minors: mandated report.",
+    "Never use the companion as interpreter."
+   ]
+  },
+  "refs": [
+   "Emergency Nurses Association guidance on human trafficking"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-013",
+  "step": "er",
+  "system": "pro",
+  "discipline": "lead",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Mandated reporting of child abuse",
+  "difficulty": 1,
+  "tags": [
+   "abuse",
+   "child",
+   "reporting"
+  ],
+  "stem": "A 3-month-old infant has bruises on the ear and torso. The caregiver says the baby rolled off the couch yesterday, a story that does not match the infant's development.",
+  "lead": "Which of the following is the nurse's legal responsibility?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Tell the charge nurse and consider the duty met whether or not a report is made"
+   },
+   {
+    "id": "B",
+    "text": "Question the caregiver repeatedly until the history of the fall becomes consistent"
+   },
+   {
+    "id": "C",
+    "text": "Report the reasonable suspicion to child protective services as state law directs"
+   },
+   {
+    "id": "D",
+    "text": "Collect proof of who caused the injuries before making any report to an agency"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Nurses must report reasonable suspicion of child abuse.",
+   "correct": "Bruising in an infant who does not cruise, and on the ear or torso, is a strong warning sign. The nurse reports, keeps the infant safe, documents findings and quotes objectively, and supports the full medical evaluation.",
+   "distractors": {
+    "A": "The mandated reporter remains personally responsible.",
+    "B": "Interrogation is not the nurse's role and can harm the investigation.",
+    "D": "Reporting requires suspicion, not proof."
+   },
+   "pearl": "Those who do not cruise rarely bruise.",
+   "highYield": [
+    "TEN-4 bruising: torso, ears, neck in a child under 4, any bruise in an infant under 4 months.",
+    "Good-faith reporters are protected.",
+    "Document exact words and measured findings.",
+    "Elder and dependent adult rules vary by state."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "classic",
+    "text": "TEN",
+    "meaning": [
+     "Torso",
+     "Ears",
+     "Neck"
+    ],
+    "note": "Bruises here in a young child raise concern for abuse."
+   }
+  },
+  "refs": [
+   "Child Abuse Prevention and Treatment Act and state reporting laws"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-014",
+  "step": "er",
+  "system": "pro",
+  "discipline": "lead",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Suspected drug diversion",
+  "difficulty": 2,
+  "tags": [
+   "diversion",
+   "impaired-nurse",
+   "ethics"
+  ],
+  "stem": "A nurse notices that a coworker often offers to give other nurses' opioid doses, wastes medication without a witness and seems drowsy during the shift.",
+  "lead": "Which of the following should the nurse do?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Report the observed facts promptly to the charge nurse or manager"
+   },
+   {
+    "id": "B",
+    "text": "Offer to co-sign the unwitnessed wastes so that the records stay complete"
+   },
+   {
+    "id": "C",
+    "text": "Confront the coworker privately and agree to keep quiet if the behavior stops"
+   },
+   {
+    "id": "D",
+    "text": "Keep watching for several weeks until there is certain proof of what is happening"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Report suspected impairment or diversion through the chain of command.",
+   "correct": "Patient safety comes first. The nurse reports specific, objective observations. A drowsy colleague should not continue patient care, and many states offer alternative-to-discipline programs for nurses with substance use disorder.",
+   "distractors": {
+    "B": "Signing for waste not witnessed is falsification.",
+    "C": "This delays protection of patients and the coworker.",
+    "D": "Proof is for the investigation; delay risks harm."
+   },
+   "pearl": "Report facts, not theories.",
+   "highYield": [
+    "Warning signs: unwitnessed waste, frequent offers to medicate, discrepancies, patients still in pain.",
+    "Never co-sign a waste you did not see.",
+    "Impaired staff are removed from care.",
+    "Alternative-to-discipline programs support recovery."
+   ]
+  },
+  "refs": [
+   "National Council of State Boards of Nursing substance use disorder guidance"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-015",
+  "step": "er",
+  "system": "pro",
+  "discipline": "action",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Workplace violence prevention",
+  "difficulty": 2,
+  "tags": [
+   "violence",
+   "safety",
+   "environment"
+  ],
+  "stem": "A visitor at the triage desk says, \"If someone does not see my brother in five minutes, you will regret it,\" and leans over the counter.",
+  "lead": "Which of the following is the nurse's best response?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ignore the remark as ordinary frustration and continue working at the desk alone"
+   },
+   {
+    "id": "B",
+    "text": "Keep distance, respond calmly and alert security according to the plan"
+   },
+   {
+    "id": "C",
+    "text": "Move the brother ahead of higher acuity patients to satisfy the visitor"
+   },
+   {
+    "id": "D",
+    "text": "Tell the visitor that threats will not be tolerated and step closer to show confidence"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Verbal threats are workplace violence and need calm de-escalation, help and reporting.",
+   "correct": "The nurse protects themself first by keeping distance and an exit, uses a calm voice, summons security and then reports the event. Reporting every incident supports prevention programs.",
+   "distractors": {
+    "A": "Threats are warning signs and need action.",
+    "C": "Triage order is based on clinical need.",
+    "D": "Moving closer and challenging escalates."
+   },
+   "pearl": "Distance, calm, call, report.",
+   "highYield": [
+    "Verbal threats count as violence.",
+    "Never stay alone or cornered.",
+    "Report and document all incidents.",
+    "Debrief and support staff afterward."
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "DCCR",
+    "meaning": [
+     "Distance",
+     "Calm voice",
+     "Call for help",
+     "Report"
+    ]
+   }
+  },
+  "refs": [
+   "The Joint Commission workplace violence prevention standards, 2022"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-016",
+  "step": "er",
+  "system": "pro",
+  "discipline": "action",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Professional interpreter use",
+  "difficulty": 1,
+  "tags": [
+   "interpreter",
+   "culture",
+   "communication"
+  ],
+  "stem": "A 70-year-old woman who speaks Vietnamese and limited English needs consent for a procedure. Her 12-year-old grandson offers to translate.",
+  "lead": "Which of the following is the correct nursing action?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Ask a housekeeper who speaks some of the language to explain the procedure"
+   },
+   {
+    "id": "B",
+    "text": "Let the grandson translate because he knows how his grandmother likes to speak"
+   },
+   {
+    "id": "C",
+    "text": "Speak English slowly and loudly and have her nod to show that she agrees"
+   },
+   {
+    "id": "D",
+    "text": "Use a qualified medical interpreter by phone, video or in person"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Qualified interpreters are required for meaningful communication and consent.",
+   "correct": "Federal civil rights rules require free language assistance for patients with limited English proficiency. The nurse addresses the patient directly, uses short sentences, checks understanding with teach-back and documents the interpreter's identification.",
+   "distractors": {
+    "A": "Untrained interpreters make errors and breach privacy.",
+    "B": "A child should not interpret medical information.",
+    "C": "Nodding does not show understanding."
+   },
+   "pearl": "Qualified interpreter, never a child.",
+   "highYield": [
+    "Speak to the patient, not the interpreter.",
+    "Minors interpret only briefly in an imminent emergency when no one else is available.",
+    "Document interpreter name or number.",
+    "Ask about cultural preferences rather than assuming."
+   ]
+  },
+  "refs": [
+   "Section 1557 of the Affordable Care Act, 45 CFR 92"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "er-pro-017",
+  "step": "er",
+  "system": "pro",
+  "discipline": "priority",
+  "exams": [
+   "cen"
+  ],
+  "topic": "Reassessing boarded and waiting patients",
+  "difficulty": 3,
+  "tags": [
+   "throughput",
+   "surge",
+   "reassessment"
+  ],
+  "stem": "The department is full with admitted patients boarding. The charge nurse has one bed opening. Four patients are waiting, all triaged at ESI level 3 an hour ago.",
+  "lead": "Which patient should the nurse move to the bed first?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "A 67-year-old who was alert earlier and is now confused and breathing fast"
+   },
+   {
+    "id": "B",
+    "text": "A 25-year-old with 2 days of vomiting who now tolerates small sips of water"
+   },
+   {
+    "id": "C",
+    "text": "A 45-year-old with stable flank pain who is asking repeatedly to be seen next"
+   },
+   {
+    "id": "D",
+    "text": "A 30-year-old with ankle pain who has been waiting the longest of the four"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Triage is dynamic: a waiting patient who deteriorates is re-leveled and moved first.",
+   "correct": "New confusion and tachypnea can signal sepsis, hypoxia or stroke and now meet ESI level 2 criteria. Waiting patients are reassessed at policy intervals and whenever they change, especially during boarding and crowding.",
+   "distractors": {
+    "B": "This patient is improving.",
+    "C": "Repeated requests are not a sign of instability.",
+    "D": "Waiting time does not outrank a change in condition."
+   },
+   "pearl": "A triage level expires when the patient changes.",
+   "highYield": [
+    "Reassess waiting patients regularly.",
+    "New confusion is ESI level 2.",
+    "Boarding of admitted patients is a main cause of crowding.",
+    "Early discharge paths and vertical care areas improve flow."
+   ]
+  },
+  "refs": [
+   "Emergency Nurses Association triage and crowding guidance"
+  ],
+  "status": "draft-ai"
+ }
+]

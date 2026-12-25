@@ -8,10 +8,10 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { EXAMS } from "./exams.mjs";
-import { SYSTEMS, TYPES, AUDIENCES } from "./taxonomy.mjs";
+import { SYSTEMS, TYPES, typesOf, AUDIENCES } from "./taxonomy.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url)), ROOT = join(HERE, "..", ".."), DATA = join(ROOT, "exam-prep", "data");
-const ASSET_V = 1;   // bump with VERSION in exam-prep/sw-core.js when js or css changes
+const ASSET_V = 2;   // bump with VERSION in exam-prep/sw-core.js when js or css changes
 const UPDATED = "2026-12-25";
 const J = (f) => JSON.parse(readFileSync(f, "utf8"));
 const out = (f, s) => { mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, s); };
@@ -49,7 +49,7 @@ for (const f of readdirSync(HERE).filter((x) => /^picks-.*\.json$/.test(x))) for
 for (const pool of ["pn", "im"]) for (const [sys, list] of Object.entries(reused[pool])) out(join(DATA, pool, sys + "-2.json"), JSON.stringify(list.sort((a, b) => (a.id < b.id ? -1 : 1)), null, 1) + "\n");
 
 // ---- 2. study guides ----
-for (const pool of ["pn", "im"]) {
+for (const pool of Object.keys(SYSTEMS)) {
   const dir = join(HERE, "guides", pool);
   const guides = Object.keys(SYSTEMS[pool]).filter((s) => existsSync(join(dir, s + ".json"))).map((s) => J(join(dir, s + ".json")));
   out(join(DATA, pool, "guides.json"), JSON.stringify({ version: 1, updated: UPDATED, note: "Original study guides drafted with AI assistance; awaiting physician review. For study only.", guides }, null, 1) + "\n");
@@ -96,11 +96,11 @@ for (const e of EXAMS) {
   }
   counts[e.id] = total;
   const manifest = { version: 1, updated: UPDATED, steps: [{ id: e.id, label: e.name }], exam: { [e.id]: { label: e.name, ...e.exam, note: `From ${e.owner}, checked ${e.checked}: ${e.format}.` } }, readiness: { minQuestions: 100 }, files };
-  if (e.areas) manifest.blueprint = { [e.id]: { approximate: true, source: e.outline, note: e.pool === "im" ? "Percentages from the published outline. \"Outpatient, geriatric and multispecialty care\" is the sum of dermatology, geriatrics, obstetrics and gynecology, allergy, ophthalmology, and otolaryngology and dental medicine. Ethics, statistics, safety and palliative care run through every subject; the outline's \"miscellaneous\" share is shown for them." : "Percentages from the published content blueprint, by organ system.", areas: Object.entries(e.areas).map(([s, w]) => ({ label: systems[s], systems: [s], min: w, max: w })) } };
+  if (e.areas) manifest.blueprint = { [e.id]: { approximate: true, source: e.outline, note: e.areasNote ? e.areasNote : e.pool === "im" ? "Percentages from the published outline. \"Outpatient, geriatric and multispecialty care\" is the sum of dermatology, geriatrics, obstetrics and gynecology, allergy, ophthalmology, and otolaryngology and dental medicine. Ethics, statistics, safety and palliative care run through every subject; the outline's \"miscellaneous\" share is shown for them." : "Percentages from the published content blueprint, by organ system.", areas: Object.entries(e.areas).map(([s, w]) => ({ label: systems[s], systems: [s], min: (e.ranges || {})[s] ? e.ranges[s][0] : w, max: (e.ranges || {})[s] ? e.ranges[s][1] : w })) } };
   out(join(DATA, e.id + ".json"), JSON.stringify(manifest, null, 1) + "\n");
 
   const pace = Math.round(e.exam.blockSeconds / e.exam.blockSize);
-  const cfg = { id: e.id, dir: e.dir, audience: e.audience, name: e.name, the: e.the, app: e.app, prefix: `tbx.${e.id}.v1.`, manifest: `/exam-prep/data/${e.id}.json`, data: `/exam-prep/data/${e.pool}/`, systems, types: TYPES, pace,
+  const cfg = { id: e.id, dir: e.dir, audience: e.audience, name: e.name, the: e.the, app: e.app, prefix: `tbx.${e.id}.v1.`, manifest: `/exam-prep/data/${e.id}.json`, data: `/exam-prep/data/${e.pool}/`, systems, types: typesOf(e.pool), pace,
     owner: e.owner, trademark: e.trademark, checked: e.checked, source: `From ${e.ownerShort}, checked ${e.checked}.`, facts: e.facts, links: e.links, outline: e.outline, results: e.results, dateHint: e.dateHint, stages: e.stages,
     noOutline: e.noOutline || "This site has no content-outline weights for this exam.",
     about: `${e.app} by TebScribe is a free practice tool for ${e.learners} preparing for ${e.the} (${e.long}). It has practice questions and a study guide for each subject. It needs no account and it has no paid tier.` };
@@ -117,8 +117,8 @@ for (const e of EXAMS) {
   if (!full) console.warn(`NOTE ${e.id}: ${total} questions, fewer than one full exam`);
   const weights = e.areas ? `<p>The published outline gives each subject a share of the exam, and the simulation here follows it. Each name opens the study guide:</p>
   <ul>
-${Object.entries(e.areas).sort((a, b) => b[1] - a[1]).map(([s, w]) => `   <li><a href="#/guides/${s}">${esc(systems[s])}</a>: ${w}%</li>`).join("\n")}
-  </ul>` : `<p>The published outline is by task, not by body system, so the subjects here are for study. Each name opens the study guide:</p>
+${Object.entries(e.areas).sort((a, b) => b[1] - a[1]).map(([s, w]) => `   <li><a href="#/guides/${s}">${esc(systems[s])}</a>: ${(e.ranges || {})[s] ? e.ranges[s].join(" to ") : w}%</li>`).join("\n")}
+  </ul>${e.areasNote ? `\n  <p class="tbq-small">${esc(e.areasNote)}</p>` : ""}` : `<p>The published outline is by task, not by body system, so the subjects here are for study. Each name opens the study guide:</p>
   <ul>
 ${Object.entries(systems).map(([s, l]) => `   <li><a href="#/guides/${s}">${esc(l)}</a></li>`).join("\n")}
   </ul>`;
@@ -184,8 +184,9 @@ ${CSS.map((c) => `<link rel="stylesheet" href="/exam-prep/css/${c}.css?v=${ASSET
   <h2 id="how-made">How the questions were made, and what this is not</h2>
   <ul>
    <li><strong>Drafted with AI, not yet physician-reviewed.</strong> All questions are original. An independent AI reader checked each one a second time. Unless a question says so, no physician has reviewed it yet, and it carries the label &ldquo;Draft: awaiting physician review&rdquo;. Drafts can contain mistakes: check anything that looks wrong against a current reference, and report it.</li>
-   <li><strong>Shared questions.</strong> Some questions also appear in TebScribe&#39;s <a href="/IMG/practice/">USMLE practice</a>, where the same medicine is tested.</li>
-   <li><strong>Not official.</strong> ${esc(e.trademark)}</li>
+${e.shared === undefined ? `   <li><strong>Shared questions.</strong> Some questions also appear in TebScribe&#39;s <a href="/IMG/practice/">USMLE practice</a>, where the same medicine is tested.</li>
+` : e.shared ? `   <li><strong>Shared questions.</strong> ${e.shared}</li>
+` : ""}   <li><strong>Not official.</strong> ${esc(e.trademark)}</li>
    <li><strong>Not real exam questions.</strong> Nothing here is copied or recalled from an actual examination.</li>
    <li><strong>Not a score predictor.</strong> The tool does not estimate your score or your chance of passing.</li>
    <li><strong>Not medical advice.</strong> It is for study practice only and must not be used to make decisions about patient care.</li>
@@ -213,7 +214,7 @@ const groups = [...new Set(EXAMS.map((e) => e.group))].map((g) => [g, EXAMS.filt
 groups.push([EX.surgery, [["/surgery/", "ABSITE", "American Board of Surgery In-Training Examination. 817 questions, 17 study guides and a two-session simulation."]]]);
 groups.push(["Medical students and international graduates", [["/IMG/practice/", "USMLE", "Step 1, Step 2 CK and Step 3 practice with full-length exams."]]]);
 groups.push([EX.mcat, [["/mcat/", "MCAT", "Full-length simulator and a CARS trainer."]]]);
-const hub = { dir: "exams", title: "Free Medical Exam Practice: PA, NP, Residents | TebScribe", desc: "Free practice questions and study guides for the PANCE, PANRE, AANP and ANCC FNP, IM-ITE, ABIM, ABSITE, USMLE and MCAT. No sign-up, no cost." };
+const hub = { dir: "exams", title: "Free Exam Practice: Nurses, PAs, NPs, Residents | TebScribe", desc: "Free practice questions and study guides for the NCLEX, CEN, CMSRN, PANCE, PANRE, AANP and ANCC FNP, IM-ITE, ABIM, ABSITE, USMLE and MCAT. No cost." };
 out(join(ROOT, "exams", "index.html"), `${head(hub)}
 ${ld({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Free medical exam practice by TebScribe", url: "https://tebscribe.com/exams/", description: hub.desc, isPartOf: { "@type": "WebSite", name: "TebScribe", url: "https://tebscribe.com/" }, mainEntity: { "@type": "ItemList", itemListElement: groups.flatMap((g) => g[1]).map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[1] + " practice", url: "https://tebscribe.com" + x[0] })) } })}
 ${site.replace("<script defer", `<script defer src="/tb-track.js?v=1"></script>\n<script defer`)}

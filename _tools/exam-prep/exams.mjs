@@ -8,8 +8,19 @@ const PANRE_AREAS = { cardio: 12, gi: 10, pulm: 10, endo: 8, eent: 8, msk: 8, id
 // gynecology 3, allergy 2, ophthalmology 1, otolaryngology and dental 1; pro = miscellaneous 2.
 const IM_AREAS = { cardio: 14, endo: 9, gi: 9, id: 9, pulm: 9, rheum: 9, heme: 6, onc: 6, renal: 6, neuro: 4, psych: 4, general: 13, pro: 2 };
 
+// NCLEX: one number inside each published range (they add up to 100); the pages show the ranges themselves.
+const RN_RANGES = { care: [15, 21], safety: [10, 16], promo: [6, 12], psych: [6, 12], comfort: [6, 12], pharm: [13, 19], risk: [9, 15], adapt: [11, 17] };
+const LPN_RANGES = { care: [18, 24], safety: [10, 16], promo: [6, 12], psych: [9, 15], comfort: [7, 13], pharm: [10, 16], risk: [9, 15], adapt: [7, 13] };
+const mid = (r) => Object.fromEntries(Object.entries(r).map(([k, [a, b]]) => [k, (a + b) / 2]));
+// CEN: scored items in each area (of 150), rounded to whole percent. CMSRN: published domain weights; the 32% for
+// Patient/Care Management is shared evenly by the four study subjects we made from it.
+const CEN_AREAS = { cardio: 12, resp: 11, neuro: 11, gi: 9, gugyn: 7, mental: 9, medical: 10, ortho: 7, heent: 7, enviro: 9, pro: 8 };
+const CMSRN_AREAS = { clinical: 8, safety: 8, meds: 8, surgical: 8, holistic: 15, interpro: 17, concepts: 15, team: 21 };
+
 const PA_STAGES = [["pa1", "PA student, didactic year"], ["pa2", "PA student, clinical year"], ["grad", "Graduate preparing for the PANCE"], ["pac", "Certified PA, recertifying"], ["other", "Other"]];
 const NP_STAGES = [["npstudent", "NP student"], ["npgrad", "NP graduate preparing for the exam"], ["np", "Certified NP"], ["other", "Other"]];
+const NCLEX_STAGES = [["student", "Nursing student"], ["grad", "Graduate preparing for the NCLEX"], ["repeat", "Taking the NCLEX again"], ["intl", "Internationally educated nurse"], ["other", "Other"]];
+const RN_STAGES = [["rn1", "RN, less than 2 years"], ["rn2", "RN, 2 to 5 years"], ["rn5", "RN, more than 5 years"], ["renew", "Renewing my certification"], ["other", "Other"]];
 const IM_STAGES = [["pgy1", "PGY-1"], ["pgy2", "PGY-2"], ["pgy3", "PGY-3"], ["graduate", "Finished residency"], ["attending", "Practicing internist"], ["other", "Other"]];
 
 export const EXAMS = [
@@ -104,6 +115,72 @@ export const EXAMS = [
     desc: "Free ABIM internal medicine board practice questions: a 240-question simulation and a study guide for each subject. No sign-up. Not affiliated with ABIM.",
     h1: "Free ABIM board practice for internal medicine",
     extra: ["Still in training?", "The same bank is set up in the in-training exam format, six sections of 50 questions. <a href=\"/im-ite/\">Practice for the IM-ITE</a>."]
+  },
+  {
+    id: "nclexrn", dir: "nclex-rn", pool: "nu", audience: "rn", name: "NCLEX-RN", the: "the NCLEX-RN", group: "Nurses",
+    long: "National Council Licensure Examination for Registered Nurses", learners: "nursing students and graduates",
+    owner: "the National Council of State Boards of Nursing (NCSBN)", ownerShort: "NCSBN",
+    trademark: "NCLEX, NCLEX-RN and NCLEX-PN are registered trademarks of the National Council of State Boards of Nursing, Inc. (NCSBN), which is not affiliated with and does not sponsor or endorse this site.",
+    exam: { blocks: 1, blockSize: 150, blockSeconds: 18000, breakSeconds: 0 }, areas: mid(RN_RANGES), ranges: RN_RANGES, stages: NCLEX_STAGES,
+    areasNote: "Ranges from the April 2026 test plan, by client-needs category. The simulation here uses the middle of each range.",
+    facts: "The NCLEX-RN is the licensing exam for registered nurses in the United States. It is adaptive: the computer chooses each question from your earlier answers, and you get at least 85 and at most 150 questions in up to five hours. Fifteen questions are unscored trial items. Three case studies of six questions each are part of every exam, and about 10% of the single questions also test clinical judgment. Questions with more than one right answer can earn partial credit. The current test plan runs from April 1, 2026 to March 31, 2029. The result is pass or fail.",
+    format: "150 questions, the longest version of the exam, in one 5-hour sitting (the real exam is adaptive and can stop from question 85)",
+    links: [["NCLEX-RN test plan, April 2026 (PDF)", "https://www.nclex.com/files/2026_rn_test-plan.pdf"], ["NCLEX test plans (NCSBN)", "https://www.nclex.com/test-plans.page"]],
+    results: "Your real result is pass or fail and comes from your nursing regulatory body.", dateHint: "You book the date after you receive your Authorization to Test. Leave it empty if you do not know it yet.",
+    shared: "Many questions also appear in TebScribe&#39;s <a href=\"/nclex-pn/\">NCLEX-PN practice</a>. Questions that depend on the scope of practice are written separately for each license.",
+    title: "Free NCLEX-RN Practice Questions and Study Guides | TebScribe",
+    desc: "Free NCLEX-RN practice questions with select-all items, a reason for every choice, study guides and a 150-question exam. No sign-up. Not affiliated with NCSBN.",
+    h1: "Free NCLEX-RN practice for nursing students and graduates",
+    extra: ["What is different from the real exam.", "This tool has single-answer and select-all-that-apply questions. It does not have case studies, drag-and-drop or highlight questions, it is not adaptive, and it marks select-all questions all or nothing instead of giving partial credit. Try NCSBN&#39;s own sample items for those formats."]
+  },
+  {
+    id: "nclexpn", dir: "nclex-pn", pool: "nu", audience: "lpn", name: "NCLEX-PN", the: "the NCLEX-PN", group: "Nurses",
+    long: "National Council Licensure Examination for Practical/Vocational Nurses", learners: "practical and vocational nursing students",
+    owner: "the National Council of State Boards of Nursing (NCSBN)", ownerShort: "NCSBN",
+    trademark: "NCLEX, NCLEX-RN and NCLEX-PN are registered trademarks of the National Council of State Boards of Nursing, Inc. (NCSBN), which is not affiliated with and does not sponsor or endorse this site.",
+    exam: { blocks: 1, blockSize: 150, blockSeconds: 18000, breakSeconds: 0 }, areas: mid(LPN_RANGES), ranges: LPN_RANGES, stages: NCLEX_STAGES,
+    areasNote: "Ranges from the April 2026 test plan, by client-needs category. The simulation here uses the middle of each range.",
+    facts: "The NCLEX-PN is the licensing exam for licensed practical and vocational nurses (LPN/VN) in the United States. It is adaptive: the computer chooses each question from your earlier answers, and you get at least 85 and at most 150 questions in up to five hours. Fifteen questions are unscored trial items. Three case studies of six questions each are part of every exam, and about 10% of the single questions also test clinical judgment. Questions with more than one right answer can earn partial credit. The current test plan runs from April 1, 2026 to March 31, 2029. The result is pass or fail.",
+    format: "150 questions, the longest version of the exam, in one 5-hour sitting (the real exam is adaptive and can stop from question 85)",
+    links: [["NCLEX-PN test plan, April 2026 (PDF)", "https://www.nclex.com/files/2026_pn_test-plan.pdf"], ["NCLEX test plans (NCSBN)", "https://www.nclex.com/test-plans.page"]],
+    results: "Your real result is pass or fail and comes from your nursing regulatory body.", dateHint: "You book the date after you receive your Authorization to Test. Leave it empty if you do not know it yet.",
+    shared: "Many questions also appear in TebScribe&#39;s <a href=\"/nclex-rn/\">NCLEX-RN practice</a>. Questions that depend on the scope of practice are written separately for each license.",
+    title: "Free NCLEX-PN Practice Questions and Study Guides | TebScribe",
+    desc: "Free NCLEX-PN practice questions with select-all items, a reason for every choice, study guides and a 150-question exam. No sign-up. Not affiliated with NCSBN.",
+    h1: "Free NCLEX-PN practice for practical and vocational nursing students",
+    extra: ["What is different from the real exam.", "This tool has single-answer and select-all-that-apply questions. It does not have case studies, drag-and-drop or highlight questions, it is not adaptive, and it marks select-all questions all or nothing instead of giving partial credit. Try NCSBN&#39;s own sample items for those formats."]
+  },
+  {
+    id: "cen", dir: "cen", pool: "er", audience: "cen", name: "CEN", the: "the CEN exam", group: "Nurses",
+    long: "Certified Emergency Nurse exam", learners: "emergency nurses",
+    owner: "the Board of Certification for Emergency Nursing (BCEN)", ownerShort: "BCEN",
+    trademark: "CEN is a credential of the Board of Certification for Emergency Nursing (BCEN), which is not affiliated with and does not sponsor or endorse this site.",
+    exam: { blocks: 1, blockSize: 175, blockSeconds: 10800, breakSeconds: 0 }, areas: CEN_AREAS, stages: RN_STAGES,
+    areasNote: "Worked out from the number of scored questions in each area of the July 2026 outline (150 in all), rounded to whole percentages.",
+    facts: "The CEN is the certification exam for registered nurses who work in emergency care. It has 175 questions in three hours: 150 count and 25 are unscored trial items. The outline in force since July 2026 has eleven areas, led by cardiovascular (18 questions), respiratory (17), neurological (17) and medical emergencies (15), with 12 on professional issues such as triage, mass casualty, consent and forensic evidence. You need 99 of the 150 scored questions correct to pass.",
+    format: "175 questions in one 3-hour sitting",
+    links: [["CEN content outline, July 2026 (PDF)", "https://bcen.org/wp-content/uploads/2025/12/BCEN-CEN-ECO-2025-effective-07-2026_FINAL.pdf"], ["Questions about the CEN (BCEN)", "https://bcen.org/?p=12439"]],
+    results: "Your real result comes from BCEN.", dateHint: "You choose the date after BCEN approves your application. Leave it empty if you do not know it yet.", shared: "",
+    title: "Free CEN Practice Questions for Emergency Nurses | TebScribe",
+    desc: "Free CEN practice questions, a timed 175-question exam and a study guide for each area of the 2026 outline. No sign-up. Not affiliated with BCEN.",
+    h1: "Free CEN practice for emergency nurses",
+    extra: ["New to the emergency department?", "The study guides also work as a refresher on triage, trauma, toxicology and the time-critical conditions."]
+  },
+  {
+    id: "cmsrn", dir: "cmsrn", pool: "ms", audience: "ms", name: "CMSRN", the: "the CMSRN exam", group: "Nurses",
+    long: "Certified Medical-Surgical Registered Nurse exam", learners: "medical-surgical nurses",
+    owner: "the Medical-Surgical Nursing Certification Board (MSNCB)", ownerShort: "MSNCB",
+    trademark: "CMSRN is a credential of the Medical-Surgical Nursing Certification Board (MSNCB), which is not affiliated with and does not sponsor or endorse this site.",
+    exam: { blocks: 1, blockSize: 150, blockSeconds: 10800, breakSeconds: 0 }, areas: CMSRN_AREAS, stages: RN_STAGES,
+    areasNote: "From the published blueprint: Patient/Care Management 32%, Teamwork and Collaboration 21%, Interprofessional Care 17%, Holistic Care 15% and Professional Concepts 15%. We split Patient/Care Management into four equal study subjects; that split is ours.",
+    facts: "The CMSRN is a certification exam for registered nurses with experience in medical-surgical care. It has 150 multiple-choice questions in three hours: 125 count and 25 are unscored trial items. The blueprint has been in use since May 2023 and is about how a medical-surgical nurse works, not only about diseases: patient and care management (32%), nursing teamwork and collaboration (21%), interprofessional care (17%), holistic patient care (15%) and professional concepts (15%). The passing standard score is 95, about 71% of the scored questions.",
+    format: "150 questions in one 3-hour sitting",
+    links: [["CMSRN certification (MSNCB)", "https://www.msncb.org/CMSRN/Certification"], ["About the CMSRN blueprint (AMSN)", "https://amsn.org/Certification/CMSRN-Update"]],
+    results: "Your real result comes from MSNCB, as a standard score with 95 needed to pass.", dateHint: "You choose the date after your application is approved. Leave it empty if you do not know it yet.", shared: "",
+    title: "Free CMSRN Practice Questions for Med-Surg Nurses | TebScribe",
+    desc: "Free CMSRN practice questions, a timed 150-question exam and study guides for every blueprint domain. No sign-up. Not affiliated with MSNCB.",
+    h1: "Free CMSRN practice for medical-surgical nurses",
+    extra: ["Taking the ANCC medical-surgical exam instead?", "The clinical, safety and teamwork subjects here are useful for it too, but its outline and format are different, so check the ANCC page for those."]
   }
 ];
 for (const e of EXAMS) {

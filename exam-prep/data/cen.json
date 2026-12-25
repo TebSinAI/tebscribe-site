@@ -1,0 +1,188 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "steps": [
+  {
+   "id": "cen",
+   "label": "CEN"
+  }
+ ],
+ "exam": {
+  "cen": {
+   "label": "CEN",
+   "blocks": 1,
+   "blockSize": 175,
+   "blockSeconds": 10800,
+   "breakSeconds": 0,
+   "note": "From the Board of Certification for Emergency Nursing (BCEN), checked December 25, 2026: 175 questions in one 3-hour sitting."
+  }
+ },
+ "readiness": {
+  "minQuestions": 100
+ },
+ "files": [
+  {
+   "file": "cardio.json",
+   "count": 24,
+   "step": "cen",
+   "title": "Cardiovascular emergencies"
+  },
+  {
+   "file": "resp.json",
+   "count": 22,
+   "step": "cen",
+   "title": "Respiratory emergencies"
+  },
+  {
+   "file": "neuro.json",
+   "count": 22,
+   "step": "cen",
+   "title": "Neurological emergencies"
+  },
+  {
+   "file": "gi.json",
+   "count": 19,
+   "step": "cen",
+   "title": "Gastrointestinal emergencies"
+  },
+  {
+   "file": "gugyn.json",
+   "count": 15,
+   "step": "cen",
+   "title": "Genitourinary, gynecologic & obstetric emergencies"
+  },
+  {
+   "file": "mental.json",
+   "count": 18,
+   "step": "cen",
+   "title": "Mental health emergencies"
+  },
+  {
+   "file": "medical.json",
+   "count": 21,
+   "step": "cen",
+   "title": "Medical emergencies"
+  },
+  {
+   "file": "ortho.json",
+   "count": 15,
+   "step": "cen",
+   "title": "Musculoskeletal & wound emergencies"
+  },
+  {
+   "file": "heent.json",
+   "count": 15,
+   "step": "cen",
+   "title": "Head, eye, ear, nose & throat emergencies"
+  },
+  {
+   "file": "enviro.json",
+   "count": 19,
+   "step": "cen",
+   "title": "Environment, toxicology & communicable disease"
+  },
+  {
+   "file": "pro.json",
+   "count": 17,
+   "step": "cen",
+   "title": "Professional issues"
+  }
+ ],
+ "blueprint": {
+  "cen": {
+   "approximate": true,
+   "source": "https://bcen.org/wp-content/uploads/2025/12/BCEN-CEN-ECO-2025-effective-07-2026_FINAL.pdf",
+   "note": "Worked out from the number of scored questions in each area of the July 2026 outline (150 in all), rounded to whole percentages.",
+   "areas": [
+    {
+     "label": "Cardiovascular emergencies",
+     "systems": [
+      "cardio"
+     ],
+     "min": 12,
+     "max": 12
+    },
+    {
+     "label": "Respiratory emergencies",
+     "systems": [
+      "resp"
+     ],
+     "min": 11,
+     "max": 11
+    },
+    {
+     "label": "Neurological emergencies",
+     "systems": [
+      "neuro"
+     ],
+     "min": 11,
+     "max": 11
+    },
+    {
+     "label": "Gastrointestinal emergencies",
+     "systems": [
+      "gi"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Genitourinary, gynecologic & obstetric emergencies",
+     "systems": [
+      "gugyn"
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "label": "Mental health emergencies",
+     "systems": [
+      "mental"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Medical emergencies",
+     "systems": [
+      "medical"
+     ],
+     "min": 10,
+     "max": 10
+    },
+    {
+     "label": "Musculoskeletal & wound emergencies",
+     "systems": [
+      "ortho"
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "label": "Head, eye, ear, nose & throat emergencies",
+     "systems": [
+      "heent"
+     ],
+     "min": 7,
+     "max": 7
+    },
+    {
+     "label": "Environment, toxicology & communicable disease",
+     "systems": [
+      "enviro"
+     ],
+     "min": 9,
+     "max": 9
+    },
+    {
+     "label": "Professional issues",
+     "systems": [
+      "pro"
+     ],
+     "min": 8,
+     "max": 8
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-tb-nav-pad-off>
+<head>
+<script>
+/* Campaign tags from the landing URL, kept for this tab only (sessionStorage "tb_utm"),
+   same as the rest of the site. Values cut to 64 chars. */
+(function () {
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], u = {}, found = false;
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = (q.get(k) || "").trim().slice(0, 64); if (v) { u[k] = v; found = true; } });
+  } catch (e) {}
+  try {
+    if (found) sessionStorage.setItem("tb_utm", JSON.stringify(u));
+    else {
+      var saved = JSON.parse(sessionStorage.getItem("tb_utm") || "{}") || {};
+      KEYS.forEach(function (k) { if (typeof saved[k] === "string" && saved[k]) u[k] = saved[k].slice(0, 64); });
+    }
+  } catch (e) {}
+  window.tbUtm = u;
+})();
+</script>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Free CEN Practice Questions for Emergency Nurses | TebScribe</title>
+<meta name="description" content="Free CEN practice questions, a timed 175-question exam and a study guide for each area of the 2026 outline. No sign-up. Not affiliated with BCEN." />
+<link rel="canonical" href="https://tebscribe.com/cen/" />
+<meta property="og:title" content="Free CEN Practice Questions for Emergency Nurses | TebScribe" />
+<meta property="og:description" content="Free CEN practice questions, a timed 175-question exam and a study guide for each area of the 2026 outline. No sign-up. Not affiliated with BCEN." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tebscribe.com/cen/" />
+<meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#06070C" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" type="image/png" sizes="32x32" href="/exam-prep/icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="/exam-prep/icons/apple-touch-icon.png" />
+<link rel="manifest" href="manifest.webmanifest" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="CEN Practice" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"CEN Practice by TebScribe","alternateName":"CEN Practice","url":"https://tebscribe.com/cen/","description":"Free practice questions and study guides for the CEN exam (Certified Emergency Nurse exam), for emergency nurses. Original questions drafted with AI assistance; not yet reviewed by a physician. Runs in the browser with no account. For study practice only. CEN is a credential of the Board of Certification for Emergency Nursing (BCEN), which is not affiliated with and does not sponsor or endorse this site.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"student","audienceType":"Nurses"},"isPartOf":{"@type":"WebSite","name":"TebScribe","url":"https://tebscribe.com/"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"}}</script>
+<script src="/tb-nav.js?v=2"></script>
+<script defer src="/tb-consent.js?v=4" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-beacon.js" data-property="tebscribe"></script>
+<link rel="stylesheet" href="/exam-prep/css/practice.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/exam.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/sim.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/views.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/report.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/learn.css?v=2" />
+<link rel="stylesheet" href="/exam-prep/css/guides.css?v=2" />
+</head>
+<body>
+<a class="tbq-skip" href="#tbq-app">Skip to the practice app</a>
+
+<main id="tbq-app" tabindex="-1">
+ <!-- Static intro: what a reader or a search engine gets without JavaScript. app.js lifts it into the Home view.
+      Written by _tools/exam-prep/build.mjs. -->
+ <section id="tbq-intro" class="tbq-intro">
+  <div class="tbq-intro__hero">
+  <div class="tbq-intro__main">
+  <p class="tbq-crumb"><span class="tbq-crumb__back"><a href="/exams/">&larr; All exams</a> · </span><a href="#/guides">Study guides by subject</a></p>
+  <h1>Free CEN practice for emergency nurses</h1>
+  <p class="tbq-lede"><strong class="tbq-start">Start now. No sign-up, no ads, no cost.</strong> 207 original practice questions for the Certified Emergency Nurse exam, with exam-style timing, an explanation for every choice, memory aids and 11 study guides. Add it to your phone&#39;s home screen and it works offline, between patients or on the train.</p>
+  </div>
+  <div class="tbq-intro__side">
+  <p class="tbq-ask">All we ask is honest feedback: tell us what works, what doesn't and what you need next. <a href="#/feedback">Tell us what you need</a>.</p>
+
+  <noscript>
+   <p class="tbq-banner tbq-banner--warning">This practice tool needs JavaScript to run tests and save your progress. Turn JavaScript on in your browser and reload this page. To send us feedback, email <a href="mailto:support@tebscribe.com?subject=CEN%20practice%20feedback">support@tebscribe.com</a>.</p>
+  </noscript>
+  </div>
+  </div>
+
+  <div class="tbq-intro__more">
+  <section class="tbq-intro__part" aria-labelledby="the-exam">
+  <h2 id="the-exam">What the exam looks like</h2>
+  <p>The CEN is the certification exam for registered nurses who work in emergency care. It has 175 questions in three hours: 150 count and 25 are unscored trial items. The outline in force since July 2026 has eleven areas, led by cardiovascular (18 questions), respiratory (17), neurological (17) and medical emergencies (15), with 12 on professional issues such as triage, mass casualty, consent and forensic evidence. You need 99 of the 150 scored questions correct to pass.</p>
+  <p class="tbq-small">Source: <a href="https://bcen.org/wp-content/uploads/2025/12/BCEN-CEN-ECO-2025-effective-07-2026_FINAL.pdf" rel="noopener">CEN content outline, July 2026 (PDF)</a> · <a href="https://bcen.org/?p=12439" rel="noopener">Questions about the CEN (BCEN)</a>, checked December 25, 2026. Formats change, so confirm on the official page.</p>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="subjects">
+  <h2 id="subjects">Subjects and study guides</h2>
+  <p>The published outline gives each subject a share of the exam, and the simulation here follows it. Each name opens the study guide:</p>
+  <ul>
+   <li><a href="#/guides/cardio">Cardiovascular emergencies</a>: 12%</li>
+   <li><a href="#/guides/resp">Respiratory emergencies</a>: 11%</li>
+   <li><a href="#/guides/neuro">Neurological emergencies</a>: 11%</li>
+   <li><a href="#/guides/medical">Medical emergencies</a>: 10%</li>
+   <li><a href="#/guides/gi">Gastrointestinal emergencies</a>: 9%</li>
+   <li><a href="#/guides/mental">Mental health emergencies</a>: 9%</li>
+   <li><a href="#/guides/enviro">Environment, toxicology &amp; communicable disease</a>: 9%</li>
+   <li><a href="#/guides/pro">Professional issues</a>: 8%</li>
+   <li><a href="#/guides/gugyn">Genitourinary, gynecologic &amp; obstetric emergencies</a>: 7%</li>
+   <li><a href="#/guides/ortho">Musculoskeletal &amp; wound emergencies</a>: 7%</li>
+   <li><a href="#/guides/heent">Head, eye, ear, nose &amp; throat emergencies</a>: 7%</li>
+  </ul>
+  <p class="tbq-small">Worked out from the number of scored questions in each area of the July 2026 outline (150 in all), rounded to whole percentages.</p>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="whats-in">
+  <h2 id="whats-in">What is in it</h2>
+  <ul>
+   <li><strong>Study guides.</strong> One for each subject: where to focus for this exam, must-know facts, memory aids, compare tables, decision pathways and common traps. <a href="#/guides">Open the study guides</a>.</li>
+   <li><strong>An exam simulation.</strong> 175 questions in one 3-hour sitting. It is TebScribe&#39;s own practice screen, not the official software.</li>
+   <li><strong>Build your own test.</strong> Choose the subjects and question types, the number of questions, when to see the explanations, and whether a timer runs.</li>
+   <li><strong>An explanation for every question.</strong> Why the answer is right, why each other choice is wrong, the high-yield points and what to review next.</li>
+   <li><strong>Your own performance view.</strong> Accuracy by subject and question type, shown as a range, plus a study plan built from your exam date, the reviews that are due and the questions you missed.</li>
+   <li><strong>Saved in this browser only.</strong> No account and no sign-up. Your answers and notes stay on this device, and you can export a backup file, move it to another device or delete everything at any time. Only if you accepted analytics on the site&#39;s cookie banner, the app also sends anonymous usage counts to Google Analytics (which questions were answered and whether correctly, test starts and finishes, reported questions, and the choices ticked on the feedback form), with no notes, written text or personal details. No ads, and we never sell your data.</li>
+   <li><strong>Works offline.</strong> Add it to your home screen from the browser (<a href="#/install">how</a>). After the first visit it works without a connection, except in private windows.</li>
+   <li><strong>New to the emergency department?</strong> The study guides also work as a refresher on triage, trauma, toxicology and the time-critical conditions.</li>
+  </ul>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="how-made">
+  <h2 id="how-made">How the questions were made, and what this is not</h2>
+  <ul>
+   <li><strong>Drafted with AI, not yet physician-reviewed.</strong> All questions are original. An independent AI reader checked each one a second time. Unless a question says so, no physician has reviewed it yet, and it carries the label &ldquo;Draft: awaiting physician review&rdquo;. Drafts can contain mistakes: check anything that looks wrong against a current reference, and report it.</li>
+   <li><strong>Not official.</strong> CEN is a credential of the Board of Certification for Emergency Nursing (BCEN), which is not affiliated with and does not sponsor or endorse this site.</li>
+   <li><strong>Not real exam questions.</strong> Nothing here is copied or recalled from an actual examination.</li>
+   <li><strong>Not a score predictor.</strong> The tool does not estimate your score or your chance of passing.</li>
+   <li><strong>Not medical advice.</strong> It is for study practice only and must not be used to make decisions about patient care.</li>
+  </ul>
+  </section>
+  </div>
+ </section>
+</main>
+
+<div id="tbq-status" class="tbq-vh" role="status" aria-live="polite"></div>
+<div id="tbq-overlays"></div>
+
+<footer class="tbq-foot"><p>CEN Practice by TebScribe is for study only and is not medical advice. CEN is a credential of the Board of Certification for Emergency Nursing (BCEN), which is not affiliated with and does not sponsor or endorse this site. <a href="/exams/">All exams</a> · <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+
+<script defer src="exam.js?v=2"></script>
+<script defer src="/exam-prep/js/store.js?v=2"></script>
+<script defer src="/exam-prep/js/report.js?v=2"></script>
+<script defer src="/exam-prep/js/analytics.js?v=2"></script>
+<script defer src="/exam-prep/js/app.js?v=2"></script>
+<script defer src="/exam-prep/js/grow.js?v=2"></script>
+<script defer src="/exam-prep/js/exam.js?v=2"></script>
+<script defer src="/exam-prep/js/sim.js?v=2"></script>
+<script defer src="/exam-prep/js/views.js?v=2"></script>
+<script defer src="/exam-prep/js/report-ui.js?v=2"></script>
+<script defer src="/exam-prep/js/learn.js?v=2"></script>
+<script defer src="/exam-prep/js/guides.js?v=2"></script>
+<script defer src="/exam-prep/js/memorize.js?v=2"></script>
+<script defer src="/exam-prep/js/feedback.js?v=2"></script>
+</body>
+</html>

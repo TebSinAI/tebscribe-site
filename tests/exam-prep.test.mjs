@@ -1,4 +1,4 @@
-// Checks for the exam pages built on /exam-prep/ (PANCE, PANRE, AANP FNP, ANCC FNP, IM-ITE, ABIM): the generated files are
+// Checks for the exam pages built on /exam-prep/ (PA, NP, internal medicine and nursing exams): the generated files are
 // up to date, each page keeps its own storage and caches, the real store loads each bank, a full simulation has the right
 // shape and follows the outline, and every subject has a study guide. Usage: node tests/exam-prep.test.mjs
 import assert from "node:assert/strict";
@@ -64,6 +64,28 @@ for (const e of EXAMS) {
     for (const g of guides) assert.ok(g.focus[e.audience].length >= 3 && S.counts({ step: e.id, systems: [g.system] }).total >= 8, g.system);
   });
 }
+await test("select-all questions: stored in order, all or nothing, building the set is not an answer change", async () => {
+  const cfg = (() => { const s = { window: {} }; vm.runInNewContext(read("nclex-rn/exam.js"), s); return JSON.parse(JSON.stringify(s.window.TB_EXAM)); })();
+  globalThis.TB_EXAM = cfg;
+  delete require.cache[require.resolve("../exam-prep/js/store.js")];
+  const storage = mem(), S = require("../exam-prep/js/store.js").create({ storage, fetchJson: async (u) => JSON.parse(read(u.replace(/^\//, ""))) });
+  await S.loadBank();
+  const all = S.bank().questions, many = all.filter((q) => q.answer.length > 1);
+  assert.ok(many.length / all.length > 0.2, `only ${many.length} select-all questions`);
+  const r = S.createSession({ step: "nclexrn", mode: "tutor", pool: "all", count: all.length, seed: 3 });
+  assert.ok(r.ok, r.message);
+  const sid = r.session.id, ids = r.session.qids.filter((id) => S.getQuestion(id).answer.length > 1), one = r.session.qids.find((id) => S.getQuestion(id).answer.length === 1);
+  const q = S.getQuestion(ids[0]), a = q.answer;
+  for (let i = 1; i <= a.length; i++) assert.ok(S.recordAnswer(sid, q.id, { selected: a.slice(0, i) }).ok);
+  let x = S.submitQuestion(sid, q.id); assert.equal(x.correct, true); assert.equal(x.selected, a);
+  assert.equal(S.getSession(sid).items[q.id].changes, 0);
+  const p = S.getQuestion(ids[1]); S.recordAnswer(sid, p.id, { selected: p.answer.slice(0, -1) });
+  x = S.submitQuestion(sid, p.id); assert.equal(x.correct, false, "part of the set is not correct");
+  assert.equal(S.recordAnswer(sid, ids[2], { selected: "BA" }).ok, false, "out of order");
+  assert.equal(S.recordAnswer(sid, ids[2], { selected: "AA" }).ok, false, "repeated letter");
+  assert.equal(S.recordAnswer(sid, one, { selected: "AB" }).ok, false, "two letters on a one-answer question");
+  assert.equal(S.getHistory(q.id).attempts[0].selected, a);
+});
 await test("the list of exams links every page", () => { const h = read("exams/index.html"); for (const e of EXAMS) assert.ok(h.includes(`href="/${e.dir}/"`), e.dir); });
 console.log(`exam-prep tests: ${pass}/${pass + bad} passed, ${bad} failing`);
 process.exit(bad ? 1 : 0);

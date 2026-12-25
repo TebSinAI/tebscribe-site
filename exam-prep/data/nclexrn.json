@@ -1,0 +1,146 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "steps": [
+  {
+   "id": "nclexrn",
+   "label": "NCLEX-RN"
+  }
+ ],
+ "exam": {
+  "nclexrn": {
+   "label": "NCLEX-RN",
+   "blocks": 1,
+   "blockSize": 150,
+   "blockSeconds": 18000,
+   "breakSeconds": 0,
+   "note": "From the National Council of State Boards of Nursing (NCSBN), checked December 25, 2026: 150 questions, the longest version of the exam, in one 5-hour sitting (the real exam is adaptive and can stop from question 85)."
+  }
+ },
+ "readiness": {
+  "minQuestions": 100
+ },
+ "files": [
+  {
+   "file": "care.json",
+   "count": 32,
+   "step": "nclexrn",
+   "title": "Management & coordination of care"
+  },
+  {
+   "file": "safety.json",
+   "count": 30,
+   "step": "nclexrn",
+   "title": "Safety & infection prevention"
+  },
+  {
+   "file": "promo.json",
+   "count": 28,
+   "step": "nclexrn",
+   "title": "Health promotion & maintenance"
+  },
+  {
+   "file": "psych.json",
+   "count": 30,
+   "step": "nclexrn",
+   "title": "Psychosocial integrity"
+  },
+  {
+   "file": "comfort.json",
+   "count": 28,
+   "step": "nclexrn",
+   "title": "Basic care & comfort"
+  },
+  {
+   "file": "pharm.json",
+   "count": 38,
+   "step": "nclexrn",
+   "title": "Medications & IV therapy"
+  },
+  {
+   "file": "risk.json",
+   "count": 32,
+   "step": "nclexrn",
+   "title": "Reduction of risk potential"
+  },
+  {
+   "file": "adapt.json",
+   "count": 36,
+   "step": "nclexrn",
+   "title": "Physiological adaptation"
+  }
+ ],
+ "blueprint": {
+  "nclexrn": {
+   "approximate": true,
+   "source": "https://www.nclex.com/files/2026_rn_test-plan.pdf",
+   "note": "Ranges from the April 2026 test plan, by client-needs category. The simulation here uses the middle of each range.",
+   "areas": [
+    {
+     "label": "Management & coordination of care",
+     "systems": [
+      "care"
+     ],
+     "min": 15,
+     "max": 21
+    },
+    {
+     "label": "Safety & infection prevention",
+     "systems": [
+      "safety"
+     ],
+     "min": 10,
+     "max": 16
+    },
+    {
+     "label": "Health promotion & maintenance",
+     "systems": [
+      "promo"
+     ],
+     "min": 6,
+     "max": 12
+    },
+    {
+     "label": "Psychosocial integrity",
+     "systems": [
+      "psych"
+     ],
+     "min": 6,
+     "max": 12
+    },
+    {
+     "label": "Basic care & comfort",
+     "systems": [
+      "comfort"
+     ],
+     "min": 6,
+     "max": 12
+    },
+    {
+     "label": "Medications & IV therapy",
+     "systems": [
+      "pharm"
+     ],
+     "min": 13,
+     "max": 19
+    },
+    {
+     "label": "Reduction of risk potential",
+     "systems": [
+      "risk"
+     ],
+     "min": 9,
+     "max": 15
+    },
+    {
+     "label": "Physiological adaptation",
+     "systems": [
+      "adapt"
+     ],
+     "min": 11,
+     "max": 17
+    }
+   ]
+  }
+ }
+}

@@ -131,13 +131,13 @@
       pg.appendChild(h("section.tbq-stack--sm", { "aria-labelledby": "tbl-miss" }, h("h2.tbq-h2#tbl-miss", null, "Missed and not answered (" + missed.length + ")"),
         h("ul.tbl-qlist", null, missed.map(function (it) {
           return qRow("#/review/" + sid + "/" + (it.index + 1) + "?area=" + key + "&f=wrong", topicOf(S().getQuestion(it.qid)),
-            (it.selected == null ? "No answer" : "Your answer: " + it.selected) + " · Correct answer: " + it.answer, verdict(it));
+            (it.selected == null ? "No answer" : "Your answer: " + TBQ.multi.say(it.selected)) + " · Correct answer: " + TBQ.multi.say(it.answer), verdict(it));
         }))));
     }
     if (right.length) {
       pg.appendChild(h("details.tbl-details", missed.length ? null : { open: true }, h("summary", null, "Correct (" + right.length + ")"),
         h("ul.tbl-qlist", null, right.map(function (it) {
-          return qRow("#/review/" + sid + "/" + (it.index + 1) + "?area=" + key, topicOf(S().getQuestion(it.qid)), "Your answer: " + it.selected + " · Correct", verdict(it));
+          return qRow("#/review/" + sid + "/" + (it.index + 1) + "?area=" + key, topicOf(S().getQuestion(it.qid)), "Your answer: " + TBQ.multi.say(it.selected) + " · Correct", verdict(it));
         }))));
     }
     pg.appendChild(h("div.tbq-row", null, link("Back to results", "#/results/" + sid, "secondary")));
@@ -187,7 +187,7 @@
     function row(id, fq) {
       var q = S().getQuestion(id), l = lastOf(id);
       return qRow("#/question/" + enc(id) + "?from=stats" + (fq ? "&f=all" : "") + qs, topicOf(q),
-        (l ? (l.selected == null ? "No answer" : "Your most recent answer: " + l.selected) + " · Correct answer: " + (q ? q.answer : "?") + " · " + fmtDate(l.at) : ""),
+        (l ? (l.selected == null ? "No answer" : "Your most recent answer: " + TBQ.multi.say(l.selected)) + " · Correct answer: " + (q ? TBQ.multi.say(q.answer) : "?") + " · " + fmtDate(l.at) : ""),
         l && l.correct ? h("span.tbq-chip.tbq-chip--ok", null, "Correct") : h("span.tbq-chip.tbq-chip--bad", null, "Incorrect"));
     }
     if (missed.length) pg.appendChild(h("section.tbq-stack--sm", { "aria-labelledby": "tbl-smiss" }, h("h2.tbq-h2#tbl-smiss", null, "Wrong on your most recent try (" + missed.length + ")"),
@@ -303,7 +303,7 @@
         sec.appendChild(h("article.tbl-hy__item.tbq-card.tbq-card--flat.tbq-stack--sm", null,
           h("h3.tbq-h3", null, h("a", { href: "#/question/" + enc(id) + qs }, topicOf(qq))),
           h("p.tbq-small.tbq-muted", null, [lab("step", qq.step), g === "system" ? lab("discipline", qq.discipline) : lab("system", qq.system),
-            l ? (l.selected == null ? "no answer" : "your answer " + l.selected) + ", correct " + qq.answer : null].filter(Boolean).join(" · ")),
+            l ? (l.selected == null ? "no answer" : "your answer " + TBQ.multi.say(l.selected)) + ", correct " + TBQ.multi.say(qq.answer) : null].filter(Boolean).join(" · ")),
           !hy && ex.pearl ? h("div.tbx-exp__part.tbx-exp__pearl", null, h("h4.tbx-exp__h", null, "Bottom line"), h("p", null, ex.pearl)) : null,
           hy, mn));
       });

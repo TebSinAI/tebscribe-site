@@ -460,18 +460,18 @@
       if (moveFocus) K.focus(head);
     }
     function buildItem(q, id) {
-      var name = "tbs-c" + id.replace(/[^\w-]/g, ""), leadId = name + "-lead";
+      var M = TBQ.multi, many = M.is(q), name = "tbs-c" + id.replace(/[^\w-]/g, ""), leadId = name + "-lead";
       var stem = el("div.tbs-stem", null, K.splitParas(q.stem).map(function (t) { return el("p.tbs-para", null, t); }));
-      var lead = el("p.tbs-para.tbs-lead", { id: leadId }, q.lead);
+      var lead = el("p.tbs-para.tbs-lead", { id: leadId }, q.lead + (many ? " " + M.hint : ""));
       var rows = [];
-      var box = el("div.tbs-answers", { role: "radiogroup", "aria-labelledby": leadId });
+      var box = el("div.tbs-answers", { role: many ? "group" : "radiogroup", "aria-labelledby": leadId });
       q.choices.forEach(function (c) {
-        var input = el("input", { type: "radio", name: name, value: c.id, id: name + "-" + c.id });
+        var input = el("input", { type: many ? "checkbox" : "radio", name: name, value: c.id, id: name + "-" + c.id });
         var sr = el("span.tbq-vh");
         var lab = el("label.tbs-opt__main", { for: name + "-" + c.id }, input, el("span.tbs-opt__letter", null, c.id + ")"), sr, el("span.tbs-opt__text", null, c.text));
         var so = el("button.tbs-so", { type: "button", "aria-pressed": "false", "aria-label": "Strike out option " + c.id, title: "Strikeout" }, el("span.tbs-so__g", { "aria-hidden": "true" }, "ab"));
         var row = el("div.tbs-opt", { dataset: { id: c.id } }, lab, so);
-        input.addEventListener("change", function () { if (input.checked) select(c.id); });
+        input.addEventListener("change", function () { if (many) select(M.toggle(qst.selected, c.id)); else if (input.checked) select(c.id); });
         so.addEventListener("click", function () { strike(c.id); });
         // right-click, or Ctrl + click (on a Mac Ctrl + click arrives as a right-click)
         lab.addEventListener("contextmenu", function (e) { e.preventDefault(); strike(c.id); });
@@ -481,7 +481,7 @@
       });
       function sync() {
         rows.forEach(function (r) {
-          var st = qst.struck.indexOf(r.id) > -1, sel = qst.selected === r.id;
+          var st = qst.struck.indexOf(r.id) > -1, sel = M.has(qst.selected, r.id);
           r.input.checked = sel;
           r.row.classList.toggle("is-selected", sel);
           r.row.classList.toggle("is-struck", st);
@@ -496,14 +496,14 @@
     function select(id) {
       if (state !== "item" || !cur || qst.selected === id) { if (cur) cur.sync(); return; }
       var patch = { selected: id, elapsedMs: item(qid()).elapsedMs };
-      if (qst.struck.indexOf(id) > -1) { qst.struck = qst.struck.filter(function (s) { return s !== id; }); patch.struck = qst.struck; }
+      if (id && qst.struck.some(function (s) { return TBQ.multi.has(id, s); })) { qst.struck = qst.struck.filter(function (s) { return !TBQ.multi.has(id, s); }); patch.struck = qst.struck; }
       save(patch);
       qst.selected = id; cur.sync(); drawGoto();
-      say("Option " + id + " selected.");
+      say(!id ? "Answer cleared." : (id.length > 1 ? "Options " + TBQ.multi.say(id) : "Option " + id) + " selected.");
     }
     function strike(id) {
       if (state !== "item" || !cur) return;
-      if (qst.selected === id) { cur.sync(); say("Option " + id + " is your answer. Choose another option before striking it out."); return; }
+      if (TBQ.multi.has(qst.selected, id)) { cur.sync(); say("Option " + id + " is your answer. Choose another option before striking it out."); return; }
       var on = qst.struck.indexOf(id) < 0;
       qst.struck = on ? qst.struck.concat([id]) : qst.struck.filter(function (s) { return s !== id; });
       save({ struck: qst.struck });
@@ -896,7 +896,7 @@
         var c = cur.rows[i];
         if (!c) return false;
         if (e && e.shiftKey) { strike(c.id); return; }
-        select(c.id); K.focus(c.input);
+        select(TBQ.multi.is(S.getQuestion(qid())) ? TBQ.multi.toggle(qst.selected, c.id) : c.id); K.focus(c.input);
         try { c.row.scrollIntoView({ block: "nearest" }); } catch (err) { /* old browser */ }
       };
     });
