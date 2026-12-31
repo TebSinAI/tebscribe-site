@@ -1,0 +1,363 @@
+{
+ "version": 1,
+ "updated": "2026-12-31",
+ "steps": [
+  {
+   "id": "pance",
+   "label": "PANCE (PA)"
+  },
+  {
+   "id": "fnp",
+   "label": "FNP (NP)"
+  }
+ ],
+ "exam": {
+  "pance": {
+   "label": "PANCE",
+   "blocks": 5,
+   "blockSize": 60,
+   "blockSeconds": 3600,
+   "breakSeconds": 2700,
+   "note": "From the NCCPA (https://www.nccpa.net/become-certified/), checked December 31, 2026: 300 multiple-choice questions in five blocks of 60, 60 minutes per block, 45 minutes of total break time between blocks and a 15-minute tutorial. Confirm with the NCCPA before the exam.",
+   "days": [
+    {
+     "id": "exam1",
+     "label": "Practice Exam 1",
+     "short": "Exam 1",
+     "tag": "form-1",
+     "tagLabel": "Practice Exam 1",
+     "items": 300,
+     "blocks": 5
+    },
+    {
+     "id": "exam2",
+     "label": "Practice Exam 2",
+     "short": "Exam 2",
+     "tag": "form-2",
+     "tagLabel": "Practice Exam 2",
+     "items": 300,
+     "blocks": 5
+    }
+   ]
+  },
+  "fnp": {
+   "label": "FNP",
+   "blocks": 1,
+   "blockSize": 175,
+   "blockSeconds": 12600,
+   "breakSeconds": 0,
+   "note": "From the ANCC (https://www.nursingworld.org/our-certifications/family-nurse-practitioner/) and the NPCB (FNP candidate handbook), checked December 31, 2026: ANCC FNP-BC has 175 questions (150 scored) in 3.5 hours; NPCB FNP has 150 questions (135 scored) in 3 hours. Confirm with your board before the exam.",
+   "days": [
+    {
+     "id": "exam1",
+     "label": "Practice Exam 1 (175 questions, 3.5 hours)",
+     "short": "Exam 1 \u00b7 175",
+     "tag": "form-1",
+     "tagLabel": "Practice Exam 1",
+     "items": 175,
+     "blocks": 1,
+     "blockSize": 175,
+     "blockSeconds": 12600
+    },
+    {
+     "id": "exam1-150",
+     "label": "Practice Exam 1 (150 questions, 3 hours)",
+     "short": "Exam 1 \u00b7 150",
+     "tag": "form-1",
+     "tagLabel": "Practice Exam 1",
+     "items": 150,
+     "blocks": 1,
+     "blockSize": 150,
+     "blockSeconds": 10800
+    },
+    {
+     "id": "exam2",
+     "label": "Practice Exam 2 (175 questions, 3.5 hours)",
+     "short": "Exam 2 \u00b7 175",
+     "tag": "form-2",
+     "tagLabel": "Practice Exam 2",
+     "items": 175,
+     "blocks": 1,
+     "blockSize": 175,
+     "blockSeconds": 12600
+    },
+    {
+     "id": "exam2-150",
+     "label": "Practice Exam 2 (150 questions, 3 hours)",
+     "short": "Exam 2 \u00b7 150",
+     "tag": "form-2",
+     "tagLabel": "Practice Exam 2",
+     "items": 150,
+     "blocks": 1,
+     "blockSize": 150,
+     "blockSeconds": 10800
+    }
+   ]
+  }
+ },
+ "readiness": {
+  "minQuestions": 100
+ },
+ "blueprint": {
+  "pance": {
+   "approximate": false,
+   "source": "https://www.nccpa.net/pance-content-blueprint/",
+   "note": "PANCE content blueprint (effective January 2025), checked December 31, 2026.",
+   "areas": [
+    {
+     "label": "Cardiovascular",
+     "systems": [
+      "cardiovascular"
+     ],
+     "min": 10,
+     "max": 12
+    },
+    {
+     "label": "Dermatologic",
+     "systems": [
+      "dermatologic"
+     ],
+     "min": 3,
+     "max": 5
+    },
+    {
+     "label": "Endocrine",
+     "systems": [
+      "endocrine"
+     ],
+     "min": 5,
+     "max": 7
+    },
+    {
+     "label": "Eyes, ears, nose & throat",
+     "systems": [
+      "eent"
+     ],
+     "min": 5,
+     "max": 7
+    },
+    {
+     "label": "Gastrointestinal & nutrition",
+     "systems": [
+      "gastrointestinal"
+     ],
+     "min": 7,
+     "max": 9
+    },
+    {
+     "label": "Genitourinary",
+     "systems": [
+      "genitourinary"
+     ],
+     "min": 3,
+     "max": 5
+    },
+    {
+     "label": "Hematologic",
+     "systems": [
+      "hematologic"
+     ],
+     "min": 4,
+     "max": 6
+    },
+    {
+     "label": "Infectious diseases",
+     "systems": [
+      "infectious"
+     ],
+     "min": 6,
+     "max": 8
+    },
+    {
+     "label": "Musculoskeletal",
+     "systems": [
+      "musculoskeletal"
+     ],
+     "min": 7,
+     "max": 9
+    },
+    {
+     "label": "Neurologic",
+     "systems": [
+      "neurologic"
+     ],
+     "min": 6,
+     "max": 8
+    },
+    {
+     "label": "Psychiatry & behavioral",
+     "systems": [
+      "psychiatric"
+     ],
+     "min": 6,
+     "max": 8
+    },
+    {
+     "label": "Pulmonary",
+     "systems": [
+      "pulmonary"
+     ],
+     "min": 8,
+     "max": 10
+    },
+    {
+     "label": "Renal",
+     "systems": [
+      "renal"
+     ],
+     "min": 4,
+     "max": 6
+    },
+    {
+     "label": "Reproductive",
+     "systems": [
+      "reproductive"
+     ],
+     "min": 6,
+     "max": 8
+    },
+    {
+     "label": "Professional practice",
+     "systems": [
+      "professional"
+     ],
+     "min": 5,
+     "max": 7
+    }
+   ]
+  },
+  "fnp": {
+   "approximate": true,
+   "source": "https://www.nursingworld.org/our-certifications/family-nurse-practitioner/",
+   "note": "The FNP boards publish practice domains and age groups, not body-system weights. These system weights are this site's estimate for primary care practice.",
+   "areas": [
+    {
+     "label": "Cardiovascular",
+     "systems": [
+      "cardiovascular"
+     ],
+     "min": 9,
+     "max": 13
+    },
+    {
+     "label": "Endocrine",
+     "systems": [
+      "endocrine"
+     ],
+     "min": 7,
+     "max": 11
+    },
+    {
+     "label": "Gastrointestinal & nutrition",
+     "systems": [
+      "gastrointestinal"
+     ],
+     "min": 5,
+     "max": 9
+    },
+    {
+     "label": "Genitourinary",
+     "systems": [
+      "genitourinary"
+     ],
+     "min": 5,
+     "max": 9
+    },
+    {
+     "label": "Eyes, ears, nose & throat",
+     "systems": [
+      "eent"
+     ],
+     "min": 5,
+     "max": 9
+    },
+    {
+     "label": "Hematologic",
+     "systems": [
+      "hematologic"
+     ],
+     "min": 2,
+     "max": 6
+    },
+    {
+     "label": "Immune & allergy",
+     "systems": [
+      "immune"
+     ],
+     "min": 1,
+     "max": 5
+    },
+    {
+     "label": "Dermatologic",
+     "systems": [
+      "dermatologic"
+     ],
+     "min": 5,
+     "max": 9
+    },
+    {
+     "label": "Musculoskeletal",
+     "systems": [
+      "musculoskeletal"
+     ],
+     "min": 5,
+     "max": 9
+    },
+    {
+     "label": "Neurologic",
+     "systems": [
+      "neurologic"
+     ],
+     "min": 4,
+     "max": 8
+    },
+    {
+     "label": "Psychiatry & behavioral",
+     "systems": [
+      "psychiatric"
+     ],
+     "min": 5,
+     "max": 9
+    },
+    {
+     "label": "Reproductive",
+     "systems": [
+      "reproductive"
+     ],
+     "min": 6,
+     "max": 10
+    },
+    {
+     "label": "Pulmonary",
+     "systems": [
+      "pulmonary"
+     ],
+     "min": 7,
+     "max": 11
+    },
+    {
+     "label": "Professional practice",
+     "systems": [
+      "professional"
+     ],
+     "min": 4,
+     "max": 8
+    }
+   ]
+  }
+ },
+ "files": [
+  {
+   "file": "fnp-eent-f1.json",
+   "count": 13,
+   "step": "fnp",
+   "title": "FNP \u00b7 Eyes, ears, nose & throat: practice exam 1"
+  },
+  {
+   "file": "pance-cardiovascular-b-f1.json",
+   "count": 16,
+   "step": "pance",
+   "title": "PANCE \u00b7 Cardiovascular (part B): practice exam 1"
+  }
+ ]
+}
