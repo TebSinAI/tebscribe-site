@@ -1,0 +1,352 @@
+[
+  {
+    "id": "em-renal-f1-001",
+    "step": "qe",
+    "system": "renal-gu",
+    "discipline": "treatment",
+    "topic": "Hyperkalemia with QRS widening after missed dialysis",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-critical", "hyperkalemia", "dialysis"],
+    "stem": "A 58-year-old man with end-stage kidney disease on hemodialysis missed his last two sessions. He reports generalized weakness. Pulse is 46/min and blood pressure is 118/72 mm Hg. Point-of-care potassium is 7.8 mEq/L. The ECG shows peaked T waves, absent P waves and a QRS duration of 150 ms. Nephrology has been called for emergent dialysis.",
+    "lead": "Which of the following is the most appropriate initial treatment?",
+    "choices": [
+      {"id": "A", "text": "Albuterol 10 mg nebulized"},
+      {"id": "B", "text": "Calcium gluconate 3 g IV"},
+      {"id": "C", "text": "Insulin 10 units IV with dextrose"},
+      {"id": "D", "text": "Sodium bicarbonate 100 mEq IV"},
+      {"id": "E", "text": "Sodium zirconium cyclosilicate 10 g PO"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Hyperkalemia with ECG changes (especially QRS widening or bradycardia) is treated first with IV calcium to stabilize the cardiac membrane, before shifting or removing potassium.",
+      "correct": "This patient has life-threatening hyperkalemia with conduction toxicity: loss of P waves, a wide QRS and bradycardia. IV calcium antagonizes the effect of potassium on the myocardial resting membrane potential and restores the threshold gap within 1 to 3 minutes. It does not lower serum potassium, but it buys time and is the first drug given whenever the ECG shows anything beyond isolated peaked T waves.\n\nCalcium gluconate 3 g (about 30 mL of 10% solution) delivers roughly the same elemental calcium as 1 g of calcium chloride and is safer through a peripheral line. Repeat the dose if the ECG does not improve within 5 minutes; the effect lasts only 30 to 60 minutes. Shifting agents (insulin with dextrose, nebulized albuterol) follow immediately, and hemodialysis is the definitive treatment in an anuric dialysis patient.",
+      "distractors": {
+        "A": "High-dose nebulized albuterol shifts potassium into cells and lowers it by about 0.5 to 1 mEq/L within 30 minutes. It is an important second step but does nothing to protect the myocardium in the first minutes.",
+        "C": "Insulin with dextrose is the most reliable shifting agent and should be given right after calcium. Its onset is 10 to 20 minutes, too slow to be the first drug when the QRS is already widened.",
+        "D": "Bicarbonate has a weak and inconsistent potassium-lowering effect in dialysis patients without significant acidosis. It may be reasonable with severe metabolic acidosis or in cardiac arrest, but it is not first-line membrane therapy.",
+        "E": "Oral potassium binders remove potassium from the gut over hours. They are useful adjuncts or bridges but have no role as the immediate treatment of conduction toxicity."
+      },
+      "pearl": "Wide QRS or bradycardia with hyperkalemia: calcium first, then shift, then remove.",
+      "highYield": [
+        "ECG changes progress from peaked T waves to PR prolongation and loss of P waves, QRS widening, sine wave and then asystole or ventricular fibrillation.",
+        "Calcium gluconate 3 g is roughly equivalent in elemental calcium to calcium chloride 1 g; chloride is preferred through a central line or in arrest.",
+        "IV calcium acts within minutes and lasts 30 to 60 minutes; repeat it if ECG changes persist.",
+        "Insulin 10 units IV (or 5 units in kidney failure to reduce hypoglycemia) with dextrose lowers potassium by about 0.6 to 1 mEq/L; monitor glucose for hours.",
+        "Hemodialysis is the definitive treatment for severe hyperkalemia in kidney failure."
+      ],
+      "mnemonic": {"type": "rule", "source": "original", "text": "Shield, shift, then remove", "meaning": "Shield the heart with calcium, shift potassium into cells with insulin-dextrose and albuterol, then remove it from the body with dialysis, binders or diuretics."}
+    },
+    "refs": ["Review: emergency management of hyperkalemia with ECG changes"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-renal-f1-002",
+    "step": "qe",
+    "system": "renal-gu",
+    "discipline": "disposition",
+    "topic": "Fournier gangrene in an older man with diabetes",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-critical", "geriatric", "fournier-gangrene", "necrotizing-infection"],
+    "stem": "A 67-year-old man with poorly controlled type 2 diabetes has 2 days of worsening perineal and scrotal pain. Temperature is 38.9°C, pulse is 118/min and blood pressure is 96/60 mm Hg. The scrotum is swollen and erythematous with a dusky gray patch at the base, and crepitus is palpable over the perineum. Tenderness extends well beyond the visible erythema. Two liters of crystalloid and IV vancomycin plus piperacillin-tazobactam and clindamycin have been started.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "CT of abdomen and pelvis"},
+      {"id": "B", "text": "Emergent surgical debridement"},
+      {"id": "C", "text": "Hyperbaric oxygen therapy"},
+      {"id": "D", "text": "Incision and drainage at bedside"},
+      {"id": "E", "text": "Scrotal ultrasonography"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Fournier gangrene is a necrotizing soft tissue infection of the perineum; once suspected clinically, the priority is emergent operative debridement alongside resuscitation and broad-spectrum antibiotics.",
+      "correct": "Pain out of proportion to the visible skin changes, crepitus, dusky skin and systemic toxicity in a man with diabetes make this a clinical diagnosis of Fournier gangrene, a polymicrobial necrotizing fasciitis of the perineum and genitalia. Mortality rises with every hour that dead tissue remains, so the treatment is immediate, aggressive surgical debridement, often repeated over the following days.\n\nAntibiotics alone cannot penetrate thrombosed, necrotic tissue. Empiric coverage should include MRSA (vancomycin or linezolid), gram-negative and anaerobic organisms (piperacillin-tazobactam or a carbapenem), and clindamycin to suppress toxin production. Imaging should never delay the operating room when the clinical picture is clear.",
+      "distractors": {
+        "A": "CT can show gas tracking along fascial planes and help define the extent of disease when the diagnosis is uncertain. In an unstable patient with crepitus and skin necrosis it only delays the operation.",
+        "C": "Hyperbaric oxygen has been used as an adjunct in some centers, but evidence is limited and it never replaces or postpones surgical debridement.",
+        "D": "Bedside incision and drainage treats a localized abscess. Necrotizing fasciitis requires wide excision of all nonviable tissue in the operating room.",
+        "E": "Ultrasound may show subcutaneous gas or scrotal wall thickening, but it adds nothing that changes management here and delays definitive care."
+      },
+      "pearl": "Pain beyond the redness plus crepitus in the perineum means the operating room, not the scanner.",
+      "highYield": [
+        "Risk factors for Fournier gangrene include diabetes, obesity, alcohol use disorder, immunosuppression and recent perineal or urologic procedures.",
+        "SGLT2 inhibitors carry a warning for Fournier gangrene.",
+        "Early findings can be subtle: pain out of proportion to exam and tenderness beyond the visible erythema.",
+        "Empiric therapy covers MRSA, gram-negative rods and anaerobes, and adds clindamycin for toxin suppression.",
+        "Imaging is reserved for diagnostic uncertainty and must not delay surgery when the diagnosis is clinically evident."
+      ]
+    },
+    "refs": ["Review: recognition and management of Fournier gangrene"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-renal-f1-003",
+    "step": "qe",
+    "system": "renal-gu",
+    "discipline": "disposition",
+    "topic": "Classic testicular torsion in an adolescent",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-emergent", "peds", "testicular-torsion"],
+    "stem": "A 14-year-old boy wakes with sudden severe left testicular pain that began 3 hours ago and has vomited twice. The left hemiscrotum is swollen. The left testis is firm, exquisitely tender, high-riding and lies horizontally. The cremasteric reflex is absent on the left and present on the right. He has no dysuria or urethral discharge.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Ceftriaxone and doxycycline"},
+      {"id": "B", "text": "Color Doppler ultrasonography"},
+      {"id": "C", "text": "Emergent surgical exploration"},
+      {"id": "D", "text": "Scrotal elevation and analgesia"},
+      {"id": "E", "text": "Urinalysis with culture"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "When the clinical picture of testicular torsion is classic (high-risk TWIST score), the patient should go directly to surgical exploration without waiting for ultrasonography.",
+      "correct": "Sudden onset of pain with vomiting, a swollen, hard, high-riding testis with horizontal lie and an absent cremasteric reflex is the textbook presentation of torsion. Salvage rates are above 90% when detorsion occurs within 6 hours and fall sharply after that, so time is testis.\n\nThe TWIST score assigns points for testicular swelling (2), hard testis (1), absent cremasteric reflex (1), nausea or vomiting (1) and high-riding testis (1). This boy scores 6. A score of 5 or more has a high positive predictive value, and urology should take the patient to the operating room without delaying for imaging. Ultrasound is most useful in intermediate-risk patients. Manual detorsion (rotating the testis outward, like opening a book) can be attempted while the operating room is prepared, but it does not replace exploration and orchiopexy.",
+      "distractors": {
+        "A": "Ceftriaxone with doxycycline treats epididymitis from sexually transmitted organisms, which typically has gradual onset, posterior epididymal tenderness and a preserved cremasteric reflex.",
+        "B": "Doppler ultrasonography is the study of choice when the diagnosis is uncertain. With a high-risk clinical picture it delays surgery, and a falsely reassuring study can occur with partial or intermittent torsion.",
+        "D": "Scrotal elevation and analgesia are supportive measures for epididymitis. Relief with elevation (Prehn sign) is unreliable and should never be used to exclude torsion.",
+        "E": "Urinalysis may support an infectious cause, but a normal urinalysis is expected in torsion and the test does not change the need for emergent surgery here."
+      },
+      "pearl": "A high-risk torsion exam goes straight to the operating room; imaging is for the uncertain cases.",
+      "highYield": [
+        "Torsion has a bimodal age distribution: neonates and adolescents around puberty.",
+        "Testicular salvage exceeds 90% within 6 hours of symptom onset and falls to under 10% beyond 24 hours.",
+        "An absent cremasteric reflex is the most sensitive single exam finding for torsion.",
+        "The bell-clapper deformity is usually bilateral, so contralateral orchiopexy is performed at surgery.",
+        "Manual detorsion is performed by rotating the testis laterally (open-book direction) while awaiting surgery."
+      ],
+      "mnemonic": {"type": "rule", "source": "classic", "text": "TWIST 5 or more: straight to the OR", "meaning": "TWIST points: testicular swelling 2, hard testis 1, absent cremasteric reflex 1, nausea or vomiting 1, high-riding testis 1. A score of 5 to 7 is high risk; 0 to 2 is low risk; the middle group gets ultrasound."}
+    },
+    "refs": ["Review: clinical risk scoring and surgical management of testicular torsion"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-renal-f1-004",
+    "step": "qe",
+    "system": "renal-gu",
+    "discipline": "treatment",
+    "topic": "Infected obstructing ureteral stone",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-critical", "nephrolithiasis", "urosepsis"],
+    "stem": "A 46-year-old woman has 2 days of right flank pain and 1 day of fever and rigors. Temperature is 39.2°C, pulse is 112/min and blood pressure is 104/66 mm Hg after 2 L of crystalloid. Urinalysis shows many white blood cells, positive nitrite and bacteria. Noncontrast CT shows a 7-mm stone in the proximal right ureter with moderate hydronephrosis and perinephric fat stranding. IV ceftriaxone has been given.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Admission for IV antibiotics alone"},
+      {"id": "B", "text": "Extracorporeal shock wave lithotripsy"},
+      {"id": "C", "text": "Medical expulsive therapy with tamsulosin"},
+      {"id": "D", "text": "Outpatient oral antibiotics"},
+      {"id": "E", "text": "Urgent ureteral stent or nephrostomy"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "An obstructing ureteral stone with urinary infection is a urologic emergency (pus under pressure) that requires urgent decompression of the collecting system in addition to antibiotics.",
+      "correct": "Fever, pyuria and a stone causing hydronephrosis mean an infected, obstructed kidney. Bacteria in an obstructed system can seed the bloodstream rapidly and progress to septic shock, and antibiotics alone do not reliably sterilize a closed space. The standard of care is urgent drainage, either a retrograde ureteral stent placed by urology or a percutaneous nephrostomy tube placed by interventional radiology. The two methods have similar outcomes, and the choice depends on local availability and patient factors.\n\nDefinitive stone removal is deferred until the infection has been treated, because manipulating or fragmenting an infected stone can worsen sepsis. Blood and urine cultures should be obtained before antibiotics whenever possible.",
+      "distractors": {
+        "A": "Admission and IV antibiotics are necessary but not sufficient. Without drainage, an infected obstructed kidney carries a high risk of progression to septic shock.",
+        "B": "Lithotripsy is a definitive stone treatment for uninfected stones. Fragmenting a stone in an infected, obstructed system can release bacteria and endotoxin and worsen sepsis.",
+        "C": "Tamsulosin can help distal ureteral stones of 5 to 10 mm pass in stable, uninfected patients. Waiting for spontaneous passage is unsafe when infection is present.",
+        "D": "Outpatient treatment is inappropriate for a febrile, tachycardic patient with an obstructed infected kidney."
+      },
+      "pearl": "Stone plus fever plus obstruction equals decompression, not just antibiotics.",
+      "highYield": [
+        "Indications for urgent urology involvement in renal colic include infection with obstruction, acute kidney injury, a solitary or transplanted kidney and refractory pain or vomiting.",
+        "Retrograde stenting and percutaneous nephrostomy are equally effective for decompression of an infected obstructed kidney.",
+        "Definitive stone treatment is delayed until infection has been treated.",
+        "Stones 5 mm or smaller usually pass spontaneously; passage rates fall as size increases above that."
+      ]
+    },
+    "refs": ["Review: indications for urgent decompression in obstructing urolithiasis"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-renal-f1-005",
+    "step": "qe",
+    "system": "renal-gu",
+    "discipline": "treatment",
+    "topic": "Ischemic priapism in an adolescent with sickle cell disease",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-emergent", "peds", "priapism", "sickle-cell-disease"],
+    "stem": "A 17-year-old boy with sickle cell disease has had a painful erection for 6 hours. He has tried exercise and urinating without relief. Vital signs are normal. The corpora cavernosa are rigid and tender, and the glans is soft. Hemoglobin is at his baseline of 8.4 g/dL. IV hydration, oxygen and opioid analgesia have been given, and a dorsal penile nerve block has been placed.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Corporal aspiration and phenylephrine"},
+      {"id": "B", "text": "Exchange transfusion alone"},
+      {"id": "C", "text": "Ice packs and observation"},
+      {"id": "D", "text": "Oral pseudoephedrine"},
+      {"id": "E", "text": "Subcutaneous terbutaline"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Ischemic priapism lasting more than 4 hours is a compartment syndrome of the penis; first-line treatment is corporal aspiration with intracavernosal phenylephrine, including in patients with sickle cell disease.",
+      "correct": "A rigid, painful erection with soft glans and spongiosum is ischemic (low-flow) priapism, the most common type and the one associated with sickle cell disease. After about 4 hours, hypoxia, acidosis and stasis in the corpora begin to cause smooth muscle necrosis and later fibrosis and erectile dysfunction.\n\nCurrent urologic guidance recommends that patients with sickle cell disease receive the same first-line intracavernosal treatment as other patients: aspiration of dark, deoxygenated blood from the corpora (with or without saline irrigation) followed by injection of a dilute alpha-agonist, phenylephrine being preferred because it lacks beta effects. In adults, typical doses are 100 to 500 mcg every 3 to 5 minutes, with blood pressure and heart rate monitoring. Systemic sickle cell treatments such as hydration, oxygen and transfusion may be given concurrently but must not delay corporal therapy.",
+      "distractors": {
+        "B": "Exchange transfusion has not been shown to resolve priapism on its own, has been associated with neurologic complications in this setting, and should not delay intracavernosal treatment.",
+        "C": "Ice packs and observation are not effective for an established ischemic priapism and allow continued tissue damage.",
+        "D": "Oral pseudoephedrine has weak and inconsistent effects. It has been used for prevention of recurrent episodes but is not adequate treatment for a 6-hour ischemic priapism.",
+        "E": "Oral or subcutaneous terbutaline has limited supporting evidence and is not a substitute for aspiration and intracavernosal phenylephrine."
+      },
+      "pearl": "Sickle cell disease does not change first-line priapism care: aspirate and inject phenylephrine without delay.",
+      "highYield": [
+        "Ischemic priapism: rigid, painful corpora with a soft glans; corporal blood gas shows hypoxia and acidosis (dark blood).",
+        "Nonischemic (high-flow) priapism is usually painless, partially rigid and follows perineal trauma; it is not an emergency.",
+        "Common causes of ischemic priapism include sickle cell disease, intracavernosal injections, trazodone, antipsychotics and cocaine.",
+        "Phenylephrine is the preferred intracavernosal agent because it is a selective alpha-1 agonist.",
+        "Failure of aspiration and phenylephrine requires urology for a surgical shunt."
+      ]
+    },
+    "refs": ["Review: emergency treatment of ischemic priapism"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-renal-f1-006",
+    "step": "qe",
+    "system": "renal-gu",
+    "discipline": "treatment",
+    "topic": "Paraphimosis after urinary catheter change",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-emergent", "geriatric", "paraphimosis", "urinary-catheter"],
+    "stem": "An 81-year-old uncircumcised man from a nursing home has an indwelling urinary catheter that was changed yesterday. Staff noticed penile swelling this morning. The foreskin is retracted behind the glans, forming a tight, edematous band at the coronal sulcus. The glans is swollen but pink, with brisk capillary refill. He has mild discomfort.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Dorsal slit under local anesthesia"},
+      {"id": "B", "text": "Emergent circumcision in the OR"},
+      {"id": "C", "text": "Manual compression and reduction"},
+      {"id": "D", "text": "Remove the catheter and observe"},
+      {"id": "E", "text": "Topical corticosteroid cream"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Paraphimosis is a retracted foreskin that cannot return over the glans; first-line treatment is analgesia and manual reduction after reducing edema with sustained compression.",
+      "correct": "Paraphimosis is a common iatrogenic complication when the foreskin is retracted for catheter care or examination and not replaced. The constricting band impairs venous and lymphatic drainage, causing progressive edema that can eventually compromise arterial flow to the glans.\n\nThe initial approach is analgesia (a penile block is helpful), then several minutes of firm circumferential compression with a gloved hand or elastic wrap, ice or osmotic agents such as granulated sugar to reduce edema, followed by manual reduction: the thumbs push the glans back while the fingers pull the foreskin forward. A pink glans with good capillary refill means there is time for this approach. Most cases reduce successfully. The foreskin should be replaced after every catheter insertion to prevent recurrence.",
+      "distractors": {
+        "A": "A dorsal slit is the next step when manual reduction fails, or immediately if the glans shows signs of ischemia. It is not first-line when the glans is well perfused.",
+        "B": "Circumcision may be offered electively after the acute episode to prevent recurrence but is not the emergency treatment.",
+        "D": "Removing the catheter does not relieve the constricting band, and the swelling will progress without reduction.",
+        "E": "Topical corticosteroids are used to treat phimosis (a nonretractable foreskin) over weeks. They have no role in acute paraphimosis."
+      },
+      "pearl": "Always pull the foreskin forward after placing a catheter in an uncircumcised man.",
+      "highYield": [
+        "Paraphimosis is a urologic emergency; phimosis usually is not, unless it causes urinary retention.",
+        "Edema reduction methods include sustained manual compression, elastic wrapping, ice and granulated sugar.",
+        "A dusky or dark glans indicates ischemia and calls for prompt dorsal slit.",
+        "Common causes include catheter placement, examination, hygiene and sexual activity."
+      ]
+    },
+    "refs": ["Review: reduction techniques for paraphimosis"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-renal-f1-007",
+    "step": "qe",
+    "system": "renal-gu",
+    "discipline": "treatment",
+    "topic": "Asymptomatic bacteriuria in an older nursing home resident",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-lower", "geriatric", "asymptomatic-bacteriuria", "antibiotic-stewardship"],
+    "stem": "A 79-year-old woman from an assisted living facility is evaluated after tripping over a rug and spraining her wrist. She did not hit her head and is at her cognitive baseline per her daughter. She has no fever, dysuria, frequency, urgency, flank pain or suprapubic tenderness. A urinalysis obtained by a triage protocol shows 20 to 30 white blood cells per high-power field, positive leukocyte esterase and positive nitrite. A culture is pending.",
+    "lead": "Which of the following is the most appropriate management of the urinalysis findings?",
+    "choices": [
+      {"id": "A", "text": "Ciprofloxacin for 7 days"},
+      {"id": "B", "text": "Nitrofurantoin for 5 days"},
+      {"id": "C", "text": "Renal ultrasonography"},
+      {"id": "D", "text": "Repeat urinalysis in 1 week"},
+      {"id": "E", "text": "Withhold antibiotics"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Asymptomatic bacteriuria, with or without pyuria, should not be screened for or treated in older adults, except in pregnancy or before invasive urologic procedures.",
+      "correct": "Bacteriuria is very common in older women, especially those in long-term care, and pyuria accompanies it in most cases. Neither finding means infection without symptoms or signs attributable to the urinary tract. Treating asymptomatic bacteriuria does not reduce later symptomatic infection or mortality, and it increases adverse drug events, Clostridioides difficile infection and antimicrobial resistance.\n\nThis woman had a mechanical fall with a clear cause, is at her cognitive baseline and has no urinary or systemic symptoms. Antibiotics should be withheld. A fall or a positive urine test alone should not be attributed to infection; when an older adult has delirium without localizing signs, the evaluation should look broadly rather than defaulting to the urine.",
+      "distractors": {
+        "A": "Fluoroquinolones carry risks of tendon rupture, aortic injury, dysglycemia and C. difficile in older adults and would be inappropriate even if treatment were indicated for uncomplicated cystitis.",
+        "B": "Nitrofurantoin is a first-line agent for symptomatic uncomplicated cystitis, but this patient has no symptoms.",
+        "C": "Renal imaging is used to evaluate suspected obstruction, abscess or failure of pyelonephritis to improve. It is not indicated for asymptomatic bacteriuria.",
+        "D": "Repeat testing in an asymptomatic patient will likely show bacteriuria again and invites unnecessary treatment."
+      },
+      "pearl": "Pyuria without symptoms is not a urinary tract infection; do not treat the test.",
+      "highYield": [
+        "The two main indications to treat asymptomatic bacteriuria are pregnancy and an upcoming urologic procedure with mucosal trauma.",
+        "Pyuria is present in most older adults with asymptomatic bacteriuria and does not distinguish colonization from infection.",
+        "Asymptomatic bacteriuria should not be treated in patients with diabetes, spinal cord injury, indwelling catheters or kidney transplants beyond the early posttransplant period, per current guidelines.",
+        "Avoid ordering urine tests in older adults without urinary symptoms or a clear systemic indication."
+      ]
+    },
+    "refs": ["Review: management of asymptomatic bacteriuria"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-renal-f1-008",
+    "step": "qe",
+    "system": "renal-gu",
+    "discipline": "studies",
+    "topic": "Diagnostic criteria for peritoneal dialysis peritonitis",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-emergent", "peritoneal-dialysis", "peritonitis"],
+    "stem": "A 52-year-old woman on continuous ambulatory peritoneal dialysis has 1 day of diffuse abdominal pain and notes that her drained dialysate is cloudy. Temperature is 38.1°C, pulse is 96/min and blood pressure is 138/84 mm Hg. The abdomen is mildly and diffusely tender without rigidity. The catheter exit site is clean. A sample of effluent from a dwell of 4 hours is sent for cell count, Gram stain and culture.",
+    "lead": "Which effluent result meets the cell count criterion for peritoneal dialysis-associated peritonitis?",
+    "choices": [
+      {"id": "A", "text": "WBC 30/mm³, 80% neutrophils"},
+      {"id": "B", "text": "WBC 60/mm³, 90% neutrophils"},
+      {"id": "C", "text": "WBC 85/mm³, 70% neutrophils"},
+      {"id": "D", "text": "WBC 140/mm³, 65% neutrophils"},
+      {"id": "E", "text": "WBC 400/mm³, 20% neutrophils"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Peritoneal dialysis peritonitis is supported by an effluent white cell count above 100/mm³ (after a dwell of at least 2 hours) with more than 50% neutrophils.",
+      "correct": "Peritonitis in peritoneal dialysis is diagnosed when at least two of three features are present: abdominal pain or cloudy effluent, an effluent white cell count above 100/mm³ with more than 50% polymorphonuclear cells after a dwell of at least 2 hours, and a positive effluent culture. Only option D satisfies both parts of the cell count criterion.\n\nTreatment should start as soon as effluent is sent, without waiting for culture. Intraperitoneal antibiotics are preferred over IV because they achieve high local concentrations; empiric therapy covers gram-positive organisms (vancomycin or a first-generation cephalosporin) and gram-negative organisms (a third-generation cephalosporin or an aminoglycoside). Most patients who are not septic can be managed as outpatients in coordination with the dialysis unit.",
+      "distractors": {
+        "A": "A count of 30/mm³ is below the threshold even though most cells are neutrophils. It would be consistent with a normal effluent.",
+        "B": "Neutrophil predominance alone is not enough; the total white cell count must exceed 100/mm³ after an adequate dwell.",
+        "C": "This count is close but still under 100/mm³. With a short dwell, a neutrophil percentage above 50% can be suggestive, but this sample came from a 4-hour dwell.",
+        "E": "The total count is high but neutrophils are not predominant. A mononuclear or eosinophilic effluent suggests other causes, such as chemical irritation, mycobacterial or fungal infection, or a reaction to air or new catheter material."
+      },
+      "pearl": "PD peritonitis: cloudy fluid, more than 100 white cells, more than half neutrophils; treat intraperitoneally.",
+      "highYield": [
+        "Cloudy effluent is the most common presenting sign of peritoneal dialysis peritonitis; pain is often milder than in surgical peritonitis.",
+        "Most episodes are caused by gram-positive skin organisms introduced by touch contamination during exchanges.",
+        "Intraperitoneal antibiotics are the preferred route unless the patient is septic.",
+        "Multiple gram-negative or anaerobic organisms suggest bowel perforation and warrant surgical evaluation.",
+        "Exit-site and tunnel infections are separate entities that can lead to peritonitis."
+      ]
+    },
+    "refs": ["Review: diagnosis and empiric treatment of peritoneal dialysis-associated peritonitis"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-renal-f1-009",
+    "step": "qe",
+    "system": "renal-gu",
+    "discipline": "treatment",
+    "topic": "Antibiotics and HUS risk in Shiga toxin E. coli infection",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-emergent", "peds", "hemolytic-uremic-syndrome", "stec"],
+    "stem": "In a child with bloody diarrhea from Shiga toxin-producing Escherichia coli (such as O157:H7), several supportive and pharmacologic interventions are considered during the first days of illness.",
+    "lead": "Which intervention is most associated with an increased risk of progression to hemolytic uremic syndrome?",
+    "choices": [
+      {"id": "A", "text": "Antibiotic therapy"},
+      {"id": "B", "text": "Intravenous isotonic volume expansion"},
+      {"id": "C", "text": "Ondansetron for vomiting"},
+      {"id": "D", "text": "Oral rehydration solution"},
+      {"id": "E", "text": "Probiotic supplementation"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Antibiotics in Shiga toxin-producing E. coli infection are associated with a higher risk of hemolytic uremic syndrome and should generally be avoided; early IV volume expansion appears protective.",
+      "correct": "Hemolytic uremic syndrome is the triad of microangiopathic hemolytic anemia, thrombocytopenia and acute kidney injury. In children it most often follows bloody diarrhea from Shiga toxin-producing E. coli, typically appearing 5 to 10 days after diarrhea begins. Many antibiotics appear to induce bacterial stress responses that increase Shiga toxin production and release, and observational studies have linked their use to a higher rate of HUS. For this reason, antibiotics are generally avoided when STEC is suspected or confirmed, as are antimotility agents.\n\nEarly, generous IV isotonic fluid has been associated with less oliguric kidney injury and fewer children needing dialysis. Children with STEC should have serial complete blood counts and creatinine checks during the at-risk window.",
+      "distractors": {
+        "B": "Early IV isotonic volume expansion is associated with nephroprotection and lower rates of dialysis-requiring HUS, the opposite of the effect asked about.",
+        "C": "Ondansetron improves oral intake in children with gastroenteritis and has no known association with HUS.",
+        "D": "Oral rehydration is safe and appropriate for mild dehydration; it does not increase HUS risk.",
+        "E": "Probiotics have unproven benefit in STEC infection but have not been linked to progression to HUS."
+      },
+      "pearl": "Suspect STEC in bloody diarrhea without high fever: hold antibiotics and antimotility drugs, hydrate and watch the counts.",
+      "highYield": [
+        "Classic HUS triad: microangiopathic hemolytic anemia with schistocytes, thrombocytopenia and acute kidney injury.",
+        "STEC-associated HUS is the most common cause of acute kidney injury requiring dialysis in young children.",
+        "STEC often causes bloody diarrhea with severe cramping and little or no fever.",
+        "Platelet transfusion is avoided unless there is active bleeding or a procedure is needed.",
+        "Atypical (complement-mediated) HUS is treated with complement inhibitors such as eculizumab."
+      ]
+    },
+    "refs": ["Review: hemolytic uremic syndrome after Shiga toxin-producing E. coli infection"],
+    "status": "draft-ai"
+  }
+]

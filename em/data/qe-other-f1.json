@@ -1,0 +1,238 @@
+[
+  {
+    "id": "em-oth-f1-001",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "EMTALA requirements for transferring an unstable patient",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-none", "emtala", "interfacility-transfer"],
+    "stem": "A 58-year-old man arrives at a small rural emergency department with an acute inferior ST-elevation myocardial infarction. The hospital has no cardiac catheterization laboratory. He remains hypotensive despite initial treatment, and the emergency physician decides that transfer to a regional percutaneous coronary intervention center is in his best interest. The physician documents a certification that the medical benefits of transfer outweigh the risks.",
+    "lead": "Under federal law, which of the following must also occur before this patient is transferred?",
+    "choices": [
+      {"id": "A", "text": "Acceptance by the receiving hospital"},
+      {"id": "B", "text": "Completion of insurance preauthorization"},
+      {"id": "C", "text": "Full hemodynamic stabilization"},
+      {"id": "D", "text": "Helicopter rather than ground transport"},
+      {"id": "E", "text": "Verbal approval from an administrator"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "EMTALA allows transfer of a patient with an unstabilized emergency condition when it is an appropriate transfer, which includes prior acceptance by a receiving facility with available space and qualified personnel.",
+      "correct": "The Emergency Medical Treatment and Active Labor Act requires a medical screening examination and stabilizing treatment within the hospital's capability. A patient who is not stabilized may be transferred if the patient requests it in writing after being informed of the risks, or if a physician certifies that the expected benefits of transfer outweigh the risks.\n\nThe transfer must also be appropriate: the transferring hospital provides treatment within its capacity to minimize risk, the receiving facility has space and qualified personnel and has agreed to accept the patient, copies of available medical records accompany the patient, and the transfer uses qualified personnel and equipment, including life support as needed. Hospitals with specialized capabilities, such as a PCI center, may not refuse an appropriate transfer if they have capacity.",
+      "distractors": {
+        "B": "EMTALA prohibits delaying screening or stabilizing care to inquire about payment or insurance, and preauthorization is not a condition of transfer.",
+        "C": "Full stabilization is not required when a physician certifies that the benefits of transfer outweigh the risks; often the transfer itself is the stabilizing treatment the patient needs.",
+        "D": "The law requires appropriate personnel and equipment for the patient's condition, not a specific mode of transport. The physician chooses the mode.",
+        "E": "Administrative approval is not a legal requirement for an appropriate transfer. The medical decision and certification rest with the physician."
+      },
+      "pearl": "Unstable transfer under EMTALA: certify benefit over risk, get acceptance, send records, send the right crew.",
+      "highYield": [
+        "EMTALA applies to any hospital that participates in Medicare and has an emergency department.",
+        "Duties: a medical screening examination, stabilization within capability, and appropriate transfer if needed.",
+        "An unstable patient may be transferred on written patient request or physician certification that benefits outweigh risks.",
+        "Receiving hospitals with specialized capabilities must accept appropriate transfers if they have capacity.",
+        "Hospitals must not delay screening or treatment to ask about insurance or ability to pay."
+      ]
+    },
+    "refs": ["Review: EMTALA obligations for screening, stabilization and transfer"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f1-002",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "Assessing decision-making capacity in a patient refusing admission",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-emergent", "geriatric", "capacity", "refusal-of-care"],
+    "stem": "A 76-year-old woman with mild cognitive impairment is diagnosed with multilobar pneumonia. Temperature is 38.6°C, respiratory rate is 26/min and oxygen saturation is 89% on room air. The emergency physician recommends admission, but she insists on going home to care for her cat. Her son wants her admitted. She is alert and states her preference clearly and consistently.",
+    "lead": "Which of the following findings would most strongly indicate that she lacks the capacity to refuse admission?",
+    "choices": [
+      {"id": "A", "text": "Choice differs from her son's wishes"},
+      {"id": "B", "text": "Diagnosis of mild cognitive impairment"},
+      {"id": "C", "text": "Disagreement with the physician"},
+      {"id": "D", "text": "Inability to describe the risks of leaving"},
+      {"id": "E", "text": "Refusal that seems unwise to staff"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Decision-making capacity is decision-specific and rests on four abilities: understanding the relevant information, appreciating how it applies to oneself, reasoning about options and communicating a consistent choice.",
+      "correct": "Capacity is a clinical determination that any treating physician can make, and it applies to a specific decision at a specific time. The four elements are: understanding the information disclosed (diagnosis, proposed treatment, alternatives, risks and benefits), appreciating that the information applies to her own situation, reasoning by comparing options in a way consistent with her values, and expressing a clear and stable choice.\n\nIf, after a clear explanation, she cannot describe what could happen if she goes home with pneumonia and low oxygen, she fails the understanding element and lacks capacity for this decision. A higher-risk refusal warrants a more rigorous assessment. Teach-back questions, such as asking her to explain in her own words what might happen at home, are the practical way to test this.",
+      "distractors": {
+        "A": "Patients with capacity are entitled to make choices that differ from their family's wishes. A surrogate's view matters only if the patient lacks capacity.",
+        "B": "A diagnosis of cognitive impairment or dementia does not by itself remove capacity. Many patients with mild impairment can make specific medical decisions.",
+        "C": "Disagreeing with a physician's recommendation is not evidence of incapacity. Capacity concerns the process of deciding, not the outcome.",
+        "E": "A decision that seems unwise to others may still be capacitated if the patient understands, appreciates and reasons through it; it should prompt a careful assessment, not an automatic override."
+      },
+      "pearl": "Capacity is judged by how the patient decides, not by what the patient decides.",
+      "highYield": [
+        "Capacity is a clinical judgment by the treating physician; competence is a legal determination made by a court.",
+        "The four abilities are understanding, appreciation, reasoning and expressing a choice.",
+        "The bar for capacity rises with the risk of the decision being made.",
+        "Screening scores such as cognitive tests do not replace a decision-specific capacity assessment.",
+        "Document the elements tested, the information given and the patient's own words."
+      ],
+      "mnemonic": {"type": "acronym", "source": "original", "text": "CURA", "meaning": ["Communicates a clear and stable choice", "Understands the information given", "Reasons through the options", "Appreciates how it applies to self"]}
+    },
+    "refs": ["Review: elements of decision-making capacity and informed refusal"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f1-003",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "START triage in a mass casualty incident",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-none", "mass-casualty", "triage"],
+    "stem": "A tour bus has rolled over on a highway, and you are the first physician on scene. You are using START triage to sort adult casualties.",
+    "lead": "Which patient should be triaged as immediate (red)?",
+    "choices": [
+      {"id": "A", "text": "Ambulatory with a deformed forearm"},
+      {"id": "B", "text": "Apneic after airway repositioning"},
+      {"id": "C", "text": "Not walking, RR 22, radial pulse, obeys commands"},
+      {"id": "D", "text": "Not walking, RR 34, radial pulse, obeys commands"},
+      {"id": "E", "text": "Walking, with a bleeding scalp laceration"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "In START triage, a nonambulatory adult who is breathing is tagged immediate if the respiratory rate is above 30/min, perfusion is poor (no radial pulse or capillary refill over 2 seconds) or the patient cannot follow simple commands.",
+      "correct": "START (simple triage and rapid treatment) sorts casualties in under a minute each. First, anyone who can walk is directed to a collection point and tagged minor (green). For those who cannot walk, check breathing: if apneic, reposition the airway once; if still apneic, tag expectant or deceased (black); if breathing resumes, tag immediate.\n\nIf breathing, a respiratory rate above 30/min makes the patient immediate. If the rate is 30 or less, check perfusion: absent radial pulse or capillary refill over 2 seconds means immediate (control bleeding first). If perfusion is adequate, check mental status: inability to follow simple commands means immediate, and following commands means delayed (yellow). Patient D is tagged immediate on respiratory rate alone.",
+      "distractors": {
+        "A": "Anyone who can walk is initially tagged minor (green) in START, regardless of an extremity deformity. These patients are reassessed later.",
+        "B": "An adult who remains apneic after a single airway repositioning is tagged expectant or deceased (black) in START; resources go to salvageable patients.",
+        "C": "A nonambulatory patient with respiratory rate of 30 or less, a radial pulse and normal mental status is tagged delayed (yellow).",
+        "E": "Walking wounded are tagged minor (green). Direct pressure or a bystander can control scalp bleeding while triage continues."
+      },
+      "pearl": "Not walking plus RR over 30 equals red, before you even check the pulse.",
+      "highYield": [
+        "START categories: minor (green), delayed (yellow), immediate (red), expectant or deceased (black).",
+        "The only interventions during START are opening the airway and controlling major bleeding.",
+        "Adults apneic after one airway repositioning are tagged expectant; children are handled differently in JumpSTART.",
+        "Triage is dynamic; patients are reassessed and can change categories.",
+        "Overtriage of minor patients overwhelms resources and increases mortality among critical patients."
+      ],
+      "mnemonic": {"type": "phrase", "source": "classic", "text": "30, 2, can do", "meaning": "Respirations over 30, perfusion (capillary refill) over 2 seconds or absent radial pulse, or cannot do what you ask: any one makes a nonambulatory breathing patient immediate."}
+    },
+    "refs": ["Review: START triage algorithm for mass casualty incidents"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f1-004",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "Calculating positive predictive value from prevalence",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-none", "biostatistics", "diagnostic-testing"],
+    "stem": "A new point-of-care test for a serious bacterial infection has a sensitivity of 90% and a specificity of 80%. It is applied to an emergency department population in which the prevalence of the infection is 10%.",
+    "lead": "What is the approximate positive predictive value of the test in this population?",
+    "choices": [
+      {"id": "A", "text": "9%"},
+      {"id": "B", "text": "33%"},
+      {"id": "C", "text": "50%"},
+      {"id": "D", "text": "80%"},
+      {"id": "E", "text": "90%"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Positive predictive value depends on prevalence; with a low pretest probability, even a fairly specific test produces many false positives.",
+      "correct": "Work it through with 1,000 patients. With 10% prevalence, 100 have the infection and 900 do not. Sensitivity of 90% gives 90 true positives (and 10 false negatives). Specificity of 80% means 720 of the 900 without infection test negative, leaving 180 false positives.\n\nPositive predictive value equals true positives divided by all positives: 90 / (90 + 180) = 90 / 270, or about 33%. So two of every three positive results are false. The negative predictive value is 720 / (720 + 10), about 99%, which shows why a sensitive test applied to a low-prevalence population is better at ruling disease out than ruling it in.",
+      "distractors": {
+        "A": "9% is the proportion of the whole population who are true positives (90 of 1,000), not the proportion of positive tests that are true.",
+        "C": "50% would require equal numbers of true and false positives, which happens only at a higher prevalence than 10% with these test characteristics.",
+        "D": "80% is the specificity, which describes how often people without disease test negative, not the probability of disease after a positive result.",
+        "E": "90% is the sensitivity. Sensitivity and specificity are properties of the test; predictive values depend on prevalence."
+      },
+      "pearl": "Low prevalence drags positive predictive value down, no matter how good the test looks on paper.",
+      "highYield": [
+        "Sensitivity = TP / (TP + FN); specificity = TN / (TN + FP).",
+        "Positive predictive value = TP / (TP + FP); negative predictive value = TN / (TN + FN).",
+        "As prevalence falls, positive predictive value falls and negative predictive value rises.",
+        "Likelihood ratios, unlike predictive values, do not change with prevalence.",
+        "A highly sensitive test with a negative result helps rule out disease (SnNout)."
+      ]
+    },
+    "refs": ["Review: sensitivity, specificity, predictive values and prevalence"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f1-005",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "Disclosure of a medication error that caused harm",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-none", "error-disclosure", "patient-safety"],
+    "stem": "A 45-year-old man with cellulitis and a documented penicillin allergy (hives) received a dose of IV ampicillin-sulbactam because of an order entry error. He developed diffuse urticaria and wheezing that resolved with epinephrine and antihistamines. He is now stable and asks what happened. The error has been reported through the hospital's safety reporting system.",
+    "lead": "What is the most appropriate next step?",
+    "choices": [
+      {"id": "A", "text": "Await risk management review before speaking"},
+      {"id": "B", "text": "Delegate disclosure to the nurse"},
+      {"id": "C", "text": "Document only in the incident report"},
+      {"id": "D", "text": "Inform him only if he asks again"},
+      {"id": "E", "text": "Tell him what happened and apologize"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Errors that reach the patient and cause harm should be disclosed promptly by the responsible physician, with a factual explanation, an apology, and a description of what is being done to prevent recurrence.",
+      "correct": "Ethical principles, professional standards, accreditation requirements and many state laws support timely disclosure of harmful errors. Effective disclosure is done by the attending physician, preferably soon after the patient is stable, in a private setting. It includes a plain-language explanation of what happened, an acknowledgment of the error and an apology, the effects on the patient's health and further care, and the steps being taken to prevent recurrence. It also offers ongoing contact.\n\nTransparency preserves trust, and communication-and-resolution programs are associated with fewer lawsuits and lower costs. Many states have apology laws that protect expressions of sympathy (and in some states, fault) from use as evidence. Risk management should be notified and can support the conversation, but disclosure should not wait for a full investigation; facts not yet known can be shared later.",
+      "distractors": {
+        "A": "Risk management can advise and support, but delaying disclosure until an investigation is complete undermines trust. Share known facts now and promise follow-up.",
+        "B": "Disclosure of a significant error is the responsibility of the attending physician, ideally with other team members present, not a task delegated to the nurse alone.",
+        "C": "Incident reports support system learning and are confidential quality documents. They do not inform the patient, and the clinical event must also be documented factually in the medical record.",
+        "D": "The duty to disclose does not depend on the patient asking. Withholding information about a harmful error is ethically inappropriate."
+      },
+      "pearl": "Harmful error: tell the patient promptly, explain, apologize and describe the fix.",
+      "highYield": [
+        "Disclosure includes the facts, an apology, the clinical consequences and the plan to prevent recurrence.",
+        "Communication-and-resolution programs are associated with fewer claims and lower costs.",
+        "Apology laws in many states protect statements of sympathy from use as evidence of liability.",
+        "Chart the clinical facts objectively; keep blame and incident report references out of the medical record.",
+        "Near misses that do not reach the patient are reported for system learning but generally are not disclosed."
+      ]
+    },
+    "refs": ["Review: principles of medical error disclosure"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f1-006",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "Honoring a POLST when a family member disagrees",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-none", "geriatric", "polst", "advance-directives"],
+    "stem": "An 88-year-old woman with advanced heart failure and dementia is brought from her nursing home with respiratory distress. She cannot participate in decisions. Her POLST form, completed with her physician 6 months ago while she had capacity, specifies do not attempt resuscitation, limited additional interventions and no intubation. Her son, who is her designated health care agent, confirms these were her wishes. Her daughter arrives and demands that she be intubated.",
+    "lead": "What is the most appropriate action?",
+    "choices": [
+      {"id": "A", "text": "Contact the ethics committee before treating"},
+      {"id": "B", "text": "Intubate as the daughter requests"},
+      {"id": "C", "text": "Provide care consistent with the POLST"},
+      {"id": "D", "text": "Seek an emergency court order"},
+      {"id": "E", "text": "Transfer to a tertiary care center"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "A POLST is a portable medical order reflecting the patient's own wishes; when it is valid and the legal surrogate confirms it, emergency clinicians should follow it even if another family member objects.",
+      "correct": "Physician (or provider) orders for life-sustaining treatment translate a seriously ill patient's goals into actionable medical orders that travel with the patient. Unlike an advance directive alone, a POLST is immediately actionable by EMS and emergency physicians. This patient completed it while she had capacity, and her designated health care agent, who has legal authority to speak for her, affirms it.\n\nThe appropriate plan is care within the limits she chose: oxygen, diuretics, nitrates and other medical therapy, noninvasive ventilation if consistent with limited interventions and her goals, and symptom relief with opioids for dyspnea, but no intubation or CPR. The physician should meet with both children, acknowledge the daughter's distress, explain her mother's documented wishes and the agent's role, and involve palliative care.",
+      "distractors": {
+        "A": "Ethics consultation can help with unresolved conflict, but it is not required before honoring a valid POLST affirmed by the legal surrogate, and waiting would delay comfort and appropriate treatment.",
+        "B": "Another relative's wishes do not override a patient's own documented decisions or the authority of the designated agent. Intubating would violate her autonomy.",
+        "D": "Court involvement is not needed when the patient's wishes are documented and the legal surrogate agrees.",
+        "E": "Transfer does not resolve the question of goals of care and would expose her to burdensome treatment she declined."
+      },
+      "pearl": "A valid POLST plus an agreeing health care agent outweighs a dissenting relative.",
+      "highYield": [
+        "A POLST is a medical order; an advance directive is a legal document expressing wishes and naming an agent.",
+        "POLST is intended for seriously ill or frail patients whose clinicians would not be surprised by death within a year.",
+        "DNR does not mean do not treat; patients can receive all care short of the interventions they declined.",
+        "The designated health care agent has decision-making priority over other family members.",
+        "Opioids are effective for dyspnea at the end of life."
+      ]
+    },
+    "refs": ["Review: POLST, advance directives and surrogate decision-making"],
+    "status": "draft-ai"
+  }
+]

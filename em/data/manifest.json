@@ -1,0 +1,412 @@
+{
+ "version": 1,
+ "updated": "2026-12-31",
+ "steps": [
+  {
+   "id": "qe",
+   "label": "Qualifying Exam"
+  }
+ ],
+ "exam": {
+  "qe": {
+   "label": "Qualifying Exam",
+   "blocks": 2,
+   "blockSize": 153,
+   "blockSeconds": 11400,
+   "breakSeconds": 3600,
+   "note": "From the American Board of Emergency Medicine (https://www.abem.org/get-certified/qualifying-exam/), checked December 31, 2026: approximately 305 single-best-answer multiple-choice questions, two testing sessions of 3 hours 10 minutes with a scheduled one-hour break, at Pearson test centers one week each fall. The format can change; confirm on abem.org before the exam.",
+   "days": [
+    {
+     "id": "exam1",
+     "label": "Practice Exam 1",
+     "short": "Exam 1",
+     "tag": "form-1",
+     "tagLabel": "Practice Exam 1",
+     "items": 305,
+     "blocks": 2
+    },
+    {
+     "id": "exam2",
+     "label": "Practice Exam 2",
+     "short": "Exam 2",
+     "tag": "form-2",
+     "tagLabel": "Practice Exam 2",
+     "items": 305,
+     "blocks": 2
+    }
+   ]
+  }
+ },
+ "readiness": {
+  "minQuestions": 100
+ },
+ "blueprint": {
+  "qe": {
+   "approximate": false,
+   "source": "https://www.abem.org/get-certified/qualifying-exam/",
+   "note": "Category weights of the EM Model as published for the Qualifying Exam (checked December 31, 2026). Acuity targets: critical 30%, emergent 40%, lower acuity 21%, none 9% (each plus or minus 5%); at least 8% pediatric and 6% geriatric.",
+   "areas": [
+    {
+     "label": "Signs, symptoms & presentations",
+     "systems": [
+      "presentations"
+     ],
+     "min": 9,
+     "max": 11
+    },
+    {
+     "label": "Abdominal & gastrointestinal",
+     "systems": [
+      "abdominal-gi"
+     ],
+     "min": 6,
+     "max": 8
+    },
+    {
+     "label": "Cardiovascular",
+     "systems": [
+      "cardiovascular"
+     ],
+     "min": 9,
+     "max": 11
+    },
+    {
+     "label": "Cutaneous",
+     "systems": [
+      "cutaneous"
+     ],
+     "min": 2,
+     "max": 4
+    },
+    {
+     "label": "Endocrine, metabolic & nutritional",
+     "systems": [
+      "endocrine"
+     ],
+     "min": 4,
+     "max": 6
+    },
+    {
+     "label": "Environmental",
+     "systems": [
+      "environmental"
+     ],
+     "min": 1,
+     "max": 3
+    },
+    {
+     "label": "Head, ear, eye, nose & throat",
+     "systems": [
+      "heent"
+     ],
+     "min": 3,
+     "max": 5
+    },
+    {
+     "label": "Hematologic & oncologic",
+     "systems": [
+      "hematologic"
+     ],
+     "min": 2,
+     "max": 4
+    },
+    {
+     "label": "Immune system",
+     "systems": [
+      "immune"
+     ],
+     "min": 1,
+     "max": 3
+    },
+    {
+     "label": "Systemic infectious",
+     "systems": [
+      "infectious"
+     ],
+     "min": 6,
+     "max": 8
+    },
+    {
+     "label": "Musculoskeletal (nontraumatic)",
+     "systems": [
+      "musculoskeletal"
+     ],
+     "min": 2,
+     "max": 4
+    },
+    {
+     "label": "Nervous system",
+     "systems": [
+      "nervous"
+     ],
+     "min": 5,
+     "max": 7
+    },
+    {
+     "label": "Obstetrics & gynecology",
+     "systems": [
+      "ob-gyn"
+     ],
+     "min": 2,
+     "max": 4
+    },
+    {
+     "label": "Psychobehavioral",
+     "systems": [
+      "psychobehavioral"
+     ],
+     "min": 1,
+     "max": 3
+    },
+    {
+     "label": "Renal & urogenital",
+     "systems": [
+      "renal-gu"
+     ],
+     "min": 2,
+     "max": 4
+    },
+    {
+     "label": "Thoracic-respiratory",
+     "systems": [
+      "thoracic"
+     ],
+     "min": 6,
+     "max": 8
+    },
+    {
+     "label": "Toxicologic",
+     "systems": [
+      "toxicologic"
+     ],
+     "min": 3,
+     "max": 5
+    },
+    {
+     "label": "Traumatic",
+     "systems": [
+      "trauma"
+     ],
+     "min": 8,
+     "max": 10
+    },
+    {
+     "label": "Procedures & skills",
+     "systems": [
+      "procedures"
+     ],
+     "min": 7,
+     "max": 9
+    },
+    {
+     "label": "Other core competencies",
+     "systems": [
+      "other"
+     ],
+     "min": 1,
+     "max": 3
+    }
+   ]
+  }
+ },
+ "files": [
+  {
+   "file": "qe-abdominal-gi-f1.json",
+   "count": 22,
+   "step": "qe",
+   "title": "Abdominal & gastrointestinal: practice exam 1"
+  },
+  {
+   "file": "qe-cardiovascular-a-f1.json",
+   "count": 16,
+   "step": "qe",
+   "title": "Cardiovascular (part A): practice exam 1"
+  },
+  {
+   "file": "qe-cardiovascular-a-f2.json",
+   "count": 16,
+   "step": "qe",
+   "title": "Cardiovascular (part A): practice exam 2"
+  },
+  {
+   "file": "qe-cardiovascular-b-f1.json",
+   "count": 15,
+   "step": "qe",
+   "title": "Cardiovascular (part B): practice exam 1"
+  },
+  {
+   "file": "qe-cardiovascular-b-f2.json",
+   "count": 15,
+   "step": "qe",
+   "title": "Cardiovascular (part B): practice exam 2"
+  },
+  {
+   "file": "qe-cutaneous-f1.json",
+   "count": 9,
+   "step": "qe",
+   "title": "Cutaneous: practice exam 1"
+  },
+  {
+   "file": "qe-cutaneous-f2.json",
+   "count": 9,
+   "step": "qe",
+   "title": "Cutaneous: practice exam 2"
+  },
+  {
+   "file": "qe-endocrine-f1.json",
+   "count": 15,
+   "step": "qe",
+   "title": "Endocrine, metabolic & nutritional: practice exam 1"
+  },
+  {
+   "file": "qe-heent-f1.json",
+   "count": 12,
+   "step": "qe",
+   "title": "Head, ear, eye, nose & throat: practice exam 1"
+  },
+  {
+   "file": "qe-heent-f2.json",
+   "count": 12,
+   "step": "qe",
+   "title": "Head, ear, eye, nose & throat: practice exam 2"
+  },
+  {
+   "file": "qe-musculoskeletal-f1.json",
+   "count": 9,
+   "step": "qe",
+   "title": "Musculoskeletal (nontraumatic): practice exam 1"
+  },
+  {
+   "file": "qe-musculoskeletal-f2.json",
+   "count": 9,
+   "step": "qe",
+   "title": "Musculoskeletal (nontraumatic): practice exam 2"
+  },
+  {
+   "file": "qe-nervous-f1.json",
+   "count": 18,
+   "step": "qe",
+   "title": "Nervous system: practice exam 1"
+  },
+  {
+   "file": "qe-ob-gyn-f1.json",
+   "count": 9,
+   "step": "qe",
+   "title": "Obstetrics & gynecology: practice exam 1"
+  },
+  {
+   "file": "qe-other-f1.json",
+   "count": 6,
+   "step": "qe",
+   "title": "Other core competencies: practice exam 1"
+  },
+  {
+   "file": "qe-other-f2.json",
+   "count": 6,
+   "step": "qe",
+   "title": "Other core competencies: practice exam 2"
+  },
+  {
+   "file": "qe-presentations-a-f1.json",
+   "count": 16,
+   "step": "qe",
+   "title": "Signs, symptoms & presentations (part A): practice exam 1"
+  },
+  {
+   "file": "qe-presentations-a-f2.json",
+   "count": 16,
+   "step": "qe",
+   "title": "Signs, symptoms & presentations (part A): practice exam 2"
+  },
+  {
+   "file": "qe-presentations-b-f1.json",
+   "count": 15,
+   "step": "qe",
+   "title": "Signs, symptoms & presentations (part B): practice exam 1"
+  },
+  {
+   "file": "qe-presentations-b-f2.json",
+   "count": 15,
+   "step": "qe",
+   "title": "Signs, symptoms & presentations (part B): practice exam 2"
+  },
+  {
+   "file": "qe-procedures-a-f1.json",
+   "count": 13,
+   "step": "qe",
+   "title": "Procedures & skills (part A): practice exam 1"
+  },
+  {
+   "file": "qe-procedures-a-f2.json",
+   "count": 13,
+   "step": "qe",
+   "title": "Procedures & skills (part A): practice exam 2"
+  },
+  {
+   "file": "qe-procedures-b-f1.json",
+   "count": 12,
+   "step": "qe",
+   "title": "Procedures & skills (part B): practice exam 1"
+  },
+  {
+   "file": "qe-procedures-b-f2.json",
+   "count": 12,
+   "step": "qe",
+   "title": "Procedures & skills (part B): practice exam 2"
+  },
+  {
+   "file": "qe-renal-gu-f1.json",
+   "count": 9,
+   "step": "qe",
+   "title": "Renal & urogenital: practice exam 1"
+  },
+  {
+   "file": "qe-renal-gu-f2.json",
+   "count": 9,
+   "step": "qe",
+   "title": "Renal & urogenital: practice exam 2"
+  },
+  {
+   "file": "qe-thoracic-f1.json",
+   "count": 21,
+   "step": "qe",
+   "title": "Thoracic-respiratory: practice exam 1"
+  },
+  {
+   "file": "qe-toxicologic-f1.json",
+   "count": 12,
+   "step": "qe",
+   "title": "Toxicologic: practice exam 1"
+  },
+  {
+   "file": "qe-toxicologic-f2.json",
+   "count": 12,
+   "step": "qe",
+   "title": "Toxicologic: practice exam 2"
+  },
+  {
+   "file": "qe-trauma-a-f1.json",
+   "count": 14,
+   "step": "qe",
+   "title": "Traumatic (part A): practice exam 1"
+  },
+  {
+   "file": "qe-trauma-a-f2.json",
+   "count": 14,
+   "step": "qe",
+   "title": "Traumatic (part A): practice exam 2"
+  },
+  {
+   "file": "qe-trauma-b-f1.json",
+   "count": 14,
+   "step": "qe",
+   "title": "Traumatic (part B): practice exam 1"
+  },
+  {
+   "file": "qe-trauma-b-f2.json",
+   "count": 14,
+   "step": "qe",
+   "title": "Traumatic (part B): practice exam 2"
+  }
+ ]
+}

@@ -1,0 +1,814 @@
+[
+  {
+    "id": "em-proca-f1-001",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Paralytic choice for RSI with suspected hyperkalemia",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "acuity-critical",
+      "rapid-sequence-intubation",
+      "neuromuscular-blockade"
+    ],
+    "stem": "A 58-year-old man with end-stage renal disease who has missed his last three dialysis sessions is brought in with fever, cough and worsening confusion. Respirations are 34/min and oxygen saturation is 82% despite a nonrebreather mask. He is not protecting his airway. A potassium level is pending. The ECG shows sinus tachycardia with tall, narrow, peaked T waves. The team prepares for rapid sequence intubation with ketamine for induction.",
+    "lead": "Which neuromuscular blocking agent is most appropriate?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Cisatracurium"
+      },
+      {
+        "id": "B",
+        "text": "Pancuronium"
+      },
+      {
+        "id": "C",
+        "text": "Rocuronium"
+      },
+      {
+        "id": "D",
+        "text": "Succinylcholine"
+      },
+      {
+        "id": "E",
+        "text": "Vecuronium"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests choosing a nondepolarizing paralytic for rapid sequence intubation when hyperkalemia is known or suspected.",
+      "correct": "Succinylcholine depolarizes the motor end plate and normally raises serum potassium by about 0.5 mEq/L. In a patient who already has dangerous hyperkalemia (missed dialysis, peaked T waves), that rise can precipitate ventricular dysrhythmia or arrest, so it should be avoided until potassium is known to be safe.\n\nRocuronium at 1.0 to 1.2 mg/kg (some use up to 1.6 mg/kg) produces intubating conditions in about 45 to 60 seconds, close to succinylcholine, and has no effect on potassium. Its longer duration (often 45 minutes or more at RSI doses) matters little in a patient who clearly needs a definitive airway, and sugammadex can reverse it if needed. While preparing, give calcium to stabilize the myocardium given the ECG findings.",
+      "distractors": {
+        "A": "Cisatracurium is safe in renal failure because it undergoes Hofmann elimination, but its onset (several minutes even at high doses) is far too slow for rapid sequence intubation.",
+        "B": "Pancuronium has a slow onset, a very long duration, renal elimination and vagolytic tachycardia. It has no role in emergency department RSI.",
+        "D": "Succinylcholine raises potassium and is relatively contraindicated with known or suspected hyperkalemia, including a dialysis patient with peaked T waves. It is the classic wrong choice here.",
+        "E": "Vecuronium is nondepolarizing and potassium-neutral, but its onset at standard doses is slower than rocuronium, so rocuronium is preferred when speed matters."
+      },
+      "pearl": "Suspected hyperkalemia at intubation: skip succinylcholine and use rocuronium 1.0-1.2 mg/kg.",
+      "highYield": [
+        "Succinylcholine raises serum potassium about 0.5 mEq/L in normal patients and much more with denervation, burns or crush injury older than about 24-72 hours.",
+        "Contraindications to succinylcholine include hyperkalemia, personal or family history of malignant hyperthermia, and neuromuscular disease such as muscular dystrophy.",
+        "Rocuronium 1.0-1.2 mg/kg gives intubating conditions within about one minute and can be reversed with sugammadex.",
+        "Renal failure itself does not forbid succinylcholine; the danger is the potassium level, so give calcium and choose rocuronium if it is unknown and ECG changes are present."
+      ]
+    },
+    "refs": [
+      "Review: succinylcholine contraindications and rocuronium dosing for RSI"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-002",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "stabilization",
+    "topic": "High peak pressure with normal plateau on the ventilator",
+    "difficulty": 3,
+    "tags": [
+      "form-1",
+      "acuity-emergent",
+      "mechanical-ventilation",
+      "ventilator-alarms"
+    ],
+    "stem": "A 64-year-old man was intubated 2 hours ago for pneumonia and is on volume-control ventilation (tidal volume 450 mL, rate 18/min, PEEP 8 cm H2O). The high-pressure alarm begins sounding. Peak inspiratory pressure has risen from 26 to 48 cm H2O; an inspiratory hold shows a plateau pressure of 19 cm H2O, unchanged from earlier. Oxygen saturation has fallen from 95% to 89%. Blood pressure is 128/76 mm Hg. Breath sounds are present and equal bilaterally with coarse rhonchi. The tube is secured at the same depth as on the post-intubation radiograph.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Decrease the tidal volume"
+      },
+      {
+        "id": "B",
+        "text": "Give IV furosemide"
+      },
+      {
+        "id": "C",
+        "text": "Increase the PEEP"
+      },
+      {
+        "id": "D",
+        "text": "Needle decompression"
+      },
+      {
+        "id": "E",
+        "text": "Suction the endotracheal tube"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests using the peak-to-plateau pressure gap to separate airway resistance problems from lung compliance problems in a ventilated patient.",
+      "correct": "Peak pressure reflects both airway resistance and respiratory system compliance; plateau pressure (measured during an inspiratory hold, when flow is zero) reflects compliance alone. When peak pressure rises but plateau pressure stays the same, the problem is increased resistance in the circuit, tube or large airways: secretions or a mucus plug, a kinked or bitten tube, or bronchospasm.\n\nThis patient has pneumonia, rhonchi, equal breath sounds and a tube at the correct depth, so a secretion plug is most likely. Pass a suction catheter down the tube; if it will not pass, the tube is obstructed and may need replacement. If suctioning fails and breath sounds suggest wheeze, treat bronchospasm with inhaled bronchodilators. If the patient deteriorates abruptly, disconnect from the ventilator and bag by hand while working through the causes.",
+      "distractors": {
+        "A": "Lowering tidal volume lowers both pressures but treats a number, not the cause; an obstructing plug will keep worsening oxygenation.",
+        "B": "Pulmonary edema reduces compliance and raises plateau pressure as well as peak pressure. A normal plateau argues against it.",
+        "C": "More PEEP may help a compliance or recruitment problem but adds pressure and does nothing for a blocked tube.",
+        "D": "Tension pneumothorax raises plateau pressure (reduced compliance) and usually causes unilateral absent breath sounds and hypotension; none is present."
+      },
+      "pearl": "High peak with normal plateau means resistance (tube, secretions, bronchospasm); high peak with high plateau means compliance (pneumothorax, mainstem, edema, auto-PEEP).",
+      "highYield": [
+        "Plateau pressure is measured with a 0.5-1 second inspiratory hold and should be kept at or below 30 cm H2O.",
+        "Peak minus plateau gap widens with airway resistance: secretions, tube kink, patient biting, bronchospasm.",
+        "Both pressures rise with poor compliance: pneumothorax, right mainstem intubation, pulmonary edema, abdominal compartment syndrome, auto-PEEP.",
+        "In sudden deterioration, disconnect and hand-bag: this relieves auto-PEEP and tests whether the problem is the ventilator or the patient."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "DOPE",
+        "meaning": [
+          "Displacement of the tube",
+          "Obstruction of the tube (secretions, kink)",
+          "Pneumothorax",
+          "Equipment failure"
+        ]
+      }
+    },
+    "refs": [
+      "Review: interpreting peak and plateau pressures and troubleshooting ventilator alarms"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-003",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "stabilization",
+    "topic": "Neonatal resuscitation: apnea with heart rate below 100",
+    "difficulty": 1,
+    "tags": [
+      "form-1",
+      "acuity-critical",
+      "peds",
+      "neonatal-resuscitation"
+    ],
+    "stem": "A woman at 39 weeks' gestation delivers precipitously in the emergency department. The infant is placed under a radiant warmer, dried and stimulated, and the airway is positioned. At 30 seconds after birth the infant has poor tone and is not breathing. Heart rate by auscultation is 80/min.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Chest compressions"
+      },
+      {
+        "id": "B",
+        "text": "Positive-pressure ventilation"
+      },
+      {
+        "id": "C",
+        "text": "Tracheal suctioning"
+      },
+      {
+        "id": "D",
+        "text": "Umbilical venous epinephrine"
+      },
+      {
+        "id": "E",
+        "text": "Volume expansion"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests the first intervention for a newborn who is apneic or has a heart rate below 100/min after initial steps: positive-pressure ventilation.",
+      "correct": "Almost all newborn bradycardia is caused by inadequate ventilation, so effective ventilation is the single most important step in neonatal resuscitation. If, after warming, drying, positioning and stimulation, the infant is apneic or gasping or the heart rate is below 100/min, start positive-pressure ventilation within the first minute of life at 40 to 60 breaths/min. Begin with 21% oxygen for infants at 35 weeks or more, attach a pulse oximeter to the right hand, and use a cardiac monitor for the most accurate heart rate.\n\nRising heart rate is the best sign that ventilation is effective. If it does not rise, correct technique (mask seal, reposition, suction, open mouth, increase pressure, alternative airway). Chest compressions start only if the heart rate stays below 60/min after at least 30 seconds of ventilation that moves the chest.",
+      "distractors": {
+        "A": "Compressions are indicated only for a heart rate below 60/min despite 30 seconds of effective ventilation. Compressing first delays the intervention that fixes the cause.",
+        "C": "Routine tracheal suctioning, including for meconium-stained infants who are not vigorous, is no longer recommended; it delays ventilation.",
+        "D": "Epinephrine is given only if the heart rate stays below 60/min after effective ventilation and coordinated compressions.",
+        "E": "Volume expansion is reserved for suspected blood loss or shock that does not respond to the other steps."
+      },
+      "pearl": "Newborn apneic or heart rate under 100: ventilate. Under 60 after 30 seconds of good ventilation: add compressions.",
+      "highYield": [
+        "Initial steps take about 30 seconds: warm, dry, stimulate, position the airway, suction only if obstructed.",
+        "PPV rate is 40-60 breaths/min; start with room air for 35 weeks or more and 21-30% oxygen for preterm infants.",
+        "Compressions use a 3:1 compression-to-ventilation ratio (90 compressions and 30 breaths per minute) with 100% oxygen.",
+        "Epinephrine is preferably given intravenously through an umbilical venous catheter or by the intraosseous route."
+      ]
+    },
+    "refs": [
+      "Review: newborn resuscitation algorithm and heart rate thresholds"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-004",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Hypocalcemia during massive transfusion",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "acuity-critical",
+      "massive-transfusion",
+      "hypocalcemia"
+    ],
+    "stem": "A 32-year-old man with a gunshot wound to the abdomen is intubated and receiving products through the massive transfusion protocol while the operating room is prepared. Over 40 minutes he has received 10 units of packed red cells, 10 units of plasma and 2 units of apheresis platelets. Blood pressure is 78/42 mm Hg and heart rate is 132/min. The monitor shows a prolonged QT interval. Point-of-care testing shows hemoglobin 9.1 g/dL, ionized calcium 0.78 mmol/L (normal 1.15-1.30), pH 7.24 and temperature 36.4 °C.",
+    "lead": "Which of the following is the most appropriate next treatment?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Calcium chloride IV"
+      },
+      {
+        "id": "B",
+        "text": "Crystalloid bolus"
+      },
+      {
+        "id": "C",
+        "text": "Fibrinogen concentrate"
+      },
+      {
+        "id": "D",
+        "text": "Sodium bicarbonate"
+      },
+      {
+        "id": "E",
+        "text": "Vasopressin infusion"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests recognizing and treating citrate-induced hypocalcemia during massive transfusion.",
+      "correct": "Stored blood products are anticoagulated with citrate, which binds ionized calcium. During rapid transfusion, particularly with hypoperfusion that slows hepatic citrate clearance, ionized calcium falls. Hypocalcemia depresses myocardial contractility and vascular tone, prolongs the QT interval and impairs clotting, since calcium is a cofactor in the coagulation cascade.\n\nThis patient's ionized calcium is severely low with hypotension and QT prolongation. Give calcium chloride (1 g IV, ideally through a central or large-bore line) or calcium gluconate (about 3 g, roughly equivalent elemental calcium), and recheck ionized calcium often, aiming to keep it above about 1.1 mmol/L. Many protocols give calcium empirically with every few units of product. Hypocalcemia, hypothermia, acidosis and coagulopathy together are sometimes called the lethal diamond of trauma.",
+      "distractors": {
+        "B": "Crystalloid dilutes clotting factors and worsens acidosis and hypothermia; damage-control resuscitation minimizes it in hemorrhagic shock.",
+        "C": "Fibrinogen replacement (cryoprecipitate or concentrate) is guided by a low fibrinogen level or viscoelastic testing, which is not reported here; the measured abnormality is calcium.",
+        "D": "Bicarbonate is not recommended for the lactic acidosis of hemorrhagic shock; acidosis improves with restoring perfusion and controlling bleeding.",
+        "E": "Vasopressors in uncontrolled hemorrhage can worsen perfusion and are not a substitute for correcting a reversible cause like hypocalcemia and controlling the source."
+      },
+      "pearl": "During massive transfusion, check ionized calcium early and often and replace it; citrate steals calcium.",
+      "highYield": [
+        "Citrate in stored products chelates ionized calcium; risk rises with rapid transfusion, liver dysfunction and shock.",
+        "Calcium chloride 1 g contains about three times the elemental calcium of calcium gluconate 1 g.",
+        "Hypocalcemia causes hypotension, reduced contractility, prolonged QT and worsened coagulopathy.",
+        "Balanced resuscitation uses plasma, platelets and red cells in roughly 1:1:1 ratios with tranexamic acid within 3 hours of injury."
+      ]
+    },
+    "refs": [
+      "Review: complications of massive transfusion, including hypocalcemia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-005",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "stabilization",
+    "topic": "Indication for resuscitative thoracotomy",
+    "difficulty": 3,
+    "tags": [
+      "form-1",
+      "acuity-critical",
+      "thoracotomy",
+      "traumatic-arrest"
+    ],
+    "stem": "A 24-year-old man is brought in by ambulance after a single stab wound to the left parasternal chest. Paramedics report he was talking at the scene but lost his pulse 6 minutes before arrival; CPR has been ongoing since. Bilateral needle decompressions were performed en route without change. On arrival he has no palpable pulse, and the monitor shows a narrow-complex rhythm at 40/min. A surgeon and operating room are available.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Cease resuscitation"
+      },
+      {
+        "id": "B",
+        "text": "Continue CPR and give epinephrine"
+      },
+      {
+        "id": "C",
+        "text": "Pericardiocentesis"
+      },
+      {
+        "id": "D",
+        "text": "Resuscitative thoracotomy"
+      },
+      {
+        "id": "E",
+        "text": "Transport to the operating room"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests the indications for emergency department resuscitative thoracotomy, which has its best outcomes in penetrating chest trauma with recent loss of vital signs.",
+      "correct": "Resuscitative thoracotomy allows release of pericardial tamponade, direct control of cardiac or great-vessel bleeding, cross-clamping of the descending aorta and open cardiac massage. Survival is highest (often cited around 10-20%, higher for isolated stab wounds to the heart) after penetrating thoracic injury with witnessed signs of life and short prehospital CPR.\n\nCommon guidance supports thoracotomy for penetrating trauma with less than about 15 minutes of CPR and for blunt trauma with less than about 10 minutes of CPR. This patient had signs of life at the scene, a precordial stab wound that strongly suggests tamponade, 6 minutes of CPR and organized electrical activity without a pulse. He should undergo left anterolateral thoracotomy now, with pericardiotomy anterior to the phrenic nerve.",
+      "distractors": {
+        "A": "Stopping is appropriate when blunt trauma has prolonged CPR without signs of life, or penetrating trauma exceeds about 15 minutes of CPR. Neither applies.",
+        "B": "Closed-chest compressions and epinephrine do little in traumatic arrest from tamponade or hemorrhage; the cause must be relieved.",
+        "C": "Pericardiocentesis may temporize tamponade in a patient with a pulse, but clotted blood often cannot be aspirated and it does not control the bleeding wound in a pulseless patient.",
+        "E": "Transport, even down the hall, wastes the minutes in which thoracotomy can still help a pulseless patient."
+      },
+      "pearl": "Penetrating chest wound, signs of life recently, CPR under about 15 minutes: open the chest.",
+      "highYield": [
+        "Best survival: penetrating cardiac stab wounds with tamponade; worst: blunt trauma without signs of life.",
+        "Usual time limits: CPR under about 15 minutes for penetrating trauma and under about 10 minutes for blunt trauma.",
+        "Incision: left anterolateral thoracotomy in the 4th or 5th intercostal space, extended to a clamshell if needed.",
+        "Open the pericardium longitudinally, anterior and parallel to the phrenic nerve."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Sharp gets 15, blunt gets 10",
+        "meaning": "Rough upper limits of prehospital CPR minutes within which resuscitative thoracotomy is still reasonable: about 15 for penetrating and 10 for blunt trauma."
+      }
+    },
+    "refs": [
+      "Review: indications and technique of emergency department resuscitative thoracotomy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-006",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Noninvasive ventilation for hypercapnic COPD exacerbation",
+    "difficulty": 1,
+    "tags": [
+      "form-1",
+      "acuity-emergent",
+      "geriatric",
+      "noninvasive-ventilation",
+      "copd"
+    ],
+    "stem": "A 72-year-old woman with COPD has had 2 days of increased dyspnea and sputum. After nebulized albuterol and ipratropium and IV methylprednisolone, respirations are 28/min with accessory muscle use and oxygen saturation is 86% on 2 L/min nasal cannula. She is alert, follows commands and is handling her secretions. Arterial blood gas: pH 7.28, PaCO2 68 mm Hg, PaO2 52 mm Hg. Chest radiograph shows hyperinflation without pneumothorax.",
+    "lead": "Which of the following is the most appropriate next step in respiratory support?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Bag-valve-mask ventilation"
+      },
+      {
+        "id": "B",
+        "text": "Bilevel positive airway pressure"
+      },
+      {
+        "id": "C",
+        "text": "Endotracheal intubation"
+      },
+      {
+        "id": "D",
+        "text": "High-flow nasal cannula"
+      },
+      {
+        "id": "E",
+        "text": "Nonrebreather mask oxygen"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests first-line use of bilevel noninvasive ventilation for acute hypercapnic respiratory acidosis in COPD.",
+      "correct": "Bilevel positive airway pressure (BiPAP) is the best-supported ventilatory therapy for COPD exacerbation with respiratory acidosis (pH 7.35 or lower with elevated PaCO2). Inspiratory pressure support augments tidal volume and clears CO2, while expiratory pressure offsets intrinsic PEEP and reduces the work of triggering breaths. It lowers intubation rates, complications and mortality.\n\nShe is a good candidate: alert, cooperative, protecting her airway and hemodynamically stable. Typical starting settings are IPAP about 10-12 cm H2O and EPAP about 4-5 cm H2O, titrated to comfort and CO2, with oxygen adjusted to a saturation of 88-92%. Recheck a blood gas in 1 to 2 hours; failure to improve, worsening mental status or inability to tolerate the mask should prompt intubation.",
+      "distractors": {
+        "A": "Bag-mask ventilation is a bridge for apnea or impending arrest, not sustained support for an alert patient.",
+        "C": "Intubation is for NIV failure or contraindications (unable to protect airway, vomiting, hemodynamic instability, arrest). She has none, and NIV avoids the complications of invasive ventilation.",
+        "D": "High-flow nasal cannula can wash out dead space and is sometimes used when NIV is not tolerated, but NIV remains first-line for hypercapnic acidosis in COPD.",
+        "E": "High-concentration oxygen without ventilatory support can worsen hypercapnia in COPD through V/Q mismatch and the Haldane effect, and does not treat the acidosis."
+      },
+      "pearl": "COPD with pH under 7.35 and high CO2 in an alert patient: BiPAP first, oxygen to 88-92%.",
+      "highYield": [
+        "NIV indications in COPD: pH 7.35 or less with PaCO2 above 45 mm Hg, or severe dyspnea with fatigue.",
+        "NIV contraindications: cardiac or respiratory arrest, inability to protect the airway, uncontrolled vomiting, facial trauma, hemodynamic instability.",
+        "Raising IPAP (the gap between IPAP and EPAP) increases ventilation and lowers PaCO2; raising EPAP improves oxygenation.",
+        "Reassess with a blood gas within 1-2 hours of starting NIV."
+      ]
+    },
+    "refs": [
+      "Review: noninvasive ventilation in acute hypercapnic respiratory failure"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-007",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Lung-protective tidal volume by predicted body weight",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "acuity-emergent",
+      "mechanical-ventilation",
+      "ards"
+    ],
+    "stem": "A man who is 183 cm (72 inches) tall and weighs 130 kg is intubated for acute respiratory distress syndrome from aspiration pneumonia. His predicted body weight is about 78 kg.",
+    "lead": "Which initial tidal volume best meets lung-protective ventilation goals?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "300 mL"
+      },
+      {
+        "id": "B",
+        "text": "470 mL"
+      },
+      {
+        "id": "C",
+        "text": "620 mL"
+      },
+      {
+        "id": "D",
+        "text": "780 mL"
+      },
+      {
+        "id": "E",
+        "text": "1040 mL"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests that lung-protective tidal volume is 6 mL/kg of predicted (ideal) body weight, based on height and sex, not actual weight.",
+      "correct": "Lung size depends on height and sex, not on body fat. Predicted body weight for men is 50 + 2.3 × (height in inches − 60); for this man, 50 + 2.3 × 12 = about 78 kg. Low tidal volume ventilation at 6 mL/kg of predicted body weight gives about 470 mL.\n\nIn ARDS, low tidal volumes (4-8 mL/kg, targeting 6) with plateau pressure kept at or below 30 cm H2O reduce volutrauma and lower mortality. Higher respiratory rates compensate for the smaller breaths, and some rise in PaCO2 (permissive hypercapnia) is accepted. Using actual weight in an obese patient produces dangerously large breaths.",
+      "distractors": {
+        "A": "300 mL is under 4 mL/kg of predicted body weight; it risks atelectasis and severe hypercapnia and is below the usual starting range.",
+        "C": "620 mL is 8 mL/kg of predicted body weight, the upper edge of acceptable; the lung-protective starting target is 6 mL/kg.",
+        "D": "780 mL is about 6 mL/kg of actual body weight, the classic error of using real weight in an obese patient.",
+        "E": "1040 mL is 8 mL/kg of actual body weight, a volume that would overdistend injured lungs."
+      },
+      "pearl": "Set tidal volume from height, not weight: 6 mL/kg predicted body weight, plateau 30 or less.",
+      "highYield": [
+        "Predicted body weight: men 50 + 2.3 × (inches over 60); women 45.5 + 2.3 × (inches over 60).",
+        "ARDS ventilation: tidal volume 6 mL/kg predicted body weight, plateau pressure 30 cm H2O or less, PEEP adjusted to FiO2.",
+        "Permissive hypercapnia with pH above about 7.20-7.25 is acceptable to maintain low volumes.",
+        "Even without ARDS, starting at 6-8 mL/kg predicted body weight is reasonable after emergency intubation."
+      ]
+    },
+    "refs": [
+      "Review: lung-protective ventilation and predicted body weight calculation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-008",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "stabilization",
+    "topic": "Preferred intraosseous site in a young child",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "acuity-emergent",
+      "peds",
+      "intraosseous-access"
+    ],
+    "stem": "A 2-year-old girl with 2 days of vomiting and diarrhea is lethargic with capillary refill of 5 seconds, heart rate 178/min and blood pressure 82/48 mm Hg. Two attempts at peripheral IV placement have failed over 3 minutes. She has no injuries to her extremities.",
+    "lead": "Which site is preferred for intraosseous needle placement in this child?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Anterior iliac crest"
+      },
+      {
+        "id": "B",
+        "text": "Distal radius"
+      },
+      {
+        "id": "C",
+        "text": "Humeral head"
+      },
+      {
+        "id": "D",
+        "text": "Proximal tibia"
+      },
+      {
+        "id": "E",
+        "text": "Sternum"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests that the anteromedial proximal tibia is the preferred intraosseous site in infants and young children.",
+      "correct": "In a child in shock in whom IV access cannot be obtained quickly, intraosseous access is fast and reliable and can deliver any resuscitation fluid, blood product or drug. The preferred site in infants and young children is the flat anteromedial surface of the proximal tibia, about 1-2 cm below and medial to the tibial tuberosity. It has thin cortex, a large marrow space, easy landmarks and is away from the growth plate and from resuscitation activity at the chest and airway.\n\nThe distal femur and distal tibia (above the medial malleolus) are alternatives. Confirm placement by loss of resistance, a needle that stands without support, aspiration of marrow and free flushing without swelling. Avoid fractured bones, sites of prior IO attempts in the same bone, infected skin and bones with osteogenesis imperfecta or osteopetrosis.",
+      "distractors": {
+        "A": "The iliac crest is used for marrow sampling, not emergency vascular access in children.",
+        "B": "The distal radius is a described adult alternative but is small and difficult in a toddler and is not the preferred site.",
+        "C": "The proximal humerus is a favored adult site with rapid flow, but in small children its landmarks are harder and dislodgement more likely.",
+        "E": "Sternal IO devices exist for adults; sternal access in a young child risks mediastinal injury and interferes with compressions."
+      },
+      "pearl": "IO in a small child: anteromedial proximal tibia, 1-2 cm below the tibial tuberosity.",
+      "highYield": [
+        "Use IO early in pediatric shock or arrest when IV access fails or will be delayed.",
+        "Contraindications: fracture of the target bone, recent IO attempt in the same bone, overlying infection, brittle bone disease.",
+        "All resuscitation drugs, fluids and blood can be given by IO; pressure bag or push-pull improves flow.",
+        "Complications include extravasation, compartment syndrome and, rarely, osteomyelitis; replace with IV access as soon as feasible."
+      ]
+    },
+    "refs": [
+      "Review: intraosseous access sites and contraindications in children"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-009",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "stabilization",
+    "topic": "Laryngospasm during ketamine sedation",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "acuity-emergent",
+      "peds",
+      "procedural-sedation",
+      "laryngospasm"
+    ],
+    "stem": "A 4-year-old boy receives ketamine 1.5 mg/kg IV for repair of a complex chin laceration. Five minutes later, during irrigation, he develops high-pitched inspiratory stridor that progresses to silent chest movement with suprasternal retractions. Oxygen saturation falls from 99% to 86%. Heart rate is 142/min.",
+    "lead": "What is the most appropriate initial intervention?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Atropine IV"
+      },
+      {
+        "id": "B",
+        "text": "Midazolam IV"
+      },
+      {
+        "id": "C",
+        "text": "Naloxone IV"
+      },
+      {
+        "id": "D",
+        "text": "Nebulized racemic epinephrine"
+      },
+      {
+        "id": "E",
+        "text": "Positive-pressure ventilation with jaw thrust"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests first-line management of laryngospasm during ketamine sedation: airway repositioning and positive-pressure ventilation, with a paralytic if it persists.",
+      "correct": "Laryngospasm is an uncommon (well under 1%) but important complication of ketamine sedation, more likely with oropharyngeal stimulation such as blood or irrigation fluid near the larynx. It presents as stridor and then complete obstruction: chest wall movement without air entry.\n\nStop the procedure, suction the oropharynx, and apply a firm jaw thrust (with or without pressure in the notch behind the earlobe between the mandible and mastoid) while giving 100% oxygen by bag-mask with continuous positive pressure. Most episodes break with these measures. If oxygenation keeps falling, give a small dose of succinylcholine (about 0.1-0.5 mg/kg IV, or full intubating doses if intubation is needed) and ventilate.",
+      "distractors": {
+        "A": "Atropine treats bradycardia (which can follow hypoxia in children) but does not relieve vocal cord closure.",
+        "B": "Midazolam treats emergence reactions; it does not relax the laryngeal adductors and may worsen respiratory depression.",
+        "C": "Ketamine is not an opioid, and naloxone has no effect on laryngospasm.",
+        "D": "Racemic epinephrine treats mucosal edema such as croup or post-extubation stridor; it cannot reach or open spastically closed cords."
+      },
+      "pearl": "Ketamine laryngospasm: stop, suction, jaw thrust and bag with positive pressure; small-dose succinylcholine if it persists.",
+      "highYield": [
+        "Ketamine preserves airway reflexes and respiratory drive but can cause laryngospasm, hypersalivation, vomiting and emergence reactions.",
+        "Risk factors for ketamine laryngospasm include oropharyngeal procedures, active respiratory infection and very young age.",
+        "Routine anticholinergic premedication is not required for ketamine sedation.",
+        "Persistent laryngospasm with falling saturation: succinylcholine and positive-pressure ventilation, preparing to intubate."
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Lift the jaw, squeeze the bag",
+        "meaning": "Picture both hands lifting the jaw forward while a partner squeezes the bag with a tight seal: forward jaw plus continuous positive pressure breaks most laryngospasm before drugs are needed."
+      }
+    },
+    "refs": [
+      "Review: adverse events of ketamine procedural sedation in children"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-010",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Regional block for hip fracture analgesia in older adults",
+    "difficulty": 1,
+    "tags": [
+      "form-1",
+      "acuity-lower",
+      "geriatric",
+      "regional-anesthesia",
+      "hip-fracture"
+    ],
+    "stem": "An 84-year-old woman with mild dementia has a displaced right femoral neck fracture after a fall at home. She is hemodynamically stable and has no other injuries. She is moaning in pain. During a prior hospitalization, IV morphine made her delirious. Surgery is planned for the next morning.",
+    "lead": "Which of the following is the most appropriate analgesic approach?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Fascia iliaca compartment block"
+      },
+      {
+        "id": "B",
+        "text": "Hematoma block"
+      },
+      {
+        "id": "C",
+        "text": "Interscalene brachial plexus block"
+      },
+      {
+        "id": "D",
+        "text": "Meperidine IV"
+      },
+      {
+        "id": "E",
+        "text": "Popliteal sciatic nerve block"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests use of a fascia iliaca (or femoral nerve) block as opioid-sparing analgesia for hip fracture in older adults.",
+      "correct": "Hip fracture pain is carried mainly by the femoral nerve, the lateral femoral cutaneous nerve and, to a lesser degree, the obturator nerve. A fascia iliaca compartment block, usually ultrasound-guided with a large volume of long-acting local anesthetic deposited beneath the fascia iliaca, spreads to cover the femoral and lateral femoral cutaneous nerves. A femoral nerve block or a pericapsular (PENG) block are related options.\n\nIn older adults these blocks provide better pain relief than systemic opioids alone, reduce opioid requirements, and are associated with less delirium, which is especially relevant in a patient with dementia and a history of opioid-induced delirium. Calculate the weight-based maximum local anesthetic dose and monitor for systemic toxicity.",
+      "distractors": {
+        "B": "A hematoma block injects anesthetic into a fracture hematoma, mainly for distal radius fractures; it is not used for a deep femoral neck fracture.",
+        "C": "An interscalene block anesthetizes the shoulder and upper arm and has no effect on the hip.",
+        "D": "Meperidine should be avoided in older adults: its metabolite normeperidine causes delirium and seizures, especially with reduced renal function.",
+        "E": "A popliteal sciatic block covers the leg below the knee (foot and ankle) and does not reach the hip."
+      },
+      "pearl": "Hip fracture in an older adult: offer a fascia iliaca or femoral nerve block early to spare opioids and reduce delirium.",
+      "highYield": [
+        "The femoral nerve lies lateral to the femoral artery beneath the fascia iliaca (lateral to medial: nerve, artery, vein).",
+        "Fascia iliaca blocks are high-volume, low-concentration blocks; check the total dose against the maximum safe dose.",
+        "Regional anesthesia for hip fracture reduces opioid use and is linked to less delirium in older adults.",
+        "Avoid meperidine in older adults because normeperidine accumulates and is neurotoxic."
+      ]
+    },
+    "refs": [
+      "Review: fascia iliaca and femoral nerve blocks for hip fracture analgesia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-011",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Maximum volume of lidocaine with epinephrine",
+    "difficulty": 3,
+    "tags": [
+      "form-1",
+      "acuity-lower",
+      "local-anesthetic",
+      "lidocaine"
+    ],
+    "stem": "A healthy 70-kg man needs repair of a long, complex scalp and forehead laceration under local infiltration with 1% lidocaine with epinephrine.",
+    "lead": "What is the approximate maximum volume of this solution that can be safely injected?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "21 mL"
+      },
+      {
+        "id": "B",
+        "text": "31 mL"
+      },
+      {
+        "id": "C",
+        "text": "49 mL"
+      },
+      {
+        "id": "D",
+        "text": "70 mL"
+      },
+      {
+        "id": "E",
+        "text": "98 mL"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests calculating the maximum safe volume of local anesthetic from concentration and weight-based dose limits.",
+      "correct": "A 1% solution contains 1 g per 100 mL, which is 10 mg/mL. The commonly used maximum dose of lidocaine with epinephrine is about 7 mg/kg (not to exceed about 500 mg); epinephrine slows absorption by causing local vasoconstriction. For 70 kg: 7 × 70 = 490 mg, and 490 mg ÷ 10 mg/mL = 49 mL.\n\nWithout epinephrine, the maximum is about 4.5 mg/kg (about 300 mg), which would be about 31 mL here. If more anesthetic is needed, consider regional nerve blocks (for example supraorbital and supratrochlear for the forehead), which achieve wide anesthesia with smaller volumes. Always aspirate before injecting and know the signs of systemic toxicity.",
+      "distractors": {
+        "A": "21 mL is 3 mg/kg, roughly the limit for bupivacaine with epinephrine, mistakenly applied to lidocaine; it is safe but unnecessarily restrictive.",
+        "B": "31 mL corresponds to about 4.5 mg/kg, the maximum for lidocaine without epinephrine.",
+        "D": "70 mL equals 10 mg/kg, which exceeds the safe limit and risks systemic toxicity.",
+        "E": "98 mL would deliver 14 mg/kg, double the limit; this error comes from treating a 1% solution as if it were 0.5% (5 mg/mL)."
+      },
+      "pearl": "Percent × 10 = mg/mL. Lidocaine maximum: about 4.5 mg/kg plain, about 7 mg/kg with epinephrine.",
+      "highYield": [
+        "Lidocaine maximum: about 4.5 mg/kg plain (about 300 mg) and 7 mg/kg with epinephrine (about 500 mg).",
+        "Bupivacaine maximum: about 2.5 mg/kg plain and 3 mg/kg with epinephrine; it is more cardiotoxic.",
+        "Early systemic toxicity: perioral numbness, metallic taste, tinnitus, agitation; then seizures, dysrhythmias and cardiovascular collapse.",
+        "Treat serious local anesthetic systemic toxicity with airway support, benzodiazepines for seizures and 20% lipid emulsion."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "classic",
+        "text": "Move the decimal: percent × 10 = mg/mL",
+        "meaning": "Any percent solution contains 10 times that number of mg per mL: 1% = 10 mg/mL, 2% = 20 mg/mL, 0.25% = 2.5 mg/mL. Divide the maximum mg dose by this to get mL."
+      }
+    },
+    "refs": [
+      "Review: local anesthetic maximum doses and volume calculation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-012",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Analgesia without IV access for a child's fracture",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "acuity-lower",
+      "peds",
+      "analgesia"
+    ],
+    "stem": "A 6-year-old boy weighing 20 kg fell from monkey bars and has an obviously deformed left forearm with intact distal pulses and sensation. He is crying and rates his pain 9 of 10. He has no IV access, and the department is busy, so placement will take some time. A splint has been applied.",
+    "lead": "Which of the following is the most appropriate analgesic now?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Acetaminophen, oral, alone"
+      },
+      {
+        "id": "B",
+        "text": "Codeine, oral"
+      },
+      {
+        "id": "C",
+        "text": "Fentanyl, intranasal"
+      },
+      {
+        "id": "D",
+        "text": "Morphine, intramuscular"
+      },
+      {
+        "id": "E",
+        "text": "Tramadol, oral"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests use of intranasal fentanyl for rapid, needle-free analgesia in children with severe pain.",
+      "correct": "Intranasal fentanyl at about 1.5 mcg/kg (here 30 mcg, often split between nostrils with an atomizer, maximum single dose around 100 mcg) acts within minutes, is as effective as IV morphine for fracture pain in children, and avoids a needle. A repeat dose of 0.5-1 mcg/kg can be given after 10-15 minutes.\n\nIt can be combined with ibuprofen or acetaminophen, which help but are not enough alone for severe pain from a displaced fracture. Splinting is itself an analgesic intervention. Monitor for sedation and respiratory depression as with any opioid.",
+      "distractors": {
+        "A": "Acetaminophen alone is inadequate for severe pain from a deformed fracture, although it is a useful adjunct.",
+        "B": "Codeine is contraindicated in children under 12 years: variable CYP2D6 metabolism makes ultra-rapid metabolizers prone to fatal respiratory depression, and poor metabolizers get no relief.",
+        "D": "Intramuscular injections are painful, frightening and have erratic absorption; intranasal delivery works faster without a needle.",
+        "E": "Tramadol shares the CYP2D6 problem and carries the same regulatory contraindication in children younger than 12."
+      },
+      "pearl": "Child in severe pain without an IV: intranasal fentanyl about 1.5 mcg/kg; never codeine or tramadol under 12.",
+      "highYield": [
+        "Intranasal fentanyl dose about 1.5 mcg/kg via atomizer, split between nostrils, volume ideally under 1 mL per nostril.",
+        "Codeine and tramadol are contraindicated in children under 12 because of CYP2D6 ultra-rapid metabolism.",
+        "Ibuprofen is as effective as some oral opioids for many musculoskeletal injuries in children and is a good adjunct.",
+        "Use a validated age-appropriate pain scale (faces scale for young children) and reassess after each dose."
+      ]
+    },
+    "refs": [
+      "Review: intranasal fentanyl and opioid safety in pediatric emergency analgesia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-proca-f1-013",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "studies",
+    "topic": "Overdamped arterial line waveform",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "acuity-none",
+      "arterial-line",
+      "hemodynamic-monitoring"
+    ],
+    "stem": "A radial arterial catheter waveform suddenly appears flattened, with a slurred upstroke, loss of the dicrotic notch and a narrower pulse pressure than an immediately preceding cuff measurement. A fast-flush test produces a slow return to baseline without oscillations.",
+    "lead": "Which displayed value remains the most reliable?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Diastolic pressure"
+      },
+      {
+        "id": "B",
+        "text": "Dicrotic notch timing"
+      },
+      {
+        "id": "C",
+        "text": "Mean arterial pressure"
+      },
+      {
+        "id": "D",
+        "text": "Pulse pressure"
+      },
+      {
+        "id": "E",
+        "text": "Systolic pressure"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests interpretation of an overdamped arterial waveform and knowing that mean arterial pressure is the value least affected by damping.",
+      "correct": "An overdamped system (air bubbles, a clot at the catheter tip, kinked or compliant tubing, a loose connection, or a catheter against the vessel wall) blunts the waveform. Systolic pressure reads falsely low, diastolic pressure falsely high, pulse pressure narrows, and the dicrotic notch disappears. A fast-flush test shows a slow return without the normal 1-2 oscillations.\n\nBecause damping distorts the peaks and troughs roughly symmetrically, the mean arterial pressure (the area under the curve) stays fairly accurate, which is why MAP is the preferred number for titrating vasopressors. Underdamping (excessive resonance, often from long tubing) does the opposite: falsely high systolic and low diastolic, again with relatively preserved MAP. Fix the cause by flushing, removing bubbles, checking connections and repositioning the wrist.",
+      "distractors": {
+        "A": "Diastolic pressure reads falsely high in an overdamped system.",
+        "B": "The dicrotic notch is lost with overdamping, so its timing cannot be measured.",
+        "D": "Pulse pressure is falsely narrow because systolic is underestimated and diastolic overestimated.",
+        "E": "Systolic pressure reads falsely low in an overdamped system and could prompt unnecessary vasopressor escalation."
+      },
+      "pearl": "Damped or ringing arterial line: trust the MAP, then fix the line.",
+      "highYield": [
+        "Overdamping: low systolic, high diastolic, narrow pulse pressure, absent dicrotic notch, slow return after fast flush.",
+        "Underdamping: falsely high systolic, low diastolic, multiple oscillations after fast flush.",
+        "The transducer should be leveled and zeroed at the phlebostatic axis (4th intercostal space, mid-axillary line).",
+        "Radial artery is the usual first site; complications include thrombosis, hematoma, infection and distal ischemia."
+      ]
+    },
+    "refs": [
+      "Review: arterial pressure waveform damping and the fast-flush test"
+    ],
+    "status": "draft-ai"
+  }
+]

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-tb-nav-pad-off>
+<head>
+<script>
+/* Campaign tags from the landing URL, kept for this tab only (sessionStorage "tb_utm"),
+   same as the rest of the site. Values cut to 64 chars. */
+(function () {
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"], u = {}, found = false;
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = (q.get(k) || "").trim().slice(0, 64); if (v) { u[k] = v; found = true; } });
+  } catch (e) {}
+  try {
+    if (found) sessionStorage.setItem("tb_utm", JSON.stringify(u));
+    else {
+      var saved = JSON.parse(sessionStorage.getItem("tb_utm") || "{}") || {};
+      KEYS.forEach(function (k) { if (typeof saved[k] === "string" && saved[k]) u[k] = saved[k].slice(0, 64); });
+    }
+  } catch (e) {}
+  window.tbUtm = u;
+})();
+</script>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Free EM Board Practice: Written and Oral Boards | TebScribe</title>
+<meta name="description" content="Free emergency medicine board practice: two full 305-question written exams and two 10-case oral-board simulations. No sign-up. Not affiliated with ABEM." />
+<link rel="canonical" href="https://tebscribe.com/em/" />
+<meta property="og:title" content="Free EM Board Practice: Written and Oral Boards | TebScribe" />
+<meta property="og:description" content="Two full-length practice qualifying exams timed like the real one, plus two practice Certifying Exams with clinical care, communication, procedure and ultrasound cases. An explanation for every choice. No sign-up, no cost. Not affiliated with the American Board of Emergency Medicine." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tebscribe.com/em/" />
+<meta property="og:image" content="https://tebscribe.com/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#06070C" />
+<meta name="color-scheme" content="dark light" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="EM Boards" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"EM Boards Practice by TebScribe","alternateName":"EM Boards Practice","url":"https://tebscribe.com/em/","description":"Free practice for emergency medicine board certification: two full-length practice qualifying (written) exams of 305 questions and two practice Certifying (oral board) exams of 10 cases each, with explanations, study guides and self-scoring checklists. Original content drafted with AI assistance; not yet reviewed by an emergency physician. Runs in the browser with no account. For study practice only. ABEM is a trademark of the American Board of Emergency Medicine, which is not affiliated with and does not sponsor or endorse this site.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"professional","audienceType":"Emergency medicine residents and physicians"},"isPartOf":{"@type":"WebSite","name":"TebScribe","url":"https://tebscribe.com/"},"publisher":{"@type":"Organization","name":"TebScribe LLC","url":"https://tebscribe.com"}}</script>
+<script src="/tb-nav.js?v=2"></script>
+<script defer src="/tb-consent.js?v=4" data-ga="G-1XZK7XBL67"></script>
+<script defer src="/tb-beacon.js" data-property="tebscribe"></script>
+<link rel="stylesheet" href="practice.css?v=1" />
+<link rel="stylesheet" href="exam.css?v=1" />
+<link rel="stylesheet" href="sim.css?v=1" />
+<link rel="stylesheet" href="views.css?v=1" />
+<link rel="stylesheet" href="report.css?v=1" />
+<link rel="stylesheet" href="learn.css?v=1" />
+<link rel="stylesheet" href="guides.css?v=1" />
+<link rel="stylesheet" href="oral.css?v=1" />
+</head>
+<body>
+<a class="tbq-skip" href="#tbq-app">Skip to the practice app</a>
+
+<main id="tbq-app" tabindex="-1">
+ <!-- Static intro: what a reader or a search engine gets without JavaScript.
+      app.js lifts this element out and hands it to views as ctx.intro. -->
+ <section id="tbq-intro" class="tbq-intro">
+  <div class="tbq-intro__hero">
+  <div class="tbq-intro__main">
+  <p class="tbq-crumb"><span class="tbq-crumb__back"><a href="/">&larr; TebScribe</a> · </span><a href="#/oral">Oral boards</a> · <a href="#/guides">Study guides</a></p>
+  <h1>Free emergency medicine board practice</h1>
+  <p class="tbq-lede"><strong class="tbq-start">Start now. No sign-up, no ads, no cost.</strong> Two full-length practice qualifying exams (the written boards: 305 questions in two timed sessions, like the real one) and two practice Certifying Exams (the oral boards: 10 cases each). An explanation for every choice, a study guide for each subject, and self-scoring checklists for every case. Works offline on your phone.</p>
+  </div>
+  <div class="tbq-intro__side">
+  <p class="tbq-ask">All we ask is honest feedback: tell us what works, what doesn't and what you need next. <a href="#/feedback">Tell us what you need</a>.</p>
+
+  <noscript>
+   <p class="tbq-banner tbq-banner--warning">This practice tool needs JavaScript to run tests and save your progress. Turn JavaScript on in your browser and reload this page. To send us feedback, email <a href="mailto:support@tebscribe.com?subject=EM%20boards%20practice%20feedback">support@tebscribe.com</a>.</p>
+  </noscript>
+  </div>
+  </div>
+
+  <div class="tbq-intro__more">
+  <section class="tbq-intro__part" aria-labelledby="how-made">
+  <h2 id="how-made">Who it is for, and how it was made</h2>
+  <p>For emergency medicine residents and board-eligible emergency physicians preparing for initial certification: the written Qualifying Exam and the in-person Certifying Exam (which replaced the old oral boards).</p>
+  <p>All questions and cases are original. They follow the published exam format and the EM Model content weights, but nothing is copied from any exam, sample item or prep product. They were drafted with AI assistance. No emergency physician has reviewed them yet, so each one says &ldquo;Draft: awaiting physician review&rdquo;. Drafts can contain mistakes: check anything that looks wrong against a current reference, and report it.</p>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="whats-in">
+  <h2 id="whats-in">What is in it</h2>
+  <ul>
+   <li><strong>Two full practice written exams.</strong> 305 single-best-answer questions each, five options per question, built to the EM Model blueprint (20 categories, acuity mix, pediatric and geriatric share). The exam simulation runs two sessions of 3 hours 10 minutes with an optional one-hour break, as on the real exam. It is TebScribe&#39;s own practice screen, not the official software.</li>
+   <li><strong>Two practice oral boards.</strong> Each Certifying Exam simulation has 10 timed cases in the real order: four 15-minute clinical care cases (clinical decision-making and prioritization) and six 10-minute communication and procedural cases (reassessment, difficult conversation, managing conflict, patient-centered communication, procedure and ultrasound). The app plays the examiner: it asks, hands over the next stimulus, and shows what a strong answer covers so you can score yourself. A study partner can play the patient from the included script. <a href="#/oral">Open the oral boards</a>.</li>
+   <li><strong>Study guides.</strong> One for each of the 20 subjects: must-know facts, memory aids, compare tables, decision pathways and common traps. <a href="#/guides">Open the study guides</a>.</li>
+   <li><strong>Build your own test.</strong> Choose subjects and physician tasks, the number of questions, tutor or timed mode.</li>
+   <li><strong>An explanation for every question.</strong> Why the answer is right, why each other choice is wrong, the high-yield points and what to review next.</li>
+   <li><strong>Your own performance view.</strong> Accuracy by subject and task, compared with the exam&#39;s content weights, plus a study plan built from your exam date.</li>
+   <li><strong>Saved in this browser only.</strong> No account and no sign-up. Your answers and notes stay on this device, and you can export a backup file or delete everything at any time. Only if you accepted analytics on the site&#39;s cookie banner, the app also sends anonymous usage counts to Google Analytics, with no notes, written text or personal details. No ads, and we never sell your data.</li>
+   <li><strong>Install it like an app.</strong> Add it to your phone&#39;s home screen from the browser (<a href="#/install">how</a>). Works offline after the first visit.</li>
+  </ul>
+  </section>
+
+  <section class="tbq-intro__part" aria-labelledby="whats-not">
+  <h2 id="whats-not">What it is not</h2>
+  <ul>
+   <li><strong>Not official.</strong> ABEM is a trademark of the American Board of Emergency Medicine, which is not affiliated with and does not sponsor or endorse this site.</li>
+   <li><strong>Not real exam questions or cases.</strong> Nothing here is copied or recalled from an actual examination.</li>
+   <li><strong>Not physician-reviewed yet.</strong> The content is AI-assisted drafts (see above).</li>
+   <li><strong>Not a score predictor.</strong> The tool does not estimate your exam score or pass chance.</li>
+   <li><strong>Not a way to register.</strong> Application, registration and exam dates are on the board&#39;s site: <a href="https://www.abem.org/get-certified/qualifying-exam/" rel="noopener">Qualifying Exam</a> · <a href="https://www.abem.org/get-certified/certifying-exam/" rel="noopener">Certifying Exam</a>.</li>
+   <li><strong>Not medical advice.</strong> It is for study practice only and must not be used to make decisions about patient care.</li>
+  </ul>
+  </section>
+  </div>
+ </section>
+</main>
+
+<div id="tbq-status" class="tbq-vh" role="status" aria-live="polite"></div>
+<div id="tbq-overlays"></div>
+
+<footer class="tbq-foot"><p>EM Boards Practice by TebScribe is for study only and is not medical advice. ABEM is a trademark of the American Board of Emergency Medicine, which is not affiliated with and does not sponsor or endorse this site. <a href="/">TebScribe</a> · <a href="#" data-tb-consent-open>Your Privacy Choices</a></p></footer>
+
+<script defer src="js/store.js?v=1"></script>
+<script defer src="js/report.js?v=1"></script>
+<script defer src="js/analytics.js?v=1"></script>
+<script defer src="js/app.js?v=1"></script>
+<script defer src="js/grow.js?v=1"></script>
+<script defer src="js/exam.js?v=1"></script>
+<script defer src="js/sim.js?v=1"></script>
+<script defer src="js/views.js?v=1"></script>
+<script defer src="js/report-ui.js?v=1"></script>
+<script defer src="js/learn.js?v=1"></script>
+<script defer src="js/guides.js?v=1"></script>
+<script defer src="js/memorize.js?v=1"></script>
+<script defer src="js/feedback.js?v=1"></script>
+<script defer src="js/oral.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+[
+  {
+    "id": "em-oth-f2-001",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "EMTALA screening duty while on ambulance diversion",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-none", "emtala", "ambulance-diversion"],
+    "stem": "A hospital emergency department has declared ambulance diversion because all monitored beds are full. Despite the diversion notice, a private ambulance crew transporting a 52-year-old man with abdominal pain arrives at the ambulance bay and wheels him to the triage desk. His vital signs are normal. The charge nurse asks the emergency physician how to proceed.",
+    "lead": "What is the hospital's obligation under federal law?",
+    "choices": [
+      {"id": "A", "text": "Ask the crew to proceed to another hospital"},
+      {"id": "B", "text": "Obtain insurance information first"},
+      {"id": "C", "text": "Perform a medical screening examination"},
+      {"id": "D", "text": "Redirect him to an urgent care center"},
+      {"id": "E", "text": "Transfer once a bed is found elsewhere"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Diversion status asks ambulances not to come, but once a patient arrives on hospital property, EMTALA requires a medical screening examination and stabilizing care.",
+      "correct": "Under EMTALA, a person who comes to a hospital's emergency department (including the hospital campus, generally within 250 yards of the main buildings) and requests examination or treatment must receive an appropriate medical screening examination to determine whether an emergency medical condition exists. Diversion is a communication to EMS that the hospital is temporarily unable to accept patients, but it does not relieve the hospital of its obligations to patients who arrive anyway.\n\nThe ED must triage and screen this patient, provide stabilizing treatment within its capability if an emergency condition is found, and, only if needed, arrange an appropriate transfer. Asking the crew to leave once the patient is on hospital property would be a violation, often called patient dumping.",
+      "distractors": {
+        "A": "Once the patient is on hospital property and requesting care, turning the ambulance away violates EMTALA. Diversion applies only to ambulances still en route.",
+        "B": "Hospitals may not delay the screening examination or stabilizing treatment to ask about insurance or ability to pay. Registration can proceed only if it does not delay care.",
+        "D": "Referring a patient elsewhere without a screening examination violates EMTALA. Redirection after screening is allowed only when no emergency condition exists.",
+        "E": "Transfer is an option only after screening and, if needed, stabilization within the hospital's capability, and must meet the requirements for an appropriate transfer."
+      },
+      "pearl": "Diversion turns away ambulances on the road, not patients at the door.",
+      "highYield": [
+        "EMTALA is triggered when a person comes to the dedicated emergency department or hospital property and requests care.",
+        "Hospital property generally includes areas within 250 yards of the main hospital buildings.",
+        "A hospital-owned ambulance carrying a patient is treated as having brought the patient to that hospital, with limited exceptions such as community EMS protocols.",
+        "Ambulance diversion does not relieve an ED of its screening obligation to patients who arrive.",
+        "Violations can bring civil fines for hospitals and physicians and loss of Medicare participation."
+      ]
+    },
+    "refs": ["Review: EMTALA screening obligations and ambulance diversion"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f2-002",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "Confidential STI care for an unaccompanied adolescent",
+    "difficulty": 1,
+    "tags": ["form-2", "acuity-lower", "peds", "minor-consent", "confidentiality"],
+    "stem": "A 16-year-old girl comes to the emergency department alone because her boyfriend, who is also 16, told her he was diagnosed with chlamydia. She has mild vaginal discharge and no abdominal pain. She has no fever and her examination does not suggest pelvic inflammatory disease. She asks that her parents not be told. There are no concerns for abuse or coercion.",
+    "lead": "What is the most appropriate management?",
+    "choices": [
+      {"id": "A", "text": "Contact a parent for consent"},
+      {"id": "B", "text": "Defer treatment until a guardian arrives"},
+      {"id": "C", "text": "Notify child protective services"},
+      {"id": "D", "text": "Obtain consent from a judge"},
+      {"id": "E", "text": "Treat on her own consent"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "All US states allow minors to consent to diagnosis and treatment of sexually transmitted infections without parental involvement, and that care should be kept confidential.",
+      "correct": "Although minors generally need parental consent for medical care, every state has exceptions for specific sensitive services, and evaluation and treatment of sexually transmitted infections is one of them. The policy rationale is public health: adolescents who fear disclosure avoid care, and untreated infections spread and cause complications such as pelvic inflammatory disease and infertility.\n\nShe should be tested for chlamydia and gonorrhea (and offered HIV and syphilis testing), treated empirically as an exposed contact, counseled about abstinence until treatment is complete and offered contraception counseling. Clinicians should be alert to confidentiality leaks through insurance explanation-of-benefits statements and patient portals. Mandatory reporting would be required for suspected abuse or exploitation, which is not present with a same-age partner and no coercion.",
+      "distractors": {
+        "A": "Parental consent is not required for STI care in any state, and contacting her parents against her wishes would breach confidentiality and discourage future care-seeking.",
+        "B": "Delaying treatment until a guardian arrives is unnecessary and risks loss to follow-up and ongoing transmission.",
+        "C": "Child protective services referral is required for suspected abuse or neglect. Consensual activity with a same-age partner and no signs of coercion does not trigger a report.",
+        "D": "Court involvement is not needed because state law already allows minors to consent to this care."
+      },
+      "pearl": "Adolescents can consent to their own STI care in every state; protect their confidentiality.",
+      "highYield": [
+        "Common minor-consent exceptions include STI care, contraception, pregnancy care, substance use treatment and some mental health care, with state variation.",
+        "Emancipated minors (married, in the military, or court-emancipated) can consent to all their own care.",
+        "EMTALA requires screening and stabilization of minors regardless of parental consent.",
+        "Insurance billing statements and patient portals are common sources of unintended disclosure.",
+        "Suspected abuse, coercion or a large age difference with a partner may trigger mandatory reporting under state law."
+      ]
+    },
+    "refs": ["Review: minor consent and confidentiality in emergency care"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f2-003",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "Most effective step in patient decontamination",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-none", "decontamination", "hazmat"],
+    "stem": "Twelve workers are exposed to a liquid industrial chemical spill at a nearby plant. Several arrive at the emergency department by private vehicle with skin irritation and wet clothing. All are awake with normal vital signs. The hospital activates its hazardous materials plan and sets up a decontamination area outside the entrance.",
+    "lead": "Which single step removes the greatest proportion of contamination?",
+    "choices": [
+      {"id": "A", "text": "Bleach solution skin scrub"},
+      {"id": "B", "text": "Clothing removal and bagging"},
+      {"id": "C", "text": "Copious eye irrigation"},
+      {"id": "D", "text": "Prolonged hot-water shower"},
+      {"id": "E", "text": "Topical neutralizing agent"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Removing and bagging contaminated clothing is the single most effective decontamination step, eliminating most of the contaminant before any washing begins.",
+      "correct": "Clothing traps liquid and particulate contaminants against the skin and off-gasses vapors. Disrobing, ideally by cutting clothes away from the head downward and placing them in labeled, sealed bags, is estimated to remove roughly 80 to 90% of contamination. It also protects staff from secondary exposure.\n\nAfter disrobing, wet decontamination with copious lukewarm water, with or without mild soap, flushes the remaining agent from skin and hair. Decontamination should occur outside the emergency department before patients enter, with staff in appropriate personal protective equipment. Patients who self-present are a particular risk because they bypass field decontamination.",
+      "distractors": {
+        "A": "Dilute hypochlorite has been used for some chemical warfare agents, but harsh scrubbing and bleach on skin can increase absorption and cause irritation. Soap and water is preferred for most exposures.",
+        "C": "Eye irrigation is essential for ocular exposure but treats only one area and does not remove the bulk of body contamination.",
+        "D": "Hot water causes vasodilation that can increase skin absorption. Lukewarm water is recommended, and showering is less effective if wet clothing is left on.",
+        "E": "Neutralizing agents generate heat through exothermic reactions and can worsen injury; dilution with water is preferred."
+      },
+      "pearl": "Strip, bag and then wash: clothing removal does most of the work.",
+      "highYield": [
+        "Disrobing removes most contamination; wet decontamination with lukewarm water and soap follows.",
+        "Decontamination takes place outside the ED, upwind and uphill of the entrance.",
+        "Self-presenting patients bypass field decontamination and can contaminate the ED.",
+        "Level C protection (air-purifying respirator with chemical-resistant suit) is typical for hospital decontamination teams.",
+        "Water-reactive metals such as elemental sodium are brushed off rather than irrigated."
+      ]
+    },
+    "refs": ["Review: hospital decontamination after hazardous materials exposure"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f2-004",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "Calculating number needed to treat",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-none", "biostatistics", "evidence-based-medicine"],
+    "stem": "A randomized trial compares a new treatment with usual care for patients with an acute condition. The primary outcome, death or disability at 90 days, occurs in 10% of the usual care group and 6% of the treatment group.",
+    "lead": "What is the number needed to treat to prevent one primary outcome?",
+    "choices": [
+      {"id": "A", "text": "4"},
+      {"id": "B", "text": "10"},
+      {"id": "C", "text": "17"},
+      {"id": "D", "text": "25"},
+      {"id": "E", "text": "40"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "The number needed to treat is the reciprocal of the absolute risk reduction: here 1 / (0.10 - 0.06) = 25.",
+      "correct": "The absolute risk reduction is the control event rate minus the treatment event rate: 10% minus 6% equals 4%, or 0.04. The number needed to treat is 1 divided by the absolute risk reduction: 1 / 0.04 = 25. Twenty-five patients must receive the new treatment for one additional patient to avoid death or disability at 90 days.\n\nThe relative risk reduction is the absolute reduction divided by the control rate: 0.04 / 0.10 = 40%. Relative risk reductions sound more impressive and stay constant across baseline risks, whereas the absolute reduction and the number needed to treat depend heavily on how common the outcome is. For clinical decisions and conversations with patients, absolute measures are more meaningful.",
+      "distractors": {
+        "A": "4 is the absolute risk reduction expressed as a percentage, not its reciprocal.",
+        "B": "10 is the reciprocal of the control event rate (1 / 0.10), which is not a meaningful measure of treatment effect.",
+        "C": "17 is the reciprocal of the treatment event rate (1 / 0.06), which also does not measure benefit.",
+        "E": "40 is the relative risk reduction expressed as a percentage, not the number needed to treat."
+      },
+      "pearl": "NNT is 1 over the absolute risk reduction; relative reductions flatter results.",
+      "highYield": [
+        "Absolute risk reduction = control event rate minus experimental event rate.",
+        "Relative risk reduction = absolute risk reduction divided by control event rate.",
+        "Number needed to harm = 1 divided by the absolute risk increase for an adverse effect.",
+        "The same relative risk reduction yields a much larger NNT in low-risk populations.",
+        "Always round the NNT up to the next whole patient."
+      ],
+      "mnemonic": {"type": "rule", "source": "original", "text": "NNT = 100 divided by the ARR in percent", "meaning": "Convert the absolute risk reduction to a percentage and divide 100 by it: a 4-point drop gives 100 / 4 = 25, a 2-point drop gives 50."}
+    },
+    "refs": ["Review: absolute and relative risk reduction and number needed to treat"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f2-005",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "Purpose of root cause analysis after a sentinel event",
+    "difficulty": 1,
+    "tags": ["form-2", "acuity-none", "root-cause-analysis", "patient-safety"],
+    "stem": "A critically elevated troponin result for a patient in the emergency department waiting room was phoned to the main ED desk but never reached the treating physician. The patient left after a long wait and had a cardiac arrest at home. The hospital classifies the event as a sentinel event and convenes a root cause analysis team.",
+    "lead": "Which of the following best describes the primary purpose of the root cause analysis?",
+    "choices": [
+      {"id": "A", "text": "Analyzing system and process failures"},
+      {"id": "B", "text": "Determining which clinician was negligent"},
+      {"id": "C", "text": "Estimating legal liability exposure"},
+      {"id": "D", "text": "Measuring individual staff knowledge gaps"},
+      {"id": "E", "text": "Reporting the staff to licensing boards"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Root cause analysis is a structured, nonpunitive review that identifies the underlying system and process failures behind an adverse event so that durable fixes can be implemented.",
+      "correct": "Most adverse events result from latent conditions in systems, such as unclear communication pathways, workload, missing hard stops and design flaws, that line up to allow an error to reach a patient (the Swiss cheese model). A root cause analysis assembles an interdisciplinary team, reconstructs the timeline, asks repeatedly why each failure occurred and identifies contributing factors. It then develops an action plan, favoring strong interventions such as forcing functions, standardization and automation over weak ones such as retraining or reminders.\n\nHere the team might examine how critical results are communicated, whether they reach the responsible clinician with closed-loop confirmation, and how waiting room patients with pending abnormal results are tracked. Accreditation standards expect a comprehensive systematic analysis and action plan after sentinel events. A just culture separates system issues from reckless individual behavior, which is handled through different processes.",
+      "distractors": {
+        "B": "Assigning blame discourages error reporting and misses the system weaknesses that allowed the error. Individual accountability is handled separately within a just culture framework.",
+        "C": "Risk management evaluates liability through separate channels; root cause analysis focuses on learning and prevention.",
+        "D": "Knowledge deficits may emerge as a contributing factor, but retraining individuals is considered a weak intervention and is not the purpose of the analysis.",
+        "E": "Reporting to licensing boards is reserved for professional misconduct or impairment and is not part of a root cause analysis."
+      },
+      "pearl": "Root cause analysis asks why the system let it happen, not who to blame.",
+      "highYield": [
+        "Sentinel events are patient safety events resulting in death, permanent harm or severe temporary harm.",
+        "The Swiss cheese model describes how aligned latent system weaknesses allow errors to reach patients.",
+        "Strong interventions include forcing functions, standardization, simplification and automation.",
+        "Weak interventions include education, new policies and warnings.",
+        "Closed-loop communication of critical results is a common target after diagnostic delays."
+      ]
+    },
+    "refs": ["Review: root cause analysis and just culture in emergency department safety"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-oth-f2-006",
+    "step": "qe",
+    "system": "other",
+    "discipline": "systems",
+    "topic": "JumpSTART triage of an apneic child with a pulse",
+    "difficulty": 3,
+    "tags": ["form-2", "acuity-none", "peds", "mass-casualty", "triage"],
+    "stem": "During a mass casualty incident involving a school bus collision, you are triaging children with the JumpSTART algorithm. A 6-year-old girl is lying on the ground and cannot walk. She is not breathing. You reposition her airway, and she remains apneic. A strong peripheral pulse is palpable.",
+    "lead": "What is the most appropriate next action?",
+    "choices": [
+      {"id": "A", "text": "Begin chest compressions"},
+      {"id": "B", "text": "Give five rescue breaths"},
+      {"id": "C", "text": "Perform needle decompression"},
+      {"id": "D", "text": "Tag as expectant and move on"},
+      {"id": "E", "text": "Tag as immediate and move on"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "JumpSTART modifies adult START because pediatric arrest is usually respiratory: an apneic child with a palpable pulse after airway positioning receives five rescue breaths before being tagged.",
+      "correct": "In children, apnea often precedes cardiac arrest, and a brief ventilatory intervention can restore spontaneous breathing. JumpSTART therefore adds a step: if a nonambulatory child is apneic after airway positioning, check for a peripheral pulse. If there is no pulse, tag expectant. If a pulse is present, give five rescue breaths (about 15 seconds). If breathing resumes, tag immediate; if not, tag expectant and move on.\n\nOther JumpSTART differences include a respiratory rate window of 15 to 45/min (outside it is immediate), use of a palpable peripheral pulse rather than capillary refill, and the AVPU scale for mental status (posturing or unresponsive to pain is immediate). JumpSTART is designed for children roughly 1 to 8 years old or those who appear to be children.",
+      "distractors": {
+        "A": "CPR is not performed during mass casualty triage because it consumes rescuers needed for many salvageable patients; this child also has a pulse.",
+        "C": "Needle decompression is not a triage intervention, and nothing suggests tension pneumothorax.",
+        "D": "Tagging expectant immediately is the adult START response. In JumpSTART, a child with a pulse gets five rescue breaths first.",
+        "E": "A child is tagged immediate only if spontaneous breathing returns after the rescue breaths."
+      },
+      "pearl": "Apneic child with a pulse: five breaths before you decide.",
+      "highYield": [
+        "JumpSTART applies to children about 1 to 8 years old; infants who cannot walk need individual assessment.",
+        "Respiratory rate under 15 or over 45/min places a child in the immediate category.",
+        "JumpSTART uses a palpable peripheral pulse rather than capillary refill to assess perfusion.",
+        "AVPU: a child who is posturing or responds only inappropriately to pain, or not at all, is immediate.",
+        "Five rescue breaths take about 15 seconds and can convert respiratory arrest to spontaneous breathing."
+      ]
+    },
+    "refs": ["Review: JumpSTART pediatric mass casualty triage"],
+    "status": "draft-ai"
+  }
+]

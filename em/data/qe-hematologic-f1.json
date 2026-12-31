@@ -1,0 +1,371 @@
+[
+  {
+    "id": "em-heme-f1-001",
+    "step": "qe",
+    "system": "hematologic",
+    "discipline": "treatment",
+    "topic": "Empiric antibiotics for febrile neutropenia",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-emergent", "febrile-neutropenia", "oncologic-emergency"],
+    "stem": "A 64-year-old man with acute myeloid leukemia received consolidation chemotherapy 12 days ago. He has had fever and chills since this morning. Temperature is 38.7°C, pulse 112/min, blood pressure 108/66 mm Hg, respiratory rate 18/min and oxygen saturation 97% on room air. He has mild oral mucositis but no cough, diarrhea or urinary symptoms; his tunneled central line site is clean and nontender, and the lungs are clear. Absolute neutrophil count is 200/mm3 and lactate is 1.6 mmol/L. He has no drug allergies and no history of MRSA or resistant gram-negative infection. Blood cultures have been drawn from the line and a peripheral vein.",
+    "lead": "What is the most appropriate empiric antibiotic therapy?",
+    "choices": [
+      {"id": "A", "text": "Cefepime"},
+      {"id": "B", "text": "Ceftriaxone"},
+      {"id": "C", "text": "Ciprofloxacin plus amoxicillin-clavulanate"},
+      {"id": "D", "text": "Vancomycin alone"},
+      {"id": "E", "text": "Vancomycin plus gentamicin"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests that febrile neutropenia in a high-risk patient is treated within an hour with IV monotherapy using an antipseudomonal beta-lactam.",
+      "correct": "Febrile neutropenia is a single temperature of 38.3°C or higher, or 38.0°C sustained for an hour, with an absolute neutrophil count under 500/mm3 (or expected to fall below 500). Patients with acute leukemia after intensive chemotherapy are high risk: their neutropenia is deep and prolonged, and gram-negative bacteremia, including Pseudomonas, can kill within hours.\n\nAfter cultures, an IV antipseudomonal beta-lactam should be given within 60 minutes of arrival. Cefepime, piperacillin-tazobactam or a carbapenem as monotherapy are all appropriate. Vancomycin is added only for specific indications: hemodynamic instability, suspected catheter-related infection, skin or soft tissue infection, pneumonia, known MRSA colonization, or severe mucositis in a patient on fluoroquinolone prophylaxis. This patient has none of these and is not hypotensive.",
+      "distractors": {
+        "B": "Ceftriaxone has no reliable activity against Pseudomonas aeruginosa, so it is inadequate empiric coverage in neutropenic fever.",
+        "C": "Oral ciprofloxacin plus amoxicillin-clavulanate is an option for carefully selected low-risk patients with solid tumors and short expected neutropenia. A patient with leukemia after intensive chemotherapy is high risk and needs IV therapy and admission.",
+        "D": "Vancomycin alone covers gram-positive organisms only and leaves the patient unprotected against gram-negative bacteremia, the main early threat.",
+        "E": "Vancomycin plus gentamicin omits a beta-lactam backbone, adds nephrotoxicity and is not a recommended empiric regimen for neutropenic fever."
+      },
+      "pearl": "Neutropenic fever: cultures, then an antipseudomonal beta-lactam within the hour; vancomycin only for a specific reason.",
+      "highYield": [
+        "Fever 38.3°C once or 38.0°C for an hour with ANC under 500/mm3 (or expected to fall below 500)",
+        "Antibiotics within 60 minutes of arrival; do not wait for the neutrophil count if the patient recently had chemotherapy",
+        "Monotherapy options: cefepime, piperacillin-tazobactam, meropenem or imipenem",
+        "Add vancomycin for instability, line infection, skin infection, pneumonia, MRSA colonization or severe mucositis on quinolone prophylaxis",
+        "The MASCC score identifies low-risk patients who may receive oral therapy as outpatients"
+      ]
+    },
+    "refs": ["Review: febrile neutropenia risk assessment and empiric antibiotic selection"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-heme-f1-002",
+    "step": "qe",
+    "system": "hematologic",
+    "discipline": "treatment",
+    "topic": "Thrombotic thrombocytopenic purpura with neurologic signs",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-critical", "ttp", "thrombotic-microangiopathy"],
+    "stem": "A 38-year-old woman has had headache and fatigue for 3 days. Today her husband noticed confusion and trouble finding words. Temperature is 38.1°C, pulse 102/min, blood pressure 146/88 mm Hg. She has scattered petechiae on her legs and a fluctuating expressive aphasia without other focal deficits. Hemoglobin is 7.8 g/dL, platelet count 14,000/mm3 and white cell count 9,200/mm3. The peripheral smear shows many schistocytes. LDH is 1,400 U/L, indirect bilirubin 3.2 mg/dL, haptoglobin undetectable and creatinine 1.4 mg/dL. PT, aPTT and fibrinogen are normal. CT of the head is normal.",
+    "lead": "What is the most appropriate treatment?",
+    "choices": [
+      {"id": "A", "text": "Hemodialysis"},
+      {"id": "B", "text": "IV immune globulin"},
+      {"id": "C", "text": "Plasma exchange"},
+      {"id": "D", "text": "Platelet transfusion"},
+      {"id": "E", "text": "Unfractionated heparin"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests recognition of thrombotic thrombocytopenic purpura and that urgent plasma exchange is the cornerstone of treatment.",
+      "correct": "Microangiopathic hemolytic anemia (schistocytes, high LDH and indirect bilirubin, undetectable haptoglobin) with severe thrombocytopenia, normal coagulation studies, neurologic symptoms, fever and mild kidney injury is thrombotic thrombocytopenic purpura. Most adult cases are caused by autoantibodies against ADAMTS13, the protease that cleaves von Willebrand factor multimers; ultra-large multimers cause platelet microthrombi throughout small vessels. Not all five classic features need to be present.\n\nUntreated mortality is about 90%. Plasma exchange removes the autoantibody and replaces ADAMTS13 and should start as soon as possible, with hematology involved immediately. Corticosteroids are given with it, and caplacizumab and rituximab are commonly added. Send an ADAMTS13 level before plasma is given, but do not wait for the result. If plasma exchange is delayed, plasma infusion can be started as a bridge.",
+      "distractors": {
+        "A": "Dialysis may be needed for severe kidney failure in hemolytic uremic syndrome. Kidney injury here is mild, and dialysis does not remove the antibody or replace ADAMTS13.",
+        "B": "IV immune globulin is a treatment for immune thrombocytopenia. It does not address ADAMTS13 deficiency.",
+        "D": "Platelet transfusion may fuel further microvascular thrombosis in TTP and is avoided unless there is life-threatening bleeding or a necessary invasive procedure.",
+        "E": "Heparin treats thrombosis due to coagulation activation. TTP is a platelet-driven microangiopathy with normal coagulation studies, and anticoagulation adds bleeding risk."
+      },
+      "pearl": "Schistocytes, very low platelets and normal coagulation studies with neurologic symptoms: call hematology for plasma exchange, and avoid platelet transfusion.",
+      "highYield": [
+        "TTP: microangiopathic hemolytic anemia plus thrombocytopenia; fever, neurologic and kidney findings are often absent or mild",
+        "Normal PT, aPTT and fibrinogen help distinguish TTP from DIC",
+        "ADAMTS13 activity below 10% confirms the diagnosis; the PLASMIC score estimates pretest probability",
+        "Plasma exchange plus corticosteroids, often with caplacizumab and rituximab",
+        "Avoid platelet transfusion unless bleeding is life-threatening"
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "FAT RN",
+        "meaning": ["Fever", "Anemia (microangiopathic hemolytic)", "Thrombocytopenia", "Renal dysfunction", "Neurologic changes"]
+      }
+    },
+    "refs": ["Review: thrombotic thrombocytopenic purpura diagnosis and plasma exchange"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-heme-f1-003",
+    "step": "qe",
+    "system": "hematologic",
+    "discipline": "treatment",
+    "topic": "Warfarin reversal for traumatic intracranial hemorrhage",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-critical", "geriatric", "anticoagulation-reversal", "warfarin"],
+    "stem": "A 78-year-old man who takes warfarin for atrial fibrillation fell at home and struck his head. He has a headache and is slightly drowsy. GCS score is 14, and he has no focal deficits. Blood pressure is 168/92 mm Hg, pulse 84/min and irregular. CT of the head shows an acute left subdural hematoma 9 mm thick with 3 mm of midline shift. INR is 3.4. Neurosurgery has been consulted.",
+    "lead": "What is the most appropriate treatment to reverse his anticoagulation?",
+    "choices": [
+      {"id": "A", "text": "Andexanet alfa"},
+      {"id": "B", "text": "Four-factor PCC plus IV vitamin K"},
+      {"id": "C", "text": "Fresh frozen plasma alone"},
+      {"id": "D", "text": "Oral vitamin K alone"},
+      {"id": "E", "text": "Protamine sulfate"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests that life-threatening bleeding on warfarin is reversed with four-factor prothrombin complex concentrate plus IV vitamin K.",
+      "correct": "Intracranial hemorrhage on warfarin requires immediate reversal, because hematoma expansion in the first hours drives death and disability. Four-factor prothrombin complex concentrate (factors II, VII, IX and X plus proteins C and S) corrects the INR within minutes in a small volume, faster and more reliably than plasma. It is dosed by weight and INR (or as a fixed dose per local protocol).\n\nThe factors in PCC have short half-lives, especially factor VII, so IV vitamin K 10 mg is given at the same time to allow the liver to restore sustained synthesis of the vitamin K-dependent factors over 12 to 24 hours and prevent rebound. Repeat the INR after the infusion. Blood pressure control and neurosurgical evaluation proceed in parallel.",
+      "distractors": {
+        "A": "Andexanet alfa reverses factor Xa inhibitors such as apixaban and rivaroxaban. It has no effect on warfarin.",
+        "C": "Plasma replaces clotting factors but requires thawing, compatibility and large volumes, corrects the INR slowly and risks volume overload. It is a fallback when PCC is unavailable, and vitamin K is still needed.",
+        "D": "Oral vitamin K corrects the INR over 24 hours or more. It is appropriate for an elevated INR without serious bleeding, not for intracranial hemorrhage.",
+        "E": "Protamine reverses unfractionated heparin and partially reverses low-molecular-weight heparin. It does not reverse warfarin."
+      },
+      "pearl": "Bleeding on warfarin that threatens life or brain: four-factor PCC now plus IV vitamin K for durability.",
+      "highYield": [
+        "Warfarin with major bleeding: four-factor PCC plus vitamin K 10 mg IV by slow infusion",
+        "PCC works within minutes; vitamin K takes 12 to 24 hours but prevents rebound once PCC wears off",
+        "Plasma is a second-line option when PCC is not available",
+        "Elevated INR without bleeding: hold warfarin, with or without low-dose oral vitamin K depending on INR",
+        "Recheck the INR after reversal and repeat imaging if neurologic status changes"
+      ]
+    },
+    "refs": ["Review: anticoagulant reversal for warfarin-associated intracranial hemorrhage"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-heme-f1-004",
+    "step": "qe",
+    "system": "hematologic",
+    "discipline": "treatment",
+    "topic": "Antibiotics for acute chest syndrome in sickle cell disease",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-emergent", "peds", "sickle-cell", "acute-chest-syndrome"],
+    "stem": "A 15-year-old girl with sickle cell disease (HbSS) has had 2 days of pain in her back and legs typical of her pain crises. Today she developed fever, cough and sharp right-sided chest pain that is worse with deep breaths. Temperature is 38.9°C, pulse 118/min, respiratory rate 28/min and oxygen saturation 91% on room air. She has crackles at the right base. Chest radiograph shows a new right lower lobe infiltrate. Hemoglobin is 7.2 g/dL (baseline 8.1 g/dL). Supplemental oxygen, IV opioids and incentive spirometry have been started, and hematology has been called about transfusion.",
+    "lead": "What is the most appropriate antibiotic regimen?",
+    "choices": [
+      {"id": "A", "text": "Azithromycin alone"},
+      {"id": "B", "text": "Cefepime plus vancomycin"},
+      {"id": "C", "text": "Ceftriaxone plus azithromycin"},
+      {"id": "D", "text": "Doxycycline alone"},
+      {"id": "E", "text": "Piperacillin-tazobactam"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Tests recognition of acute chest syndrome in sickle cell disease and that empiric antibiotics cover both typical and atypical respiratory pathogens.",
+      "correct": "Acute chest syndrome is a new pulmonary infiltrate with fever or respiratory signs (chest pain, cough, tachypnea, hypoxia) in a patient with sickle cell disease. It is a leading cause of death in sickle cell disease and often develops during a pain crisis, when splinting, hypoventilation and fat embolism from infarcted marrow combine with infection. Atypical organisms (Chlamydia pneumoniae, Mycoplasma pneumoniae) are common causes, along with Streptococcus pneumoniae and viruses.\n\nEmpiric therapy is a third-generation cephalosporin plus a macrolide. Supportive care includes oxygen to keep saturation at or above about 95%, careful analgesia, incentive spirometry and avoiding excess IV fluid. Simple transfusion is given for hypoxia or a significant drop in hemoglobin; exchange transfusion is used for severe or rapidly progressing disease. Admission is required, with a low threshold for intensive care.",
+      "distractors": {
+        "A": "A macrolide alone covers atypical organisms but not reliably Streptococcus pneumoniae, to which functionally asplenic patients are highly susceptible.",
+        "B": "Cefepime plus vancomycin is broader than necessary for a patient without risk factors for resistant organisms and omits atypical coverage. Vancomycin may be added in severe illness or suspected MRSA.",
+        "D": "Doxycycline alone covers atypical organisms but does not provide adequate pneumococcal coverage for a febrile, hypoxic, functionally asplenic patient.",
+        "E": "Piperacillin-tazobactam is a broad antipseudomonal agent used for hospital-acquired or neutropenic infection. It lacks atypical coverage and is not first-line for acute chest syndrome."
+      },
+      "pearl": "Acute chest syndrome: cephalosporin plus macrolide, oxygen, analgesia, incentive spirometry and transfusion when hypoxic or anemic.",
+      "highYield": [
+        "Definition: new infiltrate plus fever, chest pain, cough, tachypnea, wheeze or hypoxia in sickle cell disease",
+        "Often begins 1 to 3 days into a pain crisis; incentive spirometry reduces the risk",
+        "Cover typical and atypical pathogens: ceftriaxone or cefotaxime plus azithromycin",
+        "Simple transfusion for hypoxia or falling hemoglobin; exchange transfusion for severe or progressive disease",
+        "Avoid fluid overload, which can worsen pulmonary edema"
+      ]
+    },
+    "refs": ["Review: acute chest syndrome in sickle cell disease, antibiotics and transfusion"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-heme-f1-005",
+    "step": "qe",
+    "system": "hematologic",
+    "discipline": "studies",
+    "topic": "Laboratory pattern of tumor lysis syndrome",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-emergent", "tumor-lysis", "oncologic-emergency"],
+    "stem": "Tumor lysis syndrome occurs when large numbers of malignant cells break down, usually within days of starting treatment for a rapidly proliferating cancer such as Burkitt lymphoma or acute leukemia with a high white cell count, and occasionally spontaneously.",
+    "lead": "Which pattern of laboratory abnormalities is characteristic of tumor lysis syndrome?",
+    "choices": [
+      {"id": "A", "text": "High potassium, high phosphate, low calcium, high uric acid"},
+      {"id": "B", "text": "High potassium, low phosphate, high calcium, high uric acid"},
+      {"id": "C", "text": "High potassium, low phosphate, low calcium, low uric acid"},
+      {"id": "D", "text": "Low potassium, high phosphate, high calcium, low uric acid"},
+      {"id": "E", "text": "Low potassium, low phosphate, low calcium, high uric acid"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Tests the electrolyte pattern of tumor lysis syndrome: hyperkalemia, hyperphosphatemia, hyperuricemia and secondary hypocalcemia.",
+      "correct": "When tumor cells lyse they release intracellular contents: potassium, phosphate and nucleic acids, which are metabolized to uric acid. Phosphate binds calcium and precipitates as calcium phosphate in the kidneys and other tissues, so serum calcium falls. Uric acid and calcium phosphate crystals cause acute kidney injury, which further reduces clearance of potassium and phosphate.\n\nThe dangerous consequences are arrhythmias from hyperkalemia, seizures and tetany from hypocalcemia, and kidney failure. Management is aggressive IV hydration, rasburicase for high uric acid (avoid in G6PD deficiency), standard treatment of hyperkalemia, phosphate binders, cardiac monitoring and early nephrology involvement for dialysis when needed. Calcium is given only for symptomatic hypocalcemia or arrhythmia, because it can worsen calcium phosphate precipitation.",
+      "distractors": {
+        "B": "Low phosphate and high calcium are the opposite of the expected pattern. Released phosphate is high and drives calcium down.",
+        "C": "Phosphate rises and uric acid rises in tumor lysis; low values of both do not fit cell breakdown.",
+        "D": "Potassium rises when cells lyse. This combination fits no single tumor-related process.",
+        "E": "Hypokalemia and hypophosphatemia occur in refeeding syndrome, not tumor lysis, where both are elevated."
+      },
+      "pearl": "Tumor lysis: three things rise (potassium, phosphate, uric acid) and calcium falls.",
+      "highYield": [
+        "Highest risk: Burkitt lymphoma, acute lymphoblastic leukemia, AML with high white count, bulky tumors, pre-existing kidney disease",
+        "Most cases occur 12 to 72 hours after starting cytotoxic therapy",
+        "Rasburicase rapidly lowers uric acid; contraindicated in G6PD deficiency",
+        "Treat calcium only if symptomatic, because it can increase calcium phosphate precipitation",
+        "Hyperkalemia is the most immediately lethal abnormality"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Three up, calcium down",
+        "meaning": "Lysed cells spill potassium, phosphate and nucleic acids (uric acid), so all three rise, while phosphate pulls calcium out of the blood."
+      }
+    },
+    "refs": ["Review: tumor lysis syndrome laboratory findings and management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-heme-f1-006",
+    "step": "qe",
+    "system": "hematologic",
+    "discipline": "diagnosis",
+    "topic": "Respiratory distress during plasma transfusion",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-critical", "transfusion-reaction", "trali"],
+    "stem": "A 54-year-old woman with cirrhosis is being treated for an upper gastrointestinal bleed. Ninety minutes after a unit of fresh frozen plasma is started, she becomes acutely short of breath. Temperature is 38.4°C, pulse 122/min, blood pressure 86/50 mm Hg, respiratory rate 32/min and oxygen saturation 84% on 4 L/min oxygen. She has diffuse bilateral crackles and no jugular venous distention. A chest radiograph shows new bilateral fluffy infiltrates with a normal heart size. Bedside ultrasound shows normal left ventricular function and a small, collapsible inferior vena cava. BNP is normal. The transfusion has been stopped.",
+    "lead": "What is the most likely diagnosis?",
+    "choices": [
+      {"id": "A", "text": "Acute hemolytic transfusion reaction"},
+      {"id": "B", "text": "Anaphylactic transfusion reaction"},
+      {"id": "C", "text": "Febrile nonhemolytic transfusion reaction"},
+      {"id": "D", "text": "Transfusion-associated circulatory overload"},
+      {"id": "E", "text": "Transfusion-related acute lung injury"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests recognition of transfusion-related acute lung injury and how it differs from circulatory overload.",
+      "correct": "Transfusion-related acute lung injury (TRALI) is acute hypoxemia with bilateral infiltrates within 6 hours of transfusion, without evidence of left atrial hypertension. It is caused mainly by donor antibodies against recipient leukocyte antigens (HLA or HNA) that activate neutrophils in the pulmonary capillaries, producing noncardiogenic pulmonary edema. Plasma-rich products such as plasma and platelets are most often implicated. Fever and hypotension are typical.\n\nManagement is supportive: stop the transfusion, give oxygen and ventilatory support with lung-protective settings, and support blood pressure. Diuretics are avoided because the patient is often volume-depleted. Report the reaction to the blood bank so the donor can be investigated. Most patients improve within 48 to 96 hours.",
+      "distractors": {
+        "A": "Acute hemolytic reactions from ABO incompatibility cause fever, flank or back pain, hypotension, hemoglobinuria and DIC, usually soon after red cell transfusion. Isolated noncardiogenic pulmonary edema after plasma is not typical.",
+        "B": "Anaphylaxis causes urticaria, angioedema, wheezing and hypotension within minutes, classically in IgA-deficient recipients. It does not produce bilateral infiltrates with fever.",
+        "C": "Febrile nonhemolytic reactions cause fever and chills without hypoxia, hypotension or lung infiltrates and are diagnoses of exclusion.",
+        "D": "Circulatory overload causes hypertension, jugular venous distention, an elevated BNP, a plump inferior vena cava and response to diuretics. This patient is hypotensive with a collapsible IVC and normal BNP."
+      },
+      "pearl": "Hypoxia and bilateral infiltrates within 6 hours of plasma, with fever, hypotension and a dry IVC, is TRALI; with hypertension, a full IVC and high BNP it is TACO.",
+      "highYield": [
+        "TRALI: onset within 6 hours, hypoxemia, bilateral infiltrates, no left atrial hypertension",
+        "Associated with plasma-rich products and donor anti-HLA or anti-HNA antibodies, often from multiparous female donors",
+        "TRALI often has fever and hypotension; TACO has hypertension, high BNP and responds to diuresis",
+        "Treat TRALI supportively and avoid diuretics; report it to the blood bank",
+        "TRALI and TACO are leading causes of transfusion-related death"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "TRALI is leaky and low; TACO is loaded and high",
+        "meaning": "TRALI is capillary leak with low or normal pressures, low BNP and a collapsible IVC; TACO is volume overload with hypertension, high BNP, distended neck veins and a full IVC."
+      }
+    },
+    "refs": ["Review: transfusion-related acute lung injury versus transfusion-associated circulatory overload"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-heme-f1-007",
+    "step": "qe",
+    "system": "hematologic",
+    "discipline": "disposition",
+    "topic": "Newly diagnosed immune thrombocytopenia in a well child",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-lower", "peds", "itp", "thrombocytopenia"],
+    "stem": "A 4-year-old boy is brought in because of bruises and tiny red spots on his legs and trunk that appeared over 2 days. He had a viral illness 3 weeks ago. He is playful and well appearing. Vital signs are normal. He has scattered petechiae and several bruises on the legs and trunk, with no gum or nose bleeding, no blood in the mouth, no lymphadenopathy and no hepatosplenomegaly. Platelet count is 18,000/mm3; hemoglobin, white cell count and differential are normal. The peripheral smear shows large platelets and is otherwise normal. Urinalysis shows no blood. The parents are reliable and live 15 minutes away.",
+    "lead": "What is the most appropriate management?",
+    "choices": [
+      {"id": "A", "text": "Bone marrow aspiration"},
+      {"id": "B", "text": "IV immune globulin"},
+      {"id": "C", "text": "Oral prednisone"},
+      {"id": "D", "text": "Outpatient observation, hematology follow-up"},
+      {"id": "E", "text": "Platelet transfusion"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Tests that a child with newly diagnosed immune thrombocytopenia and only skin bleeding can be managed with observation, regardless of the platelet count.",
+      "correct": "Isolated thrombocytopenia with large platelets on the smear, a normal hemoglobin and white count, no organomegaly or lymphadenopathy, and a recent viral illness in a well young child is typical of immune thrombocytopenia (ITP). Most childhood ITP resolves within weeks to months without treatment, and serious bleeding such as intracranial hemorrhage is rare (well under 1%).\n\nCurrent guidelines recommend observation rather than drug treatment for children with no bleeding or skin-only bleeding (bruising and petechiae), even when the platelet count is below 20,000/mm3. Treatment does raise the count faster but has not been shown to prevent serious bleeding. Families need instruction to avoid contact sports, NSAIDs and aspirin, and to return for mucosal bleeding, headache or vomiting, with close hematology follow-up. Treatment with IVIG or corticosteroids is reserved for mucosal or more significant bleeding, or when follow-up is unreliable.",
+      "distractors": {
+        "A": "Bone marrow examination is not needed when the history, exam, blood count and smear are typical. It is considered when there are other cytopenias, blasts, organomegaly or bone pain, or failure to respond.",
+        "B": "IVIG raises the platelet count within a day or two and is used for mucosal bleeding or significant bleeding risk. It has costs and side effects and is not required for skin-only bleeding.",
+        "C": "Corticosteroids are an option when treatment is indicated, but they are not needed for skin-only bleeding and they can mask leukemia if given before the diagnosis is secure.",
+        "E": "Transfused platelets are destroyed rapidly in ITP. Transfusion is reserved for life-threatening bleeding, together with IVIG and steroids."
+      },
+      "pearl": "In childhood ITP, treat the bleeding, not the number: skin-only bleeding means watchful waiting.",
+      "highYield": [
+        "Typical ITP: isolated thrombocytopenia, large platelets on smear, well child, often after a viral illness",
+        "Observation is recommended for children with no bleeding or skin-only bleeding, regardless of platelet count",
+        "Red flags for another diagnosis: other cytopenias, blasts, lymphadenopathy, hepatosplenomegaly, bone pain or ill appearance",
+        "Avoid NSAIDs, aspirin and contact sports while the count is low",
+        "Life-threatening bleeding: platelet transfusion plus IVIG and IV corticosteroids"
+      ]
+    },
+    "refs": ["Review: pediatric immune thrombocytopenia, observation versus treatment"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-heme-f1-008",
+    "step": "qe",
+    "system": "hematologic",
+    "discipline": "diagnosis",
+    "topic": "Macrocytic anemia with posterior column signs",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-lower", "geriatric", "macrocytic-anemia", "vitamin-b12"],
+    "stem": "A 71-year-old woman has had 4 months of fatigue, tingling in both feet and unsteadiness when walking, especially in the dark. She has taken metformin for type 2 diabetes for 10 years and omeprazole for reflux for 6 years. She drinks alcohol rarely. She appears pale. Vibration and joint position sense are reduced in both feet, ankle reflexes are diminished, and she sways and nearly falls when she closes her eyes while standing with her feet together. Hemoglobin is 9.1 g/dL, MCV 112 fL, white cell count 3,800/mm3 and platelet count 140,000/mm3. The smear shows hypersegmented neutrophils. LDH is elevated, and TSH is normal.",
+    "lead": "What is the most likely cause of her anemia?",
+    "choices": [
+      {"id": "A", "text": "Alcohol-related macrocytosis"},
+      {"id": "B", "text": "Folate deficiency"},
+      {"id": "C", "text": "Hypothyroidism"},
+      {"id": "D", "text": "Myelodysplastic syndrome"},
+      {"id": "E", "text": "Vitamin B12 deficiency"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Tests recognition of vitamin B12 deficiency by megaloblastic anemia with dorsal column neurologic signs, with metformin and acid suppression as risk factors.",
+      "correct": "Megaloblastic anemia (high MCV, hypersegmented neutrophils, mild leukopenia and thrombocytopenia from ineffective hematopoiesis, raised LDH from intramedullary hemolysis) with loss of vibration and position sense and a positive Romberg sign points to vitamin B12 deficiency. B12 is needed for myelin synthesis, and deficiency causes subacute combined degeneration of the dorsal columns and lateral corticospinal tracts, as well as peripheral neuropathy and cognitive changes.\n\nLong-term metformin and proton pump inhibitors both impair B12 absorption; pernicious anemia, older age, gastric surgery and a vegan diet are other common causes. Confirm with a B12 level, with methylmalonic acid when the level is borderline. Neurologic deficits can become permanent, so treatment with B12 (intramuscular when neurologic signs are present) should begin promptly after levels are drawn. Giving folate alone can improve the anemia while the neurologic damage progresses.",
+      "distractors": {
+        "A": "Alcohol use causes mild macrocytosis, usually with an MCV under about 110 fL and without hypersegmented neutrophils or dorsal column signs. She drinks rarely.",
+        "B": "Folate deficiency produces the same megaloblastic blood picture but does not cause dorsal column disease. Neurologic signs point to B12.",
+        "C": "Hypothyroidism can cause mild macrocytosis and fatigue, but her TSH is normal, and it does not cause hypersegmented neutrophils or loss of position sense.",
+        "D": "Myelodysplastic syndrome causes macrocytic anemia and cytopenias in older adults, but it does not cause dorsal column signs, and the smear typically shows hyposegmented (pseudo-Pelger-Huët) neutrophils rather than hypersegmented ones."
+      },
+      "pearl": "Macrocytic anemia plus loss of vibration and position sense is B12 deficiency; ask about metformin and acid suppressants.",
+      "highYield": [
+        "B12 deficiency: megaloblastic anemia plus dorsal column, corticospinal and peripheral nerve involvement",
+        "Neurologic signs can occur without anemia and may become permanent if treatment is delayed",
+        "Risk factors: pernicious anemia, older age, metformin, proton pump inhibitors, gastric or ileal surgery and vegan diet",
+        "Methylmalonic acid and homocysteine are both elevated in B12 deficiency; only homocysteine is elevated in folate deficiency",
+        "Folate alone can correct the anemia while letting neurologic damage progress"
+      ]
+    },
+    "refs": ["Review: vitamin B12 deficiency, megaloblastic anemia and subacute combined degeneration"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-heme-f1-009",
+    "step": "qe",
+    "system": "hematologic",
+    "discipline": "treatment",
+    "topic": "Specific reversal agent for a direct thrombin inhibitor",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-none", "anticoagulation-reversal", "doac"],
+    "stem": "Specific reversal agents now exist for several of the direct oral anticoagulants. Idarucizumab is a humanized monoclonal antibody fragment given as two IV doses in rapid succession, and it acts within minutes.",
+    "lead": "Idarucizumab is the specific reversal agent for which anticoagulant?",
+    "choices": [
+      {"id": "A", "text": "Apixaban"},
+      {"id": "B", "text": "Dabigatran"},
+      {"id": "C", "text": "Enoxaparin"},
+      {"id": "D", "text": "Rivaroxaban"},
+      {"id": "E", "text": "Warfarin"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Tests that idarucizumab specifically reverses dabigatran, the oral direct thrombin inhibitor.",
+      "correct": "Idarucizumab binds dabigatran (free and thrombin-bound) with far higher affinity than thrombin does, neutralizing its anticoagulant effect within minutes. The usual dose is 5 g IV, given as two 2.5 g doses. It is used for life-threatening bleeding or urgent surgery in patients taking dabigatran.\n\nDabigatran is also unusual among the direct oral anticoagulants because it has low protein binding and is mostly cleared by the kidneys, so hemodialysis can remove it when idarucizumab is unavailable. A normal thrombin time essentially excludes a clinically significant dabigatran level.",
+      "distractors": {
+        "A": "Apixaban is a factor Xa inhibitor. Its specific reversal agent is andexanet alfa; four-factor PCC is a widely used alternative.",
+        "C": "Enoxaparin is a low-molecular-weight heparin that is partially reversed by protamine.",
+        "D": "Rivaroxaban is a factor Xa inhibitor reversed by andexanet alfa or four-factor PCC, not idarucizumab.",
+        "E": "Warfarin is reversed with four-factor PCC plus IV vitamin K."
+      },
+      "pearl": "Idarucizumab is for dabigatran; andexanet alfa is for the -xabans.",
+      "highYield": [
+        "Dabigatran: oral direct thrombin inhibitor, reversed by idarucizumab 5 g IV",
+        "Dabigatran is mostly renally cleared and dialyzable; the factor Xa inhibitors are not meaningfully dialyzed",
+        "A normal thrombin time essentially excludes significant dabigatran activity",
+        "Apixaban and rivaroxaban: andexanet alfa or four-factor PCC for life-threatening bleeding",
+        "Activated charcoal may help if a direct oral anticoagulant was taken within the previous few hours"
+      ]
+    },
+    "refs": ["Review: reversal agents for direct oral anticoagulants"],
+    "status": "draft-ai"
+  }
+]

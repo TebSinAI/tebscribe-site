@@ -1,0 +1,494 @@
+[
+  {
+    "id": "em-procb-f2-001",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "studies",
+    "topic": "Confirming mechanical capture during transcutaneous pacing",
+    "difficulty": 3,
+    "tags": ["form-2", "acuity-critical", "geriatric", "transcutaneous-pacing", "bradycardia"],
+    "stem": "A 78-year-old woman presents confused and pale. The ECG shows complete heart block with a wide-complex escape rhythm at 32/min. Blood pressure is 72/40 mm Hg. Atropine has no effect. Transcutaneous pacing pads are placed and the pacer is set at 70/min. As the output is increased, the monitor begins to show a wide QRS complex followed by a broad T wave after every pacer spike, and her chest wall muscles twitch with each impulse.",
+    "lead": "What is the most reliable way to confirm that pacing is producing effective cardiac contraction?",
+    "choices": [
+      {"id": "A", "text": "Carotid pulse palpation"},
+      {"id": "B", "text": "Electrical capture on the monitor"},
+      {"id": "C", "text": "Femoral pulse palpation"},
+      {"id": "D", "text": "Patient report of chest thumping"},
+      {"id": "E", "text": "Visible pectoral muscle contraction"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Electrical capture does not guarantee mechanical capture; confirm perfusion with a femoral pulse that matches the paced rate, because pacing-induced muscle twitching makes carotid palpation unreliable.",
+      "correct": "Transcutaneous pacing must achieve two things: electrical capture (each spike followed by a wide QRS and T wave) and mechanical capture (the ventricles actually contract and produce a pulse). Large pacing artifacts can mimic QRS complexes, and electrical capture can occur without effective contraction.\n\nMechanical capture is confirmed by a palpable pulse at the paced rate, a rising blood pressure and improved perfusion. The femoral pulse is preferred because skeletal muscle contraction from the pacer makes the neck and chest jerk, which can be mistaken for a carotid pulse. Bedside echocardiography showing ventricular contraction at the paced rate is another good option. Once capture is confirmed, set the output about 10 mA above the threshold.",
+      "distractors": {
+        "A": "Pacing makes the neck and chest muscles twitch rhythmically, which can feel like a carotid pulse even when there is no cardiac output.",
+        "B": "Electrical capture is necessary but not sufficient. Pacing artifact can look like a QRS, and electrical capture can occur without mechanical contraction.",
+        "D": "Chest thumping reflects skeletal muscle stimulation by the pads, not ventricular contraction, and this patient is confused.",
+        "E": "Pectoral muscle contraction only shows that current is reaching the chest wall. It says nothing about cardiac capture."
+      },
+      "pearl": "Trust the femoral pulse, not the monitor or the twitching neck, when pacing.",
+      "highYield": [
+        "Electrical capture: wide QRS with a broad T wave after each spike; mechanical capture: a pulse at the paced rate",
+        "Check the femoral pulse or use echocardiography; carotid palpation is confounded by muscle twitching",
+        "Set output about 10 mA above the capture threshold",
+        "Transcutaneous pacing is painful: give analgesia and sedation once the patient is perfusing",
+        "Atropine is often ineffective in wide-complex escape rhythms from infranodal block; move early to pacing or chronotropes"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Spikes show electricity; femoral shows flow",
+        "meaning": "A QRS after each pacer spike proves only electrical capture. A femoral pulse at the paced rate proves the heart is actually pumping."
+      }
+    },
+    "refs": ["Review: transcutaneous pacing, electrical versus mechanical capture"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-002",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Interpreting diagnostic paracentesis for SBP",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-emergent", "paracentesis", "sbp"],
+    "stem": "A 56-year-old man with alcohol-related cirrhosis and ascites presents with fever of 38.2 °C, diffuse mild abdominal tenderness and new confusion. Blood pressure is 104/62 mm Hg. Serum creatinine is 1.6 mg/dL, up from 0.9 mg/dL a month ago. Diagnostic paracentesis shows ascitic fluid white cell count 900/µL with 70% neutrophils, total protein 1.0 g/dL, glucose 110 mg/dL, LDH below the serum upper limit of normal and a negative Gram stain.",
+    "lead": "Which of the following is the most appropriate treatment?",
+    "choices": [
+      {"id": "A", "text": "Ceftriaxone plus IV albumin"},
+      {"id": "B", "text": "Ciprofloxacin prophylaxis only"},
+      {"id": "C", "text": "Large-volume paracentesis alone"},
+      {"id": "D", "text": "Repeat paracentesis in 48 hours"},
+      {"id": "E", "text": "Surgical exploration"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "An ascitic neutrophil count of 250 cells/µL or more diagnoses spontaneous bacterial peritonitis; treat with a third-generation cephalosporin and give albumin when kidney function is impaired.",
+      "correct": "The ascitic neutrophil count is 900 x 0.70 = 630 cells/µL, above the diagnostic threshold of 250 cells/µL for spontaneous bacterial peritonitis. Treatment should start immediately, before culture results, with an IV third-generation cephalosporin such as ceftriaxone or cefotaxime, adjusted for local resistance or recent hospital exposure.\n\nIntravenous albumin on day 1 and day 3 reduces hepatorenal syndrome and mortality in patients at high risk, defined by creatinine above 1 mg/dL, BUN above 30 mg/dL or bilirubin above 4 mg/dL. This patient's rising creatinine qualifies. The low protein, normal glucose and LDH and single-organism (here negative) Gram stain argue against secondary peritonitis from a perforation.",
+      "distractors": {
+        "B": "Oral fluoroquinolone prophylaxis is used to prevent SBP in selected patients. It is not adequate treatment of active infection.",
+        "C": "Removing large volumes of ascites does not treat infection, and doing it without albumin in a patient with rising creatinine risks precipitating kidney failure.",
+        "D": "A repeat tap at 48 hours is sometimes used to judge response once treatment has started; it is not a substitute for starting antibiotics now.",
+        "E": "Surgery is for secondary peritonitis, suggested by ascitic protein above 1 g/dL, glucose below 50 mg/dL, LDH above the serum normal or polymicrobial Gram stain. None are present."
+      },
+      "pearl": "Ascitic neutrophils 250 or more: cephalosporin now, plus albumin if creatinine, BUN or bilirubin is high.",
+      "highYield": [
+        "SBP threshold: ascitic neutrophil count of 250 cells/µL or more",
+        "Do a diagnostic tap in every admitted patient with cirrhosis and ascites, or any with fever, pain, encephalopathy or kidney injury",
+        "Albumin 1.5 g/kg on day 1 and 1 g/kg on day 3 if creatinine over 1, BUN over 30 or bilirubin over 4 mg/dL",
+        "Suspect secondary peritonitis with protein over 1 g/dL, glucose under 50 mg/dL, LDH over serum normal or multiple organisms",
+        "Inoculating blood culture bottles at the bedside improves culture yield"
+      ]
+    },
+    "refs": ["Review: diagnostic paracentesis and treatment of spontaneous bacterial peritonitis"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-003",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Bedside echo showing acute RV strain with shock",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-critical", "pocus", "pulmonary-embolism"],
+    "stem": "A 46-year-old woman taking an oral contraceptive collapses at home a day after a 14-hour flight. Blood pressure is 76/48 mm Hg after 1 L of crystalloid, pulse 128/min and oxygen saturation 85% on a nonrebreather mask. Bedside echocardiography shows a right ventricle larger than the left in the apical four-chamber view, a flattened septum giving the left ventricle a D shape in the parasternal short-axis view and hypokinesis of the RV free wall with preserved apical motion. There is no pericardial fluid. The left femoral vein does not compress with probe pressure.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Additional 3 L crystalloid bolus"},
+      {"id": "B", "text": "Furosemide 40 mg IV"},
+      {"id": "C", "text": "Heparin infusion alone"},
+      {"id": "D", "text": "Pericardiocentesis"},
+      {"id": "E", "text": "Systemic alteplase"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Hypotension with sonographic acute right ventricular strain and a proximal DVT indicates high-risk (massive) pulmonary embolism, treated with systemic thrombolysis when there is no contraindication.",
+      "correct": "The echo shows acute right ventricular pressure overload: an RV larger than the LV, septal flattening producing a D-shaped LV, and RV free-wall hypokinesis with a spared apex (McConnell sign). A noncompressible femoral vein confirms DVT. In a patient too unstable for CT, these bedside findings together with the clinical picture justify treating as high-risk pulmonary embolism.\n\nPersistent hypotension from PE carries high mortality, and systemic thrombolysis (for example alteplase 100 mg over 2 hours, or an accelerated regimen in arrest) is recommended if there is no contraindication, along with anticoagulation. Catheter-directed therapy or surgical embolectomy are alternatives when lysis is contraindicated or fails.",
+      "distractors": {
+        "A": "The dilated RV is already volume- and pressure-overloaded. Large fluid boluses distend it further, shift the septum and lower LV output; small boluses at most, then vasopressors.",
+        "B": "Diuresis lowers preload in a preload-dependent failing RV and will worsen shock.",
+        "C": "Heparin alone is appropriate for normotensive PE. In massive PE with shock it does not clear the clot quickly enough.",
+        "D": "There is no pericardial fluid. The RV is dilated rather than compressed, which points to PE, not tamponade."
+      },
+      "pearl": "Big RV, D-shaped LV and a clotted femoral vein in a hypotensive patient: lyse.",
+      "highYield": [
+        "Echo signs of acute RV strain: RV to LV ratio over 1, septal flattening (D sign), McConnell sign, dilated IVC",
+        "Combine echo with leg compression ultrasound when the patient is too unstable for CT",
+        "High-risk PE = sustained hypotension or shock; give systemic thrombolysis unless contraindicated",
+        "Avoid large fluid boluses and avoid intubation when possible: both can precipitate RV collapse",
+        "McConnell sign is specific for acute PE but not sensitive"
+      ]
+    },
+    "refs": ["Review: bedside echocardiography in suspected massive pulmonary embolism"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-004",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "diagnosis",
+    "topic": "Ocular ultrasound of a membrane in the vitreous chamber",
+    "difficulty": 3,
+    "tags": ["form-2", "acuity-emergent", "geriatric", "ocular-ultrasound"],
+    "stem": "A 66-year-old man has had painless flashes of light and new floaters in his right eye for 2 days, and today noticed a dark shadow over the lower half of his vision. Visual acuity is 20/80 in the right eye. Ocular ultrasound with a linear probe over the closed eyelid shows a thick, bright, undulating linear echo in the posterior vitreous chamber. It remains firmly attached to the optic disc posteriorly and moves only slightly with eye movement.",
+    "lead": "What is the most likely diagnosis?",
+    "choices": [
+      {"id": "A", "text": "Central retinal artery occlusion"},
+      {"id": "B", "text": "Choroidal detachment"},
+      {"id": "C", "text": "Posterior vitreous detachment"},
+      {"id": "D", "text": "Retinal detachment"},
+      {"id": "E", "text": "Vitreous hemorrhage"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "On ocular ultrasound, a thick bright membrane tethered to the optic disc with limited aftermovement is a retinal detachment, which needs same-day ophthalmology evaluation.",
+      "correct": "The retina is anchored at the optic disc and the ora serrata, so a detached retina appears as a thick, bright membrane that stays attached to the optic nerve head and moves relatively little when the eye moves. This patient's flashes, floaters and a curtain-like visual field defect fit that picture.\n\nA posterior vitreous detachment is a thinner, fainter membrane that floats freely and swirls with marked aftermovement; it often crosses or detaches from the disc. A choroidal detachment produces thick dome-shaped elevations that do not insert on the optic disc. Vitreous hemorrhage produces mobile, low-level echoes without a tethered membrane. Ultrasound in the emergency department is fairly sensitive for detachment, but formal ophthalmologic examination is still required, and macula-on detachments are surgically urgent.",
+      "distractors": {
+        "A": "Central retinal artery occlusion causes sudden painless near-total vision loss, often without flashes, and the vitreous looks normal on ultrasound.",
+        "B": "Choroidal detachment appears as smooth, thick, dome-shaped elevations that do not attach at the optic disc; it is usually seen after surgery or with hypotony.",
+        "C": "Posterior vitreous detachment causes flashes and floaters too, but on ultrasound it is a thin, faint, very mobile membrane that is not anchored to the disc.",
+        "E": "Vitreous hemorrhage produces scattered, mobile, low-intensity echoes that settle dependently, not a single bright tethered membrane."
+      },
+      "pearl": "Tethered to the disc and thick: retina. Thin and swirling: vitreous.",
+      "highYield": [
+        "Scan with a high-frequency linear probe over closed lids with plenty of gel and minimal pressure",
+        "Retinal detachment: thick, bright, tethered to the optic disc, little aftermovement",
+        "Posterior vitreous detachment: thin, faint, freely mobile, marked aftermovement",
+        "Avoid ocular ultrasound when globe rupture is suspected",
+        "Retinal detachment needs same-day ophthalmology; outcomes are worse once the macula detaches"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Retina is roped to the nerve; vitreous wanders",
+        "meaning": "A detached retina stays tied to the optic disc and moves little, while a detached vitreous floats freely and swirls with each eye movement."
+      }
+    },
+    "refs": ["Review: emergency ocular ultrasound for retinal and vitreous detachment"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-005",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "disposition",
+    "topic": "Pelvic ultrasound in unstable early pregnancy",
+    "difficulty": 1,
+    "tags": ["form-2", "acuity-critical", "pelvic-ultrasound", "ectopic-pregnancy"],
+    "stem": "A 27-year-old woman presents with sudden lower abdominal pain and lightheadedness. Her last menstrual period was 7 weeks ago and a urine pregnancy test is positive. Blood pressure is 82/50 mm Hg and pulse 128/min. Transabdominal bedside ultrasound shows a thin endometrial stripe with no gestational sac in the uterus, a large anechoic collection in the rectouterine space and an anechoic stripe between the liver and right kidney.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "CT of abdomen and pelvis"},
+      {"id": "B", "text": "Emergency gynecologic surgery"},
+      {"id": "C", "text": "Intramuscular methotrexate"},
+      {"id": "D", "text": "Quantitative hCG in 48 hours"},
+      {"id": "E", "text": "Transvaginal ultrasound by radiology"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Hypotension, a positive pregnancy test, an empty uterus and free fluid reaching Morison pouch indicate ruptured ectopic pregnancy and need immediate surgery.",
+      "correct": "In a pregnant patient with no intrauterine pregnancy on ultrasound, free pelvic fluid raises concern for ectopic pregnancy, and fluid extending up to the hepatorenal space indicates a large hemoperitoneum. With hypotension and tachycardia, this is presumed ruptured ectopic pregnancy.\n\nManagement is resuscitation with blood products and immediate gynecologic consultation for operative control of bleeding. Bedside ultrasound has already answered the key question; further imaging, laboratory trending or medical therapy only delay definitive care. Free fluid in Morison pouch in a patient with a positive pregnancy test strongly predicts the need for operative intervention.",
+      "distractors": {
+        "A": "CT has no role in an unstable pregnant patient with a clear bedside diagnosis and exposes the patient to radiation and delay.",
+        "C": "Methotrexate is for hemodynamically stable patients with an unruptured ectopic pregnancy and favorable features. Rupture with shock is a contraindication.",
+        "D": "Serial hCG is used for stable patients with a pregnancy of unknown location. It is inappropriate in shock.",
+        "E": "A formal transvaginal study may help a stable patient with an indeterminate scan. Moving an unstable patient to radiology delays surgery."
+      },
+      "pearl": "Positive pregnancy test, empty uterus, blood up to Morison pouch and hypotension: operating room.",
+      "highYield": [
+        "Definite intrauterine pregnancy on ultrasound: a gestational sac in the uterus containing a yolk sac or fetal pole",
+        "Empty uterus plus free fluid with a positive pregnancy test is ectopic until proven otherwise",
+        "Free fluid in Morison pouch in early pregnancy predicts the need for surgery",
+        "Unstable suspected ectopic: blood products and immediate gynecologic surgery",
+        "Consider heterotopic pregnancy in patients receiving fertility treatment, even when an intrauterine pregnancy is seen"
+      ]
+    },
+    "refs": ["Review: bedside pelvic ultrasound in suspected ruptured ectopic pregnancy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-006",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Soft tissue ultrasound findings of necrotizing infection",
+    "difficulty": 3,
+    "tags": ["form-2", "acuity-critical", "soft-tissue-ultrasound", "necrotizing-fasciitis"],
+    "stem": "A 54-year-old man with diabetes reports 1 day of severe left thigh pain. Temperature is 38.6 °C, pulse 118/min and blood pressure 96/58 mm Hg. The thigh has dusky erythema with tense edema extending beyond the margin of redness, and the pain on palpation seems out of proportion to the skin findings. Linear-probe ultrasound shows diffuse subcutaneous thickening, a layer of fluid more than 4 mm deep tracking along the deep fascia, and scattered bright echogenic foci within the subcutaneous tissue that cast hazy, irregular shadows with reverberation behind them.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Bedside incision and drainage"},
+      {"id": "B", "text": "IV cefazolin and observation"},
+      {"id": "C", "text": "MRI of the thigh"},
+      {"id": "D", "text": "Needle aspiration for culture"},
+      {"id": "E", "text": "Surgical debridement and broad antibiotics"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Subcutaneous gas with dirty shadowing and fluid along the deep fascia on ultrasound in a toxic patient indicates necrotizing soft tissue infection, which needs emergency surgical debridement and broad-spectrum antibiotics.",
+      "correct": "Bright echogenic foci with hazy, irregular (dirty) shadowing and reverberation are subcutaneous gas. Combined with subcutaneous thickening and fluid tracking along the deep fascia, these findings strongly suggest necrotizing fasciitis. The clinical picture of pain out of proportion, edema beyond the erythema, fever, tachycardia and hypotension in a patient with diabetes points the same way.\n\nNecrotizing infection is a surgical emergency: mortality rises with each hour of delay. Treatment is immediate surgical consultation for debridement, broad-spectrum antibiotics covering gram-positive (including MRSA), gram-negative and anaerobic organisms with clindamycin or linezolid for toxin suppression, and resuscitation. Imaging should never delay the operating room when clinical suspicion is high; a normal ultrasound does not exclude the diagnosis.",
+      "distractors": {
+        "A": "Bedside drainage treats a localized abscess. Necrotizing fasciitis needs wide operative debridement of all nonviable tissue.",
+        "B": "Cefazolin alone does not cover the polymicrobial and toxin-producing organisms of necrotizing infection, and observation delays surgery.",
+        "C": "MRI is sensitive for fascial involvement but takes time and is unnecessary when ultrasound shows gas and the patient is septic.",
+        "D": "Aspiration may yield organisms but does not treat the infection and delays definitive debridement."
+      },
+      "pearl": "Gas with dirty shadowing plus fluid on the fascia in a septic patient: call the surgeon, not the scanner.",
+      "highYield": [
+        "Ultrasound clues to necrotizing infection: subcutaneous thickening, air with dirty shadowing, fascial fluid over about 2 to 4 mm",
+        "Clinical clues: pain out of proportion, edema beyond erythema, bullae, crepitus, rapid progression, systemic toxicity",
+        "Absence of gas does not exclude necrotizing fasciitis; type II streptococcal infection often has no gas",
+        "Treatment: emergency debridement plus broad antibiotics with an antitoxin agent such as clindamycin",
+        "Do not delay surgical consultation for imaging when suspicion is high"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "classic",
+        "text": "STAFF: Subcutaneous Thickening, Air, Fascial Fluid",
+        "meaning": "The three sonographic findings that suggest necrotizing fasciitis: thickened subcutaneous tissue, gas with dirty shadowing, and a fluid layer along the deep fascia. Any of them in a toxic patient means emergency surgery."
+      }
+    },
+    "refs": ["Review: point-of-care ultrasound in necrotizing soft tissue infection"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-007",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Removal of a live insect from the ear canal",
+    "difficulty": 1,
+    "tags": ["form-2", "acuity-lower", "peds", "foreign-body", "ear"],
+    "stem": "A 6-year-old boy wakes screaming at night with a loud buzzing in his right ear. Otoscopy shows a live cockroach moving in the lateral part of the ear canal; the tympanic membrane cannot be seen behind it. He is crying but otherwise well.",
+    "lead": "What is the most appropriate first step in management?",
+    "choices": [
+      {"id": "A", "text": "Alligator forceps extraction now"},
+      {"id": "B", "text": "Instillation of mineral oil or lidocaine"},
+      {"id": "C", "text": "Irrigation with warm water"},
+      {"id": "D", "text": "Otolaryngology referral"},
+      {"id": "E", "text": "Suction with a Frazier tip"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "A live insect in the ear canal should be killed first with mineral oil or lidocaine, which ends the pain and movement and makes removal easier and safer.",
+      "correct": "A moving insect causes intense pain and can injure the canal or tympanic membrane when it struggles, and attempts at removal while it is alive tend to push it deeper. Filling the canal with mineral oil, viscous lidocaine or 1% to 2% lidocaine immobilizes and kills the insect within a minute or two; lidocaine also numbs the canal.\n\nOnce the insect is dead, it can be removed with forceps, a right-angle hook, suction or gentle irrigation under direct vision. Afterward the canal and tympanic membrane are inspected for retained parts and injury. Lidocaine and oil should be avoided if a tympanic membrane perforation is known.",
+      "distractors": {
+        "A": "Grasping a live, moving insect is difficult and painful and often tears it or pushes it toward the tympanic membrane. Kill it first.",
+        "C": "Irrigation can help after the insect is dead, but irrigating a live insect provokes movement and is distressing.",
+        "D": "Most ear canal foreign bodies are removed in the emergency department. Referral is for failed attempts, canal or tympanic membrane injury, or objects that cannot be grasped.",
+        "E": "Suction may work once the insect is immobilized; on a live insect it causes pain and agitation and often fails."
+      },
+      "pearl": "Live bug in the ear: drown it in oil or lidocaine, then remove it.",
+      "highYield": [
+        "Immobilize live insects with mineral oil or lidocaine before removal",
+        "Do not irrigate button batteries (risk of tissue injury) or vegetable matter that can swell",
+        "Inspect the canal and tympanic membrane after removal for retained parts and trauma",
+        "Refer when the object is against the tympanic membrane, the canal is injured or attempts fail",
+        "Look for additional foreign bodies in the other ear and the nose in young children"
+      ]
+    },
+    "refs": ["Review: ear canal foreign body removal techniques"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-008",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Painful subungual hematoma with intact nail and folds",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-lower", "peds", "subungual-hematoma", "nail-trephination"],
+    "stem": "A 9-year-old girl caught her left middle finger in a car door 3 hours ago and has severe throbbing pain. The nail plate is intact and firmly adherent, and the nail folds and surrounding skin are not lacerated. Blue-black discoloration involves about 60% of the nail. A radiograph shows no fracture.",
+    "lead": "What is the most appropriate management?",
+    "choices": [
+      {"id": "A", "text": "Hand surgery referral"},
+      {"id": "B", "text": "Ice and oral analgesia alone"},
+      {"id": "C", "text": "Nail removal and nail bed repair"},
+      {"id": "D", "text": "Trephination of the nail plate"},
+      {"id": "E", "text": "Volar splint and oral antibiotics"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "A painful subungual hematoma with an intact nail plate and nail folds is treated with trephination, regardless of hematoma size.",
+      "correct": "Blood trapped under the nail raises pressure and causes throbbing pain. Making one or more holes through the nail plate over the hematoma with a heated cautery device or a needle drilled gently through the plate releases the blood and relieves pain within minutes. Trephination is most effective while the blood is still liquid, usually within the first 24 to 48 hours.\n\nOlder teaching recommended removing the nail to repair the nail bed when the hematoma covered more than 25% to 50% of the nail. Current evidence shows that when the nail plate is intact and the folds are uninjured, trephination alone gives outcomes and cosmetic results similar to nail removal, with less pain and time. Nail removal and repair are reserved for disrupted nails, avulsions or nail fold lacerations.",
+      "distractors": {
+        "A": "Referral is not needed for a simple subungual hematoma that can be treated in the emergency department.",
+        "B": "Ice and analgesics alone leave a painful, tense hematoma untreated when a quick procedure gives immediate relief.",
+        "C": "Nail removal was once advised for large hematomas but is not needed when the plate and folds are intact; it adds pain and risk of nail deformity.",
+        "E": "There is no fracture or open wound needing immobilization or antibiotics."
+      },
+      "pearl": "Intact nail and intact folds: trephinate, whatever the size of the hematoma.",
+      "highYield": [
+        "Trephination relieves pain from subungual hematoma best within about 48 hours, while blood is liquid",
+        "Hematoma size alone is no longer an indication for nail removal",
+        "Nail removal and nail bed repair are for disrupted nail plates, avulsions or nail fold lacerations",
+        "A tuft fracture under an intact nail does not require antibiotics after trephination in most cases",
+        "Avoid hot-wire cautery over acrylic or artificial nails because they can ignite"
+      ]
+    },
+    "refs": ["Review: subungual hematoma trephination and nail bed injury management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-009",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Anatomic hazard during peritonsillar abscess aspiration",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-emergent", "peritonsillar-abscess", "airway-anatomy"],
+    "stem": "A 22-year-old man has 4 days of worsening sore throat, trismus and a muffled voice. The right soft palate and superior tonsillar pole bulge medially and the uvula is deviated to the left. Intraoral ultrasound confirms a fluid collection. The physician prepares to perform needle aspiration.",
+    "lead": "Which structure is at greatest risk if the needle is inserted too deeply and directed laterally?",
+    "choices": [
+      {"id": "A", "text": "Facial nerve"},
+      {"id": "B", "text": "Hypoglossal nerve"},
+      {"id": "C", "text": "Internal carotid artery"},
+      {"id": "D", "text": "Lingual artery"},
+      {"id": "E", "text": "Recurrent laryngeal nerve"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "The internal carotid artery lies posterolateral to the tonsil, so peritonsillar aspiration should be shallow and directed straight back, not laterally.",
+      "correct": "The internal carotid artery runs in the parapharyngeal space, roughly 2 to 2.5 cm posterolateral to the tonsillar fossa. A needle pushed deep and angled laterally can enter it and cause major hemorrhage.\n\nSafe technique limits depth to about 1 cm, commonly by cutting the needle cap so that only that length of needle is exposed, and keeps the needle in the sagittal plane aimed at the most fluctuant area, usually the superior pole. Intraoral ultrasound can confirm the collection, measure its depth and show the carotid artery with color Doppler, which improves success and safety.",
+      "distractors": {
+        "A": "The facial nerve exits the stylomastoid foramen and runs through the parotid gland, well away from the peritonsillar space.",
+        "B": "The hypoglossal nerve runs lower in the neck and beneath the tongue; it is not in the path of a peritonsillar needle.",
+        "D": "The lingual artery supplies the tongue and lies inferior and anterior to the tonsil, not lateral to it.",
+        "E": "The recurrent laryngeal nerve runs in the tracheoesophageal groove in the lower neck, far from the tonsil."
+      },
+      "pearl": "Peritonsillar needle: shallow, straight back, never lateral, because the carotid sits behind and outside the tonsil.",
+      "highYield": [
+        "Internal carotid artery lies about 2 to 2.5 cm posterolateral to the tonsil",
+        "Limit needle depth to about 1 cm with a trimmed needle cap and aim in the sagittal plane",
+        "Superior pole is the most common abscess site and the first place to aspirate",
+        "Intraoral ultrasound with color Doppler confirms the abscess and locates the carotid",
+        "Uvular deviation, trismus and a muffled voice distinguish abscess from peritonsillar cellulitis"
+      ]
+    },
+    "refs": ["Review: peritonsillar abscess aspiration technique and anatomy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-010",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "systems",
+    "topic": "Packaging wet clothing as forensic evidence",
+    "difficulty": 1,
+    "tags": ["form-2", "acuity-none", "forensic-evidence", "chain-of-custody"],
+    "stem": "A patient with a gunshot wound is undressed in the trauma bay. Police request the blood-soaked clothing as evidence.",
+    "lead": "Which is the most appropriate way to handle the wet clothing?",
+    "choices": [
+      {"id": "A", "text": "Air-dry, then seal in paper bags"},
+      {"id": "B", "text": "Fold wet into sealed plastic bags"},
+      {"id": "C", "text": "Freeze in a plastic container"},
+      {"id": "D", "text": "Give to family for safekeeping"},
+      {"id": "E", "text": "Rinse, then place in an envelope"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Wet forensic evidence should be air-dried if possible and packaged separately in paper, which breathes, with a documented chain of custody.",
+      "correct": "Sealing wet, bloody material in plastic traps moisture, which promotes bacterial and fungal growth and degrades DNA and other biological evidence. Paper bags allow evidence to breathe. When possible, items are allowed to air-dry on clean paper before packaging; if drying is not possible, they are placed in paper and the receiving officer is told they are wet.\n\nEach item is packaged separately to avoid cross-contamination, the package is sealed, labeled with date, time, contents and the collector's name, and transferred with chain-of-custody documentation. Clothing should be cut around, not through, bullet or stab holes, and handled with gloves.",
+      "distractors": {
+        "B": "Plastic traps moisture and accelerates degradation of blood and DNA evidence.",
+        "C": "Freezing in plastic is not standard emergency department practice and still traps moisture during thawing.",
+        "D": "Giving evidence to family breaks the chain of custody and can make it inadmissible.",
+        "E": "Rinsing destroys the blood, gunshot residue and fibers that are the evidence."
+      },
+      "pearl": "Biological evidence goes in paper, never plastic, and every hand-off is documented.",
+      "highYield": [
+        "Use paper, not plastic, for wet or biological evidence; air-dry first when possible",
+        "Package each item separately and label it with date, time, contents and collector",
+        "Document every transfer to keep the chain of custody intact",
+        "Cut clothing around, not through, bullet and knife holes",
+        "Bullets removed from patients should be handled with gloved fingers or rubber-tipped instruments to preserve markings"
+      ]
+    },
+    "refs": ["Review: collection and handling of forensic evidence in the emergency department"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-011",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Gut decontamination for sustained-release lithium",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-emergent", "decontamination", "lithium"],
+    "stem": "A 28-year-old woman presents 1 hour after intentionally ingesting about 60 tablets of her sustained-release lithium carbonate. She is awake, alert and protecting her airway, with a fine tremor and one episode of vomiting. Vital signs are normal and bowel sounds are present. The initial serum lithium concentration is 2.1 mEq/L.",
+    "lead": "Which gastrointestinal decontamination method is most appropriate?",
+    "choices": [
+      {"id": "A", "text": "Activated charcoal, single dose"},
+      {"id": "B", "text": "Gastric lavage"},
+      {"id": "C", "text": "Multiple-dose activated charcoal"},
+      {"id": "D", "text": "Syrup of ipecac"},
+      {"id": "E", "text": "Whole bowel irrigation"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Lithium is not bound by activated charcoal; a large sustained-release lithium ingestion in an alert patient with an intact airway is an indication for whole bowel irrigation.",
+      "correct": "Activated charcoal does not adsorb small charged ions and metals such as lithium and iron. Sustained-release lithium is absorbed slowly over many hours and can form bezoars, so serum levels may continue to rise after presentation.\n\nWhole bowel irrigation with polyethylene glycol electrolyte solution, typically about 1.5 to 2 L/h in adults via nasogastric tube until the rectal effluent is clear, flushes unabsorbed tablets through the gut. It requires a protected airway, no ileus, obstruction or perforation, and hemodynamic stability, all present here. Serial lithium levels, IV fluids and early nephrology involvement for possible hemodialysis complete the plan.",
+      "distractors": {
+        "A": "Charcoal does not bind lithium. It is reasonable only if a co-ingestant that charcoal does bind is suspected.",
+        "B": "Gastric lavage is rarely indicated, carries aspiration and perforation risk and removes few intact sustained-release tablets.",
+        "C": "Multiple-dose charcoal enhances elimination of drugs such as carbamazepine, phenobarbital, dapsone, quinine and theophylline, not lithium.",
+        "D": "Ipecac is no longer recommended: it delays other treatments and raises aspiration risk."
+      },
+      "pearl": "Charcoal does not bind lithium or iron; for sustained-release lithium, irrigate the bowel.",
+      "highYield": [
+        "Activated charcoal does not bind lithium, iron, alcohols, hydrocarbons, acids or alkalis",
+        "Whole bowel irrigation: sustained-release or enteric-coated drugs, iron, lithium, drug packets",
+        "Contraindications: unprotected airway, ileus, obstruction, perforation, hemodynamic instability",
+        "Sustained-release lithium levels can peak late; repeat levels every few hours",
+        "Hemodialysis is the definitive treatment for severe lithium toxicity, especially with neurologic signs or kidney failure"
+      ]
+    },
+    "refs": ["Review: gastrointestinal decontamination choices in poisoning"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f2-012",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Reducing post-dural puncture headache after lumbar puncture",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-lower", "lumbar-puncture", "post-dural-headache"],
+    "stem": "An emergency physician is preparing to perform a diagnostic lumbar puncture and wants to minimize the risk of a post-dural puncture headache.",
+    "lead": "Which measure most reduces the risk of post-dural puncture headache?",
+    "choices": [
+      {"id": "A", "text": "Atraumatic pencil-point needle"},
+      {"id": "B", "text": "Bed rest for 4 hours afterward"},
+      {"id": "C", "text": "Increased oral fluid intake"},
+      {"id": "D", "text": "Larger-bore cutting needle"},
+      {"id": "E", "text": "Withdrawing the needle without stylet"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Atraumatic (pencil-point) spinal needles substantially lower the rate of post-dural puncture headache compared with conventional cutting needles.",
+      "correct": "Post-dural puncture headache results from persistent leakage of cerebrospinal fluid through the dural hole, causing low intracranial pressure. Atraumatic needles have a rounded tip with a side port that spreads dural fibers apart rather than cutting them, leaving a smaller defect that seals more readily. Trials show roughly a halving of headache rates with no loss of success.\n\nUsing a smaller-gauge needle, orienting a cutting bevel parallel to the long axis of the spine and replacing the stylet before withdrawing the needle also help. Bed rest and extra fluids after the procedure do not prevent headache.",
+      "distractors": {
+        "B": "Bed rest after lumbar puncture has been studied repeatedly and does not reduce headache; it only delays mobilization.",
+        "C": "Extra fluid intake does not speed dural sealing or reduce headache incidence.",
+        "D": "Larger and cutting needles make bigger dural tears and increase headache rates.",
+        "E": "Reinserting the stylet before withdrawal reduces headache, likely by preventing a strand of arachnoid from being pulled through the dura. Withdrawing without it does the opposite."
+      },
+      "pearl": "Pencil point, small gauge, stylet back in; bed rest and fluids do not help.",
+      "highYield": [
+        "Atraumatic pencil-point needles roughly halve post-dural puncture headache rates",
+        "Smaller gauge needles and replacing the stylet before withdrawal also reduce risk",
+        "Bed rest and oral fluids do not prevent headache",
+        "Classic headache is positional: worse upright within minutes, better lying flat, typically starting within 72 hours",
+        "Persistent or severe headache can be treated with an epidural blood patch"
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "original",
+        "text": "Part the fibers, don't slice them",
+        "meaning": "A pencil-point needle pushes dural fibers apart and leaves a small hole that closes, while a cutting needle slices them and leaves a leak that causes headache."
+      }
+    },
+    "refs": ["Review: lumbar puncture technique and prevention of post-dural puncture headache"],
+    "status": "draft-ai"
+  }
+]

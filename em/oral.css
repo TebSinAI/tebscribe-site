@@ -1,0 +1,74 @@
+/* oral.css — "Oral boards" (js/oral.js): practice Certifying Exam overview and case runner. Prefix tbo-. Uses the
+   app's tokens from practice.css (--tbq-*), so light and dark themes follow automatically. */
+.tbo-exam__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem}
+.tbo-cases{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:.5rem}
+.tbo-case{display:flex;flex-direction:column;gap:.35rem;padding:.6rem .7rem;border:1px solid var(--tbq-line);border-radius:12px;background:var(--tbq-panel2)}
+.tbo-case--after-break{position:relative}
+.tbo-case__link{display:flex;gap:.6rem;align-items:flex-start;color:inherit;text-decoration:none}
+.tbo-case__link:hover .tbo-case__title,.tbo-case__link:focus-visible .tbo-case__title{text-decoration:underline}
+.tbo-case__num{flex:0 0 auto;display:inline-grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--tbq-accent-tint);color:var(--tbq-accent);font-weight:700;font-size:var(--tbq-fs-sm)}
+.tbo-case__main{display:flex;flex-direction:column;min-width:0}
+.tbo-case__title{font-weight:600}
+.tbo-case__meta{color:var(--tbq-fg2);font-size:var(--tbq-fs-sm)}
+.tbo-case .tbq-chip{align-self:flex-start;margin-left:2.4rem}
+.tbo-crit{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);gap:.4rem 1rem;margin:0}
+.tbo-crit dt{font-weight:600}
+.tbo-crit dd{margin:0;color:var(--tbq-fg2)}
+@media (max-width:640px){.tbo-crit{grid-template-columns:1fr}.tbo-crit dd{margin-bottom:.4rem}}
+
+/* runner */
+.tbo-runhead{position:sticky;top:var(--tbq-top,0);z-index:5;display:flex;gap:.75rem;align-items:flex-start;justify-content:space-between;
+  padding:.6rem 0;background:var(--tbq-bg);border-bottom:1px solid var(--tbq-line)}
+.tbo-runhead__info{min-width:0}
+.tbo-runhead__title{font-size:var(--tbq-fs-xl);margin:.1rem 0}
+.tbo-timerbox{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;padding:.35rem .7rem;border-radius:12px;border:1px solid var(--tbq-line2);background:var(--tbq-panel)}
+.tbo-timerbox__label{font-size:var(--tbq-fs-xs);color:var(--tbq-fg2)}
+.tbo-timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.35rem}
+.tbo-timerbox--low{border-color:var(--tbq-warn);background:var(--tbq-warn-bg)}
+.tbo-timerbox--low .tbo-timer{color:var(--tbq-warn)}
+.tbo-timerbox--over{border-color:var(--tbq-bad);background:var(--tbq-bad-bg)}
+.tbo-timerbox--over .tbo-timer{color:var(--tbq-bad)}
+.tbo-dl{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:.3rem .9rem;margin:0}
+.tbo-dl dt{font-weight:600}
+.tbo-dl dd{margin:0}
+@media (max-width:560px){.tbo-dl{grid-template-columns:1fr}.tbo-dl dd{margin-bottom:.35rem}}
+.tbo-role summary{cursor:pointer;padding:.15rem 0}
+.tbo-role[open] summary{margin-bottom:.6rem}
+.tbo-script td{vertical-align:top}
+.tbo-start{align-items:center}
+.tbo-step{border-left:4px solid var(--tbq-line2)}
+.tbo-step--current{border-left-color:var(--tbq-accent)}
+.tbo-step__who{margin:0;font-size:var(--tbq-fs-xs);text-transform:uppercase;letter-spacing:.06em;color:var(--tbq-fg2)}
+.tbo-step__prompt{margin:.1rem 0 .3rem}
+.tbo-notes{min-height:5rem;resize:vertical}
+.tbo-mynotes{margin:0;padding:.5rem .7rem;border-radius:10px;background:var(--tbq-panel2);white-space:pre-wrap}
+.tbo-checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem}
+.tbo-checks li{display:flex;gap:.55rem;align-items:flex-start}
+.tbo-checks input{flex:0 0 auto;width:1.25rem;height:1.25rem;margin-top:.15rem;accent-color:var(--tbq-accent)}
+.tbo-checks label{cursor:pointer}
+.tbo-crit-item label{font-weight:600}
+.tbo-crit-tag{display:inline-block;padding:0 .45rem;border-radius:999px;font-size:var(--tbq-fs-xs);font-weight:700;color:var(--tbq-bad);border:1px solid currentColor;background:var(--tbq-bad-bg);vertical-align:.1em}
+.tbo-teach{margin:.5rem 0 0;padding:.55rem .75rem;border-radius:10px;background:var(--tbq-accent-tint)}
+.tbo-after{margin-top:.4rem}
+.tbo-stim{padding:.6rem .8rem;border:1px dashed var(--tbq-line2);border-radius:12px;background:var(--tbq-panel2)}
+.tbo-stim__title{margin:0 0 .35rem;font-size:var(--tbq-fs-md)}
+.tbo-stim__list{margin:0;padding-left:1.15rem}
+.tbo-board__head{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between}
+.tbo-board__tabs{display:flex;flex-wrap:wrap;gap:.35rem}
+.tbo-board__tabs .tbq-btn{min-height:40px;padding:.3rem .8rem}
+.tbo-board td,.tbo-board th{vertical-align:top}
+.tbo-score{display:flex;flex-wrap:wrap;gap:1.25rem}
+.tbo-score__big{display:flex;flex-direction:column;font-size:1.7rem;font-weight:700;font-variant-numeric:tabular-nums}
+.tbo-score__lbl{font-size:var(--tbq-fs-sm);font-weight:400;color:var(--tbq-fg2)}
+.tbo-domain{border:1px solid var(--tbq-line);border-radius:12px;padding:.5rem .8rem .7rem;margin:0 0 .6rem}
+.tbo-domain legend{font-weight:600;padding:0 .3rem}
+.tbo-break__time{font-size:2.4rem;font-weight:700;font-variant-numeric:tabular-nums;margin:.25rem 0}
+@media (max-width:560px){
+  .tbo-runhead{flex-direction:column-reverse;align-items:stretch}
+  .tbo-timerbox{flex-direction:row;justify-content:space-between;align-items:center}
+  .tbo-board thead{display:none}
+  .tbo-board tr{display:block;padding:.4rem 0;border-bottom:1px solid var(--tbq-line)}
+  .tbo-board th,.tbo-board td{display:block;border:0;padding:.1rem 0}
+  .tbo-board td[data-label]::before{content:attr(data-label) ": ";font-weight:600;color:var(--tbq-fg2)}
+}
+@media print{.tbo-runhead{position:static}.tbo-notes,.tbo-start,.tbo-timerbox{display:none}}
