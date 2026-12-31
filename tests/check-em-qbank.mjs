@@ -97,7 +97,7 @@ export function validateQuestion(q, where, fail) {
 
 function main() {
   const args = process.argv.slice(2);
-  const files = args.length ? args : (existsSync(DATA) ? readdirSync(DATA).filter((f) => f.endsWith(".json") && !NON_Q.has(f)).sort().map((f) => join(DATA, f)) : []);
+  const files = args.length ? args : (existsSync(DATA) ? readdirSync(DATA).filter((f) => f.endsWith(".json") && !NON_Q.has(f) && !/^(oral-exam-|guides)/.test(f)).sort().map((f) => join(DATA, f)) : []);
   const ids = new Map(), letters = {}, perStep = {}, perSystem = {};
   const noHY = [];
   const perForm = {}, perFormSystem = {}, perAcuity = {};

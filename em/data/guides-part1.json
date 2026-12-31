@@ -1,0 +1,1868 @@
+{
+ "guides": [
+  {
+   "system": "presentations",
+   "overview": "This category tests the undifferentiated patient: a symptom or an abnormal vital sign with no diagnosis attached. The board rewards a fixed habit. Stabilize first, then name the most dangerous causes that fit, then pick the single test or treatment that separates them. Learn the red flags that turn a common complaint (headache, back pain, syncope, limp, fever in an infant) into an emergency, the toxidrome patterns that let you treat before the level returns, and the screening steps that are never skipped: bedside glucose, ECG, pregnancy test.",
+   "mustKnow": [
+    "Every patient with altered mental status gets a bedside glucose first. Give naloxone for an opioid picture with slow breathing; give thiamine with or before glucose in a malnourished or alcohol-using patient, but never delay glucose to wait for thiamine.",
+    "Shock has four mechanisms: hypovolemic, distributive, cardiogenic and obstructive. Bedside ultrasound of the heart, IVC, lungs, abdomen and aorta sorts them in minutes. Norepinephrine is the first vasopressor for septic shock.",
+    "Hypoxemia with a normal A-a gradient means hypoventilation or low inspired oxygen. A widened gradient means V/Q mismatch, shunt or diffusion limitation. On room air at sea level, alveolar PO2 is about 150 minus PaCO2/0.8; a normal gradient is roughly age/4 + 4.",
+    "Syncope: every patient gets an ECG. High-risk features are exertional onset, syncope while supine or seated, preceding palpitations or chest pain, structural heart disease, family history of sudden death at a young age, abnormal ECG, and GI bleeding or significant anemia.",
+    "Syncope ECG red flags: Brugada pattern, pre-excitation, long or short QT, high-grade AV block or bifascicular block, findings of hypertrophic cardiomyopathy, epsilon waves, and ischemia.",
+    "Headache red flags: thunderclap onset (peak within about a minute), new headache after age 50, exertional or positional onset, pregnancy or postpartum, immunosuppression, fever with meningismus, papilledema or a focal deficit.",
+    "ACEP clinical policy (2019): in a neurologically intact patient, a normal noncontrast head CT within 6 hours of headache onset on a modern scanner read by a qualified radiologist can rule out subarachnoid hemorrhage without lumbar puncture.",
+    "Back pain red flags: urinary retention or overflow incontinence, saddle anesthesia, bilateral leg weakness (cauda equina); fever, injection drug use or recent procedure (epidural abscess); age over 50 with known vascular disease (aortic aneurysm); cancer history or weight loss (metastasis).",
+    "Suspected spinal epidural abscess: MRI of the whole spine with gadolinium, since skip lesions occur. ESR and CRP are almost always elevated and useful to screen in a patient with risk factors.",
+    "Abdominal pain in older adults carries high mortality. Fever and leukocytosis are often absent. Always consider mesenteric ischemia (pain out of proportion to the exam), ruptured aneurysm and myocardial infarction.",
+    "Any person of reproductive age with abdominal pain, vaginal bleeding or syncope gets a pregnancy test. A positive test with no intrauterine pregnancy on ultrasound is an ectopic pregnancy until proven otherwise.",
+    "Febrile infant 8-60 days, well-appearing (AAP, 2021): 8-21 days get urinalysis, blood culture, lumbar puncture, empiric antibiotics and admission. At 22-60 days, decisions about lumbar puncture and admission rest on inflammatory markers (procalcitonin, CRP, ANC) and the urinalysis.",
+    "Fever in an ill-appearing infant of any age: full sepsis evaluation and antibiotics without waiting for results. Fever is a rectal temperature of 38.0 C or higher.",
+    "BRUE (AAP, 2016): an infant under 1 year with a brief (under 1 minute), resolved episode of color change, tone change, breathing irregularity or altered responsiveness, back to baseline, and no explanation after history and exam. Lower risk: over 60 days old, born at 32 weeks or later, first event, no CPR by a trained provider. Lower-risk infants need little testing.",
+    "Limp in a child: septic arthritis of the hip versus transient synovitis. Predictors of septic arthritis are fever, refusal to bear weight, elevated ESR and CRP, and leukocytosis; ultrasound shows the effusion and arthrocentesis decides. An obese adolescent with knee pain may have a slipped capital femoral epiphysis.",
+    "Severe agitation: verbal de-escalation first. Benzodiazepines suit stimulant toxicity and alcohol withdrawal; antipsychotics suit psychosis; ketamine works fast for dangerous agitation (ACEP clinical policy, 2023). Never restrain a patient prone; monitor oxygen saturation and end-tidal CO2 after sedation.",
+    "Suicidal ideation: routine labs are not required for medical clearance of an alert, cooperative patient with normal vital signs and a noncontributory history and exam (ACEP clinical policy). In any intentional ingestion, check an acetaminophen level, because early poisoning is silent.",
+    "Stridor localizes the airway: inspiratory stridor points above the vocal cords, expiratory wheeze below, and biphasic stridor to the glottis, subglottis or trachea.",
+    "Asymptomatic elevated blood pressure in the ED does not need rapid lowering or routine testing for organ injury; arrange follow-up. Rapid lowering is reserved for hypertensive emergency with acute organ damage."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "AEIOU TIPS",
+     "meaning": [
+      "Alcohol and other ingestions or withdrawal",
+      "Epilepsy, electrolytes, encephalopathy",
+      "Insulin: hypoglycemia or hyperglycemia",
+      "Opioids and oxygen (hypoxia, CO2 narcosis)",
+      "Uremia and other metabolic causes",
+      "Trauma and temperature extremes",
+      "Infection (sepsis, meningitis, encephalitis)",
+      "Poisoning and psychiatric causes",
+      "Shock, stroke, seizure, space-occupying lesion"
+     ],
+     "note": "A checklist for altered mental status. Glucose and oxygen are checked before the list is even finished."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Wet skin wires the sympathetic; dry skin blocks the cholinergic",
+     "meaning": "Sympathomimetic and anticholinergic patients both arrive hot, fast, agitated and with big pupils. The armpit decides: sympathomimetics sweat, while anticholinergics are dry, flushed, and have quiet bowel sounds and a full bladder."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Three tests nobody regrets: glucose, ECG, pregnancy test",
+     "meaning": "A bedside glucose for any change in mentation or weakness, an ECG for any syncope, chest pain, palpitations or overdose, and a pregnancy test for anyone who could be pregnant before imaging, drugs or a diagnosis of abdominal pain."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Classic toxidromes",
+     "headers": [
+      "Toxidrome",
+      "Vital signs",
+      "Pupils",
+      "Skin",
+      "Other clues",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Sympathomimetic",
+       "High HR, BP, temperature",
+       "Dilated",
+       "Diaphoretic",
+       "Agitation, seizures",
+       "Cocaine, amphetamines, cathinones"
+      ],
+      [
+       "Anticholinergic",
+       "High HR and temperature",
+       "Dilated",
+       "Dry, flushed",
+       "Delirium, urinary retention, absent bowel sounds",
+       "Diphenhydramine, tricyclics, jimsonweed"
+      ],
+      [
+       "Cholinergic",
+       "Low HR (may vary)",
+       "Pinpoint",
+       "Diaphoretic",
+       "Bronchorrhea, vomiting, diarrhea, fasciculations",
+       "Organophosphates, carbamates, nerve agents"
+      ],
+      [
+       "Opioid",
+       "Low RR, low HR",
+       "Pinpoint",
+       "Normal or cool",
+       "Depressed consciousness, reduced bowel sounds",
+       "Heroin, fentanyl, methadone"
+      ],
+      [
+       "Sedative-hypnotic",
+       "Normal or mildly low",
+       "Normal or mid",
+       "Normal",
+       "Slurred speech, ataxia, coma with near-normal breathing",
+       "Benzodiazepines, barbiturates"
+      ],
+      [
+       "Serotonin toxicity",
+       "High HR and temperature",
+       "Dilated",
+       "Diaphoretic",
+       "Clonus and hyperreflexia, worse in legs",
+       "SSRIs with tramadol, linezolid or MDMA"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Shock by mechanism",
+     "headers": [
+      "Type",
+      "Filling pressure / IVC",
+      "Cardiac output",
+      "Vascular resistance",
+      "Bedside ultrasound clue",
+      "First move"
+     ],
+     "rows": [
+      [
+       "Hypovolemic",
+       "Low, collapsing IVC",
+       "Low",
+       "High",
+       "Small hyperdynamic heart, free fluid if bleeding",
+       "Blood or crystalloid, stop the loss"
+      ],
+      [
+       "Distributive (sepsis, anaphylaxis)",
+       "Low to normal",
+       "Normal or high",
+       "Low",
+       "Hyperdynamic heart, small IVC",
+       "Fluids, norepinephrine or epinephrine"
+      ],
+      [
+       "Cardiogenic",
+       "High, plethoric IVC",
+       "Low",
+       "High",
+       "Poor contractility, B-lines",
+       "Treat cause (reperfusion), inotrope, cautious fluid"
+      ],
+      [
+       "Obstructive (tamponade, PE, tension pneumothorax)",
+       "High, plethoric IVC",
+       "Low",
+       "High",
+       "Effusion with RV collapse, dilated RV, absent lung sliding",
+       "Relieve the obstruction"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Well-appearing febrile infant 8-60 days (simplified from AAP, 2021)",
+     "steps": [
+      "Confirm fever of 38.0 C or higher and a well appearance; any ill appearance means full sepsis workup and antibiotics at once.",
+      "Age 8-21 days: urinalysis, blood culture, CSF studies, inflammatory markers; start parenteral antibiotics and admit.",
+      "Age 22-28 days: urinalysis, blood culture and inflammatory markers. If markers are abnormal, perform lumbar puncture, give antibiotics and admit; if normal, lumbar puncture may be considered and observation at home is possible only with reliable follow-up.",
+      "Age 29-60 days: urinalysis, blood culture and inflammatory markers. Normal markers allow home observation without lumbar puncture; a positive urinalysis alone is treated as a urinary infection with oral antibiotics.",
+      "Abnormal markers at 29-60 days: consider lumbar puncture and give antibiotics; admission depends on the overall picture.",
+      "Add HSV testing and acyclovir for vesicles, seizures, maternal genital HSV, CSF pleocytosis or elevated liver enzymes, especially in the first weeks of life."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing CT or a neurology consult first for a confused patient, because the picture looks like a stroke; a bedside glucose comes first, since hypoglycemia mimics stroke and is fixed in seconds.",
+    "Choosing discharge for a young patient with syncope during exercise, because the patient looks well and the ECG is near normal; exertional syncope suggests hypertrophic cardiomyopathy, an anomalous coronary or a channelopathy and needs cardiac evaluation.",
+    "Choosing to treat a hot, agitated patient with big pupils as anticholinergic without checking the skin; diaphoresis points to a sympathomimetic, and physostigmine is wrong there.",
+    "Choosing reassurance for an older adult with severe abdominal pain and a soft abdomen, because the exam is benign; pain out of proportion to the exam is the classic early sign of mesenteric ischemia.",
+    "Choosing to delay antibiotics in an ill-appearing febrile infant until the lumbar puncture is done; draw cultures quickly and treat, since a delayed lumbar puncture is acceptable but delayed antibiotics are not.",
+    "Choosing an extensive test panel for a well infant with a lower-risk BRUE; current guidance supports minimal testing, possibly an ECG and brief observation with pulse oximetry, and education.",
+    "Choosing prone restraint or a face-down hold to control a violent patient; prone positioning has caused restraint deaths, so restrain supine or on the side and sedate promptly."
+   ]
+  },
+  {
+   "system": "abdominal-gi",
+   "overview": "This category covers the whole gut, from esophagus to anus, plus liver, biliary tree, pancreas, spleen and patients after bariatric surgery. The exam focuses on deciding who needs a surgeon or endoscopist now, which imaging test fits the patient (ultrasound in children, pregnancy and the right upper quadrant; CT for most adults), and a set of time-critical pediatric diagnoses that hinge on age and the color of the vomit. Know the specific drug bundles for variceal bleeding, spontaneous bacterial peritonitis and hepatic encephalopathy.",
+   "mustKnow": [
+    "Upper GI bleeding: two large-bore IVs, restrictive transfusion to keep hemoglobin above about 7 g/dL (higher, around 8, with active cardiac ischemia), IV proton pump inhibitor, and endoscopy within 24 hours. A Glasgow-Blatchford score of 0-1 identifies patients who can go home.",
+    "Variceal bleeding in cirrhosis: octreotide infusion, prophylactic ceftriaxone (lowers infection, rebleeding and death), restrictive transfusion, and band ligation within about 12 hours. A balloon tamponade tube bridges to TIPS when endoscopy fails.",
+    "Boerhaave syndrome: forceful vomiting, then chest or upper abdominal pain, subcutaneous emphysema and a left pleural effusion. Confirm with CT or esophagram using water-soluble contrast; treat with broad antibiotics, antifungal cover and surgery. A Mallory-Weiss tear is mucosal and usually stops on its own.",
+    "A button battery lodged in the esophagus needs endoscopic removal within about 2 hours because it burns through the wall. Honey (children over 1 year) or sucralfate can slow injury while waiting if swallowed within 12 hours. Multiple magnets also need urgent removal.",
+    "Esophageal food bolus: inability to handle secretions requires emergent endoscopy; otherwise endoscopy within 24 hours. Glucagon rarely works and should not delay endoscopy.",
+    "Appendicitis imaging: CT in most adults; ultrasound first in children and pregnancy, with MRI if ultrasound is nondiagnostic. Antibiotics-first management is an option for selected uncomplicated cases without an appendicolith.",
+    "Acute cholecystitis on ultrasound: stones with a sonographic Murphy sign, wall thickening over 3 mm and pericholecystic fluid. HIDA scan if ultrasound is equivocal. Acalculous cholecystitis occurs in the critically ill; emphysematous cholecystitis occurs in diabetics and is a surgical emergency.",
+    "Ascending cholangitis: fever, jaundice and right upper quadrant pain (Charcot triad); add confusion and hypotension for the Reynolds pentad. Treat with fluids, broad antibiotics and urgent biliary drainage, usually ERCP.",
+    "Acute pancreatitis needs 2 of 3: typical epigastric pain radiating to the back, lipase above 3 times normal, and imaging findings. Early CT is not needed to make the diagnosis. Use moderate, goal-directed lactated Ringer's rather than aggressive fluid, and feed early by mouth as tolerated.",
+    "Pancreatitis causes beyond gallstones and alcohol: triglycerides above about 1,000 mg/dL, hypercalcemia, ERCP, drugs (azathioprine, valproate, GLP-1 agonists debated), trauma and scorpion venom.",
+    "Spontaneous bacterial peritonitis: ascitic neutrophils of 250 cells/mm3 or more. Treat with a third-generation cephalosporin plus IV albumin (1.5 g/kg day 1, 1 g/kg day 3) to prevent renal failure. Tap every admitted cirrhotic patient with ascites; coagulopathy is not a contraindication.",
+    "Hepatic encephalopathy: find the trigger (GI bleed, infection, constipation, sedatives, hypokalemia, dehydration). Give lactulose titrated to 2-3 soft stools daily, and add rifaximin. An ammonia level does not make or exclude the diagnosis.",
+    "Acute mesenteric ischemia: severe pain out of proportion to the exam, often with atrial fibrillation (embolus to the SMA). CT angiography is the test; lactate rises late. Nonocclusive ischemia follows low-flow states and vasopressors; venous thrombosis follows hypercoagulable states and is treated with heparin.",
+    "Small bowel obstruction: most often adhesions, then hernias. CT finds the transition point and signs of strangulation or closed loop, which need surgery. Water-soluble contrast given by tube predicts resolution in adhesive obstruction.",
+    "Sigmoid volvulus (older, constipated, institutionalized patient; bent inner-tube or coffee-bean sign) is treated first with endoscopic detorsion. Cecal volvulus needs surgery.",
+    "Intussusception: age 6 months to 3 years, episodic inconsolable pain with drawing up of the legs, lethargy and later currant jelly stool. Ultrasound shows a target sign; treat with air or saline enema reduction. Older children often have a lead point (Meckel diverticulum, lymphoma, IgA vasculitis).",
+    "Bilious vomiting in a neonate is malrotation with midgut volvulus until proven otherwise: upper GI series and surgical consult now. Pyloric stenosis (typically 2-6 weeks) gives nonbilious projectile vomiting and a hypochloremic, hypokalemic metabolic alkalosis; ultrasound confirms.",
+    "Meckel diverticulum causes painless, often large, rectal bleeding in a toddler from ectopic gastric mucosa; a technetium-99m pertechnetate scan finds it.",
+    "Diverticulitis: CT confirms and finds complications. Selected immunocompetent patients with uncomplicated disease can be managed without antibiotics. Abscesses larger than about 3-4 cm are drained percutaneously; free perforation with peritonitis goes to surgery.",
+    "Clostridioides difficile: oral fidaxomicin or oral vancomycin is first line; metronidazole is no longer preferred. Fulminant disease (hypotension, ileus, megacolon) gets high-dose oral or rectal vancomycin plus IV metronidazole and a surgical consult.",
+    "GI bleeding in a patient with a prior aortic graft is aortoenteric fistula until proven otherwise; a small herald bleed often precedes exsanguination. Get CT angiography and vascular surgery.",
+    "After Roux-en-Y gastric bypass, consider internal hernia (pain may come with near-normal imaging), marginal ulcer and anastomotic leak. Unexplained tachycardia is often the first sign of a leak. Discuss before blindly placing a nasogastric tube.",
+    "Perianal abscess: incision and drainage in the ED. Deeper perirectal (ischiorectal, supralevator) abscesses need the operating room. Anal fissures sit posterior midline; off-midline fissures suggest Crohn disease, HIV, syphilis, tuberculosis or cancer."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "I GET SMASHED",
+     "meaning": [
+      "Idiopathic",
+      "Gallstones",
+      "Ethanol",
+      "Trauma",
+      "Steroids",
+      "Mumps and other viruses",
+      "Autoimmune",
+      "Scorpion sting",
+      "Hypertriglyceridemia and hypercalcemia",
+      "ERCP",
+      "Drugs"
+     ],
+     "note": "Causes of acute pancreatitis. Gallstones and alcohol account for most cases."
+    },
+    {
+     "type": "rule",
+     "source": "classic",
+     "text": "Meckel's rule of 2s",
+     "meaning": "About 2% of people, 2 feet from the ileocecal valve, about 2 inches long, 2 types of ectopic tissue (gastric and pancreatic), and symptoms usually before age 2. Bleeding comes from acid made by the ectopic gastric lining."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Green vomit in a newborn: call the surgeon before the vomit dries",
+     "meaning": "Bilious vomiting in the first weeks of life points to malrotation with midgut volvulus, which can infarct the whole small bowel within hours. Get an upper GI series and a surgeon immediately; never send home as reflux."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Sigmoid gets a scope; the cecum gets a scalpel",
+     "meaning": "Sigmoid volvulus usually untwists with endoscopic decompression, followed by elective resection. Cecal volvulus does not respond reliably to endoscopy and needs surgery. Both need surgery at once if there are signs of gangrene or perforation."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Biliary disease at a glance",
+     "headers": [
+      "Condition",
+      "Pain",
+      "Fever",
+      "Jaundice",
+      "Key test",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Biliary colic",
+       "Episodic RUQ, under about 6 hours",
+       "No",
+       "No",
+       "Ultrasound: stones only",
+       "Analgesia, elective cholecystectomy"
+      ],
+      [
+       "Acute cholecystitis",
+       "Persistent RUQ, Murphy sign",
+       "Often",
+       "Usually no",
+       "Ultrasound: wall thickening, pericholecystic fluid",
+       "Antibiotics, cholecystectomy"
+      ],
+      [
+       "Choledocholithiasis",
+       "RUQ or epigastric",
+       "No",
+       "Often",
+       "Dilated duct, high bilirubin",
+       "ERCP stone removal"
+      ],
+      [
+       "Ascending cholangitis",
+       "RUQ",
+       "Yes",
+       "Yes",
+       "Labs plus dilated duct",
+       "Antibiotics and urgent drainage"
+      ],
+      [
+       "Gallstone pancreatitis",
+       "Epigastric to back",
+       "Variable",
+       "Sometimes",
+       "Lipase over 3 times normal, stones",
+       "Fluids, ERCP if cholangitis, cholecystectomy same admission"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Pediatric GI emergencies by age",
+     "headers": [
+      "Condition",
+      "Typical age",
+      "Classic picture",
+      "Test",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Malrotation with volvulus",
+       "First month (any age)",
+       "Bilious vomiting, may look well early",
+       "Upper GI series",
+       "Emergency surgery"
+      ],
+      [
+       "Pyloric stenosis",
+       "2-6 weeks",
+       "Projectile nonbilious vomiting, hungry infant",
+       "Ultrasound",
+       "Correct alkalosis and potassium, then pyloromyotomy"
+      ],
+      [
+       "Necrotizing enterocolitis",
+       "Premature neonates",
+       "Distension, bloody stool, feeding intolerance",
+       "Radiograph: pneumatosis",
+       "Bowel rest, antibiotics, surgery if perforated"
+      ],
+      [
+       "Hirschsprung disease",
+       "Newborn to infant",
+       "Delayed meconium, distension, enterocolitis",
+       "Rectal biopsy",
+       "Surgery; treat enterocolitis urgently"
+      ],
+      [
+       "Intussusception",
+       "6 months to 3 years",
+       "Colicky pain, lethargy, currant jelly stool",
+       "Ultrasound target sign",
+       "Air or saline enema"
+      ],
+      [
+       "Meckel diverticulum",
+       "Under 2 years mostly",
+       "Painless rectal bleeding",
+       "Pertechnetate scan",
+       "Resection"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Acute upper GI bleeding in the ED",
+     "steps": [
+      "Protect the airway if there is massive hematemesis or depressed consciousness; place two large-bore IVs and send type and crossmatch.",
+      "Transfuse to a hemoglobin target of about 7 g/dL (about 8 with cardiac ischemia); avoid overtransfusion, especially in varices.",
+      "Reverse anticoagulants when bleeding is serious; correct platelets below about 50,000 with active bleeding.",
+      "Start an IV proton pump inhibitor. If cirrhosis is known or suspected, add octreotide and ceftriaxone.",
+      "Calculate the Glasgow-Blatchford score; 0-1 can be considered for outpatient management.",
+      "Arrange endoscopy within 24 hours (within about 12 hours for suspected varices); balloon tamponade, interventional radiology or TIPS for failure."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing CT as the first test for right upper quadrant pain, because CT is the default abdominal test; ultrasound is more sensitive for gallstones and cholecystitis.",
+    "Choosing to skip paracentesis in a cirrhotic patient with ascites because of a high INR; the procedure is safe, and missing spontaneous bacterial peritonitis is not.",
+    "Choosing antibiotics alone for spontaneous bacterial peritonitis; IV albumin on day 1 and day 3 lowers renal failure and death.",
+    "Choosing to transfuse to a hemoglobin of 10 in variceal bleeding, because more blood seems safer; overtransfusion raises portal pressure and rebleeding.",
+    "Choosing observation for a button battery seen in the esophagus of a well toddler; esophageal batteries need removal within hours even without symptoms.",
+    "Choosing to rule out intussusception because there is no currant jelly stool; that sign is late and often absent, and lethargy may be the main finding.",
+    "Choosing metronidazole as first-line treatment for a first episode of C. difficile, because it was the old standard; oral fidaxomicin or vancomycin is preferred.",
+    "Choosing to discharge a patient with a prior aortic graft after a small, self-limited GI bleed; a herald bleed from an aortoenteric fistula precedes a fatal hemorrhage."
+   ]
+  },
+  {
+   "system": "cardiovascular",
+   "overview": "The heaviest-weighted organ system on the exam. Expect ECG interpretation (STEMI criteria, STEMI equivalents and mimics, dysrhythmias and conduction blocks), resuscitation sequences, and the time-critical vascular diagnoses: aortic dissection, ruptured aneurysm and pulmonary embolism. The board also tests congenital heart disease in infants, cardiomyopathies that kill young athletes, pericardial disease, and complications of implanted devices. Memorize thresholds and drug doses; most questions turn on one number or one contraindication.",
+   "mustKnow": [
+    "STEMI: new ST elevation at the J point in 2 contiguous leads of at least 1 mm, except V2-V3, where the threshold is 2 mm in men 40 or older, 2.5 mm in men under 40 and 1.5 mm in women. Aim for door-to-balloon within 90 minutes; if PCI cannot happen within 120 minutes of first medical contact, give fibrinolysis within 30 minutes of arrival.",
+    "STEMI equivalents: posterior MI (ST depression in V1-V3 with tall R waves; confirm with ST elevation in V7-V9), de Winter T waves (upsloping ST depression with tall T waves in precordial leads), and LBBB or paced rhythm meeting modified Sgarbossa criteria (any discordant ST elevation of at least 25% of the preceding S wave depth).",
+    "Wellens pattern: deep symmetric or biphasic T waves in V2-V3 in a patient who is now pain-free signals a critical proximal LAD lesion. Do not stress test; arrange angiography.",
+    "ST elevation in aVR with widespread ST depression suggests left main or multivessel disease, or diffuse subendocardial ischemia from another cause.",
+    "Inferior STEMI: obtain right-sided leads. ST elevation in V4R indicates right ventricular infarction; the patient is preload-dependent, so avoid nitrates and treat hypotension with fluid.",
+    "Aortic dissection: tearing pain, pulse or blood pressure difference between arms, new aortic regurgitation murmur or neurologic deficit. CT angiography confirms. Give an IV beta-blocker first (heart rate under 60), then a vasodilator if needed to reach systolic pressure of about 100-120. Ascending (type A) goes to surgery; descending (type B) is usually medical unless complicated.",
+    "Ruptured abdominal aortic aneurysm: pain, hypotension and a pulsatile mass. Bedside ultrasound showing an aorta over 3 cm in an unstable patient sends them straight to the operating room. Use permissive hypotension until control.",
+    "PE workup: in low-pretest-probability patients who meet all PERC criteria, no testing is needed. Otherwise use D-dimer, adjusted for age over 50 (age x 10 ng/mL with FEU units), and CT angiography if positive. Massive PE (sustained hypotension) gets systemic thrombolysis; submassive PE gets anticoagulation and close monitoring.",
+    "Unstable tachycardia with a pulse (hypotension, altered mentation, ischemic chest pain, shock, acute heart failure): synchronized cardioversion. Pulseless VT or VF: unsynchronized defibrillation.",
+    "Stable regular narrow-complex tachycardia: vagal maneuvers (a modified Valsalva with passive leg raise works best), then adenosine 6 mg rapid push, then 12 mg. Stable wide regular tachycardia is VT until proven otherwise: procainamide or amiodarone.",
+    "Atrial fibrillation with pre-excitation (WPW) looks irregular, very fast and wide with changing QRS shapes. Never give AV nodal blockers (adenosine, calcium channel blockers, beta-blockers, digoxin); use procainamide or electrical cardioversion.",
+    "Atrial fibrillation rate control: diltiazem or a beta-blocker. Avoid diltiazem in decompensated heart failure with reduced ejection fraction; consider amiodarone or digoxin. Cardioversion is reasonable if onset is clearly under 48 hours in a low-risk patient, or after 3 weeks of anticoagulation or a negative TEE.",
+    "Torsades de pointes: IV magnesium 2 g, stop QT-prolonging drugs, correct potassium; overdrive pacing or isoproterenol for recurrence; defibrillate if pulseless.",
+    "Symptomatic bradycardia: atropine 1 mg every 3-5 minutes up to 3 mg, then transcutaneous pacing or an epinephrine or dopamine infusion. Mobitz II and complete heart block usually need pacing because atropine acts at the AV node, not below it. Always consider hyperkalemia and beta-blocker, calcium channel blocker or digoxin toxicity.",
+    "Cardiac arrest: compressions at 100-120/min and 5-6 cm deep with full recoil and minimal pauses; epinephrine 1 mg every 3-5 minutes; amiodarone (300 mg then 150 mg) or lidocaine for shock-refractory VF or pulseless VT. A sudden rise in end-tidal CO2 suggests return of circulation; persistently low end-tidal CO2 after prolonged CPR predicts a poor outcome.",
+    "After return of circulation: avoid hypotension (MAP at least 65), target normal oxygen and CO2, obtain an ECG for emergent catheterization if STEMI, and use deliberate temperature control that at least prevents fever in comatose patients.",
+    "Acute pericarditis needs 2 of 4: pleuritic chest pain relieved by sitting forward, friction rub, diffuse ST elevation with PR depression, and new effusion. Treat with an NSAID plus colchicine, which cuts recurrence. Look for a downsloping TP segment (Spodick sign).",
+    "Cardiac tamponade: hypotension, distended neck veins, muffled heart sounds, pulsus paradoxus over 10 mmHg and electrical alternans. Echo shows right atrial systolic and right ventricular diastolic collapse. Give fluid as a bridge and perform pericardiocentesis; avoid positive-pressure ventilation if possible.",
+    "Hypertrophic cardiomyopathy: the systolic murmur gets louder with Valsalva or standing (less preload) and softer with squatting or handgrip. Treat with fluids and beta-blockers; avoid nitrates, diuretics and pure vasodilators.",
+    "Sympathetic crashing acute pulmonary edema (sudden, hypertensive): high-dose nitroglycerin and noninvasive positive-pressure ventilation are first; diuretics are secondary because these patients are often not volume overloaded.",
+    "Infective endocarditis: draw at least 3 sets of blood cultures before antibiotics in a stable patient. Injection drug use favors right-sided (tricuspid) S. aureus with septic pulmonary emboli. Empiric vancomycin, with a gram-negative agent if septic.",
+    "Duct-dependent congenital heart disease presents in the first 1-2 weeks of life with shock or cyanosis as the ductus closes. Start prostaglandin E1 (alprostadil) and be ready for apnea. A tetralogy spell is treated with knee-chest position, oxygen, intranasal or IV opioid, fluids, and phenylephrine to raise systemic resistance.",
+    "LVAD patients often have no palpable pulse; measure mean pressure by Doppler (goal roughly 70-90 mmHg). Complications: pump thrombosis (hemolysis, rising LDH, power spikes), GI bleeding from acquired von Willebrand deficiency, driveline infection, suction events and dysrhythmias. Call the VAD team early.",
+    "A magnet over a pacemaker produces asynchronous pacing; over an ICD it suspends shocks without changing pacing. Use it for inappropriate shocks or pacemaker-mediated tachycardia."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "HAD CLOTS",
+     "meaning": [
+      "Hormone use (estrogen)",
+      "Age 50 or older",
+      "DVT or PE in the past",
+      "Coughing up blood",
+      "Leg swelling on one side",
+      "Oxygen saturation below 95%",
+      "Tachycardia of 100 or more",
+      "Surgery or trauma in the past 4 weeks"
+     ],
+     "note": "The PERC rule: if none are present and pretest probability is low, no D-dimer or imaging is needed."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "In dissection, slow the pump before you open the pipes",
+     "meaning": "Give a beta-blocker such as esmolol or labetalol first to bring heart rate under 60 and reduce shear force. Adding a vasodilator alone first causes reflex tachycardia that drives the tear forward."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Less blood in the heart: the HCM murmur grows; the aortic stenosis murmur shrinks",
+     "meaning": "Valsalva and standing reduce preload. The obstruction in hypertrophic cardiomyopathy gets worse with a smaller ventricle, so its murmur grows. Aortic stenosis is a fixed valve; less flow through it gives a softer murmur. Squatting and handgrip do the opposite."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Wellens is the smoke alarm before the fire",
+     "meaning": "Deep or biphasic T waves in V2-V3 in a pain-free patient warn of a critical LAD stenosis that will soon occlude. The ECG looks quiet and the troponin may be normal, but stress testing can set off the infarct."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "algorithm",
+     "title": "Adult tachycardia with a pulse",
+     "steps": [
+      "Assess and support airway, oxygen, monitor, IV, 12-lead ECG; look for a cause (fever, hypovolemia, pain, hypoxia).",
+      "Unstable (hypotension, altered mentation, ischemic chest pain, acute heart failure, shock): synchronized cardioversion, with sedation if possible.",
+      "Stable, narrow and regular: vagal maneuvers, then adenosine 6 mg rapid push with flush, then 12 mg.",
+      "Stable, narrow and irregular (atrial fibrillation or flutter): rate control with diltiazem or beta-blocker; address anticoagulation before rhythm control.",
+      "Stable, wide and regular: treat as VT. Procainamide or amiodarone; adenosine only if clearly regular and monomorphic.",
+      "Stable, wide and irregular: think pre-excited atrial fibrillation (procainamide, avoid nodal blockers) or polymorphic VT or torsades (magnesium, defibrillation if unstable)."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "ECG patterns not to miss",
+     "headers": [
+      "Pattern",
+      "ECG finding",
+      "Meaning",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Posterior MI",
+       "ST depression V1-V3, tall R, upright T",
+       "Circumflex or RCA occlusion",
+       "Posterior leads; treat as STEMI"
+      ],
+      [
+       "de Winter",
+       "Upsloping ST depression, tall symmetric T in V1-V6",
+       "Proximal LAD occlusion",
+       "Cath lab"
+      ],
+      [
+       "Wellens",
+       "Biphasic or deep T inversion V2-V3, pain-free",
+       "Critical proximal LAD stenosis",
+       "Angiography, no stress test"
+      ],
+      [
+       "Brugada type 1",
+       "Coved ST elevation V1-V2 with RBBB-like shape",
+       "Sodium channelopathy, sudden death",
+       "Admit or cardiology; ICD evaluation"
+      ],
+      [
+       "Pre-excitation",
+       "Short PR, delta wave, wide QRS",
+       "Accessory pathway",
+       "Avoid nodal blockers in atrial fibrillation"
+      ],
+      [
+       "Hyperkalemia",
+       "Peaked T, flat P, wide QRS, sine wave",
+       "Life-threatening",
+       "IV calcium now"
+      ],
+      [
+       "Pericarditis",
+       "Diffuse ST elevation, PR depression, Spodick sign",
+       "Inflammation, not occlusion",
+       "NSAID and colchicine"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Pulmonary embolism severity and treatment",
+     "headers": [
+      "Category",
+      "Definition",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Massive (high risk)",
+       "Sustained systolic pressure under 90 mmHg, pressors or arrest",
+       "Systemic thrombolysis; catheter or surgical embolectomy if contraindicated"
+      ],
+      [
+       "Submassive (intermediate risk)",
+       "Normal pressure but RV strain on imaging or elevated troponin or BNP",
+       "Anticoagulation, monitored bed, rescue thrombolysis if deterioration"
+      ],
+      [
+       "Low risk",
+       "Normal pressure, no RV strain, low risk score (PESI or sPESI)",
+       "Anticoagulation; outpatient treatment often appropriate"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing to wait for troponin before activating the cath lab for a posterior MI, because the ECG shows only ST depression; posterior leads reveal the STEMI and the patient needs reperfusion now.",
+    "Choosing nitroglycerin for chest pain with inferior ST elevation and hypotension; right ventricular infarction is preload-dependent and nitrates can cause collapse.",
+    "Choosing adenosine or diltiazem for an irregular, very fast, wide-complex tachycardia in a young patient; this is pre-excited atrial fibrillation, and nodal blockers can trigger VF.",
+    "Choosing nitroprusside alone first for aortic dissection, because blood pressure is high; without prior beta-blockade it causes reflex tachycardia and increases shear on the tear.",
+    "Choosing atropine as definitive treatment for complete heart block with wide escape beats; the block is below the AV node and the patient needs pacing.",
+    "Choosing a stress test for a pain-free patient with Wellens T waves, because troponin is normal; this provokes infarction, and angiography is indicated.",
+    "Choosing a diuretic or nitrate for a hypotensive patient with obstructive hypertrophic cardiomyopathy, because the lungs sound wet; lowering preload worsens the obstruction, so give fluid and a beta-blocker or phenylephrine.",
+    "Choosing to start chest compressions immediately on any LVAD patient without a palpable pulse; first check perfusion (mentation, Doppler pressure, end-tidal CO2, device alarms), since absent pulses are normal."
+   ]
+  },
+  {
+   "system": "cutaneous",
+   "overview": "Most skin questions are pattern recognition with one management decision attached. The high-stakes rashes are those that kill: necrotizing soft tissue infection, Stevens-Johnson syndrome and toxic epidermal necrolysis, DRESS, staphylococcal scalded skin, meningococcemia and Rocky Mountain spotted fever. Learn to sort blistering diseases by the depth of the split, the Nikolsky sign and mucosal involvement, and know which rashes on the palms and soles matter. For routine infections, the questions test antibiotic choice (strep versus MRSA coverage) and when drainage alone is enough.",
+   "mustKnow": [
+    "Stevens-Johnson syndrome and toxic epidermal necrolysis are one spectrum: under 10% body surface detachment is SJS, 10-30% is overlap, over 30% is TEN. Expect painful dusky skin, a positive Nikolsky sign and mucosal erosions at 2 or more sites, usually 4-28 days after starting a drug.",
+    "Common SJS/TEN triggers: allopurinol, aromatic anticonvulsants (carbamazepine, phenytoin, lamotrigine), sulfonamide antibiotics, oxicam NSAIDs and nevirapine; Mycoplasma in children. Stop the drug, give burn-unit level care, and get ophthalmology involved early.",
+    "DRESS appears 2-8 weeks after starting a drug (anticonvulsants, allopurinol, sulfonamides, minocycline, vancomycin): fever, widespread rash, facial swelling, eosinophilia or atypical lymphocytes, lymphadenopathy and organ injury, most often hepatitis. Stop the drug and give systemic steroids.",
+    "Staphylococcal scalded skin syndrome affects young children (and adults with renal failure): toxin splits the superficial epidermis, causing tender red skin and flaccid blisters with a positive Nikolsky sign but no mucosal involvement. It heals without scarring. Give antistaphylococcal antibiotics, with clindamycin often added.",
+    "Erythema multiforme has fixed target lesions on the extremities, often palms, after HSV (most common) or Mycoplasma infection, with little or no mucosal disease. It is not on the SJS spectrum and usually resolves on its own.",
+    "Pemphigus vulgaris: flaccid, easily ruptured bullae, positive Nikolsky sign, and oral erosions in nearly all patients, often first. It is life-threatening. Bullous pemphigoid affects the elderly with tense, itchy bullae, a negative Nikolsky sign and usually no mucosal involvement.",
+    "Necrotizing soft tissue infection: pain out of proportion, rapid spread, tense edema beyond the redness, bullae, crepitus, anesthesia of the skin and systemic toxicity. Lab scores cannot exclude it. Surgical exploration is diagnostic and therapeutic; imaging must not delay the surgeon.",
+    "Empiric therapy for necrotizing infection: vancomycin plus piperacillin-tazobactam (or a carbapenem) plus clindamycin to suppress toxin production. Fournier gangrene is necrotizing infection of the perineum, usually in diabetics.",
+    "Nonpurulent cellulitis is mostly beta-hemolytic streptococcus; cephalexin is appropriate. Purulent infection or abscess raises MRSA concern. Drainage is the key treatment for an abscess; adding TMP-SMX or clindamycin modestly improves cure rates.",
+    "Erysipelas is a raised, sharply demarcated, bright red plaque, often on the face or leg, caused by streptococci. Impetigo has honey-colored crusts; limited disease gets topical mupirocin. Impetigo can lead to post-streptococcal glomerulonephritis but not rheumatic fever.",
+    "Rocky Mountain spotted fever: fever, headache and myalgia, then a rash that starts on the wrists and ankles, spreads centrally and involves the palms and soles, often becoming petechial. Give doxycycline at any age as soon as it is suspected; do not wait for the rash or serology.",
+    "Erythema migrans (expanding red patch of 5 cm or more after a tick bite in an endemic area) is diagnosed clinically and treated with doxycycline without serology, which is often negative early.",
+    "Meningococcemia: fever with petechiae progressing to purpura fulminans within hours. Give ceftriaxone immediately, use droplet precautions, and give prophylaxis to close contacts.",
+    "Herpes zoster: treat with an antiviral within 72 hours of rash onset. Vesicles on the tip of the nose (Hutchinson sign) predict eye involvement. Disseminated zoster or any zoster in a severely immunocompromised host needs IV acyclovir and airborne plus contact precautions.",
+    "Scabies: intensely itchy papules and burrows in finger webs, wrists, waist and genitals, worse at night. Treat with permethrin 5% from neck down (whole body in infants), repeat in 1 week, and treat all close contacts. Crusted scabies in the immunocompromised needs oral ivermectin plus topical therapy.",
+    "Tinea capitis needs oral therapy (griseofulvin or terbinafine); topical agents do not penetrate the hair shaft. Topical steroids on unrecognized tinea create tinea incognito.",
+    "Urticaria: individual wheals last under 24 hours; treat with second-generation antihistamines. Urticaria with airway symptoms, hypotension or GI symptoms after an exposure is anaphylaxis and needs IM epinephrine.",
+    "IgA vasculitis (Henoch-Schonlein purpura): palpable purpura on buttocks and legs with normal platelets, joint pain, colicky abdominal pain (watch for ileo-ileal intussusception) and kidney involvement. Check urinalysis and blood pressure, and arrange follow-up.",
+    "Erythema nodosum: tender red nodules on the shins. Causes include strep infection, sarcoidosis, inflammatory bowel disease, tuberculosis, fungal infection (coccidioidomycosis), pregnancy and estrogen.",
+    "Pityriasis rosea starts with a herald patch and then oval lesions along skin lines. Secondary syphilis mimics it, especially with palm and sole involvement, so check syphilis serology when in doubt.",
+    "Diabetic foot ulcer: if a probe reaches bone, assume osteomyelitis (MRI is the best imaging test). Calciphylaxis in dialysis patients causes very painful, net-like purpura that becomes necrotic and carries high mortality.",
+    "Toxicodendron (poison ivy) dermatitis: linear streaks of vesicles 1-2 days after exposure. Blister fluid does not spread it. Extensive or facial disease needs systemic steroids tapered over 2-3 weeks; a short burst causes rebound."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "ABCDE",
+     "meaning": [
+      "Asymmetry",
+      "Border irregularity",
+      "Color variation",
+      "Diameter over 6 mm",
+      "Evolving size, shape or color"
+     ],
+     "note": "Warning signs of melanoma. A lesion that looks different from the patient's other moles also deserves a referral."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Pemphigus is fragile and in the mouth; pemphigoid is tense and in the elderly",
+     "meaning": "Pemphigus vulgaris splits within the epidermis, so blisters are flaccid, rub off easily (Nikolsky positive) and the mouth is involved. Bullous pemphigoid splits below the epidermis, so blisters are tense, Nikolsky negative and the mouth is usually spared."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "Scalded skin peels the paint; TEN peels the plaster",
+     "meaning": "Staph scalded skin splits high in the epidermis, so the peeling is superficial, the mouth is spared and healing leaves no scar. TEN loses the full epidermis, involves mucosa and behaves like a major burn."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Fever, rash, tick country: doxycycline today, at any age",
+     "meaning": "Rocky Mountain spotted fever kills when treatment is delayed, and early disease may have no rash. Doxycycline is first line for suspected rickettsial infection in children too; short courses do not stain teeth."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Blistering and sloughing conditions",
+     "headers": [
+      "Condition",
+      "Who",
+      "Blister",
+      "Nikolsky",
+      "Mucosa",
+      "Key management"
+     ],
+     "rows": [
+      [
+       "SJS/TEN",
+       "Any age, days to weeks after a new drug",
+       "Dusky skin, sheets of detachment",
+       "Positive",
+       "Yes, 2 or more sites",
+       "Stop drug, burn unit, eye care"
+      ],
+      [
+       "Staph scalded skin",
+       "Young children, renal failure",
+       "Superficial, flaccid, peeling",
+       "Positive",
+       "No",
+       "Antistaphylococcal antibiotics, fluids"
+      ],
+      [
+       "Pemphigus vulgaris",
+       "Middle-aged adults",
+       "Flaccid, erosions",
+       "Positive",
+       "Yes, often first",
+       "Systemic steroids, rituximab"
+      ],
+      [
+       "Bullous pemphigoid",
+       "Elderly",
+       "Tense, itchy",
+       "Negative",
+       "Usually no",
+       "Topical or systemic steroids"
+      ],
+      [
+       "Erythema multiforme",
+       "Young adults, after HSV",
+       "Targets, occasional central blister",
+       "Negative",
+       "Minimal",
+       "Supportive, treat HSV"
+      ],
+      [
+       "DRESS",
+       "2-8 weeks after drug",
+       "Morbilliform, facial edema, rarely bullae",
+       "Negative",
+       "Uncommon",
+       "Stop drug, systemic steroids"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Rashes that involve the palms and soles",
+     "headers": [
+      "Cause",
+      "Clue",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Rocky Mountain spotted fever",
+       "Starts at wrists and ankles, spreads inward, tick exposure",
+       "Doxycycline"
+      ],
+      [
+       "Secondary syphilis",
+       "Copper-colored macules, condyloma lata, lymphadenopathy",
+       "Benzathine penicillin G"
+      ],
+      [
+       "Hand-foot-mouth disease",
+       "Oral vesicles plus palm and sole lesions in a young child",
+       "Supportive"
+      ],
+      [
+       "Erythema multiforme",
+       "Fixed target lesions after HSV",
+       "Supportive, antiviral if HSV recurs"
+      ],
+      [
+       "Endocarditis",
+       "Painless Janeway lesions, tender Osler nodes",
+       "Blood cultures, IV antibiotics"
+      ],
+      [
+       "Kawasaki disease",
+       "Swollen red hands and feet, later peeling, fever 5 days or more",
+       "IVIG and aspirin"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Suspected necrotizing soft tissue infection",
+     "steps": [
+      "Suspect it from pain out of proportion, rapid spread, bullae, crepitus, skin anesthesia or toxicity, even if the skin looks mild.",
+      "Resuscitate with fluids and vasopressors as needed; draw blood cultures.",
+      "Start vancomycin plus piperacillin-tazobactam (or a carbapenem) plus clindamycin.",
+      "Call the surgeon immediately; do not let a normal lab score or pending imaging delay exploration.",
+      "If the diagnosis is truly uncertain and the patient is stable, CT may show fascial gas or fluid, but a negative scan does not exclude disease.",
+      "Expect repeat debridement; consider IVIG for streptococcal toxic shock."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing to wait for imaging before calling a surgeon for suspected necrotizing fasciitis; surgery is both the test and the treatment.",
+    "Choosing to wait for serology before treating suspected Rocky Mountain spotted fever, or avoiding doxycycline in a child; serology is negative early and delay raises mortality.",
+    "Choosing steroids alone for a widespread rash with mucosal erosions after starting lamotrigine; the key step is stopping the drug and moving to a burn or intensive care unit.",
+    "Choosing MRSA coverage for every cellulitis; nonpurulent cellulitis is mostly streptococcal and a cephalosporin is usually enough.",
+    "Choosing a short steroid burst for severe poison ivy, because symptoms improve quickly; stopping early causes rebound, so taper over 2-3 weeks.",
+    "Choosing topical antifungal cream for tinea capitis; it needs oral therapy.",
+    "Choosing to treat a child with IgA vasculitis and abdominal pain as simple gastritis; ileo-ileal intussusception occurs and needs ultrasound."
+   ]
+  },
+  {
+   "system": "endocrine",
+   "overview": "This system blends hormone crises, glucose emergencies, electrolyte disorders and acid-base interpretation, and it is among the most numerical on the exam. Know the order of treatment for DKA, hyperkalemia, thyroid storm and adrenal crisis, because questions often ask what comes first. Practise reading blood gases with a fixed method (primary disorder, expected compensation, anion gap corrected for albumin, delta comparison, osmolar gap) so mixed disorders stop being tricky. Many crises share one rule: treat on suspicion and confirm later.",
+   "mustKnow": [
+    "DKA: hyperglycemia (or known diabetes), ketosis (beta-hydroxybutyrate around 3 mmol/L or more) and metabolic acidosis (pH under 7.3 or bicarbonate under 18). Give isotonic fluid first, then an insulin infusion at about 0.1 units/kg/h once potassium is at least 3.5 mEq/L. Add dextrose when glucose falls to about 250 mg/dL and keep insulin running until the anion gap closes.",
+    "Before stopping a DKA insulin infusion, give subcutaneous basal insulin and overlap by 1-2 hours to prevent rebound ketoacidosis. Bicarbonate is reserved for pH below about 7.0.",
+    "Euglycemic DKA: ketoacidosis with glucose under 250 mg/dL, classically with SGLT2 inhibitors, pregnancy, starvation or alcohol. The anion gap and ketones make the diagnosis; dextrose must be started with insulin from the beginning.",
+    "Hyperosmolar hyperglycemic state: glucose usually above 600 mg/dL, effective osmolality above about 300-320 mOsm/kg, little ketosis, profound dehydration and altered mentation, usually in older adults. Fluid is the main treatment; insulin comes later and at lower doses.",
+    "Pediatric DKA: no insulin bolus. Headache, bradycardia, hypertension or declining mentation suggests cerebral edema; give mannitol or hypertonic saline without waiting for imaging.",
+    "Hypoglycemia from a sulfonylurea: give dextrose, then octreotide to stop recurrent insulin release, and observe for a prolonged period because the effect lasts many hours. Glucagon IM or intranasal works when there is no IV, but not in depleted glycogen states such as alcohol use or starvation.",
+    "Hyperkalemia ECG progression: peaked T waves, then PR prolongation and loss of P waves, then QRS widening and a sine-wave pattern. ECG changes do not track the level reliably.",
+    "Hyperkalemia treatment: IV calcium to stabilize the heart membrane; insulin with dextrose and high-dose nebulized albuterol to shift potassium into cells; then remove it with binders, loop diuretics or dialysis. Bicarbonate helps mainly when metabolic acidosis is present. Watch for hypoglycemia after insulin, especially in renal failure.",
+    "Refractory hypokalemia usually means low magnesium; replace both. Hypokalemia flattens T waves and produces U waves.",
+    "Severe symptomatic hyponatremia (seizure, coma): give a 100-150 mL bolus of 3% saline over about 10 minutes, repeated up to 2-3 times, to raise sodium 4-6 mEq/L. Limit the total rise to about 8 mEq/L per 24 hours in high-risk patients (alcohol use, malnutrition, liver disease, hypokalemia) to avoid osmotic demyelination.",
+    "Hypercalcemia is mostly from malignancy (PTH-related peptide, bone metastases) or primary hyperparathyroidism. Symptoms: stones, bone pain, abdominal pain, confusion, polyuria; short QT on ECG. Treat with isotonic saline first, then calcitonin for fast action and a bisphosphonate (or denosumab in renal failure) for a lasting effect; dialysis for severe cases.",
+    "Hypocalcemia: perioral numbness, carpopedal spasm (Trousseau sign), Chvostek sign, seizures and a long QT. Give IV calcium (gluconate peripherally, chloride centrally) and correct magnesium. Classic settings are after thyroid or parathyroid surgery, pancreatitis, tumor lysis and massive transfusion.",
+    "Adrenal crisis: shock that does not respond to fluids or pressors, often with hyponatremia, hyperkalemia (in primary disease), hypoglycemia, vomiting and abdominal pain. Give hydrocortisone 100 mg IV (about 50-100 mg/m2 in children) immediately. A random cortisol may be drawn, but never wait for it.",
+    "Patients on chronic steroids (roughly more than 20 mg prednisone daily for more than 3 weeks) may have suppressed adrenals and need stress-dose steroids for serious illness, trauma or surgery.",
+    "Thyroid storm: fever, tachycardia or atrial fibrillation out of proportion, agitation or delirium, vomiting and diarrhea, often after infection, surgery or iodine load. Order: beta-blocker (propranolol), then a thionamide (PTU or methimazole), then iodine at least 1 hour after the thionamide, plus hydrocortisone and treatment of the trigger. Cool with acetaminophen, not aspirin.",
+    "Myxedema coma: hypothermia, depressed consciousness, bradycardia, hypoventilation, hyponatremia and hypoglycemia, often in an older woman in winter after infection or sedatives. Give IV levothyroxine plus stress-dose hydrocortisone, support breathing and rewarm passively.",
+    "Pheochromocytoma crisis: paroxysmal headache, sweating, palpitations and severe hypertension. Use alpha-blockade first (phentolamine IV); a beta-blocker alone can leave alpha effects unopposed and worsen hypertension.",
+    "Pituitary apoplexy: sudden severe headache, visual loss (often bitemporal), ophthalmoplegia and hypotension, typically in a patient with an existing adenoma. Give hydrocortisone, get MRI and involve neurosurgery. Sheehan syndrome is pituitary infarction after postpartum hemorrhage.",
+    "Wernicke encephalopathy: confusion, ataxia and eye movement abnormalities, though all three appear in only a minority. Give high-dose IV thiamine to anyone at risk (alcohol use, malnutrition, hyperemesis, bariatric surgery).",
+    "Anion gap = Na - (Cl + HCO3), normally about 8-12 depending on the lab. Add about 2.5 to the gap for every 1 g/dL that albumin is below 4. Expected PCO2 in metabolic acidosis = 1.5 x HCO3 + 8 (plus or minus 2).",
+    "Respiratory disorders: in acute respiratory acidosis HCO3 rises about 1 per 10 mmHg rise in PCO2 (chronic: about 3.5-4). In acute respiratory alkalosis HCO3 falls about 2 per 10 mmHg drop (chronic: about 4-5). In metabolic alkalosis, PCO2 rises about 0.7 per 1 mEq/L rise in HCO3.",
+    "Osmolar gap = measured osmolality - (2 x Na + glucose/18 + BUN/2.8), plus ethanol/3.7 if present. A gap above about 10 suggests toxic alcohols early; late in poisoning, the osmolar gap falls as the anion gap rises.",
+    "Metabolic alkalosis: urine chloride under about 20 mEq/L means saline-responsive (vomiting, gastric suction, previous diuretic use); urine chloride above 20 means saline-resistant (mineralocorticoid excess, current diuretics, Bartter or Gitelman syndrome, severe hypokalemia).",
+    "Non-anion gap metabolic acidosis: diarrhea, renal tubular acidosis, large-volume saline, ureteral diversion and carbonic anhydrase inhibitors. A negative urine anion gap points to GI bicarbonate loss; a positive one points to renal tubular acidosis."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "GOLD MARK",
+     "meaning": [
+      "Glycols (ethylene and propylene)",
+      "Oxoproline (chronic acetaminophen use)",
+      "L-lactate",
+      "D-lactate",
+      "Methanol",
+      "Aspirin",
+      "Renal failure",
+      "Ketoacidosis (diabetic, alcoholic, starvation)"
+     ],
+     "note": "Causes of an elevated anion gap metabolic acidosis."
+    },
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "Stones, bones, groans, thrones and psychiatric overtones",
+     "meaning": "The symptoms of hypercalcemia: kidney stones, bone pain, abdominal pain with constipation and nausea, polyuria (time on the toilet), and confusion, depression or fatigue."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Hyperkalemia: shield, shift, then shed",
+     "meaning": "Shield the heart first with IV calcium, which works in minutes but lowers no potassium. Shift potassium into cells with insulin plus dextrose and albuterol. Shed it from the body with binders, loop diuretics or dialysis, which is the only definitive step."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "In thyroid storm, block the factory before you deliver the iodine",
+     "meaning": "Give the thionamide (PTU or methimazole) at least an hour before iodine. Iodine given first becomes raw material for more hormone. A beta-blocker controls the adrenergic symptoms meanwhile."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "DKA versus hyperosmolar hyperglycemic state",
+     "headers": [
+      "Feature",
+      "DKA",
+      "HHS"
+     ],
+     "rows": [
+      [
+       "Typical patient",
+       "Type 1, younger, any age",
+       "Type 2, older"
+      ],
+      [
+       "Onset",
+       "Hours to a day",
+       "Days to weeks"
+      ],
+      [
+       "Glucose",
+       "Usually above 250 mg/dL (can be normal)",
+       "Usually above 600 mg/dL"
+      ],
+      [
+       "pH and bicarbonate",
+       "pH under 7.3, HCO3 under 18",
+       "pH above 7.3, HCO3 above 15"
+      ],
+      [
+       "Ketones",
+       "Moderate to high",
+       "Small or absent"
+      ],
+      [
+       "Osmolality",
+       "Variable",
+       "Effective osmolality above about 300-320"
+      ],
+      [
+       "Mental status",
+       "Often alert",
+       "Often obtunded"
+      ],
+      [
+       "Main danger",
+       "Hypokalemia during treatment, cerebral edema in children",
+       "Profound dehydration, thrombosis, high mortality"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Expected compensation in simple acid-base disorders",
+     "headers": [
+      "Primary disorder",
+      "Expected change",
+      "If outside the range"
+     ],
+     "rows": [
+      [
+       "Metabolic acidosis",
+       "PCO2 = 1.5 x HCO3 + 8 (plus or minus 2)",
+       "Higher PCO2: added respiratory acidosis; lower: added respiratory alkalosis"
+      ],
+      [
+       "Metabolic alkalosis",
+       "PCO2 rises about 0.7 per 1 mEq/L rise in HCO3",
+       "Mismatch means a second respiratory process"
+      ],
+      [
+       "Acute respiratory acidosis",
+       "HCO3 rises about 1 per 10 mmHg PCO2",
+       "Higher HCO3: chronic or added metabolic alkalosis"
+      ],
+      [
+       "Chronic respiratory acidosis",
+       "HCO3 rises about 3.5-4 per 10 mmHg PCO2",
+       "Lower HCO3: added metabolic acidosis"
+      ],
+      [
+       "Acute respiratory alkalosis",
+       "HCO3 falls about 2 per 10 mmHg PCO2",
+       "Lower HCO3: added metabolic acidosis"
+      ],
+      [
+       "Chronic respiratory alkalosis",
+       "HCO3 falls about 4-5 per 10 mmHg PCO2",
+       "Mismatch means a second metabolic process"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Adult DKA management",
+     "steps": [
+      "Confirm the diagnosis and look for the trigger: infection, missed insulin, MI, pregnancy, SGLT2 inhibitor.",
+      "Give isotonic crystalloid, about 1-1.5 L in the first hour if no heart failure, then adjust to volume status and corrected sodium.",
+      "Check potassium: below 3.5 mEq/L, replace it and hold insulin; 3.5-5 mEq/L, add potassium to fluids; above 5, start insulin and recheck.",
+      "Start regular insulin at about 0.1 units/kg/h IV (bolus optional in adults, never in children).",
+      "When glucose reaches about 250 mg/dL, add dextrose and continue insulin until the anion gap closes and ketosis clears.",
+      "Give subcutaneous basal insulin and overlap 1-2 hours before stopping the drip; give bicarbonate only for pH below about 7.0."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing to start insulin in DKA when potassium is 3.0 mEq/L, because hyperglycemia seems most urgent; insulin will drive potassium lower and can cause dysrhythmia, so replace potassium first.",
+    "Choosing to stop the insulin drip when glucose normalizes; the endpoint is closure of the anion gap, so add dextrose and continue insulin.",
+    "Choosing a beta-blocker alone for suspected pheochromocytoma crisis; unopposed alpha stimulation can worsen hypertension, so give an alpha-blocker first.",
+    "Choosing to wait for cortisol results before giving steroids to a hypotensive patient with suspected adrenal crisis; give hydrocortisone immediately.",
+    "Choosing to give iodine before the thionamide in thyroid storm; it fuels new hormone synthesis.",
+    "Choosing to correct chronic hyponatremia quickly in a malnourished alcohol user who is only mildly symptomatic; slow correction prevents osmotic demyelination.",
+    "Choosing to call a pH 7.19 with HCO3 14 and PCO2 38 a simple metabolic acidosis; expected PCO2 is about 29, so there is a concurrent respiratory acidosis.",
+    "Choosing to rule out DKA in a patient on an SGLT2 inhibitor because glucose is 180 mg/dL; check ketones and the anion gap for euglycemic DKA."
+   ]
+  },
+  {
+   "system": "environmental",
+   "overview": "Environmental emergencies follow physics and biology that the exam can test precisely: core temperatures that define each stage of hypothermia, the cooling method that saves heat stroke patients, altitude thresholds and the drugs for each altitude illness, the timing that separates arterial gas embolism from decompression sickness, and envenomations that need antivenom versus supportive care. Many questions hinge on one counterintuitive point: resuscitate the apparently dead lightning victim first, keep cold arrest victims going until warm, cool before you transport, and never cut, suck or ice a snakebite.",
+   "mustKnow": [
+    "Heat stroke is a core temperature above about 40 C with central nervous system dysfunction. Cool first, transport second: cold-water immersion cools fastest and is the treatment of choice for exertional heat stroke. Stop active cooling at about 38.5-39 C to avoid overshoot. Antipyretics do not work and dantrolene has no role.",
+    "Heat exhaustion has normal mental status and only mildly raised temperature; treat with rest, cooling and fluids. Any confusion moves the patient into the heat stroke category.",
+    "Hypothermia stages: mild 32-35 C (shivering, tachycardia), moderate 28-32 C (shivering stops, confusion, bradycardia, Osborn J waves), severe below 28 C (coma, ventricular fibrillation risk). Below about 24 C arrest is likely.",
+    "Rewarming: passive external for mild, active external (forced warm air, warm IV fluids) for moderate, active internal or extracorporeal rewarming (ECMO or bypass) for severe hypothermia with instability or arrest. Handle the patient gently; rough movement can trigger VF.",
+    "Hypothermic cardiac arrest: continue resuscitation until the core is rewarmed, since full neurologic recovery after long arrest is possible. Very high potassium on arrival (above about 10-12 mmol/L) suggests asphyxia or death before cooling and supports stopping efforts.",
+    "Frostbite: rewarm in circulating water at 37-39 C for about 15-30 minutes, only once there is no risk of refreezing. Do not rub the tissue. For severe deep frostbite, thrombolysis within about 24 hours or IV iloprost can reduce amputation. Delay surgical debridement for weeks until demarcation.",
+    "Drowning injures by hypoxia. Prioritize rescue breaths and ventilation over compressions. Spinal immobilization only with a suggestive mechanism (diving, high-impact) or signs of injury. Fresh versus salt water does not change management. A patient who stays well for about 4-6 hours can usually go home.",
+    "Lightning: cardiac and respiratory arrest are the killers. Use reverse triage at a mass casualty scene: treat those who appear dead first, since they may respond to ventilation and CPR. Fern-like Lichtenberg figures are diagnostic; transient limb paralysis, ruptured eardrums and later cataracts are common.",
+    "Electrical injury: skin burns underestimate deep tissue damage in high-voltage (1,000 V or more) injury; watch for rhabdomyolysis, compartment syndrome and dysrhythmia. An asymptomatic patient after a low-voltage household shock with a normal ECG can be discharged. AC current causes tetany that prevents letting go.",
+    "A child who bites an electrical cord gets a burn at the corner of the mouth; the labial artery can bleed suddenly 1-2 weeks later when the eschar separates.",
+    "Acute mountain sickness: headache plus nausea, fatigue or dizziness after ascent above about 2,500 m. Stop ascent, give analgesia and antiemetic, and descend if it worsens. Acetazolamide prevents and treats it; dexamethasone is an alternative.",
+    "High-altitude cerebral edema: ataxia and altered mentation, usually after AMS. Descend immediately, give oxygen and dexamethasone; portable hyperbaric chamber if descent is impossible.",
+    "High-altitude pulmonary edema: exertional dyspnea progressing to dyspnea at rest, cough and frothy sputum, often on the second night. Descend and give oxygen; nifedipine (or a PDE-5 inhibitor) lowers pulmonary pressure. It is the most common cause of death from altitude illness.",
+    "Arterial gas embolism from pulmonary barotrauma appears within minutes of surfacing with stroke-like signs, confusion or arrest. Decompression sickness appears minutes to hours later with joint pain (type I) or spinal cord, inner ear or lung involvement (type II). Both need 100% oxygen and hyperbaric oxygen therapy.",
+    "North American pit vipers (rattlesnakes, copperheads, cottonmouths) cause local swelling, coagulopathy and thrombocytopenia. Give antivenom for progressive swelling, abnormal coagulation tests or systemic signs. The coagulopathy rarely responds to plasma or platelets. Mark swelling edges and check labs serially.",
+    "Snakebite first aid: immobilize the limb, remove rings, and transport. No tourniquets, incision, suction, ice or electric shock. Coral snake venom is neurotoxic with delayed onset; give antivenom early for a confirmed bite rather than waiting for paralysis.",
+    "Black widow bites cause painful muscle cramping and abdominal rigidity that mimic an acute abdomen; treat with opioids and benzodiazepines, and antivenom for severe cases. Brown recluse bites cause a slowly necrotic ulcer and, rarely, hemolysis in children; treat with wound care.",
+    "Bark scorpion stings (southwestern US) cause roving eye movements, hypersalivation and agitation in young children; scorpion antivenom reverses severe toxicity. Hymenoptera stings matter most for anaphylaxis (IM epinephrine); hundreds of stings can cause hemolysis and rhabdomyolysis.",
+    "Mammal bites: give amoxicillin-clavulanate prophylaxis for cat bites, hand wounds, deep punctures, and immunocompromised or asplenic patients. A clenched-fist injury over the knuckle needs exploration and is never closed. Capnocytophaga from dog bites causes sepsis in asplenic patients.",
+    "Rabies prophylaxis: clean the wound thoroughly, give rabies immune globulin infiltrated into the wound and vaccine on days 0, 3, 7 and 14 to an unvaccinated healthy person (add day 28 if immunocompromised). Any bat contact that cannot exclude a bite counts. A healthy dog, cat or ferret that bit someone can be observed for 10 days.",
+    "Marine injuries: stingray and other venomous spine stings get hot water immersion (as hot as tolerated without burning, often 30-90 minutes) and radiographs for retained spine. Vibrio vulnificus from seawater or raw oysters causes fulminant sepsis with bullae in patients with liver disease; give doxycycline plus a third-generation cephalosporin.",
+    "Radiation emergencies: treat life threats first, because a contaminated patient is not a danger to staff using standard precautions. Removing clothing removes most external contamination. A falling lymphocyte count over 24-48 hours and early vomiting predict a high dose. Potassium iodide protects the thyroid from radioactive iodine only; Prussian blue binds cesium and thallium."
+   ],
+   "mnemonics": [
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "Nobody is dead until warm and dead",
+     "meaning": "Cold protects the brain, so prolonged resuscitation of a hypothermic arrest patient can end in full recovery. Keep going until the core temperature is near normal, unless injuries or findings such as very high potassium show that survival is impossible."
+    },
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "Red touches yellow, kills a fellow; red touches black, venom lack",
+     "meaning": "A band pattern used to tell North American coral snakes (red bands next to yellow) from harmless mimics. It does not apply outside North America, and a bite from a suspected coral snake should be treated as real."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Gas embolism strikes on the surface; the bends wait their turn",
+     "meaning": "Arterial gas embolism comes from lung overpressure and appears within minutes of surfacing, often with stroke signs. Decompression sickness comes from nitrogen bubbling out of tissues and appears over minutes to hours. Both need oxygen and recompression."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "At altitude, the brain gets a steroid and the lungs get nifedipine; both get descent",
+     "meaning": "Dexamethasone treats cerebral edema and acute mountain sickness; nifedipine lowers pulmonary pressure in high-altitude pulmonary edema. Oxygen and descent are the best treatment for both."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Hypothermia by stage",
+     "headers": [
+      "Stage",
+      "Core temperature",
+      "Findings",
+      "Rewarming"
+     ],
+     "rows": [
+      [
+       "Mild",
+       "32-35 C",
+       "Shivering, tachycardia, confusion",
+       "Passive external: dry, insulate, warm room"
+      ],
+      [
+       "Moderate",
+       "28-32 C",
+       "Shivering stops, bradycardia, J waves, atrial fibrillation",
+       "Active external: forced warm air, warm IV fluids"
+      ],
+      [
+       "Severe",
+       "Below 28 C",
+       "Coma, fixed pupils, VF risk",
+       "Active internal or extracorporeal rewarming"
+      ],
+      [
+       "Arrest",
+       "Usually below 24 C",
+       "No pulse",
+       "CPR plus ECMO or bypass where available"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Altitude illness",
+     "headers": [
+      "Illness",
+      "Key features",
+      "Prevention",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Acute mountain sickness",
+       "Headache plus nausea, fatigue or dizziness, normal mental status",
+       "Slow ascent, acetazolamide",
+       "Stop ascent, analgesics, acetazolamide or dexamethasone, descend if worse"
+      ],
+      [
+       "High-altitude cerebral edema",
+       "Ataxia, confusion, coma",
+       "Same as AMS",
+       "Descend, oxygen, dexamethasone, hyperbaric bag"
+      ],
+      [
+       "High-altitude pulmonary edema",
+       "Dyspnea at rest, cough, crackles, cyanosis",
+       "Slow ascent, nifedipine in prior sufferers",
+       "Descend, oxygen, nifedipine or PDE-5 inhibitor"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Bites and stings",
+     "headers": [
+      "Creature",
+      "Main toxicity",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Pit viper",
+       "Local tissue injury, coagulopathy, low platelets",
+       "Antivenom for progression or abnormal labs"
+      ],
+      [
+       "Coral snake",
+       "Delayed neurotoxicity, respiratory paralysis",
+       "Early antivenom, airway support"
+      ],
+      [
+       "Black widow",
+       "Painful cramps, abdominal rigidity, hypertension",
+       "Opioids, benzodiazepines, antivenom if severe"
+      ],
+      [
+       "Brown recluse",
+       "Necrotic ulcer, rare hemolysis",
+       "Wound care, monitor in children"
+      ],
+      [
+       "Bark scorpion",
+       "Neuromuscular hyperactivity, roving eyes",
+       "Supportive, antivenom if severe"
+      ],
+      [
+       "Cat",
+       "Pasteurella infection, deep punctures",
+       "Amoxicillin-clavulanate"
+      ],
+      [
+       "Bat",
+       "Rabies even without a visible bite",
+       "Immune globulin plus vaccine"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing to transport a heat stroke patient before cooling, because the hospital has more resources; cooling on site within the first 30 minutes saves lives and should come first.",
+    "Choosing to stop resuscitation of a hypothermic arrest patient after 20 minutes; continue until rewarmed unless potassium or injuries indicate survival is impossible.",
+    "Choosing to triage the conscious burned victims first after a lightning strike; the apparently dead may recover with prompt ventilation and CPR.",
+    "Choosing to give plasma and platelets to correct the coagulopathy of a rattlesnake bite; antivenom is the treatment, and blood products rarely help unless there is active major bleeding.",
+    "Choosing dexamethasone as the main treatment for high-altitude pulmonary edema; descent and oxygen are key, with nifedipine as adjunct.",
+    "Choosing not to give rabies prophylaxis after a bat was found in the bedroom of a sleeping child because no bite is visible; bat bites can be unnoticed.",
+    "Choosing to suture a clenched-fist injury over a knuckle; these need exploration, irrigation and antibiotics, and are left open."
+   ]
+  },
+  {
+   "system": "heent",
+   "overview": "Head, ear, eye, nose and throat questions mostly test recognition of a few sight-threatening and airway-threatening diagnoses among many benign ones. For the eye, know how to separate the painful red eye causes and what to do first for a chemical burn, a ruptured globe and an orbital compartment syndrome. For the throat and neck, know the deep space infections, who needs the operating room for the airway, and how to stop bleeding after tonsillectomy or tracheostomy. Dental trauma and epistaxis are reliable sources of easy points when the steps are memorized.",
+   "mustKnow": [
+    "Chemical eye exposure: irrigate immediately and copiously before history, exam or acuity; continue until the pH is 7.0-7.5 and recheck after a pause. Alkali burns penetrate deeper (liquefactive necrosis) and are worse than acid burns.",
+    "Central retinal artery occlusion: sudden painless monocular vision loss, relative afferent pupillary defect, pale retina with a cherry-red spot. Treat it as a stroke: urgent stroke-center evaluation, since thrombolysis is used in some centers within a narrow time window, and look for carotid disease, atrial fibrillation and giant cell arteritis.",
+    "Central retinal vein occlusion shows a blood-and-thunder fundus with widespread hemorrhages. Retinal detachment causes flashes, floaters and a curtain over vision; bedside ultrasound helps and urgent ophthalmology is needed, most urgently while the macula is still attached.",
+    "Acute angle-closure glaucoma: painful red eye, halos, blurred vision, a fixed mid-dilated pupil, hazy cornea, very high intraocular pressure (often above 40 mmHg), headache and vomiting. Give topical timolol, an alpha-agonist and a steroid, systemic acetazolamide, and mannitol if severe; pilocarpine once pressure starts to fall. Laser iridotomy is definitive.",
+    "Ruptured globe: teardrop pupil, positive Seidel test, 360-degree subconjunctival hemorrhage, shallow anterior chamber or extruding contents. Do not measure pressure or press on the eye. Place a rigid shield, give antiemetics, IV antibiotics and tetanus, obtain CT of the orbits, and call ophthalmology.",
+    "Orbital compartment syndrome from retrobulbar hemorrhage: proptosis, tense eyelids, decreased vision, afferent pupillary defect and very high pressure. Perform lateral canthotomy and cantholysis at the bedside promptly; do not wait for CT.",
+    "Hyphema: elevate the head, shield the eye, control pressure and avoid NSAIDs and antiplatelet drugs. Check sickle cell status: patients with sickle disease or trait are at higher risk of pressure spikes, and carbonic anhydrase inhibitors should be avoided.",
+    "Corneal abrasion: fluorescein shows the defect. Contact lens wearers need an antipseudomonal topical antibiotic (fluoroquinolone) and no patching. Topical anesthetics are traditionally not prescribed for home use. Vertical linear abrasions suggest a foreign body under the upper lid.",
+    "Herpes simplex keratitis shows branching dendrites on fluorescein; treat with topical or oral antivirals and never with topical steroids alone. Zoster with a lesion on the tip of the nose suggests eye involvement and needs slit-lamp examination.",
+    "Orbital cellulitis (pain with eye movement, ophthalmoplegia, proptosis, vision loss) needs CT and IV antibiotics; it usually spreads from ethmoid sinusitis. Preseptal cellulitis has lid swelling without these signs and is treated with oral antibiotics.",
+    "Optic neuritis: young adult, pain with eye movement, decreased acuity and color saturation, afferent pupillary defect. Get MRI because of the link with multiple sclerosis; IV methylprednisolone speeds recovery.",
+    "Giant cell arteritis in a patient over 50 with new headache, jaw claudication, scalp tenderness or visual symptoms: check ESR and CRP and start high-dose steroids immediately; biopsy can follow within days.",
+    "Epistaxis: about 90% is anterior from Kiesselbach plexus. Firm pressure on the soft nose for 10-15 minutes, a topical vasoconstrictor, then cautery of one side of the septum or packing; topical tranexamic acid helps. Posterior bleeding needs a posterior pack or balloon, admission and ENT or interventional radiology.",
+    "Necrotizing (malignant) otitis externa: older diabetic or immunocompromised patient, severe ear pain, granulation tissue in the canal, possible facial nerve palsy. Usually Pseudomonas; get CT or MRI and give IV antipseudomonal antibiotics.",
+    "Mastoiditis: tender swelling behind the ear with the auricle pushed outward, after otitis media. Get CT and give IV antibiotics; surgery for abscess or complications.",
+    "Sudden sensorineural hearing loss: the Weber test lateralizes to the good ear. Arrange urgent audiology and ENT; oral or intratympanic steroids work best when started early.",
+    "Peritonsillar abscess: sore throat, trismus, muffled voice and a deviated uvula. Diagnose with intraoral ultrasound or CT and treat with needle aspiration or incision and drainage plus antibiotics, keeping the needle shallow and medial to avoid the carotid artery.",
+    "Retropharyngeal abscess: usually under age 5, with fever, drooling, neck stiffness or pain with neck extension. Lateral neck film shows prevertebral swelling (more than about 7 mm at C2); CT confirms. Needs IV antibiotics and often drainage.",
+    "Epiglottitis is now more common in adults than children because of Hib vaccination. Sore throat out of proportion to the exam, drooling, muffled voice and tripod posture; lateral film shows a thumb sign. Keep the patient calm and secure the airway in a controlled setting with a surgical backup.",
+    "Ludwig angina: bilateral submandibular cellulitis with a raised, firm floor of mouth, usually from a lower molar infection. The airway can close quickly; give IV ampicillin-sulbactam (or similar), plan an awake airway with surgical backup.",
+    "Post-tonsillectomy bleeding peaks at 5-10 days when the scab separates. Sit the patient up, apply direct pressure or a vasoconstrictor-soaked gauze, consider nebulized or topical tranexamic acid, and call ENT. Massive bleeding needs airway control.",
+    "Tracheostomy problems: a tube dislodged within about the first week has an immature tract, so intubate from above rather than force a new tube. Bleeding 3 days to 6 weeks after placement may be a tracheoinnominate fistula: overinflate the cuff and apply finger pressure through the stoma against the sternum while calling surgery.",
+    "Avulsed permanent tooth: hold it by the crown, rinse without scrubbing and reimplant immediately; if impossible, transport in balanced salt solution or cold milk. Never reimplant a primary tooth. A pink or bleeding spot on a fractured tooth means pulp exposure and needs urgent dental care.",
+    "Strep pharyngitis: use clinical scores to decide who to test; treat confirmed cases with penicillin or amoxicillin, which prevents rheumatic fever even when started up to about 9 days after symptom onset."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "INFARCT",
+     "meaning": [
+      "Impulse test",
+      "Normal (no corrective saccade)",
+      "Fast phase",
+      "Alternating with gaze direction",
+      "Refixation",
+      "Cover",
+      "Test (skew deviation)"
+     ],
+     "note": "Central HINTS findings in continuous vertigo with nystagmus: a normal head impulse, direction-changing nystagmus or skew suggests stroke."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Chemical in the eye: water before words",
+     "meaning": "Irrigation starts the moment a chemical eye injury is suspected, before visual acuity, history or slit-lamp examination. Check pH after a pause and continue until it stays neutral."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Preseptal swells the lid; orbital moves the eye",
+     "meaning": "Preseptal cellulitis is in front of the orbital septum: red, swollen lids, but normal eye movement, vision and position. Orbital cellulitis causes pain with eye movement, limited movement, proptosis or visual loss and needs CT and IV antibiotics."
+    },
+    {
+     "type": "image",
+     "source": "original",
+     "text": "A knocked-out adult tooth is a fish out of water",
+     "meaning": "The root cells survive only briefly dry. Put the tooth back in its socket at once, or into a supportive liquid such as balanced salt solution or milk. Do not scrub the root, and do not reimplant baby teeth."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "The painful or red eye",
+     "headers": [
+      "Diagnosis",
+      "Pain",
+      "Vision",
+      "Pupil",
+      "Key finding",
+      "First step"
+     ],
+     "rows": [
+      [
+       "Conjunctivitis",
+       "Gritty, mild",
+       "Normal",
+       "Normal",
+       "Discharge, diffuse redness",
+       "Supportive or topical antibiotics"
+      ],
+      [
+       "Corneal abrasion",
+       "Moderate, foreign body feeling",
+       "Normal or slightly reduced",
+       "Normal",
+       "Fluorescein uptake",
+       "Topical antibiotic; antipseudomonal if contact lens"
+      ],
+      [
+       "Iritis",
+       "Deep ache, photophobia",
+       "Reduced",
+       "Small",
+       "Ciliary flush, cells and flare",
+       "Ophthalmology, cycloplegic, topical steroid"
+      ],
+      [
+       "Acute angle closure",
+       "Severe, headache, vomiting",
+       "Reduced, halos",
+       "Fixed mid-dilated",
+       "Pressure above 40, hazy cornea",
+       "Pressure-lowering drops, acetazolamide"
+      ],
+      [
+       "HSV keratitis",
+       "Moderate",
+       "Variable",
+       "Normal",
+       "Dendrites",
+       "Antivirals, no steroids"
+      ],
+      [
+       "Endophthalmitis",
+       "Severe after surgery or trauma",
+       "Markedly reduced",
+       "Variable",
+       "Hypopyon, vitreous haze",
+       "Emergent ophthalmology, intravitreal antibiotics"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Deep neck and airway infections",
+     "headers": [
+      "Condition",
+      "Typical patient",
+      "Clues",
+      "Imaging",
+      "Management"
+     ],
+     "rows": [
+      [
+       "Peritonsillar abscess",
+       "Teens and young adults",
+       "Trismus, hot-potato voice, uvular deviation",
+       "Intraoral ultrasound or CT",
+       "Aspiration or drainage, antibiotics"
+      ],
+      [
+       "Retropharyngeal abscess",
+       "Children under 5",
+       "Fever, neck stiffness, pain on extension",
+       "Lateral neck film, CT",
+       "IV antibiotics, often drainage"
+      ],
+      [
+       "Epiglottitis",
+       "Adults more than children",
+       "Drooling, tripod posture, pain out of proportion",
+       "Thumb sign; do not delay airway for imaging",
+       "Controlled airway, ceftriaxone plus vancomycin"
+      ],
+      [
+       "Bacterial tracheitis",
+       "Young children",
+       "Croup-like illness that looks toxic and fails racemic epinephrine",
+       "Ragged tracheal wall",
+       "Airway, IV antibiotics covering S. aureus"
+      ],
+      [
+       "Ludwig angina",
+       "Adults with dental infection",
+       "Raised floor of mouth, woody neck",
+       "CT if airway allows",
+       "Airway, IV antibiotics, surgery"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Epistaxis",
+     "steps": [
+      "Assess airway and hemodynamics; sit the patient up and lean forward; check anticoagulant use.",
+      "Clear clots and apply firm pressure to the soft nose for 10-15 minutes, with a topical vasoconstrictor.",
+      "Find the source; cauterize a visible anterior point with silver nitrate on one side of the septum only.",
+      "If bleeding continues, apply topical tranexamic acid or place an anterior pack or balloon.",
+      "Persistent bleeding despite an anterior pack suggests a posterior source: posterior pack or double balloon, admission and monitoring.",
+      "Failure of packing: ENT for arterial ligation or interventional radiology for embolization."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing to check visual acuity or pH before irrigating a chemical eye injury; irrigation comes first.",
+    "Choosing to measure intraocular pressure in a suspected open globe; pressure on the eye can extrude contents.",
+    "Choosing to wait for CT before lateral canthotomy in a patient with proptosis, vision loss and a tense orbit after trauma; this is a bedside, time-critical procedure.",
+    "Choosing topical steroids for a red eye with dendritic staining; steroids worsen HSV keratitis.",
+    "Choosing to lay a child with suspected epiglottitis flat for a throat exam or IV placement; agitation and position change can cause complete obstruction.",
+    "Choosing to reimplant an avulsed primary tooth; it can damage the developing permanent tooth.",
+    "Choosing to blindly replace a dislodged tracheostomy tube placed 3 days ago; a fresh tract can create a false passage, so oral intubation is safer.",
+    "Choosing to delay steroids in suspected giant cell arteritis until a temporal artery biopsy is done; vision loss can occur in the meantime."
+   ]
+  },
+  {
+   "system": "hematologic",
+   "overview": "This category covers bleeding and clotting, transfusion, red and white cell disorders, and oncologic emergencies. The exam tests reversal agents for every anticoagulant, how to tell the types of transfusion reaction apart, the microangiopathic syndromes (TTP, HUS, HIT, DIC) and why platelet transfusion helps some and harms others, the many faces of sickle cell crisis, and the oncology emergencies that arrive in the ED first: febrile neutropenia, tumor lysis, hyperviscosity, cord compression and superior vena cava syndrome. Newer cancer therapies (checkpoint inhibitors and CAR-T cells) now appear regularly.",
+   "mustKnow": [
+    "Acute hemolytic transfusion reaction (usually ABO mismatch from a clerical error): fever, chills, flank pain, hypotension, red urine and DIC within minutes. Stop the transfusion, give fluids to keep urine output up, and send the bag and samples to the blood bank.",
+    "Febrile nonhemolytic reactions are the most common. TRALI causes hypoxemia and noncardiogenic pulmonary edema within 6 hours, often with fever and hypotension; give supportive care. TACO causes hypertension and cardiogenic edema with high BNP; give diuretics. Anaphylaxis can occur with IgA deficiency.",
+    "Massive transfusion: give plasma, platelets and red cells in roughly a 1:1:1 ratio, replace calcium, keep the patient warm, and give tranexamic acid within 3 hours of injury in trauma.",
+    "Warfarin with major bleeding: 4-factor prothrombin complex concentrate plus vitamin K 10 mg IV; plasma only if PCC is unavailable. With a high INR and no bleeding, hold warfarin; give oral vitamin K if the INR is above 10.",
+    "Direct oral anticoagulants with major bleeding: idarucizumab reverses dabigatran (dialysis also removes it). For factor Xa inhibitors (apixaban, rivaroxaban, edoxaban), use andexanet alfa where available or 4-factor PCC. Unfractionated heparin is reversed with protamine (about 1 mg per 100 units given in the past 2-3 hours); protamine only partly reverses enoxaparin.",
+    "Hemophilia A (factor VIII) and B (factor IX): replace the missing factor first, before imaging, for head injury or any serious bleed, aiming for near-normal activity. Patients with inhibitors need bypassing agents (recombinant factor VIIa or activated PCC). Avoid IM injections. Iliopsoas bleeding can mimic appendicitis and compress the femoral nerve.",
+    "Von Willebrand disease is the most common inherited bleeding disorder, with mucosal bleeding and heavy menses. Desmopressin works for most type 1 patients; factor concentrates containing von Willebrand factor treat severe bleeding.",
+    "Immune thrombocytopenia: isolated low platelets in an otherwise well patient. Treat bleeding or very low counts with steroids or IVIG; transfuse platelets (with IVIG and steroids) only for life-threatening bleeding. Most childhood cases resolve without treatment.",
+    "Thrombotic thrombocytopenic purpura: microangiopathic hemolytic anemia (schistocytes, high LDH, low haptoglobin) and thrombocytopenia, sometimes with fever, neurologic signs and renal injury. ADAMTS13 activity is very low. Start plasma exchange urgently, with steroids and caplacizumab; avoid platelet transfusion unless bleeding is life-threatening.",
+    "Hemolytic uremic syndrome follows Shiga toxin E. coli (O157:H7) diarrhea in young children: anemia with schistocytes, low platelets and renal failure. Supportive care with dialysis if needed; avoid antibiotics and antimotility agents in suspected Shiga toxin infection.",
+    "Heparin-induced thrombocytopenia: platelets drop by more than 50% about 5-10 days after heparin exposure (sooner with recent exposure), often with new thrombosis. Use the 4T score. Stop all heparin, including flushes, and start a non-heparin anticoagulant (argatroban, bivalirudin, fondaparinux or a DOAC). Do not start warfarin alone and avoid platelet transfusion.",
+    "DIC: low platelets, long PT and aPTT, low fibrinogen and high D-dimer, driven by sepsis, trauma, obstetric catastrophe or cancer (especially acute promyelocytic leukemia). Treat the cause; give cryoprecipitate for low fibrinogen, platelets and plasma for bleeding.",
+    "Sickle cell vaso-occlusive pain: give parenteral opioids promptly (target within an hour of arrival), using an individualized plan when available. Give fluids only if the patient is volume depleted.",
+    "Acute chest syndrome: new infiltrate with chest pain, fever, cough or hypoxia in sickle cell disease. Treat with a cephalosporin plus a macrolide, oxygen, incentive spirometry and pain control; transfuse (simple or exchange) for worsening or severe disease.",
+    "Other sickle emergencies: stroke (exchange transfusion), splenic sequestration in young children (sudden large spleen and falling hemoglobin; transfuse carefully), aplastic crisis from parvovirus B19 (low reticulocyte count), priapism lasting over 4 hours (aspiration and phenylephrine), and fever of 38.5 C or higher (blood culture and ceftriaxone, since the spleen does not work).",
+    "Methemoglobinemia: cyanosis and pulse oximetry stuck near 85% despite oxygen, chocolate-brown blood, normal PaO2. Causes include benzocaine, dapsone, nitrites and nitrates. Give methylene blue 1-2 mg/kg IV, but not in G6PD deficiency, where it can cause hemolysis.",
+    "Febrile neutropenia: neutrophils under 500 (or expected to fall below it) and a temperature of 38.3 C once or 38.0 C sustained for an hour. Give an antipseudomonal beta-lactam (cefepime, piperacillin-tazobactam or meropenem) within an hour. Add vancomycin for unstable patients, suspected line or skin infection, pneumonia or MRSA history. Avoid rectal exams and temperatures.",
+    "Tumor lysis syndrome: high potassium, phosphate and uric acid with low calcium and acute kidney injury, usually after starting treatment for bulky leukemia or lymphoma. Give aggressive IV fluids, rasburicase for high uric acid (check G6PD), and treat hyperkalemia. Do not give calcium for asymptomatic hypocalcemia.",
+    "Hyperviscosity: mucosal bleeding, visual changes, headache and confusion with very high protein (Waldenstrom macroglobulinemia, myeloma) or very high white counts (leukostasis in acute leukemia). Treat with plasmapheresis or leukapheresis and IV fluids; avoid red cell transfusion when possible, since it raises viscosity.",
+    "Malignant spinal cord compression: new or worsening back pain in a cancer patient comes before weakness. Get MRI of the whole spine; give dexamethasone and arrange radiation or surgery. Function at diagnosis predicts outcome.",
+    "Superior vena cava syndrome: facial and arm swelling, dyspnea and distended chest veins, mostly from lung cancer or lymphoma. Elevate the head and obtain CT. Stridor or cerebral edema requires emergent stenting; otherwise get a tissue diagnosis before steroids or radiation if lymphoma is possible.",
+    "Immune checkpoint inhibitors can inflame any organ: colitis, pneumonitis, hepatitis, hypophysitis, thyroiditis, adrenal insufficiency, new type 1 diabetes with DKA and myocarditis (rare but often fatal). Treat moderate to severe toxicity with corticosteroids and involve oncology.",
+    "After CAR-T cell therapy, cytokine release syndrome causes fever, hypotension and hypoxia (treat with tocilizumab and supportive care), and neurotoxicity causes confusion, aphasia and seizures (treat with steroids). Infection must be covered as well.",
+    "Multiple myeloma: hypercalcemia, renal failure, anemia and lytic bone lesions, sometimes a low anion gap and hyperviscosity. A patient with a large mediastinal mass (lymphoma) can lose the airway when lying flat or sedated."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "CRAB",
+     "meaning": [
+      "Calcium elevated",
+      "Renal failure",
+      "Anemia",
+      "Bone lesions (lytic) and pain"
+     ],
+     "note": "End-organ damage in multiple myeloma."
+    },
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "FAT RN",
+     "meaning": [
+      "Fever",
+      "Anemia (microangiopathic hemolytic)",
+      "Thrombocytopenia",
+      "Renal dysfunction",
+      "Neurologic changes"
+     ],
+     "note": "The classic TTP pentad. All five appear in a minority; anemia with schistocytes and low platelets is enough to start plasma exchange."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "TACO drowns in volume; TRALI burns the lungs",
+     "meaning": "Transfusion-associated circulatory overload is too much fluid: hypertension, high BNP and improvement with diuretics. Transfusion-related acute lung injury is immune damage: hypoxia, often fever and hypotension, normal filling pressures, and diuretics do not help."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Clot-making thrombocytopenias get no platelets",
+     "meaning": "In HIT and TTP the low platelet count reflects platelets being consumed in clots. Giving more platelets can fuel thrombosis, so treat the cause (stop heparin and anticoagulate, or start plasma exchange) and reserve platelets for life-threatening bleeding."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Anticoagulant reversal for major bleeding",
+     "headers": [
+      "Drug",
+      "Reversal",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Warfarin",
+       "4-factor PCC plus vitamin K 10 mg IV",
+       "Plasma if PCC unavailable; vitamin K takes hours"
+      ],
+      [
+       "Unfractionated heparin",
+       "Protamine about 1 mg per 100 units",
+       "Count only heparin given in the past 2-3 hours"
+      ],
+      [
+       "Enoxaparin",
+       "Protamine (partial)",
+       "About 1 mg per 1 mg enoxaparin if given within 8 hours"
+      ],
+      [
+       "Dabigatran",
+       "Idarucizumab",
+       "Hemodialysis also removes it"
+      ],
+      [
+       "Apixaban, rivaroxaban, edoxaban",
+       "Andexanet alfa where available, or 4-factor PCC",
+       "Not removed by dialysis"
+      ],
+      [
+       "Antiplatelet agents",
+       "Platelet transfusion has limited role",
+       "Desmopressin is sometimes used; avoid platelets in antiplatelet-related intracranial bleeding without surgery"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Acute transfusion reactions",
+     "headers": [
+      "Reaction",
+      "Timing",
+      "Key features",
+      "Management"
+     ],
+     "rows": [
+      [
+       "Acute hemolytic",
+       "Minutes",
+       "Fever, flank pain, hypotension, hemoglobinuria, DIC",
+       "Stop, fluids, maintain urine output, notify blood bank"
+      ],
+      [
+       "Febrile nonhemolytic",
+       "During or within hours",
+       "Fever, chills, stable",
+       "Stop, exclude hemolysis, antipyretic"
+      ],
+      [
+       "Allergic (urticarial)",
+       "During",
+       "Hives only",
+       "Pause, antihistamine, may resume"
+      ],
+      [
+       "Anaphylactic",
+       "Minutes",
+       "Hypotension, bronchospasm, angioedema",
+       "Stop, IM epinephrine; consider IgA deficiency"
+      ],
+      [
+       "TRALI",
+       "Within 6 hours",
+       "Hypoxia, bilateral infiltrates, fever, hypotension",
+       "Stop, oxygen, ventilatory support"
+      ],
+      [
+       "TACO",
+       "Within 12 hours",
+       "Hypertension, edema, high BNP",
+       "Stop, upright, diuretics"
+      ],
+      [
+       "Septic",
+       "Minutes to hours, often platelets",
+       "High fever, rigors, shock",
+       "Stop, cultures, broad antibiotics"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "Febrile neutropenia in the ED",
+     "steps": [
+      "Screen at triage: any patient on chemotherapy with fever is neutropenic until proven otherwise.",
+      "Draw blood cultures (peripheral and from each line lumen), CBC with differential, chemistries, lactate and urinalysis; avoid rectal examination.",
+      "Give an antipseudomonal beta-lactam within 60 minutes of arrival.",
+      "Add vancomycin for hemodynamic instability, suspected line or skin infection, pneumonia or known MRSA.",
+      "Resuscitate septic shock with fluids and norepinephrine; add antifungal coverage if fever persists despite antibiotics or risk is high.",
+      "Use a validated risk score (such as MASCC) and oncology input; selected low-risk patients can be treated as outpatients with oral antibiotics."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing platelet transfusion for a patient with TTP and a platelet count of 10,000 without bleeding; it can worsen thrombosis, and plasma exchange is the treatment.",
+    "Choosing warfarin as the first replacement anticoagulant in HIT; it can cause venous limb gangrene before a non-heparin agent has taken effect.",
+    "Choosing plasma instead of PCC for warfarin-associated intracranial hemorrhage; PCC corrects the INR faster with less volume.",
+    "Choosing methylene blue for methemoglobinemia in a patient with G6PD deficiency; it can cause hemolysis and may not work.",
+    "Choosing CT before factor replacement in a hemophilia patient with head trauma; give factor first.",
+    "Choosing to transfuse red cells to a patient with hyperviscosity from Waldenstrom disease and mild anemia; it can worsen viscosity, so plasmapheresis comes first.",
+    "Choosing to treat asymptomatic hypocalcemia in tumor lysis with IV calcium; it promotes calcium phosphate precipitation in the kidneys.",
+    "Choosing diuretics for transfusion-related acute lung injury because the film shows pulmonary edema; TRALI is noncardiogenic and diuretics can cause hypotension."
+   ]
+  },
+  {
+   "system": "immune",
+   "overview": "Immune disorders on the exam split into three groups: hypersensitivity (anaphylaxis, angioedema, drug allergy), autoimmune and inflammatory disease (lupus, scleroderma, vasculitis, Kawasaki disease, rheumatic fever, MIS-C), and the immunosuppressed patient (transplant recipients and those on steroids, chemotherapy or biologic drugs). The most tested points are the dose and route of epinephrine, the difference between histamine and bradykinin angioedema, the diagnostic criteria for Kawasaki disease and rheumatic fever, the one drug that saves a patient in scleroderma renal crisis, and the infections expected at each stage after transplant.",
+   "mustKnow": [
+    "Anaphylaxis is likely when skin or mucosal signs appear suddenly with respiratory compromise, hypotension or severe GI symptoms, or when breathing problems or hypotension follow exposure to a known allergen even without skin signs. Skin findings are absent in a minority of cases.",
+    "Epinephrine IM into the anterolateral thigh is first-line: 0.01 mg/kg of the 1 mg/mL solution, maximum 0.5 mg in adults and 0.3 mg in a child, repeated every 5-15 minutes. Refractory hypotension needs an IV epinephrine infusion and large-volume fluids. Antihistamines and steroids are adjuncts that do not treat airway or circulation.",
+    "Patients on beta-blockers may resist epinephrine; give glucagon IV. Biphasic reactions occur in a minority, usually within 12 hours; observe for several hours after severe reactions, and discharge with two epinephrine autoinjectors, an action plan and allergy referral.",
+    "Histamine-mediated angioedema comes with hives and itching and responds to epinephrine, antihistamines and steroids. Bradykinin-mediated angioedema (ACE inhibitors, hereditary or acquired C1 esterase inhibitor deficiency) has no hives, responds poorly to those drugs and can involve the bowel.",
+    "ACE inhibitor angioedema is the most common cause of angioedema seen in the ED, can start years after the drug, and is more common in Black patients. Stop the drug permanently and secure the airway if needed, often by awake fiberoptic intubation; evidence for bradykinin-targeted drugs in this setting is weak.",
+    "Hereditary angioedema (low C4 between attacks, family history, recurrent swelling and abdominal pain) is treated with C1 esterase inhibitor concentrate, icatibant or ecallantide; plasma is a fallback if none is available.",
+    "Most reported penicillin allergies are not true allergies. Cross-reactivity with cephalosporins is low and depends on similar side chains; a cephalosporin with a different side chain can usually be given unless the past reaction was severe and delayed (such as SJS or DRESS).",
+    "Systemic lupus: serositis, arthritis, rash, cytopenias, nephritis and neuropsychiatric disease. ANA is sensitive; anti-dsDNA and anti-Smith are specific. Lupus patients in the ED often have infection on immunosuppression, pericarditis, or clotting from antiphospholipid antibodies. Drug-induced lupus follows hydralazine, procainamide or isoniazid.",
+    "Scleroderma renal crisis: sudden severe hypertension and acute kidney injury, sometimes with microangiopathic hemolysis. Give an ACE inhibitor (captopril), continuing it even as creatinine rises. High-dose steroids can trigger it.",
+    "Raynaud phenomenon: episodic white, then blue, then red digits with cold or stress. Secondary Raynaud (scleroderma, lupus) causes digital ulcers. Treat with warmth and a dihydropyridine calcium channel blocker.",
+    "Rheumatoid arthritis can cause atlantoaxial instability; limit neck movement during intubation. A single hot joint in an RA patient is septic arthritis until joint fluid proves otherwise.",
+    "Reactive arthritis follows GI infection (Shigella, Salmonella, Campylobacter, Yersinia) or chlamydia by 1-4 weeks: asymmetric leg arthritis, urethritis, conjunctivitis and enthesitis, often HLA-B27 positive.",
+    "Vasculitis clues: giant cell arteritis (over 50, headache, jaw claudication); Takayasu arteritis (young woman, absent arm pulses, blood pressure difference); granulomatosis with polyangiitis (sinus, lung and kidney disease, c-ANCA); polyarteritis nodosa (hepatitis B, sparing the lungs); IgA vasculitis (palpable purpura in children).",
+    "Kawasaki disease: fever for 5 days or more plus 4 of 5 findings: bilateral nonexudative conjunctivitis, lip and oral changes, rash, swelling or redness of hands and feet (later peeling), and a cervical node at least 1.5 cm. Give IVIG 2 g/kg and aspirin, ideally within 10 days, to prevent coronary aneurysms; obtain an echocardiogram. Infants often have incomplete disease.",
+    "MIS-C follows SARS-CoV-2 infection by about 2-6 weeks: persistent fever, prominent GI symptoms, shock and myocardial dysfunction, high inflammatory markers, lymphopenia and low platelets. Compared with Kawasaki disease, children are older and shock and heart dysfunction are more common. Treat with IVIG and steroids and admit to intensive care if unstable.",
+    "Acute rheumatic fever follows untreated group A strep pharyngitis by 2-4 weeks. Diagnosis (AHA revised Jones criteria, 2015) needs evidence of strep infection plus 2 major, or 1 major and 2 minor, criteria. Major: carditis (including echo-only findings), arthritis, chorea, erythema marginatum, subcutaneous nodules. Minor: fever, arthralgia, raised ESR or CRP, prolonged PR interval.",
+    "Post-streptococcal glomerulonephritis follows strep pharyngitis by 1-3 weeks or skin infection by 3-6 weeks: cola-colored urine, edema, hypertension and low C3. Treatment is supportive with blood pressure and fluid control.",
+    "Sarcoidosis: bilateral hilar lymph nodes, erythema nodosum, uveitis, hypercalcemia (from macrophage vitamin D activation) and heart block or ventricular dysrhythmias from cardiac involvement. Lofgren syndrome is fever, erythema nodosum, hilar nodes and ankle arthritis, with a good prognosis.",
+    "Transplant infection timeline: in the first month, surgical and hospital infections; from 1 to about 6-12 months, opportunistic infections (CMV, Pneumocystis, fungi, Listeria, Nocardia, reactivated TB); later, mostly community infections. Fever and peritoneal signs may be blunted.",
+    "Calcineurin inhibitors (tacrolimus, cyclosporine) cause kidney injury, high potassium, tremor and hypertension. Macrolides, azoles and some calcium channel blockers raise their levels; rifampin and many anticonvulsants lower them and risk rejection. Call the transplant team before changing drugs.",
+    "Rejection presents as dysfunction of the transplanted organ (rising creatinine, graft tenderness, worsening lung function, heart failure or dysrhythmia) and sometimes fever. A heart transplant is denervated: no angina with ischemia, and it does not respond to atropine.",
+    "Biologic drugs: TNF inhibitors raise the risk of reactivated tuberculosis, endemic fungal infections and Listeria. Rituximab reactivates hepatitis B. Chronic steroid users may need stress-dose steroids and can have peritonitis with few signs."
+   ],
+   "mnemonics": [
+    {
+     "type": "acronym",
+     "source": "classic",
+     "text": "CRASH",
+     "meaning": [
+      "Conjunctivitis (bilateral, nonexudative, limbic sparing)",
+      "Rash (polymorphous)",
+      "Adenopathy (cervical, at least 1.5 cm)",
+      "Strawberry tongue and cracked red lips",
+      "Hands and feet swollen and red, later peeling"
+     ],
+     "note": "Kawasaki disease: add 'and burn' for fever lasting at least 5 days. Four of the five plus fever make the classic diagnosis."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Itchy hives mean histamine; no hives means bradykinin",
+     "meaning": "Angioedema with urticaria and itching is histamine-driven and responds to epinephrine, antihistamines and steroids. Swelling without hives (ACE inhibitor, hereditary angioedema) is bradykinin-driven, responds poorly to those drugs and is managed with the airway and bradykinin-pathway drugs."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Epinephrine in the thigh before anything else",
+     "meaning": "Anaphylaxis deaths are tied to delayed epinephrine. Give it IM into the anterolateral thigh as soon as anaphylaxis is suspected and repeat every 5-15 minutes. There is no absolute contraindication, including age or heart disease."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Scleroderma kidney crisis: the ACE inhibitor stays even as creatinine climbs",
+     "meaning": "In most kidney injury, ACE inhibitors are stopped. Scleroderma renal crisis is the exception: captopril or another ACE inhibitor controls the renin-driven hypertension and improves survival, even if creatinine rises at first."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "algorithm",
+     "title": "Anaphylaxis in the ED",
+     "steps": [
+      "Remove the trigger if possible; lay the patient supine with legs raised (or sitting if dyspneic); give high-flow oxygen.",
+      "Give epinephrine 0.01 mg/kg IM (1 mg/mL) into the thigh, maximum 0.5 mg adult or 0.3 mg child; repeat every 5-15 minutes.",
+      "Give rapid IV crystalloid for hypotension (large volumes may be needed).",
+      "If no response after 2-3 IM doses, start an IV epinephrine infusion; add glucagon for patients on beta-blockers.",
+      "Treat bronchospasm with inhaled albuterol; prepare for a difficult airway with early intubation if swelling progresses.",
+      "Antihistamines and steroids are adjuncts only. Observe, then discharge with two autoinjectors, an action plan and allergy follow-up."
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Types of angioedema",
+     "headers": [
+      "Type",
+      "Hives",
+      "Clues",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Allergic (histamine)",
+       "Yes",
+       "Exposure to food, drug or sting; itching",
+       "Epinephrine, antihistamines, steroids"
+      ],
+      [
+       "ACE inhibitor (bradykinin)",
+       "No",
+       "Lips and tongue, any time on the drug",
+       "Stop drug, airway management; bradykinin drugs of uncertain benefit"
+      ],
+      [
+       "Hereditary (C1 inhibitor deficiency)",
+       "No",
+       "Family history, abdominal attacks, low C4",
+       "C1 inhibitor concentrate, icatibant, ecallantide; plasma if unavailable"
+      ],
+      [
+       "Acquired C1 inhibitor deficiency",
+       "No",
+       "Older adult, lymphoma or autoimmune disease, low C1q",
+       "Same as hereditary; investigate cause"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Kawasaki disease versus MIS-C",
+     "headers": [
+      "Feature",
+      "Kawasaki disease",
+      "MIS-C"
+     ],
+     "rows": [
+      [
+       "Typical age",
+       "Under 5 years",
+       "School age and adolescents"
+      ],
+      [
+       "Preceding illness",
+       "None specific",
+       "SARS-CoV-2 infection 2-6 weeks earlier"
+      ],
+      [
+       "Prominent features",
+       "Mucocutaneous findings, cervical node",
+       "GI symptoms, shock, myocardial dysfunction"
+      ],
+      [
+       "Labs",
+       "High platelets later in illness",
+       "Lymphopenia, low platelets, very high inflammatory markers and BNP"
+      ],
+      [
+       "Heart",
+       "Coronary aneurysms",
+       "Ventricular dysfunction, sometimes coronary dilation"
+      ],
+      [
+       "Treatment",
+       "IVIG and aspirin",
+       "IVIG and steroids, supportive care"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Infection after solid organ transplant",
+     "headers": [
+      "Time after transplant",
+      "Typical infections"
+     ],
+     "rows": [
+      [
+       "Under 1 month",
+       "Surgical site, line, urinary, pneumonia, C. difficile, donor-derived infections"
+      ],
+      [
+       "1 to about 6-12 months",
+       "CMV, Pneumocystis, Listeria, Nocardia, Aspergillus, Toxoplasma, reactivated TB and hepatitis"
+      ],
+      [
+       "After about 6-12 months",
+       "Community-acquired infections; late opportunistic infections if immunosuppression is intensified"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing diphenhydramine and methylprednisolone as first treatment for anaphylaxis; IM epinephrine comes first and is the only drug that reverses airway swelling and shock.",
+    "Choosing IV push of 1 mg epinephrine for a patient with anaphylaxis who still has a pulse; that dose and route belong to cardiac arrest and can cause dysrhythmias.",
+    "Choosing epinephrine and antihistamines as the main treatment for tongue swelling in a patient on lisinopril without hives; the problem is bradykinin and the priority is the airway.",
+    "Choosing to stop the ACE inhibitor in a scleroderma patient with sudden hypertension and rising creatinine; ACE inhibition is the treatment.",
+    "Choosing to wait for a fifth day of fever or all criteria in an infant with prolonged fever and some Kawasaki features; incomplete Kawasaki disease is common in infants and needs echocardiography and inflammatory markers.",
+    "Choosing to start a macrolide for pneumonia in a transplant patient on tacrolimus without adjusting; macrolides raise tacrolimus levels and can cause toxicity.",
+    "Choosing atropine for bradycardia in a heart transplant recipient; the denervated heart does not respond, so use pacing or a direct-acting drug."
+   ]
+  },
+  {
+   "system": "infectious",
+   "overview": "Systemic infection is tested through recognition and timing: sepsis bundles, empiric antibiotics for meningitis by age and risk, the toxin-mediated diseases (toxic shock, botulism, tetanus), sexually transmitted infections with current CDC regimens, tick-borne and travel-related illness, HIV opportunistic infections by CD4 count, and bioterrorism agents. Expect questions on which isolation to use, who needs prophylaxis, and the classic exposures (honey, rabbits, bats, caves, ticks, travel) that point to the answer. When a treatable infection is possible and the patient is ill, treatment comes before confirmation.",
+   "mustKnow": [
+    "Sepsis (Surviving Sepsis Campaign, 2021): give antibiotics within 1 hour for possible septic shock or a high likelihood of sepsis, after drawing blood cultures when this causes no delay. Give about 30 mL/kg balanced crystalloid in the first 3 hours for hypotension or lactate of 4 mmol/L or more, and remeasure an elevated lactate.",
+    "Septic shock: norepinephrine is first line and may be started through a peripheral IV; target MAP of 65 mmHg or more. Add vasopressin as norepinephrine requirements rise, and IV hydrocortisone for ongoing vasopressor need. qSOFA alone should not be used to screen for sepsis.",
+    "Bacterial meningitis in adults: ceftriaxone plus vancomycin, adding ampicillin for Listeria in patients over 50, pregnant, immunocompromised or alcohol-dependent. Give dexamethasone before or with the first antibiotic dose. Add acyclovir if HSV encephalitis is possible.",
+    "Head CT before lumbar puncture is needed only with immunocompromise, known CNS disease, new seizure, papilledema, altered consciousness or a focal deficit; draw blood cultures and start antibiotics before the scan.",
+    "Neonatal meningitis or sepsis is caused mainly by group B strep, E. coli and Listeria: ampicillin plus gentamicin or a third-generation cephalosporin (cefotaxime or ceftazidime rather than ceftriaxone in neonates), with acyclovir when HSV is possible.",
+    "Close contacts of a patient with meningococcal disease get prophylaxis with ciprofloxacin, rifampin or IM ceftriaxone (ceftriaxone in pregnancy). Use droplet precautions until 24 hours of effective therapy.",
+    "Toxic shock syndrome: fever, hypotension and diffuse erythroderma with multiorgan involvement and later peeling of the palms and soles. Staphylococcal cases (tampons, nasal packing, wounds) often have negative blood cultures; streptococcal cases follow soft tissue infection and are usually bacteremic. Remove the source and give vancomycin plus a broad beta-lactam plus clindamycin for toxin suppression.",
+    "Botulism: symmetric descending flaccid paralysis starting with cranial nerves (double vision, droopy lids, slurred speech, trouble swallowing), dilated pupils, no fever and a clear mind. Infants (honey, soil) present with constipation, poor feeding, weak cry and floppiness. Give antitoxin early through the health department (infant botulism immune globulin for infants) and follow forced vital capacity.",
+    "Tetanus: trismus, a fixed grin, back arching and spasms triggered by stimuli, after a wound that may have seemed trivial. Give human tetanus immune globulin, wound care, metronidazole, benzodiazepines and airway support, and start vaccination, since disease does not create immunity.",
+    "Tetanus prophylaxis for wounds: clean minor wounds need a vaccine dose if fewer than 3 prior doses or more than 10 years since the last. Dirty or major wounds need vaccine if more than 5 years have passed, plus tetanus immune globulin if fewer than 3 prior doses or history unknown.",
+    "Tuberculosis: suspect it with cough over 2-3 weeks, weight loss, night sweats, hemoptysis and upper-lobe cavities, especially in people with HIV, recent incarceration, homelessness, birth in a high-burden country or TNF inhibitor use. Place the patient in an airborne isolation room with N95 respirators.",
+    "HIV opportunistic infections by CD4 count: under 200, Pneumocystis pneumonia (hypoxia, high LDH, diffuse interstitial infiltrates; TMP-SMX plus steroids if PaO2 under 70 mmHg); under 100, toxoplasmosis (multiple ring-enhancing lesions) and cryptococcal meningitis (high opening pressure, treat with serial taps); under 50, CMV retinitis and disseminated MAC.",
+    "HIV post-exposure prophylaxis should start as soon as possible and within 72 hours, as a 3-drug regimen for 28 days. Average transmission risk after a needlestick from an HIV-positive source is about 0.3%; hepatitis C is around 2% and hepatitis B can reach about 30% from an e-antigen-positive source in an unvaccinated person.",
+    "Gonorrhea (CDC, 2021): ceftriaxone 500 mg IM once (1 g if 150 kg or more); add doxycycline 100 mg twice daily for 7 days if chlamydia is not excluded (azithromycin in pregnancy). Disseminated gonococcal infection causes tenosynovitis, scattered pustules and migratory joint pain, or a septic joint; treat with ceftriaxone 1 g IV daily.",
+    "Syphilis: primary is a painless chancre; secondary is a rash on palms and soles, condyloma lata and lymphadenopathy; neurosyphilis (including eye and ear involvement) can occur at any stage. Early syphilis gets one dose of benzathine penicillin G 2.4 million units IM. Pregnant patients must receive penicillin, with desensitization if allergic. Fever and myalgia within 24 hours of treatment is the Jarisch-Herxheimer reaction.",
+    "Lyme disease: early localized erythema migrans; early disseminated disease causes multiple lesions, facial nerve palsy (often bilateral), carditis with AV block and meningitis; late disease causes large-joint arthritis, often the knee. Use doxycycline for most; Lyme carditis with significant block (such as PR over 300 ms) needs admission and IV ceftriaxone.",
+    "A single 200 mg dose of doxycycline within 72 hours of removing an engorged deer tick (attached about 36 hours or more) in a highly endemic area can prevent Lyme disease.",
+    "Ehrlichiosis and anaplasmosis: fever, headache, low white cell and platelet counts and raised liver enzymes after a tick bite, rash less common than in spotted fever; treat with doxycycline without waiting for testing. Babesiosis causes hemolysis, worst in asplenic patients; treat with atovaquone plus azithromycin and exchange transfusion for severe disease. STARI follows lone star tick bites in the South with an erythema migrans-like rash.",
+    "Fever in a traveler returning from an endemic area is malaria until proven otherwise. Send thick and thin smears repeated every 12-24 hours for three sets (rapid antigen tests help). Severe falciparum malaria (altered mentation, organ failure, high parasitemia) needs IV artesunate.",
+    "Dengue: fever, severe body pain, rash and low platelets; plasma leakage and shock tend to appear as fever falls (around days 3-7). Watch for warning signs (abdominal pain, persistent vomiting, bleeding, rising hematocrit with falling platelets) and avoid NSAIDs and aspirin.",
+    "Infectious mononucleosis: fever, exudative pharyngitis, posterior cervical nodes, fatigue and splenomegaly with atypical lymphocytes. The heterophile test can be negative in the first week. Amoxicillin often causes a rash. Avoid contact sports for at least 3-4 weeks; steroids only for airway compromise or severe hemolysis.",
+    "Influenza: give oseltamivir to all hospitalized or severely ill patients and to high-risk outpatients (young children, adults 65 and over, pregnancy, chronic disease, immunosuppression) regardless of symptom duration; benefit is greatest within 48 hours.",
+    "Category A bioterrorism agents: anthrax (inhalational form causes a widened mediastinum and is not spread person to person), plague (pneumonic form spreads by droplets), smallpox (airborne; lesions all at the same stage, concentrated on face and limbs), tularemia, botulinum toxin and viral hemorrhagic fevers.",
+    "Endemic fungi: histoplasmosis (Ohio and Mississippi valleys, bird or bat droppings, caves), blastomycosis (Great Lakes and Southeast, lung plus skin ulcers), coccidioidomycosis (desert Southwest, erythema nodosum). Mucormycosis in DKA or neutropenia causes black necrotic tissue in the nose or palate and needs amphotericin B and surgical debridement."
+   ],
+   "mnemonics": [
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Fever after the tropics: malaria until three smears say no",
+     "meaning": "Any febrile traveler from a malaria area needs thick and thin smears, repeated every 12-24 hours for three sets if the first is negative. Falciparum malaria can kill within days, and early symptoms look like flu."
+    },
+    {
+     "type": "rule",
+     "source": "original",
+     "text": "Listeria loves the extremes: add ampicillin for the very young, the old and the weak",
+     "meaning": "Empiric meningitis coverage needs ampicillin for neonates, adults over 50, pregnant patients, alcohol-dependent patients and the immunocompromised, because Listeria is resistant to all cephalosporins."
+    },
+    {
+     "type": "contrast",
+     "source": "original",
+     "text": "Smallpox lesions march together; chickenpox lesions arrive in waves",
+     "meaning": "Smallpox lesions are all at the same stage, deep and firm, and dense on the face, palms and soles. Chickenpox lesions appear in crops at different stages, are superficial and concentrate on the trunk."
+    },
+    {
+     "type": "phrase",
+     "source": "classic",
+     "text": "Rule of threes for needlesticks: 30, 3, 0.3",
+     "meaning": "Approximate transmission risk after a needlestick from an infected source: hepatitis B up to about 30% (e-antigen positive, unvaccinated worker), hepatitis C about 3% (current estimates closer to 2%), HIV about 0.3%."
+    }
+   ],
+   "tools": [
+    {
+     "kind": "table",
+     "title": "Empiric therapy for suspected bacterial meningitis",
+     "headers": [
+      "Patient",
+      "Likely organisms",
+      "Empiric regimen"
+     ],
+     "rows": [
+      [
+       "Under 1 month",
+       "Group B strep, E. coli, Listeria",
+       "Ampicillin plus gentamicin or cefotaxime (or ceftazidime); add acyclovir if HSV possible"
+      ],
+      [
+       "1 month to 50 years",
+       "Pneumococcus, meningococcus",
+       "Ceftriaxone plus vancomycin; dexamethasone"
+      ],
+      [
+       "Over 50, pregnant, immunocompromised or alcohol use",
+       "Add Listeria and gram-negatives",
+       "Ceftriaxone plus vancomycin plus ampicillin; dexamethasone"
+      ],
+      [
+       "After neurosurgery, shunt or penetrating head trauma",
+       "Staphylococci, gram-negatives including Pseudomonas",
+       "Vancomycin plus cefepime, ceftazidime or meropenem"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Tick-borne illness in the United States",
+     "headers": [
+      "Disease",
+      "Tick and region",
+      "Clues",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Lyme disease",
+       "Deer tick; Northeast, upper Midwest",
+       "Erythema migrans, facial palsy, AV block, knee arthritis",
+       "Doxycycline; IV ceftriaxone for carditis or meningitis"
+      ],
+      [
+       "Rocky Mountain spotted fever",
+       "Dog and wood ticks; Southeast, South Central, Southwest",
+       "Fever, headache, rash from wrists and ankles inward",
+       "Doxycycline at any age"
+      ],
+      [
+       "Ehrlichiosis and anaplasmosis",
+       "Lone star tick (ehrlichiosis), deer tick (anaplasmosis)",
+       "Low white cells and platelets, raised liver enzymes",
+       "Doxycycline"
+      ],
+      [
+       "Babesiosis",
+       "Deer tick; Northeast",
+       "Hemolysis, ring forms or tetrads on smear, asplenia",
+       "Atovaquone plus azithromycin; exchange transfusion if severe"
+      ],
+      [
+       "Tularemia",
+       "Ticks, rabbits; South Central",
+       "Ulcer with large tender node, pneumonia",
+       "Streptomycin or gentamicin"
+      ],
+      [
+       "Tick paralysis",
+       "Several species",
+       "Ascending paralysis, normal sensation",
+       "Find and remove the tick"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Tetanus prophylaxis in wound care",
+     "headers": [
+      "Prior tetanus doses",
+      "Clean minor wound",
+      "All other wounds"
+     ],
+     "rows": [
+      [
+       "Unknown or fewer than 3",
+       "Vaccine (Tdap or Td)",
+       "Vaccine plus tetanus immune globulin"
+      ],
+      [
+       "3 or more, last within 5 years",
+       "Nothing",
+       "Nothing"
+      ],
+      [
+       "3 or more, last 5-10 years ago",
+       "Nothing",
+       "Vaccine"
+      ],
+      [
+       "3 or more, last over 10 years ago",
+       "Vaccine",
+       "Vaccine"
+      ]
+     ]
+    },
+    {
+     "kind": "algorithm",
+     "title": "First hour of sepsis care",
+     "steps": [
+      "Recognize: infection plus hypotension, rising lactate, altered mentation or organ dysfunction.",
+      "Measure lactate and draw blood cultures, without delaying antibiotics.",
+      "Give broad-spectrum antibiotics within 1 hour for suspected septic shock, chosen by source and local resistance.",
+      "Give about 30 mL/kg balanced crystalloid for hypotension or lactate of 4 or more, reassessing response and lungs as you go.",
+      "Start norepinephrine for MAP under 65 during or after fluids; add vasopressin and hydrocortisone if requirements climb.",
+      "Control the source (drain an abscess, remove an infected device, consult surgery) as early as feasible."
+     ]
+    }
+   ],
+   "traps": [
+    "Choosing to delay antibiotics until after a CT and lumbar puncture in suspected bacterial meningitis; draw blood cultures and treat first.",
+    "Choosing ceftriaxone and vancomycin alone for meningitis in a 70-year-old; ampicillin is needed for Listeria.",
+    "Choosing ceftriaxone for a febrile neonate under a few weeks old with possible meningitis; ceftriaxone can displace bilirubin and precipitate with calcium, so cefotaxime or ceftazidime with ampicillin is used.",
+    "Choosing to wait for botulism toxin confirmation before giving antitoxin; antitoxin halts progression only when given early.",
+    "Choosing to diagnose a febrile traveler with influenza after one negative malaria smear; repeat smears for three sets.",
+    "Choosing to give NSAIDs for fever and myalgia in suspected dengue; they increase bleeding risk.",
+    "Choosing azithromycin alone for gonorrhea; ceftriaxone is required because of resistance.",
+    "Choosing to treat a child with fever, low platelets and rash after a tick bite with amoxicillin to avoid tooth staining; doxycycline is the drug of choice for rickettsial and ehrlichial disease at any age."
+   ]
+  }
+ ]
+}
