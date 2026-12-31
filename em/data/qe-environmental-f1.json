@@ -1,0 +1,238 @@
+[
+{
+  "id": "em-env-f1-001",
+  "step": "qe",
+  "system": "environmental",
+  "discipline": "treatment",
+  "topic": "Cooling method for exertional heat stroke",
+  "difficulty": 1,
+  "tags": ["form-1", "acuity-critical", "heat-stroke"],
+  "stem": "A 19-year-old football player collapses during an afternoon practice in August. On arrival at the stadium medical tent he is combative and disoriented. Rectal temperature is 41.6°C, blood pressure 102/58 mm Hg, pulse 148/min, respirations 30/min. His skin is hot and sweaty. Point-of-care glucose is 112 mg/dL. A tub of ice water is available on site.",
+  "lead": "What is the most appropriate next step in management?",
+  "choices": [
+    {"id": "A", "text": "Acetaminophen 1 g rectally"},
+    {"id": "B", "text": "Cold-water immersion"},
+    {"id": "C", "text": "Dantrolene 2.5 mg/kg IV"},
+    {"id": "D", "text": "Ice packs to groin and axillae"},
+    {"id": "E", "text": "Transport to the ED first"}
+  ],
+  "answer": "B",
+  "explanation": {
+    "summary": "Tests the treatment of exertional heat stroke: immediate whole-body cold-water immersion on site, because survival depends on how quickly core temperature falls.",
+    "correct": "Heat stroke is defined by a core temperature above about 40°C with central nervous system dysfunction. In exertional heat stroke, the skin is often still sweaty. Tissue injury, including multiorgan failure, rhabdomyolysis and coagulopathy, depends on how long the core temperature stays high, so treatment is cooling first and transport second.\n\nCold-water immersion produces the fastest cooling rates, around 0.15 to 0.35°C per minute, and is the standard of care when available. Immerse the trunk and limbs with the head supported, monitor rectal temperature continuously, and remove the patient at about 38.5 to 39°C to avoid overshoot hypothermia. Survival approaches 100% when cooling begins within about 30 minutes of collapse.",
+    "distractors": {
+      "A": "Antipyretics act on the hypothalamic set point, which is normal in heat stroke. They do not lower body temperature and may add liver injury.",
+      "C": "Dantrolene treats malignant hyperthermia. Trials in heat stroke have not shown benefit.",
+      "D": "Ice packs at the groin, axillae and neck cool far more slowly than immersion. They are an adjunct when immersion is unavailable.",
+      "E": "Delaying cooling for transport prolongs hyperthermia and worsens outcome. When immersion is available on site, cool first."
+    },
+    "pearl": "Exertional heat stroke: cool first, transport second, and cold-water immersion is the fastest way.",
+    "highYield": [
+      "Heat stroke: core temperature above about 40°C plus central nervous system dysfunction",
+      "Cold-water immersion is the fastest cooling method, about 0.15 to 0.35°C per minute",
+      "Stop active cooling at about 38.5 to 39°C to avoid overshoot",
+      "Antipyretics and dantrolene are ineffective in heat stroke",
+      "Complications: rhabdomyolysis, acute kidney injury, liver injury, DIC, hypoglycemia"
+    ],
+    "mnemonic": {"type": "rule", "source": "classic", "text": "Cool first, transport second", "meaning": "In exertional heat stroke, minutes of hyperthermia drive organ damage. If cold-water immersion is available where the athlete collapses, cool there to about 39°C before transport."}
+  },
+  "refs": ["Review: cold-water immersion for exertional heat stroke"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-env-f1-002",
+  "step": "qe",
+  "system": "environmental",
+  "discipline": "stabilization",
+  "topic": "Hypothermic cardiac arrest and extracorporeal rewarming",
+  "difficulty": 2,
+  "tags": ["form-1", "acuity-critical", "geriatric", "hypothermia", "cardiac-arrest"],
+  "stem": "A 70-year-old man is found unresponsive in a snowbank after an evening walk. Paramedics find him in ventricular fibrillation and begin CPR; three shocks fail to convert the rhythm. On arrival 25 minutes later, CPR is ongoing. Esophageal temperature is 24°C. He is intubated. Serum potassium is 4.8 mEq/L. The hospital has an extracorporeal life support team available.",
+  "lead": "What is the most appropriate next step in management?",
+  "choices": [
+    {"id": "A", "text": "Continue CPR and start extracorporeal rewarming"},
+    {"id": "B", "text": "Epinephrine every 3 minutes and repeat shocks"},
+    {"id": "C", "text": "Forced-air warming blanket alone"},
+    {"id": "D", "text": "Peritoneal lavage with warm saline"},
+    {"id": "E", "text": "Terminate resuscitation"}
+  ],
+  "answer": "A",
+  "explanation": {
+    "summary": "Tests the management of hypothermic cardiac arrest: prolonged CPR with extracorporeal rewarming, which offers the best chance of good neurologic survival.",
+    "correct": "Deep hypothermia protects the brain by lowering metabolic demand, and patients have survived neurologically intact after hours of CPR. Below about 30°C the heart is often refractory to defibrillation and drugs, so the definitive treatment is to restore temperature. Extracorporeal life support (ECMO or cardiopulmonary bypass) rewarms quickly while providing full circulatory support, and is the method of choice for hypothermic arrest.\n\nA normal potassium supports viability; a serum potassium above about 12 mmol/L, or obvious lethal injury, suggests that further resuscitation is futile. Most guidelines limit shocks to three while the core temperature is below 30°C and withhold or space out epinephrine until rewarming.",
+    "distractors": {
+      "B": "Below 30°C, drugs accumulate and the fibrillating heart rarely responds to repeated shocks. Guidelines advise withholding or delaying epinephrine and limiting shocks until rewarming.",
+      "C": "Active external rewarming alone is far too slow for a patient in cardiac arrest at 24°C.",
+      "D": "Peritoneal or thoracic lavage are fallback internal rewarming options when extracorporeal support is unavailable. This hospital has it.",
+      "E": "A hypothermic patient should not be declared dead until rewarmed, unless there are clearly lethal injuries or markers of futility such as a very high potassium."
+    },
+    "pearl": "Hypothermic arrest: keep up CPR and rewarm on extracorporeal support before calling it.",
+    "highYield": [
+      "Extracorporeal life support is the preferred rewarming method for hypothermic cardiac arrest",
+      "Limit defibrillation to 3 attempts below 30°C; withhold or space epinephrine until rewarmed",
+      "Serum potassium above about 12 mmol/L suggests resuscitation is futile",
+      "Hypothermia stages: mild 32 to 35°C, moderate 28 to 32°C, severe below 28°C",
+      "Handle moderate and severe hypothermia gently; rough movement can trigger ventricular fibrillation"
+    ],
+    "mnemonic": {"type": "phrase", "source": "classic", "text": "Not dead until warm and dead", "meaning": "Profound hypothermia can mimic death and protects the brain. Continue resuscitation and rewarm to about 32°C or more before deciding to stop, unless injuries are clearly lethal."}
+  },
+  "refs": ["Review: resuscitation and rewarming in hypothermic cardiac arrest"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-env-f1-003",
+  "step": "qe",
+  "system": "environmental",
+  "discipline": "treatment",
+  "topic": "High-altitude pulmonary edema",
+  "difficulty": 2,
+  "tags": ["form-1", "acuity-critical", "high-altitude", "hape"],
+  "stem": "A 32-year-old man is evaluated at a mountain clinic at 4,200 m on day 3 of a rapid trek. He has a dry cough that has become productive of pink frothy sputum, dyspnea at rest and marked fatigue. Temperature is 37.9°C, pulse 122/min, respirations 32/min, and oxygen saturation 68% on room air. Crackles are heard over both mid-lung fields. He is alert with a normal gait. Supplemental oxygen is limited, and the trail allows descent of 1,000 m.",
+  "lead": "What is the most appropriate treatment?",
+  "choices": [
+    {"id": "A", "text": "Acetazolamide"},
+    {"id": "B", "text": "Albuterol"},
+    {"id": "C", "text": "Descent"},
+    {"id": "D", "text": "Dexamethasone"},
+    {"id": "E", "text": "Nifedipine"}
+  ],
+  "answer": "C",
+  "explanation": {
+    "summary": "Tests the definitive treatment of high-altitude pulmonary edema: immediate descent, with oxygen when available.",
+    "correct": "High-altitude pulmonary edema is a noncardiogenic edema caused by uneven, exaggerated hypoxic pulmonary vasoconstriction, which raises capillary pressure and causes leakage. It usually develops 2 to 4 days after arrival above about 2,500 m, beginning with reduced exercise tolerance and dry cough and progressing to dyspnea at rest, crackles, hypoxemia and pink frothy sputum. A low-grade fever is common and can mislead toward pneumonia.\n\nDescent of 300 to 1,000 m or more reverses hypoxic vasoconstriction and is the most effective treatment. Supplemental oxygen to keep saturation above about 90% is equally effective when it can be delivered fully, and portable hyperbaric bags buy time when descent is impossible. Nifedipine is an adjunct when descent or oxygen is unavailable.",
+    "distractors": {
+      "A": "Acetazolamide prevents and treats acute mountain sickness by speeding acclimatization, but it is not a treatment for established pulmonary edema.",
+      "B": "Inhaled beta-agonists have been studied for prevention, but they do not reliably treat established high-altitude pulmonary edema and do not replace descent.",
+      "D": "Dexamethasone treats high-altitude cerebral edema and acute mountain sickness. It is not the primary therapy for pulmonary edema.",
+      "E": "Nifedipine lowers pulmonary artery pressure and is used when descent and oxygen are not possible. It is an adjunct, not the first choice when descent is available."
+    },
+    "pearl": "High-altitude pulmonary edema: go down; oxygen if you have it; nifedipine only if you cannot.",
+    "highYield": [
+      "High-altitude pulmonary edema develops 2 to 4 days after ascent; leading cause of altitude-related death",
+      "Mechanism: uneven hypoxic pulmonary vasoconstriction causing high-pressure capillary leak",
+      "Treatment: descent of at least 300 to 1,000 m and oxygen to keep saturation above about 90%",
+      "Nifedipine is an adjunct when descent or oxygen is not possible",
+      "Dexamethasone is for high-altitude cerebral edema; acetazolamide is for acute mountain sickness"
+    ]
+  },
+  "refs": ["Review: recognition and treatment of high-altitude pulmonary edema"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-env-f1-004",
+  "step": "qe",
+  "system": "environmental",
+  "discipline": "treatment",
+  "topic": "Black widow spider envenomation",
+  "difficulty": 2,
+  "tags": ["form-1", "acuity-emergent", "spider-bite", "envenomation"],
+  "stem": "A 40-year-old man felt a pinprick on his forearm while stacking firewood 2 hours ago. He now has severe cramping pain spreading to his chest, back and abdomen, with sweating and nausea. Blood pressure is 166/98 mm Hg, pulse 108/min. There is a small red mark with a pale center on the forearm. His abdomen is rigid but not tender to palpation, and bowel sounds are present. The ECG and lipase are normal.",
+  "lead": "What is the most appropriate initial treatment?",
+  "choices": [
+    {"id": "A", "text": "Calcium gluconate IV"},
+    {"id": "B", "text": "Dantrolene IV"},
+    {"id": "C", "text": "Exploratory laparotomy"},
+    {"id": "D", "text": "Latrodectus antivenom"},
+    {"id": "E", "text": "Opioid and benzodiazepine IV"}
+  ],
+  "answer": "E",
+  "explanation": {
+    "summary": "Tests first-line management of widow spider envenomation (latrodectism): IV opioids and benzodiazepines, with antivenom reserved for refractory cases.",
+    "correct": "Widow spider venom contains alpha-latrotoxin, which causes massive neurotransmitter release at nerve terminals. Within an hour or two, painful muscle cramps spread from the bite to the trunk, often with abdominal rigidity that mimics a surgical abdomen, along with sweating, hypertension and tachycardia. The bite site usually shows little more than a target lesion.\n\nMost patients are managed with IV opioids for pain and benzodiazepines for muscle spasm, plus tetanus prophylaxis and wound care. Equine antivenom shortens symptoms but carries a risk of anaphylaxis and serum sickness, so it is reserved for severe symptoms that do not respond to analgesia, and for patients at higher risk such as pregnant women or those with significant cardiovascular disease.",
+    "distractors": {
+      "A": "IV calcium was once used for muscle cramps but has proved ineffective compared with opioids and benzodiazepines.",
+      "B": "Dantrolene treats malignant hyperthermia and has no proven role in latrodectism.",
+      "C": "Abdominal rigidity from latrodectism is caused by muscle spasm, not peritonitis. A nontender abdomen with a normal workup after a spider bite should not lead to surgery.",
+      "D": "Antivenom is effective but carries a risk of anaphylaxis, so it is reserved for symptoms refractory to analgesia and sedation."
+    },
+    "pearl": "Widow spider bite with severe cramps and a rigid abdomen: treat with opioids and benzodiazepines first.",
+    "highYield": [
+      "Alpha-latrotoxin causes massive neurotransmitter release with painful cramps, sweating and hypertension",
+      "Abdominal rigidity can mimic an acute abdomen",
+      "First-line: IV opioids and benzodiazepines; calcium is ineffective",
+      "Antivenom is reserved for refractory symptoms because of anaphylaxis risk",
+      "Brown recluse bites, by contrast, cause local necrosis and occasionally hemolysis, not neuromuscular toxicity"
+    ]
+  },
+  "refs": ["Review: clinical features and treatment of latrodectism"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-env-f1-005",
+  "step": "qe",
+  "system": "environmental",
+  "discipline": "disposition",
+  "topic": "Disposition after brief submersion in a child",
+  "difficulty": 2,
+  "tags": ["form-1", "acuity-lower", "peds", "drowning"],
+  "stem": "A 6-year-old girl was pulled from a backyard pool by her father after being under water for a few seconds. She coughed and cried immediately and never lost consciousness. She arrives in the ED 30 minutes later playing on her mother's lap. Temperature is 37.0°C, pulse 104/min, respirations 20/min, oxygen saturation 99% on room air. Her lungs are clear and the rest of the examination is normal.",
+  "lead": "What is the most appropriate disposition?",
+  "choices": [
+    {"id": "A", "text": "Admission for 24 hours"},
+    {"id": "B", "text": "Antibiotics and discharge"},
+    {"id": "C", "text": "Discharge home now"},
+    {"id": "D", "text": "Observation for about 6 hours"},
+    {"id": "E", "text": "Systemic corticosteroids"}
+  ],
+  "answer": "D",
+  "explanation": {
+    "summary": "Tests disposition after a submersion incident in an asymptomatic child: a period of ED observation, then discharge if still normal.",
+    "correct": "After submersion, aspirated water can wash out surfactant and injure alveoli, and respiratory symptoms may develop over several hours. Children who arrive asymptomatic with normal vital signs, normal oxygen saturation and a normal lung examination rarely deteriorate, but because delayed onset is possible, they are observed for about 4 to 8 hours (commonly 6). If they remain symptom-free with normal saturation, they can be discharged with return instructions and drowning-prevention counseling.\n\nAdmission is indicated for any persistent cough, abnormal lung sounds, hypoxemia, abnormal mental status, or a significant history such as loss of consciousness or need for rescue breathing. Routine chest radiography is not needed in the asymptomatic child.",
+    "distractors": {
+      "A": "A 24-hour admission is unnecessary for a child who remains asymptomatic during a period of ED observation.",
+      "B": "Prophylactic antibiotics are not indicated after submersion in a swimming pool; they are reserved for signs of infection or grossly contaminated water.",
+      "C": "Immediate discharge does not allow time for delayed respiratory symptoms to appear.",
+      "E": "Corticosteroids have no proven benefit after submersion."
+    },
+    "pearl": "Well child after brief submersion: watch for several hours, then send home if still normal.",
+    "highYield": [
+      "Asymptomatic submersion patients with normal saturation and lungs can be discharged after about 4 to 8 hours of observation",
+      "Admit for cough, crackles, hypoxemia, altered mental status or a history of apnea or CPR",
+      "No routine role for prophylactic antibiotics or corticosteroids",
+      "Hypoxemia is the main injury in drowning; ventilation and oxygenation are the priorities in resuscitation",
+      "Drowning is a leading cause of injury death in children aged 1 to 4 years"
+    ]
+  },
+  "refs": ["Review: evaluation and disposition after pediatric submersion"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-env-f1-006",
+  "step": "qe",
+  "system": "environmental",
+  "discipline": "studies",
+  "topic": "Estimating radiation dose after whole-body exposure",
+  "difficulty": 3,
+  "tags": ["form-1", "acuity-none", "radiation", "disaster"],
+  "stem": "After an industrial accident involving an unshielded radioactive source, several workers arrive with possible whole-body exposure. They have been externally decontaminated. Clinicians must estimate the absorbed dose to guide triage and treatment, along with the time from exposure to the onset of vomiting.",
+  "lead": "Which laboratory test, repeated over the first 48 hours, best estimates the absorbed dose?",
+  "choices": [
+    {"id": "A", "text": "Absolute lymphocyte count"},
+    {"id": "B", "text": "Hemoglobin concentration"},
+    {"id": "C", "text": "Neutrophil count"},
+    {"id": "D", "text": "Platelet count"},
+    {"id": "E", "text": "Serum potassium"}
+  ],
+  "answer": "A",
+  "explanation": {
+    "summary": "Tests the most useful early laboratory marker of radiation dose: the rate and depth of decline in the absolute lymphocyte count.",
+    "correct": "Lymphocytes are among the most radiosensitive cells in the body and die within hours of significant exposure. A complete blood count with differential is drawn as soon as possible and repeated every 4 to 6 hours for the first 1 to 2 days. A 50% fall in lymphocytes within 24 hours, or an absolute count below about 1,000/mm3 at 48 hours, indicates a clinically significant dose; very low counts suggest a likely lethal dose without intensive treatment.\n\nOther early indicators are the time to onset of vomiting (earlier onset means higher dose) and, when available, chromosome analysis of lymphocytes (dicentric assay), which is the gold standard but takes days. Neutrophils and platelets fall later and determine the timing of the hematopoietic phase.",
+    "distractors": {
+      "B": "Red cells have a long lifespan, so hemoglobin falls only slowly and is not useful for early dose estimation.",
+      "C": "Neutrophils may briefly rise after exposure and fall over days to weeks, making them a poor early dose marker.",
+      "D": "Platelets fall over the following 1 to 3 weeks and predict bleeding risk, not early dose.",
+      "E": "Potassium is not a marker of radiation dose."
+    },
+    "pearl": "After radiation exposure, follow the lymphocyte count: the faster it falls, the higher the dose.",
+    "highYield": [
+      "Absolute lymphocyte count kinetics over 48 hours are the best early laboratory estimate of dose",
+      "Absolute lymphocyte count below about 1,000/mm3 at 48 hours suggests a significant exposure",
+      "Earlier onset of vomiting indicates a higher dose",
+      "Decontamination (removing clothing removes most external contamination) never takes priority over life-threatening injuries",
+      "The dicentric chromosome assay is the reference method for biodosimetry but takes days"
+    ]
+  },
+  "refs": ["Review: triage and biodosimetry after acute radiation exposure"],
+  "status": "draft-ai"
+}
+]

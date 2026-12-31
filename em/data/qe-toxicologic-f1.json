@@ -1,0 +1,499 @@
+[
+  {
+    "id": "em-tox-f1-001",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "treatment",
+    "topic": "Acetaminophen ingestion presenting after 8 hours",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-emergent", "acetaminophen", "acetylcysteine"],
+    "stem": "A 24-year-old woman presents 10 hours after taking a handful of extra-strength acetaminophen tablets following an argument with her partner. She took no other substances. She has mild nausea and vomited once. Temperature is 37.0°C, pulse 96/min, blood pressure 118/74 mm Hg and respirations 16/min. She has mild right upper quadrant tenderness. The laboratory reports that the serum acetaminophen concentration and liver panel will result in about 90 minutes.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Activated charcoal only"},
+      {"id": "B", "text": "Fomepizole intravenously"},
+      {"id": "C", "text": "Intravenous acetylcysteine now"},
+      {"id": "D", "text": "Oral acetylcysteine after level returns"},
+      {"id": "E", "text": "Withhold treatment until level returns"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "When a potentially toxic acetaminophen ingestion presents more than 8 hours after ingestion, acetylcysteine is started empirically without waiting for the level.",
+      "correct": "Acetylcysteine (NAC) replenishes glutathione and detoxifies NAPQI. It is nearly completely protective against hepatotoxicity when started within 8 hours of an acute ingestion, and its benefit falls steadily after that. Because this patient is already 10 hours out, every hour of delay matters, so NAC should be started now while the 4-hour-or-later level and transaminases are pending.\n\nOnce results return, the level is plotted on the treatment nomogram. If the level falls below the treatment line and the AST/ALT are normal, NAC can be stopped. If the level is above the line, or there is any detectable acetaminophen with elevated transaminases, the full course is continued. The intravenous route is preferred in the ED for a vomiting patient and has a shorter standard course.",
+      "distractors": {
+        "A": "Charcoal binds acetaminophen effectively only within a few hours of ingestion. At 10 hours it adds little and is never a substitute for NAC.",
+        "B": "Fomepizole inhibits alcohol dehydrogenase and is used for toxic alcohols. It has been studied as an adjunct in massive acetaminophen overdose but is not the primary therapy here.",
+        "D": "Delaying until the level returns loses protective time after the 8-hour mark. Oral NAC is effective but poorly tolerated in a vomiting patient.",
+        "E": "Waiting for the level is acceptable only when the patient presents early enough that the result will be available before 8 hours post-ingestion."
+      },
+      "pearl": "Past 8 hours after a possibly toxic acetaminophen ingestion, start NAC first and ask the nomogram questions later.",
+      "highYield": [
+        "NAC started within 8 hours of an acute acetaminophen ingestion nearly eliminates the risk of serious hepatotoxicity.",
+        "Use the treatment nomogram only for a single acute ingestion with a known time, using a level drawn at 4 hours or later.",
+        "Staggered or unknown-time ingestions: treat if acetaminophen is detectable or transaminases are elevated.",
+        "Early symptoms are mild or absent; transaminases typically begin to rise about 24 hours after ingestion.",
+        "Intravenous NAC can cause anaphylactoid reactions, usually managed by pausing the infusion and giving antihistamines."
+      ]
+    },
+    "refs": ["Review: acetaminophen overdose risk assessment and acetylcysteine timing"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-002",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "treatment",
+    "topic": "Tricyclic antidepressant overdose with QRS widening",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-critical", "tricyclic", "sodium-bicarbonate"],
+    "stem": "A 30-year-old man is brought in by EMS 1 hour after ingesting an unknown number of his amitriptyline tablets. He is drowsy and responds only to pain. Temperature is 37.9°C, pulse 128/min, blood pressure 88/54 mm Hg and respirations 14/min. Pupils are 6 mm, the skin is dry and bowel sounds are hypoactive. The ECG shows sinus tachycardia with a QRS duration of 150 ms and a terminal R wave of 4 mm in lead aVR.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Amiodarone IV"},
+      {"id": "B", "text": "Lidocaine IV"},
+      {"id": "C", "text": "Physostigmine IV"},
+      {"id": "D", "text": "Procainamide IV"},
+      {"id": "E", "text": "Sodium bicarbonate IV"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Hypertonic sodium bicarbonate is the first-line treatment for QRS widening, dysrhythmia or hypotension from tricyclic antidepressant poisoning.",
+      "correct": "Tricyclic antidepressants block fast sodium channels in the myocardium, which widens the QRS and produces a prominent terminal rightward axis (a tall R wave in aVR and deep S in I and aVL). A QRS above 100 ms predicts seizures and above 160 ms predicts ventricular dysrhythmias. Hypertonic sodium bicarbonate, given as repeated 1 to 2 mEq/kg boluses, overcomes the blockade by raising extracellular sodium and alkalinizing the serum, which reduces drug binding to the channel. Boluses are repeated until the QRS narrows and blood pressure improves, then an infusion targets a serum pH of roughly 7.50 to 7.55.\n\nThis patient also has anticholinergic features and is at high risk for seizures and airway loss, so intubation with avoidance of hypoventilation is often needed.",
+      "distractors": {
+        "A": "Amiodarone prolongs repolarization and has sodium-channel and beta-blocking effects. It can worsen hypotension and QT prolongation and is avoided in TCA toxicity.",
+        "B": "Lidocaine is a reasonable second-line agent for TCA-induced ventricular dysrhythmias that persist despite adequate alkalinization, not the first step.",
+        "C": "Physostigmine is contraindicated in TCA poisoning because it has precipitated bradycardia, asystole and seizures in patients with conduction abnormalities.",
+        "D": "Procainamide is a class IA sodium-channel blocker that adds to the TCA effect and can cause cardiovascular collapse. It is contraindicated."
+      },
+      "pearl": "Wide QRS after an antidepressant overdose: bicarbonate bolus first, and repeat it until the QRS narrows.",
+      "highYield": [
+        "TCA toxicity combines sodium-channel blockade, anticholinergic effects, alpha-1 blockade (hypotension) and GABA antagonism (seizures).",
+        "QRS above 100 ms predicts seizures; above 160 ms predicts ventricular dysrhythmias.",
+        "A terminal R wave above 3 mm in aVR is a classic ECG clue to sodium-channel blocker toxicity.",
+        "Treat TCA seizures with benzodiazepines; avoid phenytoin, which can worsen sodium-channel blockade.",
+        "Class IA and IC antiarrhythmics and physostigmine are contraindicated."
+      ],
+      "mnemonic": {
+        "type": "phrase",
+        "source": "classic",
+        "text": "Three Cs: coma, convulsions, cardiac toxicity",
+        "meaning": "The three ways tricyclic overdose kills: depressed consciousness needing airway support, seizures from GABA antagonism, and sodium-channel cardiotoxicity with wide-complex dysrhythmias and hypotension."
+      }
+    },
+    "refs": ["Review: sodium-channel blocker cardiotoxicity and bicarbonate therapy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-003",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "treatment",
+    "topic": "Refractory calcium channel blocker poisoning",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-critical", "geriatric", "calcium-channel-blocker", "high-dose-insulin"],
+    "stem": "A 68-year-old man is brought in 3 hours after intentionally ingesting his sustained-release verapamil. He is awake but lightheaded. Pulse is 44/min and blood pressure 72/38 mm Hg. Serum glucose is 286 mg/dL (no history of diabetes), potassium 3.6 mEq/L and lactate 4.8 mmol/L. He has received 2 L of crystalloid, three 1-g doses of calcium chloride, atropine and a norepinephrine infusion that has been titrated up, yet his blood pressure remains 78/40 mm Hg. Point-of-care ultrasound shows reduced left ventricular contractility.",
+    "lead": "Which of the following is the most appropriate additional therapy?",
+    "choices": [
+      {"id": "A", "text": "Flumazenil IV"},
+      {"id": "B", "text": "Glucagon infusion"},
+      {"id": "C", "text": "Hemodialysis"},
+      {"id": "D", "text": "High-dose insulin with dextrose"},
+      {"id": "E", "text": "Naloxone IV"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "High-dose insulin euglycemia therapy is the preferred escalation for calcium channel blocker poisoning with shock that persists despite fluids, calcium and vasopressors.",
+      "correct": "Calcium channel blockers impair myocardial contractility, slow nodal conduction and cause vasodilation. They also block insulin release from pancreatic beta cells, so hyperglycemia is common and its degree tracks with severity. In shock the stressed myocardium becomes dependent on carbohydrate, yet it cannot take up glucose without insulin. High-dose insulin (typically a 1 unit/kg bolus followed by an infusion of about 1 unit/kg/h, titrated upward) improves cardiac contractility and is supported by consensus guidance as a first-line therapy for CCB-induced myocardial dysfunction.\n\nDextrose is given to maintain euglycemia, and glucose and potassium are checked often. Its inotropic effect takes 15 to 60 minutes, so vasopressors continue in the meantime. Lipid emulsion, pacing and VA-ECMO are options for refractory cases.",
+      "distractors": {
+        "A": "Flumazenil reverses benzodiazepines and can precipitate seizures. It has no role in calcium channel blocker toxicity.",
+        "B": "Glucagon raises intracellular cAMP and may transiently improve heart rate, but its effect in CCB toxicity is modest and vomiting is common. High-dose insulin is preferred.",
+        "C": "Verapamil and other calcium channel blockers are highly protein bound with large volumes of distribution, so hemodialysis does not remove them meaningfully.",
+        "E": "Naloxone reverses opioids. This patient is awake and the bradycardia, hypotension and hyperglycemia point to a calcium channel blocker."
+      },
+      "pearl": "In CCB shock, hyperglycemia is a marker of severity and a clue that the heart is starving for insulin.",
+      "highYield": [
+        "Hyperglycemia helps distinguish calcium channel blocker from beta-blocker poisoning, which more often causes euglycemia or hypoglycemia.",
+        "Sustained-release preparations can cause delayed and prolonged toxicity; whole-bowel irrigation may be considered in an asymptomatic patient early.",
+        "High-dose insulin requires frequent glucose and potassium checks and dextrose supplementation.",
+        "Dihydropyridines cause vasodilation with reflex tachycardia; verapamil and diltiazem cause bradycardia and depressed contractility.",
+        "VA-ECMO is a rescue option for refractory cardiogenic shock from cardiotoxic drugs."
+      ]
+    },
+    "refs": ["Review: calcium channel blocker overdose and high-dose insulin euglycemia therapy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-004",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "diagnosis",
+    "topic": "Isopropyl alcohol ingestion",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-lower", "toxic-alcohol", "osmolar-gap"],
+    "stem": "A 45-year-old man is brought in by police after he was found intoxicated behind a pharmacy. He is drowsy but arousable and protecting his airway. Pulse is 92/min and blood pressure 128/80 mm Hg. His breath has a sweet, fruity odor. Serum ethanol is undetectable. Laboratory results: sodium 140 mEq/L, chloride 104 mEq/L, bicarbonate 24 mEq/L, glucose 98 mg/dL, BUN 14 mg/dL, measured osmolality 330 mOsm/kg (calculated 293 mOsm/kg). Serum acetone is strongly positive. Venous pH is 7.39.",
+    "lead": "Which substance did this patient most likely ingest?",
+    "choices": [
+      {"id": "A", "text": "Ethylene glycol"},
+      {"id": "B", "text": "Isopropyl alcohol"},
+      {"id": "C", "text": "Methanol"},
+      {"id": "D", "text": "Propylene glycol"},
+      {"id": "E", "text": "Salicylate"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Isopropyl alcohol produces an elevated osmolar gap and ketosis (acetone) without an anion gap metabolic acidosis.",
+      "correct": "Isopropyl alcohol is metabolized by alcohol dehydrogenase to acetone, which is a ketone and not an acid. The result is the signature combination of an elevated osmolar gap (here 37 mOsm/kg), positive serum or urine ketones and a normal anion gap (140 - 104 - 24 = 12) with a normal pH. Acetone gives a fruity breath odor. Patients are often more intoxicated than with an equivalent amount of ethanol, and large ingestions can cause hemorrhagic gastritis and hypotension.\n\nTreatment is supportive. Fomepizole is not indicated, because blocking metabolism would only prolong the parent alcohol's sedative effect and acetone itself is relatively nontoxic. Hemodialysis is reserved for rare cases with refractory hypotension or very high levels.",
+      "distractors": {
+        "A": "Ethylene glycol raises the osmolar gap early but then causes a severe anion gap metabolic acidosis from glycolic and oxalic acid, often with acute kidney injury. It does not produce acetone.",
+        "C": "Methanol is metabolized to formic acid, producing an anion gap metabolic acidosis and visual toxicity. Ketosis without acidosis does not fit.",
+        "D": "Propylene glycol toxicity usually follows prolonged infusions of drugs that use it as a diluent and causes a lactic acidosis, not isolated ketosis.",
+        "E": "Salicylate poisoning causes a respiratory alkalosis and anion gap metabolic acidosis with tinnitus. It does not cause a large osmolar gap."
+      },
+      "pearl": "Big osmolar gap, ketones, no acidosis: think rubbing alcohol.",
+      "highYield": [
+        "Osmolar gap equals measured minus calculated osmolality; calculated is 2 x Na + glucose/18 + BUN/2.8 (+ ethanol/3.7).",
+        "Isopropyl alcohol is converted to acetone, a ketone, so there is ketosis without acidosis.",
+        "Methanol and ethylene glycol cause an anion gap acidosis as their toxic acid metabolites accumulate.",
+        "A normal osmolar gap does not exclude a toxic alcohol late after ingestion, once metabolism to acids is complete.",
+        "Isopropyl alcohol treatment is supportive; fomepizole is not indicated."
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Isopropyl: ketosis without acidosis",
+        "meaning": "Of the alcohols that raise the osmolar gap, only isopropyl alcohol produces ketones while keeping the anion gap and pH normal, because its metabolite acetone is not an acid."
+      }
+    },
+    "refs": ["Review: osmolar gap and anion gap in toxic alcohol ingestion"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-005",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "treatment",
+    "topic": "Atropine endpoint in organophosphate poisoning",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-critical", "organophosphate", "atropine"],
+    "stem": "In a patient with severe organophosphate insecticide poisoning, intravenous atropine is given in escalating, doubling doses every few minutes.",
+    "lead": "Which clinical finding is the primary endpoint for adequate atropinization?",
+    "choices": [
+      {"id": "A", "text": "Drying of bronchial secretions"},
+      {"id": "B", "text": "Heart rate above 120/min"},
+      {"id": "C", "text": "Mydriasis"},
+      {"id": "D", "text": "Normal mental status"},
+      {"id": "E", "text": "Resolution of fasciculations"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Atropine in cholinergic poisoning is titrated to clear bronchorrhea and relieve bronchospasm, because respiratory failure is the main cause of death.",
+      "correct": "Organophosphates inhibit acetylcholinesterase, producing excess acetylcholine at muscarinic, nicotinic and central receptors. Deaths result mainly from respiratory failure caused by bronchorrhea, bronchospasm, respiratory muscle weakness and central apnea. Atropine is a muscarinic antagonist, so it reverses bronchorrhea and bronchospasm but does nothing for nicotinic effects such as fasciculations and paralysis.\n\nA typical approach starts with 1 to 2 mg IV (more in severe cases) and doubles the dose every 5 minutes until the chest is clear on auscultation and secretions have dried, with adequate oxygenation and blood pressure. Cumulative doses can be very large. Tachycardia is not a contraindication, because hypoxia and sympathetic stimulation often cause it, and it is not a reliable target.",
+      "distractors": {
+        "B": "Heart rate is an unreliable endpoint. Patients may be tachycardic from hypoxia or nicotinic stimulation before atropine, and chasing a heart rate wastes time and drug.",
+        "C": "Pupil size responds slowly and inconsistently to IV atropine, so waiting for mydriasis leads to underdosing while the airway floods.",
+        "D": "Mental status may remain depressed from central cholinergic effects, hypoxia or co-ingestants despite adequate peripheral atropinization.",
+        "E": "Fasciculations are a nicotinic effect that atropine does not reverse. Pralidoxime and supportive ventilation address nicotinic toxicity."
+      },
+      "pearl": "Atropinize until the lungs are dry, not until the pupils are big.",
+      "highYield": [
+        "Atropine treats muscarinic effects; pralidoxime regenerates acetylcholinesterase before aging and helps nicotinic weakness.",
+        "Decontaminate skin and remove clothing; staff need protective equipment to avoid secondary exposure.",
+        "Treat seizures with benzodiazepines.",
+        "Avoid succinylcholine for intubation because it is metabolized by cholinesterase and paralysis is prolonged.",
+        "Intermediate syndrome (proximal and respiratory weakness) can appear 1 to 4 days after apparent recovery."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "DUMBELS",
+        "meaning": ["Diarrhea", "Urination", "Miosis", "Bronchorrhea, bronchospasm, bradycardia", "Emesis", "Lacrimation", "Salivation and sweating"]
+      }
+    },
+    "refs": ["Review: cholinergic toxidrome and atropine titration"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-006",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "treatment",
+    "topic": "Pediatric iron ingestion with systemic toxicity",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-emergent", "peds", "iron", "deferoxamine"],
+    "stem": "A 2-year-old boy is brought in 4 hours after he was found with an open bottle of his mother's ferrous sulfate tablets. He has vomited four times and had two loose stools, one streaked with blood. He is fussy but consolable. Pulse is 146/min, blood pressure 92/56 mm Hg and capillary refill 3 seconds. Venous pH is 7.28, bicarbonate 15 mEq/L and anion gap 19. The 4-hour serum iron concentration is 620 mcg/dL. An abdominal radiograph shows several radiopaque tablets in the stomach. An isotonic fluid bolus has been started.",
+    "lead": "Which of the following is the most appropriate treatment?",
+    "choices": [
+      {"id": "A", "text": "Activated charcoal"},
+      {"id": "B", "text": "Deferoxamine infusion"},
+      {"id": "C", "text": "Dimercaprol intramuscularly"},
+      {"id": "D", "text": "Syrup of ipecac"},
+      {"id": "E", "text": "Succimer orally"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Intravenous deferoxamine is indicated for iron poisoning with systemic toxicity, such as metabolic acidosis, shock, altered mental status or a serum iron above about 500 mcg/dL.",
+      "correct": "Iron is directly corrosive to the gut and, once absorbed beyond the binding capacity of transferrin, disrupts mitochondrial function, causing lactic acidosis, shock and hepatic failure. This child has GI bleeding, an anion gap metabolic acidosis and a peak serum iron above 500 mcg/dL, which together indicate systemic toxicity and a need for chelation.\n\nDeferoxamine binds free iron to form ferrioxamine, which is excreted in the urine (classically turning it reddish-brown, though this is unreliable). It is given as a continuous infusion starting at about 15 mg/kg/h, along with aggressive fluid resuscitation, because rapid infusion causes hypotension. Whole-bowel irrigation may be considered when many tablets remain in the gut. Prolonged infusion beyond about 24 hours has been associated with acute lung injury.",
+      "distractors": {
+        "A": "Iron and other metals and ions are not adsorbed by activated charcoal, so it offers no benefit here.",
+        "C": "Dimercaprol (BAL) is used for arsenic, mercury and severe lead poisoning. It is not used for iron and may form toxic complexes.",
+        "D": "Ipecac is no longer recommended because induced vomiting delays definitive care and does not improve outcome; this child is already vomiting.",
+        "E": "Succimer is an oral chelator for lead poisoning. It does not effectively chelate iron in acute overdose."
+      },
+      "pearl": "Iron plus acidosis, shock or a level above 500: start deferoxamine, and push fluids alongside it.",
+      "highYield": [
+        "Elemental iron ingestions under about 20 mg/kg rarely cause toxicity; above 60 mg/kg can be life-threatening.",
+        "Absence of vomiting within 6 hours makes significant iron toxicity unlikely.",
+        "Classic stages: GI phase, latent phase, shock and acidosis, hepatotoxicity, then late gastric outlet scarring.",
+        "Iron is not bound by charcoal; consider whole-bowel irrigation when tablets are visible on radiograph.",
+        "Deferoxamine can cause hypotension if infused too rapidly."
+      ]
+    },
+    "refs": ["Review: iron poisoning stages and deferoxamine indications"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-007",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "treatment",
+    "topic": "Chronic lithium toxicity with neurotoxicity",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-emergent", "geriatric", "lithium", "hemodialysis"],
+    "stem": "A 72-year-old woman with bipolar disorder who has taken lithium carbonate for 20 years is brought in by her daughter for 4 days of increasing confusion, slurred speech and unsteady gait. Two weeks ago her primary care physician added hydrochlorothiazide for hypertension. Pulse is 64/min and blood pressure 108/66 mm Hg. She is disoriented, with a coarse tremor, myoclonic jerks and truncal ataxia. Serum lithium is 2.9 mEq/L. Creatinine is 2.2 mg/dL (baseline 1.0 mg/dL).",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      {"id": "A", "text": "Hemodialysis"},
+      {"id": "B", "text": "Isotonic saline alone"},
+      {"id": "C", "text": "Multidose activated charcoal"},
+      {"id": "D", "text": "Sodium polystyrene sulfonate"},
+      {"id": "E", "text": "Whole-bowel irrigation"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Chronic lithium toxicity with significant neurologic findings and impaired kidney function warrants hemodialysis.",
+      "correct": "Lithium is a small, water-soluble, non-protein-bound ion with a small volume of distribution, which makes it highly dialyzable. Chronic toxicity is common in older patients when renal clearance falls, here from a new thiazide (which increases proximal lithium reabsorption) and acute kidney injury. In chronic toxicity the serum level understates the brain burden, so neurologic findings matter more than the number.\n\nExpert consensus recommends extracorporeal removal when lithium is above 4.0 mEq/L with impaired kidney function, or when there is decreased consciousness, seizures or life-threatening dysrhythmias regardless of level. It is suggested for levels above 5.0, for significant confusion, or when the expected time to reach a safe level with optimal care exceeds 36 hours. This patient's confusion and myoclonus at 2.9 mEq/L with a doubled creatinine meet those criteria. Saline and stopping the thiazide are appropriate adjuncts, and a rebound level is checked after dialysis.",
+      "distractors": {
+        "B": "Isotonic fluids help restore renal lithium clearance and should be given, but alone they act too slowly for a patient with established neurotoxicity and kidney injury.",
+        "C": "Lithium, like other metals and ions, is not adsorbed by activated charcoal, so repeated doses do not enhance elimination.",
+        "D": "Sodium polystyrene sulfonate lowers lithium modestly in experimental settings but causes hypokalemia and GI complications and is not standard therapy.",
+        "E": "Whole-bowel irrigation can help after an acute ingestion of sustained-release lithium. It has no role in chronic toxicity, where the drug is already absorbed."
+      },
+      "pearl": "In chronic lithium toxicity, treat the brain, not the level: neurologic signs plus poor kidney function mean dialysis.",
+      "highYield": [
+        "Thiazides, ACE inhibitors, ARBs, NSAIDs and dehydration all raise lithium levels.",
+        "Chronic toxicity causes neurologic findings at lower levels than acute toxicity; acute toxicity is more GI-predominant.",
+        "SILENT (syndrome of irreversible lithium-effectuated neurotoxicity) can follow severe toxicity.",
+        "Lithium can cause nephrogenic diabetes insipidus and hypothyroidism with long-term use.",
+        "After hemodialysis, recheck levels because redistribution from tissue causes rebound."
+      ]
+    },
+    "refs": ["Review: lithium toxicity and indications for extracorporeal removal"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-008",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "studies",
+    "topic": "Delayed absorption in enteric-coated aspirin ingestion",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-emergent", "salicylate", "serial-levels"],
+    "stem": "A 34-year-old woman presents 4 hours after taking about 60 tablets of enteric-coated aspirin 325 mg. She reports mild nausea and ringing in her ears. Temperature is 37.1°C, pulse 98/min, blood pressure 124/78 mm Hg and respirations 20/min. She is alert and oriented. Venous pH is 7.43, bicarbonate 22 mEq/L. Serum salicylate concentration is 28 mg/dL. Creatinine and potassium are normal.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Apply the Done nomogram to stratify risk"},
+      {"id": "B", "text": "Discharge after psychiatric evaluation"},
+      {"id": "C", "text": "Hemodialysis"},
+      {"id": "D", "text": "Repeat salicylate level in 2 hours"},
+      {"id": "E", "text": "Whole-bowel irrigation"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Salicylate absorption can be delayed and erratic, especially with enteric-coated tablets or large ingestions, so levels are repeated until they are clearly falling.",
+      "correct": "About 19.5 g (roughly 300 mg/kg in a 65-kg adult) is a potentially severe ingestion. Enteric-coated tablets, pylorospasm and pharmacobezoar formation can delay absorption for many hours, so an early modest level does not exclude a rising one. Salicylate levels should be repeated about every 2 hours until two consecutive levels are declining and the patient is clinically improving, together with serial blood gases and electrolytes.\n\nMeanwhile, activated charcoal is reasonable for an alert patient, and urinary alkalinization with an intravenous bicarbonate infusion (with potassium repletion) is indicated for a symptomatic patient with a significant level. Discharge would be premature at this point.",
+      "distractors": {
+        "A": "The Done nomogram is unreliable and no longer recommended. It underestimates toxicity in chronic, enteric-coated and acidemic presentations.",
+        "B": "A single level 4 hours after an enteric-coated ingestion cannot exclude ongoing absorption, so medical clearance is not yet possible.",
+        "C": "Hemodialysis is indicated for very high levels (around 100 mg/dL, lower with kidney impairment), altered mental status, new hypoxemia or severe acidemia. None is present now.",
+        "E": "Whole-bowel irrigation is not routinely recommended for salicylates and is reserved for select cases, such as a documented bezoar, after discussion with toxicology."
+      },
+      "pearl": "One salicylate level is never enough: trend it until it falls twice.",
+      "highYield": [
+        "Classic early salicylate picture: tinnitus, vomiting, tachypnea and a mixed respiratory alkalosis with anion gap metabolic acidosis.",
+        "Acidemia shifts salicylate into the brain; avoid hypoventilation and, if intubation is unavoidable, match the prior minute ventilation.",
+        "Urinary alkalinization (target urine pH 7.5 to 8) enhances elimination; correct hypokalemia so the urine can be alkalinized.",
+        "Altered mental status in salicylate toxicity signals neurotoxicity and is an indication for hemodialysis.",
+        "Chronic salicylate toxicity in older adults is often misdiagnosed as sepsis or delirium."
+      ]
+    },
+    "refs": ["Review: salicylate poisoning, serial levels and elimination strategies"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-009",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "diagnosis",
+    "topic": "Serotonin syndrome in an adolescent",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-emergent", "peds", "serotonin-syndrome"],
+    "stem": "A 16-year-old girl who takes fluoxetine for depression is brought in by her parents after drinking most of a bottle of over-the-counter cough syrup containing dextromethorphan. Over 4 hours she has become agitated and tremulous. Temperature is 38.9°C, pulse 132/min, blood pressure 150/92 mm Hg and respirations 22/min. She is diaphoretic, with 7-mm pupils, hyperactive bowel sounds, hyperreflexia and sustained inducible clonus at both ankles. Muscle tone is increased more in the legs than in the arms.",
+    "lead": "What is the most likely diagnosis?",
+    "choices": [
+      {"id": "A", "text": "Anticholinergic toxicity"},
+      {"id": "B", "text": "Malignant hyperthermia"},
+      {"id": "C", "text": "Neuroleptic malignant syndrome"},
+      {"id": "D", "text": "Serotonin syndrome"},
+      {"id": "E", "text": "Sympathomimetic toxicity"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Serotonin syndrome is recognized by rapid onset after a serotonergic combination with clonus and hyperreflexia, typically more prominent in the lower extremities.",
+      "correct": "Dextromethorphan inhibits serotonin reuptake, and combined with an SSRI it can produce serotonin toxicity. The Hunter criteria require a serotonergic agent plus one of: spontaneous clonus; inducible clonus with agitation or diaphoresis; ocular clonus with agitation or diaphoresis; tremor with hyperreflexia; or hypertonia with temperature above 38°C and ocular or inducible clonus. This patient has inducible clonus, agitation, diaphoresis and fever. Onset is typically within hours, and hyperactive bowel sounds and lower-extremity predominance are characteristic.\n\nTreatment is stopping serotonergic drugs, benzodiazepines for agitation, supportive care and cyproheptadine for moderate cases. Severe hyperthermia (above about 41°C) requires sedation, paralysis with a nondepolarizing agent and intubation, because the heat comes from muscle activity.",
+      "distractors": {
+        "A": "Anticholinergic toxicity causes dry, flushed skin, decreased bowel sounds and urinary retention. Diaphoresis and clonus argue strongly against it.",
+        "B": "Malignant hyperthermia follows exposure to volatile anesthetics or succinylcholine and causes rigidity and hypercarbia, not clonus after an oral ingestion.",
+        "C": "Neuroleptic malignant syndrome follows dopamine antagonists, develops over days and causes lead-pipe rigidity with bradyreflexia rather than clonus.",
+        "E": "Sympathomimetic toxicity also causes agitation, diaphoresis and mydriasis, but clonus and hyperreflexia predominating in the legs point to serotonin excess."
+      },
+      "pearl": "Clonus is the fingerprint of serotonin toxicity.",
+      "highYield": [
+        "Common serotonergic combinations: SSRIs or SNRIs with tramadol, dextromethorphan, linezolid, MAO inhibitors, methylene blue, fentanyl or triptans.",
+        "Serotonin syndrome develops within hours; neuroleptic malignant syndrome evolves over days.",
+        "Cyproheptadine is a 5-HT2A antagonist available only orally; it can be crushed and given by nasogastric tube.",
+        "Antipyretics do not help, because the hyperthermia is driven by muscle activity.",
+        "Avoid physical restraints that promote isometric muscle contraction and worsen hyperthermia."
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Serotonin shakes; neuroleptic is a lead pipe",
+        "meaning": "Serotonin syndrome produces clonus, tremor and hyperreflexia over hours, while neuroleptic malignant syndrome produces stiff, lead-pipe rigidity with slow, sluggish reflexes over days."
+      }
+    },
+    "refs": ["Review: serotonin syndrome diagnostic criteria and management"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-010",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "treatment",
+    "topic": "Local anesthetic systemic toxicity",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-critical", "local-anesthetic", "lipid-emulsion"],
+    "stem": "A 40-year-old man undergoes repair of extensive lacerations of the back after a motorcycle crash. Over 20 minutes he receives a large volume of bupivacaine 0.5%. He then reports perioral numbness and a metallic taste, becomes confused and has a generalized seizure. After the seizure, pulse is 42/min with a wide QRS and blood pressure 68/40 mm Hg. He has been given oxygen with bag-mask ventilation and midazolam, and the seizure has stopped.",
+    "lead": "Which of the following is the most appropriate next treatment?",
+    "choices": [
+      {"id": "A", "text": "Flumazenil IV"},
+      {"id": "B", "text": "Intravenous lipid emulsion 20%"},
+      {"id": "C", "text": "Naloxone IV"},
+      {"id": "D", "text": "Phenytoin IV"},
+      {"id": "E", "text": "Sodium bicarbonate IV"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Intravenous lipid emulsion is the specific therapy for local anesthetic systemic toxicity with cardiovascular compromise.",
+      "correct": "Local anesthetic systemic toxicity (LAST) typically progresses from perioral numbness, tinnitus and metallic taste to seizures and then cardiovascular toxicity with bradycardia, conduction delay, ventricular dysrhythmias and collapse. Bupivacaine is especially cardiotoxic because it binds cardiac sodium channels tightly.\n\nManagement is airway control, benzodiazepines for seizures and early 20% lipid emulsion. A common regimen for adults over 70 kg is a 100-mL bolus over 2 to 3 minutes followed by an infusion of about 250 mL over 15 to 20 minutes, with repeat boluses for persistent instability. Lipid is thought to act as a sink for lipophilic drug and to improve cardiac energy use. If cardiac arrest occurs, epinephrine is given in reduced doses (1 mcg/kg or less), and vasopressin, calcium channel blockers, beta-blockers and further local anesthetics are avoided.",
+      "distractors": {
+        "A": "Flumazenil would reverse the midazolam controlling his seizures and could precipitate further seizures. It has no role in LAST.",
+        "C": "Naloxone reverses opioid effects. Nothing in this sequence suggests opioid toxicity.",
+        "D": "Phenytoin is a sodium-channel blocker that can worsen local anesthetic cardiotoxicity. Benzodiazepines are the preferred anticonvulsants.",
+        "E": "Bicarbonate may be useful as an adjunct for QRS widening, but lipid emulsion is the specific, guideline-endorsed therapy for LAST."
+      },
+      "pearl": "Numb lips, seizure, then a failing heart after a big dose of local: reach for lipid.",
+      "highYield": [
+        "Maximum doses: lidocaine about 4.5 mg/kg plain or 7 mg/kg with epinephrine; bupivacaine about 2.5 mg/kg plain or 3 mg/kg with epinephrine.",
+        "A 1% solution contains 10 mg/mL; 0.5% contains 5 mg/mL.",
+        "Avoid propofol to treat LAST seizures in an unstable patient, because it depresses the myocardium.",
+        "In LAST cardiac arrest, use reduced epinephrine doses and prolonged resuscitation; consider ECMO.",
+        "Aspirate before injecting and give large doses incrementally to prevent LAST."
+      ]
+    },
+    "refs": ["Review: local anesthetic systemic toxicity recognition and lipid emulsion therapy"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-011",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "diagnosis",
+    "topic": "Cannabinoid hyperemesis syndrome features",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-lower", "cannabis", "hyperemesis"],
+    "stem": "Patients with recurrent episodes of severe nausea and vomiting are often evaluated in the emergency department for cannabinoid hyperemesis syndrome.",
+    "lead": "Which historical feature is most characteristic of this syndrome?",
+    "choices": [
+      {"id": "A", "text": "Bloody emesis"},
+      {"id": "B", "text": "Fever and leukocytosis"},
+      {"id": "C", "text": "Onset after first-time use"},
+      {"id": "D", "text": "Prominent watery diarrhea"},
+      {"id": "E", "text": "Symptom relief with hot bathing"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Cannabinoid hyperemesis syndrome is cyclic vomiting in long-term, frequent cannabis users, classically relieved by hot showers or baths.",
+      "correct": "Cannabinoid hyperemesis syndrome occurs in people who have used cannabis heavily (often daily) for months to years. Episodes of intractable nausea, vomiting and diffuse abdominal pain recur, separated by symptom-free periods. Many patients discover that compulsive hot showers or baths relieve symptoms, which is a highly characteristic clue. Laboratory work is usually unremarkable apart from effects of vomiting.\n\nED treatment includes fluids and antiemetics. Conventional antiemetics often work poorly; haloperidol or droperidol and topical capsaicin cream on the abdomen are commonly used. The definitive treatment is sustained cannabis cessation, and symptoms can take weeks to resolve.",
+      "distractors": {
+        "A": "Hematemesis suggests a Mallory-Weiss tear, peptic ulcer or variceal bleeding. It can occur after forceful vomiting but is not a defining feature.",
+        "B": "Fever and leukocytosis suggest an infectious or inflammatory cause, such as gastroenteritis or appendicitis, and would prompt a broader workup.",
+        "C": "The syndrome follows prolonged, frequent use, often years. It does not occur after a single first exposure.",
+        "D": "Diarrhea is not a prominent feature; its presence suggests infectious gastroenteritis or another diagnosis."
+      },
+      "pearl": "Daily cannabis plus cyclic vomiting plus long hot showers equals cannabinoid hyperemesis.",
+      "highYield": [
+        "The syndrome typically occurs with at least weekly, usually daily, use over a prolonged period.",
+        "Haloperidol or droperidol and topical capsaicin are often more effective than ondansetron.",
+        "Opioids should be avoided for the abdominal pain.",
+        "Recurrent vomiting can cause hypokalemia, acute kidney injury and esophageal injury.",
+        "Symptoms resolve with sustained abstinence; counseling on cessation is the key disposition step."
+      ]
+    },
+    "refs": ["Review: cannabinoid hyperemesis syndrome diagnosis and treatment"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-tox-f1-012",
+    "step": "qe",
+    "system": "toxicologic",
+    "discipline": "treatment",
+    "topic": "Substances poorly adsorbed by activated charcoal",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-none", "activated-charcoal", "decontamination"],
+    "stem": "Activated charcoal is considered for gastrointestinal decontamination of several overdoses that present within 1 to 2 hours of ingestion.",
+    "lead": "Which of the following is poorly adsorbed by activated charcoal?",
+    "choices": [
+      {"id": "A", "text": "Aspirin"},
+      {"id": "B", "text": "Carbamazepine"},
+      {"id": "C", "text": "Lithium"},
+      {"id": "D", "text": "Phenobarbital"},
+      {"id": "E", "text": "Theophylline"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Small ions and metals such as lithium and iron, alcohols, hydrocarbons and caustics are not meaningfully adsorbed by activated charcoal.",
+      "correct": "Activated charcoal has an enormous porous surface that binds most organic drug molecules. It works poorly for small, highly ionized or polar substances, including lithium, iron and other metals, potassium, alcohols and glycols, and it is contraindicated for caustics and hydrocarbons, where it adds aspiration risk and obscures endoscopy.\n\nCharcoal is most useful within about 1 hour of a potentially serious ingestion in a patient with a protected airway. Multiple doses enhance elimination of a few drugs through gut dialysis or interruption of enterohepatic recirculation, most notably carbamazepine, phenobarbital, dapsone, quinine and theophylline.",
+      "distractors": {
+        "A": "Aspirin is well adsorbed by charcoal, and charcoal is commonly given after salicylate ingestion, sometimes repeated when absorption is delayed.",
+        "B": "Carbamazepine binds charcoal well, and multiple-dose charcoal is recommended for life-threatening carbamazepine ingestions.",
+        "D": "Phenobarbital binds charcoal, and multiple-dose charcoal shortens its elimination half-life in serious overdose.",
+        "E": "Theophylline binds charcoal, and multiple doses enhance its elimination through gut dialysis."
+      },
+      "pearl": "Charcoal does not bind metals, ions, alcohols, caustics or hydrocarbons.",
+      "highYield": [
+        "Standard single dose is about 1 g/kg (adult typically 50 g), ideally within 1 hour of ingestion.",
+        "Contraindications include an unprotected airway, caustic ingestion, hydrocarbons and suspected bowel obstruction or perforation.",
+        "Multiple-dose charcoal candidates: carbamazepine, dapsone, phenobarbital, quinine and theophylline.",
+        "Whole-bowel irrigation is an option for agents charcoal does not bind, such as iron, lithium and drug packets."
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "original",
+        "text": "CHAMP",
+        "meaning": ["Caustics (acids and alkalis)", "Hydrocarbons", "Alcohols and glycols", "Metals, including iron and lithium", "Potassium and other simple ions"]
+      }
+    },
+    "refs": ["Review: activated charcoal indications and limitations"],
+    "status": "draft-ai"
+  }
+]

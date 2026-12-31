@@ -1,0 +1,500 @@
+[
+  {
+    "id": "em-procb-f1-001",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Point-of-care echo showing tamponade physiology",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-critical", "pocus", "pericardiocentesis", "tamponade"],
+    "stem": "A 58-year-old woman with metastatic lung cancer presents with 3 days of worsening dyspnea and lightheadedness. Blood pressure is 78/50 mm Hg, pulse 128/min, respiratory rate 28/min and oxygen saturation 93% on room air. Her neck veins are distended. Bedside ultrasound from the subxiphoid window shows a large circumferential anechoic collection surrounding the heart, with the right ventricular free wall bowing inward during diastole. The inferior vena cava measures 2.4 cm and does not change in size with respiration. Lung sliding is present bilaterally.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Furosemide 40 mg IV"},
+      {"id": "B", "text": "Intubation and mechanical ventilation"},
+      {"id": "C", "text": "Pericardiocentesis"},
+      {"id": "D", "text": "Systemic thrombolysis"},
+      {"id": "E", "text": "Tube thoracostomy"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Recognize sonographic tamponade (effusion with right ventricular diastolic collapse and a plethoric IVC) in a hypotensive patient and drain the pericardium.",
+      "correct": "A large pericardial effusion with right ventricular diastolic collapse and a dilated, non-collapsing inferior vena cava in a hypotensive patient is cardiac tamponade until proven otherwise. Right ventricular collapse during diastole is a sensitive and fairly specific sign because the thin-walled RV is the first chamber compressed when pericardial pressure exceeds its filling pressure. Right atrial collapse during systole is an earlier, less specific sign. The plethoric IVC reflects high right-sided pressure.\n\nThe definitive treatment is drainage. Ultrasound-guided pericardiocentesis, typically from a subxiphoid or parasternal approach chosen where the fluid pocket is largest and closest to the probe, rapidly restores filling. Removing even a small volume can produce a dramatic rise in blood pressure. A fluid bolus can be a short bridge while preparing, but it does not replace drainage.",
+      "distractors": {
+        "A": "Diuresis lowers preload in a patient whose cardiac output already depends on high filling pressure. It worsens tamponade and can precipitate arrest.",
+        "B": "Positive-pressure ventilation raises intrathoracic pressure and further reduces venous return. Intubating a patient in tamponade before drainage often causes cardiovascular collapse.",
+        "D": "Thrombolysis treats massive pulmonary embolism, which can also dilate the IVC but shows a dilated RV, not a compressed one surrounded by fluid. Lysis risks hemorrhage into a malignant effusion.",
+        "E": "Tube thoracostomy treats pneumothorax or hemothorax. Lung sliding is present and the problem is pericardial, not pleural."
+      },
+      "pearl": "Effusion plus RV diastolic collapse plus a fat IVC in a hypotensive patient means drain the pericardium now.",
+      "highYield": [
+        "Tamponade is a clinical diagnosis supported by ultrasound; effusion size matters less than the rate of accumulation",
+        "Right atrial systolic collapse appears early; right ventricular diastolic collapse is more specific",
+        "A plethoric IVC (over about 2.1 cm with under 50% collapse) supports elevated right atrial pressure",
+        "Avoid diuretics, vasodilators and, when possible, positive-pressure ventilation before drainage",
+        "Ultrasound guidance lets the operator choose the entry site with the largest fluid pocket and no intervening liver or lung"
+      ]
+    },
+    "refs": ["Review: ultrasound signs of cardiac tamponade and guided pericardiocentesis"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-002",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "disposition",
+    "topic": "Positive FAST in a hypotensive blunt trauma patient",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-critical", "fast-exam", "blunt-trauma"],
+    "stem": "A 34-year-old man is brought in after a high-speed motorcycle crash. After 2 units of emergency-release red cells his blood pressure is 76/40 mm Hg and pulse 136/min. Airway is secure and breath sounds are equal. The pelvic radiograph is normal. Bedside ultrasound shows an anechoic stripe between the liver and the right kidney that extends into the right paracolic gutter. The subxiphoid cardiac view shows no pericardial fluid, and both pleural spaces appear normal.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Angiographic embolization"},
+      {"id": "B", "text": "CT of abdomen and pelvis"},
+      {"id": "C", "text": "Diagnostic peritoneal aspiration"},
+      {"id": "D", "text": "Repeat FAST in 30 minutes"},
+      {"id": "E", "text": "Transfer to operating room for laparotomy"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "A hemodynamically unstable blunt trauma patient with free intraperitoneal fluid on FAST needs immediate laparotomy, not further imaging.",
+      "correct": "An anechoic stripe in the hepatorenal space (Morison pouch) is free intraperitoneal fluid, which in blunt trauma is presumed to be blood. The right upper quadrant view is the most sensitive single FAST window because fluid tends to collect there first in a supine patient.\n\nIn a patient who remains hypotensive despite blood transfusion, a positive FAST identifies the abdomen as the source of hemorrhage and is an indication for immediate operative control. Leaving the resuscitation bay for CT in an unstable patient risks arrest in the scanner. The normal pelvic radiograph and the normal cardiac and pleural views make other sources less likely.",
+      "distractors": {
+        "A": "Angioembolization suits pelvic arterial bleeding or selected solid-organ injuries in patients who respond to resuscitation. This patient has free intraperitoneal blood and a normal pelvis, and is not stable enough for the angiography suite.",
+        "B": "CT is the right test for a hemodynamically stable patient, positive or negative FAST. It is unsafe in persistent hypotension.",
+        "C": "Diagnostic peritoneal aspiration is useful when FAST is equivocal or unavailable. Here the FAST is clearly positive, so aspiration adds delay and nothing else.",
+        "D": "Serial FAST helps in a stable patient with an initially negative study. Waiting 30 minutes in a hypotensive patient with known hemoperitoneum delays hemorrhage control."
+      },
+      "pearl": "Unstable plus positive FAST goes to the operating room; stable plus positive FAST goes to CT.",
+      "highYield": [
+        "Morison pouch (hepatorenal space) is the most sensitive single FAST view in a supine patient",
+        "FAST needs roughly 200 mL or more of intraperitoneal fluid to be seen reliably; a negative scan does not exclude injury",
+        "FAST does not evaluate the retroperitoneum well, so pelvic and retroperitoneal bleeding can be missed",
+        "Include the inferior pole of the kidney and the paracolic gutter to improve sensitivity",
+        "Extended FAST adds bilateral anterior chest windows for pneumothorax"
+      ]
+    },
+    "refs": ["Review: FAST examination and decision-making in unstable blunt abdominal trauma"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-003",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "studies",
+    "topic": "Most specific lung ultrasound sign of pneumothorax",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-emergent", "lung-ultrasound", "pneumothorax"],
+    "stem": "During an extended FAST examination of a patient with chest trauma, the emergency physician evaluates the anterior chest with a linear transducer to look for pneumothorax.",
+    "lead": "Which ultrasound finding is most specific for pneumothorax?",
+    "choices": [
+      {"id": "A", "text": "A-lines"},
+      {"id": "B", "text": "Absent lung sliding"},
+      {"id": "C", "text": "Barcode sign on M-mode"},
+      {"id": "D", "text": "Lung point"},
+      {"id": "E", "text": "Seashore sign on M-mode"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "The lung point, where sliding lung meets non-sliding pleura, is essentially pathognomonic for pneumothorax; absent sliding alone is sensitive but not specific.",
+      "correct": "Normally the visceral and parietal pleura slide against each other with respiration, producing a shimmering pleural line and, on M-mode, a granular 'seashore' pattern below the line. Air in the pleural space separates the layers, so sliding disappears and M-mode shows only horizontal lines (the barcode or stratosphere sign).\n\nAbsent sliding is sensitive but has many other causes: mainstem intubation, apnea, pleurodesis, bullae, large consolidation or adhesions. The lung point is the spot on the chest wall where the edge of the collapsed lung intermittently contacts the parietal pleura, so sliding appears and disappears at a fixed location with each breath. It is close to 100% specific for pneumothorax, although it may not be found when the lung is completely collapsed.",
+      "distractors": {
+        "A": "A-lines are horizontal reverberations of the pleural line. They appear both in normal aerated lung and in pneumothorax, so they do not distinguish the two.",
+        "B": "Absent sliding is the first clue and is highly sensitive, but it also occurs with right mainstem intubation, apnea, adhesions and bullous disease.",
+        "C": "The barcode sign is the M-mode equivalent of absent sliding. It has the same limitations and is not specific.",
+        "E": "The seashore sign is the M-mode pattern of normal sliding. Its presence at the probe site rules out pneumothorax there."
+      },
+      "pearl": "No sliding suggests pneumothorax; a lung point proves it.",
+      "highYield": [
+        "Presence of lung sliding, B-lines or a lung pulse at the probe site rules out pneumothorax at that location",
+        "Absent sliding is sensitive but not specific: think mainstem intubation, apnea, adhesions, bullae",
+        "Lung point is near 100% specific; its position also roughly indicates pneumothorax size",
+        "Scan the least dependent part of the chest first: anterior chest in a supine patient",
+        "Ultrasound is more sensitive than a supine chest radiograph for traumatic pneumothorax"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Sliding missing = suspicion; lung point = proof",
+        "meaning": "Loss of sliding raises suspicion but has look-alikes. Finding the transition point where sliding starts and stops with each breath confirms a pneumothorax."
+      }
+    },
+    "refs": ["Review: lung ultrasound signs of pneumothorax"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-004",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "studies",
+    "topic": "Transducer frequency, resolution and penetration",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-none", "ultrasound-physics", "knobology"],
+    "stem": "An emergency physician switches from a 2 to 5 MHz curvilinear transducer to a 10 to 15 MHz linear transducer while scanning a patient.",
+    "lead": "Which effect on the image is expected from this change?",
+    "choices": [
+      {"id": "A", "text": "Better resolution, less penetration"},
+      {"id": "B", "text": "Better resolution, more penetration"},
+      {"id": "C", "text": "Lower resolution, less penetration"},
+      {"id": "D", "text": "Lower resolution, more penetration"},
+      {"id": "E", "text": "No change in either"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Higher transducer frequency gives better axial resolution but is attenuated faster, so it images shallow structures well and deep structures poorly.",
+      "correct": "Ultrasound frequency trades resolution against depth. Shorter wavelengths (higher frequencies) allow finer axial resolution, so small structures such as nerves, vessels, tendons, the pleural line and superficial foreign bodies appear sharper. However, attenuation in tissue increases with frequency, so high-frequency sound loses energy quickly and cannot image deep structures.\n\nThat is why a high-frequency linear probe is chosen for vascular access, soft tissue, ocular, musculoskeletal and pleural work, while a low-frequency curvilinear or phased-array probe is chosen for the abdomen, pelvis and heart.",
+      "distractors": {
+        "B": "Higher frequency improves resolution but always reduces penetration because attenuation rises with frequency.",
+        "C": "Penetration does fall, but resolution improves rather than worsens at higher frequency.",
+        "D": "This describes moving in the opposite direction, from a high-frequency to a low-frequency probe.",
+        "E": "Frequency directly determines both wavelength (resolution) and attenuation (depth), so the image changes substantially."
+      },
+      "pearl": "High frequency: high detail, shallow. Low frequency: low detail, deep.",
+      "highYield": [
+        "Higher frequency means shorter wavelength, better axial resolution and greater attenuation",
+        "Linear high-frequency probes: vascular access, soft tissue, ocular, musculoskeletal, pleura",
+        "Curvilinear low-frequency probes: abdomen, pelvis, aorta, FAST",
+        "Phased-array probes: small footprint for imaging between ribs, mainly cardiac",
+        "Gain changes brightness only; it does not improve resolution or penetration"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "High hertz, high detail, short reach",
+        "meaning": "Raising transducer frequency sharpens the image but the beam is absorbed sooner, so pick high frequency for superficial targets and low frequency for deep ones."
+      }
+    },
+    "refs": ["Review: ultrasound physics, transducer selection and image optimization"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-005",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Direction of manual detorsion for testicular torsion",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-emergent", "peds", "testicular-torsion", "detorsion"],
+    "stem": "A 14-year-old boy presents 2 hours after sudden severe left scrotal pain with vomiting. The left testis is high-riding with a horizontal lie and the cremasteric reflex is absent on the left. Color Doppler shows no intratesticular flow on the left. The urologist is 90 minutes away. After analgesia, the emergency physician attempts manual detorsion while standing at the foot of the bed.",
+    "lead": "In which direction should the left testis initially be rotated?",
+    "choices": [
+      {"id": "A", "text": "Inferior to superior"},
+      {"id": "B", "text": "Lateral to medial"},
+      {"id": "C", "text": "Medial to lateral"},
+      {"id": "D", "text": "Posterior to anterior"},
+      {"id": "E", "text": "Superior to inferior"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Most testicular torsions twist medially, so manual detorsion starts by rotating the testis medial to lateral, like opening a book.",
+      "correct": "Roughly two thirds or more of torsions twist toward the midline, so the first attempt rotates the anterior surface of the testis outward, from medial to lateral, toward the thigh. Viewed from the foot of the bed this is clockwise for the left testis and counterclockwise for the right. Torsion is often more than one full turn, so 180 to 360 degrees or more may be needed.\n\nSuccess is shown by sudden pain relief, a lower and more vertical lie and return of Doppler flow. If pain worsens or the testis rises, the twist may be lateral and the rotation should be reversed. Detorsion buys time but does not replace surgery: urgent exploration and bilateral orchiopexy are still required because residual twist is common.",
+      "distractors": {
+        "A": "Rotation about the long axis of the cord is what untwists torsion; vertical movement of the testis does not untwist the cord.",
+        "B": "Lateral-to-medial rotation would tighten the more common medial twist. It is the second attempt if the first direction makes pain worse.",
+        "D": "Torsion twists around the vertical axis of the spermatic cord, not front to back, so anterior lifting does not help.",
+        "E": "Pulling the testis downward does not untwist the cord and can increase pain."
+      },
+      "pearl": "Open the book: rotate the testis outward toward the thigh, then reassess pain, lie and Doppler flow.",
+      "highYield": [
+        "Testicular salvage falls sharply after about 6 hours of ischemia; do not delay surgery for imaging when the clinical picture is clear",
+        "Manual detorsion: medial to lateral first; reverse direction if pain worsens",
+        "Endpoints: pain relief, lower vertical lie, restored Doppler flow",
+        "Successful detorsion still needs urgent surgical exploration and bilateral orchiopexy",
+        "Absent cremasteric reflex strongly supports torsion; a present reflex makes it less likely but does not exclude it"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "classic",
+        "text": "Open the book",
+        "meaning": "Picture both testes as the covers of a book facing you from the foot of the bed; opening the book rotates each testis outward, medial to lateral, which undoes the usual medial twist."
+      }
+    },
+    "refs": ["Review: manual detorsion technique and timing in testicular torsion"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-006",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "disposition",
+    "topic": "Bedside aortic ultrasound in an unstable older man",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-critical", "geriatric", "aortic-ultrasound", "aaa"],
+    "stem": "A 76-year-old man with a long smoking history presents after a syncopal episode with sudden severe low back and left flank pain. Blood pressure is 84/52 mm Hg and pulse 118/min. Bedside ultrasound of the abdominal aorta in transverse view shows a mid-abdominal aortic diameter of 7.1 cm measured outer wall to outer wall, with an eccentric layer of echogenic material along the inner wall. No free intraperitoneal fluid is seen.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Aggressive crystalloid to normotension"},
+      {"id": "B", "text": "CT angiography of abdomen and pelvis"},
+      {"id": "C", "text": "Immediate vascular surgery to operating room"},
+      {"id": "D", "text": "Nicardipine infusion"},
+      {"id": "E", "text": "Urology consultation for ureteral stone"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "A hypotensive patient with a large abdominal aortic aneurysm on bedside ultrasound and a compatible presentation is presumed to have rupture and goes straight to surgery.",
+      "correct": "An aortic diameter over 3 cm is aneurysmal, and 7.1 cm with mural thrombus is a large aneurysm. Combined with syncope, back and flank pain and hypotension, this is a ruptured AAA until proven otherwise. Bedside ultrasound reliably detects the aneurysm but is poor at showing rupture itself, because most ruptures bleed into the retroperitoneum rather than the peritoneal cavity. The absence of free fluid therefore does not reassure.\n\nAn unstable patient should go directly to the operating room or hybrid suite for open or endovascular repair, with emergency blood products and permissive hypotension. CT angiography is reserved for patients stable enough to travel safely, usually to plan endovascular repair.",
+      "distractors": {
+        "A": "Large-volume crystalloid to a normal blood pressure dilutes clotting factors and can worsen bleeding. Permissive hypotension with blood products is preferred until the aorta is controlled.",
+        "B": "CT angiography is appropriate for a hemodynamically stable patient with a suspected AAA. Sending a hypotensive patient to CT delays definitive care and risks arrest.",
+        "D": "Blood pressure lowering is for aortic dissection or a hypertensive patient with a symptomatic aneurysm. This patient is already hypotensive.",
+        "E": "Ruptured AAA is a classic mimic of renal colic in older adults. Hypotension and a 7 cm aorta make a stone the wrong diagnosis."
+      },
+      "pearl": "Ultrasound finds the aneurysm, not the rupture; in an unstable patient the aneurysm is enough to call the surgeon.",
+      "highYield": [
+        "Measure the aorta outer wall to outer wall in transverse view; over 3 cm is aneurysmal",
+        "Mural thrombus can mimic the lumen; measuring only the flowing lumen underestimates aneurysm size",
+        "Most AAA ruptures are retroperitoneal, so a negative FAST does not exclude rupture",
+        "Unstable with known or newly found AAA: operating room; stable: CT angiography",
+        "Renal colic diagnosed for the first time in a patient over 60 should prompt a look at the aorta"
+      ]
+    },
+    "refs": ["Review: emergency ultrasound of the abdominal aorta and management of ruptured AAA"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-007",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Epistaxis not controlled by anterior packing",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-emergent", "geriatric", "epistaxis", "posterior-packing"],
+    "stem": "A 72-year-old man taking apixaban for atrial fibrillation presents with 1 hour of epistaxis. After 20 minutes of firm pressure, topical oxymetazoline and placement of a well-seated anterior nasal tampon on the right, blood continues to run down the posterior pharynx and he is spitting blood. No anterior bleeding site was seen before packing. Blood pressure is 168/94 mm Hg, pulse 98/min and hemoglobin 12.1 g/dL.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Andexanet alfa infusion"},
+      {"id": "B", "text": "Bilateral silver nitrate cautery"},
+      {"id": "C", "text": "Discharge with ENT follow-up"},
+      {"id": "D", "text": "Posterior packing and admission"},
+      {"id": "E", "text": "Topical tranexamic acid and discharge"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Ongoing bleeding into the pharynx despite a properly placed anterior pack indicates a posterior source that needs posterior packing (or a balloon device) and admission.",
+      "correct": "Most nosebleeds arise anteriorly from Kiesselbach plexus and stop with pressure, vasoconstrictors, cautery or an anterior pack. Persistent bleeding down the back of the throat despite a well-placed anterior pack suggests a posterior source, usually from branches of the sphenopalatine artery. Posterior bleeds are more common in older patients and those on anticoagulants or with hypertension.\n\nThe next step is a posterior pack, most often a double-balloon device or a Foley catheter balloon inflated in the nasopharynx combined with an anterior pack. Posterior packs carry risks of hypoxia, aspiration, dysrhythmia and pressure necrosis, so these patients are admitted to a monitored setting with otolaryngology involvement; persistent bleeding may need endoscopic sphenopalatine ligation or embolization.",
+      "distractors": {
+        "A": "Anticoagulant reversal is reserved for life-threatening bleeding that local measures cannot control. This bleed is being controlled locally and his hemoglobin is stable, while reversal carries thrombotic risk.",
+        "B": "Silver nitrate works only on a visible anterior vessel with minimal active bleeding. Bilateral septal cautery risks septal perforation and does not reach a posterior source.",
+        "C": "Discharging a patient who is still actively bleeding despite an anterior pack is unsafe.",
+        "E": "Topical tranexamic acid can help anterior bleeding but does not reliably stop a posterior bleed, and the patient is still bleeding."
+      },
+      "pearl": "Bleeding down the throat with a good anterior pack in place means think posterior: balloon or posterior pack and admit.",
+      "highYield": [
+        "Anterior epistaxis (about 90%) comes from Kiesselbach plexus; posterior bleeding comes from sphenopalatine artery branches",
+        "Clues to a posterior source: bleeding from both nares or down the pharynx despite anterior packing, no visible anterior site",
+        "Posterior packs require admission with monitoring for hypoxia, aspiration and dysrhythmia",
+        "Never cauterize both sides of the septum at once: risk of septal perforation",
+        "Refractory posterior bleeding: endoscopic sphenopalatine artery ligation or embolization"
+      ]
+    },
+    "refs": ["Review: anterior versus posterior epistaxis and nasal packing techniques"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-008",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Orbital compartment syndrome after blunt trauma",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-critical", "lateral-canthotomy", "eye-trauma"],
+    "stem": "A 29-year-old man is punched in the left eye 1 hour before arrival. He has severe eye pain and his left visual acuity is counting fingers. The left eye is proptotic, the eyelids are tense, extraocular movements are restricted in all directions and there is a left relative afferent pupillary defect. Tonometry shows intraocular pressure of 54 mm Hg on the left and 15 mm Hg on the right. CT shows a hyperdense collection behind the left globe, stretching the optic nerve, with an intact globe.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Acetazolamide and topical timolol alone"},
+      {"id": "B", "text": "Lateral canthotomy and cantholysis"},
+      {"id": "C", "text": "Mannitol and repeat tonometry in 1 hour"},
+      {"id": "D", "text": "Ophthalmology follow-up the next day"},
+      {"id": "E", "text": "Urgent MRI of the orbits"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Retrobulbar hemorrhage with vision loss, proptosis and high intraocular pressure is orbital compartment syndrome and needs immediate lateral canthotomy with inferior cantholysis.",
+      "correct": "Blood behind the globe in the closed orbital space raises orbital pressure and compresses the optic nerve and its blood supply. Irreversible vision loss can occur within about 90 to 120 minutes. Indications for decompression are a clinical picture of orbital compartment syndrome: decreased acuity, an afferent pupillary defect, proptosis, tense lids, restricted motility and intraocular pressure above roughly 40 mm Hg.\n\nLateral canthotomy (cutting the lateral canthus) followed by inferior cantholysis (cutting the inferior crus of the lateral canthal tendon) frees the globe to move forward and lowers orbital pressure. It should not be delayed for imaging or specialist arrival when the diagnosis is clinical; here CT has already been done and confirmed an intact globe. Success is shown by a fall in intraocular pressure and improving acuity.",
+      "distractors": {
+        "A": "Acetazolamide and timolol lower aqueous production and can be used as adjuncts, but they do not decompress the orbit and are too slow to save the optic nerve alone.",
+        "C": "Mannitol is at most an adjunct. Waiting an hour while the optic nerve is ischemic risks permanent blindness.",
+        "D": "This is a vision-threatening emergency measured in minutes; next-day follow-up guarantees a poor outcome.",
+        "E": "CT already shows the hematoma and an intact globe. MRI adds nothing and delays decompression."
+      },
+      "pearl": "Proptosis, vision loss and an IOP above 40 after orbital trauma: cut the canthus now, not after the consult.",
+      "highYield": [
+        "Orbital compartment syndrome: pain, proptosis, tense lids, decreased acuity, afferent pupillary defect, IOP above about 40 mm Hg",
+        "Retinal ischemia tolerance is roughly 90 to 120 minutes; decompression is time-critical",
+        "Lateral canthotomy alone is often insufficient; inferior cantholysis provides most of the decompression",
+        "Suspected globe rupture is a contraindication to the procedure",
+        "Do not delay for imaging when the clinical diagnosis is clear"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Forty and failing: free the globe",
+        "meaning": "An intraocular pressure above about 40 mm Hg with failing vision after orbital trauma means lateral canthotomy and cantholysis without waiting."
+      }
+    },
+    "refs": ["Review: retrobulbar hematoma and lateral canthotomy with cantholysis"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-009",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Soft tissue ultrasound distinguishing cellulitis from abscess",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-lower", "soft-tissue-ultrasound", "cellulitis"],
+    "stem": "A 41-year-old woman has 3 days of a red, warm, tender area on the anterior right lower leg. Temperature is 37.4 °C and other vital signs are normal. There is an 8-cm area of erythema without fluctuance, crepitus or skin necrosis. Linear-probe ultrasound shows thickened, hyperechoic subcutaneous tissue with branching anechoic strands separating fat lobules into a cobblestone pattern. There is no discrete fluid collection, no posterior acoustic enhancement, no swirling with compression and no echogenic foci with shadowing.",
+    "lead": "What is the most appropriate management?",
+    "choices": [
+      {"id": "A", "text": "Bedside incision and drainage"},
+      {"id": "B", "text": "Emergency surgical exploration"},
+      {"id": "C", "text": "MRI of the lower leg"},
+      {"id": "D", "text": "Needle aspiration of the area"},
+      {"id": "E", "text": "Oral antibiotics without drainage"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Cobblestoning without a drainable collection on soft tissue ultrasound indicates cellulitis, which is treated with antibiotics rather than incision.",
+      "correct": "Cobblestoning is the appearance of interstitial fluid tracking between subcutaneous fat lobules. It is seen in cellulitis and also in edema, so it is not specific for infection, but it indicates that there is no organized pus to drain. An abscess appears as a discrete hypoechoic or anechoic collection, often with posterior acoustic enhancement, irregular walls and swirling of debris with gentle compression.\n\nThis patient is well with nonpurulent cellulitis and no ultrasound evidence of abscess or gas, so oral antibiotics targeting streptococci are appropriate, with return precautions. Ultrasound changes management in a meaningful proportion of soft tissue infections, identifying occult abscesses and preventing unnecessary incisions.",
+      "distractors": {
+        "A": "Incision without a collection causes pain and scarring and drains nothing. Ultrasound has shown no abscess.",
+        "B": "Surgical exploration is for suspected necrotizing infection: pain out of proportion, systemic toxicity, crepitus or subcutaneous gas with dirty shadowing. None are present.",
+        "C": "MRI is occasionally used when necrotizing infection or osteomyelitis is uncertain. It is not needed for straightforward cellulitis.",
+        "D": "Needle aspiration of cellulitis rarely yields an organism and does not change treatment when no collection is present."
+      },
+      "pearl": "Cobblestones without a pocket mean antibiotics, not a scalpel.",
+      "highYield": [
+        "Cobblestoning: hyperechoic fat lobules separated by anechoic fluid strands; seen in cellulitis and edema",
+        "Abscess: hypoechoic collection, posterior enhancement, swirl or 'squish' with compression, often no Doppler flow centrally",
+        "Echogenic foci with dirty shadowing in subcutaneous tissue suggest gas and possible necrotizing infection",
+        "Use color Doppler before incising to avoid mistaking a pseudoaneurysm or lymph node for an abscess",
+        "Nonpurulent cellulitis is usually streptococcal; purulent infection raises concern for MRSA"
+      ]
+    },
+    "refs": ["Review: soft tissue ultrasound in skin and soft tissue infection"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-010",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Reduction technique for radial head subluxation",
+    "difficulty": 2,
+    "tags": ["form-1", "acuity-lower", "peds", "radial-head-subluxation", "reduction"],
+    "stem": "A 2-year-old girl will not use her right arm after her father lifted her by the hand to pull her up a curb. She holds the arm at her side with the elbow slightly flexed and the forearm pronated. There is no swelling, bruising or point tenderness over the clavicle, humerus, elbow or wrist, and she is otherwise well.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Hyperpronation of the forearm"},
+      {"id": "B", "text": "Long-arm posterior splint"},
+      {"id": "C", "text": "Orthopedic referral"},
+      {"id": "D", "text": "Radiographs of the elbow"},
+      {"id": "E", "text": "Supination with elbow extension"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Classic radial head subluxation can be reduced without imaging; hyperpronation is more often successful on the first attempt and appears less painful than supination-flexion.",
+      "correct": "A sudden pull on the extended, pronated arm lets the annular ligament slip over the radial head. The typical child is 1 to 4 years old, holds the arm slightly flexed and pronated and has no focal bony tenderness or swelling. When the history and examination are classic, radiographs are not needed.\n\nTwo reduction techniques are used. Hyperpronation (holding the elbow at 90 degrees and firmly pronating the forearm) has higher first-attempt success and appears less painful than supination followed by full flexion. A palpable click over the radial head is often felt, and most children use the arm normally within 10 to 30 minutes. If the first technique fails, the other can be tried.",
+      "distractors": {
+        "B": "Splinting is used for suspected occult fracture. A classic subluxation needs reduction, not immobilization.",
+        "C": "Routine referral is unnecessary. Emergency physicians reduce these easily; referral is for repeated failure or an atypical presentation.",
+        "D": "Radiographs are for an atypical history, swelling, bruising or focal bony tenderness. Classic cases can be reduced without imaging.",
+        "E": "Supination is part of the alternative technique, but it is done with flexion, not extension, and has lower first-attempt success than hyperpronation."
+      },
+      "pearl": "Classic pulled elbow: no films, hyperpronate first, supinate-flex if needed.",
+      "highYield": [
+        "Typical age 1 to 4 years after a longitudinal pull on the arm",
+        "No radiographs needed when the mechanism and examination are classic",
+        "Hyperpronation has higher first-attempt success than supination-flexion",
+        "Expect normal use within about 30 minutes; if not, reassess and consider imaging for fracture",
+        "Teach caregivers to avoid lifting or swinging the child by the hands; recurrence is common"
+      ]
+    },
+    "refs": ["Review: radial head subluxation reduction techniques in young children"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-011",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "studies",
+    "topic": "Interpreting compartment pressure with low diastolic pressure",
+    "difficulty": 3,
+    "tags": ["form-1", "acuity-emergent", "compartment-syndrome", "compartment-pressure"],
+    "stem": "A 23-year-old man has a closed tibial shaft fracture from a motorcycle crash. Six hours after splinting he reports increasing leg pain despite opioids, worse with passive dorsiflexion of the toes. The splint has been loosened. Dorsalis pedis pulse is palpable. Blood pressure is 102/64 mm Hg after blood loss from other injuries. Anterior compartment pressure, measured with a handheld device, is 36 mm Hg.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Elevation of the leg above heart level"},
+      {"id": "B", "text": "Fasciotomy of the leg compartments"},
+      {"id": "C", "text": "MRI of the leg"},
+      {"id": "D", "text": "Repeat measurement in 4 hours"},
+      {"id": "E", "text": "Serial creatine kinase levels"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Compartment perfusion depends on the difference between diastolic and compartment pressure; a delta pressure of 30 mm Hg or less supports fasciotomy.",
+      "correct": "The delta pressure is diastolic blood pressure minus compartment pressure: here 64 minus 36 equals 28 mm Hg. A delta pressure of 30 mm Hg or less indicates inadequate tissue perfusion and supports the diagnosis of acute compartment syndrome. Using the delta rather than an absolute threshold matters in hypotensive patients, who have less driving pressure and develop ischemia at lower compartment pressures.\n\nThis patient also has the cardinal clinical features: pain out of proportion and pain with passive stretch of the muscles in the compartment. A palpable pulse does not exclude compartment syndrome, because compartment pressure rarely exceeds arterial systolic pressure. Treatment is emergency fasciotomy of the involved leg compartments.",
+      "distractors": {
+        "A": "Elevating the limb above the heart lowers arterial inflow and worsens compartment perfusion. Keep the limb at heart level.",
+        "C": "MRI cannot measure compartment pressure and delays a time-critical operation.",
+        "D": "Serial measurement is reasonable when values are borderline and the examination is reassuring. Here the delta pressure and the examination both indicate compartment syndrome now.",
+        "E": "Creatine kinase rises after muscle has already necrosed. It is a late marker and should not guide the decision to decompress."
+      },
+      "pearl": "Diastolic minus compartment pressure of 30 or less: open the compartments.",
+      "highYield": [
+        "Delta pressure = diastolic BP minus compartment pressure; 30 mm Hg or less supports fasciotomy",
+        "Hypotension lowers the compartment pressure at which ischemia occurs",
+        "Earliest and most reliable signs: pain out of proportion and pain with passive stretch",
+        "Pulses are usually preserved until late; pulselessness is not needed for the diagnosis",
+        "Tibial shaft fractures are the most common fracture-related cause; the anterior compartment is most often involved"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Delta of thirty, time to get dirty",
+        "meaning": "When diastolic pressure minus compartment pressure falls to 30 mm Hg or less, the compartment is underperfused and needs surgical release."
+      }
+    },
+    "refs": ["Review: compartment pressure measurement and delta pressure thresholds"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-procb-f1-012",
+    "step": "qe",
+    "system": "procedures",
+    "discipline": "treatment",
+    "topic": "Occupational needlestick from an HIV-positive source",
+    "difficulty": 1,
+    "tags": ["form-1", "acuity-emergent", "needlestick", "hiv-pep"],
+    "stem": "A 31-year-old emergency department nurse sustains a deep puncture with a hollow-bore needle immediately after drawing blood from a patient with known HIV infection. The source patient's current viral load is unknown. The injury occurred 1 hour ago, and the nurse has already washed the site with soap and water. The nurse is not pregnant and has no known kidney disease.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Await source viral load result"},
+      {"id": "B", "text": "Baseline HIV testing alone"},
+      {"id": "C", "text": "Bleach irrigation of the wound"},
+      {"id": "D", "text": "Single-drug zidovudine for 28 days"},
+      {"id": "E", "text": "Three-drug regimen for 28 days"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Percutaneous exposure to blood from an HIV-positive source warrants a three-drug antiretroviral postexposure regimen started as soon as possible and continued for 28 days.",
+      "correct": "A deep injury with a hollow-bore needle containing blood is a high-risk exposure. Current guidance recommends a three-drug regimen for all occupational exposures that warrant prophylaxis, typically an integrase inhibitor combined with two nucleoside reverse transcriptase inhibitors, started as soon as possible, ideally within hours and no later than 72 hours, and continued for 28 days.\n\nBaseline HIV, hepatitis B and hepatitis C testing of the exposed worker is done at the same time, and follow-up testing is arranged. Prophylaxis should not wait for source testing or viral load: it can be stopped later if new information shows it is not needed. Expert consultation is helpful when the source has known drug resistance.",
+      "distractors": {
+        "A": "Delaying prophylaxis to wait for results reduces its effectiveness. Start now and adjust once results return.",
+        "B": "Baseline testing is required but is not a substitute for prophylaxis after a high-risk exposure.",
+        "C": "Caustic agents such as bleach damage tissue and are not recommended. Soap and water is the correct wound care.",
+        "D": "Single-drug zidovudine is an outdated regimen with more side effects and less protection than current three-drug regimens."
+      },
+      "pearl": "High-risk exposure to HIV: start three drugs now, test at baseline, finish 28 days.",
+      "highYield": [
+        "Start HIV postexposure prophylaxis as early as possible; benefit is unlikely after 72 hours",
+        "Current regimens use three drugs, typically an integrase inhibitor plus two nucleoside agents, for 28 days",
+        "Risk after percutaneous exposure to HIV-infected blood is about 0.3%; higher with deep injury, visible blood or hollow-bore needles",
+        "Wash wounds with soap and water; do not squeeze or apply caustic agents",
+        "Also assess hepatitis B vaccination status and immunity, and test for hepatitis C"
+      ]
+    },
+    "refs": ["Review: occupational bloodborne pathogen exposure and HIV postexposure prophylaxis"],
+    "status": "draft-ai"
+  }
+]

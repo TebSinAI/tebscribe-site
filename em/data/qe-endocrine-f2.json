@@ -1,0 +1,593 @@
+[
+{
+  "id": "em-endo-f2-001",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "treatment",
+  "topic": "Transition from IV to subcutaneous insulin in DKA",
+  "difficulty": 2,
+  "tags": ["form-2", "acuity-emergent", "dka", "insulin"],
+  "stem": "A 22-year-old man with type 1 diabetes has been treated for DKA in the ED for 14 hours while awaiting an inpatient bed. He is now alert, hungry and tolerating fluids. Current results: glucose 182 mg/dL, sodium 138 mEq/L, potassium 4.1 mEq/L, chloride 106 mEq/L, bicarbonate 20 mEq/L (anion gap 12), venous pH 7.35 and beta-hydroxybutyrate 0.4 mmol/L. He is receiving an insulin infusion and 5% dextrose with 0.45% saline.",
+  "lead": "What is the most appropriate next step in insulin management?",
+  "choices": [
+    {"id": "A", "text": "Continue infusion until bicarbonate is normal"},
+    {"id": "B", "text": "Give basal insulin, overlap infusion about 2 hours"},
+    {"id": "C", "text": "Sliding-scale rapid-acting insulin only"},
+    {"id": "D", "text": "Stop infusion, then give basal insulin"},
+    {"id": "E", "text": "Stop infusion, observe off insulin"}
+  ],
+  "answer": "B",
+  "explanation": {
+    "summary": "Tests the safe transition out of DKA: subcutaneous basal insulin must be given before the IV infusion is stopped so there is no gap in insulin coverage.",
+    "correct": "His DKA has resolved: the ketones are cleared, the pH is above 7.3, the bicarbonate is at least 18 mEq/L and the anion gap has closed. He is eating, so he can move to a subcutaneous regimen.\n\nIV regular insulin has a half-life of only minutes. If the infusion is stopped before subcutaneous insulin is working, insulin levels fall within an hour and ketoacidosis can recur. The standard approach is to give the basal (long-acting) insulin dose and continue the infusion for roughly 2 hours (commonly 1 to 4 hours) of overlap before stopping it, with prandial insulin added at meals. Many protocols now give basal insulin early in DKA treatment, which also eases the transition.",
+    "distractors": {
+      "A": "A fully normal bicarbonate is not required. Continuing the infusion after resolution delays eating and discharge planning and adds hypoglycemia risk.",
+      "C": "Correction-only insulin without a basal component leaves a patient with type 1 diabetes without baseline insulin and invites recurrent ketoacidosis.",
+      "D": "Stopping the infusion before basal insulin has been absorbed leaves a gap of hours with almost no insulin effect.",
+      "E": "A patient with type 1 diabetes makes no insulin of his own and will relapse into DKA without continuous insulin coverage."
+    },
+    "pearl": "Never turn off the drip until the long-acting insulin is on board.",
+    "highYield": [
+      "DKA resolution: ketones cleared (beta-hydroxybutyrate below about 0.6 mmol/L) with pH at least 7.3 or bicarbonate at least 18 mEq/L",
+      "IV regular insulin acts for only minutes after the infusion stops",
+      "Give basal subcutaneous insulin and overlap with the infusion for about 1 to 4 hours",
+      "Patients with type 1 diabetes always need basal insulin, even when not eating",
+      "Add dextrose once glucose falls to about 250 mg/dL so insulin can continue until ketoacidosis clears"
+    ]
+  },
+  "refs": ["Review: resolution criteria and transition to subcutaneous insulin in DKA"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-002",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "stabilization",
+  "topic": "Initial management of hyperosmolar hyperglycemic state",
+  "difficulty": 1,
+  "tags": ["form-2", "acuity-critical", "geriatric", "hhs"],
+  "stem": "An 81-year-old woman from a nursing home is brought in for 3 days of increasing confusion and poor oral intake. Blood pressure is 92/54 mm Hg, pulse 118/min, temperature 37.6°C. She has dry mucous membranes and no focal deficits. Laboratory results: glucose 1,140 mg/dL, sodium 131 mEq/L, potassium 4.6 mEq/L, bicarbonate 21 mEq/L, BUN 64 mg/dL, creatinine 2.3 mg/dL, venous pH 7.34, serum osmolality 350 mOsm/kg and beta-hydroxybutyrate 0.8 mmol/L.",
+  "lead": "What is the most appropriate initial treatment?",
+  "choices": [
+    {"id": "A", "text": "0.45% saline at 250 mL/h"},
+    {"id": "B", "text": "0.9% saline 1 L bolus"},
+    {"id": "C", "text": "Insulin 0.1 units/kg IV bolus"},
+    {"id": "D", "text": "Potassium chloride 40 mEq IV"},
+    {"id": "E", "text": "Sodium bicarbonate 50 mEq IV"}
+  ],
+  "answer": "B",
+  "explanation": {
+    "summary": "Tests first-line treatment of hyperosmolar hyperglycemic state: restoring circulating volume with isotonic saline before or ahead of insulin.",
+    "correct": "Extreme hyperglycemia, high serum osmolality, minimal ketosis and no significant acidosis define hyperosmolar hyperglycemic state. Fluid deficits are larger than in DKA, often 8 to 12 L, and the patient here is hypotensive. The first priority is isotonic saline, about 1 L (15 to 20 mL/kg) over the first hour, then continued replacement guided by hemodynamics, urine output and the corrected sodium.\n\nFluid alone lowers the glucose substantially through dilution and renewed renal excretion. Insulin is added once volume resuscitation is under way and the potassium is at least 3.3 mEq/L; many protocols use a lower insulin dose and wait until glucose stops falling with fluid alone. The aim is a gradual fall in osmolality to reduce the risk of cerebral edema. Older patients also need evaluation of the precipitant, commonly infection, stroke, myocardial infarction or medication.",
+    "distractors": {
+      "A": "Hypotonic saline is used later if the corrected sodium is high, but it does not restore intravascular volume in a hypotensive patient as well as isotonic saline.",
+      "C": "Insulin before fluids shifts glucose and water into cells and can worsen hypotension. A bolus is unnecessary and is not the first step.",
+      "D": "Potassium is added once urine output is established and the level falls below about 5.0 mEq/L. At 4.6 mEq/L it will be needed soon, but volume comes first.",
+      "E": "The pH is 7.34 and the bicarbonate is near normal, so there is no indication for bicarbonate."
+    },
+    "pearl": "HHS is a volume emergency first: isotonic saline before insulin.",
+    "highYield": [
+      "HHS: glucose usually above 600 mg/dL, osmolality above 320 mOsm/kg, pH above 7.3, minimal ketones",
+      "Fluid deficit in HHS is often 8 to 12 L, larger than in DKA",
+      "Corrected sodium adds about 1.6 to 2.4 mEq/L for every 100 mg/dL of glucose above 100",
+      "Start insulin only after fluid resuscitation is under way and potassium is at least 3.3 mEq/L",
+      "Mortality is higher than in DKA, mainly because of older age and the precipitating illness"
+    ]
+  },
+  "refs": ["Review: fluid and insulin management in hyperosmolar hyperglycemic state"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-003",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "treatment",
+  "topic": "Dextrose dosing for pediatric hypoglycemia",
+  "difficulty": 2,
+  "tags": ["form-2", "acuity-critical", "peds", "hypoglycemia"],
+  "stem": "A 3-year-old boy (14 kg) has had 2 days of vomiting and diarrhea and has barely eaten. His mother found him very difficult to wake this morning. He is lethargic and responds only to pain. Pulse is 148/min and capillary refill is 3 seconds. Point-of-care glucose is 32 mg/dL. A peripheral IV has been placed.",
+  "lead": "Which of the following is the most appropriate initial treatment?",
+  "choices": [
+    {"id": "A", "text": "Dextrose 5%, 2 mL/kg IV"},
+    {"id": "B", "text": "Dextrose 10%, 0.5 mL/kg IV"},
+    {"id": "C", "text": "Dextrose 10%, 5 mL/kg IV"},
+    {"id": "D", "text": "Dextrose 50%, 2 mL/kg IV"},
+    {"id": "E", "text": "Glucagon 1 mg IM"}
+  ],
+  "answer": "C",
+  "explanation": {
+    "summary": "Tests pediatric dextrose dosing: about 0.5 g/kg, given as 10% dextrose 5 mL/kg in a young child.",
+    "correct": "Symptomatic hypoglycemia in a child calls for IV dextrose at about 0.25 to 0.5 g/kg. In infants and young children, 10% dextrose is preferred because more concentrated solutions are hyperosmolar and can injure small veins. Dextrose 10% at 5 mL/kg delivers 0.5 g/kg; 25% (2 mL/kg) is an option in older children, and 50% is reserved for adolescents and adults.\n\nAfter the bolus, recheck glucose in 10 to 15 minutes and start a maintenance infusion containing dextrose. Ketotic hypoglycemia from poor intake during illness is the most common cause at this age, but persistent or recurrent hypoglycemia warrants a critical sample (drawn while hypoglycemic) to look for adrenal insufficiency, hyperinsulinism, ingestion or metabolic disease.",
+    "distractors": {
+      "A": "Two milliliters per kilogram of 5% dextrose provides only 0.1 g/kg, too little to reverse symptomatic hypoglycemia.",
+      "B": "Half a milliliter per kilogram of 10% dextrose delivers only 0.05 g/kg, a tenth of the needed dose.",
+      "D": "Dextrose 50% is too hyperosmolar for a toddler's peripheral veins, and 2 mL/kg delivers 1 g/kg, more than needed.",
+      "E": "Glucagon is useful when IV access is unavailable, but it depends on glycogen stores that are depleted after days of poor intake. IV dextrose is preferred here."
+    },
+    "pearl": "Pediatric dextrose: concentration times mL/kg should equal about 50 (D10 x 5, D25 x 2).",
+    "highYield": [
+      "Target dextrose dose is about 0.25 to 0.5 g/kg IV in children",
+      "Use 10% dextrose in infants and young children; 25% in older children; 50% in adolescents and adults",
+      "Recheck glucose 10 to 15 minutes after treatment and start a dextrose-containing infusion",
+      "Glucagon fails when glycogen is depleted (prolonged fasting, ketotic hypoglycemia, alcohol)",
+      "Draw a critical sample during hypoglycemia when the cause is unclear"
+    ],
+    "mnemonic": {"type": "rule", "source": "classic", "text": "Rule of 50", "meaning": "Multiply the dextrose concentration by the mL/kg volume and aim for about 50: 10% dextrose at 5 mL/kg, 25% at 2 mL/kg, or 50% at 1 mL/kg all deliver about 0.5 g/kg."}
+  },
+  "refs": ["Review: recognition and dextrose dosing in pediatric hypoglycemia"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-004",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "treatment",
+  "topic": "Myxedema coma pharmacotherapy",
+  "difficulty": 2,
+  "tags": ["form-2", "acuity-critical", "geriatric", "myxedema-coma"],
+  "stem": "A 74-year-old woman is brought in from home in winter after her son found her somnolent. She stopped taking her thyroid medication months ago. Temperature is 33.1°C, blood pressure 88/52 mm Hg, pulse 46/min, respirations 9/min. She has periorbital puffiness, coarse dry skin, nonpitting leg edema and delayed relaxation of reflexes. Laboratory results: sodium 122 mEq/L, glucose 66 mg/dL, PaCO2 62 mm Hg and TSH 92 mU/L.",
+  "lead": "Which of the following is the most appropriate pharmacologic treatment?",
+  "choices": [
+    {"id": "A", "text": "Active rewarming and oral levothyroxine"},
+    {"id": "B", "text": "IV levothyroxine alone"},
+    {"id": "C", "text": "IV levothyroxine plus hydrocortisone"},
+    {"id": "D", "text": "Oral liothyronine alone"},
+    {"id": "E", "text": "Vasopressors and observation"}
+  ],
+  "answer": "C",
+  "explanation": {
+    "summary": "Tests treatment of myxedema coma: IV thyroid hormone together with stress-dose glucocorticoid until adrenal insufficiency is excluded.",
+    "correct": "Altered mental status, hypothermia, bradycardia, hypoventilation, hypotension, hyponatremia and hypoglycemia in a patient with severe hypothyroidism define myxedema coma, which carries high mortality. Infection, cold exposure, sedatives and medication nonadherence are common triggers.\n\nThyroid hormone is given IV because gut edema makes oral absorption unreliable: a levothyroxine loading dose of about 200 to 400 mcg, using the lower end in older patients and those with heart disease, followed by daily IV doses; some clinicians add a small dose of liothyronine. Hydrocortisone (about 100 mg IV every 8 hours) is given with or before the thyroid hormone, because coexisting adrenal insufficiency is possible and restoring metabolism increases cortisol clearance, which can precipitate adrenal crisis. Supportive care includes ventilatory support, cautious fluids, dextrose and passive rewarming.",
+    "distractors": {
+      "A": "Oral absorption is unreliable in myxedema coma, and active external rewarming can cause peripheral vasodilation and cardiovascular collapse. Passive rewarming is preferred.",
+      "B": "Thyroid hormone without glucocorticoid coverage risks unmasking or precipitating adrenal crisis.",
+      "D": "Oral liothyronine alone is unreliable in absorption and carries a high risk of arrhythmia and myocardial ischemia in an older patient.",
+      "E": "Vasopressors respond poorly until thyroid hormone is replaced. Withholding definitive therapy is dangerous."
+    },
+    "pearl": "Myxedema coma: IV thyroid hormone plus hydrocortisone, passive rewarming and ventilatory support.",
+    "highYield": [
+      "Myxedema coma: altered mental status, hypothermia, bradycardia, hypoventilation, hyponatremia, hypoglycemia",
+      "IV levothyroxine load of about 200 to 400 mcg, lower in older or cardiac patients",
+      "Give hydrocortisone with or before thyroid hormone until adrenal insufficiency is excluded",
+      "Use passive rewarming; active external rewarming can cause vasodilatory collapse",
+      "Hypoventilation with hypercapnia often requires mechanical ventilation"
+    ],
+    "mnemonic": {"type": "rule", "source": "original", "text": "Steroid rides along with thyroid", "meaning": "In myxedema coma, never give IV thyroid hormone without stress-dose hydrocortisone, because a faster metabolism burns through cortisol and can tip hidden adrenal insufficiency into crisis."}
+  },
+  "refs": ["Review: recognition and management of myxedema coma"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-005",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "treatment",
+  "topic": "Hypertensive crisis from pheochromocytoma",
+  "difficulty": 2,
+  "tags": ["form-2", "acuity-critical", "pheochromocytoma", "hypertensive-emergency"],
+  "stem": "A 38-year-old man with a 3-cm right adrenal mass found on a recent CT presents with a pounding headache, palpitations, chest tightness and drenching sweats that began suddenly while straining to lift a box. He reports similar but milder episodes over the past year. Blood pressure is 248/138 mm Hg, pulse 134/min. He is pale and tremulous. Troponin is mildly elevated. He takes no medications or drugs.",
+  "lead": "Which of the following is the most appropriate initial antihypertensive?",
+  "choices": [
+    {"id": "A", "text": "Esmolol infusion"},
+    {"id": "B", "text": "Hydralazine IV"},
+    {"id": "C", "text": "Metoprolol IV"},
+    {"id": "D", "text": "Phentolamine IV"},
+    {"id": "E", "text": "Propranolol IV"}
+  ],
+  "answer": "D",
+  "explanation": {
+    "summary": "Tests treatment of catecholamine crisis from pheochromocytoma: alpha-adrenergic blockade first, never beta-blockade alone.",
+    "correct": "Paroxysms of headache, palpitations and sweating with severe hypertension in a patient with an adrenal mass strongly suggest pheochromocytoma. Physical pressure on the tumor, anesthesia, certain drugs (such as metoclopramide or glucagon) and contrast can provoke a surge of catecholamines, causing hypertensive emergency with myocardial injury.\n\nPhentolamine, a short-acting competitive alpha-blocker, is given as 1 to 5 mg IV boluses repeated as needed or as an infusion. Nicardipine or clevidipine and nitroprusside are acceptable alternatives. A beta-blocker is added only after alpha-blockade is established, to control tachycardia. Plasma free metanephrines confirm the diagnosis, and long-term preparation for surgery uses phenoxybenzamine or a selective alpha-1 blocker.",
+    "distractors": {
+      "A": "Esmolol is a selective beta-1 blocker. Without prior alpha-blockade, beta-blockade can leave alpha-mediated vasoconstriction unopposed and worsen hypertension.",
+      "B": "Hydralazine has an unpredictable, delayed and prolonged effect and causes reflex tachycardia, making it a poor choice for catecholamine crisis.",
+      "C": "Metoprolol given before alpha-blockade risks unopposed alpha stimulation and a further rise in blood pressure.",
+      "E": "Propranolol blocks beta-2-mediated vasodilation, which can sharply worsen hypertension when given before alpha-blockade."
+    },
+    "pearl": "Catecholamine surge from pheochromocytoma: alpha before beta.",
+    "highYield": [
+      "Classic triad of pheochromocytoma: episodic headache, sweating, palpitations",
+      "Phentolamine 1 to 5 mg IV boluses; nicardipine and nitroprusside are alternatives",
+      "Beta-blockers only after alpha-blockade, to prevent unopposed alpha vasoconstriction",
+      "Plasma free metanephrines are the most sensitive screening test",
+      "Triggers: tumor manipulation, anesthesia, metoclopramide, glucagon, some antidepressants"
+    ],
+    "mnemonic": {"type": "rule", "source": "classic", "text": "Alpha before beta", "meaning": "In any catecholamine-excess crisis from pheochromocytoma, block alpha receptors first. Blocking beta receptors first removes beta-2 vasodilation and leaves alpha vasoconstriction unopposed, worsening hypertension."}
+  },
+  "refs": ["Review: antihypertensive choice in pheochromocytoma crisis"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-006",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "treatment",
+  "topic": "Thyrotoxic periodic paralysis",
+  "difficulty": 3,
+  "tags": ["form-2", "acuity-emergent", "hypokalemia", "periodic-paralysis"],
+  "stem": "A 26-year-old man of East Asian descent awoke unable to stand after a large carbohydrate-rich dinner and several beers. He has had weight loss, heat intolerance and palpitations for 2 months. He has symmetric flaccid weakness of the proximal legs and arms with absent reflexes; sensation is normal. Pulse is 118/min, blood pressure 142/70 mm Hg. He has a fine tremor and a small goiter. Potassium is 1.9 mEq/L, and TSH is undetectable.",
+  "lead": "Which of the following is the most appropriate treatment in addition to cardiac monitoring?",
+  "choices": [
+    {"id": "A", "text": "Acetazolamide"},
+    {"id": "B", "text": "Calcium gluconate IV"},
+    {"id": "C", "text": "Insulin and dextrose IV"},
+    {"id": "D", "text": "Potassium chloride 40 mEq/h IV"},
+    {"id": "E", "text": "Propranolol and low-dose potassium"}
+  ],
+  "answer": "E",
+  "explanation": {
+    "summary": "Tests management of thyrotoxic periodic paralysis: the hypokalemia is from an intracellular shift, so a nonselective beta-blocker is key and potassium is given cautiously to avoid rebound hyperkalemia.",
+    "correct": "Thyrotoxic periodic paralysis affects mostly young men, especially of Asian descent, with hyperthyroidism (often Graves disease). Thyroid hormone increases Na-K-ATPase activity, and a carbohydrate load, alcohol, rest after exercise or stress triggers a massive shift of potassium into cells, causing acute flaccid paralysis.\n\nTotal-body potassium is normal. Aggressive replacement therefore leads to rebound hyperkalemia when the shift reverses, which occurs in a substantial fraction of patients given large doses. Treat with small amounts of potassium (for example 10 mEq/h, often 90 mEq or less in total) with frequent rechecks, plus a nonselective beta-blocker such as propranolol (oral or IV), which reverses the shift and the paralysis quickly. Definitive treatment is restoring a euthyroid state.",
+    "distractors": {
+      "A": "Acetazolamide is used to prevent attacks in some primary (familial) hypokalemic periodic paralyses, but it is not acute therapy and can worsen thyrotoxic attacks.",
+      "B": "Calcium protects the myocardium in hyperkalemia. It has no role in hypokalemia.",
+      "C": "Insulin and dextrose drive potassium into cells, which would worsen this patient's hypokalemia and paralysis.",
+      "D": "High-rate potassium replacement treats true potassium depletion. In a shift disorder it risks dangerous rebound hyperkalemia as the potassium moves back out of cells."
+    },
+    "pearl": "Acute paralysis with low potassium and a thyrotoxic picture: think shift, give propranolol, and go easy on the potassium.",
+    "highYield": [
+      "Thyrotoxic periodic paralysis: young man, hyperthyroid, acute flaccid weakness, very low potassium",
+      "Triggers: high-carbohydrate meal, alcohol, rest after exercise, stress",
+      "Hypokalemia is from an intracellular shift, not depletion; total-body potassium is normal",
+      "Rebound hyperkalemia occurs with aggressive replacement; use small doses with frequent checks",
+      "Nonselective beta-blockade (propranolol) reverses the shift and the weakness"
+    ]
+  },
+  "refs": ["Review: thyrotoxic periodic paralysis and potassium replacement"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-007",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "treatment",
+  "topic": "Symptomatic hypocalcemia after thyroidectomy",
+  "difficulty": 1,
+  "tags": ["form-2", "acuity-emergent", "hypocalcemia", "parathyroid"],
+  "stem": "A 46-year-old woman returns to the ED 2 days after a total thyroidectomy with numbness around her mouth and painful cramping of her hands. Her wrists flex and her fingers extend when a blood pressure cuff is inflated on her arm, and tapping in front of her ear causes twitching of the upper lip. Vital signs are normal. Total calcium is 6.4 mg/dL with a normal albumin. The ECG shows a QTc of 520 ms.",
+  "lead": "What is the most appropriate initial treatment?",
+  "choices": [
+    {"id": "A", "text": "Calcium gluconate IV"},
+    {"id": "B", "text": "Magnesium sulfate IV"},
+    {"id": "C", "text": "Oral calcitriol"},
+    {"id": "D", "text": "Oral calcium carbonate"},
+    {"id": "E", "text": "Recombinant parathyroid hormone"}
+  ],
+  "answer": "A",
+  "explanation": {
+    "summary": "Tests treatment of symptomatic hypocalcemia from postsurgical hypoparathyroidism: IV calcium gluconate for tetany or a prolonged QT.",
+    "correct": "Damage to or removal of the parathyroid glands during thyroidectomy causes hypocalcemia, typically 1 to 3 days after surgery. Perioral numbness, carpopedal spasm, the Trousseau and Chvostek signs, a prolonged QT, and in severe cases laryngospasm, seizures or heart failure, signal neuromuscular and cardiac irritability.\n\nSymptomatic or severe hypocalcemia is treated with 10% calcium gluconate, 1 to 2 g IV over 10 to 20 minutes, followed by a continuous infusion if symptoms recur, with frequent calcium checks. Calcium gluconate is preferred over calcium chloride through peripheral lines because extravasation is less injurious. Once stable, oral calcium and calcitriol are started for ongoing hypoparathyroidism. Check and correct magnesium, because hypomagnesemia impairs PTH secretion and makes hypocalcemia refractory.",
+    "distractors": {
+      "B": "Magnesium should be checked and replaced if low, but magnesium alone will not correct tetany from hypoparathyroidism.",
+      "C": "Calcitriol increases intestinal calcium absorption over days and is part of maintenance therapy, not emergency treatment of tetany.",
+      "D": "Oral calcium is appropriate for mild, asymptomatic hypocalcemia or maintenance, but it acts too slowly for tetany with a prolonged QT.",
+      "E": "Parathyroid hormone analogs are specialist therapy for chronic hypoparathyroidism, not the emergency treatment of symptomatic hypocalcemia."
+    },
+    "pearl": "Tetany or a long QT from low calcium: IV calcium gluconate now, and check magnesium.",
+    "highYield": [
+      "Post-thyroidectomy hypocalcemia usually appears 1 to 3 days after surgery",
+      "Trousseau sign (carpal spasm with cuff inflation) is more specific than Chvostek sign",
+      "Symptomatic hypocalcemia: 10% calcium gluconate 1 to 2 g IV over 10 to 20 minutes, then infusion if needed",
+      "Hypocalcemia prolongs the QT interval by lengthening the ST segment",
+      "Refractory hypocalcemia: check and replace magnesium"
+    ]
+  },
+  "refs": ["Review: acute management of symptomatic hypocalcemia"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-008",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "treatment",
+  "topic": "Safe correction rate of pediatric hypernatremia",
+  "difficulty": 2,
+  "tags": ["form-2", "acuity-emergent", "peds", "hypernatremia"],
+  "stem": "A 9-month-old girl has had 4 days of profuse watery diarrhea. Her parents have been giving diluted formula prepared with less water than directed. She is irritable with a high-pitched cry, and her skin feels thick and doughy. After two 20 mL/kg boluses of isotonic saline, her pulse is 136/min and capillary refill is 2 seconds. Serum sodium is 168 mEq/L and glucose is 112 mg/dL.",
+  "lead": "What is the maximum safe decrease in her serum sodium over the next 24 hours?",
+  "choices": [
+    {"id": "A", "text": "About 2 to 4 mEq/L"},
+    {"id": "B", "text": "About 10 to 12 mEq/L"},
+    {"id": "C", "text": "About 20 mEq/L"},
+    {"id": "D", "text": "About 30 mEq/L"},
+    {"id": "E", "text": "About 40 mEq/L"}
+  ],
+  "answer": "B",
+  "explanation": {
+    "summary": "Tests the safe rate of correcting chronic hypernatremia: about 0.5 mEq/L per hour, no more than 10 to 12 mEq/L per day, to avoid cerebral edema.",
+    "correct": "Hypernatremic dehydration in infants can result from diarrhea with inadequate free-water replacement or from improperly mixed formula. Over more than a day or two, brain cells adapt by generating intracellular osmoles that preserve their volume. If the sodium is then lowered quickly, water rushes into the brain cells, causing cerebral edema, seizures and death.\n\nAfter restoring circulating volume with isotonic boluses, the remaining deficit is replaced slowly over about 48 hours, lowering sodium by no more than about 0.5 mEq/L per hour and 10 to 12 mEq/L in 24 hours, with sodium checked every 2 to 4 hours. Seizures during correction should prompt suspicion of cerebral edema and a pause or reversal with hypertonic saline. Hypernatremia that developed within hours (for example salt poisoning) can be corrected faster.",
+    "distractors": {
+      "A": "A fall of only 2 to 4 mEq/L per day is unnecessarily slow and would prolong the hyperosmolar state for many days.",
+      "C": "A 20 mEq/L fall in a day exceeds the safe limit and risks cerebral edema.",
+      "D": "Lowering sodium by 30 mEq/L in 24 hours would normalize it in one day, which is dangerously fast for chronic hypernatremia.",
+      "E": "A 40 mEq/L fall in a day would cause marked cerebral edema."
+    },
+    "pearl": "Chronic hypernatremia: lower it slowly, about 0.5 mEq/L per hour and 10 to 12 mEq/L per day.",
+    "highYield": [
+      "Chronic hypernatremia: lower sodium by no more than about 10 to 12 mEq/L in 24 hours",
+      "Rapid correction causes cerebral edema because brain cells have accumulated idiogenic osmoles",
+      "Restore perfusion with isotonic boluses first, then replace the free-water deficit over about 48 hours",
+      "Doughy skin and irritability are classic in hypernatremic dehydration; perfusion may look better than the true deficit",
+      "Check sodium every 2 to 4 hours during correction"
+    ]
+  },
+  "refs": ["Review: rate of correction in pediatric hypernatremic dehydration"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-009",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "treatment",
+  "topic": "Overcorrection of chronic hyponatremia",
+  "difficulty": 3,
+  "tags": ["form-2", "acuity-emergent", "hyponatremia", "osmotic-demyelination"],
+  "stem": "A 58-year-old man who drinks 12 to 15 beers daily and eats little was admitted to the ED observation unit with fatigue and mild confusion. Initial sodium was 109 mEq/L and potassium 2.8 mEq/L. He received 2 L of isotonic saline and potassium replacement. Twelve hours later, he has produced 4.5 L of dilute urine and his sodium is 119 mEq/L. He is alert and at his neurologic baseline.",
+  "lead": "What is the most appropriate next step in management?",
+  "choices": [
+    {"id": "A", "text": "Continue isotonic saline"},
+    {"id": "B", "text": "Fluid restriction alone"},
+    {"id": "C", "text": "Hypertonic saline bolus"},
+    {"id": "D", "text": "Re-lowering with desmopressin and D5W"},
+    {"id": "E", "text": "Tolvaptan orally"}
+  ],
+  "answer": "D",
+  "explanation": {
+    "summary": "Tests recognition and reversal of overcorrection in high-risk chronic hyponatremia to prevent osmotic demyelination.",
+    "correct": "Low solute intake (beer potomania), alcohol use, malnutrition, hypokalemia and a sodium of 105 to 110 mEq/L all place this patient at high risk for osmotic demyelination. In such patients the rise in sodium should not exceed about 8 mEq/L in any 24-hour period. Once solute and volume are restored, antidiuretic hormone falls, the kidneys excrete large volumes of dilute urine, and sodium can rise very quickly. This patient has already risen 10 mEq/L in 12 hours.\n\nThe response is to stop further rise and bring the sodium back down: give desmopressin (about 2 to 4 mcg IV or SC) to halt the water diuresis, and give 5% dextrose in water (about 3 mL/kg/h, with frequent sodium checks) to lower the sodium back toward the target. Osmotic demyelination appears days later with dysarthria, dysphagia, quadriparesis or a locked-in state, and is often irreversible.",
+    "distractors": {
+      "A": "More saline adds sodium and fuels further overcorrection in a patient who is already above the safe limit.",
+      "B": "Fluid restriction would make the water diuresis raise the sodium even faster.",
+      "C": "Hypertonic saline is for severe symptoms such as seizures. This patient is at baseline and is already rising too fast.",
+      "E": "Tolvaptan causes free-water excretion and would raise the sodium further; it is itself a cause of overcorrection."
+    },
+    "pearl": "High-risk chronic hyponatremia: no more than 8 mEq/L in 24 hours; if exceeded, re-lower with desmopressin and free water.",
+    "highYield": [
+      "High risk for osmotic demyelination: sodium 105 mEq/L or less, alcohol use, malnutrition, hypokalemia, liver disease",
+      "Limit correction to about 8 mEq/L in 24 hours in high-risk patients",
+      "A sudden large dilute urine output signals impending overcorrection",
+      "Reverse overcorrection with desmopressin plus 5% dextrose in water",
+      "Osmotic demyelination appears 2 to 6 days later with dysarthria, dysphagia, paraparesis or locked-in syndrome"
+    ],
+    "mnemonic": {"type": "phrase", "source": "classic", "text": "Low to high, the pons will die", "meaning": "Raising sodium too fast in chronic hyponatremia damages the pons (osmotic demyelination). The companion line, high to low the brain will blow, warns that lowering chronic hypernatremia too fast causes cerebral edema."}
+  },
+  "refs": ["Review: preventing and reversing overcorrection of chronic hyponatremia"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-010",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "studies",
+  "topic": "Pseudohyperkalemia from a hemolyzed sample",
+  "difficulty": 1,
+  "tags": ["form-2", "acuity-lower", "hyperkalemia", "lab-artifact"],
+  "stem": "A healthy 34-year-old woman presents with an ankle sprain. A basic metabolic panel was drawn during a difficult blood draw with prolonged tourniquet time. Potassium is reported as 6.8 mEq/L with a comment that the sample is moderately hemolyzed. Creatinine is 0.8 mg/dL. She takes no medications. An ECG shows normal sinus rhythm with normal T waves and QRS duration.",
+  "lead": "What is the most appropriate next step?",
+  "choices": [
+    {"id": "A", "text": "Calcium gluconate IV"},
+    {"id": "B", "text": "Emergency hemodialysis"},
+    {"id": "C", "text": "Insulin and dextrose IV"},
+    {"id": "D", "text": "Repeat venous sample"},
+    {"id": "E", "text": "Sodium zirconium cyclosilicate"}
+  ],
+  "answer": "D",
+  "explanation": {
+    "summary": "Tests recognition of pseudohyperkalemia: an unexpected high potassium in a hemolyzed sample from a low-risk patient with a normal ECG should be repeated before treatment.",
+    "correct": "Red cells contain far more potassium than plasma. Hemolysis during a difficult draw, a small needle, vigorous shaking, prolonged tourniquet use or repeated fist clenching releases potassium into the sample and falsely raises the measured value. Very high platelet or white cell counts can do the same as cells release potassium during clotting.\n\nWith normal kidney function, no potassium-raising drugs, no symptoms and a normal ECG, true hyperkalemia is unlikely. The right step is to repeat the measurement on a carefully drawn, nonhemolyzed sample (or a heparinized whole-blood sample on a blood gas analyzer). Treatment would be indicated if the patient were at risk (kidney failure, relevant medications) or had ECG changes, regardless of hemolysis.",
+    "distractors": {
+      "A": "Calcium is for hyperkalemia with ECG changes or very high levels at risk of arrhythmia, which this low-risk patient with a normal ECG does not have.",
+      "B": "Dialysis is for true severe hyperkalemia with kidney failure or refractoriness, not an unconfirmed result in a healthy patient.",
+      "C": "Shifting potassium into cells in a patient whose true level is likely normal risks hypokalemia and hypoglycemia.",
+      "E": "A potassium binder treats confirmed hyperkalemia and is unnecessary before confirming the result."
+    },
+    "pearl": "An unexpected high potassium in a hemolyzed sample with a normal ECG: redraw before you treat.",
+    "highYield": [
+      "Hemolysis is the most common cause of a falsely elevated potassium",
+      "Other causes: fist clenching, tight tourniquet, thrombocytosis, marked leukocytosis",
+      "Whole-blood potassium on a blood gas analyzer avoids the effect of clotting",
+      "A hemolyzed sample in a high-risk patient (kidney failure, ECG changes) should still prompt treatment",
+      "ECG is insensitive for hyperkalemia; a normal tracing does not rule out true hyperkalemia in at-risk patients"
+    ]
+  },
+  "refs": ["Review: causes of spurious hyperkalemia"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-011",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "treatment",
+  "topic": "Pituitary apoplexy",
+  "difficulty": 3,
+  "tags": ["form-2", "acuity-emergent", "pituitary", "adrenal-insufficiency"],
+  "stem": "A 52-year-old man presents with a sudden, severe headache that began 3 hours ago, followed by double vision and blurred vision. Blood pressure is 88/50 mm Hg, pulse 112/min. He has a right ptosis with a dilated pupil and impaired adduction, and loss of the temporal visual fields in both eyes. Sodium is 129 mEq/L and glucose 68 mg/dL. Noncontrast CT shows an enlarged sella containing a mass with areas of high attenuation.",
+  "lead": "Which of the following is the most appropriate immediate treatment?",
+  "choices": [
+    {"id": "A", "text": "Bromocriptine orally"},
+    {"id": "B", "text": "Desmopressin IV"},
+    {"id": "C", "text": "High-dose hydrocortisone IV"},
+    {"id": "D", "text": "Levothyroxine IV"},
+    {"id": "E", "text": "Nimodipine orally"}
+  ],
+  "answer": "C",
+  "explanation": {
+    "summary": "Tests recognition of pituitary apoplexy and its most urgent treatment: glucocorticoid replacement for acute secondary adrenal insufficiency.",
+    "correct": "Hemorrhage or infarction into a pituitary adenoma causes sudden severe headache, visual loss (often bitemporal), ophthalmoplegia from compression of the cavernous sinus nerves (the oculomotor nerve most often) and acute hypopituitarism. The hypotension, hyponatremia and hypoglycemia here reflect ACTH deficiency, which can be fatal within hours.\n\nGive hydrocortisone 100 mg IV immediately, then about 50 mg every 6 hours, before confirmatory hormone results return. Obtain MRI of the pituitary and urgent neurosurgical and ophthalmologic consultation; decompression is considered for severe or worsening visual deficits or declining consciousness. Thyroid replacement, if needed, is started only after glucocorticoid. Diabetes insipidus is uncommon at presentation.",
+    "distractors": {
+      "A": "Dopamine agonists shrink prolactinomas over weeks. They do not treat the acute hormone deficiency or the hemorrhage.",
+      "B": "Desmopressin treats central diabetes insipidus, which is uncommon early in apoplexy and is not suggested by this patient's low sodium.",
+      "D": "Thyroid hormone given before glucocorticoid can precipitate adrenal crisis, and hypothyroidism is not the immediate threat.",
+      "E": "Nimodipine prevents vasospasm after aneurysmal subarachnoid hemorrhage. The sellar mass with blood points to apoplexy, not an aneurysm."
+    },
+    "pearl": "Thunderclap headache, eye findings and hypotension with a sellar mass: pituitary apoplexy; give hydrocortisone first.",
+    "highYield": [
+      "Pituitary apoplexy: sudden headache, visual field loss, ophthalmoplegia, altered consciousness",
+      "Acute ACTH deficiency is the main life threat; give hydrocortisone 100 mg IV without waiting for results",
+      "MRI is far more sensitive than CT for pituitary hemorrhage",
+      "The oculomotor nerve is the cranial nerve most often affected",
+      "Apoplexy is a mimic of subarachnoid hemorrhage and can be missed on CT"
+    ]
+  },
+  "refs": ["Review: diagnosis and initial management of pituitary apoplexy"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-012",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "studies",
+  "topic": "Delta gap: DKA with concurrent metabolic alkalosis",
+  "difficulty": 3,
+  "tags": ["form-2", "acuity-emergent", "acid-base", "delta-gap"],
+  "stem": "A 30-year-old woman with type 1 diabetes has had 3 days of persistent vomiting. Laboratory results: sodium 136 mEq/L, chloride 84 mEq/L, bicarbonate 16 mEq/L, glucose 480 mg/dL, beta-hydroxybutyrate 5.9 mmol/L. Venous blood gas: pH 7.34, PaCO2 31 mm Hg. Lactate is 1.6 mmol/L.",
+  "lead": "Which of the following best describes her acid-base status?",
+  "choices": [
+    {"id": "A", "text": "Anion gap and non-gap metabolic acidosis"},
+    {"id": "B", "text": "Anion gap metabolic acidosis alone"},
+    {"id": "C", "text": "Anion gap metabolic acidosis and metabolic alkalosis"},
+    {"id": "D", "text": "Metabolic acidosis with respiratory acidosis"},
+    {"id": "E", "text": "Respiratory alkalosis with metabolic compensation"}
+  ],
+  "answer": "C",
+  "explanation": {
+    "summary": "Tests use of the delta gap to uncover a hidden metabolic alkalosis in a patient with an anion gap acidosis.",
+    "correct": "The anion gap is 136 minus 84 minus 16, or 36, a marked gap acidosis from ketoacids. The rise in the gap is 36 minus 12, or 24. If the ketoacidosis were the only process, bicarbonate should have fallen by roughly the same amount, from 24 to about 0. Instead it has fallen only 8 mEq/L, to 16. The delta ratio (rise in gap divided by fall in bicarbonate) is 24/8, or 3.\n\nA ratio above about 2 means the bicarbonate is higher than the gap acidosis alone would leave it, so a second process is adding bicarbonate: metabolic alkalosis, here from days of vomiting gastric acid (note the low chloride). Respiratory compensation is appropriate (expected PaCO2 1.5 x 16 + 8 = 32 plus or minus 2). The near-normal pH masks the severity of the ketoacidosis.",
+    "distractors": {
+      "A": "A coexisting non-gap acidosis would lower the bicarbonate more than the gap rise predicts, giving a delta ratio below about 1, the opposite of this patient.",
+      "B": "A gap acidosis alone would give a delta ratio between about 1 and 2. A ratio of 3 indicates an extra alkalosis.",
+      "D": "The PaCO2 of 31 mm Hg falls within the expected range for a bicarbonate of 16, so there is no respiratory acidosis.",
+      "E": "A low bicarbonate with a markedly elevated anion gap and ketonemia indicates a primary metabolic acidosis, not compensation for respiratory alkalosis."
+    },
+    "pearl": "In a gap acidosis, if the bicarbonate is higher than the gap says it should be, there is a hidden metabolic alkalosis.",
+    "highYield": [
+      "Delta ratio = (anion gap minus 12) divided by (24 minus bicarbonate)",
+      "Delta ratio below about 1: added non-gap metabolic acidosis",
+      "Delta ratio 1 to 2: pure anion gap metabolic acidosis",
+      "Delta ratio above about 2: added metabolic alkalosis or chronic compensated respiratory acidosis",
+      "Vomiting with DKA can produce a near-normal pH despite severe ketoacidosis"
+    ],
+    "mnemonic": {"type": "rule", "source": "original", "text": "Under one, extra acid; over two, extra base", "meaning": "Compare the rise in anion gap with the fall in bicarbonate. Ratio below 1: a non-gap acidosis is also lowering bicarbonate. Ratio above 2: something, often vomiting, is adding bicarbonate back."}
+  },
+  "refs": ["Review: delta gap analysis in mixed metabolic disorders"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-013",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "diagnosis",
+  "topic": "Refeeding syndrome in anorexia nervosa",
+  "difficulty": 2,
+  "tags": ["form-2", "acuity-emergent", "peds", "refeeding-syndrome", "malnutrition"],
+  "stem": "A 16-year-old girl with anorexia nervosa (body mass index 14 kg/m2) began a high-calorie supplement plan at home 3 days ago at the urging of her family. She now has diffuse weakness, tingling in her hands, shortness of breath and new swelling of her legs. Pulse is 48/min, blood pressure 92/58 mm Hg, respirations 24/min. Crackles are heard at both lung bases.",
+  "lead": "Which electrolyte abnormality is most likely responsible for her symptoms?",
+  "choices": [
+    {"id": "A", "text": "Hypercalcemia"},
+    {"id": "B", "text": "Hyperkalemia"},
+    {"id": "C", "text": "Hypernatremia"},
+    {"id": "D", "text": "Hypocalcemia"},
+    {"id": "E", "text": "Hypophosphatemia"}
+  ],
+  "answer": "E",
+  "explanation": {
+    "summary": "Tests recognition of refeeding syndrome, whose hallmark is hypophosphatemia, in a severely malnourished adolescent who has started eating.",
+    "correct": "During starvation, total-body phosphate, potassium and magnesium are depleted although serum levels may be normal. When carbohydrate is reintroduced, insulin release drives these ions into cells for glycogen and ATP synthesis, and serum levels fall sharply within the first few days. Thiamine is also consumed rapidly.\n\nSevere hypophosphatemia depletes ATP and 2,3-diphosphoglycerate, causing muscle weakness, respiratory failure, rhabdomyolysis, hemolysis, paresthesias, seizures, heart failure and arrhythmia. Insulin-driven sodium and water retention adds edema and fluid overload, as seen here. Treatment is admission with cardiac monitoring, cautious IV phosphate, potassium and magnesium replacement, thiamine, and slower, supervised advancement of nutrition.",
+    "distractors": {
+      "A": "Hypercalcemia causes confusion, polyuria and constipation; it is not a feature of refeeding.",
+      "B": "Refeeding drives potassium into cells and causes hypokalemia, not hyperkalemia.",
+      "C": "Refeeding causes sodium and water retention with edema, not hypernatremia.",
+      "D": "Hypocalcemia can cause paresthesias, but it is not the defining abnormality of refeeding syndrome and does not explain the heart failure and respiratory weakness as well."
+    },
+    "pearl": "A starving patient who starts eating and then weakens or goes into heart failure: check the phosphate.",
+    "highYield": [
+      "Hypophosphatemia is the hallmark of refeeding syndrome, usually within the first 2 to 4 days of nutrition",
+      "Hypokalemia, hypomagnesemia and thiamine deficiency commonly accompany it",
+      "Consequences: respiratory muscle weakness, heart failure, arrhythmia, rhabdomyolysis, seizures, hemolysis",
+      "High risk: anorexia nervosa, chronic alcohol use, prolonged fasting, recent major weight loss",
+      "Prevent by starting nutrition cautiously with electrolyte monitoring and thiamine"
+    ]
+  },
+  "refs": ["Review: recognition and prevention of refeeding syndrome"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-014",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "diagnosis",
+  "topic": "Vitamin C deficiency in an older adult",
+  "difficulty": 2,
+  "tags": ["form-2", "acuity-lower", "geriatric", "vitamin-deficiency"],
+  "stem": "A 70-year-old widower who lives alone presents with bleeding gums, leg pain and fatigue. For the past year he has eaten mostly white bread, tea and canned meat. Examination shows swollen, friable gums, small red-purple hemorrhages around hair follicles on the shins, coiled body hairs, and a large ecchymosis behind the knee. A leg wound from 2 months ago has not healed. Hemoglobin is 10.8 g/dL; platelet count, PT and PTT are normal.",
+  "lead": "What is the most likely diagnosis?",
+  "choices": [
+    {"id": "A", "text": "Niacin deficiency"},
+    {"id": "B", "text": "Thiamine deficiency"},
+    {"id": "C", "text": "Vitamin B12 deficiency"},
+    {"id": "D", "text": "Vitamin C deficiency"},
+    {"id": "E", "text": "Vitamin K deficiency"}
+  ],
+  "answer": "D",
+  "explanation": {
+    "summary": "Tests recognition of scurvy from perifollicular hemorrhage, corkscrew hairs, gum disease and poor wound healing in a patient with a restricted diet.",
+    "correct": "Vitamin C (ascorbic acid) is needed for hydroxylation of proline and lysine in collagen synthesis. Deficiency weakens capillaries and connective tissue, causing perifollicular hemorrhages, coiled (corkscrew) hairs, swollen bleeding gums, easy bruising, poor wound healing, bone and joint pain (sometimes from subperiosteal hemorrhage), fatigue and anemia.\n\nScurvy still occurs in older adults living alone, people with alcohol use disorder, restrictive or 'tea and toast' diets, some psychiatric illness, malabsorption and dialysis. Coagulation studies and platelets are normal, which helps separate it from other bleeding disorders. Treatment is oral vitamin C replacement and dietary correction; symptoms improve within days to weeks.",
+    "distractors": {
+      "A": "Niacin deficiency (pellagra) causes a photosensitive dermatitis, diarrhea and dementia, not perifollicular hemorrhage or gum bleeding.",
+      "B": "Thiamine deficiency causes Wernicke encephalopathy, neuropathy or high-output heart failure (beriberi), not bleeding gums or skin hemorrhages.",
+      "C": "Vitamin B12 deficiency causes macrocytic anemia, glossitis, neuropathy and posterior column signs, not perifollicular hemorrhage.",
+      "E": "Vitamin K deficiency causes bleeding with a prolonged PT. This patient's normal PT and the follicular findings point to scurvy."
+    },
+    "pearl": "Corkscrew hairs, perifollicular bleeding and bad gums with a normal PT: scurvy.",
+    "highYield": [
+      "Scurvy: perifollicular hemorrhages, corkscrew hairs, gingival swelling and bleeding, poor wound healing",
+      "Vitamin C is required for collagen hydroxylation",
+      "Coagulation studies and platelet count are normal in scurvy",
+      "At-risk groups: older adults living alone, alcohol use disorder, restrictive diets, malabsorption",
+      "Children with scurvy may present with limping or refusal to walk from subperiosteal hemorrhage"
+    ],
+    "mnemonic": {"type": "contrast", "source": "original", "text": "Normal PT plus corkscrew hairs means C, not K", "meaning": "Both vitamin C and vitamin K deficiency cause bleeding, but K deficiency prolongs the PT while scurvy leaves coagulation tests normal and adds follicular hemorrhages, coiled hairs and gum disease."}
+  },
+  "refs": ["Review: clinical features of scurvy"],
+  "status": "draft-ai"
+},
+{
+  "id": "em-endo-f2-015",
+  "step": "qe",
+  "system": "endocrine",
+  "discipline": "studies",
+  "topic": "Glucocorticoid that does not interfere with cortisol assay",
+  "difficulty": 2,
+  "tags": ["form-2", "acuity-none", "adrenal-insufficiency", "cortisol"],
+  "stem": "When adrenal insufficiency is suspected but not yet confirmed, clinicians sometimes want to start glucocorticoid treatment while preserving the ability to measure serum cortisol or perform a corticotropin stimulation test later.",
+  "lead": "Which glucocorticoid is least likely to interfere with serum cortisol measurement?",
+  "choices": [
+    {"id": "A", "text": "Dexamethasone"},
+    {"id": "B", "text": "Hydrocortisone"},
+    {"id": "C", "text": "Methylprednisolone"},
+    {"id": "D", "text": "Prednisolone"},
+    {"id": "E", "text": "Prednisone"}
+  ],
+  "answer": "A",
+  "explanation": {
+    "summary": "Tests which glucocorticoid does not cross-react in cortisol assays: dexamethasone.",
+    "correct": "Hydrocortisone is identical to cortisol and is measured as cortisol by every assay. Prednisolone (and prednisone, which is converted to prednisolone) and, in some immunoassays, methylprednisolone cross-react with cortisol and can give falsely reassuring results. Dexamethasone does not cross-react, and at usual doses its short-term use does not prevent a corticotropin stimulation test from being interpreted, so it can be given when testing is planned.\n\nTwo cautions apply. Dexamethasone has no mineralocorticoid effect, so in an unstable patient with suspected primary adrenal insufficiency hydrocortisone remains the treatment of choice. And testing should never delay treatment of suspected adrenal crisis: draw a random cortisol and ACTH if possible and give steroid immediately.",
+    "distractors": {
+      "B": "Hydrocortisone is chemically cortisol, so any measurement after it is given reflects the drug, not adrenal function.",
+      "C": "Methylprednisolone can cross-react with cortisol in some immunoassays and also suppresses the axis.",
+      "D": "Prednisolone cross-reacts significantly with many cortisol immunoassays.",
+      "E": "Prednisone is converted in the liver to prednisolone, which cross-reacts with cortisol assays."
+    },
+    "pearl": "Dexamethasone treats without muddying the cortisol level; hydrocortisone is the cortisol level.",
+    "highYield": [
+      "Dexamethasone does not cross-react with serum cortisol assays",
+      "Hydrocortisone is measured as cortisol; prednisolone and prednisone cross-react",
+      "Dexamethasone has no mineralocorticoid activity",
+      "Hydrocortisone is preferred in known or likely primary adrenal crisis",
+      "Never delay steroid in suspected adrenal crisis to obtain testing; draw cortisol and ACTH first only if it causes no delay"
+    ]
+  },
+  "refs": ["Review: glucocorticoid selection and cortisol testing in suspected adrenal insufficiency"],
+  "status": "draft-ai"
+}
+]

@@ -1,0 +1,2049 @@
+{
+  "id": "oral-1",
+  "title": "Practice Certifying Exam 1",
+  "cases": [
+    {
+      "id": "oral-1-01",
+      "order": 1,
+      "kind": "ccc",
+      "type": "cdm",
+      "minutes": 15,
+      "title": "Man with chest pain and sweating",
+      "diagnosis": "Stanford type A aortic dissection involving the right coronary ostium, presenting as an inferior STEMI, complicated by hemopericardium",
+      "parameters": [
+        "This is a 15-minute case.",
+        "You will interact with two examiners.",
+        "This is an interview-style case without role playing; simply reply to the questions asked.",
+        "You may be interrupted to move you through the case; this is not a reflection of your performance."
+      ],
+      "patient": {
+        "name": "Raymond Delacroix",
+        "age": "61-year-old",
+        "sex": "Male",
+        "arrival": "EMS",
+        "complaint": "Chest pain",
+        "summary": "Sudden severe chest pain that started 40 minutes ago while carrying groceries. EMS gave aspirin 324 mg en route and transmitted an ECG read as an inferior STEMI.",
+        "vitals": "BP 178/94 (right arm), P 104, R 22, T 36.9 °C, SpO2 96% on room air"
+      },
+      "tasks": [
+        "List pertinent elements of a focused history and physical exam",
+        "Develop an appropriate differential and/or provisional diagnosis",
+        "Select and interpret appropriate studies",
+        "Articulate appropriate patient management, reassessment and disposition"
+      ],
+      "role": null,
+      "steps": [
+        {
+          "prompt": "EMS is asking whether you want the cath lab activated from the field report. Before you answer, what focused history and physical exam do you want?",
+          "reveal": {
+            "title": "Stimulus 2. History and physical exam findings",
+            "items": [
+              "Pain began abruptly, maximal at onset, described as 'ripping', radiating between the shoulder blades and now into the low back",
+              "Felt lightheaded at onset; no syncope; no dyspnea before the pain",
+              "PMH: hypertension (stopped amlodipine 6 months ago), smoker 30 pack-years; no known aneurysm, no connective tissue disease, no recent cardiac procedures",
+              "Medications: none. Allergies: none. No cocaine or other drug use",
+              "General: pale, diaphoretic, anxious, in severe pain",
+              "BP right arm 178/94, left arm 132/78",
+              "Cardiac: tachycardic; soft early diastolic decrescendo murmur at the left sternal border",
+              "Lungs: clear. Abdomen: soft, mildly tender epigastrium, no pulsatile mass",
+              "Pulses: left radial diminished; left femoral weaker than right",
+              "Neuro: alert, oriented, no focal deficit"
+            ]
+          },
+          "expected": [
+            "Asks onset (abrupt, maximal at onset), quality, radiation to back, migration of pain",
+            "Asks about syncope, neurologic symptoms, abdominal or limb pain (malperfusion)",
+            "Asks risk factors: hypertension, connective tissue disease, bicuspid valve, prior aortic surgery or instrumentation, cocaine, family history",
+            "Obtains bilateral arm blood pressures and checks pulses in all four limbs",
+            "Listens for aortic regurgitation murmur and signs of tamponade (JVD, muffled sounds)",
+            "Performs a quick neurologic exam",
+            "Places patient on monitor, two large-bore IVs, and holds further antithrombotics until the history is clear"
+          ],
+          "critical": [
+            "Obtains bilateral upper-extremity blood pressures or checks for a pulse deficit"
+          ],
+          "teach": "An inferior STEMI with tearing back pain, a pulse or pressure differential, or a new diastolic murmur is aortic dissection until proven otherwise. Roughly 5-10% of type A dissections show ST elevation, usually inferior because the flap occludes the right coronary ostium. The aortic dissection detection risk score (ADD-RS) here is 2 (high-risk pain features plus high-risk exam findings), which is high risk."
+        },
+        {
+          "prompt": "Here is the ECG. Interpret it and tell us your differential diagnosis.",
+          "reveal": {
+            "title": "Stimulus 3. ECG",
+            "items": [
+              "Sinus tachycardia at 104",
+              "2 mm ST elevation in II, III and aVF with reciprocal ST depression in I and aVL",
+              "Left ventricular hypertrophy by voltage criteria",
+              "No ST elevation in V4R on right-sided leads"
+            ]
+          },
+          "expected": [
+            "Identifies inferior ST elevation with reciprocal changes and LVH",
+            "Leading diagnosis: type A aortic dissection extending into the right coronary artery",
+            "Differential: primary inferior STEMI, pulmonary embolism, tamponade, esophageal rupture, mesenteric ischemia",
+            "States that cath lab activation, heparin, P2Y12 inhibitors and fibrinolytics are withheld until dissection is excluded",
+            "Notes that EMS aspirin was already given and will tell the surgeon"
+          ],
+          "critical": [
+            "Withholds anticoagulation, additional antiplatelet agents and fibrinolytics while dissection is suspected"
+          ],
+          "teach": "Giving heparin, a P2Y12 loading dose or a fibrinolytic to a dissection can be fatal. If there is real uncertainty, a 2-minute bedside echo looking for a dilated root, flap or effusion and an immediate CT angiogram are faster than the cath lab and change management."
+        },
+        {
+          "prompt": "What studies do you want, and how do you interpret them?",
+          "reveal": {
+            "title": "Stimulus 4. Diagnostic studies",
+            "items": [
+              "Bedside echo: aortic root 4.8 cm with a mobile linear echo (flap) in the proximal ascending aorta; small circumferential pericardial effusion without RV diastolic collapse; LV function normal with inferior hypokinesis",
+              "Portable chest x-ray: widened mediastinum, blurred aortic knob",
+              "CT angiogram chest/abdomen/pelvis: dissection flap from the aortic root to the right common iliac artery (Stanford A, DeBakey I); flap extends into the right coronary ostium; small hemopericardium; left renal artery arises from the false lumen with delayed left kidney enhancement",
+              "Hemoglobin 13.4 g/dL (13.5-17.5); platelets 228,000/µL",
+              "Creatinine 1.3 mg/dL (0.7-1.3)",
+              "High-sensitivity troponin T 64 ng/L (<22)",
+              "Type and crossmatch sent; coagulation studies normal"
+            ]
+          },
+          "expected": [
+            "Bedside echo first: root size, flap, effusion, LV function",
+            "CT angiogram of chest, abdomen and pelvis as the definitive test (TEE if too unstable for CT)",
+            "Interprets: type A dissection with coronary and renal involvement and hemopericardium",
+            "Labs: CBC, BMP, troponin, coagulation studies, lactate, type and crossmatch 4-6 units",
+            "Does not need a D-dimer with high pretest probability"
+          ],
+          "critical": [],
+          "teach": "Stanford A involves the ascending aorta and is a surgical emergency, with mortality of about 1-2% per hour untreated in the first day. CTA defines extent and branch involvement; troponin elevation here reflects coronary malperfusion, not a primary plaque rupture."
+        },
+        {
+          "prompt": "How do you manage this patient now?",
+          "reveal": {
+            "title": "Stimulus 5. Response to treatment",
+            "items": [
+              "After fentanyl 75 mcg IV and an esmolol bolus and infusion: HR 62, BP right arm 128/72",
+              "Nicardipine infusion started: BP right arm 112/68",
+              "Cardiothoracic surgeon is in the hospital and is coming to the ED"
+            ]
+          },
+          "expected": [
+            "IV opioid analgesia (fentanyl or morphine) to blunt sympathetic drive",
+            "Beta-blockade first: esmolol (500 mcg/kg bolus, then 50-300 mcg/kg/min) or labetalol, target HR 60 or less",
+            "Then add a vasodilator (nicardipine or clevidipine) only after rate control, target SBP 100-120 measured in the higher-pressure arm",
+            "Immediate cardiothoracic surgery consult; transfer to a cardiac surgery center if none on site",
+            "Type and crossmatch, arterial line, Foley, keep NPO",
+            "Avoid vasodilator before beta-blocker (reflex tachycardia increases shear stress)"
+          ],
+          "critical": [
+            "Initiates rate control with a beta-blocker before vasodilator, targeting HR 60 or less and SBP 100-120",
+            "Obtains emergent cardiothoracic surgery consultation (or arranges emergent transfer)"
+          ],
+          "teach": "Anti-impulse therapy lowers dP/dt: rate first, then pressure. Use the arm with the higher reading, because the low arm under-reads true aortic pressure. If the patient has significant aortic regurgitation, beta-blockers are used cautiously because they can worsen hypotension."
+        },
+        {
+          "prompt": "Ten minutes later the nurse calls you back: the patient is confused and gray. Reassess.",
+          "reveal": {
+            "title": "Stimulus 6. Reassessment",
+            "items": [
+              "BP 76/48 in both arms, P 118, R 26, SpO2 93% on room air",
+              "Distended neck veins, muffled heart sounds",
+              "Bedside echo: pericardial effusion now 1.5 cm with right atrial systolic collapse and RV diastolic collapse; plethoric IVC"
+            ]
+          },
+          "expected": [
+            "Recognizes cardiac tamponade from hemopericardium (aortic rupture into the pericardium)",
+            "Stops esmolol and nicardipine",
+            "Fluid bolus and emergency-release blood; activate massive transfusion protocol",
+            "Patient to the operating room immediately for surgical repair",
+            "Avoids routine needle pericardiocentesis; if the patient arrests or surgery is not available, controlled small-volume pericardial drainage (aspirate only enough to restore a perfusing pressure)",
+            "Airway: if intubation needed, do it in the OR with surgeon present because induction and positive pressure can cause collapse"
+          ],
+          "critical": [
+            "Recognizes tamponade and moves the patient to the operating room or controlled drainage rather than continuing antihypertensives"
+          ],
+          "teach": "Hemopericardium is the leading cause of death in type A dissection. Full pericardiocentesis can accelerate bleeding by raising aortic pressure; current guidance favors immediate surgery, with controlled drainage of small volumes only as a bridge."
+        },
+        {
+          "prompt": "What is your disposition, and what do you tell the patient's wife?",
+          "reveal": null,
+          "expected": [
+            "Disposition: emergency operating room for ascending aortic repair, then cardiac surgical ICU",
+            "Explains the diagnosis in plain language: a tear in the main artery from the heart, life-threatening, needs surgery now",
+            "Discusses risks honestly, answers questions, offers chaplain or social work support",
+            "Hands off to surgery and anesthesia: aspirin given by EMS, coronary and renal involvement, tamponade, blood products given",
+            "Documents times and reasoning"
+          ],
+          "critical": [],
+          "teach": "Clear, direct communication matters even in a crash case. Telling the family early that the condition is life-threatening prepares them if the patient does not survive surgery."
+        }
+      ],
+      "boards": [],
+      "scoring": [
+        {
+          "domain": "Focused history and exam",
+          "criteria": [
+            "Asked onset, quality and radiation of pain to the back",
+            "Obtained bilateral arm pressures and four-limb pulses",
+            "Listened for diastolic murmur and checked neuro status"
+          ]
+        },
+        {
+          "domain": "Differential and diagnosis",
+          "criteria": [
+            "Named aortic dissection as the leading diagnosis despite an inferior STEMI pattern",
+            "Explained the mechanism of RCA ostial involvement",
+            "Classified it as Stanford type A"
+          ]
+        },
+        {
+          "domain": "Studies and interpretation",
+          "criteria": [
+            "Used bedside echo early",
+            "Ordered CT angiogram of chest, abdomen and pelvis",
+            "Ordered type and crossmatch"
+          ]
+        },
+        {
+          "domain": "Management",
+          "criteria": [
+            "Withheld heparin, P2Y12 inhibitors and fibrinolytics",
+            "Gave analgesia and beta-blocker before vasodilator with correct HR and BP targets",
+            "Called cardiothoracic surgery emergently"
+          ]
+        },
+        {
+          "domain": "Reassessment and disposition",
+          "criteria": [
+            "Recognized tamponade on reassessment",
+            "Stopped antihypertensives, resuscitated with blood, moved to OR",
+            "Communicated with family and surgery team"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Activating the cath lab and giving heparin or a P2Y12 load on the ECG alone",
+        "Measuring blood pressure in only one arm",
+        "Starting nicardipine before beta-blockade",
+        "Titrating to the left (low) arm pressure and over-treating",
+        "Performing a full pericardiocentesis for tamponade instead of going to the OR"
+      ],
+      "debrief": "A strong candidate pauses on the field STEMI label long enough to take a 60-second history: abrupt, ripping pain radiating to the back in an untreated hypertensive smoker. They check both arms (46 mmHg difference), feel for pulse deficits and hear a new aortic regurgitation murmur. The ECG shows inferior ST elevation, and the candidate explains that a type A dissection can occlude the right coronary ostium, so heparin, P2Y12 loading and fibrinolytics are withheld; they note EMS aspirin was given. Bedside echo shows a dilated root with a flap and a small effusion, and CT angiography confirms a DeBakey I dissection with coronary and renal involvement. Management is analgesia, esmolol to a heart rate of 60 or less, then nicardipine to an SBP of 100-120 using the higher arm, type and crossmatch, and an immediate cardiothoracic surgery consult. When the patient becomes hypotensive with distended neck veins, the candidate repeats the echo, recognizes tamponade from hemopericardium, stops the antihypertensives, gives blood and sends the patient straight to the OR. They avoid a full pericardiocentesis except as a controlled bridge if the patient arrests. They finish by explaining the diagnosis honestly to the family and giving a complete handoff."
+    },
+    {
+      "id": "oral-1-02",
+      "order": 2,
+      "kind": "ccc",
+      "type": "cdm",
+      "minutes": 15,
+      "title": "Child with vomiting and fast breathing",
+      "diagnosis": "New-onset type 1 diabetes with severe diabetic ketoacidosis complicated by cerebral edema",
+      "parameters": [
+        "This is a 15-minute case.",
+        "You will interact with two examiners.",
+        "This is an interview-style case without role playing; simply reply to the questions asked.",
+        "You may be interrupted to move you through the case; this is not a reflection of your performance."
+      ],
+      "patient": {
+        "name": "Amara Osei",
+        "age": "8-year-old",
+        "sex": "Female",
+        "arrival": "Private vehicle (with father)",
+        "complaint": "Vomiting",
+        "summary": "Brought in by her father for vomiting since last night and 'breathing funny'. Weight 25 kg.",
+        "vitals": "BP 104/66, P 138, R 34, T 37.3 °C, SpO2 99% on room air"
+      },
+      "tasks": [
+        "List pertinent elements of a focused history and physical exam",
+        "Develop an appropriate differential and/or provisional diagnosis",
+        "Select and interpret appropriate studies",
+        "Articulate appropriate patient management, reassessment and disposition"
+      ],
+      "role": null,
+      "steps": [
+        {
+          "prompt": "What history and physical exam would you like?",
+          "reveal": {
+            "title": "Stimulus 2. History and physical exam findings",
+            "items": [
+              "Three weeks of drinking a lot of water, getting up at night to urinate, and new bedwetting",
+              "Father thinks she has lost weight; clothes are loose",
+              "Vomiting 6 times since last night, diffuse abdominal pain; no diarrhea; no headache",
+              "No fever, cough, dysuria or sick contacts. No ingestions; no medications at home other than ibuprofen",
+              "PMH: healthy, immunizations up to date. Family history: maternal aunt with type 1 diabetes",
+              "General: tired but answers questions appropriately, GCS 15",
+              "Deep, rapid, regular breathing; fruity breath odor",
+              "Dry lips, capillary refill 3 seconds, cool hands",
+              "Lungs clear; heart tachycardic, no murmur",
+              "Abdomen: diffusely mildly tender, no guarding or rebound",
+              "Neuro: no focal deficit, pupils equal and reactive"
+            ]
+          },
+          "expected": [
+            "Asks about polyuria, polydipsia, weight loss, enuresis",
+            "Asks about vomiting, abdominal pain, headache and mental status change",
+            "Asks about infection symptoms, ingestions (salicylates, toxic alcohols) and family history",
+            "Obtains weight for dosing",
+            "Examines hydration and perfusion, respiratory pattern (Kussmaul), breath odor",
+            "Performs and documents a baseline neurologic exam and GCS",
+            "Orders immediate point-of-care glucose"
+          ],
+          "critical": [
+            "Obtains a bedside glucose immediately"
+          ],
+          "teach": "Polyuria, polydipsia, weight loss and new enuresis in a child with vomiting and Kussmaul breathing is DKA until proven otherwise. About a third of new pediatric type 1 diabetes presents in DKA. A documented baseline GCS is essential for detecting cerebral edema later."
+        },
+        {
+          "prompt": "The bedside glucose reads 'HIGH'. What is your differential, and what studies do you order?",
+          "reveal": {
+            "title": "Stimulus 3. Laboratory results",
+            "items": [
+              "Glucose 512 mg/dL (70-110)",
+              "Venous pH 7.06 (7.32-7.42); pCO2 17 mmHg; bicarbonate 5 mEq/L (22-28)",
+              "Sodium 131 mEq/L (135-145)",
+              "Potassium 5.3 mEq/L (3.5-5.0)",
+              "Chloride 101 mEq/L (98-107)",
+              "BUN 26 mg/dL (7-18); creatinine 0.9 mg/dL (0.3-0.7)",
+              "Beta-hydroxybutyrate 7.2 mmol/L (<0.6)",
+              "Phosphate 2.9 mg/dL (3.7-5.6); magnesium 1.9 mg/dL",
+              "WBC 18,400/µL (no bands); hemoglobin 14.6 g/dL",
+              "Urinalysis: glucose 4+, ketones 3+, no leukocyte esterase or nitrite",
+              "Lipase normal; ECG: sinus tachycardia, normal T waves"
+            ]
+          },
+          "expected": [
+            "Differential: DKA from new-onset type 1 diabetes; consider infection trigger, salicylate or toxic alcohol ingestion, sepsis, appendicitis",
+            "Orders venous blood gas, BMP, beta-hydroxybutyrate, phosphate, magnesium, CBC, urinalysis, ECG",
+            "Calculates anion gap 25 and corrected sodium about 138 (expected to rise as glucose falls)",
+            "Classifies as severe DKA (pH below 7.1, bicarbonate below 5)",
+            "Recognizes leukocytosis is common from stress and ketosis, not proof of infection",
+            "Notes high risk for cerebral edema: young, new onset, severe acidosis, low pCO2, high BUN"
+          ],
+          "critical": [],
+          "teach": "Severe pediatric DKA is pH below 7.1 or bicarbonate below 5. Risk factors for cerebral edema include younger age, new-onset diabetes, severe acidosis, low pCO2, high BUN and bicarbonate therapy. A falling or flat corrected sodium during treatment is a warning sign."
+        },
+        {
+          "prompt": "Describe your management, with doses.",
+          "reveal": {
+            "title": "Stimulus 4. Response to treatment (1 hour)",
+            "items": [
+              "After a 10 mL/kg 0.9% saline bolus: P 122, capillary refill 2 seconds",
+              "Regular insulin infusion at 0.1 units/kg/hour (2.5 units/hour) started",
+              "Maintenance plus deficit fluids running with potassium 20 mEq/L KCl and 20 mEq/L potassium phosphate",
+              "Repeat glucose 402 mg/dL; potassium 4.6 mEq/L"
+            ]
+          },
+          "expected": [
+            "Isotonic fluid bolus 10-20 mL/kg (250-500 mL) over 20-60 minutes; more only if in shock",
+            "Then deficit replacement plus maintenance evenly over 24-48 hours with 0.45-0.9% saline (or balanced crystalloid)",
+            "Regular insulin infusion 0.05-0.1 units/kg/hour, no bolus, started after initial fluids",
+            "Add potassium 40 mEq/L once K is below 5.5 and she is voiding; hold insulin if K below 3.5",
+            "Two-bag system: add dextrose when glucose falls below about 250-300 mg/dL; target glucose fall of 50-100 mg/dL per hour",
+            "No bicarbonate",
+            "Hourly neuro checks and glucose; electrolytes and VBG every 2-4 hours; strict intake and output",
+            "Pediatric ICU admission (or transfer to a pediatric center)"
+          ],
+          "critical": [
+            "Starts regular insulin infusion without a bolus at 0.05-0.1 units/kg/hour after initial fluid resuscitation",
+            "Adds potassium to fluids once K is below 5.5 and avoids bicarbonate"
+          ],
+          "teach": "The 2018 PECARN FLUID trial found that the rate and sodium content of fluids within usual ranges did not change cerebral edema outcomes, so restore perfusion without fear but avoid big repeated boluses. Insulin boluses increase risk of hypokalemia and do not speed resolution."
+        },
+        {
+          "prompt": "Two hours into treatment, the nurse says Amara is complaining of a bad headache and vomited again. What do you do?",
+          "reveal": {
+            "title": "Stimulus 5. Reassessment",
+            "items": [
+              "BP 134/86, P 64, R 16 irregular, SpO2 98%",
+              "GCS 12 (E3 V4 M5); she is confused and difficult to keep awake",
+              "Pupils 4 mm, equal and reactive; no papilledema seen",
+              "Glucose 286 mg/dL; sodium 132 mEq/L (corrected sodium falling)"
+            ]
+          },
+          "expected": [
+            "Recognizes cerebral edema: headache, vomiting, falling GCS, bradycardia with hypertension, irregular breathing",
+            "Treats immediately without waiting for imaging: mannitol 0.5-1 g/kg (12.5-25 g) IV over 10-15 minutes or 3% saline 2.5-5 mL/kg (60-125 mL) over 10-15 minutes",
+            "Elevates head of bed to 30 degrees, head midline",
+            "Reduces IV fluid rate (about one-third); continues insulin",
+            "Avoids intubation if possible; if required, avoid aggressive hyperventilation and match the prior compensatory pCO2",
+            "Head CT only after treatment is started, to exclude thrombosis or hemorrhage",
+            "Calls pediatric ICU and pediatric neurosurgery or neurology"
+          ],
+          "critical": [
+            "Recognizes cerebral edema and gives mannitol or hypertonic saline before imaging"
+          ],
+          "teach": "Cerebral edema occurs in about 0.5-1% of pediatric DKA and causes most DKA deaths, typically 4-12 hours into therapy. Diagnosis is clinical (abnormal motor or verbal response, Cushing triad, decorticate posture, cranial nerve palsy). Delaying hyperosmolar therapy for a CT worsens outcomes."
+        },
+        {
+          "prompt": "After mannitol, she opens her eyes to voice and follows commands. What is your disposition and what do you tell her father?",
+          "reveal": {
+            "title": "Stimulus 6. Repeat assessment",
+            "items": [
+              "GCS 14, HR 92, BP 112/70",
+              "Head CT: mild diffuse sulcal effacement, no hemorrhage or herniation"
+            ]
+          },
+          "expected": [
+            "Admit to pediatric ICU (transfer to a pediatric center with ICU if not available; physician-level or critical care transport)",
+            "Explains new diagnosis of type 1 diabetes and the complication of brain swelling in plain language",
+            "Explains that diabetes is lifelong but manageable, it was not caused by anything the family did, and the team will teach insulin care",
+            "Plans endocrinology consult and diabetes education before discharge",
+            "Documents the timeline of neuro changes and treatment"
+          ],
+          "critical": [],
+          "teach": "Families often blame themselves for missing symptoms; acknowledging that early symptoms are subtle reduces guilt. Never discharge pediatric DKA from the ED."
+        }
+      ],
+      "boards": [],
+      "scoring": [
+        {
+          "domain": "Focused history and exam",
+          "criteria": [
+            "Elicited polyuria, polydipsia, weight loss, enuresis",
+            "Documented baseline GCS and neuro exam",
+            "Obtained weight and bedside glucose"
+          ]
+        },
+        {
+          "domain": "Studies and interpretation",
+          "criteria": [
+            "Ordered VBG, BMP, ketones, phosphate, ECG",
+            "Calculated anion gap and corrected sodium",
+            "Identified severe DKA and cerebral edema risk factors"
+          ]
+        },
+        {
+          "domain": "Management",
+          "criteria": [
+            "Correct fluid bolus and deficit plan",
+            "Insulin 0.05-0.1 units/kg/hour without bolus",
+            "Potassium replacement and two-bag dextrose; no bicarbonate"
+          ]
+        },
+        {
+          "domain": "Reassessment",
+          "criteria": [
+            "Recognized cerebral edema clinically",
+            "Gave mannitol or 3% saline with correct dose before CT",
+            "Reduced fluids, elevated head, called PICU"
+          ]
+        },
+        {
+          "domain": "Disposition and communication",
+          "criteria": [
+            "PICU admission or transfer",
+            "Explained new diagnosis and complication to father with empathy"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Giving an insulin bolus or starting insulin before any fluid",
+        "Giving sodium bicarbonate for the low pH",
+        "Forgetting potassium in the fluids",
+        "Sending the child to CT before treating cerebral edema",
+        "Intubating and hyperventilating to a normal pCO2 (or not matching the patient's prior low pCO2)"
+      ],
+      "debrief": "A strong candidate gets a fingerstick glucose within the first minute and elicits the classic story of polyuria, polydipsia, weight loss and new enuresis. They document a baseline GCS, weight 25 kg and signs of dehydration. Labs confirm severe DKA: pH 7.06, bicarbonate 5, anion gap 25, corrected sodium about 138. The candidate names cerebral edema risk factors (new onset, severe acidosis, low pCO2, elevated BUN). Treatment is a 10-20 mL/kg isotonic bolus, then deficit plus maintenance over 24-48 hours, regular insulin 0.05-0.1 units/kg/hour without a bolus, potassium 40 mEq/L in the fluids once K is under 5.5, dextrose added as glucose nears 250-300, hourly neuro checks and glucose, and no bicarbonate. When headache, vomiting, bradycardia, hypertension and a GCS of 12 appear at two hours, the candidate diagnoses cerebral edema clinically. They give mannitol 0.5-1 g/kg or 3% saline 2.5-5 mL/kg at once, raise the head of the bed, cut the fluid rate and get a CT only after treatment. If intubation is unavoidable, they match the prior compensatory pCO2. Disposition is the pediatric ICU. The candidate explains the new diagnosis to the father with empathy and reassures him that the symptoms were easy to miss."
+    },
+    {
+      "id": "oral-1-03",
+      "order": 3,
+      "kind": "ccc",
+      "type": "cdm",
+      "minutes": 15,
+      "title": "Older woman who cannot speak",
+      "diagnosis": "Acute ischemic stroke from left M1 occlusion (cardioembolic, atrial fibrillation off anticoagulation) treated with tenecteplase and transfer for thrombectomy, complicated by ACE-inhibitor-associated orolingual angioedema",
+      "parameters": [
+        "This is a 15-minute case.",
+        "You will interact with two examiners.",
+        "This is an interview-style case without role playing; simply reply to the questions asked.",
+        "You may be interrupted to move you through the case; this is not a reflection of your performance."
+      ],
+      "patient": {
+        "name": "Eleanor Whitcombe",
+        "age": "81-year-old",
+        "sex": "Female",
+        "arrival": "EMS (stroke alert called from the field)",
+        "complaint": "Trouble speaking",
+        "summary": "Daughter found her at 08:10 unable to speak and with right-sided weakness. She was normal at breakfast at 07:20. Arrival 08:42. Weight 62 kg.",
+        "vitals": "BP 198/106, P 92 irregular, R 16, T 36.7 °C, SpO2 95% on room air, point-of-care glucose 134 mg/dL"
+      },
+      "tasks": [
+        "List pertinent elements of a focused history and physical exam",
+        "Develop an appropriate differential and/or provisional diagnosis",
+        "Select and interpret appropriate studies",
+        "Articulate appropriate patient management, reassessment and disposition"
+      ],
+      "role": null,
+      "steps": [
+        {
+          "prompt": "The patient is on the stretcher in the CT hallway. What history and exam do you want, and from whom?",
+          "reveal": {
+            "title": "Stimulus 2. History and physical exam findings",
+            "items": [
+              "History from daughter and EMS: last known well 07:20; no seizure activity witnessed, no head trauma, no headache complaint before",
+              "PMH: hypertension, atrial fibrillation diagnosed 1 year ago, mild osteoarthritis. Lives independently, drives, manages her own finances",
+              "Medications: lisinopril 20 mg, metoprolol 50 mg twice daily. Apixaban was stopped by the patient 3 weeks ago after nosebleeds",
+              "No recent surgery, stroke, GI bleeding or head injury in the past 3 months",
+              "Airway intact, handling secretions",
+              "Global aphasia (no speech, does not follow commands)",
+              "Forced gaze deviation to the left",
+              "Right homonymous hemianopia to threat",
+              "Right facial droop; right arm no movement; right leg drifts to the bed within 5 seconds",
+              "Right hemisensory loss to pinch",
+              "NIHSS 19"
+            ]
+          },
+          "expected": [
+            "Establishes exact last known well time (07:20) from a reliable witness",
+            "Asks about anticoagulant use and timing of last dose, recent surgery, bleeding, prior stroke, trauma, seizure at onset",
+            "Asks baseline functional status (premorbid modified Rankin score) and code status",
+            "Obtains glucose (done) and rules out hypoglycemia",
+            "Performs NIHSS; looks for cortical signs (aphasia, gaze deviation, neglect) suggesting large vessel occlusion",
+            "Gets the daughter's phone number and keeps her at bedside for decisions",
+            "Sends patient straight to CT without delay"
+          ],
+          "critical": [
+            "Establishes last known well time and anticoagulant history (last dose of apixaban)"
+          ],
+          "teach": "Gaze deviation, aphasia and dense hemiparesis with NIHSS 6 or more strongly suggest a large vessel occlusion. A DOAC taken within 48 hours is a relative contraindication to thrombolysis unless drug-specific levels are normal; this patient's last dose was 3 weeks ago."
+        },
+        {
+          "prompt": "What imaging and labs do you want, and what is your interpretation?",
+          "reveal": {
+            "title": "Stimulus 3. Diagnostic studies",
+            "items": [
+              "Noncontrast head CT (09:00): no hemorrhage; hyperdense left MCA sign; ASPECTS 9 (subtle loss of insular ribbon)",
+              "CT angiogram head and neck: occlusion of the proximal left M1 segment; good collaterals; no carotid dissection",
+              "ECG: atrial fibrillation, rate 90, no acute ST changes",
+              "Platelets 212,000/µL; INR 1.0; creatinine 0.9 mg/dL; troponin normal"
+            ]
+          },
+          "expected": [
+            "Noncontrast CT immediately to exclude hemorrhage, with CTA head and neck in the same trip",
+            "Interprets: no bleed, early ischemic changes small (ASPECTS 9), left M1 occlusion",
+            "Diagnosis: acute ischemic stroke, left MCA, likely cardioembolic from atrial fibrillation",
+            "Does not delay thrombolysis for labs unless there is suspicion of coagulopathy or thrombocytopenia (glucose is the only required pre-lytic test)",
+            "ECG and troponin, but these do not delay treatment"
+          ],
+          "critical": [],
+          "teach": "Door-to-needle goal is 60 minutes or less (ideally 45), and door-to-CT 20 minutes or less. Perfusion imaging is not needed in the 0-6 hour window to select for thrombectomy when CTA shows a proximal occlusion and ASPECTS is favorable."
+        },
+        {
+          "prompt": "Walk us through treatment. The daughter asks whether her mother is too old for the clot medicine.",
+          "reveal": {
+            "title": "Stimulus 4. Response to treatment",
+            "items": [
+              "Labetalol 10 mg IV x2: BP 178/98",
+              "Tenecteplase 15.5 mg IV bolus given at 09:18 (door-to-needle 36 minutes)",
+              "Your hospital is a primary stroke center without thrombectomy; the comprehensive stroke center 30 minutes away accepts her for thrombectomy"
+            ]
+          },
+          "expected": [
+            "Lowers BP to 185/110 or less before thrombolysis: labetalol 10-20 mg IV, or nicardipine 5 mg/hour titrated",
+            "Thrombolysis within 4.5 hours: tenecteplase 0.25 mg/kg IV bolus (max 25 mg), or alteplase 0.9 mg/kg (max 90 mg, 10% bolus)",
+            "Explains to the daughter: age alone is not a contraindication; she was independent; benefits outweigh the roughly 3-6% risk of symptomatic brain bleeding",
+            "Shared decision with the daughter as surrogate; does not delay for formal written consent in an emergency",
+            "Immediate transfer for mechanical thrombectomy (drip and ship); does not wait to see if thrombolysis works",
+            "After lysis: BP below 180/105, neuro checks every 15 minutes, NPO until swallow screen, no antithrombotics for 24 hours, no arterial punctures at noncompressible sites"
+          ],
+          "critical": [
+            "Gives IV thrombolysis (tenecteplase or alteplase) after lowering BP to 185/110 or less",
+            "Arranges emergent transfer for mechanical thrombectomy for the large vessel occlusion"
+          ],
+          "teach": "Tenecteplase 0.25 mg/kg is now an accepted alternative to alteplase (2026 practice at most centers) and simplifies transfer because it is a single bolus. Thrombectomy for anterior large vessel occlusion is strongly beneficial up to 24 hours in selected patients, including those over 80."
+        },
+        {
+          "prompt": "While waiting for the transport team, 35 minutes after tenecteplase, the nurse notes the right side of her tongue and lip look swollen. What do you do?",
+          "reveal": {
+            "title": "Stimulus 5. Reassessment",
+            "items": [
+              "Asymmetric swelling of the right lower lip and right side of the tongue, slowly enlarging",
+              "No stridor, no drooling, voice not assessable because of aphasia; SpO2 96%",
+              "No urticaria, no wheeze; BP 168/92, P 88",
+              "NIHSS now 16"
+            ]
+          },
+          "expected": [
+            "Recognizes orolingual angioedema after thrombolysis, more common with ACE inhibitors and typically contralateral to the ischemic hemisphere (insular involvement)",
+            "Assesses airway closely and repeatedly; prepares difficult airway equipment (awake fiberoptic intubation preferred if needed; anesthesia/ENT backup; surgical airway kit)",
+            "Gives diphenhydramine 50 mg IV, famotidine 20 mg IV and methylprednisolone 125 mg IV",
+            "Epinephrine (0.3-0.5 mg IM or nebulized) if swelling progresses; consider icatibant or C1-esterase inhibitor for refractory bradykinin-mediated angioedema",
+            "Holds the ACE inhibitor permanently and documents it as a reaction",
+            "Communicates the change to the receiving stroke team; transfer proceeds with airway-capable crew if swelling is stable"
+          ],
+          "critical": [],
+          "teach": "Orolingual angioedema occurs in about 1-5% of patients after thrombolysis, with higher rates in those taking ACE inhibitors. It is usually mild and resolves, but can progress; anterior tongue swelling alone is lower risk than involvement of the floor of the mouth, palate or larynx."
+        },
+        {
+          "prompt": "What is your final disposition and handoff?",
+          "reveal": {
+            "title": "Stimulus 6. Repeat assessment",
+            "items": [
+              "Swelling stable after 20 minutes; SpO2 97%; critical care transport team at bedside"
+            ]
+          },
+          "expected": [
+            "Transfer to comprehensive stroke center for thrombectomy, then neuro ICU",
+            "Critical care transport with airway-capable crew",
+            "Handoff includes LKW 07:20, NIHSS 19 then 16, tenecteplase time and dose, BP targets, angioedema and its treatment, imaging sent electronically",
+            "Updates the daughter on the plan and where to go",
+            "Notes future secondary prevention: anticoagulation decision after the acute phase"
+          ],
+          "critical": [],
+          "teach": "A structured interfacility handoff (times, doses, targets, complications) prevents duplicated or missed treatment. Images should be shared electronically so the receiving team can go straight to the angiography suite."
+        }
+      ],
+      "boards": [],
+      "scoring": [
+        {
+          "domain": "Focused history and exam",
+          "criteria": [
+            "Established last known well 07:20 from a witness",
+            "Asked anticoagulant timing and bleeding contraindications",
+            "Performed NIHSS and recognized cortical signs of large vessel occlusion"
+          ]
+        },
+        {
+          "domain": "Studies and interpretation",
+          "criteria": [
+            "Noncontrast CT and CTA in one trip",
+            "Interpreted no hemorrhage, ASPECTS 9, left M1 occlusion",
+            "Did not delay lysis for nonessential labs"
+          ]
+        },
+        {
+          "domain": "Management",
+          "criteria": [
+            "Lowered BP to 185/110 or less with correct agent and dose",
+            "Gave tenecteplase 0.25 mg/kg (or alteplase) within the window",
+            "Arranged thrombectomy transfer immediately"
+          ]
+        },
+        {
+          "domain": "Reassessment",
+          "criteria": [
+            "Recognized post-lytic angioedema",
+            "Protected the airway and gave antihistamines, steroid, epinephrine if progressing",
+            "Stopped the ACE inhibitor"
+          ]
+        },
+        {
+          "domain": "Communication and disposition",
+          "criteria": [
+            "Explained risks and benefits to the daughter, addressing age",
+            "Gave a complete interfacility handoff"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Not pinning down last known well or the last apixaban dose",
+        "Giving thrombolysis with BP above 185/110",
+        "Waiting for INR or platelets in a patient with no reason to suspect abnormalities",
+        "Not recognizing the large vessel occlusion or waiting to see if lysis works before calling for thrombectomy",
+        "Treating angioedema without preparing for a difficult airway"
+      ],
+      "debrief": "A strong candidate treats this as a time-critical stroke alert. They confirm the last known well (07:20) with the daughter, learn that apixaban was stopped 3 weeks ago, and screen for bleeding contraindications and baseline independence. Glucose is normal. An NIHSS of 19 with global aphasia and left gaze deviation suggests a large vessel occlusion. Noncontrast CT and CTA are done in one trip: no hemorrhage, ASPECTS 9, left M1 occlusion. Blood pressure is brought to 185/110 or lower with labetalol, and tenecteplase 0.25 mg/kg (15.5 mg) is given within 40 minutes of arrival without waiting for routine labs. The candidate tells the daughter that age alone does not exclude treatment, quantifies the bleeding risk, and gets agreement. They transfer immediately for thrombectomy rather than waiting to see if lysis works, and set post-lytic orders: BP under 180/105, frequent neuro checks, NPO, no antithrombotics for 24 hours. When asymmetric lip and tongue swelling appears, they recognize ACE-inhibitor-associated angioedema. They give antihistamines and a steroid, have epinephrine and difficult-airway equipment ready, stop lisinopril, and send her with an airway-capable crew and a complete handoff."
+    },
+    {
+      "id": "oral-1-04",
+      "order": 4,
+      "kind": "ccc",
+      "type": "prioritization",
+      "minutes": 15,
+      "title": "Busy evening shift",
+      "diagnosis": "Mixed ED shift: opioid overdose with hypoventilation, inferior STEMI with complete heart block, ruptured ectopic pregnancy, hyperkalemia, supracondylar fracture, mechanical back pain; later anaphylaxis and an anticoagulated older adult with a fall",
+      "parameters": [
+        "This is a 15-minute case.",
+        "You will interact with two examiners.",
+        "This is an interview-style case without role playing.",
+        "You will evaluate and treat multiple patients while ensuring those who require immediate care receive it as quickly as possible.",
+        "You have 2 nurses to complete orders and assist with basic assessment.",
+        "You may face new arrivals, deterioration of existing patients and workflow interruptions during the case."
+      ],
+      "patient": {
+        "name": "Multiple patients",
+        "age": "Various",
+        "sex": "Various",
+        "arrival": "Various",
+        "complaint": "See tracking board",
+        "summary": "Relevant information will be provided on your tracking board. You will be asked to identify features that determine each patient's acuity.",
+        "vitals": "See tracking board"
+      },
+      "tasks": [
+        "Identify individual features that help determine each patient's acuity",
+        "Identify the patients who most urgently need attention and provide stabilizing care",
+        "Effectively manage available clinical resources (2 nurses)",
+        "Provide care as conditions change: new patients, changes in acuity, critical results and resource limits"
+      ],
+      "role": null,
+      "boards": [
+        {
+          "title": "Tracking board 1",
+          "patients": [
+            {
+              "bed": "A",
+              "age": "67 y/o man",
+              "complaint": "Chest pain",
+              "vitals": "BP 86/52, P 38, R 18, T 36.8 °C, SpO2 94% RA",
+              "report": ""
+            },
+            {
+              "bed": "B",
+              "age": "24 y/o woman",
+              "complaint": "Abdominal pain",
+              "vitals": "BP 96/60, P 118, R 20, T 37.0 °C, SpO2 99% RA",
+              "report": ""
+            },
+            {
+              "bed": "C",
+              "age": "6 y/o girl",
+              "complaint": "Arm injury",
+              "vitals": "BP 104/64, P 112, R 22, T 37.1 °C, SpO2 99% RA",
+              "report": ""
+            },
+            {
+              "bed": "D",
+              "age": "45 y/o man",
+              "complaint": "Found unresponsive",
+              "vitals": "BP 132/84, P 58, R 6, T 36.4 °C, SpO2 81% RA",
+              "report": ""
+            },
+            {
+              "bed": "E",
+              "age": "30 y/o man",
+              "complaint": "Low back pain",
+              "vitals": "BP 128/78, P 76, R 14, T 36.9 °C, SpO2 99% RA",
+              "report": ""
+            },
+            {
+              "bed": "F",
+              "age": "79 y/o woman",
+              "complaint": "Weakness",
+              "vitals": "BP 118/64, P 48, R 16, T 36.6 °C, SpO2 96% RA",
+              "report": ""
+            }
+          ]
+        },
+        {
+          "title": "Tracking board 2",
+          "patients": [
+            {
+              "bed": "A",
+              "age": "67 y/o man",
+              "complaint": "Chest pain",
+              "vitals": "BP 86/52, P 38, R 18, T 36.8 °C, SpO2 94% RA",
+              "report": "Crushing chest pain for 1 hour. Diaphoretic. Lungs clear. ECG stimulus available: ST elevation II, III, aVF; complete heart block with junctional escape at 38."
+            },
+            {
+              "bed": "B",
+              "age": "24 y/o woman",
+              "complaint": "Abdominal pain",
+              "vitals": "BP 94/58, P 122, R 20, T 37.0 °C, SpO2 99% RA",
+              "report": "Last menstrual period 7 weeks ago. Light spotting. Sudden left lower quadrant pain, now diffuse. Pale. Lightheaded on standing. Urine pregnancy test positive."
+            },
+            {
+              "bed": "C",
+              "age": "6 y/o girl",
+              "complaint": "Arm injury",
+              "vitals": "BP 104/64, P 112, R 22, T 37.1 °C, SpO2 99% RA",
+              "report": "Fell from monkey bars onto outstretched hand. Swollen, deformed elbow. Crying. Radial pulse present, hand warm and pink. Can make an 'OK' sign."
+            },
+            {
+              "bed": "D",
+              "age": "45 y/o man",
+              "complaint": "Found unresponsive",
+              "vitals": "BP 132/84, P 58, R 6, T 36.4 °C, SpO2 80% RA",
+              "report": "Friend found him in a bathroom with a syringe. Snoring respirations. Pinpoint pupils. Responds only to sternal rub."
+            },
+            {
+              "bed": "E",
+              "age": "30 y/o man",
+              "complaint": "Low back pain",
+              "vitals": "BP 128/78, P 76, R 14, T 36.9 °C, SpO2 99% RA",
+              "report": "Lifted a couch yesterday. Pain in right lumbar muscles. No leg weakness, no urinary symptoms, no fever, no IV drug use. Walking. Wants a work note."
+            },
+            {
+              "bed": "F",
+              "age": "79 y/o woman",
+              "complaint": "Weakness",
+              "vitals": "BP 116/62, P 46, R 16, T 36.6 °C, SpO2 96% RA",
+              "report": "Two days of generalized weakness. CKD stage 4. Takes lisinopril and spironolactone; started trimethoprim-sulfamethoxazole for a UTI 4 days ago. Alert. ECG not yet done."
+            }
+          ]
+        },
+        {
+          "title": "Tracking board 3",
+          "patients": [
+            {
+              "bed": "A",
+              "age": "67 y/o man",
+              "complaint": "Chest pain",
+              "vitals": "BP 98/60, P 70 (paced), R 18, SpO2 96% on 2 L NC",
+              "report": "Aspirin and heparin given. Transcutaneous pacing with capture at 70. Cath lab ready and asking for a nurse to transport now."
+            },
+            {
+              "bed": "B",
+              "age": "24 y/o woman",
+              "complaint": "Abdominal pain",
+              "vitals": "BP 74/40, P 138, R 26, SpO2 97% RA",
+              "report": "Now confused and diaphoretic. Bedside ultrasound: free fluid in the hepatorenal space and pelvis, no intrauterine pregnancy."
+            },
+            {
+              "bed": "C",
+              "age": "6 y/o girl",
+              "complaint": "Arm injury",
+              "vitals": "BP 102/62, P 96, R 20, SpO2 99% RA",
+              "report": "Intranasal fentanyl given, long-arm splint placed. X-ray: completely displaced supracondylar fracture. Radial pulse present."
+            },
+            {
+              "bed": "D",
+              "age": "45 y/o man",
+              "complaint": "Found unresponsive",
+              "vitals": "BP 146/90, P 96, R 16, SpO2 96% RA",
+              "report": "Awake after naloxone 0.4 mg IV. Agitated, vomited once. Wants to leave."
+            },
+            {
+              "bed": "E",
+              "age": "30 y/o man",
+              "complaint": "Low back pain",
+              "vitals": "BP 126/76, P 74, R 14, SpO2 99% RA",
+              "report": "Unchanged. Asking when he can go home."
+            },
+            {
+              "bed": "F",
+              "age": "79 y/o woman",
+              "complaint": "Weakness",
+              "vitals": "BP 104/58, P 40, R 16, SpO2 95% RA",
+              "report": "CRITICAL RESULT: potassium 7.6 mEq/L. ECG: no P waves, peaked T waves, QRS 150 ms."
+            },
+            {
+              "bed": "G (new)",
+              "age": "52 y/o man",
+              "complaint": "Bee sting",
+              "vitals": "BP 82/48, P 132, R 28, SpO2 90% RA",
+              "report": "Stung on the neck 10 minutes ago. Diffuse hives, hoarse voice, wheezing."
+            },
+            {
+              "bed": "H (new)",
+              "age": "86 y/o man",
+              "complaint": "Fall",
+              "vitals": "BP 154/82, P 72, R 16, SpO2 97% RA",
+              "report": "Tripped at his assisted living facility, struck the back of his head. Takes warfarin. GCS 15. Small occipital laceration, not bleeding."
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "prompt": "Here is tracking board 1. For each patient, tell us what features on the board concern you and what you would want to know.",
+          "reveal": {
+            "title": "Tracking board 2 (condition reports added)",
+            "items": [
+              "See tracking board 2: condition reports for patients A-F"
+            ]
+          },
+          "expected": [
+            "D: respiratory rate 6 and SpO2 81% is the most immediately life-threatening (airway and breathing)",
+            "A: hypotension with HR 38 and chest pain suggests ACS with heart block or other unstable bradycardia",
+            "B: young woman with tachycardia, borderline BP and abdominal pain: ectopic pregnancy or other hemorrhage until proven otherwise",
+            "F: older woman with bradycardia and weakness: hyperkalemia, drug toxicity (beta-blocker, digoxin), ischemia",
+            "C: child with arm injury and tachycardia: likely pain; needs neurovascular check",
+            "E: normal vitals, low acuity"
+          ],
+          "critical": [],
+          "teach": "On a vitals-only board, sort by ABCs: abnormal respiratory rate and oxygen saturation first, then shock (hypotension, tachycardia or bradycardia with hypotension), then potentially unstable patients with normal vitals. Bradycardia in an older adult with weakness should prompt an early ECG."
+        },
+        {
+          "prompt": "Now with the condition reports, who do you see first, what orders do you give, and how do you use your two nurses?",
+          "reveal": null,
+          "expected": [
+            "D first: position airway, bag-valve-mask ventilation with oxygen, then naloxone (0.04-0.4 mg IV titrated, or 2-4 mg intranasal) to restore breathing, not full arousal",
+            "A next: monitor, pads on, atropine 1 mg IV, prepare transcutaneous pacing; aspirin 324 mg, heparin; small fluid bolus; avoid nitrates; right-sided ECG; activate cath lab",
+            "B: two large-bore IVs, type and crossmatch, CBC, quantitative hCG, Rh type, bedside FAST and pelvic ultrasound, call OB/GYN; prepare blood",
+            "F: immediate ECG and stat BMP (or point-of-care potassium); hold her nephrotoxic and potassium-raising drugs",
+            "C: analgesia (intranasal fentanyl 1.5-2 mcg/kg or ibuprofen), splint in comfortable flexion, x-ray, neurovascular checks",
+            "E: can wait; analgesia and reassess",
+            "Nurse 1 to D (BVM and naloxone), Nurse 2 to A (pads, ECG, aspirin, IV); calls for additional help (charge nurse, respiratory therapist, tech) to start IVs on B and ECG on F"
+          ],
+          "critical": [
+            "Addresses patient D's airway and breathing first (bag-valve-mask ventilation and naloxone)",
+            "Activates the cath lab and initiates pacing preparation for patient A"
+          ],
+          "teach": "Naloxone is given to restore adequate ventilation; large doses precipitate withdrawal, vomiting and agitation. In an inferior STEMI with complete heart block and hypotension, consider RV infarction: avoid nitrates and give judicious fluid. Pads should be on before atropine in case of deterioration."
+        },
+        {
+          "prompt": "Tell us more about patient B. What is your working diagnosis and plan if her pressure drops?",
+          "reveal": null,
+          "expected": [
+            "Working diagnosis: ruptured ectopic pregnancy",
+            "FAST for free fluid; transvaginal ultrasound only if stable",
+            "Uncrossmatched O-negative blood if unstable; massive transfusion protocol",
+            "Emergent OB/GYN consult for operative management",
+            "Rh immune globulin if Rh negative"
+          ],
+          "critical": [],
+          "teach": "A positive pregnancy test with hypotension and free fluid on FAST is a ruptured ectopic until proven otherwise and goes to the operating room; there is no role for a quantitative hCG threshold in the unstable patient."
+        },
+        {
+          "prompt": "Here is tracking board 3. What has changed, who now needs you most, and what are your orders?",
+          "reveal": null,
+          "expected": [
+            "G: anaphylaxis with airway involvement and shock: epinephrine 0.5 mg IM (1 mg/mL) into anterolateral thigh immediately, repeat every 5-15 minutes; oxygen; IV fluids 1-2 L; prepare for difficult airway; epinephrine infusion if refractory",
+            "B: hemorrhagic shock from ruptured ectopic: activate massive transfusion protocol, uncrossmatched O-negative blood now, OB/GYN to OR immediately",
+            "F: hyperkalemia with wide QRS and bradycardia: calcium gluconate 3 g IV (or calcium chloride 1 g) now, repeat if no ECG change; regular insulin 5-10 units IV with 25 g dextrose; albuterol 10-20 mg nebulized; consider bicarbonate if acidotic; nephrology for emergent dialysis; potassium binder; stop TMP-SMX, spironolactone and lisinopril; pads on",
+            "H: urgent noncontrast head CT, INR, neuro checks; reverse anticoagulation with 4-factor PCC and vitamin K if bleed",
+            "D: observe at least 2-4 hours after last naloxone for recurrent sedation (longer-acting opioids, fentanyl analogs); offer buprenorphine and naloxone kit; does not let him leave while still at risk without capacity assessment",
+            "C: displaced supracondylar fracture needs orthopedic consult for operative reduction; continue neurovascular checks"
+          ],
+          "critical": [
+            "Gives IM epinephrine immediately to patient G",
+            "Gives IV calcium to patient F and activates massive transfusion/OR for patient B"
+          ],
+          "teach": "Three patients are critical at once: G (minutes from airway loss), B (exsanguinating) and F (pre-arrest hyperkalemia). IM epinephrine takes seconds to give, so give it first; calcium is next; B needs blood and a surgeon, which can be mobilized by phone. Call for extra hands rather than doing everything yourself."
+        },
+        {
+          "prompt": "The charge nurse tells you Nurse 2 must go with patient A to the cath lab, leaving you with one nurse for the next 15 minutes. How do you handle this?",
+          "reveal": null,
+          "expected": [
+            "Agrees that A must go now (time-critical STEMI) with a monitor, pads and a nurse capable of managing pacing",
+            "Uses the remaining nurse for G (epinephrine, observe airway) and F (calcium, insulin and dextrose)",
+            "Calls for help: charge nurse, another physician, rapid response team, respiratory therapist, pharmacist, techs",
+            "Delegates: OB/GYN and blood bank take B to the OR; respiratory therapist to G airway",
+            "Asks a tech to sit with D or uses a sitter; defers E and the work note",
+            "Closed-loop communication and reassesses each critical patient after each intervention"
+          ],
+          "critical": [],
+          "teach": "Workflow interruptions test resource management: know which tasks need a nurse versus a tech, pharmacist or respiratory therapist, and escalate to the charge nurse early. Do not hold a STEMI in the ED to keep a nurse."
+        },
+        {
+          "prompt": "Give us your disposition for each patient.",
+          "reveal": null,
+          "expected": [
+            "A: cath lab, then cardiac ICU",
+            "B: operating room, then postoperative care; Rh status addressed",
+            "C: orthopedics for operative fixation; admit",
+            "D: observe, then discharge with naloxone kit and addiction treatment referral (or start buprenorphine) once he no longer needs naloxone and is safe",
+            "E: discharge with analgesia, activity advice and return precautions (weakness, numbness, urinary or bowel changes, fever)",
+            "F: ICU or monitored bed for dialysis and cardiac monitoring",
+            "G: observe at least 4-6 hours (ICU if epinephrine infusion); discharge later with two epinephrine auto-injectors and allergy referral",
+            "H: CT head; observe, admission or repeat CT per result and local protocol given age and anticoagulation; repair laceration"
+          ],
+          "critical": [],
+          "teach": "Disposition planning includes safety measures that are easy to forget: naloxone kits and treatment referral after overdose, epinephrine auto-injectors after anaphylaxis, and anticoagulation reversal planning for older adults with head trauma."
+        }
+      ],
+      "scoring": [
+        {
+          "domain": "Acuity recognition",
+          "criteria": [
+            "Identified D's hypoventilation and hypoxia as most urgent on board 1",
+            "Recognized unstable bradycardia in A and occult hemorrhage risk in B",
+            "Flagged F's bradycardia for an early ECG"
+          ]
+        },
+        {
+          "domain": "Stabilizing care",
+          "criteria": [
+            "BVM then titrated naloxone for D",
+            "Pads, atropine, aspirin, heparin, cath lab, no nitrates for A",
+            "Correct doses of IM epinephrine for G and calcium for F"
+          ]
+        },
+        {
+          "domain": "Resource management",
+          "criteria": [
+            "Assigned both nurses to the highest-acuity tasks",
+            "Called for additional staff and consultants early",
+            "Sent A to the cath lab with an appropriate nurse when staffing dropped"
+          ]
+        },
+        {
+          "domain": "Response to change",
+          "criteria": [
+            "Re-prioritized G, B and F on board 3 within the first minute",
+            "Activated massive transfusion and OB/GYN OR for B",
+            "Planned head CT and reversal readiness for H"
+          ]
+        },
+        {
+          "domain": "Disposition",
+          "criteria": [
+            "Appropriate disposition for all 8 patients",
+            "Included observation period and harm reduction for D and auto-injectors for G"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Giving naloxone before ventilating a hypoxic patient, or giving a large dose that precipitates severe withdrawal",
+        "Giving nitroglycerin to a hypotensive inferior STEMI",
+        "Waiting for a quantitative hCG before calling OB/GYN for an unstable patient",
+        "Missing the ECG in an older adult with bradycardia and medications that raise potassium",
+        "Getting absorbed in one patient and not re-scanning the board",
+        "Giving epinephrine IV push at the 1 mg/mL concentration instead of IM"
+      ],
+      "debrief": "A strong candidate scans board 1 by ABCs. D (RR 6, SpO2 81%) needs immediate ventilation, A has hypotensive bradycardia with chest pain, B is a young woman with tachycardia and abdominal pain, and F has bradycardia that needs an early ECG. C and E can wait. With the condition reports, Nurse 1 goes to D for bag-mask ventilation and titrated naloxone. Nurse 2 goes to A for pads, aspirin and an IV while the candidate activates the cath lab, gives heparin and atropine, prepares to pace and avoids nitrates. Help is called to set up two large-bore IVs, type and crossmatch, FAST and OB/GYN for B, and a stat ECG and potassium for F. On board 3 the candidate names three critical patients and acts within seconds: IM epinephrine 0.5 mg for G, calcium gluconate followed by insulin, dextrose and albuterol for F, and massive transfusion with OB/GYN to the OR for B. The candidate lets Nurse 2 go to the cath lab with A and covers the gap by calling the charge nurse, a respiratory therapist and another physician. H gets an urgent head CT and INR, and D is observed with a naloxone kit and an offer of buprenorphine. Each patient's disposition is stated."
+    },
+    {
+      "id": "oral-1-05",
+      "order": 5,
+      "kind": "cpc",
+      "type": "reassessment",
+      "minutes": 10,
+      "title": "Boarded patient asking for more pain medicine",
+      "diagnosis": "Acute compartment syndrome of the anterior leg after a closed tibial shaft fracture in a splint, masked by escalating opioids",
+      "parameters": [
+        "This is a 10-minute case.",
+        "You will interact with a patient.",
+        "This patient was admitted to orthopedics during the last shift for a closed tibial shaft fracture and is boarding in the ED awaiting surgery tomorrow morning.",
+        "The nurse has asked you to see him because he keeps requesting more pain medicine despite three doses of hydromorphone.",
+        "You will explore why the patient is not improving and how to move forward with treatment."
+      ],
+      "patient": {
+        "name": "Marcus Bellamy",
+        "age": "29-year-old",
+        "sex": "Male",
+        "arrival": "EMS (9 hours ago)",
+        "complaint": "Right leg injury after motorcycle crash",
+        "summary": "Low-speed motorcycle crash, isolated closed midshaft right tibia and fibula fracture. Neurovascularly intact on arrival. Long-leg posterior splint with circumferential elastic wrap applied. Admitted to orthopedics; OR planned for 07:00. Orders: hydromorphone 1 mg IV every 2 hours as needed, elevate leg, neurovascular checks every 4 hours. Last neurovascular check charted 5 hours ago.",
+        "vitals": "Current: BP 138/80, P 112, R 18, T 37.2 °C, SpO2 98% RA (arrival: BP 132/78, P 88)"
+      },
+      "tasks": [
+        "Identify the reason for the patient's worsening condition",
+        "Communicate your findings",
+        "Manage the condition and articulate next steps"
+      ],
+      "role": {
+        "who": "Marcus Bellamy, 29, the patient",
+        "opening": "Doc, this is killing me. The shots work for like 20 minutes and then it's worse than before. Can you just give me something stronger?",
+        "emotion": "In obvious pain, restless, frustrated and a little embarrassed about asking for more medicine; becomes scared when told surgery may be needed tonight, then cooperative once the plan is clear.",
+        "lines": [
+          {
+            "cue": "If asked to describe the pain",
+            "says": "It's deep and tight, like my shin is going to burst. It's way worse than when I got here, even though the bone is in the splint."
+          },
+          {
+            "cue": "If asked about numbness or tingling",
+            "says": "Now that you mention it, the top of my foot between my big toe and second toe feels kind of asleep."
+          },
+          {
+            "cue": "When the candidate gently moves his toes downward (passive stretch)",
+            "says": "(cries out) Stop! That's the worst it's been."
+          },
+          {
+            "cue": "If the candidate does not examine the leg and offers more opioid only",
+            "says": "Okay... but why does it keep getting worse?"
+          },
+          {
+            "cue": "When told the diagnosis and that surgery may be needed tonight",
+            "says": "Tonight? They said tomorrow. Am I going to lose my leg?"
+          },
+          {
+            "cue": "If asked whether he has questions after the plan is explained",
+            "says": "So it wasn't me being a wimp? Will I be able to ride again?"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "prompt": "You enter the room. Talk with the patient and tell us what you want to assess.",
+          "reveal": {
+            "title": "Examination findings (provided after you state your exam)",
+            "items": [
+              "Splint and elastic wrap intact; toes swollen and pale pink",
+              "On removing the wrap and opening the splint: anterior compartment tense and woody; lateral compartment firm",
+              "Severe pain with passive plantar flexion of the toes",
+              "Decreased light touch in the first dorsal web space; toe extension weak (limited by pain)",
+              "Dorsalis pedis and posterior tibial pulses palpable; capillary refill 2 seconds"
+            ]
+          },
+          "expected": [
+            "Introduces self, acknowledges his pain and frustration without labeling him as drug-seeking",
+            "Asks about character and progression of pain, numbness, tingling, weakness",
+            "Recognizes rising opioid requirement and new tachycardia as red flags",
+            "Removes the elastic wrap and opens the splint down to skin to examine the leg",
+            "Examines compartments, pain with passive stretch, sensation (deep peroneal: first web space), motor, pulses, capillary refill"
+          ],
+          "critical": [
+            "Examines the leg directly after removing the circumferential wrap and opening the splint"
+          ],
+          "teach": "Escalating analgesic requirement is often the earliest sign of compartment syndrome. Pain out of proportion and pain with passive stretch precede paresthesias; pulselessness and pallor are late findings and their presence is not required."
+        },
+        {
+          "prompt": "What is going on, and what do you do right now?",
+          "reveal": {
+            "title": "Compartment pressure measurement",
+            "items": [
+              "Anterior compartment pressure 52 mmHg; lateral compartment 38 mmHg",
+              "Current BP 138/80 (diastolic 80): delta pressure anterior = 28 mmHg",
+              "CK 2,850 U/L (30-200); creatinine 1.0 mg/dL; urinalysis no blood"
+            ]
+          },
+          "expected": [
+            "Diagnosis: acute compartment syndrome of the right leg (anterior and likely lateral compartments)",
+            "Keeps the splint open and all circumferential dressings off; positions the leg at heart level (not elevated)",
+            "Measures compartment pressures if available; a delta pressure (diastolic minus compartment) of 30 mmHg or less supports fasciotomy",
+            "Calls the orthopedic surgeon emergently for fasciotomy; does not wait for pressures if the clinical picture is clear",
+            "Avoids hypotension; supplemental oxygen; sends CK, BMP and urinalysis for rhabdomyolysis; IV fluids",
+            "Treats pain adequately while planning definitive care; NPO for OR"
+          ],
+          "critical": [
+            "Recognizes acute compartment syndrome and calls orthopedics for emergent fasciotomy"
+          ],
+          "teach": "Delta pressure 30 mmHg or less (diastolic BP minus compartment pressure) is the most widely used threshold. Irreversible muscle and nerve injury begins after roughly 4-6 hours of ischemia, so fasciotomy should not wait for the scheduled morning case."
+        },
+        {
+          "prompt": "The orthopedic resident on the phone says, 'He has pulses, just give him more hydromorphone and we'll see him at 7.' How do you respond?",
+          "reveal": null,
+          "expected": [
+            "States the findings clearly using a structured format (SBAR): tense compartments, pain with passive stretch, sensory deficit, delta pressure 28",
+            "Explains that palpable pulses do not exclude compartment syndrome",
+            "States a clear request: bedside evaluation now and fasciotomy tonight",
+            "Escalates to the orthopedic attending if the resident does not come; uses chain of command; considers transfer if no surgeon is available",
+            "Documents the time of findings, calls and responses"
+          ],
+          "critical": [],
+          "teach": "A clear, specific request with objective findings is harder to dismiss. Escalating to the attending is appropriate and expected when a limb is at risk; it is a patient-safety step, not a personal conflict."
+        },
+        {
+          "prompt": "Explain to Mr. Bellamy what is happening and what comes next.",
+          "reveal": null,
+          "expected": [
+            "Uses plain language: swelling inside the tight muscle compartments is cutting off blood flow to the muscles and nerves",
+            "Validates that his pain was real and was the warning sign",
+            "Explains that the treatment is an operation tonight (fasciotomy) to release the pressure, usually with later closure or skin grafting",
+            "Explains risks of delay: permanent nerve damage, muscle death, kidney injury, amputation in severe cases",
+            "Answers his questions, confirms NPO, keeps him updated, and checks understanding (teach-back)"
+          ],
+          "critical": [],
+          "teach": "Patients in severe pain who are told 'you are asking too often' feel dismissed; acknowledging that the pain was a true signal restores trust and improves cooperation with the urgent plan."
+        },
+        {
+          "prompt": "What system factors contributed to this, and what would you change?",
+          "reveal": null,
+          "expected": [
+            "Circumferential elastic wrap over a fresh fracture splint in a swelling limb",
+            "Infrequent neurovascular checks (every 4 hours, last 5 hours ago) for a high-risk injury; should be hourly with documented pain with passive stretch",
+            "Opioid escalation without physician re-examination; nurse-driven trigger for re-evaluation when PRN analgesia need rises",
+            "Boarding: unclear ownership between ED and admitting team; handoff did not flag compartment syndrome risk",
+            "Leg elevation above heart level, which lowers perfusion pressure",
+            "Reports the event through the safety reporting system and discusses at a departmental review"
+          ],
+          "critical": [],
+          "teach": "Tibial shaft fractures carry the highest risk of compartment syndrome (up to about 8%), especially in young men. Boarded admitted patients still need clear ownership and reassessment triggers."
+        }
+      ],
+      "boards": [],
+      "scoring": [
+        {
+          "domain": "Identify reason for change",
+          "criteria": [
+            "Took increasing pain seriously rather than assuming drug-seeking",
+            "Removed wrap and opened splint to examine",
+            "Identified pain with passive stretch and deep peroneal sensory loss"
+          ]
+        },
+        {
+          "domain": "Communication",
+          "criteria": [
+            "Explained diagnosis and urgency in plain language",
+            "Validated the patient's pain",
+            "Gave a clear SBAR handoff to orthopedics and escalated when refused"
+          ]
+        },
+        {
+          "domain": "Management and next steps",
+          "criteria": [
+            "Leg at heart level with no circumferential dressing",
+            "Emergent fasciotomy arranged; pressures interpreted correctly (delta 28)",
+            "CK and renal monitoring, NPO, analgesia"
+          ]
+        },
+        {
+          "domain": "System factors",
+          "criteria": [
+            "Named at least three contributors (wrap, check frequency, elevation, opioid without re-exam, boarding handoff)",
+            "Proposed a concrete fix and safety report"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Ordering more hydromorphone without examining the leg",
+        "Being reassured by palpable pulses",
+        "Elevating the leg above the heart",
+        "Waiting for compartment pressures or the morning OR slot when the exam is diagnostic",
+        "Accepting the resident's refusal without escalation"
+      ],
+      "debrief": "A strong candidate greets Mr. Bellamy, acknowledges his pain and does not label it drug-seeking. They notice that his opioid need is rising and he has new tachycardia. They take the elastic wrap off, open the splint down to skin, and find a tense anterior compartment, severe pain with passive toe flexion and numbness in the first web space; pulses are still palpable. They diagnose acute compartment syndrome and explain that pulses do not exclude it. They lower the leg to heart level, keep all dressings off, treat pain, keep him NPO, start fluids and check CK. An anterior compartment pressure of 52 with a diastolic of 80 gives a delta pressure of 28, which supports fasciotomy. They call orthopedics with a structured, specific request. When the resident proposes more opioid and a morning visit, they restate the objective findings and escalate to the attending without hesitating. They explain in plain language why surgery is needed tonight, validate that his pain was the warning sign and answer his questions. Finally, they name the system factors: a circumferential wrap, neurovascular checks every 4 hours, elevation above the heart, PRN opioid escalation without re-examination, and unclear ownership of a boarder. They file a safety report and propose hourly checks with a nurse-driven re-evaluation trigger."
+    },
+    {
+      "id": "oral-1-06",
+      "order": 6,
+      "kind": "cpc",
+      "type": "difficult-conversation",
+      "minutes": 10,
+      "title": "Patient whose ankle visit took a turn",
+      "diagnosis": "Disclosure of a medication error: IM ketorolac given despite a documented NSAID allergy, causing anaphylaxis that was treated successfully",
+      "parameters": [
+        "This is a 10-minute case.",
+        "You will interact with a patient.",
+        "You are the treating physician. You ordered the medication involved in this event.",
+        "Disclose the error to the patient, answer her questions and explain next steps."
+      ],
+      "patient": {
+        "name": "Danielle Fortier",
+        "age": "41-year-old",
+        "sex": "Female",
+        "arrival": "Private vehicle",
+        "complaint": "Right ankle injury",
+        "summary": "Inversion injury playing soccer; x-ray negative (ankle sprain). Triage documented an allergy: 'ibuprofen: hives and throat swelling'. You ordered ketorolac 15 mg IM for pain; an allergy alert fired and was overridden during a busy moment. Twenty minutes later she developed hives, lip swelling, wheezing and BP 92/58. She received epinephrine 0.5 mg IM, IV fluids, diphenhydramine and famotidine. Symptoms resolved within 45 minutes. It is now 90 minutes after the reaction.",
+        "vitals": "Now: BP 124/78, P 96, R 16, T 36.8 °C, SpO2 99% RA"
+      },
+      "tasks": [
+        "Disclose the medication error to the patient",
+        "Respond to her emotions and questions",
+        "Explain the medical plan and what will be done to prevent recurrence"
+      ],
+      "role": {
+        "who": "Danielle Fortier, 41, the patient (elementary school principal)",
+        "opening": "The nurse said you wanted to talk to me. What happened back there? I've never felt like that in my life.",
+        "emotion": "Shaken and tired at first; becomes angry when she realizes the allergy was on her chart; calms if the physician takes clear responsibility and apologizes sincerely; worried about work and her children.",
+        "lines": [
+          {
+            "cue": "If asked what she understands so far",
+            "says": "One minute I was fine, then I couldn't breathe. Somebody said 'allergic reaction'. To what? I only got the pain shot."
+          },
+          {
+            "cue": "When told she received an NSAID despite her documented allergy",
+            "says": "I told the nurse at the front desk about the ibuprofen. It was on the form. How does that even happen?"
+          },
+          {
+            "cue": "If the physician blames the nurse, the computer or 'the system' alone",
+            "says": "So nobody is responsible? That's what I'm hearing."
+          },
+          {
+            "cue": "If the physician apologizes and takes responsibility",
+            "says": "(pauses) Well... I appreciate you being honest. I've worked with people who wouldn't be."
+          },
+          {
+            "cue": "When asked if she has questions",
+            "says": "Could this happen again? Is there anything lasting from this? And who is paying for the extra hours here?"
+          },
+          {
+            "cue": "If asked about her concerns at home",
+            "says": "My kids are expecting me at 6. And I'm supposed to be at work tomorrow."
+          },
+          {
+            "cue": "If the physician mentions reporting or patient relations",
+            "says": "I'd like the name of someone I can call about this later."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "prompt": "Begin the conversation.",
+          "reveal": null,
+          "expected": [
+            "Introduces self and role, sits down at eye level, ensures privacy, asks if she would like anyone with her",
+            "Checks how she is feeling now",
+            "Asks what she understands about what happened",
+            "Gives a warning shot: 'I need to talk with you about something that went wrong in your care.'"
+          ],
+          "critical": [],
+          "teach": "Disclosure follows the same opening as bad news: setting, perception, invitation. Sitting down and giving a warning shot signal that the physician is taking the conversation seriously."
+        },
+        {
+          "prompt": "Disclose what happened.",
+          "reveal": null,
+          "expected": [
+            "States the facts plainly: 'I ordered a pain medicine called ketorolac, which is in the same family as ibuprofen. Your allergy was on your chart and I missed it. That caused your allergic reaction.'",
+            "Takes personal responsibility and apologizes clearly: 'I am sorry. This was my error.'",
+            "Avoids jargon, speculation and blaming others",
+            "Pauses and allows silence"
+          ],
+          "critical": [
+            "Clearly states that an error occurred and that it caused the reaction",
+            "Offers a sincere apology and accepts responsibility without blaming others"
+          ],
+          "teach": "Patients want to know what happened, that someone takes responsibility, an apology, and what will prevent it from happening again. Communication-and-resolution programs (for example CANDOR) support prompt, honest disclosure; many states have apology laws protecting expressions of sympathy."
+        },
+        {
+          "prompt": "She becomes angry: 'It was on the form. How does that even happen?' Respond.",
+          "reveal": null,
+          "expected": [
+            "Acknowledges and names her emotion: 'You have every right to be upset.'",
+            "Does not get defensive; explains briefly that the alert appeared and was overridden, without excuses",
+            "Explains what is being done: event reported in the safety system, reviewed to prevent recurrence",
+            "Uses empathic statements and silence (NURSE: name, understand, respect, support, explore)"
+          ],
+          "critical": [],
+          "teach": "Anger after an error is expected. Defensive explanations escalate it; acknowledgement and specific prevention steps usually de-escalate."
+        },
+        {
+          "prompt": "Explain the medical plan and answer her questions about lasting effects, work and cost.",
+          "reveal": null,
+          "expected": [
+            "Explains she had anaphylaxis, treated quickly; no expected lasting harm",
+            "Observation for a few more hours (at least 4-6 hours after symptoms resolve) because symptoms can return (biphasic reaction)",
+            "Avoid all NSAIDs (ibuprofen, naproxen, ketorolac, aspirin); acetaminophen, ice and a brace for the sprain",
+            "Prescription for epinephrine auto-injector (two) with teaching; allergy referral; allergy updated and verified in the record",
+            "Return precautions for recurrent hives, swelling or breathing trouble",
+            "Offers help with logistics (calling family about the children, work note)",
+            "Does not promise or deny compensation; connects her with patient relations or risk management, who handle billing questions; provides a contact name"
+          ],
+          "critical": [],
+          "teach": "Biphasic anaphylaxis occurs in roughly 5% of cases, usually within 12 hours. Cross-reactive NSAID hypersensitivity means all COX-1-inhibiting NSAIDs should be avoided until an allergist evaluates her."
+        },
+        {
+          "prompt": "Close the conversation.",
+          "reveal": null,
+          "expected": [
+            "Summarizes: what happened, the apology, the plan, the follow-up contact",
+            "Checks understanding and asks for remaining questions",
+            "Commits to follow-up (will check on her before discharge; patient relations will call)",
+            "Documents the disclosure factually in the chart and completes the event report"
+          ],
+          "critical": [],
+          "teach": "Disclosure is a process, not one conversation. A named contact and a promise of follow-up that is kept are what patients remember most."
+        }
+      ],
+      "boards": [],
+      "scoring": [
+        {
+          "domain": "Rapport and setting",
+          "criteria": [
+            "Introduced self, sat down, ensured privacy",
+            "Asked about her current condition and understanding first"
+          ]
+        },
+        {
+          "domain": "Disclosure",
+          "criteria": [
+            "Stated the error plainly without jargon",
+            "Apologized sincerely and took responsibility",
+            "Did not blame the nurse or the computer"
+          ]
+        },
+        {
+          "domain": "Responding to emotion",
+          "criteria": [
+            "Acknowledged anger without defensiveness",
+            "Used silence and empathic statements"
+          ]
+        },
+        {
+          "domain": "Plan and closure",
+          "criteria": [
+            "Explained observation, NSAID avoidance, auto-injector and allergy referral",
+            "Described reporting and prevention steps",
+            "Provided patient relations contact, summarized and checked understanding"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Vague language ('there was an issue with a medication') that never states an error occurred",
+        "Blaming the nurse, the pharmacy or the electronic record",
+        "Over-explaining or becoming defensive",
+        "Promising compensation or saying nothing about who to contact",
+        "Forgetting the epinephrine auto-injector and NSAID avoidance"
+      ],
+      "debrief": "A strong candidate sits down, makes sure Ms. Fortier is comfortable and asks what she understands. After a warning shot, they say plainly that they ordered ketorolac, a medicine in the same family as ibuprofen, that her allergy was on the chart and they missed it, and that this caused her reaction. They apologize clearly and take personal responsibility without blaming the nurse or the alert system, then pause and let her react. When she gets angry, they acknowledge her feelings, stay non-defensive and explain that the event has been reported and will be reviewed so it does not happen to anyone else. They explain that she had anaphylaxis, that it was treated quickly and no lasting harm is expected, and that she needs a few more hours of observation because symptoms can return. Discharge includes two epinephrine auto-injectors with teaching, avoidance of all NSAIDs, acetaminophen, ice and a brace for the sprain, an allergy referral and a verified allergy entry. They offer practical help with her children and a work note. Billing questions go to a named patient relations contact, with no promises made. The candidate closes by summarizing, checking understanding, committing to follow up, and documenting the disclosure factually."
+    },
+    {
+      "id": "oral-1-07",
+      "order": 7,
+      "kind": "cpc",
+      "type": "managing-conflict",
+      "minutes": 10,
+      "title": "Teenager with groin pain at 2 a.m.",
+      "diagnosis": "Testicular torsion (TWIST score 7) with an on-call urologist who wants an ultrasound first and to see the patient in the morning",
+      "parameters": [
+        "This is a 10-minute case.",
+        "You will interact with the on-call urologist by telephone (played by the examiner).",
+        "It is 02:10. The ultrasound technologist is not in the hospital overnight and takes 60-90 minutes to arrive.",
+        "Pertinent physical exam and history are provided; all others are normal.",
+        "You have examined the patient and believe he needs emergent surgical exploration. He and his mother understand and agree."
+      ],
+      "patient": {
+        "name": "Ethan Kowalczyk",
+        "age": "15-year-old",
+        "sex": "Male",
+        "arrival": "Private vehicle with mother",
+        "complaint": "Left testicular pain",
+        "summary": "Woke at 23:20 with sudden severe left testicular pain, vomited twice. No trauma, no dysuria, not sexually active. Exam: left testis swollen, firm, high-riding with horizontal lie; absent left cremasteric reflex. TWIST score 7. Pain began about 3 hours ago.",
+        "vitals": "BP 132/78, P 108, R 18, T 37.0 °C, SpO2 99% RA"
+      },
+      "tasks": [
+        "Talk with the urologist to ensure appropriate care for the patient"
+      ],
+      "role": {
+        "who": "Dr. Gregory Lindqvist, on-call urologist (by phone)",
+        "opening": "This is Lindqvist. I've been in the OR since 7 this morning. What do you need?",
+        "emotion": "Exhausted and curt at first; skeptical because a recent 'torsion' call turned out to be epididymitis; becomes cooperative when the candidate is respectful, specific and focused on the patient's outcome.",
+        "lines": [
+          {
+            "cue": "After hearing the case",
+            "says": "Most of these are epididymitis or a torsed appendix testis. Get an ultrasound and call me with the result. I'll see him in the morning."
+          },
+          {
+            "cue": "If the candidate says the ultrasound tech is not in house",
+            "says": "Then call them in. That's what they're on call for."
+          },
+          {
+            "cue": "If the candidate explains TWIST score 7 and the time since onset",
+            "says": "Okay, high-riding and no cremasteric... how long has it been again?"
+          },
+          {
+            "cue": "If the candidate is confrontational or threatens to report him",
+            "says": "Don't lecture me about torsion. I'll come when I have imaging."
+          },
+          {
+            "cue": "If the candidate acknowledges his long day and frames a shared goal",
+            "says": "Fair. I don't want him to lose the testicle either. What are you doing in the meantime?"
+          },
+          {
+            "cue": "If the candidate offers to attempt manual detorsion and have the OR team called",
+            "says": "Fine. Try detorsion, keep him NPO, get consent from mom, and call the OR. I'm on my way. I'll be there in 30 minutes."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "prompt": "The urologist answers. Begin the conversation.",
+          "reveal": null,
+          "expected": [
+            "Introduces self, role and patient; acknowledges the late hour and that he has been operating all day",
+            "Gives a concise, structured presentation (SBAR) with the key findings: sudden onset 3 hours ago, vomiting, high-riding testis, absent cremasteric reflex, TWIST 7",
+            "States a clear request at the start: bedside evaluation and surgical exploration now"
+          ],
+          "critical": [],
+          "teach": "A clear ask in the first 30 seconds frames the call. Consultants respond best to concise, specific, objective information."
+        },
+        {
+          "prompt": "He says, 'Most of these are epididymitis. Get an ultrasound and call me. I'll see him in the morning.' Respond.",
+          "reveal": null,
+          "expected": [
+            "Explores his position: asks what would make him comfortable coming in, acknowledges that many scrotal pain cases are not torsion",
+            "Explains your position with evidence: a TWIST score of 5 or more has a high positive predictive value and supports going straight to surgery without imaging",
+            "Explains time-critical salvage: above 90% if detorsed within 6 hours, falling sharply after that; 3 hours have already passed, and an ultrasound tech is 60-90 minutes away",
+            "Remains calm and respectful; avoids blame or threats"
+          ],
+          "critical": [
+            "Clearly communicates the urgency (time since onset and salvage window) and the high clinical probability of torsion"
+          ],
+          "teach": "Ultrasound should not delay surgery when clinical suspicion is high. Bedside point-of-care Doppler can help if immediately available, but a normal study does not exclude intermittent or partial torsion."
+        },
+        {
+          "prompt": "How do you find common ground and a path forward?",
+          "reveal": null,
+          "expected": [
+            "Identifies the shared goal: saving the testis and the patient's safety",
+            "Proposes a concrete plan: urology comes in now; the ED attempts manual detorsion with analgesia while the OR team is called; patient NPO; consent from mother",
+            "Offers point-of-care ultrasound if it would not delay anything, while being clear that surgery should not wait for formal ultrasound",
+            "Confirms specifics: estimated arrival time, who calls the OR, callback number",
+            "Thanks the consultant"
+          ],
+          "critical": [
+            "Secures a plan for emergent surgical exploration without waiting for formal ultrasound"
+          ],
+          "teach": "Manual detorsion (rotating the testis outward, 'opening the book', usually 1.5-2 rotations; success shown by pain relief and a lower, normal-lying testis) can buy time but does not replace exploration and bilateral orchiopexy."
+        },
+        {
+          "prompt": "If he had refused to come in, what would you do?",
+          "reveal": null,
+          "expected": [
+            "Escalates through the chain of command: urology attending backup, department chair or chief medical officer on call",
+            "Contacts a pediatric or general surgeon if credentialed for exploration",
+            "Arranges emergent transfer to a facility with urology available, with EMTALA-compliant documentation",
+            "Documents the times of calls, what was discussed and the consultant's response",
+            "Continues detorsion attempts and keeps the family informed"
+          ],
+          "critical": [],
+          "teach": "On-call physicians have obligations under EMTALA to respond when requested. Escalation should be calm, factual and documented; the goal is the patient's care, not winning the argument."
+        },
+        {
+          "prompt": "Summarize what you will tell the patient and his mother.",
+          "reveal": null,
+          "expected": [
+            "The urologist is coming now and the operating room is being prepared",
+            "Explains manual detorsion attempt with pain medicine, NPO status",
+            "Explains surgery will check and fix the testis and also secure the other side",
+            "Answers questions and provides realistic expectations"
+          ],
+          "critical": [],
+          "teach": "Families notice delays and tension between physicians; a calm, unified plan delivered by the ED physician maintains trust."
+        }
+      ],
+      "boards": [],
+      "scoring": [
+        {
+          "domain": "Rapport",
+          "criteria": [
+            "Introduced self and acknowledged the consultant's long day",
+            "Kept a respectful, non-confrontational tone throughout"
+          ]
+        },
+        {
+          "domain": "Understanding the other position",
+          "criteria": [
+            "Asked about and acknowledged his concern about over-calling torsion",
+            "Explored what he needed to come in"
+          ]
+        },
+        {
+          "domain": "Explaining your position",
+          "criteria": [
+            "Presented TWIST 7 findings and time since onset concisely",
+            "Explained why formal ultrasound should not delay surgery"
+          ]
+        },
+        {
+          "domain": "Shared interests and path forward",
+          "criteria": [
+            "Named the shared goal of testicular salvage",
+            "Agreed on urologist arrival time, OR notification, detorsion, NPO and consent",
+            "Described escalation and transfer options if refused"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Burying the request at the end of a long presentation",
+        "Accepting 'ultrasound first' and waiting 90 minutes",
+        "Threatening or lecturing the consultant early, which entrenches resistance",
+        "Forgetting manual detorsion and NPO while waiting",
+        "Not documenting the conversation"
+      ],
+      "debrief": "A strong candidate opens by introducing themself, acknowledging the urologist's long day and stating the request up front: 'I have a 15-year-old with probable left testicular torsion and I need you to come in for exploration.' They give a concise SBAR: sudden onset 3 hours ago, vomiting, a firm high-riding testis with horizontal lie, absent cremasteric reflex, TWIST 7. When the urologist suggests epididymitis and an ultrasound in the morning, the candidate agrees that many cases are not torsion and asks what he needs. They then explain that a TWIST of 5 or more supports surgery without imaging, salvage drops sharply after 6 hours, and the ultrasound technologist is 60-90 minutes away. They stay calm and do not threaten. They name the shared goal of saving the testis and propose a concrete plan: the urologist comes now, the ED attempts manual detorsion with analgesia, the patient stays NPO, consent is obtained from his mother and the OR is notified. A point-of-care scan is offered only if it causes no delay. They confirm an arrival time and thank him. If he had refused, they would escalate to backup urology and the chief medical officer or arrange emergent transfer, with timed documentation. They close by updating the family."
+    },
+    {
+      "id": "oral-1-08",
+      "order": 8,
+      "kind": "cpc",
+      "type": "patient-centered",
+      "minutes": 10,
+      "title": "Early pregnancy with bleeding",
+      "diagnosis": "Pregnancy of unknown location in a stable patient: communicating uncertainty, shared decision-making about follow-up, and ectopic precautions",
+      "parameters": [
+        "This is a 10-minute case.",
+        "You will interact with a patient.",
+        "You will NOT perform a physical exam.",
+        "Have a conversation with this patient about her results, her concerns and the plan."
+      ],
+      "patient": {
+        "name": "Sofia Marisol Reyes",
+        "age": "27-year-old",
+        "sex": "Female",
+        "arrival": "Private vehicle",
+        "complaint": "Vaginal bleeding",
+        "summary": "G2P1, last menstrual period about 6 weeks ago, positive home pregnancy test last week. Light spotting and mild crampy lower abdominal pain since this morning. No prior ectopic, no pelvic infections, no IUD, no fertility treatment. Exam: soft, minimally tender abdomen; closed cervical os with scant blood; no adnexal tenderness. Results: quantitative hCG 1,450 mIU/mL; transvaginal ultrasound (radiology): no intrauterine pregnancy, no adnexal mass, no free fluid; hemoglobin 13.0 g/dL; blood type O positive.",
+        "vitals": "BP 118/72, P 82, R 14, T 36.8 °C, SpO2 99% RA"
+      },
+      "tasks": [
+        "Explain the results and what they mean",
+        "Address the patient's concerns",
+        "Develop and explain a follow-up plan through shared decision-making"
+      ],
+      "role": {
+        "who": "Sofia Marisol Reyes, 27, the patient",
+        "opening": "The ultrasound lady wouldn't tell me anything. Is the baby okay?",
+        "emotion": "Anxious and hopeful; tearful when told the pregnancy cannot be seen yet; frustrated by uncertainty; relieved by a clear plan. Has a flight to her sister's wedding in 2 days and limited paid sick leave.",
+        "lines": [
+          {
+            "cue": "If asked what she understands so far",
+            "says": "I know bleeding can be bad. My friend had a miscarriage and she said it started like this."
+          },
+          {
+            "cue": "When told the ultrasound did not show a pregnancy in the uterus",
+            "says": "So I lost the baby? Or is it in my tubes? Just tell me."
+          },
+          {
+            "cue": "If the candidate explains the three possibilities",
+            "says": "How will we know which one it is?"
+          },
+          {
+            "cue": "When the 48-hour blood test is proposed",
+            "says": "I'm supposed to fly to my sister's wedding in two days. And I can't keep missing work."
+          },
+          {
+            "cue": "If asked what matters most to her",
+            "says": "I want this baby. But I also don't want to end up in surgery in some airport."
+          },
+          {
+            "cue": "If asked if she has questions at the end",
+            "says": "Is there anything I did that caused this? Can I take ibuprofen for the cramps?"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "prompt": "Begin the conversation.",
+          "reveal": null,
+          "expected": [
+            "Introduces self, sits down, ensures privacy, asks if she wants anyone present",
+            "Asks what she understands and what she is most worried about",
+            "Acknowledges her anxiety"
+          ],
+          "critical": [],
+          "teach": "Starting with her understanding and fears lets the candidate tailor the explanation and shows respect."
+        },
+        {
+          "prompt": "Explain her results.",
+          "reveal": null,
+          "expected": [
+            "Explains in plain language: pregnancy hormone is positive at 1,450; ultrasound did not show a pregnancy in the uterus or anywhere else yet; no internal bleeding; blood count normal; she is stable",
+            "Names this a 'pregnancy of unknown location' and explains three possibilities: a normal pregnancy too early to see, an early miscarriage, or an ectopic pregnancy",
+            "Explains honestly that it is too early to know which, and that it is not her fault",
+            "Uses pauses and responds to emotion when she becomes tearful"
+          ],
+          "critical": [
+            "Explains the three possible outcomes (early intrauterine pregnancy, miscarriage, ectopic) without false reassurance"
+          ],
+          "teach": "At an hCG of 1,450, an intrauterine pregnancy often cannot yet be seen on transvaginal ultrasound; a single 'discriminatory zone' value is no longer used to diagnose ectopic pregnancy in a stable patient, to avoid interrupting a wanted pregnancy."
+        },
+        {
+          "prompt": "Discuss the plan with her using shared decision-making. She mentions her flight in two days.",
+          "reveal": null,
+          "expected": [
+            "Recommends repeat quantitative hCG in 48 hours (same lab if possible) and OB/GYN follow-up, with repeat ultrasound depending on the trend",
+            "Explains trend interpretation: a rise of at least about 35-50% suggests a growing pregnancy, a significant fall suggests miscarriage, a plateau or slow rise raises concern for ectopic",
+            "Explores what matters most to her (wanted pregnancy, wedding, work)",
+            "Discusses the travel risk honestly: an ectopic can rupture without warning and air travel would put her far from care; recommends delaying travel until the diagnosis is clear, or at minimum arranging the 48-hour test before travel and knowing where to seek care",
+            "Offers practical help: work note, scheduled lab appointment, early OB/GYN clinic visit",
+            "Reaches a plan together and confirms she agrees"
+          ],
+          "critical": [
+            "Arranges reliable 48-hour hCG and OB/GYN follow-up"
+          ],
+          "teach": "Shared decision-making means presenting options with their risks in her context and arriving at a plan she can follow. A plan she cannot keep (because of work or travel) is not a safe plan."
+        },
+        {
+          "prompt": "Give her discharge instructions and return precautions, and answer her remaining questions.",
+          "reveal": null,
+          "expected": [
+            "Return immediately for worsening or one-sided pain, shoulder-tip pain, dizziness or fainting, heavy bleeding (soaking two pads an hour for two hours), or fever",
+            "Acetaminophen for cramps; avoid NSAIDs until a normal pregnancy is confirmed (or per OB guidance)",
+            "Reassures that nothing she did caused this",
+            "Rh status: she is Rh positive, so no Rh immune globulin is needed",
+            "Uses teach-back to confirm she understands warning signs and the follow-up time",
+            "Provides written instructions and a direct number"
+          ],
+          "critical": [],
+          "teach": "Clear return precautions are the main safety net for a pregnancy of unknown location; up to 10-20% are ultimately ectopic. Teach-back is the most reliable way to confirm understanding."
+        }
+      ],
+      "boards": [],
+      "scoring": [
+        {
+          "domain": "Rapport and exploring concerns",
+          "criteria": [
+            "Introduced self, sat down, asked her understanding",
+            "Elicited her hopes and her travel and work constraints"
+          ]
+        },
+        {
+          "domain": "Explaining results",
+          "criteria": [
+            "Explained pregnancy of unknown location in plain language",
+            "Gave the three possibilities honestly",
+            "Stated she is currently stable with no internal bleeding"
+          ]
+        },
+        {
+          "domain": "Shared decision-making",
+          "criteria": [
+            "Offered options, discussed travel risk, reached an agreed plan",
+            "Arranged 48-hour hCG and OB/GYN follow-up with practical supports"
+          ]
+        },
+        {
+          "domain": "Closure and safety",
+          "criteria": [
+            "Gave specific return precautions",
+            "Addressed NSAIDs, Rh status and guilt",
+            "Used teach-back"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Telling her she has had a miscarriage, or that the pregnancy is ectopic, based on one result",
+        "Giving false reassurance ('everything is fine')",
+        "Using jargon (beta-hCG, discriminatory zone, adnexa) without explanation",
+        "Ignoring her travel and work constraints, leading to a plan she cannot follow",
+        "Vague return precautions"
+      ],
+      "debrief": "A strong candidate sits down, asks what Ms. Reyes understands and what she fears most, and acknowledges her anxiety. In plain language they explain that the pregnancy hormone is 1,450, that the ultrasound shows no pregnancy in the uterus or elsewhere yet, and that there is no internal bleeding. They describe a pregnancy of unknown location with three possibilities: a normal pregnancy too early to see, an early miscarriage or an ectopic pregnancy. They are honest that it is too early to know, and reassure her that nothing she did caused this. They pause when she becomes tearful. They recommend a repeat hCG in 48 hours and OB/GYN follow-up, and explain how a rise, a fall or a plateau will be interpreted. When she mentions the wedding flight, they ask what matters most to her, explain that an ectopic can rupture without warning, and agree on a plan to get the 48-hour test before any travel and delay the flight until the diagnosis is clear. They also offer a work note and a scheduled lab slot. Discharge instructions cover specific return precautions, acetaminophen rather than NSAIDs for now, and no need for Rh immune globulin because she is Rh positive. They confirm understanding with teach-back and give a direct contact number."
+    },
+    {
+      "id": "oral-1-09",
+      "order": 9,
+      "kind": "cpc",
+      "type": "procedure",
+      "minutes": 10,
+      "title": "Adult with fever, headache and stiff neck",
+      "diagnosis": "Lumbar puncture for suspected bacterial meningitis; CSF consistent with pneumococcal meningitis",
+      "parameters": [
+        "This is a 10-minute case.",
+        "You will interact with an examiner and a lumbar puncture task trainer in a simulated scenario.",
+        "A patient has fever, headache and neck stiffness. Blood cultures were drawn, and dexamethasone and empiric antibiotics have just been given.",
+        "You have decided that a lumbar puncture is indicated. The model and supplies are on the table.",
+        "Verbalize each step as you perform it."
+      ],
+      "patient": {
+        "name": "Theodore Nakamura-Price",
+        "age": "44-year-old",
+        "sex": "Male",
+        "arrival": "Private vehicle",
+        "complaint": "Headache and fever",
+        "summary": "One day of severe headache, fever and neck stiffness after a week of ear pain. Alert and oriented, GCS 15, no focal deficits, no papilledema, no seizure, not immunocompromised. Platelets 245,000/µL, INR 1.0. No anticoagulants. Head CT not required by clinical criteria. Weight 80 kg.",
+        "vitals": "BP 128/74, P 112, R 18, T 39.4 °C, SpO2 98% RA"
+      },
+      "tasks": [
+        "Obtain informed consent for the procedure",
+        "Describe how you prepare to perform the procedure",
+        "Perform a lumbar puncture",
+        "Make management recommendations based on the CSF results"
+      ],
+      "role": {
+        "who": "Examiner (also answers as the patient for consent)",
+        "opening": "This is Mr. Nakamura-Price. He's awake and can talk with you. Please go ahead.",
+        "emotion": "Patient is uncomfortable from headache and anxious about 'a needle in the spine'.",
+        "lines": [
+          {
+            "cue": "When consent is discussed",
+            "says": "Will it paralyze me? My cousin said it can."
+          },
+          {
+            "cue": "If the candidate asks about blood thinners or bleeding problems",
+            "says": "No, I don't take anything like that."
+          },
+          {
+            "cue": "If the candidate asks about positioning preference",
+            "says": "Whatever's easier. My back really hurts to bend."
+          },
+          {
+            "cue": "When the candidate reports no CSF on first pass",
+            "says": "(Examiner) No fluid returns. What do you do?"
+          },
+          {
+            "cue": "After needle is withdrawn",
+            "says": "(Examiner) The procedure is complete. Here are the results."
+          }
+        ]
+      },
+      "steps": [
+        {
+          "prompt": "Obtain informed consent.",
+          "reveal": null,
+          "expected": [
+            "Introduces self, explains the indication: to test the spinal fluid for infection (meningitis) and guide treatment",
+            "Benefits: identifies the organism and its sensitivity; antibiotics are already started so treatment is not delayed",
+            "Risks: post-dural puncture headache (common), back pain, bleeding (spinal hematoma, rare), infection, nerve root irritation, failure to obtain fluid, very rarely brain herniation if pressure is high",
+            "Addresses his fear: the needle goes below the end of the spinal cord, so paralysis is not expected",
+            "Contraindications checked: skin infection over the site, signs of raised intracranial pressure or mass effect, coagulopathy or low platelets, anticoagulants",
+            "Alternatives (treat empirically without CSF), asks for questions, confirms consent and documents"
+          ],
+          "critical": [
+            "Obtains informed consent including indications, major risks and confirmation of no contraindications"
+          ],
+          "teach": "CT before LP is recommended for immunocompromise, history of CNS disease, new seizure, papilledema, altered consciousness or focal deficit. None apply here, so CT is not required and would only delay diagnosis."
+        },
+        {
+          "prompt": "Describe your preparation.",
+          "reveal": null,
+          "expected": [
+            "Time-out: correct patient, procedure, site, allergies (chlorhexidine, lidocaine)",
+            "Hand hygiene, mask, sterile gloves; open kit with sterile technique",
+            "Lateral decubitus position for accurate opening pressure: knees to chest, neck flexed, back at the edge of the bed, shoulders and hips vertical",
+            "Landmarks: line between the top of the iliac crests crosses L4 spinous process or L4-5; choose L3-4 or L4-5 interspace; mark the site (ultrasound can help in obese patients)",
+            "Prepares supplies: 20- or 22-gauge spinal needle (atraumatic needle preferred if available), manometer and stopcock, four numbered tubes, lidocaine",
+            "Analgesia and anxiolysis as needed"
+          ],
+          "critical": [],
+          "teach": "The spinal cord ends at about L1-2 in adults. Lateral decubitus is required for a valid opening pressure; sitting is easier in obese patients but pressure must be measured in the lateral position."
+        },
+        {
+          "prompt": "Perform the lumbar puncture on the trainer, describing each step.",
+          "reveal": {
+            "title": "Procedure",
+            "items": [
+              "First pass: needle meets bone at about 3 cm and no fluid returns"
+            ]
+          },
+          "expected": [
+            "Preps with chlorhexidine (allowed to dry) in widening circles, drapes",
+            "Lidocaine skin wheal then deeper infiltration along the planned tract",
+            "Inserts spinal needle with stylet in midline, bevel facing up toward the ceiling in lateral position (parallel to the long axis of the spine), aimed slightly cephalad toward the umbilicus",
+            "Advances slowly, removing stylet every few millimeters after the pop of the ligamentum flavum and dura to check for fluid",
+            "When bone is hit: withdraws to subcutaneous tissue, re-checks midline and redirects (more cephalad) rather than forcing; considers next interspace or ultrasound guidance",
+            "Once CSF flows: attaches manometer, has the patient relax legs and breathe normally, reads opening pressure",
+            "Collects about 1-2 mL in each of 4 tubes (more if extra tests needed)",
+            "Replaces stylet before withdrawing needle; applies bandage"
+          ],
+          "critical": [
+            "Maintains sterile technique and measures opening pressure in the lateral decubitus position before collecting tubes",
+            "Replaces the stylet before withdrawing the needle"
+          ],
+          "teach": "Atraumatic needles and replacing the stylet before removal both reduce post-dural puncture headache. Bed rest after LP does not prevent headache. Tube 1: Gram stain and culture; tube 2: glucose and protein; tube 3: cell count; tube 4: cell count (and save for PCR or other tests), with local variation."
+        },
+        {
+          "prompt": "Here are the results. Interpret them and give your management recommendations.",
+          "reveal": {
+            "title": "CSF analysis",
+            "items": [
+              "Opening pressure 34 cm H2O (10-20)",
+              "Appearance: cloudy",
+              "WBC 2,850/µL (0-5) with 92% neutrophils",
+              "RBC 40/µL in tube 1, 30/µL in tube 4",
+              "Glucose 22 mg/dL (40-70); simultaneous serum glucose 110 mg/dL (ratio 0.2)",
+              "Protein 310 mg/dL (15-45)",
+              "Gram stain: many neutrophils, gram-positive lancet-shaped diplococci"
+            ]
+          },
+          "expected": [
+            "Interprets: acute bacterial meningitis, likely Streptococcus pneumoniae (neutrophilic pleocytosis, low glucose ratio, high protein, elevated opening pressure, Gram stain)",
+            "Continues vancomycin plus ceftriaxone 2 g IV every 12 hours (ampicillin would be added if over 50 or immunocompromised)",
+            "Continues dexamethasone 0.15 mg/kg (12 mg) IV every 6 hours for 4 days, started with or before the first antibiotic dose; this has the best evidence in pneumococcal meningitis",
+            "Admit to ICU or step-down with neuro checks; head of bed elevated, treat fever, monitor for seizures and raised ICP",
+            "Look for the source: otitis media or mastoiditis (CT temporal bones, ENT consult)",
+            "Pneumococcus needs only standard precautions and no prophylaxis for contacts; droplet precautions for the first 24 hours of therapy apply only while meningococcus remains possible"
+          ],
+          "critical": [],
+          "teach": "Pneumococcal meningitis from otitis or sinusitis is common in adults. Dexamethasone reduces mortality and hearing loss in pneumococcal meningitis when given before or with the first antibiotic dose; it is generally continued only if the organism is pneumococcus. Arrange a hearing evaluation before discharge."
+        },
+        {
+          "prompt": "What post-procedure care and complications will you monitor for?",
+          "reveal": null,
+          "expected": [
+            "Monitor for post-dural puncture headache (positional, worse upright): fluids, caffeine, analgesics, epidural blood patch if persistent",
+            "Watch for back pain with new leg weakness or numbness (spinal hematoma, emergent MRI)",
+            "Site infection",
+            "Neurologic deterioration from raised ICP: decreasing GCS, new deficits, pupillary change",
+            "Document the procedure: indication, consent, site, needle, attempts, opening pressure, appearance, complications"
+          ],
+          "critical": [],
+          "teach": "Post-dural puncture headache occurs in up to about 30% with cutting needles and less with atraumatic needles; it is classically relieved by lying flat."
+        }
+      ],
+      "boards": [],
+      "scoring": [
+        {
+          "domain": "Informed consent",
+          "criteria": [
+            "Explained indication, risks (headache, bleeding, infection, herniation) and alternatives",
+            "Confirmed no contraindications and addressed fear of paralysis"
+          ]
+        },
+        {
+          "domain": "Preparation",
+          "criteria": [
+            "Time-out and sterile setup",
+            "Lateral decubitus position with correct landmarks (L3-4 or L4-5)",
+            "Appropriate needle and manometer ready"
+          ]
+        },
+        {
+          "domain": "Performance",
+          "criteria": [
+            "Correct needle orientation and angle; redirected after hitting bone",
+            "Measured opening pressure before collecting tubes",
+            "Replaced stylet before withdrawal"
+          ]
+        },
+        {
+          "domain": "Post-procedure care and interpretation",
+          "criteria": [
+            "Interpreted CSF as pneumococcal bacterial meningitis",
+            "Correct antibiotics and dexamethasone dosing; ICU-level admission",
+            "Named post-procedure complications to monitor"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Delaying antibiotics for CT or LP",
+        "Ordering a CT when no criteria are present (delays care) or skipping CT when criteria are present",
+        "Measuring opening pressure in the sitting position",
+        "Advancing forcefully against bone instead of withdrawing and redirecting",
+        "Withdrawing the needle without the stylet",
+        "Stopping dexamethasone for confirmed pneumococcus"
+      ],
+      "debrief": "A strong candidate explains to Mr. Nakamura-Price that the test looks for infection in the spinal fluid and will guide antibiotics that are already running. They list the risks (headache, bleeding, infection, failed tap, rarely herniation), reassure him that the needle goes in below the end of the spinal cord, and confirm there are no contraindications. CT is not needed because he is alert, nonfocal, has no papilledema or seizure and is immunocompetent. After a time-out, they position him lateral decubitus with knees to chest, find L3-4 or L4-5 using the iliac crest line, prep with chlorhexidine, drape and infiltrate lidocaine. They insert a spinal needle in the midline with the bevel facing up, aimed toward the umbilicus, checking for flow every few millimeters. When they hit bone, they pull back to the subcutaneous tissue and redirect. They measure the opening pressure with his legs relaxed, collect four tubes and replace the stylet before removing the needle. They read the CSF (opening pressure 34, WBC 2,850 with 92% neutrophils, glucose ratio 0.2, protein 310, gram-positive diplococci) as pneumococcal meningitis, probably from otitis. Treatment continues with vancomycin, ceftriaxone 2 g every 12 hours and dexamethasone 0.15 mg/kg every 6 hours for 4 days. He is admitted to the ICU with neuro checks and ENT evaluation of the source. The candidate also names the post-procedure risks to watch for: headache, spinal hematoma and rising intracranial pressure."
+    },
+    {
+      "id": "oral-1-10",
+      "order": 10,
+      "kind": "cpc",
+      "type": "ultrasound",
+      "minutes": 10,
+      "title": "Restrained driver in a highway crash",
+      "diagnosis": "Blunt trauma with hemoperitoneum (positive RUQ and pelvic views) and right pneumothorax on eFAST; focused cardiac ultrasound shows a hyperdynamic, underfilled left ventricle without effusion (hemorrhagic, not obstructive or cardiogenic, shock)",
+      "parameters": [
+        "This is a 10-minute ultrasound case. You will acquire ultrasound images on a standardized patient and interpret ultrasound videos.",
+        "Wear gloves, ask the patient to expose and reposition as needed, and do not wipe gel off the patient.",
+        "Do not take any further history.",
+        "You will manipulate the probe; the examiner operates the machine. Ask the examiner to change depth, gain, mode or probe.",
+        "Verbalize your thoughts and ask the examiner to 'freeze' when you have a representative image.",
+        "The examiner may interrupt you to move through the case."
+      ],
+      "patient": {
+        "name": "Jerome Achterberg",
+        "age": "38-year-old",
+        "sex": "Male",
+        "arrival": "EMS",
+        "complaint": "Motor vehicle crash",
+        "summary": "Restrained driver, high-speed head-on collision, prolonged extrication. Complains of right chest and abdominal pain. Primary survey: airway patent, breath sounds decreased on the right, two large-bore IVs placed.",
+        "vitals": "BP 88/56, P 124, R 26, T 36.5 °C, SpO2 92% on non-rebreather"
+      },
+      "tasks": [
+        "Obtain an extended FAST (eFAST) examination",
+        "Interpret eFAST video clips",
+        "Obtain a focused cardiac ultrasound (parasternal long-axis view)",
+        "Interpret a focused cardiac ultrasound video clip and state how it changes management"
+      ],
+      "role": {
+        "who": "Examiner (the standardized patient lies supine and follows instructions)",
+        "opening": "This is Mr. Achterberg. Please perform your ultrasound examination.",
+        "emotion": "Patient is cooperative; the examiner prompts 'freeze' requests and asks for interpretations.",
+        "lines": [
+          {
+            "cue": "If the candidate asks for a probe",
+            "says": "Which probe would you like, and why?"
+          },
+          {
+            "cue": "When the candidate is scanning the right upper quadrant",
+            "says": "Tell me what structures you are looking for."
+          },
+          {
+            "cue": "When the candidate scans the chest",
+            "says": "What mode might help you confirm your finding?"
+          },
+          {
+            "cue": "When the candidate asks to freeze a cardiac image",
+            "says": "Frozen. Describe what an adequate view should include."
+          },
+          {
+            "cue": "After all clips are interpreted",
+            "says": "Based on everything you have seen, what is your next step?"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "prompt": "Obtain the eFAST examination. Describe your probe, settings and each view as you acquire it.",
+          "reveal": null,
+          "expected": [
+            "Gloves; patient supine; machine set to abdominal (FAST) preset; low-frequency curvilinear (or phased array) probe; probe marker toward the patient's head or right as appropriate",
+            "RUQ: probe in the right mid-axillary line at ribs 8-11, marker cephalad; visualizes diaphragm, liver, Morison's pouch (hepatorenal space) and the caudal tip of the liver; fans through the entire space",
+            "LUQ: more posterior and cephalad (posterior axillary line, ribs 6-9, 'knuckles to the bed'); visualizes splenorenal space and subdiaphragmatic space",
+            "Pelvis: suprapubic, transverse and sagittal views; fluid in rectovesical pouch (male) behind the bladder",
+            "Subxiphoid cardiac: probe flat under the xiphoid aimed toward the left shoulder, deep enough (16-20 cm) to see the posterior pericardium",
+            "Lung: high-frequency linear (or curvilinear) probe at the 2nd-3rd intercostal space, midclavicular line, on both sides, marker cephalad, rib shadows on each side (bat sign); looks for lung sliding",
+            "Adjusts depth so the region of interest fills the screen, adjusts gain so fluid appears black and soft tissue gray; asks to freeze each representative image"
+          ],
+          "critical": [
+            "Acquires all eFAST windows (RUQ, LUQ, pelvis, pericardial, both anterior lungs) with appropriate probe and depth"
+          ],
+          "teach": "The caudal tip of the liver is the most sensitive single location for free fluid in the RUQ. In the LUQ, fluid collects first in the subphrenic space above the spleen, so the view must include the diaphragm."
+        },
+        {
+          "prompt": "Interpret these eFAST clips.",
+          "reveal": {
+            "title": "eFAST video clips",
+            "items": [
+              "Clip 1 (RUQ): anechoic (black) stripe between the liver and the right kidney extending to the caudal liver tip",
+              "Clip 2 (LUQ): spleen and kidney with an echogenic interface between them; no anechoic fluid; diaphragm visible",
+              "Clip 3 (pelvis, sagittal): bladder with a triangular anechoic collection posterior and superior to the bladder",
+              "Clip 4 (subxiphoid): heart beating vigorously, no anechoic fluid in the pericardium",
+              "Clip 5 (right anterior chest, B-mode): bright pleural line without shimmering movement, no B-lines; M-mode: horizontal parallel lines above and below the pleural line (barcode or stratosphere sign); a lung point is seen in the lateral chest",
+              "Clip 6 (left anterior chest, B-mode): shimmering pleural line (lung sliding); M-mode: seashore sign"
+            ]
+          },
+          "expected": [
+            "Clip 1: positive RUQ, free fluid in Morison's pouch and at the liver tip",
+            "Clip 2: negative LUQ",
+            "Clip 3: positive pelvis, free fluid in the rectovesical pouch",
+            "Clip 4: no pericardial effusion",
+            "Clip 5: absent lung sliding with barcode sign and a lung point: right pneumothorax (lung point is specific)",
+            "Clip 6: normal lung sliding and seashore sign: no left pneumothorax",
+            "Overall: positive FAST (hemoperitoneum) and right pneumothorax in a hypotensive patient"
+          ],
+          "critical": [
+            "Correctly identifies hemoperitoneum and right pneumothorax"
+          ],
+          "teach": "Absent sliding alone is not specific (mainstem intubation, pleurodesis, apnea and severe bullous disease also cause it); a lung point confirms pneumothorax. FAST detects about 200 mL or more of intraperitoneal fluid and cannot reliably detect retroperitoneal bleeding."
+        },
+        {
+          "prompt": "Now obtain a focused cardiac ultrasound in the parasternal long-axis view.",
+          "reveal": null,
+          "expected": [
+            "Switches to a phased-array probe and cardiac preset, and states the orientation convention used (cardiology convention: screen indicator on the right)",
+            "Patient supine (left lateral decubitus would help but is avoided in trauma)",
+            "Probe at the left sternal border, 3rd-4th intercostal space, marker toward the right shoulder with cardiac preset (toward the left hip if using the abdominal-preset convention)",
+            "Depth about 16-20 cm to include the descending aorta and posterior pericardium",
+            "Adequate view: right ventricular outflow tract, LV, mitral and aortic valves, aortic root, left atrium and descending thoracic aorta in cross-section",
+            "Requests freeze of a representative image"
+          ],
+          "critical": [],
+          "teach": "In the parasternal long-axis view the descending thoracic aorta distinguishes a pericardial effusion (anterior to the aorta) from a pleural effusion (posterior to it)."
+        },
+        {
+          "prompt": "Interpret this cardiac clip and tell us what you do next.",
+          "reveal": {
+            "title": "Focused cardiac ultrasound clip",
+            "items": [
+              "Parasternal long axis: small LV cavity with vigorous contraction; the walls nearly touch at end-systole",
+              "No pericardial effusion anterior or posterior; RV not dilated; aortic root normal size",
+              "Supplemental subxiphoid IVC view (shown by examiner): IVC under 1 cm with near-complete collapse with respiration"
+            ]
+          },
+          "expected": [
+            "Interprets: hyperdynamic, underfilled LV, no effusion or tamponade, no RV strain, no evident blunt cardiac injury; consistent with hypovolemic (hemorrhagic) shock",
+            "Right tube thoracostomy (or finger thoracostomy) for the pneumothorax; needle decompression if tension physiology worsens",
+            "Activate massive transfusion protocol: uncrossmatched blood in a 1:1:1 ratio, TXA 1 g if within 3 hours of injury, permissive hypotension (SBP about 80-90) until hemorrhage control, avoid large-volume crystalloid",
+            "Hemodynamically unstable with positive FAST: trauma surgery for emergent laparotomy; no CT while unstable",
+            "Repeat eFAST after interventions or if condition changes; document images and interpretation"
+          ],
+          "critical": [
+            "Integrates findings into management: chest tube for pneumothorax, massive transfusion and emergent laparotomy for unstable hemoperitoneum"
+          ],
+          "teach": "Focused cardiac ultrasound sorts shock into hypovolemic, obstructive (tamponade, tension pneumothorax, massive PE) and cardiogenic categories. An unstable trauma patient with a positive FAST goes to the operating room, not the CT scanner."
+        }
+      ],
+      "boards": [],
+      "scoring": [
+        {
+          "domain": "Image acquisition: eFAST",
+          "criteria": [
+            "Correct probe and preset",
+            "Obtained RUQ including liver tip, LUQ including subphrenic space, pelvis in two planes, subxiphoid and both lungs",
+            "Adjusted depth and gain and asked to freeze representative images"
+          ]
+        },
+        {
+          "domain": "Image acquisition: cardiac",
+          "criteria": [
+            "Phased-array probe at the left parasternal 3rd-4th space, marker to right shoulder",
+            "Depth sufficient to see descending aorta; named components of an adequate view"
+          ]
+        },
+        {
+          "domain": "Interpretation",
+          "criteria": [
+            "Positive RUQ and pelvis, negative LUQ and pericardium",
+            "Right pneumothorax with barcode sign and lung point",
+            "Hyperdynamic underfilled LV indicating hemorrhagic shock"
+          ]
+        },
+        {
+          "domain": "Clinical integration",
+          "criteria": [
+            "Chest tube for pneumothorax",
+            "Massive transfusion, TXA, permissive hypotension",
+            "Operating room rather than CT"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Not scanning the caudal liver tip or the LUQ subphrenic space",
+        "Using insufficient depth in the subxiphoid or parasternal views and missing a posterior effusion",
+        "Calling pneumothorax from absent sliding alone without considering mimics",
+        "Sending an unstable patient with a positive FAST to CT",
+        "Giving large volumes of crystalloid instead of blood"
+      ],
+      "debrief": "A strong candidate puts on gloves, chooses a curvilinear or phased-array probe and talks through each eFAST window. In the RUQ they include the diaphragm, Morison's pouch and the caudal liver tip. The LUQ view is placed posterior and high so the subphrenic space shows. The pelvis is scanned in both planes behind the bladder. In the subxiphoid view they set the depth deep enough to see the posterior pericardium, and both anterior chests are scanned with a linear probe. They adjust depth and gain for each window and ask the examiner to freeze. On the clips they identify free fluid in the RUQ and pelvis, a negative LUQ and no pericardial effusion. On the right they see absent sliding with a barcode sign and a lung point, which confirms pneumothorax, and the left lung is normal. For the cardiac application they switch to the phased-array probe at the left 3rd-4th intercostal space with the marker toward the right shoulder, and include the descending aorta to separate pericardial from pleural fluid. The clip shows a hyperdynamic, underfilled LV with no effusion and no RV dilation. With a flat IVC, this points to hemorrhagic shock rather than tamponade or cardiac injury. The candidate places a right chest tube, activates massive transfusion with TXA and permissive hypotension, and sends the patient straight to the OR for laparotomy instead of CT."
+    }
+  ]
+}

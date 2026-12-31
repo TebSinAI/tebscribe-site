@@ -1,0 +1,553 @@
+[
+  {
+    "id": "em-trmb-f2-001",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "stabilization",
+    "topic": "Tourniquet for uncontrolled extremity arterial bleeding",
+    "difficulty": 1,
+    "tags": ["form-2", "acuity-critical", "extremity-hemorrhage", "tourniquet", "vascular-injury"],
+    "stem": "A 24-year-old man is brought in with a gunshot wound to the middle of the left thigh. Bright red blood is pulsing from the wound and soaking through a stack of gauze despite firm direct pressure. Pulse is 134/min and blood pressure is 86/54 mm Hg. He is awake and talking. No other wounds are found.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Additional gauze and elevation"},
+      {"id": "B", "text": "Blind hemostat clamping"},
+      {"id": "C", "text": "CT angiography of the thigh"},
+      {"id": "D", "text": "Proximal limb tourniquet"},
+      {"id": "E", "text": "Vasopressor infusion"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Life-threatening extremity bleeding that direct pressure cannot control is stopped with a tourniquet placed proximal to the wound.",
+      "correct": "Exsanguination from a limb is one of the most preventable causes of trauma death. When firm direct pressure fails, a commercial tourniquet is placed on the limb a few centimeters above the wound (or high on the limb if the wound site is unclear) and tightened until the bleeding stops and the distal pulse disappears. A second tourniquet just above the first is added if one is not enough.\n\nThe time of placement is recorded. Tourniquets are generally safe for up to about 2 hours, which is enough time to reach the operating room. Resuscitation with blood products continues, and this patient needs emergent vascular surgery for definitive repair.",
+      "distractors": {
+        "A": "More gauze on top of a soaked dressing does not add pressure to the bleeding vessel. Elevation has little effect on arterial bleeding.",
+        "B": "Blind clamping in a bloody wound rarely finds the artery and can crush nearby nerves and veins. Clamping should be done only on a vessel that can be seen.",
+        "C": "Imaging is for stable patients with soft signs of vascular injury. Pulsatile bleeding is a hard sign, and control must come first.",
+        "E": "Vasopressors do not treat hemorrhagic shock and may worsen bleeding and tissue perfusion. The bleeding must be stopped and blood replaced."
+      },
+      "pearl": "Pulsing blood from a limb that pressure can't stop: tourniquet now, write down the time.",
+      "highYield": [
+        "Direct pressure first; tourniquet if pressure fails or bleeding is clearly arterial and massive",
+        "Tighten until bleeding stops and the distal pulse is gone; a loose tourniquet increases venous bleeding",
+        "Record the application time; safe up to about 2 hours",
+        "Junctional wounds (groin, axilla) need wound packing with hemostatic gauze and pressure instead",
+        "Hard signs of arterial injury -> operating room without imaging"
+      ]
+    },
+    "refs": ["Review: tourniquet use for extremity hemorrhage control"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-002",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "stabilization",
+    "topic": "Persistent shock from pelvic fracture despite binder",
+    "difficulty": 3,
+    "tags": ["form-2", "acuity-critical", "geriatric", "pelvic-fracture", "angioembolization"],
+    "stem": "A 70-year-old man is struck by a truck. A pelvic radiograph shows an unstable pelvic ring fracture, and a pelvic binder is placed at the level of the greater trochanters. He has received 4 units each of red cells and plasma and 1 unit of platelets. His blood pressure remains 82/50 mm Hg and pulse is 118/min. Two FAST examinations show no free fluid, the chest radiograph is normal, there is no external bleeding, and the long bones are intact.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Angiography with embolization"},
+      {"id": "B", "text": "CT of the abdomen and pelvis"},
+      {"id": "C", "text": "Exploratory laparotomy"},
+      {"id": "D", "text": "Open reduction internal fixation"},
+      {"id": "E", "text": "Remove binder for examination"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "A patient with a pelvic fracture who stays in shock after a binder and transfusion, with the abdomen and chest excluded, most likely has pelvic arterial bleeding that needs embolization (or preperitoneal packing).",
+      "correct": "Most pelvic fracture bleeding is venous and bony and responds to a binder and blood. A minority of patients have arterial bleeding from branches of the internal iliac artery, which keeps going despite both. This patient's negative FAST studies, normal chest radiograph and lack of external or long-bone bleeding point to the pelvis.\n\nAngiography with embolization of the bleeding arteries is the standard next step where an interventional team is quickly available. Many centers use preperitoneal pelvic packing as an alternative or bridge, especially when angiography will be delayed, and resuscitative balloon occlusion of the aorta is used in some centers. Older patients have stiffer vessels and more often have arterial bleeding from pelvic fractures, even with less displaced fractures.",
+      "distractors": {
+        "B": "CT gives detailed information but sends a patient in ongoing shock away from the resuscitation area. He needs bleeding control first.",
+        "C": "With repeated negative FAST, the abdomen is unlikely to be the source. Opening the abdomen does not control pelvic retroperitoneal bleeding and can release tamponade.",
+        "D": "Definitive internal fixation is done days later once the patient is stable. It is not a resuscitation procedure.",
+        "E": "Removing the binder lets the pelvis spring open and can restart venous bleeding. The binder stays until definitive stabilization."
+      },
+      "pearl": "Binder and blood not working, belly and chest clear: the bleeding is pelvic arterial, so embolize or pack.",
+      "highYield": [
+        "Pelvic fracture bleeding is mostly venous and bony; arterial bleeding is a minority but drives refractory shock",
+        "Refractory shock with negative FAST -> angioembolization or preperitoneal packing",
+        "A positive FAST with an unstable pelvic fracture usually means laparotomy first",
+        "Older patients have more arterial bleeding from pelvic fractures",
+        "Keep the binder on until the pelvis is definitively stabilized"
+      ]
+    },
+    "refs": ["Review: management of hemodynamically unstable pelvic fractures"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-003",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "treatment",
+    "topic": "Fluid strategy in high-voltage electrical injury",
+    "difficulty": 3,
+    "tags": ["form-2", "acuity-critical", "electrical-burn", "rhabdomyolysis", "burns"],
+    "stem": "A 30-year-old power line worker contacted a 7,200-volt line. He has a charred entry wound on the right palm and an exit wound on the left heel, together covering about 4% of body surface area. His right forearm is swollen and firm. He weighs 90 kg. A urinary catheter drains dark red-brown urine; the dipstick is strongly positive for blood, but microscopy shows only 2 red cells per high-power field. Creatine kinase is 18,000 U/L. The ECG shows sinus tachycardia.",
+    "lead": "Which fluid strategy is most appropriate?",
+    "choices": [
+      {"id": "A", "text": "Fluid restriction to limit edema"},
+      {"id": "B", "text": "Isotonic crystalloid to urine output 1 to 1.5 mL/kg/h"},
+      {"id": "C", "text": "Maintenance-rate crystalloid only"},
+      {"id": "D", "text": "Mannitol as first-line therapy"},
+      {"id": "E", "text": "Parkland volume for 4% TBSA"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "High-voltage injury damages deep muscle out of proportion to the skin burn; with pigmented urine, give isotonic crystalloid titrated to a higher urine output target of about 1 to 1.5 mL/kg/h.",
+      "correct": "High-voltage current travels through deep tissues, cooking muscle along its path while leaving only small skin wounds at entry and exit. Burn formulas based on skin surface area badly underestimate the fluid need. Damaged muscle releases myoglobin, shown here by dark urine that is positive for blood on dipstick with few red cells on microscopy, and a very high creatine kinase.\n\nMyoglobin can precipitate in the kidney tubules and cause acute kidney injury. The goal is to flush it through with isotonic crystalloid titrated to a urine output of about 1 to 1.5 mL/kg/h (roughly 90 to 135 mL/h for this patient) until the urine clears. He also needs cardiac monitoring, close watch of the swollen forearm for compartment syndrome and transfer to a burn center.",
+      "distractors": {
+        "A": "Restricting fluid in a patient with myoglobinuria invites acute kidney injury. Edema from deep tissue damage is treated with fasciotomy if needed, not by drying the patient out.",
+        "C": "Maintenance fluid is far too little for a patient with extensive muscle damage and pigmented urine.",
+        "D": "Mannitol has been used as an adjunct once urine flow is established, but evidence is weak and it is not first-line. Volume comes first.",
+        "E": "Calculating fluid from the small visible skin burn ignores the deep muscle injury and leads to under-resuscitation."
+      },
+      "pearl": "Electrical burns are icebergs: small skin wounds, big muscle injury, so push fluids to clear the pigment.",
+      "highYield": [
+        "High-voltage injury: skin wounds underestimate deep muscle damage",
+        "Dipstick blood with few red cells on microscopy suggests myoglobin",
+        "Myoglobinuria target: urine output about 1 to 1.5 mL/kg/h until urine clears",
+        "Watch for compartment syndrome along the current path",
+        "Cardiac monitoring for high-voltage injury, abnormal ECG or loss of consciousness"
+      ]
+    },
+    "refs": ["Review: resuscitation and complications of high-voltage electrical injury"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-004",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "stabilization",
+    "topic": "Timing of resuscitative hysterotomy in maternal arrest",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-critical", "trauma-in-pregnancy", "resuscitative-hysterotomy"],
+    "stem": "A pregnant trauma patient with a uterine fundus palpable above the umbilicus has a cardiac arrest in the emergency department. High-quality CPR with manual left uterine displacement is under way, and reversible causes are being treated, but there is no return of spontaneous circulation.",
+    "lead": "By how many minutes after the arrest should resuscitative hysterotomy begin?",
+    "choices": [
+      {"id": "A", "text": "1 minute"},
+      {"id": "B", "text": "4 minutes"},
+      {"id": "C", "text": "10 minutes"},
+      {"id": "D", "text": "15 minutes"},
+      {"id": "E", "text": "20 minutes"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "In maternal cardiac arrest with a uterus at or above the umbilicus, resuscitative hysterotomy should start by about 4 minutes if there is no return of circulation, aiming for delivery by 5 minutes.",
+      "correct": "From about 20 weeks, the gravid uterus compresses the inferior vena cava and aorta when the patient is supine, cutting venous return and making CPR much less effective. Emptying the uterus relieves that compression and improves maternal circulation, so the procedure is done primarily to save the mother, with fetal survival as a second benefit.\n\nThe goal is to begin the incision about 4 minutes into the arrest and deliver by about 5 minutes. Both maternal and neonatal outcomes worsen as the interval grows. Gestational age is estimated at the bedside: a fundus at or above the umbilicus corresponds to roughly 20 weeks or more. CPR continues throughout, and the procedure should not be delayed for fetal heart tones, transfer or an obstetrician.",
+      "distractors": {
+        "A": "One minute leaves no time for initial CPR, uterine displacement and treatment of reversible causes. The target is about 4 minutes.",
+        "C": "Waiting 10 minutes loses the window when the procedure most helps the mother and the fetus.",
+        "D": "Fifteen minutes is far past the recommended timing. Outcomes fall steeply with each minute of delay.",
+        "E": "Twenty minutes is too late to expect benefit from relieving aortocaval compression, although the procedure may still be considered if the fetus could be viable."
+      },
+      "pearl": "Maternal arrest with a uterus at the umbilicus: cut by 4 minutes, deliver by 5.",
+      "highYield": [
+        "Uterus at or above the umbilicus = about 20 weeks or more = aortocaval compression",
+        "Manual left uterine displacement during CPR",
+        "Begin hysterotomy by about 4 minutes without return of circulation; delivery by about 5",
+        "The procedure is done mainly to improve maternal resuscitation",
+        "Do not delay for fetal heart tones, imaging or transfer"
+      ],
+      "mnemonic": {"type": "rule", "source": "classic", "text": "Four to cut, five to deliver", "meaning": "In maternal cardiac arrest with a uterus at or above the umbilicus and no return of circulation, start the hysterotomy at about 4 minutes and aim to have the baby out by 5 minutes."}
+    },
+    "refs": ["Review: resuscitative hysterotomy in maternal cardiac arrest"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-005",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "treatment",
+    "topic": "Compartment syndrome after tibial shaft fracture",
+    "difficulty": 3,
+    "tags": ["form-2", "acuity-emergent", "compartment-syndrome", "tibial-fracture"],
+    "stem": "A 35-year-old man has a closed tibial shaft fracture after a motorcycle crash and is placed in a posterior splint. Six hours later he has severe, increasing leg pain despite repeated IV opioids. The splint is loosened. The anterior leg is tense, and passive plantar flexion of the toes causes marked pain. The dorsalis pedis pulse is palpable and capillary refill is normal. Blood pressure is 124/70 mm Hg. Anterior compartment pressure is 48 mm Hg.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Arterial duplex ultrasound"},
+      {"id": "B", "text": "Elevation above heart level"},
+      {"id": "C", "text": "Emergent fasciotomy"},
+      {"id": "D", "text": "Hyperbaric oxygen therapy"},
+      {"id": "E", "text": "Repeat pressure in 4 hours"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Clinical signs of compartment syndrome with a perfusion gradient (diastolic pressure minus compartment pressure) of 30 mm Hg or less call for emergent fasciotomy.",
+      "correct": "Tibial shaft fractures are the most common cause of acute compartment syndrome. Swelling inside a closed fascial compartment raises tissue pressure until capillary flow stops, and muscle and nerve begin to die within hours. Pain out of proportion to the injury and pain with passive stretch are the earliest and most reliable findings. A palpable pulse does not exclude the diagnosis, because arterial pressure is far above compartment pressure.\n\nThe pressure gradient is the diastolic blood pressure minus the compartment pressure. Here 70 minus 48 equals 22 mm Hg. A gradient of 30 mm Hg or less, together with the clinical picture, indicates compartment syndrome. Treatment is prompt fasciotomy of all four leg compartments. Removing any constricting dressing and keeping the limb at heart level are temporizing steps only.",
+      "distractors": {
+        "A": "Duplex looks for arterial occlusion. Pulses and capillary refill are normal, and arterial flow is typically preserved in compartment syndrome until very late.",
+        "B": "Raising the limb above the heart lowers arterial inflow pressure and worsens compartment perfusion. The limb should be kept at heart level.",
+        "D": "Hyperbaric oxygen has been studied as an adjunct in crush injury, but it does not relieve compartment pressure and must not delay fasciotomy.",
+        "E": "Waiting hours with an established compartment syndrome risks permanent muscle and nerve loss. Fasciotomy should not be delayed."
+      },
+      "pearl": "Diastolic minus compartment pressure of 30 or less with the clinical picture: open the compartments.",
+      "highYield": [
+        "Earliest signs: pain out of proportion and pain with passive stretch",
+        "Pulses are usually preserved; pulselessness is a late finding",
+        "Perfusion gradient = diastolic pressure - compartment pressure; 30 mm Hg or less supports fasciotomy",
+        "Keep the limb at heart level and remove constrictive dressings",
+        "Tibial shaft fractures are the most common cause; open fractures do not protect against it"
+      ],
+      "mnemonic": {"type": "rule", "source": "original", "text": "Delta under 30, cut it", "meaning": "Subtract the compartment pressure from the diastolic blood pressure; when the result is 30 mm Hg or less in a patient with the clinical picture, the compartment is not being perfused and needs fasciotomy."}
+    },
+    "refs": ["Review: diagnosis and treatment of acute extremity compartment syndrome"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-006",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "disposition",
+    "topic": "High-pressure paint injection injury of the finger",
+    "difficulty": 1,
+    "tags": ["form-2", "acuity-emergent", "high-pressure-injection", "hand-injury"],
+    "stem": "A 38-year-old painter accidentally triggered an airless paint sprayer against his left index fingertip 2 hours ago. He has moderate pain. There is a 2-mm puncture wound on the pulp of the finger with slight swelling and no active bleeding. Capillary refill is normal. A radiograph shows faint radiopaque material extending along the volar finger toward the palm.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Bedside irrigation and closure"},
+      {"id": "B", "text": "Emergent hand surgery consultation"},
+      {"id": "C", "text": "Oral antibiotics and 48-hour recheck"},
+      {"id": "D", "text": "Systemic corticosteroids alone"},
+      {"id": "E", "text": "Warm soaks and elevation"}
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "High-pressure injection injuries look trivial but spread material deep along tendon sheaths; they need emergent surgical debridement.",
+      "correct": "Paint guns, grease guns and hydraulic lines can inject material at thousands of pounds per square inch through a tiny hole. The material tracks along the flexor tendon sheath and fascial planes, causing ischemia from pressure and chemical inflammation. Organic solvents such as paint thinner and oil-based paint cause the most damage and the highest amputation rates.\n\nThe small wound and mild early pain give false reassurance. Treatment is prompt operative decompression and debridement, so the hand surgeon is called at once. Meanwhile the hand is splinted and elevated, tetanus is updated, broad-spectrum antibiotics are given and pain is controlled. Digital blocks are generally avoided because the added volume can increase tissue pressure.",
+      "distractors": {
+        "A": "Irrigating and closing the wound leaves injected material in the deep tissue and traps it in. Debridement in the operating room is required.",
+        "C": "Waiting 48 hours allows ischemia and chemical necrosis to progress. Delay to debridement is strongly linked to amputation.",
+        "D": "Steroids are sometimes used as an adjunct to reduce inflammation, but they cannot replace removal of the injected material.",
+        "E": "Home care alone ignores a limb-threatening injury that needs surgery."
+      },
+      "pearl": "Tiny hole, big injury: a high-pressure injection wound goes to the operating room.",
+      "highYield": [
+        "High-pressure injection wounds look minor early but cause deep ischemia and chemical necrosis",
+        "Paint and organic solvents carry the highest amputation risk",
+        "Emergent hand surgery for decompression and debridement",
+        "Splint, elevate, give antibiotics, update tetanus and control pain",
+        "Avoid digital blocks that add volume to a tight finger"
+      ]
+    },
+    "refs": ["Review: high-pressure injection injuries of the hand"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-007",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "studies",
+    "topic": "Imaging for bladder rupture with pelvic fracture",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-emergent", "bladder-injury", "pelvic-fracture"],
+    "stem": "A 42-year-old woman is brought in after a frontal collision. She is hemodynamically stable. A pelvic radiograph shows fractures of the left superior and inferior pubic rami. A urethral catheter passes easily and drains grossly bloody urine. CT of the abdomen and pelvis with IV contrast in the portal venous phase shows a small amount of fluid in the pelvis and no solid organ injury.",
+    "lead": "Which study is most appropriate to evaluate for bladder injury?",
+    "choices": [
+      {"id": "A", "text": "CT cystography with retrograde filling"},
+      {"id": "B", "text": "Excretory-phase CT images"},
+      {"id": "C", "text": "Intravenous urography"},
+      {"id": "D", "text": "Renal ultrasound"},
+      {"id": "E", "text": "Retrograde urethrography"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Gross hematuria with a pelvic fracture calls for retrograde CT cystography, which distends the bladder with contrast through the catheter so a tear will leak.",
+      "correct": "Bladder rupture is strongly associated with pelvic fractures, and gross hematuria plus a pelvic ring fracture is the classic indication to look for it. The bladder must be actively filled through the catheter with dilute contrast (typically at least 300 to 350 mL in an adult) and then scanned. Distension opens small tears that would stay closed with passive filling.\n\nThe study also separates the two types. Extraperitoneal rupture, usually from fracture fragments, shows contrast in the perivesical space and is usually managed with catheter drainage. Intraperitoneal rupture, from a blow to a full bladder, shows contrast around bowel loops and needs surgical repair.",
+      "distractors": {
+        "B": "Delayed images rely on passive filling by contrast excreted from the kidneys. The bladder is not distended enough, so tears are often missed.",
+        "C": "Intravenous urography is outdated and insensitive for bladder rupture.",
+        "D": "Ultrasound evaluates the kidneys and can show free fluid but cannot reliably show or classify a bladder tear.",
+        "E": "Retrograde urethrography looks for urethral injury before catheter placement. The catheter has already passed easily, and the question is the bladder."
+      },
+      "pearl": "Pelvic fracture with gross hematuria: fill the bladder through the catheter and scan it.",
+      "highYield": [
+        "Pelvic fracture + gross hematuria -> retrograde CT cystography",
+        "Passive filling on delayed CT images misses bladder tears",
+        "Extraperitoneal rupture -> usually catheter drainage",
+        "Intraperitoneal rupture -> operative repair",
+        "Blood at the meatus requires a urethrogram before any catheter"
+      ]
+    },
+    "refs": ["Review: imaging and classification of traumatic bladder rupture"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-008",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "disposition",
+    "topic": "Nonoperative management of pediatric splenic injury",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-emergent", "peds", "splenic-injury", "solid-organ"],
+    "stem": "A 12-year-old boy was tackled hard during football practice and has left upper quadrant pain. On arrival his pulse is 108/min and blood pressure is 112/70 mm Hg. After a 20 mL/kg crystalloid bolus, his pulse is 88/min and stays there. Hemoglobin is 11.4 g/dL. CT of the abdomen with IV contrast shows a grade III splenic laceration with a small amount of hemoperitoneum and no contrast extravasation.",
+    "lead": "What is the most appropriate management?",
+    "choices": [
+      {"id": "A", "text": "Angioembolization"},
+      {"id": "B", "text": "Discharge with activity restriction"},
+      {"id": "C", "text": "Hospital admission for observation"},
+      {"id": "D", "text": "Laparoscopic splenorrhaphy"},
+      {"id": "E", "text": "Splenectomy"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Hemodynamically normal children with blunt splenic injury, even high grade, are managed nonoperatively with admission, monitoring and serial hemoglobin.",
+      "correct": "Children's spleens have a thicker capsule and bleeding usually stops on its own. More than 90% of pediatric splenic injuries heal without surgery. Keeping the spleen also avoids lifelong risk of overwhelming infection after splenectomy.\n\nThis boy responded to fluid and stayed stable, and the CT shows no active extravasation. He should be admitted under the surgical team for serial exams and hemoglobin checks, with blood available. Current pediatric pathways use the patient's physiology, not just the injury grade, to guide care, and they allow shorter bed rest and earlier discharge than older protocols. Activity restriction for several weeks follows.",
+      "distractors": {
+        "A": "Angioembolization is used selectively in adults, mainly with contrast extravasation. It is rarely needed in children and is not indicated without a blush in a stable child.",
+        "B": "A grade III injury with hemoperitoneum needs inpatient monitoring for delayed bleeding before discharge.",
+        "D": "Operative repair is for children who become unstable or keep needing transfusion. This child is stable.",
+        "E": "Splenectomy removes immune function and is reserved for unstable children with ongoing bleeding."
+      },
+      "pearl": "Stable child with a lacerated spleen: admit and watch; the spleen usually heals itself.",
+      "highYield": [
+        "More than 90% of pediatric blunt splenic injuries are managed nonoperatively",
+        "Hemodynamic status, not injury grade alone, decides operative management",
+        "Admit for serial exams and hemoglobin with blood available",
+        "Contrast extravasation is less common and less predictive in children than in adults",
+        "Splenectomy carries a lifelong risk of overwhelming infection"
+      ]
+    },
+    "refs": ["Review: nonoperative management of pediatric blunt spleen and liver injury"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-009",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "diagnosis",
+    "topic": "Salter-Harris classification of physeal fractures",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-emergent", "peds", "salter-harris", "physeal-fracture"],
+    "stem": "A 13-year-old girl injures her ankle while landing from a jump. Radiographs show a fracture of the distal tibia that runs along part of the growth plate and then turns down through the epiphysis into the ankle joint. The metaphysis is not involved.",
+    "lead": "Which Salter-Harris type is this fracture?",
+    "choices": [
+      {"id": "A", "text": "Type I"},
+      {"id": "B", "text": "Type II"},
+      {"id": "C", "text": "Type III"},
+      {"id": "D", "text": "Type IV"},
+      {"id": "E", "text": "Type V"}
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "A fracture through part of the physis that exits through the epiphysis into the joint, sparing the metaphysis, is a Salter-Harris type III injury.",
+      "correct": "The Salter-Harris system classifies fractures involving the growth plate by which parts of the bone the fracture line crosses. Type I runs only through the physis. Type II runs through the physis and out through the metaphysis and is the most common. Type III runs through the physis and out through the epiphysis into the joint. Type IV crosses the metaphysis, physis and epiphysis. Type V is a crush of the physis, often recognized only later.\n\nTypes III and IV are intra-articular and threaten both the joint surface and the growth plate, so they usually need anatomic reduction, often surgical, and orthopedic involvement from the emergency department. A distal tibial type III injury in an adolescent near the end of growth is often a Tillaux fracture, best defined by CT.",
+      "distractors": {
+        "A": "Type I fractures stay within the physis without crossing bone and may look normal on radiographs. This fracture extends into the epiphysis.",
+        "B": "Type II exits through the metaphysis, which is spared here. It is the most common type.",
+        "D": "Type IV crosses the metaphysis as well as the physis and epiphysis. The metaphysis is not involved in this fracture.",
+        "E": "Type V is a compression injury of the physis without a fracture line, often diagnosed later when growth disturbance appears."
+      },
+      "pearl": "Physis plus epiphysis into the joint, metaphysis spared: Salter-Harris III.",
+      "highYield": [
+        "Type II (physis plus metaphysis) is the most common",
+        "Types III and IV are intra-articular and need anatomic reduction",
+        "Type I and type V may have normal initial radiographs",
+        "Tenderness over a physis with normal films is treated as a type I injury",
+        "Higher types carry a higher risk of growth disturbance"
+      ],
+      "mnemonic": {"type": "acronym", "source": "classic", "text": "SALTR", "meaning": ["Straight across (I): through the physis only", "Above (II): physis plus metaphysis", "Lower (III): physis plus epiphysis", "Through (IV): metaphysis, physis and epiphysis", "Rammed (V): crush of the physis"]}
+    },
+    "refs": ["Review: Salter-Harris classification of pediatric physeal fractures"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-010",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "treatment",
+    "topic": "Posterior hip dislocation needing prompt reduction",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-emergent", "hip-dislocation", "dislocation"],
+    "stem": "A 33-year-old man was the driver in a head-on collision, and his knee struck the dashboard. He is hemodynamically stable with no other significant injuries. His right leg is shortened, flexed, adducted and internally rotated. Sensation is intact, and he can dorsiflex and plantar flex the foot. A pelvic radiograph shows a posterior dislocation of the right hip without a femoral head or neck fracture.",
+    "lead": "What is the most appropriate next step in management?",
+    "choices": [
+      {"id": "A", "text": "Closed reduction under sedation"},
+      {"id": "B", "text": "CT before any reduction"},
+      {"id": "C", "text": "MRI of the hip"},
+      {"id": "D", "text": "Open reduction in the operating room"},
+      {"id": "E", "text": "Skin traction overnight"}
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "A native hip dislocation without femoral neck fracture should be reduced as soon as possible, ideally within 6 hours, to lower the risk of avascular necrosis of the femoral head.",
+      "correct": "Posterior dislocation is by far the most common type of hip dislocation and classically comes from a dashboard striking a flexed knee. The leg lies shortened, flexed, adducted and internally rotated. The dislocation kinks and stretches the vessels supplying the femoral head, and the risk of avascular necrosis rises the longer the hip stays out.\n\nWhen there is no femoral neck fracture, closed reduction under procedural sedation in the emergency department (or under anesthesia if that is quicker) should be done promptly, ideally within 6 hours. Nerve function, especially the peroneal division of the sciatic nerve, is documented before and after. After reduction, CT is obtained to look for acetabular fractures and loose fragments in the joint.",
+      "distractors": {
+        "B": "CT is useful, but it is done after reduction unless it can be done without any delay. Reduction should not wait for it.",
+        "C": "MRI is used later to evaluate soft tissue injury and avascular necrosis. It delays reduction.",
+        "D": "Open reduction is for irreducible dislocations, femoral neck fractures or trapped fragments. Closed reduction comes first in a simple dislocation.",
+        "E": "Leaving the hip dislocated overnight greatly increases the risk of avascular necrosis."
+      },
+      "pearl": "A dislocated hip is a time-sensitive injury: reduce within 6 hours.",
+      "highYield": [
+        "Posterior hip dislocation: shortened, flexed, adducted, internally rotated",
+        "Reduce within about 6 hours to limit avascular necrosis",
+        "Exclude femoral neck fracture before closed reduction",
+        "Sciatic nerve injury, mostly peroneal division, occurs in a minority",
+        "CT after reduction to find acetabular fractures and intra-articular fragments"
+      ],
+      "mnemonic": {"type": "rule", "source": "original", "text": "Six hours to save the head", "meaning": "The femoral head's blood supply is kinked while the hip is out of joint; reducing a native hip dislocation within about 6 hours gives the best chance of avoiding avascular necrosis."}
+    },
+    "refs": ["Review: recognition and reduction of traumatic hip dislocation"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-011",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "treatment",
+    "topic": "Emergency department care of Achilles tendon rupture",
+    "difficulty": 1,
+    "tags": ["form-2", "acuity-lower", "geriatric", "achilles-rupture", "tendon-injury"],
+    "stem": "A 68-year-old man taking levofloxacin for pneumonia felt a sudden pop in his left heel while stepping up onto a curb. He can walk with a limp and weakly point his foot downward. There is a palpable gap 4 cm above the heel. With the patient prone, squeezing the left calf produces no plantar flexion of the foot, whereas the right foot moves normally. Radiographs show no fracture.",
+    "lead": "Which of the following is the most appropriate emergency department management?",
+    "choices": [
+      {"id": "A", "text": "Cast in neutral position"},
+      {"id": "B", "text": "Compression and early weight bearing"},
+      {"id": "C", "text": "Emergent operative repair"},
+      {"id": "D", "text": "Posterior splint in plantar flexion"},
+      {"id": "E", "text": "Walking boot at neutral"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "An acute Achilles tendon rupture is splinted in plantar flexion with the patient non-weight-bearing, followed by prompt orthopedic follow-up.",
+      "correct": "A positive calf squeeze (Thompson) test and a palpable gap make the diagnosis. Patients can often still plantar flex weakly using the toe flexors and tibialis posterior, which leads to missed diagnoses. Fluoroquinolones, corticosteroids and older age all increase rupture risk.\n\nIn the emergency department the ankle is placed in a posterior splint in plantar flexion (the resting equinus position), which brings the tendon ends together. The patient uses crutches without bearing weight and sees orthopedics within about a week. Both surgical repair and nonoperative functional rehabilitation are accepted definitive treatments, so this is not an emergency operation. The fluoroquinolone should be stopped if a reasonable alternative exists.",
+      "distractors": {
+        "A": "Holding the ankle at neutral stretches the tendon ends apart and can lead to healing in a lengthened position.",
+        "B": "Weight bearing without protection pulls the tendon ends apart. Early functional rehabilitation is done in a boot with heel wedges, under orthopedic direction.",
+        "C": "Repair, if chosen, is done electively within days to a couple of weeks. It is not an emergency.",
+        "E": "A boot at neutral angle does not approximate the tendon ends. When boots are used, they hold the foot in plantar flexion with heel lifts."
+      },
+      "pearl": "Achilles rupture: splint the foot pointed down, crutches, and orthopedics within a week.",
+      "highYield": [
+        "A positive calf squeeze test and a palpable gap diagnose Achilles rupture",
+        "Preserved weak plantar flexion does not exclude rupture",
+        "Splint in plantar flexion, non-weight-bearing, orthopedic follow-up within about a week",
+        "Fluoroquinolones, corticosteroids and age over 60 raise rupture risk",
+        "Surgery and nonoperative functional rehabilitation give similar re-rupture rates"
+      ]
+    },
+    "refs": ["Review: diagnosis and initial management of Achilles tendon rupture"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-012",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "treatment",
+    "topic": "Suspected scaphoid fracture with normal radiographs",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-lower", "peds", "scaphoid-fracture", "wrist-injury"],
+    "stem": "A 15-year-old boy fell onto his outstretched right hand while skateboarding. He has wrist pain and tenderness in the anatomic snuffbox and over the scaphoid tubercle. Pain increases with axial loading of the thumb. Radiographs of the wrist, including dedicated scaphoid views, show no fracture and open growth plates.",
+    "lead": "What is the most appropriate management?",
+    "choices": [
+      {"id": "A", "text": "Compression wrap with as-needed follow-up"},
+      {"id": "B", "text": "Long-arm cast for 12 weeks"},
+      {"id": "C", "text": "Operative fixation referral"},
+      {"id": "D", "text": "Sugar-tong splint without follow-up"},
+      {"id": "E", "text": "Thumb spica splint and repeat imaging"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Clinical signs of scaphoid fracture with normal radiographs are treated as an occult fracture: thumb spica immobilization and repeat imaging (radiographs in 10 to 14 days, or earlier MRI).",
+      "correct": "The scaphoid is the most commonly fractured carpal bone, and adolescents near skeletal maturity are increasingly affected. Initial radiographs miss a meaningful fraction of these fractures. The blood supply enters distally, so fractures of the waist and proximal pole risk nonunion and avascular necrosis if not immobilized.\n\nA patient with snuffbox or scaphoid tubercle tenderness or pain on thumb axial loading is placed in a thumb spica splint and rechecked with repeat radiographs in about 10 to 14 days. MRI (or CT) is increasingly used earlier to confirm or exclude the fracture and avoid unnecessary immobilization.",
+      "distractors": {
+        "A": "A compression wrap leaves a possible fracture unprotected, risking displacement, nonunion and avascular necrosis.",
+        "B": "Prolonged long-arm casting is not justified before a fracture is even confirmed. Immobilization length is decided after the diagnosis is made.",
+        "C": "Operative fixation is considered for displaced or proximal pole fractures once one is confirmed. It is not the step for normal radiographs.",
+        "D": "A sugar-tong splint does not immobilize the thumb, and skipping follow-up means an occult fracture will be missed."
+      },
+      "pearl": "Snuffbox tenderness with normal films: thumb spica now, reimage later.",
+      "highYield": [
+        "Scaphoid is the most commonly fractured carpal bone",
+        "Initial radiographs can miss scaphoid fractures",
+        "Distal-to-proximal blood supply -> proximal pole at risk of avascular necrosis",
+        "Thumb spica and repeat imaging in 10 to 14 days, or early MRI",
+        "Distal radius fractures remain more common in younger children"
+      ]
+    },
+    "refs": ["Review: occult scaphoid fracture evaluation and immobilization"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-013",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "studies",
+    "topic": "Microscopic hematuria after minor blunt trauma in adults",
+    "difficulty": 2,
+    "tags": ["form-2", "acuity-lower", "renal-trauma", "hematuria"],
+    "stem": "A 29-year-old woman was a restrained driver in a moderate-speed rear-end collision. She has mild left flank soreness. Her blood pressure has been 120/76 mm Hg or higher throughout, and pulse is 84/min. The abdomen is soft and nontender, and there is no flank bruising. Urinalysis shows 15 red cells per high-power field. The urine is not visibly bloody. She has no other injuries.",
+    "lead": "What is the most appropriate next step?",
+    "choices": [
+      {"id": "A", "text": "CT abdomen with IV contrast"},
+      {"id": "B", "text": "Cystoscopy"},
+      {"id": "C", "text": "Intravenous urography"},
+      {"id": "D", "text": "Renal ultrasound"},
+      {"id": "E", "text": "Repeat urinalysis without imaging"}
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Adults with blunt trauma, microscopic hematuria and no shock or rapid deceleration mechanism rarely have significant renal injury and do not need imaging; arrange a follow-up urinalysis.",
+      "correct": "Renal imaging after blunt trauma in adults is indicated for gross hematuria, microscopic hematuria with hypotension (systolic below 90 mm Hg at any time) or a significant rapid deceleration mechanism such as a high-speed collision or fall from height. It is also done when other injuries call for CT anyway. Outside those situations, clinically significant renal injuries are rare, and those that are present are minor and heal without intervention.\n\nThis patient has microscopic hematuria, has never been hypotensive and had a moderate-speed mechanism. She can be discharged with analgesia. A repeat urinalysis with her primary physician is arranged because persistent hematuria may point to an unrelated urologic condition.",
+      "distractors": {
+        "A": "Contrast CT is the study of choice when imaging is indicated, but she meets no criteria. It would add radiation and cost without changing care.",
+        "B": "Cystoscopy evaluates the bladder and urethra and has no role in acute evaluation of possible renal injury in this setting.",
+        "C": "Intravenous urography has been replaced by CT and is not needed here.",
+        "D": "Ultrasound is insensitive for renal parenchymal and pedicle injury and is not a substitute for CT when imaging is truly needed."
+      },
+      "pearl": "Adult blunt trauma with microscopic hematuria, no shock and no big deceleration: no renal imaging.",
+      "highYield": [
+        "Adult renal imaging indications: gross hematuria, microscopic hematuria with shock, or rapid deceleration",
+        "Contrast CT with delayed images is the study of choice when imaging is indicated",
+        "The degree of hematuria does not reliably match the severity of renal injury",
+        "Children have different thresholds and lower blood pressure norms",
+        "Persistent microscopic hematuria needs outpatient follow-up"
+      ]
+    },
+    "refs": ["Review: indications for imaging in blunt renal trauma"],
+    "status": "draft-ai"
+  },
+  {
+    "id": "em-trmb-f2-014",
+    "step": "qe",
+    "system": "trauma",
+    "discipline": "diagnosis",
+    "topic": "Injury associated with calcaneal fractures from falls",
+    "difficulty": 1,
+    "tags": ["form-2", "acuity-none", "falls", "calcaneal-fracture"],
+    "stem": "A person who lands feet first after a fall from height sustains bilateral calcaneal fractures. Axial force is transmitted up through the lower extremities.",
+    "lead": "Fractures in which other region are most classically associated with this injury pattern?",
+    "choices": [
+      {"id": "A", "text": "Cervical spine"},
+      {"id": "B", "text": "Distal radius"},
+      {"id": "C", "text": "Pelvic ring"},
+      {"id": "D", "text": "Thoracolumbar spine"},
+      {"id": "E", "text": "Tibial plateau"}
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Axial loading in feet-first falls causes calcaneal fractures and is classically linked to compression or burst fractures of the thoracolumbar spine.",
+      "correct": "In a feet-first landing, force travels from the heels up through the legs and pelvis into the spine. The calcaneus fails first, and the thoracolumbar junction, where the stiff thoracic spine meets the mobile lumbar spine, is the next common site of failure. About one in ten patients with calcaneal fractures has an associated spinal fracture, and fractures of the other calcaneus are also common.\n\nAny patient with a calcaneal fracture from a fall should be examined for spine tenderness and imaged when indicated. Back pain may be masked by the painful heel injuries.",
+      "distractors": {
+        "A": "Cervical spine injury occurs with head-first landings and diving, not typically with feet-first axial loading.",
+        "B": "Wrist fractures happen when a falling person lands on outstretched hands. They are not the classic association with calcaneal fractures.",
+        "C": "Pelvic fractures can occur in high falls, but the classic paired injury with calcaneal fractures is the thoracolumbar spine.",
+        "E": "Tibial plateau fractures occur with axial and varus or valgus knee loading, but they are not the classic companion of calcaneal fractures."
+      },
+      "pearl": "Heels broken in a fall: check the back.",
+      "highYield": [
+        "Feet-first falls: calcaneal fractures plus thoracolumbar compression or burst fractures",
+        "About 10% of calcaneal fractures have an associated spinal fracture",
+        "Look for a contralateral calcaneal fracture",
+        "Distracting heel pain can mask back pain",
+        "Fall height, landing surface and body part striking first predict the injury pattern"
+      ],
+      "mnemonic": {"type": "phrase", "source": "original", "text": "Heels to the spine", "meaning": "The axial force that shatters the heels in a feet-first fall keeps traveling upward to the thoracolumbar junction, so a broken heel should prompt a spine exam and imaging."}
+    },
+    "refs": ["Review: injury patterns in falls from height"],
+    "status": "draft-ai"
+  }
+]
