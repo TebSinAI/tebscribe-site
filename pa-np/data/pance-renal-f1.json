@@ -1,0 +1,938 @@
+[
+  {
+    "id": "pa-renal-f1-001",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "diagnostics",
+    "topic": "Urine indices in prerenal acute kidney injury",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "geriatric",
+      "acute-kidney-injury"
+    ],
+    "stem": "A 78-year-old woman has had 3 days of vomiting and watery diarrhea with poor oral intake. Her mucous membranes are dry. Blood pressure is 98/60 mm Hg supine and falls to 84/52 mm Hg on standing. BUN is 48 mg/dL and creatinine 2.1 mg/dL (baseline 0.9 mg/dL). She takes no diuretics.",
+    "lead": "Which of the following urine findings would most support a prerenal cause of her kidney injury?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Fractional excretion of sodium of 3%"
+      },
+      {
+        "id": "B",
+        "text": "Muddy brown granular casts"
+      },
+      {
+        "id": "C",
+        "text": "Urine osmolality of 290 mOsm/kg"
+      },
+      {
+        "id": "D",
+        "text": "Urine sodium of 10 mEq/L"
+      },
+      {
+        "id": "E",
+        "text": "White blood cell casts"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "In prerenal AKI the intact tubules conserve sodium and water: FENa below 1%, urine sodium below 20 mEq/L, concentrated urine and a BUN to creatinine ratio above 20.",
+      "correct": "Volume depletion lowers renal perfusion, and the kidney responds by activating the renin-angiotensin-aldosterone system and releasing ADH. Because the tubules are still healthy, they reabsorb sodium and water avidly. Urine sodium is therefore low (usually below 20 mEq/L), the fractional excretion of sodium, (urine Na x plasma Cr) / (plasma Na x urine Cr) x 100, is below 1%, the urine is concentrated (osmolality above 500 mOsm/kg) and the sediment is bland or shows hyaline casts. Increased proximal urea reabsorption raises the BUN to creatinine ratio above 20, as here (about 23).\n\nIn acute tubular necrosis, damaged tubules lose sodium and concentrating ability (FENa above 2%, osmolality near 300 mOsm/kg, muddy brown casts). Diuretics raise FENa even in prerenal states; the fractional excretion of urea (below 35%) is more reliable in patients taking them. Treatment here is isotonic fluid replacement.",
+      "distractors": {
+        "A": "A FENa above 2% means the tubules are wasting sodium, typical of acute tubular necrosis. Prerenal azotemia produces a FENa below 1%.",
+        "B": "Muddy brown granular casts are shed tubular cells and indicate acute tubular necrosis, an intrinsic injury.",
+        "C": "An osmolality close to plasma (isosthenuria) means the tubules cannot concentrate urine, which suggests tubular injury. Prerenal states usually produce urine osmolality above 500 mOsm/kg.",
+        "E": "White cell casts point to interstitial inflammation, as in acute interstitial nephritis or pyelonephritis."
+      },
+      "pearl": "Prerenal kidneys still work: FENa under 1%, concentrated urine, bland sediment.",
+      "highYield": [
+        "Prerenal: FENa below 1%, urine Na below 20 mEq/L, urine osmolality above 500, BUN:Cr above 20",
+        "ATN: FENa above 2%, urine osmolality about 300, muddy brown granular casts",
+        "Use fractional excretion of urea (below 35% suggests prerenal) when the patient takes diuretics",
+        "Contrast nephropathy and myoglobinuria can produce a low FENa despite intrinsic injury",
+        "Prerenal AKI should improve within 24 to 72 hours of restoring perfusion"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Under one, still holding on",
+        "meaning": "A FENa under 1% means the tubules are healthy enough to hold on to sodium, so the problem lies before the kidney (prerenal)."
+      }
+    },
+    "refs": [
+      "Review: urine studies in the differential diagnosis of acute kidney injury"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-002",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "clinical-intervention",
+    "topic": "Postoperative urinary retention causing postrenal AKI",
+    "difficulty": 1,
+    "tags": [
+      "form-1",
+      "geriatric",
+      "surgery",
+      "acute-kidney-injury"
+    ],
+    "stem": "A 72-year-old man with benign prostatic hyperplasia is on postoperative day 1 after open repair of a right inguinal hernia under spinal anesthesia. He has not voided for 10 hours and reports lower abdominal discomfort. There is a tender, dull suprapubic mass. Bedside bladder ultrasound shows 950 mL of urine. Creatinine has risen from 1.0 to 1.6 mg/dL.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "CT of the abdomen with IV contrast"
+      },
+      {
+        "id": "B",
+        "text": "IV furosemide 40 mg"
+      },
+      {
+        "id": "C",
+        "text": "Normal saline bolus of 2 L"
+      },
+      {
+        "id": "D",
+        "text": "Tamsulosin and reassess in 24 hours"
+      },
+      {
+        "id": "E",
+        "text": "Urethral catheter placement"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Acute urinary retention with rising creatinine is postrenal AKI; decompress the bladder with a urethral catheter.",
+      "correct": "Spinal anesthesia, opioids, pain and an enlarged prostate all predispose to postoperative urinary retention, particularly after hernia and anorectal surgery in older men. Bladder outlet obstruction raises pressure back through both ureters, lowering glomerular filtration. Because both kidneys are affected, creatinine rises; unilateral obstruction rarely raises creatinine unless the patient has a single functioning kidney or preexisting CKD.\n\nThe treatment is immediate bladder drainage with a urethral catheter (suprapubic if urethral placement fails). Function usually recovers quickly if obstruction is brief. Watch for postobstructive diuresis, which can cause volume depletion and electrolyte losses, and replace fluids as needed. An alpha-blocker such as tamsulosin before a trial without catheter improves the chance of successful voiding.",
+      "distractors": {
+        "A": "Imaging is unnecessary because the bedside scan already shows the cause, and IV contrast adds risk to an injured kidney.",
+        "B": "A diuretic will not empty an obstructed bladder and may worsen discomfort and volume status.",
+        "C": "Fluids add volume to a distended, obstructed bladder without relieving the obstruction.",
+        "D": "An alpha-blocker may help a later voiding trial, but a 950-mL retention with rising creatinine needs immediate drainage."
+      },
+      "pearl": "Big bladder, rising creatinine: put in a catheter first.",
+      "highYield": [
+        "Postrenal AKI requires bilateral obstruction or obstruction of a single functioning kidney",
+        "Bladder outlet obstruction is the most common postrenal cause in older men (BPH)",
+        "Bedside bladder ultrasound or postvoid residual confirms retention",
+        "Monitor for postobstructive diuresis after decompression",
+        "Renal ultrasound shows hydronephrosis when obstruction is above the bladder"
+      ]
+    },
+    "refs": [
+      "Review: postoperative urinary retention and obstructive uropathy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-003",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "diagnosis",
+    "topic": "Drug-induced acute interstitial nephritis",
+    "difficulty": 3,
+    "tags": [
+      "form-1",
+      "acute-kidney-injury",
+      "interstitial-nephritis"
+    ],
+    "stem": "A 46-year-old man is evaluated for a rash and fever 12 days after starting cephalexin for cellulitis of the leg; the cellulitis has resolved. Temperature is 38.1 C (100.6 F). He has a diffuse maculopapular rash and no flank tenderness. Creatinine is 2.4 mg/dL (0.9 mg/dL two weeks ago). Urinalysis shows white blood cells, white blood cell casts, 1+ protein and no bacteria; urine culture is negative. Peripheral eosinophil count is elevated.",
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Acute interstitial nephritis"
+      },
+      {
+        "id": "B",
+        "text": "Acute pyelonephritis"
+      },
+      {
+        "id": "C",
+        "text": "Acute tubular necrosis"
+      },
+      {
+        "id": "D",
+        "text": "Postinfectious glomerulonephritis"
+      },
+      {
+        "id": "E",
+        "text": "Prerenal azotemia"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "AKI with fever, rash, eosinophilia and sterile pyuria with white cell casts after a new drug indicates acute interstitial nephritis; stop the drug.",
+      "correct": "Acute interstitial nephritis is an immune-mediated, T-cell hypersensitivity reaction in the renal interstitium. Drugs cause most cases, especially beta-lactam antibiotics, sulfonamides, NSAIDs, proton pump inhibitors and rifampin; infections and autoimmune diseases cause others. With antibiotics, onset is typically 7 to 14 days after starting the drug. The classic triad of fever, rash and eosinophilia appears in only a minority, so its absence does not exclude the diagnosis, and NSAID- or PPI-associated cases are often silent.\n\nUrinalysis shows sterile pyuria, white cell casts and mild proteinuria. Urine eosinophils are neither sensitive nor specific. Kidney biopsy confirms the diagnosis when it is uncertain. Treatment is stopping the offending drug; glucocorticoids are often given if kidney function does not improve within several days.",
+      "distractors": {
+        "B": "Pyelonephritis also causes white cell casts, but it presents with flank pain, bacteriuria and a positive urine culture. A rash and eosinophilia after a new drug point elsewhere.",
+        "C": "ATN follows ischemia or nephrotoxins and produces muddy brown granular casts, not white cell casts with rash and eosinophilia.",
+        "D": "Postinfectious GN produces a nephritic picture with hematuria, red cell casts, edema and hypertension after a streptococcal infection.",
+        "E": "Prerenal azotemia produces a bland sediment. Pyuria and white cell casts indicate intrinsic kidney inflammation."
+      },
+      "pearl": "New drug, then fever, rash, eosinophilia and white cell casts: interstitial nephritis.",
+      "highYield": [
+        "Common causes: beta-lactams, sulfonamides, NSAIDs, PPIs, rifampin",
+        "Classic triad of fever, rash and eosinophilia is present in a minority",
+        "Sterile pyuria and white cell casts are typical; urine eosinophils are unreliable",
+        "Treatment: stop the drug; consider glucocorticoids if no prompt improvement",
+        "Kidney biopsy is the definitive test"
+      ]
+    },
+    "refs": [
+      "Review: causes and management of acute interstitial nephritis"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-004",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "pharmacology",
+    "topic": "Emergency treatment of hyperkalemia with ECG changes",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "hyperkalemia",
+      "electrolytes"
+    ],
+    "stem": "A 63-year-old man with stage 4 chronic kidney disease who takes lisinopril reports generalized weakness. Serum potassium is 7.1 mEq/L, confirmed on a nonhemolyzed repeat sample. ECG shows tall, peaked T waves and a QRS duration of 140 ms. Blood pressure is 138/82 mm Hg.",
+    "lead": "Which of the following is the most appropriate initial medication?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Calcium gluconate IV"
+      },
+      {
+        "id": "B",
+        "text": "Furosemide IV"
+      },
+      {
+        "id": "C",
+        "text": "Patiromer orally"
+      },
+      {
+        "id": "D",
+        "text": "Regular insulin IV with dextrose"
+      },
+      {
+        "id": "E",
+        "text": "Sodium bicarbonate IV"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Hyperkalemia with ECG changes is treated first with IV calcium to stabilize the cardiac membrane, then with insulin-glucose and beta-agonists to shift potassium, then removal.",
+      "correct": "Hyperkalemia lowers the resting membrane potential of myocytes, causing peaked T waves, PR prolongation, loss of P waves, QRS widening, a sine-wave pattern and eventually ventricular fibrillation or asystole. IV calcium raises the threshold potential and restores the gap between resting and threshold potential, protecting against arrhythmia within minutes. Calcium gluconate 1 g (10 mL of 10%) over several minutes is given and repeated if ECG changes persist; calcium chloride delivers more calcium but needs central access. Calcium does not lower the potassium level.\n\nNext, shift potassium into cells with regular insulin 10 units IV plus dextrose (unless glucose is high) and nebulized albuterol. Then remove potassium from the body with a binder (sodium zirconium cyclosilicate or patiromer), loop diuretics if the kidneys respond, or hemodialysis for refractory cases or kidney failure.",
+      "distractors": {
+        "B": "Loop diuretics increase potassium excretion slowly and only when kidney function allows. They do not protect the heart now.",
+        "C": "Patiromer binds potassium in the colon over hours to days. It is useful for chronic control, not for emergent ECG changes.",
+        "D": "Insulin shifts potassium into cells within 15 to 30 minutes and should follow promptly, but it does not stabilize the myocardium. Calcium comes first when the ECG is abnormal.",
+        "E": "Bicarbonate is a weak potassium-shifting agent, mainly helpful with metabolic acidosis. It does not stabilize the cardiac membrane."
+      },
+      "pearl": "Hyperkalemia with ECG changes: calcium first, it protects but does not lower potassium.",
+      "highYield": [
+        "ECG progression: peaked T waves, PR prolongation, loss of P waves, wide QRS, sine wave",
+        "Stabilize: IV calcium gluconate (onset minutes, lasts 30 to 60 minutes)",
+        "Shift: insulin with glucose, nebulized albuterol, bicarbonate if acidotic",
+        "Remove: potassium binders, loop diuretics or dialysis",
+        "Rule out pseudohyperkalemia from hemolysis, marked leukocytosis or thrombocytosis"
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "classic",
+        "text": "CBIG",
+        "meaning": [
+          "Calcium to stabilize the heart",
+          "Beta-agonist (albuterol) to shift potassium",
+          "Insulin to shift potassium",
+          "Glucose given with insulin"
+        ]
+      }
+    },
+    "refs": [
+      "Review: emergency management of hyperkalemia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-005",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "basic-science",
+    "topic": "Winter formula and mixed acid-base disorders",
+    "difficulty": 3,
+    "tags": [
+      "form-1",
+      "acid-base",
+      "metabolic-acidosis"
+    ],
+    "stem": "A 24-year-old woman with type 1 diabetes is admitted with diabetic ketoacidosis. She received IV hydromorphone for abdominal pain and is now drowsy. Arterial blood gas shows pH 7.10, PaCO2 38 mm Hg and HCO3- 10 mEq/L. Serum sodium is 136 mEq/L and chloride 100 mEq/L.",
+    "lead": "Which of the following best describes her acid-base status?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Anion gap metabolic acidosis and metabolic alkalosis"
+      },
+      {
+        "id": "B",
+        "text": "Anion gap metabolic acidosis with appropriate respiratory compensation"
+      },
+      {
+        "id": "C",
+        "text": "Anion gap metabolic acidosis with respiratory acidosis"
+      },
+      {
+        "id": "D",
+        "text": "Anion gap metabolic acidosis with respiratory alkalosis"
+      },
+      {
+        "id": "E",
+        "text": "Normal anion gap metabolic acidosis with respiratory compensation"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "In metabolic acidosis, Winter formula predicts the PaCO2 (1.5 x HCO3- + 8, plus or minus 2); a higher measured PaCO2 means a superimposed respiratory acidosis.",
+      "correct": "Step through the gas. The pH of 7.10 is acidemic and the bicarbonate is low, so the primary process is metabolic acidosis. The anion gap is 136 - (100 + 10) = 26 mEq/L, an elevated gap from ketoacids. Winter formula predicts the expected compensatory PaCO2: 1.5 x 10 + 8 = 23, with a range of 21 to 25 mm Hg. Her measured PaCO2 of 38 mm Hg is much higher, so she is not hyperventilating enough, which is a concomitant respiratory acidosis, here from opioid-induced hypoventilation in a drowsy patient.\n\nFinally, the delta-delta compares the rise in anion gap (26 - 12 = 14) with the fall in bicarbonate (24 - 10 = 14). A ratio near 1 indicates a pure anion gap acidosis without an additional metabolic alkalosis or non-gap acidosis. Recognizing inadequate respiratory compensation matters because it signals impending respiratory failure.",
+      "distractors": {
+        "A": "A coexisting metabolic alkalosis would make the rise in anion gap larger than the fall in bicarbonate. Here both change by 14, so no hidden alkalosis is present.",
+        "B": "Appropriate compensation would lower the PaCO2 to about 23 mm Hg (1.5 x 10 + 8, plus or minus 2). A PaCO2 of 38 is far too high.",
+        "D": "A coexisting respiratory alkalosis would push the PaCO2 below the predicted 21 to 25 mm Hg. Her PaCO2 is above that range.",
+        "E": "The anion gap is 26 (136 - 100 - 10), which is elevated, as expected from ketoacids."
+      },
+      "pearl": "Metabolic acidosis: check Winter formula; a PaCO2 above the predicted range means a second, respiratory acidosis.",
+      "highYield": [
+        "Anion gap = Na - (Cl + HCO3-); normal is about 8 to 12 mEq/L",
+        "Winter formula: expected PaCO2 = 1.5 x HCO3- + 8 (plus or minus 2)",
+        "PaCO2 above predicted: concomitant respiratory acidosis; below predicted: respiratory alkalosis",
+        "Delta-delta above 2 suggests added metabolic alkalosis; below 1 suggests added non-gap acidosis",
+        "Anion gap acidosis causes include ketoacidosis, lactic acidosis, uremia and toxic alcohols or salicylates"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "classic",
+        "text": "One and a half times bicarb plus eight",
+        "meaning": "Winter formula: in metabolic acidosis the expected PaCO2 is 1.5 x HCO3- + 8, plus or minus 2. Anything outside that range means a second respiratory disorder."
+      }
+    },
+    "refs": [
+      "Review: stepwise interpretation of arterial blood gases"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-006",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "diagnosis",
+    "topic": "SIADH from an SSRI in an older adult",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "geriatric",
+      "hyponatremia",
+      "electrolytes"
+    ],
+    "stem": "A 74-year-old woman started sertraline for depression 3 weeks ago. Her daughter reports new mild confusion and unsteadiness. She appears euvolemic, with moist mucous membranes, no edema and no orthostatic changes. Serum sodium is 124 mEq/L, glucose 96 mg/dL, serum osmolality 258 mOsm/kg, urine osmolality 420 mOsm/kg and urine sodium 48 mEq/L. TSH and morning cortisol are normal. She takes no diuretics.",
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Adrenal insufficiency"
+      },
+      {
+        "id": "B",
+        "text": "Hypovolemic hyponatremia"
+      },
+      {
+        "id": "C",
+        "text": "Primary polydipsia"
+      },
+      {
+        "id": "D",
+        "text": "Pseudohyponatremia from hyperlipidemia"
+      },
+      {
+        "id": "E",
+        "text": "Syndrome of inappropriate antidiuretic hormone secretion"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Euvolemic hypotonic hyponatremia with inappropriately concentrated urine and urine sodium above 30 mEq/L, normal thyroid and adrenal function and no diuretics, is SIADH; SSRIs are a common cause in older adults.",
+      "correct": "SIADH is diagnosed when hyponatremia is hypotonic (serum osmolality below 275 mOsm/kg), the urine is inappropriately concentrated (above 100 mOsm/kg), urine sodium is above 30 mEq/L on normal salt intake, the patient is clinically euvolemic, and hypothyroidism, adrenal insufficiency and diuretic use have been excluded. Excess ADH causes water retention; mild volume expansion then triggers natriuresis, so edema does not develop.\n\nSSRIs are a common cause, especially in older women within the first weeks of therapy. Other causes include carbamazepine, oxcarbazepine, cyclophosphamide, small cell lung cancer, pneumonia, CNS disorders, pain, nausea and the postoperative state. Treatment is stopping the offending drug and restricting fluid; salt tablets, loop diuretics or vaptans are added if needed, and correction is limited to avoid osmotic demyelination.",
+      "distractors": {
+        "A": "Adrenal insufficiency can mimic SIADH, but her morning cortisol is normal, and primary disease usually adds hypotension and hyperkalemia.",
+        "B": "Volume depletion causes orthostasis, dry mucosa and a low urine sodium (below 20 to 30 mEq/L) when losses are extrarenal. She is euvolemic with a high urine sodium.",
+        "C": "Excess water intake suppresses ADH, so the urine is maximally dilute (below 100 mOsm/kg). Her urine is concentrated.",
+        "D": "Pseudohyponatremia is a laboratory artifact with a normal serum osmolality. Her serum osmolality is low, so the hyponatremia is real."
+      },
+      "pearl": "Euvolemic, low serum osmolality, concentrated urine, high urine sodium: SIADH; look at the medication list.",
+      "highYield": [
+        "SIADH criteria: hypotonic hyponatremia, urine osmolality above 100, urine Na above 30, euvolemia",
+        "Exclude hypothyroidism, adrenal insufficiency and diuretic use before diagnosing SIADH",
+        "Drug causes: SSRIs, carbamazepine and oxcarbazepine, cyclophosphamide, MDMA",
+        "First-line treatment is fluid restriction and stopping the cause",
+        "Serum osmolality separates true (hypotonic) hyponatremia from pseudohyponatremia and hyperglycemia"
+      ]
+    },
+    "refs": [
+      "Review: diagnostic approach to hyponatremia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-007",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "pharmacology",
+    "topic": "SGLT2 inhibitor for diabetic kidney disease",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "chronic-kidney-disease",
+      "diabetic-kidney-disease"
+    ],
+    "stem": "A 58-year-old man with type 2 diabetes and hypertension has an eGFR of 48 mL/min/1.73 m2 and a urine albumin-to-creatinine ratio of 420 mg/g, stable on repeat testing. He takes metformin and the maximum dose of losartan. Blood pressure is 128/78 mm Hg and hemoglobin A1c is 7.4%.",
+    "lead": "Which of the following medications should be added to slow progression of his kidney disease?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Amlodipine"
+      },
+      {
+        "id": "B",
+        "text": "Empagliflozin"
+      },
+      {
+        "id": "C",
+        "text": "Glipizide"
+      },
+      {
+        "id": "D",
+        "text": "Lisinopril"
+      },
+      {
+        "id": "E",
+        "text": "Pioglitazone"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Patients with type 2 diabetes and CKD (eGFR 20 or higher) should take an SGLT2 inhibitor in addition to a maximally tolerated ACE inhibitor or ARB to slow kidney disease progression.",
+      "correct": "SGLT2 inhibitors (empagliflozin, dapagliflozin, canagliflozin) block proximal tubular sodium-glucose reabsorption. The increased sodium delivered to the macula densa restores tubuloglomerular feedback, constricting the afferent arteriole and lowering intraglomerular pressure. In large outcome trials they reduced progression to kidney failure, cardiovascular death and heart failure hospitalization in CKD with or without diabetes. Guidelines recommend one for patients with type 2 diabetes and an eGFR of 20 or higher, regardless of glycemic control, alongside a maximally tolerated ACE inhibitor or ARB.\n\nAn early, modest dip in eGFR after starting is expected and hemodynamic. Counsel about genital mycotic infections, volume depletion and euglycemic ketoacidosis (hold during acute illness or before surgery). A nonsteroidal mineralocorticoid receptor antagonist (finerenone) or a GLP-1 receptor agonist can be added for persistent albuminuria or cardiovascular risk.",
+      "distractors": {
+        "A": "Amlodipine lowers blood pressure but has no specific kidney-protective effect, and his blood pressure is already at goal.",
+        "C": "A sulfonylurea lowers glucose but does not slow CKD progression and adds hypoglycemia risk as kidney function declines.",
+        "D": "Combining an ACE inhibitor with an ARB increases hyperkalemia and acute kidney injury without improving kidney outcomes.",
+        "E": "Pioglitazone improves glycemia but causes fluid retention and has no proven benefit for slowing diabetic kidney disease."
+      },
+      "pearl": "Diabetes plus CKD: ACE inhibitor or ARB plus an SGLT2 inhibitor; never ACE inhibitor plus ARB.",
+      "highYield": [
+        "SGLT2 inhibitors slow CKD progression; start when eGFR is 20 or higher",
+        "Use a maximally tolerated ACE inhibitor or ARB for albuminuric CKD, but not both together",
+        "Expect an early hemodynamic eGFR dip after starting an SGLT2 inhibitor or RAAS blocker",
+        "Adverse effects: genital mycotic infections, volume depletion, euglycemic DKA",
+        "Finerenone further reduces albuminuria and kidney events in type 2 diabetes"
+      ]
+    },
+    "refs": [
+      "Review: pharmacologic kidney protection in diabetic kidney disease"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-008",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "health-maintenance",
+    "topic": "Kidney disease screening in type 2 diabetes",
+    "difficulty": 1,
+    "tags": [
+      "form-1",
+      "chronic-kidney-disease",
+      "screening"
+    ],
+    "stem": "A 50-year-old woman was diagnosed with type 2 diabetes 1 year ago. She takes metformin and her blood pressure is 124/76 mm Hg. She asks how her kidneys will be monitored.",
+    "lead": "Which of the following is the most appropriate screening strategy for diabetic kidney disease?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Renal ultrasonography yearly"
+      },
+      {
+        "id": "B",
+        "text": "Serum cystatin C every 3 months"
+      },
+      {
+        "id": "C",
+        "text": "Twenty-four-hour urine protein every 5 years"
+      },
+      {
+        "id": "D",
+        "text": "Urine albumin-to-creatinine ratio and eGFR yearly"
+      },
+      {
+        "id": "E",
+        "text": "Urine dipstick for protein at each visit"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Screen everyone with type 2 diabetes at diagnosis (and type 1 after 5 years) with a spot urine albumin-to-creatinine ratio and eGFR at least yearly.",
+      "correct": "Diabetes is the leading cause of chronic kidney disease and kidney failure in the US. Early disease is silent, and its first detectable sign is moderately increased albuminuria (UACR 30 to 299 mg/g). Screening with a spot urine albumin-to-creatinine ratio plus serum creatinine with eGFR should start at diagnosis of type 2 diabetes, and 5 years after diagnosis of type 1 diabetes, and be repeated at least annually.\n\nBecause albumin excretion varies with exercise, infection, fever, hyperglycemia and menstruation, an abnormal UACR should be confirmed in two of three specimens over 3 to 6 months. Detecting albuminuria early allows treatment with an ACE inhibitor or ARB, an SGLT2 inhibitor and control of blood pressure and glucose, which slow progression.",
+      "distractors": {
+        "A": "Ultrasound shows kidney size and structure but does not detect early diabetic kidney disease, which is identified by albuminuria and declining filtration.",
+        "B": "Cystatin C can refine eGFR estimates in selected patients, but it is not a routine screening test and does not detect albuminuria.",
+        "C": "Timed collections are cumbersome and error-prone, and a 5-year interval is far too long.",
+        "E": "A dipstick detects only overt proteinuria and misses moderately increased albuminuria, the earliest marker of diabetic kidney disease."
+      },
+      "pearl": "Diabetes: spot UACR plus eGFR every year.",
+      "highYield": [
+        "Start screening at diagnosis of type 2 diabetes and 5 years after diagnosis of type 1",
+        "Moderately increased albuminuria: UACR 30 to 299 mg/g; severely increased: 300 mg/g or more",
+        "Confirm albuminuria in 2 of 3 samples over 3 to 6 months",
+        "CKD is staged by both GFR category and albuminuria category"
+      ]
+    },
+    "refs": [
+      "Review: screening for chronic kidney disease in diabetes"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-009",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "diagnosis",
+    "topic": "Autosomal dominant polycystic kidney disease",
+    "difficulty": 1,
+    "tags": [
+      "form-1",
+      "polycystic-kidney-disease"
+    ],
+    "stem": "A 38-year-old man has hypertension diagnosed 2 years ago and reports intermittent dull flank pain and one episode of visible blood in the urine. His father began dialysis at age 55, and an uncle died of a brain hemorrhage. Blood pressure is 148/94 mm Hg. Both flanks have large, palpable masses. Creatinine is 1.3 mg/dL. Ultrasound shows enlarged kidneys replaced by numerous cysts of varying sizes on both sides, and several hepatic cysts.",
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Autosomal dominant polycystic kidney disease"
+      },
+      {
+        "id": "B",
+        "text": "Autosomal recessive polycystic kidney disease"
+      },
+      {
+        "id": "C",
+        "text": "Medullary sponge kidney"
+      },
+      {
+        "id": "D",
+        "text": "Renal cell carcinoma"
+      },
+      {
+        "id": "E",
+        "text": "Simple renal cysts"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Bilateral enlarged cystic kidneys, hypertension, flank pain, hematuria, hepatic cysts and a family history of kidney failure and brain hemorrhage indicate ADPKD.",
+      "correct": "ADPKD is the most common inherited kidney disease, caused mainly by mutations in PKD1 (more severe) or PKD2. Cysts form throughout both kidneys and enlarge over decades, leading to hypertension (often the first sign, driven by RAAS activation), flank pain, hematuria from cyst rupture, infection, nephrolithiasis and progressive CKD, with many patients reaching kidney failure by their 50s or 60s.\n\nExtrarenal features include hepatic cysts (the most common), intracranial berry aneurysms (screen when there is a family history of aneurysm or hemorrhage), mitral valve prolapse, colonic diverticula and abdominal wall hernias. Management includes blood pressure control with an ACE inhibitor or ARB, high water intake, and tolvaptan for patients at risk of rapid progression.",
+      "distractors": {
+        "B": "The recessive form presents in infancy or childhood, often with enlarged echogenic kidneys and congenital hepatic fibrosis, not in a 38-year-old with an affected parent.",
+        "C": "Medullary sponge kidney involves dilated medullary collecting ducts, causing stones and nephrocalcinosis, not enlarged kidneys full of cysts.",
+        "D": "Renal cell carcinoma usually presents as a solid mass in one kidney. Diffuse bilateral cysts with a family history indicate an inherited cystic disease.",
+        "E": "Simple cysts are common with age but are few, do not enlarge the kidneys and do not cause hypertension or kidney failure in families."
+      },
+      "pearl": "Big cystic kidneys, hypertension and a family history of dialysis and brain bleeds: ADPKD.",
+      "highYield": [
+        "ADPKD is autosomal dominant: PKD1 (chromosome 16, more severe) or PKD2",
+        "Hepatic cysts are the most common extrarenal manifestation",
+        "Screen for intracranial aneurysm when there is a family history of aneurysm or subarachnoid hemorrhage",
+        "Treat hypertension with an ACE inhibitor or ARB",
+        "Tolvaptan, a vasopressin V2 antagonist, slows cyst growth in rapidly progressing disease"
+      ]
+    },
+    "refs": [
+      "Review: clinical features and management of ADPKD"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-010",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "history-exam",
+    "topic": "Abdominal examination in suspected Wilms tumor",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "peds",
+      "wilms-tumor"
+    ],
+    "stem": "A 3-year-old girl is brought in because her mother felt a lump in her belly while bathing her. She is playful and eating normally. Blood pressure is 118/76 mm Hg, which is elevated for her age. On initial gentle palpation there is a smooth, firm, nontender mass in the right flank that does not cross the midline. Urinalysis shows microscopic hematuria. Imaging has not yet been performed.",
+    "lead": "Which of the following is the most appropriate approach to further abdominal examination?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Deep bimanual palpation by each team member"
+      },
+      {
+        "id": "B",
+        "text": "Limit palpation of the mass"
+      },
+      {
+        "id": "C",
+        "text": "Rectal examination to assess pelvic extension"
+      },
+      {
+        "id": "D",
+        "text": "Transillumination of the abdomen with a penlight"
+      },
+      {
+        "id": "E",
+        "text": "Vigorous ballottement to assess mobility"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "A smooth flank mass that does not cross the midline in a well young child suggests Wilms tumor; avoid repeated or forceful palpation, which can rupture the tumor.",
+      "correct": "Wilms tumor (nephroblastoma) is the most common primary kidney cancer of childhood, usually diagnosed between ages 2 and 5. The typical presentation is an asymptomatic, smooth, firm flank mass found by a parent, sometimes with hypertension (from renin secretion), hematuria, abdominal pain or fever. The mass usually does not cross the midline, which helps distinguish it from neuroblastoma, which is often irregular, crosses the midline and makes the child ill.\n\nOnce a Wilms tumor is suspected, palpation should be gentle and limited, because the tumor capsule is friable and rupture spills tumor into the abdomen, upstaging the disease and requiring more intensive treatment. Abdominal ultrasound is the first imaging study, followed by CT or MRI of the abdomen and CT of the chest for staging.",
+      "distractors": {
+        "A": "Repeated vigorous palpation of a suspected Wilms tumor risks rupturing its capsule and spilling tumor cells, which upstages the disease.",
+        "C": "A rectal examination does not help define a flank mass and is not part of the evaluation. Imaging defines extent.",
+        "D": "Transillumination helps distinguish fluid-filled scrotal masses in boys. It provides no useful information about an abdominal mass.",
+        "E": "Forceful manipulation risks tumor rupture and adds little that ultrasound or CT will not show."
+      },
+      "pearl": "Suspected Wilms tumor: palpate gently and once, then image.",
+      "highYield": [
+        "Wilms tumor: smooth flank mass in a well child aged 2 to 5 that usually does not cross the midline",
+        "Neuroblastoma: irregular mass that often crosses the midline in an ill-appearing child, with elevated urine catecholamines",
+        "Associated syndromes: WAGR, Denys-Drash and Beckwith-Wiedemann",
+        "Hypertension and hematuria may accompany Wilms tumor",
+        "First imaging study: abdominal ultrasound"
+      ]
+    },
+    "refs": [
+      "Review: evaluation of an abdominal mass in a young child"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-011",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "diagnostics",
+    "topic": "Imaging for gross hematuria with renal cancer risk",
+    "difficulty": 3,
+    "tags": [
+      "form-1",
+      "renal-cell-carcinoma",
+      "hematuria"
+    ],
+    "stem": "A 58-year-old man who has smoked a pack of cigarettes daily for 35 years reports one episode of painless, visible blood in his urine last week. He has mild, intermittent left flank discomfort. He takes no anticoagulants and has had no recent trauma, vigorous exercise or urinary symptoms. Urinalysis shows many red blood cells with normal morphology, no casts, no protein and no bacteria. Creatinine is normal.",
+    "lead": "Which of the following imaging studies is most appropriate?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Abdominal radiograph (KUB)"
+      },
+      {
+        "id": "B",
+        "text": "CT urography"
+      },
+      {
+        "id": "C",
+        "text": "Intravenous pyelography"
+      },
+      {
+        "id": "D",
+        "text": "Renal scintigraphy"
+      },
+      {
+        "id": "E",
+        "text": "Repeat urinalysis in 6 months"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Gross hematuria in an adult, especially a smoker, requires multiphase CT urography of the upper tract plus cystoscopy to look for renal cell carcinoma and urothelial cancer.",
+      "correct": "Visible hematuria without an obvious benign cause carries a substantial risk of malignancy, and smoking is a major risk factor for both renal cell carcinoma and urothelial (bladder and upper tract) carcinoma. Normal red cell morphology and the absence of casts or protein point to a urologic rather than glomerular source. Evaluation of high-risk hematuria includes multiphase CT urography (unenhanced, nephrographic and excretory phases), which detects renal masses, stones and filling defects in the collecting system and ureters, plus cystoscopy to examine the bladder.\n\nMR urography or retrograde pyelography with noncontrast imaging is used when iodinated contrast is contraindicated. Renal cell carcinoma classically causes hematuria, flank pain and a palpable mass, though the full triad is uncommon and most tumors are now found incidentally on imaging.",
+      "distractors": {
+        "A": "A plain film detects some radiopaque stones but cannot exclude renal masses or urothelial tumors.",
+        "C": "IV pyelography has been replaced by CT urography, which is far more sensitive for renal masses and urothelial lesions.",
+        "D": "Nuclear scans measure split renal function and drainage. They do not characterize masses or the urothelium.",
+        "E": "Visible hematuria in a smoker is a high-risk finding that requires prompt imaging and cystoscopy, not observation."
+      },
+      "pearl": "Gross hematuria in a smoker: CT urography plus cystoscopy.",
+      "highYield": [
+        "Gross hematuria in adults warrants CT urography and cystoscopy",
+        "Smoking is a major risk factor for renal cell carcinoma and bladder cancer",
+        "Dysmorphic red cells, red cell casts or proteinuria suggest a glomerular source",
+        "Renal cell carcinoma can cause paraneoplastic polycythemia, hypercalcemia and hypertension",
+        "Most renal cell carcinomas are clear cell type and are now found incidentally"
+      ]
+    },
+    "refs": [
+      "Review: evaluation of hematuria in adults"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-012",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "clinical-intervention",
+    "topic": "Fluid management in exertional rhabdomyolysis",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "rhabdomyolysis",
+      "acute-kidney-injury"
+    ],
+    "stem": "A 22-year-old military recruit reports severe thigh pain and dark brown urine the day after an intense training exercise in hot weather. He has tender, swollen quadriceps. Creatine kinase is 48,000 U/L, creatinine 1.4 mg/dL, potassium 5.0 mEq/L and calcium 8.4 mg/dL. Urine dipstick is strongly positive for blood, but microscopy shows 0 to 2 red blood cells per high-power field. ECG is normal.",
+    "lead": "Which of the following is the most appropriate management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Emergent hemodialysis"
+      },
+      {
+        "id": "B",
+        "text": "IV furosemide"
+      },
+      {
+        "id": "C",
+        "text": "IV isotonic crystalloid at a high rate"
+      },
+      {
+        "id": "D",
+        "text": "Mannitol infusion"
+      },
+      {
+        "id": "E",
+        "text": "Oral fluids and recheck CK in 1 week"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Rhabdomyolysis is treated with early, aggressive IV isotonic fluids, titrated to a urine output of about 200 to 300 mL/h, to prevent myoglobin-induced kidney injury.",
+      "correct": "Muscle breakdown releases myoglobin, potassium, phosphate and urate. Myoglobin is filtered by the glomerulus and in an acidic, concentrated, low-flow environment it precipitates as casts, injures tubules directly and causes renal vasoconstriction. Early, large-volume isotonic crystalloid (often 1 to 2 L/h initially) expands the circulation and dilutes myoglobin; the rate is then adjusted to maintain a urine output of about 200 to 300 mL/h until CK is falling and the urine clears.\n\nMonitor potassium, calcium, phosphate, creatinine and volume status, and check for compartment syndrome in swollen muscles. Hypocalcemia early on is treated only if symptomatic or if hyperkalemia causes ECG changes, because calcium deposits in damaged muscle and causes rebound hypercalcemia during recovery. Urine alkalinization with bicarbonate has not been proven to add benefit.",
+      "distractors": {
+        "A": "Dialysis is reserved for refractory hyperkalemia, acidosis, volume overload or oliguric kidney failure. None is present.",
+        "B": "Loop diuretics can worsen volume depletion and acidify tubular fluid, promoting myoglobin cast formation. They are used only if volume overload develops.",
+        "D": "Mannitol has not been shown to improve outcomes in rhabdomyolysis and can cause volume depletion and hyperosmolality.",
+        "E": "A CK this high with dark urine and rising creatinine threatens kidney function and needs inpatient IV fluids and monitoring."
+      },
+      "pearl": "Rhabdomyolysis: lots of IV saline early, aim for high urine flow.",
+      "highYield": [
+        "Dipstick positive for blood with few or no red cells suggests myoglobinuria or hemoglobinuria",
+        "CK above about 5 times normal confirms rhabdomyolysis; values over 15,000 U/L raise AKI risk",
+        "Give early aggressive isotonic fluids targeting urine output of 200 to 300 mL/h",
+        "Complications: hyperkalemia, hypocalcemia, hyperphosphatemia, AKI, compartment syndrome, DIC",
+        "Treat early hypocalcemia only when symptomatic or with hyperkalemic ECG changes"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Blood on the stick, none in the cells",
+        "meaning": "A dipstick strongly positive for blood with few red cells on microscopy means the heme pigment is free myoglobin (or hemoglobin), not intact red cells."
+      }
+    },
+    "refs": [
+      "Review: management of rhabdomyolysis"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-013",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "history-exam",
+    "topic": "Physical findings in renovascular hypertension",
+    "difficulty": 2,
+    "tags": [
+      "form-1",
+      "renovascular-disease",
+      "secondary-hypertension"
+    ],
+    "stem": "A 29-year-old woman has new hypertension with readings around 168/104 mm Hg over several visits. She does not smoke, takes no oral contraceptives or stimulants, and has no family history of hypertension. BMI is 22 kg/m2. Serum potassium is 3.6 mEq/L and creatinine is normal. Her clinician suspects a renovascular cause.",
+    "lead": "Which of the following physical examination findings would most support this suspicion?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Bilateral palpable flank masses"
+      },
+      {
+        "id": "B",
+        "text": "Delayed femoral pulses compared with radial pulses"
+      },
+      {
+        "id": "C",
+        "text": "Fine tremor and eyelid lag"
+      },
+      {
+        "id": "D",
+        "text": "Purple abdominal striae"
+      },
+      {
+        "id": "E",
+        "text": "Systolic-diastolic bruit in the epigastrium"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "In a young woman with new, severe hypertension, a continuous (systolic-diastolic) abdominal bruit suggests renal artery stenosis from fibromuscular dysplasia.",
+      "correct": "Renovascular hypertension results from reduced renal perfusion, which activates the renin-angiotensin-aldosterone system. In young women, the usual cause is fibromuscular dysplasia, a nonatherosclerotic arteriopathy that typically affects the middle and distal renal arteries and produces a string-of-beads appearance on angiography. In older adults with vascular risk factors, atherosclerosis at the ostium is the usual cause.\n\nAn abdominal or flank bruit, particularly one with both systolic and diastolic components, is the most specific physical finding of renal artery stenosis, although it is absent in many patients. Other clues include onset of hypertension before 30 or severe hypertension after 55, resistant hypertension, a rise in creatinine of more than 30% after starting an ACE inhibitor or ARB, asymmetric kidney sizes and flash pulmonary edema. Fibromuscular dysplasia responds well to percutaneous angioplasty without stenting.",
+      "distractors": {
+        "A": "Large palpable kidneys suggest polycystic kidney disease, a different cause of secondary hypertension.",
+        "B": "Radiofemoral delay suggests coarctation of the aorta, which causes upper-extremity hypertension.",
+        "C": "These suggest hyperthyroidism, which causes systolic hypertension and tachycardia, not renovascular disease.",
+        "D": "Wide violaceous striae, along with central obesity and proximal weakness, suggest Cushing syndrome."
+      },
+      "pearl": "Young woman, new severe hypertension, abdominal bruit: think fibromuscular dysplasia.",
+      "highYield": [
+        "Fibromuscular dysplasia: young women, mid-to-distal renal artery, string of beads; treat with angioplasty",
+        "Atherosclerotic renal artery stenosis: older smokers, ostial lesion; usually managed medically",
+        "A systolic-diastolic abdominal bruit is the most specific exam finding",
+        "Clues: hypertension onset before 30, resistant hypertension, creatinine rise after ACE inhibitor or ARB",
+        "Fibromuscular dysplasia can also affect carotid and vertebral arteries"
+      ]
+    },
+    "refs": [
+      "Review: clinical clues to secondary hypertension"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-014",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "pharmacology",
+    "topic": "Hypomagnesemia causing refractory hypokalemia",
+    "difficulty": 3,
+    "tags": [
+      "form-1",
+      "hypokalemia",
+      "electrolytes"
+    ],
+    "stem": "A 60-year-old woman who has taken omeprazole for several years and furosemide for leg edema is admitted with weakness and palpitations. Serum potassium is 2.9 mEq/L. After 3 days of oral potassium chloride 40 mEq twice daily, potassium is 3.0 mEq/L. Serum magnesium is 1.1 mg/dL. ECG shows prominent U waves and a QTc of 490 ms.",
+    "lead": "Which of the following is the most appropriate next step in treatment?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Calcium gluconate IV"
+      },
+      {
+        "id": "B",
+        "text": "Hydrochlorothiazide"
+      },
+      {
+        "id": "C",
+        "text": "Increase oral potassium chloride"
+      },
+      {
+        "id": "D",
+        "text": "Magnesium sulfate IV"
+      },
+      {
+        "id": "E",
+        "text": "Sodium bicarbonate orally"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Hypokalemia that does not respond to potassium replacement often reflects hypomagnesemia; replace magnesium first.",
+      "correct": "Magnesium normally inhibits potassium secretion through ROMK channels in the thick ascending limb and collecting duct. When magnesium is depleted, this brake is released and potassium leaks into the urine, so oral or IV potassium is largely wasted. Hypomagnesemia also causes hypocalcemia by impairing PTH secretion and action, and it prolongs the QT interval, increasing the risk of torsades de pointes.\n\nLong-term proton pump inhibitor use reduces intestinal magnesium absorption, and loop and thiazide diuretics increase renal magnesium losses; alcohol use, diarrhea and malnutrition are other causes. With symptomatic deficiency and ECG changes, give IV magnesium sulfate, continue potassium replacement, and reassess the need for the PPI.",
+      "distractors": {
+        "A": "IV calcium protects the heart in hyperkalemia. It does not correct hypokalemia or magnesium depletion.",
+        "B": "A thiazide increases urinary potassium and magnesium losses and would worsen both deficits.",
+        "C": "More potassium will continue to be lost in the urine until magnesium is replaced, because magnesium deficiency drives renal potassium wasting.",
+        "E": "Alkali shifts potassium into cells and lowers the serum level further. It has no role here."
+      },
+      "pearl": "Potassium will not stay up until magnesium is replaced.",
+      "highYield": [
+        "Hypomagnesemia causes renal potassium wasting through disinhibited ROMK channels",
+        "It also causes hypocalcemia by impairing PTH release and action",
+        "Causes: PPIs, loop and thiazide diuretics, alcohol, diarrhea, aminoglycosides, cisplatin",
+        "Hypokalemia ECG: flattened T waves, U waves, QT prolongation",
+        "IV magnesium is first-line for torsades de pointes"
+      ],
+      "mnemonic": {
+        "type": "image",
+        "source": "original",
+        "text": "Magnesium is the drain plug",
+        "meaning": "Picture magnesium as the plug in a sink of potassium: without it, potassium pours out through the kidney no matter how much you add."
+      }
+    },
+    "refs": [
+      "Review: approach to refractory hypokalemia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-renal-f1-015",
+    "step": "pance",
+    "system": "renal",
+    "discipline": "health-maintenance",
+    "topic": "Oral rehydration for mild dehydration in a toddler",
+    "difficulty": 1,
+    "tags": [
+      "form-1",
+      "peds",
+      "dehydration",
+      "fluids"
+    ],
+    "stem": "A 2-year-old boy has had vomiting and watery, nonbloody diarrhea for 1 day; his sister had the same illness last week. He has vomited twice today but keeps down small sips. He is alert and playful. Mucous membranes are slightly dry, tears are present, capillary refill is less than 2 seconds and heart rate is normal. His weight is 4% below that at a visit last week.",
+    "lead": "Which of the following instructions to the parents is most appropriate?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Give diluted apple juice or a sports drink"
+      },
+      {
+        "id": "B",
+        "text": "Give loperamide after each loose stool"
+      },
+      {
+        "id": "C",
+        "text": "Give oral rehydration solution in small, frequent amounts"
+      },
+      {
+        "id": "D",
+        "text": "Restrict to clear liquids and avoid food for 48 hours"
+      },
+      {
+        "id": "E",
+        "text": "Withhold all fluids for 4 hours after vomiting"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Mild to moderate dehydration from gastroenteritis in children is treated with oral rehydration solution in small, frequent volumes, with early return to a normal diet.",
+      "correct": "This child has mild dehydration (less than about 5% weight loss, normal capillary refill and heart rate). Oral rehydration therapy is as effective as IV fluids for mild to moderate dehydration and is the treatment of choice. Oral rehydration solutions contain glucose and sodium in a balanced ratio that uses intestinal sodium-glucose cotransport, which remains intact during infectious diarrhea, to pull water across the gut.\n\nParents should give about 5 mL every 1 to 2 minutes by spoon or syringe and increase gradually as tolerated, aiming for about 50 mL/kg over 4 hours for mild dehydration plus replacement of ongoing losses. A single dose of ondansetron can reduce vomiting and improve the success of oral rehydration. Breastfeeding and a normal diet should continue. Return precautions include lethargy, inability to keep fluids down, decreased urine output and bloody stools.",
+      "distractors": {
+        "A": "Juices and sports drinks have too much sugar and too little sodium for rehydration and can worsen osmotic diarrhea. Diluted juice is acceptable only for children who are not dehydrated.",
+        "B": "Antimotility drugs are not recommended for young children with acute gastroenteritis because of adverse effects such as ileus and CNS depression.",
+        "D": "Prolonged fasting and restrictive diets slow intestinal recovery. An age-appropriate diet should resume as soon as rehydration is under way.",
+        "E": "Withholding fluids worsens dehydration. Small, frequent volumes are usually tolerated even when a child is vomiting."
+      },
+      "pearl": "Mild dehydration: oral rehydration solution, a spoonful at a time, and keep feeding.",
+      "highYield": [
+        "Oral rehydration is first-line for mild to moderate dehydration in children",
+        "ORS works through sodium-glucose cotransport in the small intestine",
+        "Small frequent volumes (5 mL every 1 to 2 minutes) are tolerated despite vomiting",
+        "Ondansetron may be given once to facilitate oral rehydration",
+        "Resume an age-appropriate diet early; avoid juices, sodas and sports drinks for rehydration"
+      ]
+    },
+    "refs": [
+      "Review: management of acute gastroenteritis and dehydration in children"
+    ],
+    "status": "draft-ai"
+  }
+]

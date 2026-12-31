@@ -402,7 +402,7 @@
     function drawIntro(step) {
       var b0 = x.blocks[0], n = ses.qids.length, nb = x.blocks.length, h, kids;
       setState("intro"); introStep = step;
-      var facts = plural(n, "question") + " in " + (nb === 1 ? "one session of " + spoken(b0.limitMs) : nb + " sessions (" + x.blocks.map(function (b) { return spoken(b.limitMs); }).join(" and ") + ")") + "." +
+      var facts = plural(n, "question") + " in " + (nb === 1 ? "one session of " + spoken(b0.limitMs) : nb + " sessions" + (x.blocks.every(function (b) { return b.limitMs === b0.limitMs; }) ? " of " + spoken(b0.limitMs) + " each" : " (" + x.blocks.map(function (b) { return spoken(b.limitMs); }).join(" and ") + ")")) + "." +
         (nb > 1 ? " When a session ends you cannot go back to it. Between sessions you may take optional breaks, up to " + spoken(x.breakTotalMs) + " in total." : "");
       if (step === 0) {
         h = introHead("Welcome");

@@ -1,0 +1,998 @@
+[
+  {
+    "id": "pa-cardb-f2-001",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "diagnosis",
+    "topic": "ECG recognition of atrial flutter",
+    "difficulty": 1,
+    "tags": [
+      "form-2",
+      "atrial-flutter",
+      "arrhythmia"
+    ],
+    "stem": "A 61-year-old man with COPD presents with 2 days of palpitations and mild dyspnea. Blood pressure is 128/80 mm Hg and pulse is 150/min and regular. ECG shows a regular narrow-complex tachycardia at 150/min. In leads II, III and aVF there is a continuous sawtooth baseline at an atrial rate of about 300/min, with two atrial waves for every QRS complex and no isoelectric segment between them.",
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Atrial fibrillation"
+      },
+      {
+        "id": "B",
+        "text": "Atrial flutter"
+      },
+      {
+        "id": "C",
+        "text": "Atrioventricular nodal reentrant tachycardia"
+      },
+      {
+        "id": "D",
+        "text": "Multifocal atrial tachycardia"
+      },
+      {
+        "id": "E",
+        "text": "Sinus tachycardia"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Atrial flutter shows sawtooth flutter waves at about 300/min in the inferior leads, commonly with 2:1 conduction producing a regular ventricular rate near 150/min.",
+      "correct": "Typical atrial flutter is a macroreentrant circuit in the right atrium around the tricuspid annulus. The atria depolarize at about 250 to 350/min, producing negative sawtooth flutter waves best seen in the inferior leads (II, III, aVF) and V1. The AV node usually conducts every second wave (2:1 block), so the classic presentation is a regular narrow-complex tachycardia at almost exactly 150/min. Any regular narrow-complex tachycardia at 150/min should prompt a search for flutter waves; vagal maneuvers or adenosine slow AV conduction and unmask them.\n\nManagement parallels atrial fibrillation: rate control (often harder to achieve than in AF), anticoagulation based on CHA2DS2-VASc, and rhythm control. Synchronized cardioversion works at low energy, and catheter ablation of the cavotricuspid isthmus is highly effective and often first-line for recurrent typical flutter.",
+      "distractors": {
+        "A": "Atrial fibrillation produces an irregularly irregular ventricular rhythm with chaotic fibrillatory waves, not organized sawtooth waves with a fixed ratio.",
+        "C": "AVNRT is a regular narrow-complex tachycardia, but P waves are hidden in or just after the QRS. It does not produce continuous sawtooth atrial activity.",
+        "D": "MAT, common in COPD, is irregular, with at least three distinct P-wave morphologies and varying PR intervals.",
+        "E": "Sinus tachycardia has one upright P wave in lead II before each QRS with an isoelectric baseline, and rarely holds fixed at exactly 150/min at rest."
+      },
+      "pearl": "Regular narrow tachycardia locked at 150/min: look for flutter waves.",
+      "highYield": [
+        "Atrial rate about 300/min with sawtooth waves in II, III, aVF; 2:1 block gives a ventricular rate near 150",
+        "Anticoagulation decisions use the same CHA2DS2-VASc approach as atrial fibrillation",
+        "Cavotricuspid isthmus ablation cures most typical flutter",
+        "Adenosine or vagal maneuvers can unmask flutter waves but do not terminate flutter",
+        "Multifocal atrial tachycardia: three or more P-wave morphologies, irregular, associated with COPD"
+      ]
+    },
+    "refs": [
+      "Review: differential diagnosis of regular narrow-complex tachycardia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-002",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "pharmacology",
+    "topic": "Atrial fibrillation with Wolff-Parkinson-White pre-excitation",
+    "difficulty": 3,
+    "tags": [
+      "form-2",
+      "wpw",
+      "atrial-fibrillation",
+      "arrhythmia"
+    ],
+    "stem": "A 24-year-old man presents with 1 hour of rapid palpitations. A prior ECG in his record showed a short PR interval and a slurred upstroke of the QRS complex. Blood pressure is 118/74 mm Hg, pulse is about 230/min, and he is alert with no chest pain. ECG shows a very rapid, irregularly irregular tachycardia with wide QRS complexes that vary in width and shape from beat to beat.",
+    "lead": "Which of the following is the most appropriate pharmacotherapy?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Adenosine IV"
+      },
+      {
+        "id": "B",
+        "text": "Digoxin IV"
+      },
+      {
+        "id": "C",
+        "text": "Diltiazem IV"
+      },
+      {
+        "id": "D",
+        "text": "Metoprolol IV"
+      },
+      {
+        "id": "E",
+        "text": "Procainamide IV"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Stable atrial fibrillation with pre-excitation (WPW) is treated with procainamide or ibutilide, or electrical cardioversion; AV nodal blockers are contraindicated.",
+      "correct": "A baseline ECG with a short PR interval and a delta wave indicates a Wolff-Parkinson-White accessory pathway. A very fast (often above 200/min), irregularly irregular rhythm with wide QRS complexes of changing shape is atrial fibrillation conducting down that pathway, with variable degrees of fusion between pathway and AV node conduction.\n\nThe accessory pathway lacks the rate-limiting properties of the AV node. Drugs that block the AV node (adenosine, beta-blockers, nondihydropyridine calcium channel blockers, digoxin, and IV amiodarone by current guidance) can shift more impulses down the pathway and precipitate ventricular fibrillation. In a stable patient, give a drug that slows conduction through the accessory pathway: procainamide or ibutilide. If the patient is unstable, perform synchronized cardioversion. Definitive therapy is catheter ablation of the accessory pathway.",
+      "distractors": {
+        "A": "Blocking the AV node with adenosine leaves the accessory pathway as the only route to the ventricles, which can accelerate the ventricular rate and cause ventricular fibrillation.",
+        "B": "Digoxin slows AV nodal conduction and can shorten the refractory period of the accessory pathway, increasing the risk of ventricular fibrillation.",
+        "C": "Nondihydropyridine calcium channel blockers block the AV node and favor conduction down the accessory pathway, which can be fatal in pre-excited atrial fibrillation.",
+        "D": "Beta-blockers also block the AV node preferentially and are avoided in pre-excited atrial fibrillation."
+      },
+      "pearl": "Fast, irregular and wide with changing QRS shapes: think pre-excited AF; give procainamide, never AV nodal blockers.",
+      "highYield": [
+        "WPW baseline ECG: short PR (under 120 ms), delta wave, wide QRS",
+        "Pre-excited AF: irregular, very rapid, wide QRS that varies in morphology",
+        "Avoid adenosine, beta-blockers, calcium channel blockers, digoxin and IV amiodarone",
+        "Stable: procainamide or ibutilide; unstable: synchronized cardioversion",
+        "Definitive treatment: catheter ablation of the accessory pathway"
+      ],
+      "mnemonic": {
+        "type": "acronym",
+        "source": "original",
+        "text": "ABCD",
+        "meaning": [
+          "Adenosine",
+          "Beta-blockers",
+          "Calcium channel blockers",
+          "Digoxin"
+        ],
+        "note": "The four AV nodal blockers to avoid in pre-excited atrial fibrillation."
+      }
+    },
+    "refs": [
+      "Review: management of atrial fibrillation with an accessory pathway"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-003",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "pharmacology",
+    "topic": "Stroke prevention in nonvalvular atrial fibrillation",
+    "difficulty": 2,
+    "tags": [
+      "form-2",
+      "atrial-fibrillation",
+      "anticoagulation",
+      "geriatric"
+    ],
+    "stem": "A 72-year-old woman was found to have atrial fibrillation on an ECG at a routine visit. She is asymptomatic, and her resting rate is 78/min on metoprolol. She has hypertension and no history of stroke, heart failure, diabetes, vascular disease or bleeding. Echocardiogram shows a normal ejection fraction, no mitral stenosis and no prosthetic valve. Creatinine clearance is 68 mL/min. Her CHA2DS2-VASc score is 3.",
+    "lead": "Which of the following is the most appropriate therapy for stroke prevention?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Apixaban"
+      },
+      {
+        "id": "B",
+        "text": "Aspirin alone"
+      },
+      {
+        "id": "C",
+        "text": "Aspirin plus clopidogrel"
+      },
+      {
+        "id": "D",
+        "text": "No antithrombotic therapy"
+      },
+      {
+        "id": "E",
+        "text": "Warfarin with a target INR of 2.0 to 3.0"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "In nonvalvular atrial fibrillation with an elevated CHA2DS2-VASc score, a direct oral anticoagulant such as apixaban is preferred over warfarin for stroke prevention.",
+      "correct": "Her CHA2DS2-VASc score is 3: 1 point each for age 65 to 74, female sex and hypertension. Oral anticoagulation is recommended for a score of 2 or more in men and 3 or more in women, and is reasonable at a score of 1 in men or 2 in women.\n\nDirect oral anticoagulants (apixaban, rivaroxaban, edoxaban, dabigatran) are preferred over warfarin for nonvalvular atrial fibrillation because they reduce stroke and systemic embolism at least as well, cause less intracranial hemorrhage, and need no INR monitoring. Warfarin remains the drug of choice with a mechanical valve or moderate to severe rheumatic mitral stenosis, settings in which DOACs are ineffective or harmful. DOAC doses are adjusted for renal function, age and weight according to each drug's criteria. Bleeding risk (for example the HAS-BLED score) identifies modifiable factors but is not a reason to withhold anticoagulation by itself.",
+      "distractors": {
+        "B": "Aspirin provides little stroke protection in atrial fibrillation and carries a bleeding risk similar to that of oral anticoagulants. It is not recommended for stroke prevention in AF.",
+        "C": "Dual antiplatelet therapy is less effective than oral anticoagulation for stroke prevention in AF with similar major bleeding. It is not an acceptable substitute when anticoagulation is possible.",
+        "D": "With a CHA2DS2-VASc score of 3, her annual stroke risk is high enough that anticoagulation clearly outweighs bleeding risk.",
+        "E": "Warfarin is effective but is second choice in nonvalvular AF. It is preferred only with a mechanical heart valve or moderate to severe mitral stenosis."
+      },
+      "pearl": "Nonvalvular AF with a qualifying CHA2DS2-VASc score: choose a DOAC over warfarin; aspirin is not stroke prevention.",
+      "highYield": [
+        "CHA2DS2-VASc: CHF 1, HTN 1, age 75+ 2, diabetes 1, stroke/TIA 2, vascular disease 1, age 65-74 1, female sex 1",
+        "Anticoagulate at a score of 2 or more in men or 3 or more in women",
+        "DOACs preferred over warfarin unless mechanical valve or moderate to severe mitral stenosis",
+        "Aspirin is not recommended for stroke prevention in AF",
+        "Stroke risk is the same in paroxysmal and persistent AF and in flutter"
+      ]
+    },
+    "refs": [
+      "Review: CHA2DS2-VASc scoring and anticoagulant choice in atrial fibrillation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-004",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "diagnostics",
+    "topic": "Initial evaluation of suspected dilated cardiomyopathy",
+    "difficulty": 2,
+    "tags": [
+      "form-2",
+      "cardiomyopathy"
+    ],
+    "stem": "A 49-year-old man reports 2 months of worsening exertional dyspnea, orthopnea and ankle swelling. He drinks about 10 beers daily and has done so for many years. Blood pressure is 112/74 mm Hg and pulse is 98/min. Jugular venous pressure is elevated, there are bibasilar crackles, an S3 gallop, a laterally displaced apical impulse and a soft holosystolic murmur at the apex. ECG shows sinus tachycardia and nonspecific ST-T changes. Chest radiograph shows cardiomegaly.",
+    "lead": "Which of the following is the most appropriate study to establish the diagnosis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Cardiac MRI"
+      },
+      {
+        "id": "B",
+        "text": "Coronary angiography"
+      },
+      {
+        "id": "C",
+        "text": "Endomyocardial biopsy"
+      },
+      {
+        "id": "D",
+        "text": "Exercise treadmill ECG"
+      },
+      {
+        "id": "E",
+        "text": "Transthoracic echocardiography"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Transthoracic echocardiography is the initial study for suspected cardiomyopathy: it shows chamber dilation, reduced ejection fraction and valve function.",
+      "correct": "Symptoms and signs of heart failure (orthopnea, edema, elevated JVP, crackles, S3), a displaced apical impulse, functional mitral regurgitation and cardiomegaly in a man with heavy long-term alcohol use suggest dilated cardiomyopathy, possibly alcoholic.\n\nTransthoracic echocardiography is the key initial test. In dilated cardiomyopathy it shows a dilated left ventricle (often all four chambers) with globally reduced systolic function, typically an ejection fraction of 40% or less, and secondary mitral regurgitation from annular dilation. Echo also distinguishes hypertrophic and restrictive patterns, valvular disease and pericardial disease. A natriuretic peptide level supports the diagnosis of heart failure but does not define structure. After echo, causes are sought: ischemia, alcohol, viral myocarditis, peripartum, thyroid disease, cardiotoxic drugs such as anthracyclines, and familial forms. Alcoholic cardiomyopathy can improve substantially with complete abstinence plus guideline-directed therapy for reduced EF.",
+      "distractors": {
+        "A": "Cardiac MRI is valuable for tissue characterization (myocarditis, infiltrative disease, scar) after the initial assessment. It is not the first test.",
+        "B": "Ischemic cardiomyopathy should be excluded once a reduced ejection fraction is found, often with angiography or noninvasive testing, but this follows echocardiography.",
+        "C": "Biopsy is reserved for selected cases such as suspected giant cell myocarditis or infiltrative disease not diagnosed by imaging.",
+        "D": "Exercise testing is unsafe and uninformative in decompensated heart failure and does not assess chamber size or ejection fraction."
+      },
+      "pearl": "Suspected cardiomyopathy: echocardiogram first to define the type and the ejection fraction.",
+      "highYield": [
+        "Dilated cardiomyopathy: dilated ventricle with systolic dysfunction (EF 40% or less)",
+        "Causes: ischemic, alcohol, viral myocarditis, peripartum, anthracyclines, thyroid disease, familial",
+        "Exam: S3, displaced apical impulse, functional mitral regurgitation",
+        "Alcoholic cardiomyopathy may reverse with abstinence",
+        "Treat with guideline-directed therapy for HFrEF; ICD if EF stays 35% or less despite therapy"
+      ]
+    },
+    "refs": [
+      "Review: types and initial evaluation of cardiomyopathy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-005",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "diagnosis",
+    "topic": "Stress (takotsubo) cardiomyopathy",
+    "difficulty": 2,
+    "tags": [
+      "form-2",
+      "cardiomyopathy",
+      "geriatric"
+    ],
+    "stem": "A 67-year-old woman develops substernal chest pressure and dyspnea at her husband's funeral. ECG shows ST elevation in V2 through V5. Troponin is mildly elevated. Emergency coronary angiography shows no obstructive coronary disease and no plaque rupture. Left ventriculography shows akinesis of the mid and apical segments with hyperkinesis of the basal segments, giving the ventricle a ballooned apex and narrow neck during systole. Ejection fraction is 35%.",
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Acute pericarditis"
+      },
+      {
+        "id": "B",
+        "text": "Anterior ST-elevation myocardial infarction"
+      },
+      {
+        "id": "C",
+        "text": "Hypertrophic cardiomyopathy"
+      },
+      {
+        "id": "D",
+        "text": "Stress cardiomyopathy"
+      },
+      {
+        "id": "E",
+        "text": "Viral myocarditis"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Takotsubo (stress) cardiomyopathy mimics an acute coronary syndrome after emotional or physical stress, with apical ballooning and no obstructive coronary disease.",
+      "correct": "Stress cardiomyopathy typically affects postmenopausal women after an intense emotional or physical stressor, such as bereavement, here. It presents like an acute coronary syndrome, with chest pain, ST elevation (often anterior) and modest troponin elevation, but coronary angiography shows no culprit lesion. The classic pattern is apical and mid-ventricular akinesis with basal hyperkinesis, giving the left ventricle the shape of a Japanese octopus trap (takotsubo). The wall-motion abnormality extends beyond a single coronary territory. A catecholamine surge is thought to cause myocardial stunning.\n\nIt remains a diagnosis made after excluding obstructive coronary disease, so these patients undergo urgent angiography like any STEMI. Treatment is supportive: standard heart failure therapy such as beta-blockers and ACE inhibitors, monitoring for complications (left ventricular outflow tract obstruction, arrhythmias, apical thrombus, cardiogenic shock). Ventricular function usually recovers within weeks.",
+      "distractors": {
+        "A": "Pericarditis causes diffuse concave ST elevation with PR depression and positional pain. It does not produce regional wall-motion abnormalities and a reduced ejection fraction.",
+        "B": "An anterior STEMI would show an occluded or critically narrowed left anterior descending artery, and its wall-motion abnormality follows a single coronary territory.",
+        "C": "HCM shows a thickened, hyperdynamic ventricle, not apical ballooning with a reduced ejection fraction after an emotional trigger.",
+        "E": "Myocarditis usually follows a viral illness, affects younger patients, and produces global or patchy dysfunction, not the characteristic apical ballooning with basal hyperkinesis."
+      },
+      "pearl": "STEMI picture after a severe emotional stressor with clean coronaries and apical ballooning: takotsubo.",
+      "highYield": [
+        "Typical patient: postmenopausal woman after emotional or physical stress",
+        "Apical ballooning with basal hyperkinesis; no obstructive coronary disease",
+        "Must exclude acute coronary syndrome with angiography",
+        "Complications: LV outflow obstruction, apical thrombus, arrhythmia, shock",
+        "Usually recovers within 1 to 2 months with supportive care"
+      ]
+    },
+    "refs": [
+      "Review: clinical features of stress cardiomyopathy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-006",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "history-exam",
+    "topic": "Examination findings in constrictive pericarditis",
+    "difficulty": 3,
+    "tags": [
+      "form-2",
+      "pericardial-disease"
+    ],
+    "stem": "A 58-year-old man reports 8 months of progressive fatigue, abdominal swelling and leg edema. He received mediastinal radiation for Hodgkin lymphoma at age 26. Blood pressure is 116/78 mm Hg and pulse is 92/min. Jugular venous pressure is elevated with a rapid y descent. There is hepatomegaly, ascites and pitting edema to the knees. Lungs are clear. Chest radiograph shows a normal-sized heart with a thin rim of calcification around it. Echocardiogram shows normal ventricular size and ejection fraction with septal bounce.",
+    "lead": "Which of the following additional findings is most likely on cardiac examination?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Diastolic opening snap at the apex"
+      },
+      {
+        "id": "B",
+        "text": "Early diastolic pericardial knock"
+      },
+      {
+        "id": "C",
+        "text": "Fall in jugular venous pressure with inspiration"
+      },
+      {
+        "id": "D",
+        "text": "Pulsus alternans"
+      },
+      {
+        "id": "E",
+        "text": "Widely fixed splitting of S2"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Constrictive pericarditis causes right-sided heart failure with a pericardial knock, Kussmaul sign and a rapid y descent; prior mediastinal radiation and cardiac surgery are common causes in the US.",
+      "correct": "Predominantly right-sided congestion (elevated JVP, hepatomegaly, ascites, edema) with clear lungs, a normal-sized heart with pericardial calcification, preserved ejection fraction and a history of mediastinal radiation point to constrictive pericarditis. In developed countries the main causes are idiopathic or viral pericarditis, prior cardiac surgery and radiation; worldwide, tuberculosis.\n\nA stiff, fibrotic pericardium allows rapid early diastolic filling that stops abruptly when the ventricles reach the limit of the pericardial shell. That sudden halt produces the pericardial knock, a high-pitched early diastolic sound heard slightly earlier than an S3, and the steep y descent of the jugular pulse. Inspiration cannot be accommodated by the right heart, so JVP rises (Kussmaul sign). Pulsus paradoxus is less common than in tamponade. Diagnosis uses echocardiography, CT or MRI to show pericardial thickening, and cardiac catheterization if needed to distinguish constriction from restrictive cardiomyopathy. Diuretics relieve symptoms; definitive treatment of chronic constriction is pericardiectomy.",
+      "distractors": {
+        "A": "An opening snap follows S2 in mitral stenosis, from a stiff mitral valve snapping open. Mitral stenosis causes pulmonary congestion, and the lungs are clear here.",
+        "C": "In constrictive pericarditis the rigid pericardium prevents the right heart from accepting increased venous return, so jugular pressure rises with inspiration (Kussmaul sign) instead of falling normally.",
+        "D": "Pulsus alternans reflects severe left ventricular systolic dysfunction. Systolic function is normal in constriction.",
+        "E": "Fixed splitting of S2 is the classic finding of an atrial septal defect, not pericardial constriction."
+      },
+      "pearl": "Clear lungs, big neck veins, calcified pericardium: listen for a knock and look for Kussmaul sign.",
+      "highYield": [
+        "Constriction: pericardial knock, Kussmaul sign, rapid y descent, right-sided congestion",
+        "Common US causes: idiopathic or viral pericarditis, cardiac surgery, mediastinal radiation",
+        "Pericardial calcification on radiograph is a strong clue",
+        "Distinguish from restrictive cardiomyopathy (amyloid): thickened pericardium favors constriction",
+        "Definitive treatment: pericardiectomy"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Knock in constriction, snap in stenosis",
+        "meaning": "Both are early diastolic sounds. The pericardial knock comes from filling halted by a rigid pericardium; the opening snap comes from a stiff mitral valve opening and is followed by a diastolic rumble."
+      }
+    },
+    "refs": [
+      "Review: constrictive pericarditis versus restrictive cardiomyopathy"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-007",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "history-exam",
+    "topic": "Murmur of chronic aortic regurgitation",
+    "difficulty": 2,
+    "tags": [
+      "form-2",
+      "valvular-disease",
+      "murmur"
+    ],
+    "stem": "A 45-year-old man with a known bicuspid aortic valve comes for evaluation of mild exertional dyspnea. Blood pressure is 158/48 mm Hg and pulse is 76/min. His carotid pulses rise and collapse abruptly, his head bobs slightly with each heartbeat, and capillary pulsations are visible in the nail beds when light pressure is applied. The apical impulse is diffuse and displaced inferolaterally.",
+    "lead": "Which of the following murmurs is most likely?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Continuous machinery murmur below the left clavicle"
+      },
+      {
+        "id": "B",
+        "text": "Early diastolic decrescendo murmur at the left sternal border"
+      },
+      {
+        "id": "C",
+        "text": "Harsh midsystolic murmur at the right upper sternal border"
+      },
+      {
+        "id": "D",
+        "text": "Holosystolic murmur at the apex radiating to the axilla"
+      },
+      {
+        "id": "E",
+        "text": "Low-pitched mid-diastolic rumble at the apex after an opening snap"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "summary": "Chronic aortic regurgitation produces a high-pitched early diastolic decrescendo murmur at the left sternal border with a wide pulse pressure and bounding, collapsing pulses.",
+      "correct": "A very wide pulse pressure (158/48), collapsing (water-hammer) carotid pulses, head bobbing (de Musset sign), visible nail-bed pulsations (Quincke sign) and a displaced, diffuse apical impulse indicate chronic, significant aortic regurgitation. A bicuspid aortic valve is a common cause, along with aortic root dilation from hypertension, Marfan syndrome or other aortopathy.\n\nThe murmur is a high-pitched, blowing, early diastolic decrescendo murmur best heard at the left sternal border (third or fourth intercostal space) with the patient sitting up, leaning forward and holding breath in full expiration. Severe AR may also cause a mid-diastolic apical rumble (Austin Flint murmur) and a systolic flow murmur. Echocardiography quantifies severity and left ventricular size. Aortic valve replacement is indicated for severe AR with symptoms, an ejection fraction of 55% or less, or progressive left ventricular dilation.",
+      "distractors": {
+        "A": "A continuous machinery murmur is characteristic of patent ductus arteriosus. A PDA can widen the pulse pressure, but with a known bicuspid aortic valve and a displaced apex, aortic regurgitation is far more likely.",
+        "C": "A midsystolic ejection murmur at the right upper sternal border indicates aortic stenosis, which narrows the pulse pressure and slows the carotid upstroke rather than producing bounding pulses.",
+        "D": "This describes mitral regurgitation. It can displace the apex but does not produce a pulse pressure of 110 mm Hg with bounding, collapsing pulses.",
+        "E": "This describes mitral stenosis, which causes left atrial enlargement and pulmonary congestion without widened pulse pressure. An apical rumble in AR (Austin Flint) occurs without an opening snap."
+      },
+      "pearl": "Bounding pulses plus wide pulse pressure: listen at the left sternal border, patient leaning forward in expiration, for an early diastolic blow.",
+      "highYield": [
+        "AR murmur: early diastolic decrescendo at the left sternal border, heard best leaning forward in expiration",
+        "Wide pulse pressure signs: water-hammer pulse, de Musset, Quincke, Duroziez, Traube",
+        "Causes: bicuspid valve, aortic root dilation, endocarditis, rheumatic disease",
+        "Austin Flint murmur: apical mid-diastolic rumble in severe AR",
+        "Acute severe AR (dissection, endocarditis) causes pulmonary edema and shock without a wide pulse pressure"
+      ]
+    },
+    "refs": [
+      "Review: physical findings in aortic regurgitation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-008",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "health-maintenance",
+    "topic": "Indications for endocarditis prophylaxis before dental work",
+    "difficulty": 3,
+    "tags": [
+      "form-2",
+      "endocarditis",
+      "prevention"
+    ],
+    "stem": "Several patients are scheduled for dental extractions next week. None has a penicillin allergy, and none has had endocarditis before.",
+    "lead": "For which of the following patients is antibiotic prophylaxis against infective endocarditis recommended?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "A 47-year-old with a secundum atrial septal defect closed with sutures 10 years ago and no residual shunt"
+      },
+      {
+        "id": "B",
+        "text": "A 52-year-old with mitral valve prolapse and moderate mitral regurgitation"
+      },
+      {
+        "id": "C",
+        "text": "A 58-year-old with hypertrophic cardiomyopathy"
+      },
+      {
+        "id": "D",
+        "text": "A 66-year-old with a drug-eluting coronary stent placed 1 year ago"
+      },
+      {
+        "id": "E",
+        "text": "A 71-year-old with a transcatheter aortic valve replacement"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "Endocarditis prophylaxis before dental procedures that manipulate the gingiva is reserved for the highest-risk patients, including anyone with a prosthetic valve or prosthetic valve repair material, including transcatheter valves.",
+      "correct": "Current guidance limits endocarditis prophylaxis to patients at highest risk of an adverse outcome from endocarditis, and only for dental procedures that involve manipulation of gingival tissue, the periapical region of teeth or perforation of the oral mucosa. The highest-risk groups are: prosthetic cardiac valves (surgical or transcatheter) or prosthetic material used for valve repair such as annuloplasty rings; previous infective endocarditis; unrepaired cyanotic congenital heart disease; repaired congenital heart disease with prosthetic material during the first 6 months after repair, or with a residual defect at or next to prosthetic material; and cardiac transplant recipients with valvulopathy.\n\nThe usual regimen is amoxicillin 2 g orally 30 to 60 minutes before the procedure (azithromycin, clarithromycin or doxycycline for penicillin allergy). Good oral hygiene and regular dental care matter more for prevention across all patients than prophylaxis does.",
+      "distractors": {
+        "A": "A congenital defect completely repaired without prosthetic material, beyond the early postoperative period, does not warrant prophylaxis.",
+        "B": "Mitral valve prolapse, with or without regurgitation, is no longer an indication for prophylaxis.",
+        "C": "Hypertrophic cardiomyopathy is not among the highest-risk conditions for which dental prophylaxis is recommended.",
+        "D": "Coronary stents, prior CABG and pacemakers are not indications for endocarditis prophylaxis."
+      },
+      "pearl": "Prosthetic valve (any kind), prior endocarditis, certain congenital disease, transplant valvulopathy: prophylaxis. Prolapse, stents and HCM: no.",
+      "highYield": [
+        "Prophylaxis groups: prosthetic valve or valve repair material, prior IE, unrepaired cyanotic CHD, recently or incompletely repaired CHD with prosthetic material, transplant valvulopathy",
+        "Only for dental procedures that manipulate gingiva or perforate oral mucosa",
+        "Regimen: amoxicillin 2 g orally 30 to 60 minutes before the procedure",
+        "Not indicated for mitral valve prolapse, bicuspid valve alone, rheumatic disease without prosthesis, stents or pacemakers",
+        "Not routinely given for GI or GU procedures"
+      ]
+    },
+    "refs": [
+      "Review: who needs endocarditis prophylaxis before dental procedures"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-009",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "diagnosis",
+    "topic": "Coarctation of the aorta in a child",
+    "difficulty": 1,
+    "tags": [
+      "form-2",
+      "congenital-heart-disease",
+      "peds"
+    ],
+    "stem": "A 12-year-old boy is seen for a sports physical. He has occasional leg cramping with running. Blood pressure in the right arm is 148/88 mm Hg on repeated measurements; blood pressure in the leg is 104/70 mm Hg. Femoral pulses are weak and delayed compared with the radial pulses. A grade 2/6 systolic murmur is heard over the left upper back between the scapulae, and an ejection click is heard at the apex.",
+    "lead": "Which of the following is the most likely diagnosis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "B",
+        "text": "Patent ductus arteriosus"
+      },
+      {
+        "id": "C",
+        "text": "Primary hypertension"
+      },
+      {
+        "id": "D",
+        "text": "Renal artery stenosis"
+      },
+      {
+        "id": "E",
+        "text": "Takayasu arteritis"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Coarctation of the aorta presents with upper-extremity hypertension, lower leg pressures, weak or delayed femoral pulses and a systolic murmur over the back, often with a bicuspid aortic valve.",
+      "correct": "Coarctation is a narrowing of the aorta, usually just distal to the left subclavian artery near the ductus arteriosus. Blood pressure is high proximal to the narrowing (arms) and low distal to it (legs), producing radio-femoral delay, weak femoral pulses and sometimes leg claudication. The murmur arises from flow across the coarctation and is often heard best over the back; collateral intercostal arteries can produce continuous murmurs and, in older children and adults, rib notching on chest radiography. An ejection click suggests an associated bicuspid aortic valve, present in up to half of patients.\n\nIt is associated with Turner syndrome. Severe neonatal coarctation can present with shock when the ductus closes. Because leg blood pressure is normally equal to or higher than arm pressure, any child with hypertension should have a leg blood pressure or femoral pulse check. Diagnosis is by echocardiography, with CT or MRI to define anatomy; treatment is balloon angioplasty with stenting or surgical repair.",
+      "distractors": {
+        "B": "A PDA produces a continuous machinery murmur and bounding pulses in all extremities, not hypertension limited to the arms with weak femoral pulses.",
+        "C": "Primary hypertension affects arm and leg pressures equally. Weak, delayed femoral pulses and an arm-leg gradient indicate a structural obstruction.",
+        "D": "Renovascular hypertension raises blood pressure in all extremities and does not cause radio-femoral delay. Fibromuscular dysplasia is the usual pediatric cause.",
+        "E": "Takayasu arteritis can cause pulse differences, usually diminished arm pulses in a young woman with systemic symptoms. It does not explain a bicuspid valve click and a back murmur in a boy."
+      },
+      "pearl": "Hypertensive child with weak femoral pulses: check leg pressures and think coarctation.",
+      "highYield": [
+        "Arm hypertension, lower leg pressure, radio-femoral delay",
+        "Associations: bicuspid aortic valve, Turner syndrome, intracranial berry aneurysms",
+        "Older children: rib notching and the figure-3 sign on chest radiograph",
+        "Neonates with critical coarctation: shock when the ductus closes; alprostadil keeps it open",
+        "Hypertension may persist after repair; long-term follow-up is needed"
+      ]
+    },
+    "refs": [
+      "Review: secondary hypertension in children and coarctation"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-010",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "basic-science",
+    "topic": "Mechanism of fixed splitting of S2 in atrial septal defect",
+    "difficulty": 3,
+    "tags": [
+      "form-2",
+      "congenital-heart-disease",
+      "peds"
+    ],
+    "stem": "A 6-year-old girl is referred for a murmur found at a school physical. She is active and asymptomatic. There is a soft grade 2/6 systolic ejection murmur at the left upper sternal border and a second heart sound that is widely split and does not vary with respiration. Echocardiogram shows an enlarged right atrium and right ventricle and a 12-mm secundum atrial septal defect with left-to-right flow.",
+    "lead": "Which of the following best explains the second heart sound finding?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Delayed aortic valve closure from left ventricular outflow obstruction"
+      },
+      {
+        "id": "B",
+        "text": "Delayed right bundle branch conduction alone"
+      },
+      {
+        "id": "C",
+        "text": "Early pulmonic valve closure from pulmonary hypertension"
+      },
+      {
+        "id": "D",
+        "text": "Increased right-sided volume that is equalized between atria throughout respiration"
+      },
+      {
+        "id": "E",
+        "text": "Shortened left ventricular ejection from mitral regurgitation"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "In atrial septal defect, a left-to-right atrial shunt increases right ventricular volume and the shared atria equalize respiratory changes, so pulmonic closure is delayed in both phases of respiration: a widely, fixed split S2.",
+      "correct": "Normally, inspiration increases venous return to the right heart, prolonging right ventricular ejection and delaying P2, so the split widens on inspiration and narrows on expiration. In an atrial septal defect, blood shunts from left atrium to right atrium, so the right ventricle carries extra volume in every cycle and P2 is delayed. Because the two atria communicate, respiratory changes in venous return are shared between them: on inspiration, more systemic venous blood enters the right atrium but less left-to-right shunting occurs, and on expiration the reverse. Right ventricular stroke volume stays relatively constant and large, so the split is wide and fixed.\n\nThe systolic murmur is not from flow across the low-pressure ASD itself but from increased flow across the pulmonic valve (relative pulmonic stenosis); a large shunt may also cause a mid-diastolic tricuspid flow rumble. Small secundum defects often close spontaneously; persistent hemodynamically significant defects with right heart enlargement are closed, usually by catheter device, to prevent atrial arrhythmias, right heart failure and pulmonary hypertension later in life.",
+      "distractors": {
+        "A": "Delayed aortic closure causes paradoxical splitting, which narrows with inspiration and widens with expiration, as in aortic stenosis or left bundle branch block.",
+        "B": "A right bundle branch block widens the split, but the split still varies with respiration. It is not fixed.",
+        "C": "Pulmonary hypertension makes P2 loud and closes the pulmonic valve earlier, narrowing the split, not widening and fixing it.",
+        "E": "Mitral regurgitation can cause early aortic closure and a widened split, but the split still widens with inspiration and is not fixed."
+      },
+      "pearl": "A fixed shunt makes a fixed split: ASD.",
+      "highYield": [
+        "ASD: wide, fixed split S2 plus a pulmonic flow murmur at the left upper sternal border",
+        "Secundum type is most common; primum defects occur with Down syndrome and endocardial cushion defects",
+        "Unrepaired large ASD can lead to atrial arrhythmias, right heart failure and Eisenmenger syndrome",
+        "Paradoxical splitting: aortic stenosis, left bundle branch block",
+        "Patent foramen ovale is common and allows paradoxical emboli but does not cause a fixed split"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "original",
+        "text": "Fixed shunt, fixed split",
+        "meaning": "The open atrial septum shares respiratory changes between both atria, so right ventricular volume and the S2 split stay wide in both inspiration and expiration."
+      }
+    },
+    "refs": [
+      "Review: heart sound splitting and its causes"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-011",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "clinical-intervention",
+    "topic": "Unstable monomorphic ventricular tachycardia with a pulse",
+    "difficulty": 2,
+    "tags": [
+      "form-2",
+      "ventricular-tachycardia",
+      "arrhythmia"
+    ],
+    "stem": "A 63-year-old man with a prior anterior myocardial infarction presents with palpitations and confusion. Blood pressure is 74/42 mm Hg, pulse is 182/min and he has a palpable carotid pulse. He is diaphoretic and disoriented. The monitor shows a regular wide-complex tachycardia with uniform QRS complexes of 160 ms and AV dissociation. IV access and oxygen are in place.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Adenosine 6 mg IV push"
+      },
+      {
+        "id": "B",
+        "text": "Amiodarone 150 mg IV over 10 minutes"
+      },
+      {
+        "id": "C",
+        "text": "Lidocaine 1 mg/kg IV"
+      },
+      {
+        "id": "D",
+        "text": "Synchronized cardioversion"
+      },
+      {
+        "id": "E",
+        "text": "Unsynchronized defibrillation"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "summary": "Monomorphic ventricular tachycardia with a pulse but signs of instability (hypotension, altered mental status, shock, ischemic chest pain or acute heart failure) requires immediate synchronized cardioversion.",
+      "correct": "A regular wide-complex tachycardia in a patient with prior myocardial infarction is ventricular tachycardia until proven otherwise, and AV dissociation confirms it. He has a pulse but is unstable: hypotension, confusion and diaphoresis.\n\nUnstable tachycardia with a pulse is treated with immediate synchronized cardioversion, with sedation if it can be given without delay. Synchronization times the shock to the R wave, avoiding the vulnerable period of the T wave that could induce ventricular fibrillation. Typical biphasic starting energy for monomorphic VT is about 100 J, increased stepwise if needed. If he becomes pulseless, switch to unsynchronized defibrillation and CPR. After conversion, give an antiarrhythmic such as amiodarone, correct potassium and magnesium, and evaluate for ischemia and ICD candidacy.",
+      "distractors": {
+        "A": "Adenosine may be considered only for a stable, regular, monomorphic wide-complex tachycardia that might be supraventricular. This patient is unstable.",
+        "B": "Amiodarone is used for stable monomorphic VT. In a hypotensive, confused patient, drug therapy delays the definitive treatment.",
+        "C": "Lidocaine is an alternative antiarrhythmic for stable VT or in cardiac arrest. It does not replace cardioversion for unstable VT with a pulse.",
+        "E": "Unsynchronized shocks are for pulseless VT, ventricular fibrillation or polymorphic VT where synchronization is not possible. With a pulse and uniform complexes, the shock should be synchronized to avoid an R-on-T induced VF."
+      },
+      "pearl": "Pulse plus instability: synchronized shock. No pulse: unsynchronized shock and CPR.",
+      "highYield": [
+        "Instability signs: hypotension, altered mental status, shock, ischemic chest discomfort, acute heart failure",
+        "Unstable tachycardia with a pulse: synchronized cardioversion",
+        "Pulseless VT, VF or polymorphic VT: unsynchronized defibrillation",
+        "Stable monomorphic VT: amiodarone or procainamide, or elective cardioversion",
+        "Wide-complex tachycardia in structural heart disease: treat as VT"
+      ]
+    },
+    "refs": [
+      "Review: adult tachycardia with a pulse algorithm"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-012",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "pharmacology",
+    "topic": "Initial drug for symptomatic sinus bradycardia",
+    "difficulty": 2,
+    "tags": [
+      "form-2",
+      "bradycardia",
+      "arrhythmia",
+      "geriatric"
+    ],
+    "stem": "A 77-year-old woman is brought in after feeling faint and nauseated for an hour. She takes no medications. Blood pressure is 82/50 mm Hg and pulse is 36/min. She is pale and lightheaded but oriented. ECG shows sinus bradycardia at 36/min with a normal PR interval and narrow QRS. Potassium is 4.2 mEq/L and troponin is normal. Transcutaneous pacing pads have been placed.",
+    "lead": "Which of the following is the most appropriate initial pharmacotherapy?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Adenosine 6 mg IV"
+      },
+      {
+        "id": "B",
+        "text": "Amiodarone 150 mg IV"
+      },
+      {
+        "id": "C",
+        "text": "Atropine 1 mg IV"
+      },
+      {
+        "id": "D",
+        "text": "Epinephrine 1 mg IV push"
+      },
+      {
+        "id": "E",
+        "text": "Metoprolol 5 mg IV"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Symptomatic bradycardia with hypotension is treated first with atropine 1 mg IV, repeated every 3 to 5 minutes to 3 mg, followed by pacing or a dopamine or epinephrine infusion if ineffective.",
+      "correct": "This patient has sinus bradycardia causing hypotension and presyncope, so it needs treatment. Atropine, a muscarinic antagonist, blocks vagal tone at the sinus and AV nodes and is the first-line drug. The adult dose is 1 mg IV every 3 to 5 minutes to a maximum of 3 mg. Doses below 0.5 mg can paradoxically slow the heart.\n\nIf atropine fails, options are transcutaneous pacing (pads are already on) or a chronotropic infusion: dopamine 5 to 20 mcg/kg/min or epinephrine 2 to 10 mcg/min, followed by transvenous pacing and evaluation for a permanent pacemaker. Atropine is less likely to work in infranodal blocks (Mobitz II, third-degree with wide escape) and in heart transplant recipients, whose hearts lack vagal innervation. Look for reversible causes: medications (beta-blockers, calcium channel blockers, digoxin), hyperkalemia, hypothyroidism, hypothermia and inferior ischemia.",
+      "distractors": {
+        "A": "Adenosine slows conduction through the AV node and would worsen bradycardia.",
+        "B": "Amiodarone slows the sinus rate and AV conduction and is contraindicated in symptomatic bradycardia.",
+        "D": "A 1-mg epinephrine bolus is the cardiac arrest dose. For bradycardia unresponsive to atropine, epinephrine is given as a titrated infusion of 2 to 10 mcg/min.",
+        "E": "A beta-blocker would further slow the heart rate and lower blood pressure."
+      },
+      "pearl": "Symptomatic bradycardia: atropine 1 mg, then pacing or a dopamine or epinephrine infusion.",
+      "highYield": [
+        "Atropine 1 mg IV every 3 to 5 minutes, maximum 3 mg",
+        "Second line: transcutaneous pacing, dopamine 5 to 20 mcg/kg/min or epinephrine 2 to 10 mcg/min infusion",
+        "Atropine often fails in infranodal block and transplanted hearts",
+        "Reversible causes: AV nodal blocking drugs, hyperkalemia, hypothyroidism, hypothermia, inferior MI",
+        "Sick sinus syndrome without a reversible cause is treated with a permanent pacemaker"
+      ]
+    },
+    "refs": [
+      "Review: adult bradycardia algorithm"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-013",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "history-exam",
+    "topic": "Distinguishing venous from arterial leg ulcers",
+    "difficulty": 1,
+    "tags": [
+      "form-2",
+      "venous-disease",
+      "venous-ulcer"
+    ],
+    "stem": "A 62-year-old woman with obesity and a history of left leg deep vein thrombosis 10 years ago presents with a leg wound that has been present for 3 months. It causes a mild ache that improves when she elevates her leg. There is a shallow ulcer with irregular borders and a moist, granulating base just above the left medial malleolus, with surrounding pitting edema. Dorsalis pedis and posterior tibial pulses are palpable.",
+    "lead": "Which of the following additional findings is most likely?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Brownish hyperpigmentation of the surrounding skin"
+      },
+      {
+        "id": "B",
+        "text": "Dependent rubor with pallor on elevation"
+      },
+      {
+        "id": "C",
+        "text": "Painful, punched-out ulcer on the lateral toes"
+      },
+      {
+        "id": "D",
+        "text": "Painless ulcer under the first metatarsal head with absent monofilament sensation"
+      },
+      {
+        "id": "E",
+        "text": "Shiny, hairless skin with delayed capillary refill"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "summary": "Venous ulcers occur above the medial malleolus, are shallow and moist with irregular borders, and are accompanied by edema and hemosiderin hyperpigmentation; pain improves with elevation.",
+      "correct": "A shallow, irregular, moist ulcer in the gaiter area above the medial malleolus, with edema, a history of DVT (post-thrombotic syndrome) and pain relieved by elevation, is a venous stasis ulcer. Chronic venous hypertension causes red cells to leak into the tissue, and breakdown of hemoglobin deposits hemosiderin, producing brownish hyperpigmentation. Other skin changes include stasis dermatitis, lipodermatosclerosis (firm, fibrotic, inverted-champagne-bottle legs) and atrophie blanche.\n\nArterial ulcers, by contrast, are painful, punched out, dry and pale, located on the toes, heel or lateral malleolus, with absent pulses and pain worse with elevation. Neuropathic ulcers are painless and lie under pressure points. Venous ulcers are treated with compression therapy (after confirming an adequate ABI), leg elevation, local wound care, and management of infection if present; persistent cases may benefit from treatment of superficial venous reflux.",
+      "distractors": {
+        "B": "Dependent rubor and elevation pallor are signs of advanced arterial insufficiency, which would also make the pain worse with elevation, not better.",
+        "C": "A painful, punched-out, dry ulcer over the toes or lateral malleolus is the typical arterial ulcer.",
+        "D": "A painless plantar ulcer at a pressure point with sensory loss is a neuropathic (diabetic) ulcer.",
+        "E": "Shiny hairless skin, thin nails and delayed capillary refill reflect chronic arterial insufficiency, and her pulses are normal."
+      },
+      "pearl": "Medial, moist, mild pain and brown skin: venous. Lateral, dry, painful and pale: arterial.",
+      "highYield": [
+        "Venous ulcer: medial malleolus, shallow, irregular, exudative; edema and hemosiderin staining",
+        "Arterial ulcer: toes, heel or lateral malleolus; punched out, painful, absent pulses",
+        "Neuropathic ulcer: plantar pressure points, painless, reduced sensation",
+        "Post-thrombotic syndrome is a major cause of venous ulcers",
+        "Compression therapy heals venous ulcers; check the ABI first"
+      ],
+      "mnemonic": {
+        "type": "contrast",
+        "source": "original",
+        "text": "Venous: medial and moist; arterial: lateral and dry",
+        "meaning": "Venous ulcers sit above the medial malleolus and weep, with edema and brown staining. Arterial ulcers sit on the toes or lateral malleolus, look punched out and dry, and hurt more when the leg is raised."
+      }
+    },
+    "refs": [
+      "Review: differential diagnosis of lower-extremity ulcers"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-014",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "clinical-intervention",
+    "topic": "Management of acute arterial embolism to the leg",
+    "difficulty": 2,
+    "tags": [
+      "form-2",
+      "arterial-embolism",
+      "surgery"
+    ],
+    "stem": "A 61-year-old woman with atrial fibrillation who stopped taking her anticoagulant 2 months ago develops sudden severe pain in her right leg while watching television. Two hours later the right foot and calf are cold and pale, she has numbness of the toes and mild weakness of ankle dorsiflexion, and the right popliteal, dorsalis pedis and posterior tibial pulses are absent with no Doppler signal over the pedal arteries. The left leg is normal.",
+    "lead": "Which of the following is the most appropriate next step in management?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Aspirin and outpatient ankle-brachial index measurement"
+      },
+      {
+        "id": "B",
+        "text": "Cilostazol and a supervised walking program"
+      },
+      {
+        "id": "C",
+        "text": "IV unfractionated heparin and emergency vascular surgery consultation"
+      },
+      {
+        "id": "D",
+        "text": "Leg elevation and warm compresses"
+      },
+      {
+        "id": "E",
+        "text": "Venous duplex ultrasonography of the right leg"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Acute limb ischemia from arterial embolism requires immediate systemic heparin and emergency vascular surgery evaluation for revascularization (embolectomy or catheter-directed therapy).",
+      "correct": "Sudden onset of pain, pallor, pulselessness, paresthesia and early paralysis in a patient with atrial fibrillation off anticoagulation indicates acute limb ischemia from a cardiac embolus, most often lodging at an arterial bifurcation such as the common femoral or popliteal artery. Sensory loss and mild motor weakness indicate a threatened limb (Rutherford class IIa to IIb) that needs revascularization within hours.\n\nThe first steps are an IV unfractionated heparin bolus and infusion to stop clot propagation, analgesia, and immediate vascular surgery consultation. Revascularization options include surgical embolectomy with a balloon catheter, which is preferred for embolism with motor deficit, or catheter-directed thrombolysis for selected patients with less severe ischemia. Imaging (CT angiography) should not delay treatment of a threatened limb. After reperfusion, watch for compartment syndrome and reperfusion injury (hyperkalemia, myoglobinuria). Long-term anticoagulation must be resumed.",
+      "distractors": {
+        "A": "This is limb-threatening acute ischemia, not chronic PAD. Outpatient evaluation would allow irreversible muscle and nerve injury within hours.",
+        "B": "Cilostazol and exercise treat chronic intermittent claudication. They have no role in acute arterial occlusion.",
+        "D": "Elevation further reduces arterial perfusion pressure, and applying heat to an ischemic limb can cause burns. The limb should be kept level or slightly dependent and protected.",
+        "E": "Venous duplex evaluates for DVT, which causes a swollen, warm limb with intact pulses. A pulseless, cold, pale limb indicates arterial occlusion."
+      },
+      "pearl": "Cold, pale, pulseless leg in a patient with AF: heparin now and call vascular surgery.",
+      "highYield": [
+        "Six Ps: pain, pallor, pulselessness, paresthesia, paralysis, poikilothermia",
+        "Sensory loss or weakness means the limb is threatened and needs urgent revascularization",
+        "Immediate IV unfractionated heparin, then embolectomy or catheter-directed therapy",
+        "Most common embolic source: left atrium in atrial fibrillation",
+        "After reperfusion: monitor for compartment syndrome, hyperkalemia and rhabdomyolysis"
+      ],
+      "mnemonic": {
+        "type": "rule",
+        "source": "classic",
+        "text": "Six Ps of acute limb ischemia",
+        "meaning": "Pain, pallor, pulselessness, paresthesia, paralysis and poikilothermia (a cold limb). Paresthesia and paralysis signal a threatened limb."
+      }
+    },
+    "refs": [
+      "Review: recognition and treatment of acute limb ischemia"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-015",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "diagnostics",
+    "topic": "Evaluation of suspected DVT with low pretest probability",
+    "difficulty": 2,
+    "tags": [
+      "form-2",
+      "dvt"
+    ],
+    "stem": "A 29-year-old man reports 3 days of aching in his right calf that began the day after he ran his first half marathon. He takes no medications, has had no recent surgery, travel or immobilization, and has no personal or family history of clotting. The right calf is mildly tender over the medial gastrocnemius without swelling, pitting edema, erythema or venous distention; calf circumferences are equal. Using a validated clinical prediction rule, DVT is judged unlikely.",
+    "lead": "Which of the following is the most appropriate next step?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Compression duplex ultrasonography of the right leg"
+      },
+      {
+        "id": "B",
+        "text": "Contrast venography"
+      },
+      {
+        "id": "C",
+        "text": "CT venography of the pelvis and legs"
+      },
+      {
+        "id": "D",
+        "text": "Empiric anticoagulation for 3 months"
+      },
+      {
+        "id": "E",
+        "text": "High-sensitivity D-dimer"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "summary": "When DVT is unlikely by a clinical prediction rule, a negative high-sensitivity D-dimer excludes DVT; a positive result is followed by compression ultrasonography.",
+      "correct": "This patient's symptoms followed unaccustomed exertion, he has no swelling or risk factors, and an alternative diagnosis (calf muscle strain) is at least as likely as DVT. A prediction rule such as the Wells score therefore places him in the DVT-unlikely group.\n\nIn that group, a high-sensitivity D-dimer is the most efficient next test. Its strength is a high negative predictive value: a normal result effectively excludes DVT and no imaging is needed. Because D-dimer is nonspecific (elevated with recent surgery, infection, pregnancy, cancer, older age and inflammation), a positive result does not diagnose DVT and must be followed by compression ultrasonography. When DVT is likely by the prediction rule, skip the D-dimer and go directly to ultrasound, because a negative D-dimer cannot safely exclude DVT in high-probability patients.",
+      "distractors": {
+        "A": "Ultrasound is the first test when DVT is likely. When DVT is unlikely, a negative D-dimer avoids unnecessary imaging; ultrasound follows only if the D-dimer is positive.",
+        "B": "Venography is invasive and now rarely used. It is not appropriate as an initial test.",
+        "C": "CT venography involves radiation and contrast and is not a first-line test for leg DVT.",
+        "D": "Treating without a diagnosis exposes the patient to bleeding risk; his pretest probability is low and the diagnosis can be excluded quickly."
+      },
+      "pearl": "DVT unlikely: D-dimer first; DVT likely: ultrasound first.",
+      "highYield": [
+        "Wells criteria stratify DVT as likely or unlikely; an alternative diagnosis subtracts points",
+        "D-dimer is sensitive but not specific; useful to rule out in low-probability patients",
+        "High pretest probability: compression ultrasonography without D-dimer",
+        "Positive D-dimer requires imaging; it does not confirm DVT",
+        "D-dimer rises with age; age-adjusted cutoffs (age x 10 ng/mL over 50) are used in some protocols"
+      ]
+    },
+    "refs": [
+      "Review: diagnostic algorithm for suspected deep vein thrombosis"
+    ],
+    "status": "draft-ai"
+  },
+  {
+    "id": "pa-cardb-f2-016",
+    "step": "pance",
+    "system": "cardiovascular",
+    "discipline": "health-maintenance",
+    "topic": "Patient education for vasovagal syncope",
+    "difficulty": 1,
+    "tags": [
+      "form-2",
+      "syncope",
+      "hypotension"
+    ],
+    "stem": "A 22-year-old woman fainted while having blood drawn yesterday. She felt warm, nauseated and sweaty and her vision narrowed just before she lost consciousness for about 20 seconds; she woke fully oriented, without confusion or incontinence. She has had two similar episodes, both while standing in hot, crowded places. Examination, orthostatic vital signs and ECG are normal.",
+    "lead": "Which of the following is the most appropriate patient education?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Avoid all aerobic exercise"
+      },
+      {
+        "id": "B",
+        "text": "Begin daily metoprolol to prevent episodes"
+      },
+      {
+        "id": "C",
+        "text": "Lie down or use counterpressure maneuvers at the first warning symptoms"
+      },
+      {
+        "id": "D",
+        "text": "Limit daily fluid and salt intake"
+      },
+      {
+        "id": "E",
+        "text": "Schedule placement of an implantable loop recorder"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "summary": "Vasovagal (reflex) syncope is managed with reassurance, recognition of triggers and prodrome, lying down or using physical counterpressure maneuvers, and adequate fluid and salt intake.",
+      "correct": "A typical trigger (blood draw, prolonged standing in heat), a prodrome of warmth, nausea, diaphoresis and tunnel vision, brief loss of consciousness with rapid, complete recovery, and a normal examination, orthostatic vital signs and ECG are classic for vasovagal syncope. It is the most common cause of syncope, especially in young people, and has an excellent prognosis.\n\nManagement centers on education: avoid known triggers where possible; at the first warning symptoms, lie down with legs elevated or sit with the head low; and use physical counterpressure maneuvers (leg crossing with muscle tensing, squatting, hand gripping or arm tensing), which raise blood pressure and can abort an episode. Liberal fluid intake (about 2 to 3 L per day) and salt help if there is no contraindication. Medications such as midodrine or fludrocortisone are reserved for frequent, refractory episodes. Red flags that call for cardiac evaluation include syncope during exertion or while supine, palpitations before the event, structural heart disease, an abnormal ECG and a family history of sudden death.",
+      "distractors": {
+        "A": "Exercise is not restricted in vasovagal syncope and regular activity may help. Exercise-related syncope is a red flag for a cardiac cause, but that is not her history.",
+        "B": "Beta-blockers have not shown benefit for preventing vasovagal syncope in most patients and can worsen bradycardia.",
+        "D": "Unless she has hypertension or heart or kidney disease, more fluid and salt help expand plasma volume and reduce episodes. Restriction would increase them.",
+        "E": "Prolonged rhythm monitoring is reserved for recurrent unexplained syncope or features suggesting arrhythmia. Her history is classic for reflex syncope with a normal ECG."
+      },
+      "pearl": "Vasovagal syncope: recognize the warning signs, get low, tense up and drink fluids.",
+      "highYield": [
+        "Vasovagal syncope: trigger, prodrome (warmth, nausea, sweating, tunnel vision), quick full recovery",
+        "Counterpressure maneuvers: leg crossing with muscle tensing, squatting, hand gripping",
+        "Liberal fluids and salt unless contraindicated",
+        "Red flags: exertional or supine syncope, palpitations, structural heart disease, abnormal ECG, family history of sudden death",
+        "An ECG is recommended in the initial evaluation of every patient with syncope"
+      ]
+    },
+    "refs": [
+      "Review: evaluation and management of reflex syncope"
+    ],
+    "status": "draft-ai"
+  }
+]
