@@ -1,0 +1,62 @@
+{
+  "name": "PA Boards Practice by TebScribe",
+  "short_name": "PA Boards",
+  "description": "Free PANCE practice for physician assistants: two full 300-question exams in 5 timed blocks, built to the 2025 NCCPA blueprint. Works offline. No ads.",
+  "id": "/pa/",
+  "start_url": "/pa/?utm_source=pwa&utm_medium=homescreen#/home",
+  "scope": "/pa/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B1B33",
+  "theme_color": "#0B1B33",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "medical"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start a test",
+      "short_name": "New test",
+      "url": "/pa/?utm_source=pwa&utm_medium=shortcut#/build",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Study guides",
+      "short_name": "Guides",
+      "url": "/pa/?utm_source=pwa&utm_medium=shortcut#/guides",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

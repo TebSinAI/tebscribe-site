@@ -1,7 +1,7 @@
 # PA & NP Boards Practice: question authoring
 
-Bank for `/pa-np/`, certification-exam practice for physician assistants (PANCE) and family nurse practitioners (FNP). Files
-live in `pa-np/data/*.json`, each a JSON array of questions. Check a file with `node tests/check-panp-qbank.mjs pa-np/data/<file>.json`;
+Bank for `/pa/` and `/np/`, certification-exam practice for physician assistants (PANCE) and family nurse practitioners (FNP). Files
+live in `pa/data/pance-*.json` and `np/data/fnp-*.json`, each a JSON array of questions. Check a file with `node tests/check-panp-qbank.mjs pa/data/<file>.json`;
 check the whole bank with no arguments.
 
 ## Originality (non-negotiable)

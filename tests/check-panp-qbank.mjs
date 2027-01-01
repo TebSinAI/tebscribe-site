@@ -1,4 +1,4 @@
-// Question-bank guard for /pa-np/ (PANCE and FNP certification practice). See docs/panp-practice/AUTHORING.md.
+// Question-bank guard for /pa/ (PANCE) and /np/ (FNP certification practice). See docs/panp-practice/AUTHORING.md.
 // PANCE: 5 choices, PANCE content and task areas; FNP: 4 choices, FNP body systems, domains and one age tag.
 // Usage: node tests/check-panp-qbank.mjs [file.json ...]   (no args = whole bank + manifest)
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -6,7 +6,7 @@ import { dirname, join, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const DATA = join(ROOT, "pa-np", "data");
+const DIRS = { pance: join(ROOT, "pa", "data"), fnp: join(ROOT, "np", "data") };
 export const STEPS = ["pance", "fnp"];
 export const PANCE_SYSTEMS = ["cardiovascular", "dermatologic", "endocrine", "eent", "gastrointestinal", "genitourinary", "hematologic", "infectious", "musculoskeletal", "neurologic", "psychiatric", "pulmonary", "renal", "reproductive", "professional"];
 export const FNP_SYSTEMS = ["cardiovascular", "endocrine", "gastrointestinal", "genitourinary", "eent", "hematologic", "immune", "dermatologic", "musculoskeletal", "neurologic", "psychiatric", "reproductive", "pulmonary", "professional"];
@@ -107,7 +107,8 @@ export function validateQuestion(q, where, fail) {
 
 function main() {
   const args = process.argv.slice(2);
-  const files = args.length ? args : (existsSync(DATA) ? readdirSync(DATA).filter((f) => f.endsWith(".json") && !NON_Q.has(f) && !/^guides/.test(f)).sort().map((f) => join(DATA, f)) : []);
+  const bankFiles = (dir) => existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json") && !NON_Q.has(f) && !/^guides/.test(f)).sort().map((f) => join(dir, f)) : [];
+  const files = args.length ? args : Object.values(DIRS).flatMap(bankFiles);
   const ids = new Map(), letters = {}, perStep = {}, perSystem = {};
   const noHY = [];
   const perForm = {}, perFormSystem = {}, perAge = {};
@@ -139,13 +140,14 @@ function main() {
   }
   // Every question in the shipped bank must carry high-yield points (custom imports may omit them).
   if (noHY.length) fail(`${noHY.length} question(s) have no explanation.highYield, e.g. ${noHY.slice(0, 5).join(", ")}`);
-  if (!args.length) {
+  if (!args.length) for (const [step, DATA] of Object.entries(DIRS)) {
     const mf = join(DATA, "manifest.json");
-    if (!existsSync(mf)) fail("data/manifest.json missing");
+    if (!existsSync(mf)) fail(DATA + "/manifest.json missing");
     else {
       const m = JSON.parse(readFileSync(mf, "utf8"));
       const listed = (m.files || []).map((x) => x.file).sort();
-      const onDisk = files.map((f) => basename(f)).sort();
+      const onDisk = bankFiles(DATA).map((f) => basename(f)).sort();
+      for (const f of onDisk) if (!f.startsWith(step + "-")) fail(`${DATA}/${f}: only ${step}-*.json files belong here`);
       if (listed.join() !== onDisk.join()) fail(`manifest.json files [${listed}] do not match data/ [${onDisk}]`);
       for (const x of m.files || []) {
         const real = JSON.parse(readFileSync(join(DATA, x.file), "utf8")).length;
