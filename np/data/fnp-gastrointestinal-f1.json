@@ -1,0 +1,757 @@
+[
+ {
+  "id": "np-gi-f1-001",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "plan",
+  "topic": "GERD with alarm features: dysphagia and weight loss",
+  "difficulty": 1,
+  "tags": [
+   "form-1",
+   "age-older-adult",
+   "gerd",
+   "alarm-features"
+  ],
+  "stem": "A 67-year-old man has had heartburn for many years, managed with over-the-counter antacids. Over the past 3 months he has had progressive difficulty swallowing solid foods, which he feels sticking behind the lower sternum, and he has lost 5 kg without trying. He smokes half a pack per day. Abdominal examination is unremarkable. Hemoglobin is 12.1 g/dL.",
+  "lead": "Which of the following is the most appropriate next step?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Add famotidine at bedtime and reassess in 4 weeks"
+   },
+   {
+    "id": "B",
+    "text": "Begin an 8-week trial of twice-daily omeprazole"
+   },
+   {
+    "id": "C",
+    "text": "Order a stool antigen test for Helicobacter pylori"
+   },
+   {
+    "id": "D",
+    "text": "Prompt referral for upper endoscopy"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Recognize alarm features in reflux (dysphagia, weight loss, anemia, age 60 or older) that require prompt upper endoscopy rather than empiric therapy.",
+   "correct": "Progressive dysphagia for solids, unintentional weight loss and mild anemia in an older man with long-standing reflux and tobacco use are alarm features. They raise concern for esophageal adenocarcinoma (arising from Barrett esophagus), peptic stricture or a gastric cancer, and they mandate prompt upper endoscopy with biopsy.\n\nEmpiric acid suppression is the right first move only for typical heartburn and regurgitation without alarm features. Endoscopy also lets the clinician dilate a benign stricture, document esophagitis and survey for Barrett esophagus.",
+   "distractors": {
+    "A": "Adding an H2 blocker treats nocturnal symptoms but ignores alarm features. Any delay in endoscopy risks missing an esophageal cancer.",
+    "B": "An empiric PPI trial is appropriate for typical reflux without alarm features. Progressive dysphagia with weight loss calls for direct visualization first; a PPI can mask findings and delay diagnosis.",
+    "C": "Test-and-treat for H. pylori is a strategy for uncomplicated dyspepsia in younger patients without alarm features. It does not evaluate dysphagia."
+   },
+   "pearl": "Reflux plus dysphagia, weight loss, bleeding or anemia means endoscopy first, not another PPI trial.",
+   "highYield": [
+    "Alarm features: dysphagia, odynophagia, weight loss, GI bleeding, iron deficiency anemia, persistent vomiting, palpable mass",
+    "New dyspepsia at age 60 or older warrants endoscopy",
+    "Progressive solid-food dysphagia suggests a mechanical lesion (stricture or cancer); solids and liquids from onset suggest a motility disorder",
+    "Chronic GERD, male sex, white race, obesity and smoking are risk factors for Barrett esophagus"
+   ]
+  },
+  "refs": [
+   "Review: indications for upper endoscopy in reflux and dyspepsia"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-002",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "implement",
+  "topic": "First-line H. pylori eradication with penicillin allergy",
+  "difficulty": 2,
+  "tags": [
+   "form-1",
+   "age-middle-adult",
+   "h-pylori",
+   "peptic-ulcer"
+  ],
+  "stem": "A 49-year-old woman has 2 months of burning epigastric pain that improves with meals. A stool antigen test is positive for Helicobacter pylori. She has a documented history of hives and lip swelling after amoxicillin. She has never been treated for H. pylori, and she completed a course of clarithromycin for bronchitis last year.",
+  "lead": "Which of the following is the most appropriate treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "PPI and amoxicillin for 14 days"
+   },
+   {
+    "id": "B",
+    "text": "PPI, bismuth subsalicylate, tetracycline and metronidazole for 14 days"
+   },
+   {
+    "id": "C",
+    "text": "PPI, clarithromycin and amoxicillin for 14 days"
+   },
+   {
+    "id": "D",
+    "text": "PPI, clarithromycin and metronidazole for 7 days"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Choose bismuth quadruple therapy for treatment-naive H. pylori, especially with penicillin allergy or prior macrolide exposure.",
+   "correct": "Bismuth quadruple therapy (a proton pump inhibitor, bismuth subsalicylate, tetracycline and metronidazole) for 14 days is a preferred first-line regimen for H. pylori in the US. It achieves high eradication rates regardless of clarithromycin resistance and contains no penicillin, which makes it the clear choice here.\n\nClarithromycin-based triple therapy should be used only when local resistance is low or susceptibility is known, and never after recent macrolide exposure. Patients should be warned that bismuth darkens the stool and tongue and that metronidazole can cause a metallic taste.",
+   "distractors": {
+    "A": "High-dose dual therapy with amoxicillin is an option for some patients, but it is contraindicated by her IgE-mediated penicillin allergy.",
+    "C": "Clarithromycin triple therapy fails often because clarithromycin resistance is common in the US, and she has recent macrolide exposure and a penicillin allergy.",
+    "D": "This penicillin-free triple regimen still relies on clarithromycin, which her recent exposure makes unreliable, and 7 days is too short."
+   },
+   "pearl": "H. pylori naive, penicillin allergic or recent macrolide: bismuth quadruple for 14 days.",
+   "highYield": [
+    "Bismuth quadruple: PPI + bismuth + tetracycline + metronidazole, 14 days",
+    "Avoid clarithromycin regimens with recent macrolide use or unknown local resistance",
+    "Bismuth causes harmless black stools; warn patients so they do not mistake it for melena",
+    "Always confirm eradication after treatment"
+   ],
+   "mnemonic": {
+    "type": "acronym",
+    "source": "original",
+    "text": "BMT-P",
+    "meaning": [
+     "Bismuth",
+     "Metronidazole",
+     "Tetracycline",
+     "PPI"
+    ],
+    "note": "The four drugs of bismuth quadruple therapy."
+   }
+  },
+  "refs": [
+   "Review: first-line Helicobacter pylori treatment regimens"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-003",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "evaluate",
+  "topic": "Confirming H. pylori eradication: timing of testing",
+  "difficulty": 3,
+  "tags": [
+   "form-1",
+   "age-middle-adult",
+   "h-pylori",
+   "test-of-cure"
+  ],
+  "stem": "A 55-year-old man completed 14 days of bismuth quadruple therapy for H. pylori-associated duodenal ulcer 1 week ago. His epigastric pain has resolved. He continues omeprazole 20 mg daily, which he would like to keep taking because it helps him sleep without heartburn.",
+  "lead": "Which of the following is the most appropriate plan to confirm eradication?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "No testing because his symptoms have resolved"
+   },
+   {
+    "id": "B",
+    "text": "Serum H. pylori IgG antibody now"
+   },
+   {
+    "id": "C",
+    "text": "Stool antigen test now while continuing omeprazole"
+   },
+   {
+    "id": "D",
+    "text": "Urea breath test at least 4 weeks after antibiotics, with the PPI held for 2 weeks before"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Confirm H. pylori eradication with a urea breath test, stool antigen or biopsy at least 4 weeks after antibiotics and 1-2 weeks off PPIs.",
+   "correct": "Every patient treated for H. pylori should have a test of cure, using a test that detects active infection: the urea breath test, the stool antigen test or endoscopic biopsy. Antibiotics, bismuth and proton pump inhibitors all reduce the organism's urease activity and density, so testing too early or on a PPI causes false negatives.\n\nThe test should be done at least 4 weeks after finishing antibiotics and bismuth, and the PPI should be stopped 1 to 2 weeks beforehand. An H2 blocker or antacid can be used for symptoms in the meantime. Serology stays positive after cure and has no role in confirming eradication.",
+   "distractors": {
+    "A": "Symptom relief does not prove eradication. Persistent infection carries a risk of ulcer recurrence and bleeding, so a test of cure is recommended for every treated patient.",
+    "B": "Antibodies persist for months to years after successful treatment, so serology cannot distinguish cure from ongoing infection.",
+    "C": "Testing 1 week after antibiotics and while on a PPI suppresses the bacterial load and produces false-negative results."
+   },
+   "pearl": "Test of cure: 4 weeks off antibiotics, 2 weeks off PPI, breath or stool test, never serology.",
+   "highYield": [
+    "Use breath, stool antigen or biopsy testing for test of cure; serology is not useful after treatment",
+    "Wait at least 4 weeks after antibiotics and bismuth",
+    "Hold PPIs for 1 to 2 weeks before testing; H2 blockers can bridge symptoms",
+    "Persistent infection after first-line therapy calls for a different regimen, avoiding antibiotics already used"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Four and two before you test",
+    "meaning": "Four weeks after the last antibiotic and two weeks after the last PPI dose before a breath or stool test for H. pylori, so the result reflects true cure."
+   }
+  },
+  "refs": [
+   "Review: test of cure after Helicobacter pylori therapy"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-004",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "diagnosis",
+  "topic": "Irritable bowel syndrome by symptom criteria",
+  "difficulty": 2,
+  "tags": [
+   "form-1",
+   "age-young-adult",
+   "ibs"
+  ],
+  "stem": "A 27-year-old woman reports 8 months of crampy lower abdominal pain about 2 days each week. The pain eases after a bowel movement, and episodes come with loose, more frequent stools alternating with days of normal stools. She has no nocturnal symptoms, rectal bleeding, fever or weight loss, and no family history of colon cancer or inflammatory bowel disease. Examination is normal. CBC, C-reactive protein and tissue transglutaminase IgA are normal.",
+  "lead": "Which of the following is the most likely diagnosis?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Crohn disease"
+   },
+   {
+    "id": "B",
+    "text": "Irritable bowel syndrome"
+   },
+   {
+    "id": "C",
+    "text": "Microscopic colitis"
+   },
+   {
+    "id": "D",
+    "text": "Small intestinal bacterial overgrowth"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Diagnose IBS positively using symptom criteria and a limited workup when alarm features are absent.",
+   "correct": "Irritable bowel syndrome is diagnosed by symptoms: recurrent abdominal pain on average at least 1 day per week over the last 3 months, associated with two or more of the following: relation to defecation, a change in stool frequency, or a change in stool form, with onset at least 6 months earlier. She meets these criteria.\n\nIn a young patient without alarm features, a limited workup is enough: CBC, C-reactive protein or fecal calprotectin to screen for inflammatory bowel disease, and celiac serology when diarrhea is present. Making a confident positive diagnosis avoids repeated testing and lets treatment start: diet changes (such as a low-FODMAP trial), soluble fiber, exercise, and symptom-directed drugs.",
+   "distractors": {
+    "A": "Crohn disease often causes weight loss, nocturnal diarrhea, anemia or elevated inflammatory markers, none of which she has.",
+    "C": "Microscopic colitis causes chronic watery diarrhea, typically in older women and often linked to NSAIDs or PPIs, without the pain-relieved-by-defecation pattern.",
+    "D": "Bacterial overgrowth causes bloating and diarrhea, usually with predisposing factors such as prior bowel surgery, dysmotility or diabetes, which she lacks."
+   },
+   "pearl": "IBS is a positive diagnosis: pain linked to stool changes, no alarm features, a few normal labs.",
+   "highYield": [
+    "IBS criteria: abdominal pain at least weekly for 3 months, with 2 of: related to defecation, change in frequency, change in form",
+    "Alarm features: age 45 or older at onset, bleeding, weight loss, nocturnal symptoms, anemia, family history of colon cancer or IBD",
+    "Screen IBS with diarrhea for celiac disease and IBD (CRP or fecal calprotectin)",
+    "Subtypes (constipation, diarrhea, mixed) are based on stool form on symptomatic days"
+   ]
+  },
+  "refs": [
+   "Review: diagnostic criteria and initial evaluation of irritable bowel syndrome"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-005",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "plan",
+  "topic": "Average-risk colorectal cancer screening start age",
+  "difficulty": 1,
+  "tags": [
+   "form-1",
+   "age-middle-adult",
+   "colorectal-cancer-screening",
+   "prevention"
+  ],
+  "stem": "A 46-year-old man presents for a wellness visit. He has no gastrointestinal symptoms, no personal history of polyps or inflammatory bowel disease, and no family history of colorectal cancer. He has never been screened and asks whether he needs any colon cancer testing yet.",
+  "lead": "Which of the following is the most appropriate recommendation?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Begin screening now with annual FIT or colonoscopy every 10 years"
+   },
+   {
+    "id": "B",
+    "text": "Defer screening until age 50"
+   },
+   {
+    "id": "C",
+    "text": "Measure a serum carcinoembryonic antigen level"
+   },
+   {
+    "id": "D",
+    "text": "Order a multitarget stool DNA test every 5 years"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Average-risk adults should begin colorectal cancer screening at age 45, with a choice of stool-based or direct visualization tests.",
+   "correct": "Colorectal cancer screening is recommended for average-risk adults from age 45 through 75, with individualized decisions from 76 to 85. Acceptable strategies include annual fecal immunochemical testing (FIT), multitarget stool DNA-FIT every 1 to 3 years, CT colonography every 5 years, flexible sigmoidoscopy every 5 years, or colonoscopy every 10 years.\n\nThe best test is the one the patient will complete. Any positive stool-based or CT result must be followed by colonoscopy for the screening process to be complete.",
+   "distractors": {
+    "B": "Screening of average-risk adults now begins at age 45 because colorectal cancer incidence has risen in younger adults. Waiting until 50 is outdated.",
+    "C": "CEA is used to monitor patients after colorectal cancer treatment. It is neither sensitive nor specific enough for screening.",
+    "D": "Stool DNA-FIT testing is an accepted option, but the interval is every 1 to 3 years (commonly 3), not 5."
+   },
+   "pearl": "Average risk: screen from 45 to 75; FIT yearly or colonoscopy every 10 years are the common choices.",
+   "highYield": [
+    "Average-risk screening: ages 45 to 75; individualize 76 to 85; generally stop after 85",
+    "Annual FIT; stool DNA-FIT every 1 to 3 years; CT colonography every 5 years; colonoscopy every 10 years",
+    "A positive stool test requires follow-up colonoscopy",
+    "Higher-risk patients (family history, IBD, hereditary syndromes) start earlier and use colonoscopy"
+   ],
+   "mnemonic": {
+    "type": "rule",
+    "source": "original",
+    "text": "Forty-five to seventy-five",
+    "meaning": "Average-risk colorectal cancer screening runs from age 45 to 75, the same span to remember for most adults; decisions after 75 depend on health and prior screening."
+   }
+  },
+  "refs": [
+   "Review: colorectal cancer screening recommendations for average-risk adults"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-006",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "diagnosis",
+  "topic": "Hepatitis B serology: resolved past infection",
+  "difficulty": 3,
+  "tags": [
+   "form-1",
+   "age-young-adult",
+   "hepatitis-b",
+   "serology"
+  ],
+  "stem": "A 34-year-old man who emigrated from Southeast Asia 10 years ago has hepatitis B testing as part of routine screening. He feels well, and liver enzymes are normal. He does not recall being vaccinated. Results: HBsAg negative, total anti-HBc positive, anti-HBs positive.",
+  "lead": "Which of the following is the most accurate interpretation?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Acute infection in the window period"
+   },
+   {
+    "id": "B",
+    "text": "Chronic hepatitis B infection"
+   },
+   {
+    "id": "C",
+    "text": "Immunity from resolved past infection"
+   },
+   {
+    "id": "D",
+    "text": "Immunity from vaccination"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Interpret hepatitis B serologies: anti-HBc plus anti-HBs without HBsAg means immunity after natural infection.",
+   "correct": "Hepatitis B core antibody appears only after exposure to the virus, because vaccines contain surface antigen alone. A patient who is HBsAg negative, anti-HBc positive and anti-HBs positive has recovered from a past infection and is immune.\n\nHe does not need vaccination. One caveat matters in practice: the virus can persist in hepatocytes, so a patient with past infection who later receives strong immunosuppression (such as rituximab or chemotherapy) can reactivate and needs monitoring or prophylaxis.",
+   "distractors": {
+    "A": "In the window period HBsAg has cleared but anti-HBs has not yet appeared; IgM anti-HBc is positive. Here anti-HBs is present and he is well.",
+    "B": "Chronic infection is defined by HBsAg persisting for more than 6 months. His HBsAg is negative.",
+    "D": "Vaccination produces anti-HBs only. A positive anti-HBc means he was exposed to the virus itself."
+   },
+   "pearl": "Core antibody means the virus was there; surface antibody alone means a vaccine was.",
+   "highYield": [
+    "Vaccinated: anti-HBs positive only",
+    "Past infection, immune: anti-HBc positive and anti-HBs positive, HBsAg negative",
+    "Chronic infection: HBsAg positive for more than 6 months, anti-HBc positive, anti-HBs negative",
+    "Acute infection: HBsAg positive with IgM anti-HBc",
+    "Past infection can reactivate with rituximab or chemotherapy"
+   ],
+   "mnemonic": {
+    "type": "contrast",
+    "source": "original",
+    "text": "Core = caught it; surface = shielded",
+    "meaning": "Anti-HBc shows the person once caught the virus; anti-HBs shows a protective shield, from either recovery or vaccination. HBsAg is the virus itself."
+   }
+  },
+  "refs": [
+   "Review: interpretation of hepatitis B serologic markers"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-007",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "assess",
+  "topic": "Infantile hypertrophic pyloric stenosis: initial imaging",
+  "difficulty": 1,
+  "tags": [
+   "form-1",
+   "age-infant",
+   "pyloric-stenosis",
+   "pediatric-gi"
+  ],
+  "stem": "A 4-week-old first-born boy has had vomiting after nearly every feed for 4 days. The vomiting is forceful and nonbilious, and he seems hungry right after. He has had fewer wet diapers. He is mildly dehydrated, and the abdomen is soft. Basic metabolic panel shows chloride 92 mEq/L, potassium 3.1 mEq/L and bicarbonate 32 mEq/L.",
+  "lead": "Which of the following is the most appropriate diagnostic study?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Abdominal ultrasound"
+   },
+   {
+    "id": "B",
+    "text": "Barium enema"
+   },
+   {
+    "id": "C",
+    "text": "Plain abdominal radiograph"
+   },
+   {
+    "id": "D",
+    "text": "Upper gastrointestinal contrast series"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Recognize pyloric stenosis and confirm it with ultrasound showing a thickened, elongated pylorus.",
+   "correct": "Hypertrophic pyloric stenosis typically appears at 3 to 6 weeks of age, more often in first-born boys, with progressive projectile nonbilious vomiting and a hungry infant. Loss of gastric acid produces a hypochloremic, hypokalemic metabolic alkalosis. A small, firm olive-shaped mass may be felt in the epigastrium, but it is often missed.\n\nAbdominal ultrasound is the test of choice: it is fast, radiation-free and measures pyloric muscle thickness and channel length. Treatment is fluid and electrolyte correction followed by pyloromyotomy. Early macrolide exposure in the first weeks of life increases risk.",
+   "distractors": {
+    "B": "A barium or contrast enema evaluates the colon (for example, Hirschsprung disease or intussusception), not the gastric outlet.",
+    "C": "A plain film may show a large gastric bubble but cannot measure pyloric muscle thickness and does not confirm the diagnosis.",
+    "D": "A contrast series can show a narrowed pyloric channel, but it uses radiation and is reserved for when ultrasound is unavailable or nondiagnostic."
+   },
+   "pearl": "Hungry 4-week-old with projectile nonbilious vomiting and low chloride: ultrasound the pylorus.",
+   "highYield": [
+    "Peak age 3 to 6 weeks; male and first-born predominance",
+    "Hypochloremic hypokalemic metabolic alkalosis from vomiting gastric acid",
+    "Ultrasound is diagnostic: thickened, elongated pyloric muscle",
+    "Correct electrolytes before pyloromyotomy",
+    "Bilious vomiting in an infant is a surgical emergency (malrotation with volvulus) until proven otherwise"
+   ]
+  },
+  "refs": [
+   "Review: evaluation of vomiting in young infants"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-008",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "implement",
+  "topic": "Functional constipation in a preschool child",
+  "difficulty": 2,
+  "tags": [
+   "form-1",
+   "age-child",
+   "constipation",
+   "pediatric-gi"
+  ],
+  "stem": "A 4-year-old girl has had hard, painful bowel movements two times a week for 3 months, starting after toilet training. She hides and crosses her legs when she feels the urge. There is no blood in the stool other than occasional streaks on the paper. Growth is normal, the abdomen is soft with stool palpable in the left lower quadrant, and the lumbosacral spine and perianal area are normal. There is no fecal impaction.",
+  "lead": "Which of the following is the most appropriate initial treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Daily bisacodyl suppositories"
+   },
+   {
+    "id": "B",
+    "text": "Daily oral polyethylene glycol with a toilet-sitting routine"
+   },
+   {
+    "id": "C",
+    "text": "Daily phosphate enemas for 2 weeks"
+   },
+   {
+    "id": "D",
+    "text": "Increased dietary fiber as the sole treatment"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Treat childhood functional constipation with oral polyethylene glycol plus behavioral measures such as scheduled toilet sitting.",
+   "correct": "Functional constipation is common in preschoolers and often begins around toilet training, when a painful stool leads to withholding, which hardens stool further. Red flags (onset in the first month of life, delayed passage of meconium, failure to thrive, abnormal spine or neurologic findings, or bilious vomiting) are absent here.\n\nFirst-line maintenance is oral polyethylene glycol 3350, titrated to a soft daily stool, combined with education, scheduled toilet sitting after meals with foot support, and positive reinforcement. Therapy usually continues for at least 2 months and is tapered only after the child has regular painless stools; stopping early is the most common reason for relapse.",
+   "distractors": {
+    "A": "Daily rectal therapy is distressing for a child who already fears defecation and is not first-line for maintenance.",
+    "C": "Repeated phosphate enemas are invasive and can cause electrolyte disturbances in small children. They are not maintenance therapy.",
+    "D": "A balanced diet with adequate fiber and fluid is encouraged, but fiber alone does not overcome established withholding."
+   },
+   "pearl": "Withholding preschooler: PEG daily, sit after meals, keep going for months.",
+   "highYield": [
+    "Polyethylene glycol is first-line for maintenance in children",
+    "Toilet sitting for 5 minutes after meals uses the gastrocolic reflex",
+    "Red flags: symptoms from birth, delayed meconium, failure to thrive, abnormal spine or neurologic exam",
+    "Treat for at least 2 months and wean slowly to prevent relapse"
+   ]
+  },
+  "refs": [
+   "Review: management of functional constipation in children"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-009",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "diagnosis",
+  "topic": "Acute mesenteric ischemia in an older adult",
+  "difficulty": 2,
+  "tags": [
+   "form-1",
+   "age-older-adult",
+   "abdominal-pain",
+   "red-flags"
+  ],
+  "stem": "A 78-year-old woman with atrial fibrillation, who stopped apixaban 3 weeks ago because of cost, comes to the clinic with sudden severe periumbilical pain that began 4 hours ago, with vomiting and one loose stool. She is writhing in pain. Pulse is 108/min and irregular, and blood pressure is 142/84 mm Hg. The abdomen is soft and only mildly tender, without guarding.",
+  "lead": "Which of the following is the most likely diagnosis?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Acute cholecystitis"
+   },
+   {
+    "id": "B",
+    "text": "Acute diverticulitis"
+   },
+   {
+    "id": "C",
+    "text": "Acute mesenteric ischemia"
+   },
+   {
+    "id": "D",
+    "text": "Viral gastroenteritis"
+   }
+  ],
+  "answer": "C",
+  "explanation": {
+   "summary": "Suspect acute mesenteric ischemia when severe abdominal pain is out of proportion to examination, especially with atrial fibrillation.",
+   "correct": "Sudden severe periumbilical pain that is out of proportion to a soft, minimally tender abdomen is the classic presentation of acute arterial mesenteric ischemia. An embolus to the superior mesenteric artery from the left atrium is the most common cause, and interrupted anticoagulation in atrial fibrillation is a major risk factor. Early gut emptying (vomiting, diarrhea) is common.\n\nThis is an emergency: she needs immediate transfer for CT angiography, anticoagulation and surgical or endovascular revascularization. Lactate may be normal early, so a normal value should not reassure. Peritoneal signs develop only after bowel infarction, when mortality rises sharply.",
+   "distractors": {
+    "A": "Cholecystitis causes right upper quadrant pain with focal tenderness and a positive Murphy sign, usually after fatty meals.",
+    "B": "Diverticulitis typically causes left lower quadrant pain and focal tenderness developing over a day or more, often with fever.",
+    "D": "Gastroenteritis causes diffuse crampy pain with vomiting and diarrhea, but not sudden excruciating pain in a patient with an embolic source."
+   },
+   "pearl": "Pain out of proportion to the exam in an older patient with atrial fibrillation is mesenteric ischemia until proven otherwise.",
+   "highYield": [
+    "Pain out of proportion to examination is the hallmark of early mesenteric ischemia",
+    "Risk factors: atrial fibrillation, recent MI, heart failure, atherosclerosis, hypercoagulable states",
+    "CT angiography is the diagnostic study of choice",
+    "Normal lactate does not exclude early ischemia",
+    "Chronic mesenteric ischemia: postprandial pain, food fear and weight loss"
+   ],
+   "mnemonic": {
+    "type": "image",
+    "source": "original",
+    "text": "A soft belly screaming",
+    "meaning": "Picture an abdomen that feels soft and quiet to the hand while the patient screams in pain: the mismatch between examination and pain points to bowel that is losing its blood supply."
+   }
+  },
+  "refs": [
+   "Review: red flags in acute abdominal pain in older adults"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-010",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "implement",
+  "topic": "First-line treatment of nonsevere C. difficile infection",
+  "difficulty": 2,
+  "tags": [
+   "form-1",
+   "age-older-adult",
+   "c-difficile",
+   "diarrhea"
+  ],
+  "stem": "A 72-year-old man finished a 10-day course of clindamycin for a dental infection 1 week ago. He now has 6 watery stools daily with mild crampy pain. Temperature is 37.6 C (99.7 F). WBC count is 11,200/microL and serum creatinine is 0.9 mg/dL, unchanged from baseline. Stool testing is positive for toxigenic Clostridioides difficile. This is his first episode.",
+  "lead": "Which of the following is the most appropriate treatment?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Fidaxomicin 200 mg orally twice daily for 10 days"
+   },
+   {
+    "id": "B",
+    "text": "Loperamide 4 mg orally, then 2 mg after each loose stool"
+   },
+   {
+    "id": "C",
+    "text": "Metronidazole 500 mg orally three times daily for 10 days"
+   },
+   {
+    "id": "D",
+    "text": "Vancomycin 1 g intravenously every 12 hours"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Treat a first episode of nonsevere C. difficile infection with oral fidaxomicin or oral vancomycin, not metronidazole.",
+   "correct": "Current guidance favors fidaxomicin 200 mg twice daily for 10 days for an initial episode of C. difficile infection, with oral vancomycin 125 mg four times daily for 10 days as an acceptable alternative. Fidaxomicin has similar initial cure rates and a lower rate of recurrence.\n\nHis episode is nonsevere (WBC under 15,000/microL and creatinine under 1.5 mg/dL). The inciting antibiotic is already stopped. Patients should be counseled on hand washing with soap and water, because alcohol gels do not kill spores, and on avoiding unnecessary antibiotics and acid suppression, which raise recurrence risk.",
+   "distractors": {
+    "B": "Antimotility agents alone do not treat the infection and may worsen toxin retention; they are avoided in active C. difficile infection.",
+    "C": "Metronidazole is no longer recommended as first-line therapy in adults because cure rates are lower; it is reserved for when oral vancomycin and fidaxomicin are unavailable.",
+    "D": "IV vancomycin does not reach the colonic lumen. Vancomycin must be given orally (125 mg four times daily) to treat C. difficile."
+   },
+   "pearl": "C. difficile: oral fidaxomicin or oral vancomycin; IV vancomycin never reaches the colon.",
+   "highYield": [
+    "Initial episode: fidaxomicin 200 mg twice daily or oral vancomycin 125 mg four times daily, 10 days",
+    "Severe: WBC 15,000/microL or higher or creatinine above 1.5 mg/dL",
+    "Metronidazole is no longer first-line in adults",
+    "Soap and water hand hygiene; alcohol does not kill spores",
+    "Do not test asymptomatic patients or perform test of cure"
+   ]
+  },
+  "refs": [
+   "Review: treatment of Clostridioides difficile infection in adults"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-011",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "evaluate",
+  "topic": "Deprescribing a long-term proton pump inhibitor",
+  "difficulty": 2,
+  "tags": [
+   "form-1",
+   "age-older-adult",
+   "ppi",
+   "deprescribing"
+  ],
+  "stem": "A 74-year-old woman takes omeprazole 40 mg daily, started 6 years ago during a hospital stay for heartburn. She has had no reflux symptoms for years. She has no history of Barrett esophagus, erosive esophagitis, peptic ulcer or GI bleeding, and she does not take NSAIDs, aspirin or anticoagulants. Recent labs show magnesium 1.6 mg/dL and a low-normal vitamin B12.",
+  "lead": "Which of the following is the most appropriate management of her omeprazole?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Add sucralfate and continue omeprazole"
+   },
+   {
+    "id": "B",
+    "text": "Continue the current dose indefinitely"
+   },
+   {
+    "id": "C",
+    "text": "Increase to twice daily dosing"
+   },
+   {
+    "id": "D",
+    "text": "Taper to a lower dose with a plan to stop"
+   }
+  ],
+  "answer": "D",
+  "explanation": {
+   "summary": "Evaluate ongoing need for chronic PPI therapy and taper when no clear long-term indication exists.",
+   "correct": "Long-term PPI therapy is clearly indicated for Barrett esophagus, severe erosive esophagitis, a history of bleeding ulcer, and ongoing gastroprotection in high-risk NSAID or antiplatelet users. She has none of these, and she has signs of possible adverse effects (low magnesium, borderline B12).\n\nDeprescribing is appropriate: reduce the dose (for example, to 20 mg daily, then every other day) over several weeks before stopping, or switch to on-demand use. Tapering limits rebound acid hypersecretion, which can cause transient heartburn and lead patients to restart the drug. Antacids or an H2 blocker can cover breakthrough symptoms.",
+   "distractors": {
+    "A": "Sucralfate adds pill burden and constipation and has no indication here; the goal is to reduce unneeded therapy.",
+    "B": "She lacks an indication for long-term PPI therapy, and prolonged use has been associated with low magnesium, B12 deficiency, fractures and C. difficile infection.",
+    "C": "She is asymptomatic, so a higher dose only increases adverse effect risk."
+   },
+   "pearl": "No Barrett, severe esophagitis, bleeding ulcer or high-risk NSAID use: taper the PPI.",
+   "highYield": [
+    "Clear long-term PPI indications: Barrett esophagus, severe erosive esophagitis, prior bleeding ulcer, high-risk gastroprotection",
+    "Associations with long-term use: hypomagnesemia, B12 deficiency, fractures, C. difficile, pneumonia",
+    "Taper over weeks to reduce rebound acid hypersecretion",
+    "On-demand dosing is an alternative for mild symptomatic reflux"
+   ]
+  },
+  "refs": [
+   "Review: deprescribing proton pump inhibitors"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-012",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "assess",
+  "topic": "Celiac disease screening test in an adolescent",
+  "difficulty": 2,
+  "tags": [
+   "form-1",
+   "age-adolescent",
+   "celiac-disease"
+  ],
+  "stem": "A 15-year-old girl has fatigue, intermittent bloating and loose stools for a year. Her height has fallen from the 50th to the 25th percentile over 2 years. Labs show hemoglobin 10.4 g/dL with a low ferritin despite a diet with red meat. Her aunt has type 1 diabetes. She eats a regular diet including wheat.",
+  "lead": "Which of the following is the most appropriate initial test?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "HLA-DQ2 and HLA-DQ8 genotyping"
+   },
+   {
+    "id": "B",
+    "text": "Tissue transglutaminase IgA with total serum IgA"
+   },
+   {
+    "id": "C",
+    "text": "Trial of a gluten-free diet before testing"
+   },
+   {
+    "id": "D",
+    "text": "Upper endoscopy with duodenal biopsy now"
+   }
+  ],
+  "answer": "B",
+  "explanation": {
+   "summary": "Screen for celiac disease with tTG-IgA plus total IgA while the patient is still eating gluten.",
+   "correct": "Iron deficiency unresponsive to diet, slowing growth, bloating and loose stools suggest celiac disease. A family history of autoimmune disease adds to the suspicion. The best initial test is tissue transglutaminase IgA, measured together with total IgA because selective IgA deficiency is more common in celiac disease and causes falsely negative IgA-based tests. If IgA is deficient, IgG-based tests (deamidated gliadin peptide IgG or tTG-IgG) are used.\n\nTesting must be done while the patient is consuming gluten. Positive serology is usually confirmed by duodenal biopsy, and a lifelong strict gluten-free diet is the treatment.",
+   "distractors": {
+    "A": "HLA typing has a high negative predictive value but is positive in many people without celiac disease, so it is not a first-line diagnostic test.",
+    "C": "Removing gluten before testing can make serology and biopsy falsely negative and delays a definitive diagnosis.",
+    "D": "Biopsy confirms the diagnosis after positive serology; it is not the first step in a patient who has not yet had serologic testing."
+   },
+   "pearl": "Celiac workup: tTG-IgA plus total IgA, on a gluten-containing diet.",
+   "highYield": [
+    "tTG-IgA plus total IgA is the first-line screening test",
+    "IgA deficiency causes false-negative tTG-IgA; use IgG-based tests instead",
+    "Test before starting a gluten-free diet",
+    "Clues: iron deficiency anemia, poor growth, delayed puberty, dermatitis herpetiformis, elevated transaminases",
+    "Higher risk with type 1 diabetes, autoimmune thyroid disease, Down syndrome and first-degree relatives"
+   ]
+  },
+  "refs": [
+   "Review: serologic testing for celiac disease"
+  ],
+  "status": "draft-ai"
+ },
+ {
+  "id": "np-gi-f1-013",
+  "step": "fnp",
+  "system": "gastrointestinal",
+  "discipline": "assess",
+  "topic": "MASLD: fibrosis risk assessment with FIB-4",
+  "difficulty": 3,
+  "tags": [
+   "form-1",
+   "age-middle-adult",
+   "masld",
+   "liver"
+  ],
+  "stem": "A 52-year-old man with obesity (BMI 34), type 2 diabetes and hypertension has hepatic steatosis noted on an ultrasound ordered for kidney stones. He drinks one or two beers a week. ALT is 48 U/L, AST 39 U/L, platelets 210,000/microL and albumin normal. Hepatitis B and C screening is negative.",
+  "lead": "Which of the following is the most appropriate next step in evaluation?",
+  "choices": [
+   {
+    "id": "A",
+    "text": "Calculate the FIB-4 index"
+   },
+   {
+    "id": "B",
+    "text": "Measure serum alpha-fetoprotein"
+   },
+   {
+    "id": "C",
+    "text": "Refer for percutaneous liver biopsy"
+   },
+   {
+    "id": "D",
+    "text": "Repeat the liver ultrasound in 6 months"
+   }
+  ],
+  "answer": "A",
+  "explanation": {
+   "summary": "Stratify fibrosis risk in metabolic dysfunction-associated steatotic liver disease with the FIB-4 index, then elastography if not low risk.",
+   "correct": "This patient has metabolic dysfunction-associated steatotic liver disease (MASLD): steatosis with cardiometabolic risk factors and minimal alcohol use. The degree of liver fibrosis, not the amount of fat or the ALT level, predicts liver-related outcomes.\n\nThe first step is the FIB-4 index, calculated from age, AST, ALT and platelet count. A low score (under 1.3) means advanced fibrosis is unlikely; reassess every 1 to 3 years and manage risk factors. An indeterminate or high score calls for vibration-controlled transient elastography or an enhanced liver fibrosis test, with hepatology referral for those at high risk. Weight loss of 7 to 10 percent improves steatosis and inflammation.",
+   "distractors": {
+    "B": "AFP is used in hepatocellular carcinoma surveillance for patients with cirrhosis. It does not stage fibrosis in fatty liver disease.",
+    "C": "Biopsy is invasive and is reserved for uncertain diagnoses or when noninvasive tests are indeterminate or discordant.",
+    "D": "Ultrasound detects steatosis but cannot reliably stage fibrosis, which drives prognosis."
+   },
+   "pearl": "Fatty liver: the question is fibrosis; start with FIB-4, then elastography if not low.",
+   "highYield": [
+    "MASLD: hepatic steatosis plus at least one cardiometabolic risk factor without significant alcohol use",
+    "FIB-4 uses age, AST, ALT and platelets; under 1.3 is low risk",
+    "Indeterminate or high FIB-4: transient elastography or ELF test",
+    "Weight loss of 7 to 10 percent improves histology",
+    "Cardiovascular disease is the leading cause of death in MASLD"
+   ]
+  },
+  "refs": [
+   "Review: noninvasive fibrosis assessment in steatotic liver disease"
+  ],
+  "status": "draft-ai"
+ }
+]
